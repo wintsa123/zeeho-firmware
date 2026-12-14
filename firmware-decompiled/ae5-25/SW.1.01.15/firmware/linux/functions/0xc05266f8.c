@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drop_partitions、check_disk_size_change 的调用。
+// 功能：重新扫描分区表：先删除旧分区并通知驱动、检查容量变化，调用 check_partition 解析；失败时尝试 unlock_native_capacity 重试，成功后扩展分区表、add_partition 并发送 uevent。
 // 名称：rescan_partitions
 // 地址：0xc05266f8
 // 组件：Linux

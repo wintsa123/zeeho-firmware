@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02db36ac、FUN_ram_02e6869e、s、FUN_ram_02d6cc1c、FUN_ram_02d73c60，使用字符串 "%s(%d):%s(): error! "，并访问全局量 LAB_ram_02d6cfa0，根据条件分支处理。
 // 名称：FUN_ram_02d6ccfc
 // 地址：0x2d6ccfc
 // 组件：eCos

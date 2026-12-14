@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 next_resource_part_0 的调用。
+// 功能：判断指定地址区间是否与独占的 busy 资源重叠。
 // 名称：iomem_is_exclusive
 // 地址：0xc04224e8
 // 组件：Linux

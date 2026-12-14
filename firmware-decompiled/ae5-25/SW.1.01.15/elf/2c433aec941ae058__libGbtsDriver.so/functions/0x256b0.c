@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_serial_port、usleep 的调用。
+// 功能：实现 auth3007_handle：解析输入并执行相应处理流程；调用 driver_get_serial_port、FUN_00025358、FUN_000254f4、start_3007、usleep，操作全局量 DAT_000dddec、LAB_000ddaac_1，包含循环遍历，返回处理结果。
 // 名称：auth3007_handle
 // 地址：0x256b0
 // 组件：libGbtsDriver.so

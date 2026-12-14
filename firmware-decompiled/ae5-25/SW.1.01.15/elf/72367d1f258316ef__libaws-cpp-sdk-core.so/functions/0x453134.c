@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_channel_task_init 的调用。
+// 功能：创建并调度唯一一个通道关闭任务，已有待处理关闭任务时记录日志并跳过
 // 名称：FUN_00453134
 // 地址：0x453134
 // 组件：libaws-cpp-sdk-core.so

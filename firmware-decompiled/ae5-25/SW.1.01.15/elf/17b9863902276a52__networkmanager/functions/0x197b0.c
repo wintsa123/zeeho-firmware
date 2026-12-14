@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、std::__cxx11::string::_M_assign 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、android::Mutex::lock、FUN_00019792、std::__cxx11::string::_M_assign、FUN_00019778，使用字符串 "NetworkManagerImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000197b0
 // 地址：0x197b0
 // 组件：networkmanager

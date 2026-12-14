@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getenv、FUN_41df64a8、FUN_41df653c、strchr、dcgettext，使用字符串 "POSIXLY_CORRECT"，并访问全局量 LAB_41df6960，根据条件分支处理。
 // 名称：FUN_41df6930
 // 地址：0x41df6930
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出完整测试套件的 XML testsuite 节点（含 testcase 列表、计数与耗时）。
 // 名称：PrintXmlTestSuite
 // 地址：0xafb74
 // 组件：libtesting-resources.so

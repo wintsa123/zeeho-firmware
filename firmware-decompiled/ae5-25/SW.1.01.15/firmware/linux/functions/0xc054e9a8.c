@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_core_set_parent.part.0），调用 clk_prepare_lock、clk_core_get_parent_by_index、__clk_speculate_rates。
+// 功能：clk_core_set_parent 的实质逻辑：持锁校验父时钟索引与状态，调用 __clk_speculate_rates 检查速率变化，__clk_set_parent_before/after 执行切换并在失败时回滚
 // 名称：clk_core_set_parent.part.0
 // 地址：0xc054e9a8
 // 组件：Linux

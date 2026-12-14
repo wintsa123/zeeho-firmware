@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::readInt32、android::Parcel::readCString 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::readInt32、android::Parcel::readCString、android::String8::String8、android::Parcel::read、operator_new，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00016194
 // 地址：0x16194
 // 组件：resourcemanager

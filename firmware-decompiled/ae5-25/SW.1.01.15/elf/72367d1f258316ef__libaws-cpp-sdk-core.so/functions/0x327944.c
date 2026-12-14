@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、push_back 的调用。
+// 功能：加锁把资源压回资源栈，解锁后 notify_one 唤醒等待线程
 // 名称：Release
 // 地址：0x327944
 // 组件：libaws-cpp-sdk-core.so

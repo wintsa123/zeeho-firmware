@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_l2d 的调用。
+// 功能：把 duration<long long, ratio<1,1>> 的整数秒计数值转换为 duration<double, ratio<1,1>>（double 秒）。
 // 名称：__cast<long_long,std::ratio<1ll,1ll>>
 // 地址：0x3cbd4a
 // 组件：libaws-cpp-sdk-core.so

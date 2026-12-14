@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NewArray、AsNewValue 的调用。
+// 功能：把 JsonObject 根值设为 JSON 数组：将 vector<JsonObject,StlAllocator<JsonObject>> 移动转换为 aws_json_value 数组（NewArray），再经 AsNewValue 替换本对象值。
 // 名称：AsArray
 // 地址：0x3e9244
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Set_MSR、rtw_hal_set_hwreg 的调用。
+// 功能：实现 rtl8821c_sethwreg：处理相关业务逻辑；调用 Set_MSR、rtw_hal_set_hwreg、printk、hw_port、rtw_iface_disable_tsf_update，使用字符串 "%s%sRTW: %s: hw_port(%d) set mode=%d "，并访问全局量 LAB_000b2d0a，按多分支选择处理路径。
 // 名称：rtl8821c_sethwreg
 // 地址：0xb249c
 // 组件：8821cs.ko

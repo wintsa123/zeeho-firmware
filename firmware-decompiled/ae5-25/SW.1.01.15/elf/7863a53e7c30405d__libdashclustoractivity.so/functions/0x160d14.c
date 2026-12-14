@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_appPhoneDownloadProgress 中可见请求重绘。
+// 功能：手机 App 下载进度槽：界面可见时调用 downloadProgress 更新进度并刷新界面。
 // 名称：slot_appPhoneDownloadProgress
 // 地址：0x160d14
 // 组件：libdashclustoractivity.so

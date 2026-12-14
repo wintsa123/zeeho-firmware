@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __strdup 的调用。
+// 功能：实现 ecMap_set_int：设置、写入或发送数据；调用 FUN_0016f8f4、malloc、__strdup、FUN_0016f840、FUN_0016f8cc，操作全局量 DAT_00001505，根据条件分支处理，包含循环遍历。
 // 名称：ecMap_set_int
 // 地址：0x16fa90
 // 组件：libECSDK.so

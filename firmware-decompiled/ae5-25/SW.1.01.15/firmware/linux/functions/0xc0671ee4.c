@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、skb_push 的调用。
+// 功能：原始套接字接收入口：执行 xfrm 策略检查，恢复 IP 头起点后调用 raw_rcv_skb 入队，失败释放 skb。
 // 名称：raw_rcv
 // 地址：0xc0671ee4
 // 组件：Linux

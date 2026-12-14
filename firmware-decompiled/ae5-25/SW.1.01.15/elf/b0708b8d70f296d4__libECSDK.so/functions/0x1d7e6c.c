@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_bn2bin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_num_bits、BN_bn2bin，操作全局量 LAB_001d7e92，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001d7e6c
 // 地址：0x1d7e6c
 // 组件：libECSDK.so

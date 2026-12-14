@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_vmap_block、HintPreloadData 的调用。
+// 功能：批量回收延迟释放的 vmap_area：从 vmap_purge_list 取出全部节点，汇总需刷新的地址范围并 flush_tlb_kernel_range，然后逐个释放 vmap_area 与更新统计。
 // 名称：__purge_vmap_area_lazy
 // 地址：0xc0482de0
 // 组件：Linux

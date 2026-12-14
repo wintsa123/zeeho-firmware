@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__pte_alloc_kernel 的调用。
+// 功能：建立一段内核虚拟地址到物理地址的 ioremap 页表映射，并同步缓存
 // 名称：ioremap_page_range
 // 地址：0xc052f714
 // 组件：Linux

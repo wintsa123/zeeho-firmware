@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4150c598。
+// 功能：实现 indexIn：处理相关业务逻辑；调用 QStringMatcher::indexIn、FUN_4150c598，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：indexIn
 // 地址：0x4150cec6
 // 组件：libQt5Core.so.5.3.2

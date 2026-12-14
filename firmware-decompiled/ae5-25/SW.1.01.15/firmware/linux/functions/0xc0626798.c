@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：netdev 日志通用入口：将设备指针、消息级别与格式化参数转发给 __netdev_printk 完成设备前缀拼接与输出。
 // 名称：netdev_printk
 // 地址：0xc0626798
 // 组件：Linux

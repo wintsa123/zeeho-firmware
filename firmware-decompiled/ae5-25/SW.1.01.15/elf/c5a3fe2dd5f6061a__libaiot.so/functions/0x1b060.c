@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__errno_location 的调用。
+// 功能：实现 _core_sysdep_network_udp_send：设置、写入或发送数据；调用 select、FUN_0001a44a、__errno_location、strerror、inet_aton，使用字符串 "invalid parameter addr "，根据条件分支处理，包含循环遍历。
 // 名称：_core_sysdep_network_udp_send
 // 地址：0x1b060
 // 组件：libaiot.so

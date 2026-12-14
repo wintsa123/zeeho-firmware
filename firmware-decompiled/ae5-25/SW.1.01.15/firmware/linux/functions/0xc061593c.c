@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mutex_lock 的调用。
+// 功能：关闭 ADB gadget 设备：更新打开计数，持锁调用 android_disable，然后递减端口引用计数并返回 0。
 // 名称：adb_release
 // 地址：0xc061593c
 // 组件：Linux

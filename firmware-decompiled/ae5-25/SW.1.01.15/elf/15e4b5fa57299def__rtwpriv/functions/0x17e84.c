@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 thunk_FUN_0000a172：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、FUN_00009ee0、DataMemoryBarrier、FUN_0000e658，操作全局量 LAB_0000a2a8、LAB_0000a2b2，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_0000a172
 // 地址：0x17e84
 // 组件：rtwpriv

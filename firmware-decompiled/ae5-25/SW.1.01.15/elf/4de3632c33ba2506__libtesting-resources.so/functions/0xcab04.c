@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：vector<EditType>::_M_check_len：校验 max_size-size 足够否则按 param_2 抛 length_error；返回 max(size,n)+size 并截断到 max_size。
 // 名称：_M_check_len
 // 地址：0xcab04
 // 组件：libtesting-resources.so

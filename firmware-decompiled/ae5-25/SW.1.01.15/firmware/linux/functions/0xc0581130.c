@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_mon_skipspace_part_0 的调用。
+// 功能：帧缓冲调试命令处理：支持 tpg、cb、fill、palette、sp、sb、sw、info、getUI、bmp 等命令，直接绘制测试图或处理位图。
 // 名称：_debug_cmd
 // 地址：0xc0581130
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_header_size、de_get_data_size 的调用。
+// 功能：按当前数据元素格式计算 SDP 解析器所需缓冲长度，并对超过剩余缓冲的情况给出截断/等待标志。
 // 名称：de_state_size
 // 地址：0x62914
 // 组件：libbt-ipc.so

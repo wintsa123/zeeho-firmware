@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_write_timer_handler、disableIRQinterrupts 的调用。
+// 功能：写定时器入口：增加套接字引用并计入 bh 锁，未被占用时立即调用 tcp_write_timer_handler，否则置异步标志；最后递减引用并在归零时 sk_free。
 // 名称：tcp_write_timer
 // 地址：0xc066b150
 // 组件：Linux

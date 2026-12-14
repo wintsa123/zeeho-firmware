@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_bprint_init 的调用。
+// 功能：实现 av_opt_serialize：转换、编码或序列化数据；调用 av_log、separator、av_bprint_init、av_opt_next、av_opt_is_set_to_default，使用字符串 "Invalid separator(s) found."，并访问全局量 LAB_000296be，根据条件分支处理。
 // 名称：av_opt_serialize
 // 地址：0x29638
 // 组件：libavutil.so.54.15.100

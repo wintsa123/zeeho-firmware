@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、prepare_to_wait 的调用。
+// 功能：尝试获取 usermodehelper 读锁：在禁用深度与冻结状态检查下等待可读，用 prepare_to_wait/finish_wait 睡眠，成功返回 0 或错误码。
 // 名称：usermodehelper_read_trylock
 // 地址：0xc0429d44
 // 组件：Linux

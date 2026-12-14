@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QueryInt64Attribute 的调用。
+// 功能：读取指定名称属性并转换为 Int64 值，属性缺失或解析失败时返回调用方给定的默认值。
 // 名称：Int64Attribute
 // 地址：0x3881f2
 // 组件：libaws-cpp-sdk-core.so

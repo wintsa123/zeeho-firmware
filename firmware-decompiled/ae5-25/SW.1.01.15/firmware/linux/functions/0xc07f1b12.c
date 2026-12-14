@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、register_net_sysctl 的调用。
+// 功能：初始化网络命名空间的 xfrm sysctl 参数：设置默认值并拷贝 sysctl 表模板、绑定各字段到 netns，再注册到 net/core 下，失败时释放表。
 // 名称：xfrm_sysctl_init
 // 地址：0xc07f1b12
 // 组件：Linux

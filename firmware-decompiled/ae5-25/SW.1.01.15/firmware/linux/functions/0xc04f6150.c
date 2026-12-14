@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_pack_tags2_tags_only、yaffs_ecc_calc_other 的调用。
+// 功能：打包 YAFFS2 完整标签：先 yaffs_pack_tags2_tags_only 生成标签体，若带 ECC 标志则对 16 字节标签调用 yaffs_ecc_calc_other 写入 ECC。
 // 名称：yaffs_pack_tags2
 // 地址：0xc04f6150
 // 组件：Linux

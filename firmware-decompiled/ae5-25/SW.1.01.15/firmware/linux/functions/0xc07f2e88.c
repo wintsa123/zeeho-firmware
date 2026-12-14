@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、register_net_sysctl 的调用。
+// 功能：初始化网络命名空间的 IPv6 xfrm 配置：拷贝配置模板并清零计数，再注册 net/ipv6 下的 xfrm sysctl 表。
 // 名称：xfrm6_net_init
 // 地址：0xc07f2e88
 // 组件：Linux

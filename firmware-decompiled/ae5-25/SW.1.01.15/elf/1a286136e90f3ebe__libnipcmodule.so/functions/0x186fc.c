@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 int：把整数写入底层 QTextStream 并补空格。
 // 名称：operator<<
 // 地址：0x186fc
 // 组件：libnipcmodule.so

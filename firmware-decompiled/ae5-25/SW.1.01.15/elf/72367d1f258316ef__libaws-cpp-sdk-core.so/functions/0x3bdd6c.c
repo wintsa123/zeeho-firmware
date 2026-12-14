@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 const char* 字符区间内用 _Iter_equals_val 线性查找等于指定字符的位置，返回首个匹配迭代器。
 // 名称：__find_if<char_const*,__gnu_cxx::__ops::_Iter_equals_val<char_const>>
 // 地址：0x3bdd6c
 // 组件：libaws-cpp-sdk-core.so

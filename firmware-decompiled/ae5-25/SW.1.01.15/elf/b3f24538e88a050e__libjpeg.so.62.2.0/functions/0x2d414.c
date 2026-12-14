@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd8 处的操作。
+// 功能：实现 jinit_marker_reader：处理相关业务逻辑；操作全局量 LAB_0002c3e8_1，读写参数对象字段，使用常量 0x1b8、0x2c6ad、0x2d2e9。
 // 名称：jinit_marker_reader
 // 地址：0x2d414
 // 组件：libjpeg.so.62.2.0

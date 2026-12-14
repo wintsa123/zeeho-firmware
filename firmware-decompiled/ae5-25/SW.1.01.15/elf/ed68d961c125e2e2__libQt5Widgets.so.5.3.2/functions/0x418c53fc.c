@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::start、QLabel::setText 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QBasicTimer::start、FUN_418c5334、QLabel::setText、FUN_4186e0ca、QWidget::setGeometry，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c53fc
 // 地址：0x418c53fc
 // 组件：libQt5Widgets.so.5.3.2

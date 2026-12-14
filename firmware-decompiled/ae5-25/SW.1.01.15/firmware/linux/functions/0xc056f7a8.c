@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放默认分配器中的一块内存：地址不小于 0x11 时关闭中断、按页描述符修正引用计数并回收底层缓存。
 // 名称：_DefaultAllocatorDestructor
 // 地址：0xc056f7a8
 // 组件：Linux

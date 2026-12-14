@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_input_stream_release 的调用。
+// 功能：销毁 H1 chunk 对象：释放其持有的输入流引用，并把对象及整块分配内存归还给分配器
 // 名称：aws_h1_chunk_destroy
 // 地址：0x430e66
 // 组件：libaws-cpp-sdk-core.so

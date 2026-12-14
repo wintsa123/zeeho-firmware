@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：校验 CK_RV 非零后将其转换为对应的 AWS 错误码
 // 名称：FUN_00471d34
 // 地址：0x471d34
 // 组件：libaws-cpp-sdk-core.so

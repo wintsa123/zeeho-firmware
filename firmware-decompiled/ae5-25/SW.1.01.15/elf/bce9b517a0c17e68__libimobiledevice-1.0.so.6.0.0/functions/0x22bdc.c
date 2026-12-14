@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 afc_client_new_with_service_client。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_000172b0。
 // 名称：FUN_00022bdc
 // 地址：0x22bdc
 // 组件：libimobiledevice-1.0.so.6.0.0

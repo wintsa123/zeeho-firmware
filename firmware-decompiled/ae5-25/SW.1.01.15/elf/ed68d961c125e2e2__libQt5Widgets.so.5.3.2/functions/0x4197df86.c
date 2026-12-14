@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QPainterPath::addRect 的调用。
+// 功能：实现 shape：处理相关业务逻辑；调用 QGraphicsWidget::shape、QPainterPath::QPainterPath、FUN_41966228、QPainterPath::addRect，返回处理结果。
 // 名称：shape
 // 地址：0x4197df86
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：向 HTTP/1 流添加分块编码尾部头：存在 HTTP/1 专属虚表槽时转调，其他流记录日志并返回错误 0x26
 // 名称：aws_http1_stream_add_chunked_trailer
 // 地址：0x44f65c
 // 组件：libaws-cpp-sdk-core.so

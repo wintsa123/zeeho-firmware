@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::logicalIndex、QWidget::update 的调用。
+// 功能：实现 rowMoved：处理相关业务逻辑；调用 QTableView::rowMoved、QHeaderView::logicalIndex、QWidget::update、rowViewportPosition、rowHeight，根据条件分支处理，返回处理结果。
 // 名称：rowMoved
 // 地址：0x41936c24
 // 组件：libQt5Widgets.so.5.3.2

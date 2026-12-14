@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__kernfs_create_file 的调用。
+// 功能：向 sysfs 目录添加属性文件的底层实现：根据 attr 类型与能力（是否二进制、show/store/mmap、模式位 0x1000）选择对应的 kernfs_ops 表，普通属性大小设 0x1000，二进制属性用 attr->size；调用 __kernfs_create_file(parent,name, mode&0x1ff, mode, ops, 0, attr, attr, ns) 创建节点；创建返回 -EEXIST 时调用 sysfs_warn_dup 并返回错误；parent 或 kobj 缺失时 warn 并返回 -EINVAL(-22)。
 // 名称：sysfs_add_file_mode_ns
 // 地址：0xc04ce89c
 // 组件：Linux

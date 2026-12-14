@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造BEET模式外层IPv6头：根据模板与内层IPv6报文生成外层头字段。
 // 名称：xfrm6_beet_make_header
 // 地址：0xc06bca44
 // 组件：Linux

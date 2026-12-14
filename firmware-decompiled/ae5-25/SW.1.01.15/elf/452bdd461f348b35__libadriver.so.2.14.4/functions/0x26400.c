@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AUDIF_Get_Bsbuf_Used、AudioSleep 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 SpRiscSound::read、AUDIF_Get_Bsbuf_Used、AudioSleep、AUDIF_Get_BarrierPtr、AUDIF_Get_DumpPtr，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 LAB_00026424，根据条件分支处理。
 // 名称：read
 // 地址：0x26400
 // 组件：libadriver.so.2.14.4

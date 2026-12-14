@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mobilesync_receive、plist_array_get_item 的调用。
+// 功能：实现 mobilesync_ready_to_send_changes_from_computer：设置、写入或发送数据；调用 mobilesync_receive、plist_array_get_item、plist_get_string_val、strcmp、debug_info_real，使用字符串 "SDMessageCancelSession"，并访问全局量 LAB_00021dea，根据条件分支处理。
 // 名称：mobilesync_ready_to_send_changes_from_computer
 // 地址：0x21db8
 // 组件：libimobiledevice.so

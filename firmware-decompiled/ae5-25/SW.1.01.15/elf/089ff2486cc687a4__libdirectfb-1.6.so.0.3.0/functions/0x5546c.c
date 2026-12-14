@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_screen_get_encoder_info：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：dfb_screen_get_encoder_info
 // 地址：0x5546c
 // 组件：libdirectfb-1.6.so.0.3.0

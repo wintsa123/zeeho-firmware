@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、SubscriberImpl::SubscriberImpl 的调用。
+// 功能：实现 self：初始化全局对象并登记析构回调；调用 splus_pps::Subscriber::self、DataMemoryBarrier、__cxa_guard_acquire、SubscriberImpl::SubscriberImpl、__cxa_guard_release，操作全局量 DAT_000261c4、DAT_000261c8，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x149c8
 // 组件：libspluspps.so.2.0.2

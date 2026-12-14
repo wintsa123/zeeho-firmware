@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RingBuffer::bytesOfDataInBuffer、SBORROW4 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 QMagicsoundAudioInput::read、RingBuffer::bytesOfDataInBuffer、SBORROW4、checkBytesReady、close，操作全局量 LAB_0001a268、LAB_0001a30e，根据条件分支处理，包含循环遍历。
 // 名称：read
 // 地址：0x1a190
 // 组件：libqtaudio_magicsound.so.1.0.0

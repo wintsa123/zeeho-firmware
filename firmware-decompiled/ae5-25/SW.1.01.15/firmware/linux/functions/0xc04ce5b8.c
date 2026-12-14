@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：sysfs 二进制属性 write 包装：读取 bin_attribute 的 64 位 size，若 size 非零，offset+count 超出时把 count 截断到剩余大小，offset 越界返回 -EFBIG(-27)；count 为 0 返回 0；取 bin_attr->write 回调，缺失返回 -EIO(-5)，否则调用 write(kobj,attr,buf,off,count) 并返回结果。
 // 名称：sysfs_kf_bin_write
 // 地址：0xc04ce5b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_set_dict、ffurl_close 的调用。
+// 功能：实现 ffurl_open：初始化、分配或创建对象并建立所需关联；调用 FUN_0002d27c、av_opt_set_dict、FUN_0002d530、ffurl_close，操作全局量 LAB_0002d644，根据条件分支处理，读写参数对象字段。
 // 名称：ffurl_open
 // 地址：0x2d608
 // 组件：libavformat.so.56.15.102

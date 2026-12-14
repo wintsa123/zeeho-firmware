@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x8000 按位与的结果是否为零。
+// 功能：实现 BKV_JumpToKey：处理相关业务逻辑；调用 __stack_chk_fail，操作全局量 LAB_00282e8c、LAB_00282e7c，根据条件分支处理，包含循环遍历。
 // 名称：BKV_JumpToKey
 // 地址：0x282e18
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_print、BIO_write 的调用。
+// 功能：实现 X509_NAME_print_ex：输出日志或调试信息；调用 X509_NAME_print、BIO_write、X509_NAME_entry_count、X509_NAME_get_entry、X509_NAME_ENTRY_get_object，使用字符串 " "，并访问全局量 DAT_002e73c0，根据条件分支处理。
 // 名称：X509_NAME_print_ex
 // 地址：0x210564
 // 组件：libECSDK.so

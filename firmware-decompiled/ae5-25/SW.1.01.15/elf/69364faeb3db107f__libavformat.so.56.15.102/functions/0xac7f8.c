@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_r8、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 avio_r8、__isoc99_sscanf、strncmp、av_log、strtol，使用字符串 "%d:%d"，并访问全局量 LAB_000ace7c，按多分支选择处理路径。
 // 名称：FUN_000ac7f8
 // 地址：0xac7f8
 // 组件：libavformat.so.56.15.102

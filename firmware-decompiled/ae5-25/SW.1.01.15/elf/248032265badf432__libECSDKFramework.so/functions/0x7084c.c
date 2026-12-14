@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_new_elements_at_back 的调用。
+// 功能：OurReader 版错误队列扩容辅助：向 deque<Json::OurReader::ErrorInfo> 尾部默认构造指定数量元素，空间不足时调用 _M_new_elements_at_back，并同步 deque 迭代指针。
 // 名称：FUN_0007084c
 // 地址：0x7084c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_2 < uVar1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bde40，返回处理结果。
 // 名称：FUN_001be836
 // 地址：0x1be836
 // 组件：libalibabacloud-oss-cpp-sdk.so

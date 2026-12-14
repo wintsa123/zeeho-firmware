@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：异步连接 socket：解析目标地址、创建管道并订阅连接事件
 // 名称：aws_socket_connect
 // 地址：0x46421c
 // 组件：libaws-cpp-sdk-core.so

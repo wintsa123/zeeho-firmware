@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_test_flags、EVP_PKEY_CTX_free 的调用。
+// 功能：实现 EVP_MD_CTX_set_pkey_ctx：设置、写入或发送数据；调用 EVP_MD_CTX_test_flags、EVP_PKEY_CTX_free、EVP_MD_CTX_clear_flags、EVP_MD_CTX_set_flags，根据条件分支处理。
 // 名称：EVP_MD_CTX_set_pkey_ctx
 // 地址：0x10c4e8
 // 组件：libcrypto.so.1.1

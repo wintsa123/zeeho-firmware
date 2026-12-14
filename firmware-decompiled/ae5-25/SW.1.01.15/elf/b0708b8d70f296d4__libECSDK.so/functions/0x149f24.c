@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsLocalDomain、GetRRDisplayString_rdb 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 IsLocalDomain、GetRRDisplayString_rdb、debugf_、GetAuthInfoForName_internal，使用字符串 "IsRecordMergeable: Time %d not reached for %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00149f24
 // 地址：0x149f24
 // 组件：libECSDK.so

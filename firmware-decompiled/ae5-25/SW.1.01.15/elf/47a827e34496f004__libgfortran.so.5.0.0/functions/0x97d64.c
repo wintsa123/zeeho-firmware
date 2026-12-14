@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_os_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009cb3c、FUN_0009ca30、FUN_0009c9e8、_gfortran_os_error，使用字符串 "Completing record after ADVANCE_NO failed"，并访问全局量 DAT_000c49d8，根据条件分支处理。
 // 名称：FUN_00097d64
 // 地址：0x97d64
 // 组件：libgfortran.so.5.0.0

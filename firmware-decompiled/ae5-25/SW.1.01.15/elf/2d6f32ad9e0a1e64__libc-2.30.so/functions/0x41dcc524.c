@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 argz_create_sep：初始化、分配或创建对象并建立所需关联；调用 strlen、malloc、free，操作全局量 LAB_41dcc572，根据条件分支处理，包含循环遍历。
 // 名称：argz_create_sep
 // 地址：0x41dcc524
 // 组件：libc-2.30.so

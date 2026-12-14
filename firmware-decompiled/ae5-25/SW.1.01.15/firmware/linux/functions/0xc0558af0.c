@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的关闭路径（tty_port_close_end），调用 tty_ldisc_flush、jiffies_to_msecs、msleep_interruptible。
+// 功能：tty_port 关闭收尾：flush ldisc，清 tty->closing，按 close_delay 睡眠等待，唤醒 open_wait 并清除 port 状态标志
 // 名称：tty_port_close_end
 // 地址：0xc0558af0
 // 组件：Linux

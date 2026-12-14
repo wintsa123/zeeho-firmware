@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_buf2hexstr 的调用。
+// 功能：实现 i2s_ASN1_OCTET_STRING：处理相关业务逻辑；调用 OPENSSL_buf2hexstr，返回处理结果。
 // 名称：i2s_ASN1_OCTET_STRING
 // 地址：0x16f55c
 // 组件：libcrypto.so.1.1

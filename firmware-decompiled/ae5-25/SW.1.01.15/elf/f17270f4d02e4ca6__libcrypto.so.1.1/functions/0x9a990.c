@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_set_flags、EVP_MD_CTX_set_update_fn 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_set_flags、EVP_MD_CTX_set_update_fn，操作全局量 LAB_0009a9b0_1，返回处理结果。
 // 名称：FUN_0009a990
 // 地址：0x9a990
 // 组件：libcrypto.so.1.1

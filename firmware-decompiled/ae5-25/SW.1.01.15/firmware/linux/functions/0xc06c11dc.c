@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、dev_get_by_index_rcu 的调用。
+// 功能：SOCK_PACKET getname：把绑定设备名与协议填入sockaddr_pkt返回。
 // 名称：packet_getname_spkt
 // 地址：0xc06c11dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 np_client_free：清理、释放相关资源或注销对象；调用 plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist、plist_free，使用字符串 "Shutdown"，根据条件分支处理，读写参数对象字段。
 // 名称：np_client_free
 // 地址：0x1b8ec
 // 组件：libimobiledevice-1.0.so.6.0.0

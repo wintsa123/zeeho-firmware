@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_realloc、CRYPTO_malloc 的调用。
+// 功能：实现 OPENSSL_LH_insert：设置、写入或发送数据；调用 FUN_00171260、CRYPTO_realloc、memset、FUN_001714bc、FUN_00114ef8，使用字符串 "crypto/lhash/lhash.c"，并访问全局量 LAB_001151d4，根据条件分支处理。
 // 名称：OPENSSL_LH_insert
 // 地址：0x1150d0
 // 组件：libcrypto.so.1.1

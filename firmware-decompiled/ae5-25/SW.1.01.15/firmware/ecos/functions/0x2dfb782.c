@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x878 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6c046、FUN_ram_02d1b476、FUN_ram_02e6869e、FUN_ram_02d8b4a6，使用字符串 "Nandub"，并访问全局量 LAB_ram_02dfb7ac，根据条件分支处理。
 // 名称：FUN_ram_02dfb782
 // 地址：0x2dfb782
 // 组件：eCos

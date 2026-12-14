@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002a5f7a、FUN_0021d2e0。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_002a5f7a、std::forward<Aws::S3::Model::ProgressEvent_const&>、FUN_0021d2e0。
 // 名称：FUN_0029bce0
 // 地址：0x29bce0
 // 组件：libaws-cpp-sdk-s3.so

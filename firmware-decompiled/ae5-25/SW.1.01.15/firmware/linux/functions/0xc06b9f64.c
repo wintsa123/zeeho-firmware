@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：处理IPV6_FLOWLABEL_MGR选项：按req.action执行取得、放入、新建、续订flowlabel，校验权限并更新套接字fl6链表与flowlabel字段。
 // 名称：ipv6_flowlabel_opt
 // 地址：0xc06b9f64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2[2] != 0。
+// 功能：实现 ohci_init_driver：初始化、分配或创建对象并建立所需关联；调用 memset，使用字符串 "ohci_hcd"，根据条件分支处理，读写参数对象字段。
 // 名称：ohci_init_driver
 // 地址：0x102b0
 // 组件：ohci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__fib_lookup 的调用。
+// 功能：计算指定目的地址对应的首选源地址(SPEC_DST)：先查路由取源地址，查不到时用inet_select_addr按输出设备选择，并更新下一跳saddr。
 // 名称：fib_compute_spec_dst
 // 地址：0xc067d294
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、Io::TaskWrapper::TaskWrapper 的调用。
+// 功能：创建 Io::TaskWrapper：aws_mem_acquire 申请 0x58 字节，清零后 placement 构造 TaskWrapper，失败返回空。
 // 名称：New<Aws::Crt::Io::TaskWrapper>
 // 地址：0x401cfa
 // 组件：libaws-cpp-sdk-core.so

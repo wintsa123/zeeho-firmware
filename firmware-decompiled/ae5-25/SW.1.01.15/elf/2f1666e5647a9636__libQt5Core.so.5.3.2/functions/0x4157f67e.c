@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、Persistent::insertMultiAtEnd 的调用。
+// 功能：实现 rowsRemoved：处理相关业务逻辑；调用 QAbstractItemModelPrivate::rowsRemoved、FUN_41580790、FUN_4157cb18、FUN_4157ffec、FUN_4157fe2c，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，包含循环遍历。
 // 名称：rowsRemoved
 // 地址：0x4157f67e
 // 组件：libQt5Core.so.5.3.2

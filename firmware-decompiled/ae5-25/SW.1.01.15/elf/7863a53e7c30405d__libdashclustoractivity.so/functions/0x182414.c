@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：RideDataInfo 元调用跳板：调用类型 param_2==0 时转调 FUN_001823c4(param_1,param_3,param_4) 执行槽分派，否则直接返回。
 // 名称：FUN_00182414
 // 地址：0x182414
 // 组件：libdashclustoractivity.so

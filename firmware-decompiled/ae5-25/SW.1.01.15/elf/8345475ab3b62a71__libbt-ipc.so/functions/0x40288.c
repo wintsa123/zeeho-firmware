@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：iAP 数据到达指示：按 RFCOMM 数据事件格式填充地址、数据指针和长度，经 mBTRfcommCbk 事件 4 上报 EVENT_RFCOMM_DATA_IND。
 // 名称：AT_INDICATE_IAP_INCOMING_DATA
 // 地址：0x40288
 // 组件：libbt-ipc.so

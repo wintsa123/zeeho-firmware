@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 AVRCP 控制器是否已连接（状态==3）。
 // 名称：avrcp_ct_get_connected_device
 // 地址：0x47d88
 // 组件：libbt-ipc.so

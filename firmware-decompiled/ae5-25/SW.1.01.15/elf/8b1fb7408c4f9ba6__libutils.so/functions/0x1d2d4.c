@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、androidGetThreadId 的调用。
+// 功能：实现 join：处理相关业务逻辑；调用 android::Thread::join、Mutex::lock、androidGetThreadId、__android_log_print、Thread，使用字符串 "libutils.threads"，根据条件分支处理，包含循环遍历。
 // 名称：join
 // 地址：0x1d2d4
 // 组件：libutils.so

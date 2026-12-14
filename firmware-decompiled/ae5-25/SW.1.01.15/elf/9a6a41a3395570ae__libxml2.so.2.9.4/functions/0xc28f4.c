@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlReadMemory、xmlStrdup 的调用。
+// 功能：实现 xmlSchematronParse：解析输入并执行相应处理流程；调用 xmlReadMemory、FUN_000c2514、xmlStrdup、xmlDictLookup、xmlDocGetRootElement，使用字符串 "xmlSchematronParse: could not parse. "，并访问全局量 LAB_000c292e，根据条件分支处理。
 // 名称：xmlSchematronParse
 // 地址：0xc28f4
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 inode 插入超级块 hash 桶：按 inode->i_ino 计算桶下标，持 s_inode_hash_lock 将 i_hash 链入 sb->s_inode_hash[hash]。
 // 名称：__insert_inode_hash
 // 地址：0xc04a215c
 // 组件：Linux

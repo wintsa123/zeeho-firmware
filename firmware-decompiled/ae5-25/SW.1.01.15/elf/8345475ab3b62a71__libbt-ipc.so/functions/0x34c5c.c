@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：按 1 起始序号从 inquiry 发现设备表（16 项、每项 0x30 字节）拷贝远程设备信息，越界返回 3。
 // 名称：BTSrv_getRemoteDeviceByIndex
 // 地址：0x34c5c
 // 组件：libbt-ipc.so

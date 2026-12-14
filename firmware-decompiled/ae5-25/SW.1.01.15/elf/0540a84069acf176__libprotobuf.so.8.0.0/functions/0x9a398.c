@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::RepeatedPtrFieldBase::Reserve、SourceCodeInfo_Location::SourceCodeInfo_Location 的调用。
+// 功能：实现 Init：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::Parser::LocationRecorder::Init、internal::RepeatedPtrFieldBase::Reserve、operator_new、SourceCodeInfo_Location::SourceCodeInfo_Location、Reserve，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Init
 // 地址：0x9a398
 // 组件：libprotobuf.so.8.0.0

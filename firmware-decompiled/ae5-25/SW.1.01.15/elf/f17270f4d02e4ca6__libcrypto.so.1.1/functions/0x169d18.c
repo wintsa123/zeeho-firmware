@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_txt2obj、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_txt2obj、ERR_put_error、ERR_add_error_data、OPENSSL_hexstr2buf、ASN1_OCTET_STRING_new，使用字符串 "crypto/x509v3/v3_conf.c"，并访问全局量 LAB_00169d8c，根据条件分支处理。
 // 名称：FUN_00169d18
 // 地址：0x169d18
 // 组件：libcrypto.so.1.1

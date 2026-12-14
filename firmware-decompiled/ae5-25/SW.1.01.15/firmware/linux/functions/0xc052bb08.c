@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：原子清零位图中的指定位：基于 ARM 独占访问循环实现。
 // 名称：_clear_bit
 // 地址：0xc052bb08
 // 组件：Linux

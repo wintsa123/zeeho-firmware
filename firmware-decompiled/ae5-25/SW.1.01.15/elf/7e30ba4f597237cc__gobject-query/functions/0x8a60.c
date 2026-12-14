@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_type_children、g_fprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_type_children、g_fprintf、g_type_name、strlen、fputc，使用字符串 "%s%s "，并访问全局量 DAT_00011878，根据条件分支处理。
 // 名称：FUN_00008a60
 // 地址：0x8a60
 // 组件：gobject-query

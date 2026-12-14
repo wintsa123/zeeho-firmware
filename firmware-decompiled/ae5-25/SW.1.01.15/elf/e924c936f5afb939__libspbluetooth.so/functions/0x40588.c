@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 bleGattMgr_server_send_response：中止执行流程或报告断言失败；调用 spbt::BpBlueToothImpl::bleGattMgr_server_send_response、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IBlueTooth"，根据条件分支处…
 // 名称：bleGattMgr_server_send_response
 // 地址：0x40588
 // 组件：libspbluetooth.so

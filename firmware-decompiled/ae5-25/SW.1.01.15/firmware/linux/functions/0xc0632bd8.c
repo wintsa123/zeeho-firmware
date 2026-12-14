@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_unicast 的调用。
+// 功能：通过 rtnetlink 套接字单播发送消息：调用 netlink_unicast(rtnl, skb, portid, MSG_DONTWAIT)，成功返回 0，失败返回负错误码。
 // 名称：rtnl_unicast
 // 地址：0xc0632bd8
 // 组件：Linux

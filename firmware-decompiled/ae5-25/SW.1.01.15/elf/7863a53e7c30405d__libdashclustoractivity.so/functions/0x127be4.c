@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、QMessageLogger::debug 的调用。
+// 功能：CurrentDataInfo::getNoBindFlag（静态）：MCUCOMModule 单例为空时打印失败日志并置 m_noBoundFlag=1；否则调用 mcucom_get_sysState，取返回字段（local_24 第 3 字节）低两位，若不等于 1 则置 m_noBoundFlag=1 否则清 0，最后打印 m_noBoundFlag。
 // 名称：getNoBindFlag
 // 地址：0x127be4
 // 组件：libdashclustoractivity.so

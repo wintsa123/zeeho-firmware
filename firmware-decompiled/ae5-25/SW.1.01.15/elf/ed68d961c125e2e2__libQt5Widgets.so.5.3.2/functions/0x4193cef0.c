@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::setState、QWidget::update 的调用。
+// 功能：实现 _q_endAnimatedOperation：处理相关业务逻辑；调用 QTreeViewPrivate::_q_endAnimatedOperation、QAbstractItemView::setState、QWidget::update，返回处理结果。
 // 名称：_q_endAnimatedOperation
 // 地址：0x4193cef0
 // 组件：libQt5Widgets.so.5.3.2

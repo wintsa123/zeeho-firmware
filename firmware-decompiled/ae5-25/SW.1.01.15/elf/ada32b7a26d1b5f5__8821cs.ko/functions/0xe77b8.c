@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_pause_dm_watchdog 的调用。
+// 功能：实现 phydm_check_hang_reset：清理、释放相关资源或注销对象；调用 phydm_pause_dm_watchdog，读写参数对象字段。
 // 名称：phydm_check_hang_reset
 // 地址：0xe77b8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销 netfilter 日志记录器：持锁遍历 13 个协议族的主/备槽位，将等于该 logger 的登记项清零，随后 synchronize_sched 等待。
 // 名称：nf_log_unregister
 // 地址：0xc064a13c
 // 组件：Linux

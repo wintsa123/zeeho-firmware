@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_hint_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：向 int→std::pair<int const, std::pair<std::string, std::string > > 执行带唯一键检查的插入：用 _M_get_insert_unique_pos 找位、_M_insert_ 挂接，并返回 {iterator, bool}。
 // 名称：_M_insert_unique_<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>const&,std::_Rb_tree<int,std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>,std::_Select1st<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>>,std::less<int>,std::allocator<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>>>::_Alloc_node>
 // 地址：0x3c8536
 // 组件：libaws-cpp-sdk-core.so

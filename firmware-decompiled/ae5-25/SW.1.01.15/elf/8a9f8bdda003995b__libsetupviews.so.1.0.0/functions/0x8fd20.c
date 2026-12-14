@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QVariant::QVariant 的调用。
+// 功能：SetupBongioviModel::data：模型数据访问，DisplayRole(0x105) 返回对应行字符串，CheckStateRole(0x108) 返回该行是否为当前选中行，0x102 角色返回固定值 0xf000，其余返回空 QVariant。
 // 名称：data
 // 地址：0x8fd20
 // 组件：libsetupviews.so.1.0.0

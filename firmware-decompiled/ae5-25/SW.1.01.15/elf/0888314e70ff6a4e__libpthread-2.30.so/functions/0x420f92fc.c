@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_rwlock_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_421006d4，根据条件分支处理，返回处理结果。
 // 名称：pthread_rwlock_init
 // 地址：0x420f92fc
 // 组件：libpthread-2.30.so

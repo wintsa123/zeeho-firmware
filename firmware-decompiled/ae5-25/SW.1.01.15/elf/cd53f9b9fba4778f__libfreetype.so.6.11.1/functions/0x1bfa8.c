@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_glyphslot_free_bitmap、FT_Outline_Check 的调用。
+// 功能：实现 FT_Load_Glyph：查询、读取或获取所需数据；调用 ft_glyphslot_free_bitmap、FT_Outline_Check、FT_MulDiv、FT_Lookup_Renderer、FT_Outline_Transform，操作全局量 LAB_0001c058、LAB_0001c124，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Load_Glyph
 // 地址：0x1bfa8
 // 组件：libfreetype.so.6.11.1

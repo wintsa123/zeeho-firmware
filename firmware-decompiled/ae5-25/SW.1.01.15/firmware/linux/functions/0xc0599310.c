@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的入队路径（scsi_kick_queue），调用 blk_run_queue、blk_mq_start_hw_queues。
+// 功能：唤醒块设备请求队列，促使挂起的请求被处理。
 // 名称：scsi_kick_queue
 // 地址：0xc0599310
 // 组件：Linux

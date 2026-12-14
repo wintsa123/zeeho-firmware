@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mmiocpy 的调用。
+// 功能：SHA-256 finup：累加长度并直接处理输入数据，完成填充和块压缩后输出摘要。
 // 名称：crypto_sha256_finup
 // 地址：0xc050ba74
 // 组件：Linux

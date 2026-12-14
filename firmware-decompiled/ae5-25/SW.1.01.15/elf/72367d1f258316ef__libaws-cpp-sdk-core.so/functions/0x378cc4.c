@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、istreambuf_iterator 的调用。
+// 功能：JsonErrorMarshaller 的 Marshall 实现：从 HTTP 错误响应中提取错误码、消息与请求 ID，填充 AWSError 对象。
 // 名称：Marshall
 // 地址：0x378cc4
 // 组件：libaws-cpp-sdk-core.so

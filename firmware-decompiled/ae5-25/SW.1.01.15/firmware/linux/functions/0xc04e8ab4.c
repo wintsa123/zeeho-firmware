@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_2 与掩码 1 按位与的结果是否为零。
+// 功能：overlayfs remount 回调：只读重挂载直接允许；对读写重挂载检查超级块私有数据中的 upper/lower 路径是否存在，缺失返回 EROFS。
 // 名称：ovl_remount
 // 地址：0xc04e8ab4
 // 组件：Linux

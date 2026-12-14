@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_compare 的调用。
+// 功能：数组列表字符串元素比较器：接收两个元素指针，指针相同返回0，任一为空按 -1/1 处理，否则分别解引用取出 aws_string 指针调用 aws_string_compare 返回排序结果。
 // 名称：aws_array_list_comparator_string
 // 地址：0x56e258
 // 组件：libaws-cpp-sdk-core.so

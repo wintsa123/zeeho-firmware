@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：实现 btsnoop_open：初始化、分配或创建对象并建立所需关联；调用 open、__errno_location、strerror、fprintf、chmod，使用字符串 "[GOC-D] %s unable to open \'%s\': %s%s"，根据条件分支处理，返回处理结果。
 // 名称：btsnoop_open
 // 地址：0x2964cc
 // 组件：libGbtsTask.so

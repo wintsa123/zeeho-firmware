@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：把旧式 net_device_stats 转换为 64 位 rtnl_link_stats64：清零目标结构后逐字段拷贝 rx/tx 的 bytes、packets、errors、dropped、multicast、collisions 等计数。
 // 名称：netdev_stats_to_stats64
 // 地址：0xc0623e28
 // 组件：Linux

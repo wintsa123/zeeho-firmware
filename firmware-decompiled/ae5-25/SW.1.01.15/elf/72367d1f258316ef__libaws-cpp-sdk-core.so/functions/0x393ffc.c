@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 istreambuf_iterator、allocator 的调用。
+// 功能：用 istreambuf_iterator 将整个输入流读成字符串后转调 CreateFromXmlString。
 // 名称：CreateFromXmlStream
 // 地址：0x393ffc
 // 组件：libaws-cpp-sdk-core.so

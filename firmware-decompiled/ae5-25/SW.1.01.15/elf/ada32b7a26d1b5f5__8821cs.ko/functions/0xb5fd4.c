@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_init_queue、dbg_rtw_zmalloc 的调用。
+// 功能：实现 rtl8821cs_init_recv_priv：初始化、分配或创建对象并建立所需关联；调用 _rtw_init_queue、dbg_rtw_zmalloc、sdio_initrecvbuf、rtw_os_recvbuf_resource_free、sdio_freerecvbuf，使用字符串 "rtl8821cs_init_recv_priv"，并访问全局量 LAB_000b6096，根据条件分支处理。
 // 名称：rtl8821cs_init_recv_priv
 // 地址：0xb5fd4
 // 组件：8821cs.ko

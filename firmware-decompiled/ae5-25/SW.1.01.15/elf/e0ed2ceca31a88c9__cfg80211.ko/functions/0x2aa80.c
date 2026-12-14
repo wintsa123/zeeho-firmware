@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_chandef_valid、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_chandef_dfs_required：处理相关业务逻辑；调用 cfg80211_chandef_valid、warn_slowpath_null、FUN_0002aa5c、FUN_0002a5e4，使用字符串 "net/wireless/chan.c"，并访问全局量 DAT_00035681，按多分支选择处理路径。
 // 名称：cfg80211_chandef_dfs_required
 // 地址：0x2aa80
 // 组件：cfg80211.ko

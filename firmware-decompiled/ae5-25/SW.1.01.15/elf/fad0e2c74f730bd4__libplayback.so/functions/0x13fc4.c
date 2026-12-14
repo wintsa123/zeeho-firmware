@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ShareMemory、LogPrint 的调用。
+// 功能：实现 thumbnail：处理相关业务逻辑；调用 playback::ClientMetaData::thumbnail、XOSAL::ShareMemory::~ShareMemory、operator_delete、LogPrint、exit，使用字符串 "<4>[-lplayback][%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：thumbnail
 // 地址：0x13fc4
 // 组件：libplayback.so

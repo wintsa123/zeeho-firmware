@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、inet_netconf_notify_devconf 的调用。
+// 功能：处理转发开关 sysctl 写入：proc_dointvec 后若值变化，若为 default/all 表项则同步全设备转发配置并禁用 LRO、刷新路由缓存并逐个通知；否则仅通知对应设备。
 // 名称：devinet_sysctl_forward
 // 地址：0xc0679ca4
 // 组件：Linux

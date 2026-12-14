@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __floatundidf、SUB84 的调用。
+// 功能：实现 __gnu_fractudadf：处理相关业务逻辑；调用 __floatundidf，返回处理结果。
 // 名称：__gnu_fractudadf
 // 地址：0x420d50e0
 // 组件：libgcc_s.so.1

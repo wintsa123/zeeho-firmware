@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_dev_splice_read），调用 __kmalloc、__memzero、fuse_dev_do_read_constprop_0。
+// 功能：通过 splice 将 FUSE 请求送入 pipe：分配页指针数组，调用 fuse_dev_do_read 读取请求，把页逐个加入 pipe 并释放；返回读取字节数或错误。
 // 名称：fuse_dev_splice_read
 // 地址：0xc04e0bc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_registry_get、gst_type_find_factory_get_type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gst_registry_get、gst_type_find_factory_get_type、gst_registry_find_feature、gst_tracer_factory_get_type、FUN_0000b0e0，使用字符串 "%s: a tracer module "，根据条件分支处理，返回处理结果。
 // 名称：FUN_0000ec70
 // 地址：0xec70
 // 组件：gst-inspect-1.0

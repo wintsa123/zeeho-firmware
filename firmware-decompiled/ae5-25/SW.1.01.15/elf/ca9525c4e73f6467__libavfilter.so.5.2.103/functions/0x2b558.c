@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、swr_get_delay 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 VectorSignedToFloat、swr_get_delay、SBORROW4、FUN_00034720、av_frame_copy_props，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002b558
 // 地址：0x2b558
 // 组件：libavfilter.so.5.2.103

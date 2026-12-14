@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getWidth、__errno_location 的调用。
+// 功能：生成指定掩膜号的微 QR 帧副本并写格式信息；非法掩膜置 errno=22。
 // 名称：MMask_makeMask
 // 地址：0x41ea7f94
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dev_info、mutex_lock 的调用。
+// 功能：注销 USB 总线：从 IDR 中移除总线号、通知总线移除并打印 "USB bus %d deregistered"。
 // 名称：usb_deregister_bus
 // 地址：0xc05bf948
 // 组件：Linux

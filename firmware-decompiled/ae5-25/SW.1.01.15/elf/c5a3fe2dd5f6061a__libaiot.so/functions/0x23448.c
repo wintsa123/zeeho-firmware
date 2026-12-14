@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_mul_mpi 的调用。
+// 功能：实现 mbedtls_rsa_validate_params：检查条件或比较数据并返回判断结果；调用 mbedtls_mpi_init、mbedtls_mpi_mul_mpi、mbedtls_mpi_cmp_int、mbedtls_mpi_cmp_mpi、mbedtls_mpi_sub_int，操作全局量 LAB_0002351c、LAB_0002353c，根据条件分支处理。
 // 名称：mbedtls_rsa_validate_params
 // 地址：0x23448
 // 组件：libaiot.so

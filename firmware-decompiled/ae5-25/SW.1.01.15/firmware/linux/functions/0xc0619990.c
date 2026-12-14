@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_clear_bit 的调用。
+// 功能：注销网络协议：加锁清除协议 inuse 位并从 proto_list 摘除，随后销毁 sk、request_sock、tw_sock slab 缓存并释放名称字符串。
 // 名称：proto_unregister
 // 地址：0xc0619990
 // 组件：Linux

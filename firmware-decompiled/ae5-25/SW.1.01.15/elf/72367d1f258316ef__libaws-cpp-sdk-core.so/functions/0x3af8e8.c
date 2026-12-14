@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 STS 凭据客户端并用传入的客户端配置转发构造，返回带 Deleter 的 unique_ptr。
 // 名称：MakeUnique<Aws::Internal::STSCredentialsClient,Aws::Client::ClientConfiguration&>
 // 地址：0x3af8e8
 // 组件：libaws-cpp-sdk-core.so

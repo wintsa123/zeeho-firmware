@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：密码界面槽：param_1==1 时置 this[0x1bb]=1 并调用对象自身虚表 +0x110 显示密码界面。
 // 名称：slots_password_ui
 // 地址：0x73354
 // 组件：libcfeasyconnect.so

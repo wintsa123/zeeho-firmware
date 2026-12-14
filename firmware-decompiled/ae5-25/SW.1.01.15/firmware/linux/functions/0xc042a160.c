@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：完成用户态辅助程序执行：释放请求结构中的完成量并 kfree subprocess_info，唤醒等待该请求结束的调用者。
 // 名称：umh_complete
 // 地址：0xc042a160
 // 组件：Linux

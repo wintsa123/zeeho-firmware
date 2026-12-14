@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ComDialog 背景点击槽：上报 click 标志 0。
 // 名称：backgroundClickedSlot
 // 地址：0x41e9f132
 // 组件：libcomviews.so.1.0.0

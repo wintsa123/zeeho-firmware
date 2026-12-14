@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_lookup、d_invalidate 的调用。
+// 功能：在 dcache 中按名字查找目录下 dentry：d_lookup 命中后若失效则 d_invalidate 并丢弃，返回 0 表示需要慢速查找；用于 lookup_one_len 等已持父目录锁的场景。
 // 名称：lookup_dcache
 // 地址：0xc04995c4
 // 组件：Linux

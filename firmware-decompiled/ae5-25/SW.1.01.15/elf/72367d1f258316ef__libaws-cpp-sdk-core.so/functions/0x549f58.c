@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_advance 的调用。
+// 功能：解析 profile 行中的布尔/数字或标识符片段：按分隔符切分并写回游标和输出缓冲；入参 param_1、param_2、param_3、param_4，返回布尔判断结果。
 // 名称：FUN_00549f58
 // 地址：0x549f58
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_images 的调用。
+// 功能：图像资源清理包装：调用 qCleanupResources_images 后原样返回传入参数。
 // 名称：FUN_0008012c
 // 地址：0x8012c
 // 组件：libcfeasyconnect.so

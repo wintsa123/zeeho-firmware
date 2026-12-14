@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、get_random_bytes 的调用。
+// 功能：实现 cfg80211_rtw_scan：解析输入并执行相应处理流程；调用 printk、s、get_random_bytes、print_hex_dump、_rtw_sitesurvey_condition_check，使用字符串 "%s%sRTW: %s(%s)%s "，并访问全局量 LAB_00080888，按多分支选择处理路径。
 // 名称：cfg80211_rtw_scan
 // 地址：0x802a0
 // 组件：8733bs.ko

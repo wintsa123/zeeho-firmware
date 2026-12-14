@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020888。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020888、frame、FUN_000687b8，使用字符串 "EAP-TTLS: No EAP Message in the packet - drop…"，并访问全局量 LAB_00068f74，根据条件分支处理。
 // 名称：FUN_00068f60
 // 地址：0x68f60
 // 组件：wpa_supplicant

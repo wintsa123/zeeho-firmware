@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::clickMethod：切换滤波方法（Linkwitz/Butterworth，字段 +0xc 取反 0↔1），重新生成可选斜率列表并通知滤波区域更新斜率比例；若当前斜率不在新列表中则取列表首项，更新方法与斜率标签并调用 SetupFilterArea::setSlope 和 exeFilter 应用。
 // 名称：clickMethod
 // 地址：0x92da4
 // 组件：libsetupviews.so.1.0.0

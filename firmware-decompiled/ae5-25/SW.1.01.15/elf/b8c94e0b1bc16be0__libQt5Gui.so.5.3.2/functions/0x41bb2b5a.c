@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rowAlignment 的调用。
+// 功能：实现 effectiveAlignment：处理相关业务逻辑；调用 QGridLayoutEngine::effectiveAlignment、rowAlignment，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：effectiveAlignment
 // 地址：0x41bb2b5a
 // 组件：libQt5Gui.so.5.3.2

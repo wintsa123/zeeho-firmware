@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QueryDoubleText 的调用。
+// 功能：读取元素首文本节点并转换为 Double 值，文本缺失或解析失败时返回调用方给出的默认值。
 // 名称：DoubleText
 // 地址：0x3887c8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_destroy、kfree 的调用。
+// 功能：RCU 回调释放 worker_pool：销毁池的 ida 分配器并 kfree 池对象，用于 unbound 池的延迟回收。
 // 名称：rcu_free_pool
 // 地址：0xc042b594
 // 组件：Linux

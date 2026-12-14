@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_snprintf、sqlite3_result_text 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0002ff80、FUN_0001c268、sqlite3_snprintf、sqlite3_result_text，使用字符串 "%02d:%02d:%02d"，根据条件分支处理。
 // 名称：FUN_00031cb4
 // 地址：0x31cb4
 // 组件：libsqlite3.so.0.8.6

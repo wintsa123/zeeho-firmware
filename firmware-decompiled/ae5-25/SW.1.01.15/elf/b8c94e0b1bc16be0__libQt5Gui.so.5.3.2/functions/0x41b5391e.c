@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontEngine::getTrueTypeGlyphIndex、findGlyph 的调用。
+// 功能：实现 glyphIndex：处理相关业务逻辑；调用 QFontEngineQPA::glyphIndex、QFontEngine::getTrueTypeGlyphIndex、findGlyph，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：glyphIndex
 // 地址：0x41b5391e
 // 组件：libQt5Gui.so.5.3.2

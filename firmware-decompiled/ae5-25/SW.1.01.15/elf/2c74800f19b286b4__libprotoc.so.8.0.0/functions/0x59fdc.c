@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBitFieldNameForBit_abi_cxx11_、strlen 的调用。
+// 功能：实现 GenerateClearBit[abi:cxx11]：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::java::GenerateClearBit_abi_cxx11_、GetBitFieldNameForBit_abi_cxx11_、strlen、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::_M_construct<char*>，使用字符串 "basic_str…
 // 名称：GenerateClearBit[abi:cxx11]
 // 地址：0x59fdc
 // 组件：libprotoc.so.8.0.0

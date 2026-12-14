@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Putc 的调用。
+// 功能：若上一元素刚打开且尚未输出内容，则写入 '>' 并清除 just-opened 标志。
 // 名称：SealElementIfJustOpened
 // 地址：0x389cac
 // 组件：libaws-cpp-sdk-core.so

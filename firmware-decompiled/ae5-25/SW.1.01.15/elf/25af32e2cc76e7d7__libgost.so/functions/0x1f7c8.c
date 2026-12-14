@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_GOST_error、BN_free 的调用。
+// 功能：实现 fill_GOST94_params：处理相关业务逻辑；调用 ERR_GOST_error、BN_free、BN_dec2bn，使用字符串 "gost_sign.c"，并访问全局量 LAB_0001f818，根据条件分支处理。
 // 名称：fill_GOST94_params
 // 地址：0x1f7c8
 // 组件：libgost.so

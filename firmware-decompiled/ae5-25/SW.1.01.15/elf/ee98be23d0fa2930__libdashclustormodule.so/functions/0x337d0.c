@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、api_btphone_init 的调用。
+// 功能：moduleStateChanged，仅当模块名称为 "bluetooth" 且状态为 2 时调用 api_btphone_init 初始化蓝牙电话对象。
 // 名称：moduleStateChanged
 // 地址：0x337d0
 // 组件：libdashclustormodule.so

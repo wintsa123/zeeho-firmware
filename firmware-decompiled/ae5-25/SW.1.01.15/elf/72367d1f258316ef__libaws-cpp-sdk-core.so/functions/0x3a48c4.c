@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将传入的 key/value map 整体赋值给 SsoSession 的配置项容器（+0x48）。
 // 名称：SetAllKeyValPairs
 // 地址：0x3a48c4
 // 组件：libaws-cpp-sdk-core.so

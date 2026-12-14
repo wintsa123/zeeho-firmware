@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dget_parent_part_0 的调用。
+// 功能：绑定刚分配的新 inode：取父引用并 __d_instantiate，随后由于 inode 已不处于 I_NEW 状态，wake_up_bit 唤醒等待 inode 初始化的进程；处理 dentry 已绑定 inode 的异常。
 // 名称：d_instantiate_new
 // 地址：0xc04a125c
 // 组件：Linux

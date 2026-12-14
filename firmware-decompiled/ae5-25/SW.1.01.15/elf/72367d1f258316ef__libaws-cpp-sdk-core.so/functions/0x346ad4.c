@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_Duplicate 的调用。
+// 功能：Document::WithObject(char const*, Document const&)：保证根对象，用 cJSON_Duplicate 复制传入 Document 的对象节点，再经插入辅助写入键。
 // 名称：WithObject
 // 地址：0x346ad4
 // 组件：libaws-cpp-sdk-core.so

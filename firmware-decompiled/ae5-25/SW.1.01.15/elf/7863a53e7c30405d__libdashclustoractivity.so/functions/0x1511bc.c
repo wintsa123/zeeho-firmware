@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLocal8Bit、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：添加蓝牙设备项（地址由 QByteArray 经 fromLocal8Bit 转换的重载）：构造 DeviceListItemData 并追加到模型。
 // 名称：AddDevice
 // 地址：0x1511bc
 // 组件：libdashclustoractivity.so

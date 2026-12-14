@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QPainterPath::QPainterPath 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate、QPainterPath::QPainterPath、QBrush::QBrush、QFont::QFont、QPalette::QPalette，操作全局量 DAT_41a2802c，读写参数对象字段，返回处理结果。
 // 名称：FUN_419669d4
 // 地址：0x419669d4
 // 组件：libQt5Widgets.so.5.3.2

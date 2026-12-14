@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_write_sig、png_warning 的调用。
+// 功能：实现 png_write_info_before_PLTE：设置、写入或发送数据；调用 png_write_sig、png_warning、FUN_42068ad8、FUN_420691a4、FUN_42068f74，使用字符串 "MNG features are not allowed in a PNG datastr…"，并访问全局量 LAB_42066a6e，根据条件分支处理。
 // 名称：png_write_info_before_PLTE
 // 地址：0x420669d4
 // 组件：libpng16.so.16.37.0

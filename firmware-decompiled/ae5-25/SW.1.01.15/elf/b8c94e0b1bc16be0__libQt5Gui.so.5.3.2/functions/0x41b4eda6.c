@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Qt::mightBeRichText、QTextDocument::QTextDocument 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 Qt::mightBeRichText、QTextDocument::QTextDocument、QPainter::pen、QPen::color、QString::fromLatin1_helper，使用字符串 "body { color: #%1%2%3 }"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b4eda6
 // 地址：0x41b4eda6
 // 组件：libQt5Gui.so.5.3.2

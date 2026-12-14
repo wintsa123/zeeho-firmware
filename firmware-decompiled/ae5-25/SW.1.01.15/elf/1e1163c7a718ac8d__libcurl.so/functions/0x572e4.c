@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020e30、memcmp、FUN_00020dc4、FUN_0003bd48，使用字符串 "ALPN: server did not agree on a protocol. Use…"，并访问全局量 DAT_00076d40，根据条件分支处理。
 // 名称：FUN_000572e4
 // 地址：0x572e4
 // 组件：libcurl.so

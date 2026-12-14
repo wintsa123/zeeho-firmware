@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 firstNode：处理相关业务逻辑；调用 QHashData::firstNode，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：firstNode
 // 地址：0x2aa2a
 // 组件：libQt5DBus.so.5.3.2

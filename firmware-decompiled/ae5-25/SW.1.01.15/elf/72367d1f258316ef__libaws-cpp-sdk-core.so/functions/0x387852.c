@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：XMLText::Accept 把自身作为 const XMLText& 传给 Visitor::Visit 虚接口，由访问者完成该类节点的遍历处理。
 // 名称：Accept
 // 地址：0x387852
 // 组件：libaws-cpp-sdk-core.so

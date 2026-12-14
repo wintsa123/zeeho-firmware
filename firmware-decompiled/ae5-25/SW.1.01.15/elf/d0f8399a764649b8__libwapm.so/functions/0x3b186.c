@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、std::_Rb_tree_increment 的调用。
+// 功能：实现 Next：处理相关业务逻辑；调用 webrtc::MapWrapper::Next、find、std::_Rb_tree_increment，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Next
 // 地址：0x3b186
 // 组件：libwapm.so

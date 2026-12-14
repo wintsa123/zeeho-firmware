@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、android::VectorImpl::VectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、android::VectorImpl::VectorImpl、FUN_00016f54、FUN_0001f00c、android::SortedVectorImpl::add，操作全局量 PTR_FUN_000141ac_1_0003d704，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f2d0
 // 地址：0x1f2d0
 // 组件：resourcemanager

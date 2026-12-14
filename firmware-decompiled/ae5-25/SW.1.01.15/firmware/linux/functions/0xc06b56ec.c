@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、ipv6_opt_accepted 的调用。
+// 功能：初始化TCPv6请求sock的IPv6字段：按对端地址类型填充fl6、保存ipv6_only、tclass与接收选项副本。
 // 名称：tcp_v6_init_req
 // 地址：0xc06b56ec
 // 组件：Linux

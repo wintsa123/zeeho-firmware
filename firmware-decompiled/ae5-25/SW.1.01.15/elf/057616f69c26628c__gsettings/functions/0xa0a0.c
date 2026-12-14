@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_schema_key_get_range、g_variant_get 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_schema_key_get_range、g_variant_get、strcmp、g_variant_get_type_string、g_print，使用字符串 "(&sv)"，并访问全局量 DAT_000157fc，根据条件分支处理。
 // 名称：FUN_0000a0a0
 // 地址：0xa0a0
 // 组件：gsettings

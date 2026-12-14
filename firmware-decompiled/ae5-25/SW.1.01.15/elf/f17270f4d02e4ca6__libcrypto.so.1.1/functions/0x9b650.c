@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_f_cipher、BIO_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_f_cipher、BIO_new、ERR_put_error、BIO_ctrl、OBJ_obj2nid，使用字符串 "crypto/cms/cms_enc.c"，并访问全局量 LAB_0009b766，根据条件分支处理。
 // 名称：FUN_0009b650
 // 地址：0x9b650
 // 组件：libcrypto.so.1.1

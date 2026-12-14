@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BF_decrypt、vrev 的调用。
+// 功能：实现 BF_cbc_encrypt：转换、编码或序列化数据；调用 BF_decrypt、vrev、BF_encrypt、CONCAT17、CONCAT16，操作全局量 LAB_0007832c、LAB_00078318，按多分支选择处理路径，包含循环遍历。
 // 名称：BF_cbc_encrypt
 // 地址：0x78100
 // 组件：libcrypto.so.1.1

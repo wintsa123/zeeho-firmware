@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并释放 Aws::Internal::STSCredentialsClient 对象。
 // 名称：Delete<Aws::Internal::STSCredentialsClient>
 // 地址：0x3c3bf2
 // 组件：libaws-cpp-sdk-core.so

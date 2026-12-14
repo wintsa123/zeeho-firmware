@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a17e4、FUN_003843c0。
+// 功能：std::string 拷贝构造：由 param_2 构造临时字符串供 39fda6 的只读查找使用。
 // 名称：FUN_0039fd48
 // 地址：0x39fd48
 // 组件：libaws-cpp-sdk-core.so

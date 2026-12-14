@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::maybeBackingStore 的调用。
+// 功能：实现 backingStore：设置、写入或发送数据；调用 QWidget::backingStore、QWidgetPrivate::maybeBackingStore，根据条件分支处理，返回处理结果。
 // 名称：backingStore
 // 地址：0x41881b86
 // 组件：libQt5Widgets.so.5.3.2

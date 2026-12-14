@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：实现 report_add_sta_event：设置、写入或发送数据；调用 _rtw_zmalloc、_rtw_mfree、_rtw_init_listhead、ATOMIC_INC_RETURN、_rtw_memcpy，使用字符串 "%s%sRTW: report_add_sta_event: add STA "，根据条件分支处理，读写参数对象字段。
 // 名称：report_add_sta_event
 // 地址：0x373d8
 // 组件：8733bs.ko

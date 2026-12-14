@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_http_connection_manager_release_connection 的调用。
+// 功能：连接获取任务完成回调：成功时记录日志并调用 on_acquire 回调；失败时记录关闭日志、调用回调传错误码 0x80a 并释放已拿到的连接；最后释放任务结构。
 // 名称：FUN_00425bd0
 // 地址：0x425bd0
 // 组件：libaws-cpp-sdk-core.so

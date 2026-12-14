@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QVariant::userType 的调用。
+// 功能：从 QVariant 取 DeviceListItemData*：先比较 userType 与注册元类型，不符时尝试 convert，成功返回指针否则空。
 // 名称：metaType
 // 地址：0x163760
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 safein、calloc 的调用。
+// 功能：实现 socket_handler：处理相关业务逻辑；调用 fprintf、safein、calloc、error_exit、getsockopt，使用字符串 "%s: no connection jet "，并访问全局量 LAB_00024252，根据条件分支处理。
 // 名称：socket_handler
 // 地址：0x241d4
 // 组件：libhavege.so.1.1.0

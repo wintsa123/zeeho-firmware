@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_RECIP_INFO_new、PKCS7_RECIP_INFO_set 的调用。
+// 功能：实现 PKCS7_add_recipient：设置、写入或发送数据；调用 PKCS7_RECIP_INFO_new、PKCS7_RECIP_INFO_set、PKCS7_add_recipient_info、PKCS7_RECIP_INFO_free，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add_recipient
 // 地址：0x1bbeb4
 // 组件：libECSDK.so

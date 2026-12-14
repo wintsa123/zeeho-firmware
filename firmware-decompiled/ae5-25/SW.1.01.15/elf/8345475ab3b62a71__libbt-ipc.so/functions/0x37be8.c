@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销 SPP 回调：参数非空时把 mBTSppCbk 清零。
 // 名称：BTSppMgr_unregSppCallback
 // 地址：0x37be8
 // 组件：libbt-ipc.so

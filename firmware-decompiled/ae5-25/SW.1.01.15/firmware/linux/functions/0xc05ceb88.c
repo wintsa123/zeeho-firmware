@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_descriptor_fillbuf_part_0 的调用。
+// 功能：构造完整 USB 配置描述符缓冲：复制配置头并追加各描述符，回写 wTotalLength、bDescriptorType=2 并置 bmAttributes 位。
 // 名称：usb_gadget_config_buf
 // 地址：0xc05ceb88
 // 组件：Linux

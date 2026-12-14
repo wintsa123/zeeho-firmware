@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：单字节 NLS 代码页 uni2char：按高字节选映射表行、低字节取字符，输出空间不足返回 -ENAMETOOLONG，缺映射返回 -EINVAL。
 // 名称：uni2char
 // 地址：0xc04de6d0
 // 组件：Linux

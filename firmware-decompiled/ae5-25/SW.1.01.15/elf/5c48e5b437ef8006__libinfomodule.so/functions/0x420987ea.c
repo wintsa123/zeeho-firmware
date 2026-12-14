@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper 的调用。
+// 功能：以忽略大小写方式比较 C 字符串与 QString 是否相等。
 // 名称：operator==
 // 地址：0x420987ea
 // 组件：libinfomodule.so

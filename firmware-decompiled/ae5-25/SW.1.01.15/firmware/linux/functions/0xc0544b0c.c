@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、hex_to_bin 的调用。
+// 功能：把 'xx:xx:xx:xx:xx:xx' 格式的 MAC 地址字符串解析为 6 字节二进制：校验长度与冒号位置并用 hex_to_bin 转换字符，成功返回 1，失败返回 0。
 // 名称：mac_pton
 // 地址：0xc0544b0c
 // 组件：Linux

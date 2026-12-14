@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ll_back_merge_fn、blk_rq_set_mixed_merge 的调用。
+// 功能：尝试把 bio 合并到请求尾部：检查队列限制与操作标志，成功后把 bio 接到请求 bio 链尾、增加 data_len、传播 mixed merge 并记录请求统计。
 // 名称：bio_attempt_back_merge
 // 地址：0xc051bd2c
 // 组件：Linux

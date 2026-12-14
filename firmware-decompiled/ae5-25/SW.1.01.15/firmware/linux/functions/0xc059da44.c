@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk 的调用。
+// 功能：已废弃的 queue_type 属性写回调：不再改变队列类型，若设备带指定标志则打印“ignoring write to deprecated queue_type attribute”并接受写入，否则返回 -EINVAL。
 // 名称：store_queue_type_field
 // 地址：0xc059da44
 // 组件：Linux

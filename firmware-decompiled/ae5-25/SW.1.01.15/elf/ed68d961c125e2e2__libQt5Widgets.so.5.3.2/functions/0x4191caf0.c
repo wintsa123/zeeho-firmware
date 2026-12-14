@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::QDir、nameFilters 的调用。
+// 功能：实现 rootDirectory：处理相关业务逻辑；调用 QFileSystemModel::rootDirectory、QDir::QDir、nameFilters、QDir::setNameFilters、FUN_41873d40，返回处理结果。
 // 名称：rootDirectory
 // 地址：0x4191caf0
 // 组件：libQt5Widgets.so.5.3.2

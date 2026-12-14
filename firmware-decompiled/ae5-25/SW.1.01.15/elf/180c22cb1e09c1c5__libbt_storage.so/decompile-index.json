@@ -9,7 +9,7 @@
     "external": 21,
     "entries": 59,
     "functions": 38,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -283,9 +283,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10964.c",
-      "sha256": "8b4ad7c70ada87251756358892085f62b3204fa0cd65397dcce99906fa6ed543",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7664eb870f89ddeb01e6be22dd47b9aaa8fb61d05b7b38809bb4aeb20b241526",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x10990",
@@ -293,9 +294,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10990.c",
-      "sha256": "cef81f59389f588b1b87d23049f36a519d2973d34cabba942985e89a44301739",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ad7ff505e9ab3ec5b98ec0d0ee0444bfec8dd22e6c0f71cf58329f314fcae1c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf、FUN_00011140、BT_GL_SemaphoreCreate、puts；使用字符串 \"[Bt_Stack][BT_NVMFS]%s \"；并访问全局量 DAT_00022080"
     },
     {
       "address": "0x10ab4",
@@ -303,9 +305,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ab4.c",
-      "sha256": "65afa5e03ba63aa098f80b73af81d232f244e25cf12e25b2766e8e763665e030",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "222244a454eddd7162eda7693c132aeaf7c34cdbad762764477451d40226e0de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_SemaphoreDelete；操作全局量 DAT_00022080；根据条件分支处理"
     },
     {
       "address": "0x10ad0",
@@ -313,9 +316,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ad0.c",
-      "sha256": "1b60adad4c13d4d7793ed38635ece4b14f233400e4b10439467dad2dd96f8eaa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "419283473905fec79caaf8249aaf2561c673a9f4e9ebe279ddebaa66e294be24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_SemaphoreTake、logsystem_get_level、printf、open64、puts；使用字符串 \"[Bt_Stack][BT_NVMFS]parameter Err! dSize:%d,p…\"；并访问全局量 DAT_00022080"
     },
     {
       "address": "0x10c00",
@@ -323,9 +327,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c00.c",
-      "sha256": "00577196cf4682400ccb1992c55c834eed2b35a4a58fd25435c12fddc4c3ae6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "509cdd68c7f9f39efc01dec64cc5b1249d451d4f450868015e5dee5cf8bdda56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_SemaphoreTake、logsystem_get_level、puts、FUN_00011140、open64；使用字符串 \"[Bt_Stack][BT_NVMFS]dSize = 0 or pBuffer null\"；并访问全局量 DAT_00022080"
     },
     {
       "address": "0x10d0c",
@@ -333,9 +338,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d0c.c",
-      "sha256": "ee2655895e045cc3c26f5501ea8d4e98d894a8b872eb0a673e5594d97e657266",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2a18c0ccbb132cc7bf3707ab604d7d124e594f5aed026b2b9b27d8b5b36778d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf、BT_NVM_FS_Init、BT_NVM_FS_Write；使用字符串 \"[Bt_Stack][BT_STORAGE]%s:mode is %d \"；并访问全局量 DAT_00022094"
     },
     {
       "address": "0x10e40",
@@ -343,9 +349,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e40.c",
-      "sha256": "4644b90ac727f12168a309f8b956ea1f02fe1649581f7c0fb3390835db20d145",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f6a5a1074f773e00627ef57e175b62307c3bc42d6defc8e10ae6c7fec079aed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf；使用字符串 \"[Bt_Stack][BT_STORAGE]%s succeed \"；并访问全局量 DAT_00022094"
     },
     {
       "address": "0x10ea0",
@@ -353,9 +360,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ea0.c",
-      "sha256": "dd6606b7b1bc7abf86866be5fb51f569e66a0ea2a714def6159b2a5fad52dc5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fb6f7a46d93daa0c2ab787cf5cab9d6a6a747ba41cb4c9495901d9d91bb7223",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_NVM_FS_Read、BT_NVM_crc32、logsystem_get_level、printf；使用字符串 \"[Bt_Stack][BT_STORAGE]%s type:%d crc check fa…\"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x1101c",
@@ -363,9 +371,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1101c.c",
-      "sha256": "bf51d6d16b1b1ff13e4c7eac25c62e3a9c3bc69df8e3669f1ab812b9b2da8b39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51531a2875833b83abbeb87f1404a89e7797a9a28c69aca1a6803e1702fba82e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_NVM_FS_Write、BT_NVM_crc32、logsystem_get_level、printf；使用字符串 \"[Bt_Stack][BT_STORAGE]%s type:%d crc value fa…\"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x11140",
@@ -373,9 +382,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11140.c",
-      "sha256": "4a8a24ddf92b8ec61bac744347b1826b7f34f747e2fbecf005c9dd5318ee1b0c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c901a6691932640a4e63106caca967e053f95e00ee4bddb84ba27af3e0e2784",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001083c"
     },
     {
       "address": "0x1114c",

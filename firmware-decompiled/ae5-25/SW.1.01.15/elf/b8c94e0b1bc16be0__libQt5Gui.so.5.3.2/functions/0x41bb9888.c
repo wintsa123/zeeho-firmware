@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x14 处的操作。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QVector2D、FUN_41ad6b0a，使用字符串 "QVector2D("，并访问全局量 DAT_41bc7345，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41bb9888
 // 组件：libQt5Gui.so.5.3.2

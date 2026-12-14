@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：skb 接收释放回调：减少 sk_rmem_alloc 中的 truesize，累计 sk_forward_alloc 超过 2MB 时调用 __sk_mem_reclaim 回收 1MB。
 // 名称：sock_rfree
 // 地址：0xc061830c
 // 组件：Linux

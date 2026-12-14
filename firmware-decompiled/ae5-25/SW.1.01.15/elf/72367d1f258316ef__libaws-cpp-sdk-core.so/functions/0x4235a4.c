@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：HTTP 客户端连接引导回调：连接失败时记录错误并调用 on_connection_setup 失败路径、销毁 bootstrap；成功则创建客户端 HTTP 连接 handler、按配置安装统计监控并设置连接选项，调用 on_connection_setup 交付连接，创建失败关闭 channel 并回传错误。
 // 名称：FUN_004235a4
 // 地址：0x4235a4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 expf、SUB84 的调用。
+// 功能：实现 _gfortran_f2c_specific__exp_r4：处理相关业务逻辑；调用 expf，返回处理结果。
 // 名称：_gfortran_f2c_specific__exp_r4
 // 地址：0xa583c
 // 组件：libgfortran.so.5.0.0

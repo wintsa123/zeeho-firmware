@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_process_part_0、get_task_pid 的调用。
+// 功能：clone 系统调用实现：按 flags 校验、调用 copy_process 创建任务，处理 CLONE_VFORK 等待、wake_up_new_task、ptrace 事件并返回 pid。
 // 名称：_do_fork
 // 地址：0xc041e978
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：取消正在进行的蓝牙设备发现。
 // 名称：BTIMPL_CancelDiscovery
 // 地址：0x3ad44
 // 组件：libbluetoothmodule.so

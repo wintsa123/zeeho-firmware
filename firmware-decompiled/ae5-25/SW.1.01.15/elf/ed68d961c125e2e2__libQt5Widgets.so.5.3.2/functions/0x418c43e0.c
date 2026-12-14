@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTableModel::QAbstractTableModel、QTextCharFormat::QTextCharFormat 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAbstractTableModel::QAbstractTableModel、QTextCharFormat::QTextCharFormat、QDate::currentDate、QDate::QDate、QDate::year，操作全局量 PTR_LAB_418c3a72_1_41a29658，读写参数对象字段。
 // 名称：FUN_418c43e0
 // 地址：0x418c43e0
 // 组件：libQt5Widgets.so.5.3.2

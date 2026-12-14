@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 USB gadget 函数持有的 4 组描述符副本（各速度配置）。
 // 名称：usb_free_all_descriptors
 // 地址：0xc05ceab8
 // 组件：Linux

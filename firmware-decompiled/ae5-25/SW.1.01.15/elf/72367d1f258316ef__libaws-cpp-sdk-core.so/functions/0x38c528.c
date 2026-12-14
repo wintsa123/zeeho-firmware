@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、begin 的调用。
+// 功能：遍历注册表中全部组件并调用其终止/清理接口，随后清空注册表。
 // 名称：TerminateAllComponents
 // 地址：0x38c528
 // 组件：libaws-cpp-sdk-core.so

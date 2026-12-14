@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、cpuacct_cpuusage_read_constprop_0 的调用。
+// 功能：输出单个 CPU 的 cpuacct 使用量：读取 cpuacct_cpuusage_read 后通过 seq_printf 输出 %llu 与换行。
 // 名称：__cpuacct_percpu_seq_show
 // 地址：0xc043a888
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：BT936Control::bt_serial_close()：若串口 fd 有效则 close 并把 fd 置 -1，返回 0。
 // 名称：bt_serial_close
 // 地址：0x30b84
 // 组件：libapis.so.1.0.0

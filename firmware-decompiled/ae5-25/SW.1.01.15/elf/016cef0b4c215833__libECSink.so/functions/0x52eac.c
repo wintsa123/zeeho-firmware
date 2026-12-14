@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 switchToPrivate、OALWorkQueue::setInvokerName 的调用。
+// 功能：实现 startup：处理相关业务逻辑；调用 ECStateMachine::startup、OALWorkQueue::setInvokerName、OALWorkQueue::start，使用字符串 "EC-sm"，返回处理结果。
 // 名称：startup
 // 地址：0x52eac
 // 组件：libECSink.so

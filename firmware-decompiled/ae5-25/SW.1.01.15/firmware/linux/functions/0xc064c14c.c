@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nfnl_unlock、__request_module 的调用。
+// 功能：处理 NFQNL_MSG_CONFIG 配置消息：解析 nfgenmsg 队列号与 NLA 属性（COPY_RANGE、COPY_MODE、FLAGS、QUEUE_MAXLEN、MASK、NF_QAUTHFN 等），查找或创建 nfqnetlink 实例并设置 copy_mode、queue_maxlen、copy_range 掩码与 flags，必要时请求加载 nfnetlink_queue 模块。
 // 名称：nfqnl_recv_config
 // 地址：0xc064c14c
 // 组件：Linux

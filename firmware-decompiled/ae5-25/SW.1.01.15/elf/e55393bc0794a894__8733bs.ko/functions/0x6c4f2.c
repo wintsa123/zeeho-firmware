@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、_rtw_memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dev_err、FUN_0006c37c、_rtw_memset、sdio_f0_readb、snprintf，使用字符串 "MAC register:"，并访问全局量 LAB_0006c626，根据条件分支处理。
 // 名称：FUN_0006c4f2
 // 地址：0x6c4f2
 // 组件：8733bs.ko

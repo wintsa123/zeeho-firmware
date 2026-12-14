@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 freopen：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，使用字符串 "/proc/self/fd/"，并访问全局量 LAB_41dbd7bc，根据条件分支处理。
 // 名称：freopen
 // 地址：0x41dbd784
 // 组件：libc-2.30.so

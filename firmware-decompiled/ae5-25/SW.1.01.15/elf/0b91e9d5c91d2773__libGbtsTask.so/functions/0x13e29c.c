@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedRegisterTask 的调用。
+// 功能：实现 CsrBtAppTaskInitFw：初始化、分配或创建对象并建立所需关联；调用 CsrSchedRegisterTask、__stack_chk_fail，使用字符串 "CSR_BCCMD"，根据条件分支处理。
 // 名称：CsrBtAppTaskInitFw
 // 地址：0x13e29c
 // 组件：libGbtsTask.so

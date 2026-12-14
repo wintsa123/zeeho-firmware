@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_eh_scmd_add），调用 scsi_host_set_state、wake_up_process。
+// 功能：将超时/失败命令加入错误处理队列：置 host recovering 状态并唤醒 EH 线程，必要时调度 EH。
 // 名称：scsi_eh_scmd_add
 // 地址：0xc0598108
 // 组件：Linux

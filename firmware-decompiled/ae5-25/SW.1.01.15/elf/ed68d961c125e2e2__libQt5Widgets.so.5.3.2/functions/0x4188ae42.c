@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::maybeBackingStore、QWidget::isAncestorOf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidgetPrivate::maybeBackingStore、QWidget::isAncestorOf、FUN_418744e2、QListData::remove、FUN_4188ad9a，操作全局量 LAB_4188ae5c、LAB_4188ae90，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4188ae42
 // 地址：0x4188ae42
 // 组件：libQt5Widgets.so.5.3.2

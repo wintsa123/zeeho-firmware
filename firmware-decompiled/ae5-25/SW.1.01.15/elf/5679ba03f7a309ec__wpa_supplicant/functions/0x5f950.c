@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x606 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00053cd6、FUN_00053d28、FUN_00054846、free、FUN_0005e294，使用字符串 "Provision Discovery Request destination %02x:…"，并访问全局量 LAB_0005f97a，根据条件分支处理。
 // 名称：FUN_0005f950
 // 地址：0x5f950
 // 组件：wpa_supplicant

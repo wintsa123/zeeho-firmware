@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __cxa_throw_bad_array_new_length：构造异常对象并抛出异常；调用 __cxa_allocate_exception、__cxa_throw，操作全局量 PTR__bad_array_new_length_00328b3c。
 // 名称：__cxa_throw_bad_array_new_length
 // 地址：0x236930
 // 组件：libECSDK.so

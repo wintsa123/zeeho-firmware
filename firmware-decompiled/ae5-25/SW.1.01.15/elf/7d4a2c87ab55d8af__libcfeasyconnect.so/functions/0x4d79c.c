@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewCommonFaultLight：输出调试日志；若 +0x54 处共因故障灯图形项存在则将其加入 QGraphicsScene。
 // 名称：NewCommonFaultLight
 // 地址：0x4d79c
 // 组件：libcfeasyconnect.so

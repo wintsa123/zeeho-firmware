@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_handle 的调用。
+// 功能：实现 is_filter：检查条件或比较数据并返回判断结果；调用 key_handle，根据条件分支处理，读写参数对象字段。
 // 名称：is_filter
 // 地址：0x11cb4
 // 组件：rcar-taurus-cfcp.ko

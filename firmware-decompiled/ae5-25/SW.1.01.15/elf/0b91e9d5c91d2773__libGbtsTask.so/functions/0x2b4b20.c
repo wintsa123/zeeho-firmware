@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 CsrUtf8StringLengthInBytes：检查条件或比较数据并返回判断结果；调用 block、strlen，根据条件分支处理。
 // 名称：CsrUtf8StringLengthInBytes
 // 地址：0x2b4b20
 // 组件：libGbtsTask.so

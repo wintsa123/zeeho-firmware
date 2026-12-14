@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __patch_text_real、__arm_gen_branch 的调用。
+// 功能：启动早期应用 jump label 补丁：不经过 stop_machine 的同步路径，直接通过 __patch_text_real 改写
 // 名称：arch_jump_label_transform_static
 // 地址：0xc0411028
 // 组件：Linux

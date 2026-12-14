@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr 的调用。
+// 功能：std::function 存储捕获 shared_ptr<TransferManager> 与 shared_ptr<TransferHandle> 的函数对象的管理器：操作码 0/1 处理类型信息与拷贝，2 克隆 0x10 字节对象，3 调用 FUN_00034bb8 析构并释放。
 // 名称：FUN_0003574c
 // 地址：0x3574c
 // 组件：libvehiclesignalmodule.so

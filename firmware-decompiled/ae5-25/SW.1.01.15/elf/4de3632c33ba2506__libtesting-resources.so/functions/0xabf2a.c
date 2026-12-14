@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set_current_test_suite 的调用。
+// 功能：运行整个测试套件：设置当前套件、执行 SetUpTestSuite/TearDownTestSuite 钩子并遍历运行各测试、上报结果。
 // 名称：Run
 // 地址：0xabf2a
 // 组件：libtesting-resources.so

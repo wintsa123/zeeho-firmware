@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_ieee802_11_parse_elems 的调用。
+// 功能：实现 _rtw_get_bcn_keys：查询、读取或获取所需数据；调用 _rtw_memset、rtw_ieee802_11_parse_elems、rtw_ies_get_supported_rate、cckratesonly_included、cckrates_included，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_rtw_get_bcn_keys
 // 地址：0x40b20
 // 组件：8733bs.ko

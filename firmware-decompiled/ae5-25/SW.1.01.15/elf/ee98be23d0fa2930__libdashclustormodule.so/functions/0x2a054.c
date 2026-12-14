@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_btPhoneGetOutgoingCallNum、QMessageLogger::debug 的调用。
+// 功能：请求并记录去电号码：持有 Api_BtPhone 实例时调用 api_btPhoneGetOutgoingCallNum。
 // 名称：dashclutorModule_btPhoneGetOutgoingCallNum
 // 地址：0x2a054
 // 组件：libdashclustormodule.so

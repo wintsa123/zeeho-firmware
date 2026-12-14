@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_manager_lock、dfb_font_decode_character 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_font_manager_lock、dfb_font_decode_character、dfb_font_get_glyph_data、VectorSignedToFloat、dfb_font_manager_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00069cdc
 // 地址：0x69cdc
 // 组件：libdirectfb-1.6.so.0.3.0

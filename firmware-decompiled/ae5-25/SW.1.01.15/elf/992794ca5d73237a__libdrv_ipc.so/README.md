@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 56 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 56 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libdrv_ipc.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · sp\_ipc\_debug\_mode、ipc\_trace\_cmd、ipc\_trace\_data。以下功能依据静态注释推断。
 
-- [0x10c68](functions/0x10c68.c) 直接返回，伪代码中未见其他操作。
-- [0x10c94](functions/0x10c94.c) 直接返回，伪代码中未见其他操作。
-- [0x10d08](functions/0x10d08.c) 直接返回，伪代码中未见其他操作。
+- [0x10d50](functions/0x10d50.c) 实现 sp\_ipc\_debug\_mode：输出日志或调试信息；操作全局量 DAT\_000228c4，根据条件分支处理，读写参数对象字段。
+- [0x10d70](functions/0x10d70.c) 实现 ipc\_trace\_cmd：输出日志或调试信息；调用 printf，操作全局量 DAT\_000228c4，根据条件分支处理。
+- [0x10d90](functions/0x10d90.c) 实现 ipc\_trace\_data：输出日志或调试信息；调用 printf，操作全局量 DAT\_000228c4，根据条件分支处理。
 
 ## 调用线索
 

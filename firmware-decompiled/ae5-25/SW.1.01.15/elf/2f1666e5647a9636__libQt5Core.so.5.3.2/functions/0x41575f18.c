@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、QMetaObject::tr 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 builtin_strncpy、QMetaObject::tr，使用字符串 "file to open is a directory"，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41575f18
 // 地址：0x41575f18
 // 组件：libQt5Core.so.5.3.2

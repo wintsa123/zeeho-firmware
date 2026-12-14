@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：光盘块设备重新验证：持锁取得设备引用，发送 TEST UNIT READY 并调用 sr_cd_check 识别介质，校验块/扇区大小并设置虚拟块大小，失败时告警并返回错误。
 // 名称：sr_block_revalidate_disk
 // 地址：0xc05a38f4
 // 组件：Linux

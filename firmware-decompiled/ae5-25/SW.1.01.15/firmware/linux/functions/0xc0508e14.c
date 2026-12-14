@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_walk_new_entry 的调用。
+// 功能：为 ahash 请求初始化 hash walk：复制请求的数据长度与 sg 信息并调用 hash_walk_new_entry。
 // 名称：crypto_ahash_walk_first
 // 地址：0xc0508e14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：校验 chunk 位图索引合法性：块号须在 device 块范围内、chunkIndex 须大于等于 0 且小于每块 chunk 数，非法时打印信息并触发 software_udf 异常。
 // 名称：yaffs_verify_chunk_bit_id
 // 地址：0xc04f9b04
 // 组件：Linux

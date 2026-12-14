@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：EAN 发送完成回调：请求状态为 0 时把该 usb_request 重新挂回 gadget 端点空闲请求链表，供下一次写使用。
 // 名称：ean_tx_complete
 // 地址：0xc05da1e0
 // 组件：Linux

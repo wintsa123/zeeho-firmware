@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、tcf_exts_validate 的调用。
+// 功能：校验并更新 u32 knode 参数：解析选择器、classid、link、flags、动作等属性，核对选择器长度与掩码，配置 tcf_exts 动作并同步硬件卸载所需的键信息。
 // 名称：u32_set_parms
 // 地址：0xc06449f8
 // 组件：Linux

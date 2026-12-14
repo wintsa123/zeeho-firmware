@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、HintPreloadData 的调用。
+// 功能：把 netlink socket 插入协议表哈希：检查端口 ID 冲突，计算哈希桶并用 rhashtable_insert_slow 插入，失败返回 -EADDRINUSE/-EEXIST，成功记录 portid。
 // 名称：netlink_insert
 // 地址：0xc0647744
 // 组件：Linux

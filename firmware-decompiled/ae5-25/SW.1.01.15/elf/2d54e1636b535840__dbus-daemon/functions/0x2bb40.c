@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f4dc、FUN_0002cfcc、FUN_0002cfdc，使用字符串 "dbus_server_set_new_connection_function"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_0002bb40
 // 地址：0x2bb40
 // 组件：dbus-daemon

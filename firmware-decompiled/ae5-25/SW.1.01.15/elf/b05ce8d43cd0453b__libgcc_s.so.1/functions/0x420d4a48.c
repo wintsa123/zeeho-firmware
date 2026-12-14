@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedFixedToFloat 的调用。
+// 功能：实现 __gnu_fracthadf：处理相关业务逻辑；调用 VectorSignedFixedToFloat，返回处理结果。
 // 名称：__gnu_fracthadf
 // 地址：0x420d4a48
 // 组件：libgcc_s.so.1

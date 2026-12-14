@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__task_pid_nr_ns 的调用。
+// 功能：校验用户态 futex 值中的 tid 与状态标志后，为已有 pi_state 增加引用计数并返回给调用者，非法或不匹配时返回 -EINVAL。
 // 名称：attach_to_pi_state
 // 地址：0xc044ff50
 // 组件：Linux

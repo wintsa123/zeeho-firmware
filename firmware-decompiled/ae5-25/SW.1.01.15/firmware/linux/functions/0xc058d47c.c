@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_read、regmap_readable 的调用。
+// 功能：读取寄存器内部实现：可读时先从 cache 取，未命中则调用 bus read 并回填 cache。
 // 名称：_regmap_read
 // 地址：0xc058d47c
 // 组件：Linux

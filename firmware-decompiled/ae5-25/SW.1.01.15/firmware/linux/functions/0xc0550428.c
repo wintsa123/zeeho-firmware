@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar5 + 0x20 处的函数指针间接调用。
+// 功能：composite 同时设置速率与父时钟：按当前 rate_ops->recalc_rate 结果比较目标速率，决定先 set_rate 后 set_parent 还是相反，返回 0
 // 名称：clk_composite_set_rate_and_parent
 // 地址：0xc0550428
 // 组件：Linux

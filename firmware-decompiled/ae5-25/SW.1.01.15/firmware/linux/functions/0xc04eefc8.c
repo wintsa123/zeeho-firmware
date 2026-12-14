@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_write_begin），调用 grab_cache_page_write_begin、yaffs_gross_lock、yaffs_get_n_free_chunks。
+// 功能：写开始回调：grab_cache_page_write_begin 获取页，持全局锁检查空闲 chunk 少于 21 个则返回 -ENOSPC；否则对非 uptodate 页调用 yaffs_readpage_nolock 做写前读，失败时释放空间、unlock_page 并递减页引用。
 // 名称：yaffs_write_begin
 // 地址：0xc04eefc8
 // 组件：Linux

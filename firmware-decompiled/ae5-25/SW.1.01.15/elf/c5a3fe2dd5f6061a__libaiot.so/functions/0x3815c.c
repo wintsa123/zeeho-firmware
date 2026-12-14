@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。
+// 功能：实现 _tls_network_send：设置、写入或发送数据；调用 VectorShiftRight、CARRY4、mbedtls_ssl_write、core_log1，使用字符串 "mbedtls_ssl_send error, res: %x\r "，并访问全局量 DAT_000559d4，根据条件分支处理。
 // 名称：_tls_network_send
 // 地址：0x3815c
 // 组件：libaiot.so

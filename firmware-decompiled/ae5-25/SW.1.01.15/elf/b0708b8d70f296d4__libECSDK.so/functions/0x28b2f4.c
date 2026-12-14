@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 this 偏移 0x14 处的操作。
+// 功能：实现 setp：处理相关业务逻辑；调用 std::wstreambuf::setp，读写参数对象字段，返回处理结果。
 // 名称：setp
 // 地址：0x28b2f4
 // 组件：libECSDK.so

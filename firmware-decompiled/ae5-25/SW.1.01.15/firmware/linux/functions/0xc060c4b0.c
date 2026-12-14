@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、debugfs_remove 的调用。
+// 功能：注销 HID 调试：唤醒 events 读者并删除 debugfs 目录。
 // 名称：hid_debug_unregister
 // 地址：0xc060c4b0
 // 组件：Linux

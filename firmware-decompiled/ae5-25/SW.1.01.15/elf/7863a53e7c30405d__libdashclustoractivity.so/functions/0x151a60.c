@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<_BtBondedDeviceInfo>::node_copy：为每个 0x28 字节节点分配新内存并逐字段拷贝。
 // 名称：node_copy
 // 地址：0x151a60
 // 组件：libdashclustoractivity.so

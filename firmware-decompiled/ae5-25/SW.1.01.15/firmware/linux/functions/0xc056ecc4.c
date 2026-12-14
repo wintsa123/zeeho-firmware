@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、SBORROW4 的调用。
+// 功能：格式化调试打印：vsnprintf 到栈缓冲并补换行、按节点容量截断，写入全局调试节点并唤醒读者。
 // 名称：_DebugFSPrint.constprop.0
 // 地址：0xc056ecc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cf84、FUN_0004dadc、FUN_0004bca4、FUN_000355e4、FUN_0002ceb4，使用字符串 "sub-select returns %d columns - expected %d"，并访问全局量 LAB_0004c966，按多分支选择处理路径。
 // 名称：FUN_0004c6a0
 // 地址：0x4c6a0
 // 组件：libsqlite3.so.0.8.6

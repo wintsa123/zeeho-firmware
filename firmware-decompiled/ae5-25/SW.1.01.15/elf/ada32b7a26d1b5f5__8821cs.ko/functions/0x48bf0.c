@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alpha_to_upper、strncmp 的调用。
+// 功能：实现 rtw_get_chplan_from_country：查询、读取或获取所需数据；调用 alpha_to_upper、strncmp、_rtw_memcpy，使用字符串 "AD:\x0f\x0e\x03AE^\x0f\x0e\x03AFB\x0f\x0e\x03…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_get_chplan_from_country
 // 地址：0x48bf0
 // 组件：8821cs.ko

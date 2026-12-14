@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：实现 AddPathSegments<std::__cxx11::string>：设置、写入或发送数据；调用 Aws::Http::URI::AddPathSegments<std::__cxx11::string >、Aws::Http::URI::AddPathSegments<std::__cxx11::string>、std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str、Aws::Utils::StringUt…
 // 名称：AddPathSegments<std::__cxx11::string>
 // 地址：0x2dced8
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、EC_KEY_new_by_curve_name 的调用。
+// 功能：AWS ECC 密钥对新建生成随机数；入参 param_1、param_2，主要调用 aws_mem_calloc、FUN_00546ff2、EC_KEY_new_by_curve_name、FUN_00546fd6，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_key_pair_new_generate_random
 // 地址：0x54742c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048f84、request_frames、FUN_00072600、FUN_00072144、FUN_0007c1e8，使用字符串 "source_length == resampler_->request_frames()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007a114
 // 地址：0x7a114
 // 组件：gocsdk

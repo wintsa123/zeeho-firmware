@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_get_tx_desc_size、printk 的调用。
+// 功能：实现 rtl8733b_get_tx_desc_size：检查条件或比较数据并返回判断结果；调用 rtw_halmac_get_tx_desc_size、printk、s，使用字符串 "%s%sRTW: WARN %s(%s): Fail to get TX Descript…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_get_tx_desc_size
 // 地址：0xad360
 // 组件：8733bs.ko

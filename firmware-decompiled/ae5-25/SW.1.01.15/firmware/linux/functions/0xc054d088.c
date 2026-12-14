@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_get_hw、vclkdev_alloc 的调用。
+// 功能：动态创建并注册 clk_lookup 表项：由传入 clk 调用 __clk_get_hw 取硬件时钟，再调用 vclkdev_alloc(hw, con_id, dev_fmt, ...) 按可变参数格式化 dev_id 并分配表项，成功则 __clkdev_add 挂入全局链表并返回该表项指针。
 // 名称：clkdev_create
 // 地址：0xc054d088
 // 组件：Linux

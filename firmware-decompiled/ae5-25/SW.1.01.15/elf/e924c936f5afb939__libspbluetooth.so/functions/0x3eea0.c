@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_getDeviceUuid：查询、读取或获取所需数据；调用 spbt::BpBlueToothImpl::btSrv_getDeviceUuid、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，使用字符串 "IBlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btSrv_getDeviceUuid
 // 地址：0x3eea0
 // 组件：libspbluetooth.so

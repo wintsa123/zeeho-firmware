@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_major_init），调用 __register_chrdev。
+// 功能：注册 USB 字符设备主设备号 180 的 major 区域，供 usbfs 使用，失败打印错误。
 // 名称：usb_major_init
 // 地址：0xc05c5f08
 // 组件：Linux

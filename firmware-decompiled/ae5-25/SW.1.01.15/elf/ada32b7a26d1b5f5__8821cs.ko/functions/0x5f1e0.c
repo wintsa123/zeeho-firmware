@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_malloc、__local_bh_enable_ip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbg_rtw_malloc、__local_bh_enable_ip、memcmp，使用字符串 "__nat25_db_network_insert"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005f1e0
 // 地址：0x5f1e0
 // 组件：8821cs.ko

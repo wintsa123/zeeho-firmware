@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStopParser、xmlParserInputGrow 的调用。
+// 功能：实现 xmlNextChar：处理相关业务逻辑；调用 FUN_00033e20、xmlStopParser、xmlParserInputGrow、snprintf、__xmlErrEncoding，使用字符串 "Parser input data memory error "，并访问全局量 LAB_000344a4，根据条件分支处理。
 // 名称：xmlNextChar
 // 地址：0x34408
 // 组件：libxml2.so.2.9.4

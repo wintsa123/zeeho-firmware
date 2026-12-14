@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、devres_free_part_0 的调用。
+// 功能：把已分配的 devres 节点加入设备资源链表头部，禁止中断期间检查节点未被重复添加。
 // 名称：devres_add
 // 地址：0xc058749c
 // 组件：Linux

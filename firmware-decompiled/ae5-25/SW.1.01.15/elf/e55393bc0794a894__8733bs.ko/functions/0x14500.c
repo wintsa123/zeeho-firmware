@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_timer、del_timer 的调用。
+// 功能：实现 rtw_create_ibss_post_hdl：初始化、分配或创建对象并建立所需关联；调用 mod_timer、del_timer、_rtw_alloc_network、rtw_get_oldest_wlan_network、__local_bh_enable_ip，操作全局量 LAB_00014596，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_create_ibss_post_hdl
 // 地址：0x14500
 // 组件：8733bs.ko

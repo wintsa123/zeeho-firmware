@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、allocator 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_001b5f82、__assert_fail、AlibabaCloud::OSS::Json::valueToString、allocator、std::__cxx11::string::string，使用字符串 "current >= buffer"，根据条件分支处理，返回处理结果。
 // 名称：FUN_001c0074
 // 地址：0x1c0074
 // 组件：libalibabacloud-oss-cpp-sdk.so

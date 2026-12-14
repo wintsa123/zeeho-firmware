@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_release_hold 的调用。
+// 功能：触发通道销毁流程：记录日志并释放通道保持计数
 // 名称：aws_channel_destroy
 // 地址：0x452e24
 // 组件：libaws-cpp-sdk-core.so

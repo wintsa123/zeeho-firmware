@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：打开或关闭会话票据支持
 // 名称：s2n_config_set_session_tickets_onoff
 // 地址：0x4998e4
 // 组件：libaws-cpp-sdk-core.so

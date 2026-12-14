@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：Cortex-A12 errata 处理：设置 ACTLR 与 L2 配置并返回 CR 值
 // 名称：__ca12_errata
 // 地址：0xc0414f9e
 // 组件：Linux

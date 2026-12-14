@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_kfree_skb_any、HintPreloadData 的调用。
+// 功能：NAPI 接收路径释放 skb：先释放头状态与数据区，再走批量缓存回收；带特殊标记时转入 __dev_kfree_skb_any。
 // 名称：napi_consume_skb
 // 地址：0xc061d350
 // 组件：Linux

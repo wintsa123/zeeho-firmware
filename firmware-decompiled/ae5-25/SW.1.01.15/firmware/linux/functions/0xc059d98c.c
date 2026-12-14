@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：sysfs queue_depth 写回调：读取新的队列深度，校验其不小于 1 且不超过主机模板的 can_queue，再调用主机模板的 change_queue_depth 调整设备队列深度，成功后更新设备结构中的队列深度记录字段。
 // 名称：sdev_store_queue_depth
 // 地址：0xc059d98c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b3cd18。
+// 功能：实现 idealWidth：处理相关业务逻辑；调用 QTextDocumentLayout::idealWidth、FUN_41b3cd18，返回处理结果。
 // 名称：idealWidth
 // 地址：0x41b3ade8
 // 组件：libQt5Gui.so.5.3.2

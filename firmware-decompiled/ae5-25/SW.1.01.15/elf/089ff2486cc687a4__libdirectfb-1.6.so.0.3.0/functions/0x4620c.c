@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_log_domain_log、direct_mutex_lock 的调用。
+// 功能：实现 dfb_core_memory_permissions_check：检查条件或比较数据并返回判断结果；调用 direct_log_domain_log、s、direct_mutex_lock、direct_mutex_unlock，使用字符串 "dfb_core_memory_permissions_check"，并访问全局量 DAT_000bf5a8，根据条件分支处理。
 // 名称：dfb_core_memory_permissions_check
 // 地址：0x4620c
 // 组件：libdirectfb-1.6.so.0.3.0

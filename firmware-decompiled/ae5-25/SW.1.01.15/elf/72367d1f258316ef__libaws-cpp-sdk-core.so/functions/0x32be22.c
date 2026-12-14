@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存客户端错误消息字符串到响应成员 this+0x18
 // 名称：SetClientErrorMessage
 // 地址：0x32be22
 // 组件：libaws-cpp-sdk-core.so

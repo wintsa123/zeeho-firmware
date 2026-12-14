@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_genicv 的调用。
+// 功能：authenc 加密完成回调：底层加密成功时调用 crypto_authenc_genicv 继续生成认证标签，若返回 -EINPROGRESS 则保留等待，否则调用请求完成回调返回最终状态。
 // 名称：crypto_authenc_encrypt_done
 // 地址：0xc0510264
 // 组件：Linux

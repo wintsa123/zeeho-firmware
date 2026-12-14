@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：ECSDKHelper::transferBtnCode，把内部按钮码校验后映射为对外按钮码。
 // 名称：transferBtnCode
 // 地址：0x62ed0
 // 组件：libECSDKFramework.so

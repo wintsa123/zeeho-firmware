@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromStdString、QMessageLogger::debug 的调用。
+// 功能：保存收到的 960 蓝牙地址（this+0x450/+0x484），已连接时把 12 位十六进制地址每 2 字符解析成字节、按 ATE 状态字决定调用 api_btphone_setconnect。
 // 名称：dashclutorModule_recBtDeviceAddr960
 // 地址：0x2bb68
 // 组件：libdashclustormodule.so

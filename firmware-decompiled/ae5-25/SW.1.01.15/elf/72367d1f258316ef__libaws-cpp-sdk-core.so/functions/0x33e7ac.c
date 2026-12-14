@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::IsValidDnsLabel 的调用。
+// 功能：对单个标签调用 IsValidDnsLabel 后取反，返回“不是合法 DNS 标签”的布尔值。
 // 名称：FUN_0033e7ac
 // 地址：0x33e7ac
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gnet_stats_start_copy、gnet_stats_start_copy_compat 的调用。
+// 功能：把动作统计信息拷贝到 netlink 消息：param_3 为 0 时以属性类型 4 启动 TCA_STATS2 拷贝，否则仅对类型 7（police）用兼容模式启动；依次拷贝 basic、rate_est、queue 统计并结束，成功返回 0，失败返回 -1。
 // 名称：tcf_action_copy_stats
 // 地址：0xc0641924
 // 组件：Linux

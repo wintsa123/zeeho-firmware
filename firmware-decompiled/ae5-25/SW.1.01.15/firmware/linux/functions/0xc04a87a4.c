@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmiocpy 的调用。
+// 功能：向 seq_file 缓冲区追加字符串：strlen 后若剩余空间足以容纳则以 mmiocpy 复制并推进 count，否则把 count 置为缓冲区容量（表示已满）
 // 名称：seq_puts
 // 地址：0xc04a87a4
 // 组件：Linux

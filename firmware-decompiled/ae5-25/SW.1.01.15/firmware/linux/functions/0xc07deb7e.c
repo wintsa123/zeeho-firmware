@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_c07f605c 的操作。
+// 功能：解析启动参数 rootfstype：把根文件系统类型名字符串指针保存到全局变量 DAT_c07f605c，返回1。
 // 名称：fs_names_setup
 // 地址：0xc07deb7e
 // 组件：Linux

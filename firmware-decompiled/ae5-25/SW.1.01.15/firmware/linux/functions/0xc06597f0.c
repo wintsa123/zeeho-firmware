@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ehashfn、warn_slowpath_null 的调用。
+// 功能：检查已建立连接哈希桶中是否存在相同四元组冲突，处理 TIME_WAIT 冲突与端口重用规则，无冲突返回 0，有冲突返回 -EADDRNOTAVAIL。
 // 名称：__inet_check_established
 // 地址：0xc06597f0
 // 组件：Linux

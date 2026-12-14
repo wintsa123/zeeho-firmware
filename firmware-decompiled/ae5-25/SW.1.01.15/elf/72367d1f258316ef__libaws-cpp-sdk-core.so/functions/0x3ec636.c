@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf 的调用。
+// 功能：从 aws_byte_buf 构造 ByteCursor：调用 aws_byte_cursor_from_buf，按缓冲区当前 buffer 指针与 len 创建游标。
 // 名称：ByteCursorFromByteBuf
 // 地址：0x3ec636
 // 组件：libaws-cpp-sdk-core.so

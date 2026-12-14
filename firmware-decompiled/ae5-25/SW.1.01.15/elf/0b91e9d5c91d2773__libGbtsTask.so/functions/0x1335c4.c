@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_pair_list_count、ap_get_max_pair_list 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 read_pair_list_count、ap_get_max_pair_list、read_pair_list_by_index、dm_acl_find_by_bd_addr_void、CsrBtBdAddrEq，操作全局量 LAB_00133640，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001335c4
 // 地址：0x1335c4
 // 组件：libGbtsTask.so

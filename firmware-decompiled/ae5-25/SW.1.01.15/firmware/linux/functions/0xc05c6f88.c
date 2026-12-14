@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_remove_sysfs_intf_files），调用 device_remove_file。
+// 功能：移除接口的 sysfs 属性文件并清标志。
 // 名称：usb_remove_sysfs_intf_files
 // 地址：0xc05c6f88
 // 组件：Linux

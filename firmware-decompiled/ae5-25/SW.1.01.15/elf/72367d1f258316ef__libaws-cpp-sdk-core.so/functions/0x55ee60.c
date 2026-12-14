@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节缓冲区尾部切出指定容量的一段作为输出字节缓冲区（输出长度为0），原缓冲区写指针前移并增加长度；剩余容量不足时把输出清零并返回0，成功返回1。
 // 名称：aws_byte_buf_advance
 // 地址：0x55ee60
 // 组件：libaws-cpp-sdk-core.so

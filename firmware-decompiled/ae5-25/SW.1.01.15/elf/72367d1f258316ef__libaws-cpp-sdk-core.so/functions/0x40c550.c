@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按下标取得 array_list 元素的内部指针（不拷贝），越界报错误码 10。
 // 名称：FUN_0040c550
 // 地址：0x40c550
 // 组件：libaws-cpp-sdk-core.so

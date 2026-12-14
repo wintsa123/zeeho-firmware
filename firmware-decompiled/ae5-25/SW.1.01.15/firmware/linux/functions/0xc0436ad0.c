@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 功能：把 CFS 调度实体按 vruntime 插入 cfs_rq 红黑树（rb_insert_color），并设置 on_rq 与队列统计计数。
 // 名称：__enqueue_entity
 // 地址：0xc0436ad0
 // 组件：Linux

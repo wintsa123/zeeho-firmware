@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、strlen 的调用。
+// 功能：实现 av_packet_pack_dictionary：转换、编码或序列化数据；调用 av_dict_get、strlen、av_realloc、av_freep、memcpy，操作全局量 DAT_0040159c，根据条件分支处理，包含循环遍历。
 // 名称：av_packet_pack_dictionary
 // 地址：0x9a21c
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QtPrivate::RefCount::ref 的调用。
+// 功能：AutoPrint::point：把 AutoPrint 内两个 QString 转本地编码并拼接成日志前缀，输出 [Debug][--RUN--] line:<行号>。
 // 名称：point
 // 地址：0x2de70
 // 组件：libbluetoothmodule.so

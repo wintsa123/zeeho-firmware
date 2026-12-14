@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：重绘屏幕：更新活动控制台、消隐状态、光标与调色板，设置原点、刷新区域并调度 console 工作。
 // 名称：redraw_screen
 // 地址：0xc05603f8
 // 组件：Linux

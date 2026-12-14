@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_GetEfuseDefinition、rtw_pm_set_ips 的调用。
+// 功能：实现 proc_get_efuse_map：查询、读取或获取所需数据；调用 EFUSE_GetEfuseDefinition、rtw_pm_set_ips、printk、seq_printf、rtw_mp_mode_check，使用字符串 "%s%sRTW: File eFuse Map loaded! file path:%s …"，根据条件分支处理，包含循环遍历。
 // 名称：proc_get_efuse_map
 // 地址：0x20bae
 // 组件：8821cs.ko

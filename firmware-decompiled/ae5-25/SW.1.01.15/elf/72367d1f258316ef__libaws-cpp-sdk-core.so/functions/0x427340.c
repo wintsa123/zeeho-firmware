@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：归还已借出的连接：调用 vtable 通知连接归还，持锁检查 vended 计数，非零时递减并视情况记录创建时间或触发补建，计数为零时报错误码 0x815 并记录日志，解锁后执行工作循环。
 // 名称：aws_http_connection_manager_release_connection
 // 地址：0x427340
 // 组件：libaws-cpp-sdk-core.so

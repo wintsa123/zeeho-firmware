@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmIssueBccmdStreamConnect 的调用。
+// 功能：实现 CsrAmStreamDisconnectCfm：清理、释放相关资源或注销对象；调用 CsrAmGetBcValue、CsrAmIssueBccmdStreamConnect、CsrAmIssueBccmdCloseSource、CsrCmnListElementGetFirst、CsrAmFindEndPointBySinkType，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrAmStreamDisconnectCfm
 // 地址：0x299ed4
 // 组件：libGbtsTask.so

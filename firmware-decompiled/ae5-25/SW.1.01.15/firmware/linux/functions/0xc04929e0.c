@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget_pos、vfs_readv 的调用。
+// 功能：readv 系统调用：__fdget_pos 取 file 并锁 pos，vfs_readv 执行读，成功更新文件位置与统计，最后释放 pos 锁和 file 引用
 // 名称：do_readv
 // 地址：0xc04929e0
 // 组件：Linux

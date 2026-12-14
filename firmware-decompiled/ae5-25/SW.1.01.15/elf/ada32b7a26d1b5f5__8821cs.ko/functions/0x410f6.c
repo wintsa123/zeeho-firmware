@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_macid_map：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "%s%sRTW: 0x%08x "，根据条件分支处理。
 // 名称：dump_macid_map
 // 地址：0x410f6
 // 组件：8821cs.ko

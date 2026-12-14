@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ieee80211_frequency_to_channel 的调用。
+// 功能：实现 cfg80211_wext_giwrange：处理相关业务逻辑；调用 __memzero、ieee80211_frequency_to_channel，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：cfg80211_wext_giwrange
 // 地址：0x2b9a4
 // 组件：cfg80211.ko

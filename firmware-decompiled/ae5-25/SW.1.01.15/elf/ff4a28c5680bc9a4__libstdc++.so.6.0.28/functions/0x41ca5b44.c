@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_concurrence_lock_error、LZCOUNT 的调用。
+// 功能：实现 _M_allocate_single_object：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、__throw_concurrence_lock_error、LZCOUNT、free_list::_M_get、insert，操作全局量 LAB_41ca5d20、LAB_41ca5bfa，根据条件分支处理，包含循环遍历。
 // 名称：_M_allocate_single_object
 // 地址：0x41ca5b44
 // 组件：libstdc++.so.6.0.28

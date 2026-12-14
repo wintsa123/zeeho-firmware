@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPWifiEventListenerImpl::unregistApEventListener 的调用。
+// 功能：实现 unregistApEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::unregistApEventListener、FUN_00016324、SPWifiEventListenerImpl::unregistApEventListener、FUN_00016408，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：unregistApEventListener
 // 地址：0x17604
 // 组件：libspwifi_manager.so.1.12.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__assert_fail 的调用。
+// 功能：实现 listCreate：中止执行流程或报告断言失败；调用 calloc、__assert_fail，使用字符串 "new"，根据条件分支处理。
 // 名称：listCreate
 // 地址：0x14d08
 // 组件：libdevice_detector_1_0.so.0.0.0

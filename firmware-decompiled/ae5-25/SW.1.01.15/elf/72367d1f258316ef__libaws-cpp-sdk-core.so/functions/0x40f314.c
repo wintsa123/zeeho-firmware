@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_signable_get_property 的调用。
+// 功能：构建 SigV4/SigV4A 规范化请求：解析 URI 属性、规范化查询串与请求头、追加 HTTP 方法行并计算最终规范串哈希。
 // 名称：FUN_0040f314
 // 地址：0x40f314
 // 组件：libaws-cpp-sdk-core.so

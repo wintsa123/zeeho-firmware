@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00f0689c、FUN_00f59054、FUN_00f58e68、FUN_00f1a4a8、FUN_00f19ce4，使用字符串 "%s %s %d Error: nand addr = 0x%x malloc faile…"，并访问全局量 DAT_00f97f88，根据条件分支处理。
 // 名称：FUN_00f0694c
 // 地址：0xf0694c
 // 组件：U-Boot

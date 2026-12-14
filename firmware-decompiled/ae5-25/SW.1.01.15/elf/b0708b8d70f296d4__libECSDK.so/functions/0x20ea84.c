@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、OBJ_obj2nid 的调用。
+// 功能：实现 ASN1_verify：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_init、OBJ_obj2nid、OBJ_nid2sn、EVP_get_digestbyname、ERR_put_error，使用字符串 "a_verify.c"，并访问全局量 LAB_0020eb08，根据条件分支处理。
 // 名称：ASN1_verify
 // 地址：0x20ea84
 // 组件：libECSDK.so

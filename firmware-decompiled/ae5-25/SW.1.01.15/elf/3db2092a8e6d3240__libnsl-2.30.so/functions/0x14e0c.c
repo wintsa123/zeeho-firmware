@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dcgettext、fputs 的调用。
+// 功能：实现 nis_print_directory：输出日志或调试信息；调用 __dcgettext、printf、FUN_00014c80、fputs、Hellmann，使用字符串 "zotypes"，并访问全局量 LAB_00014fd8，按多分支选择处理路径。
 // 名称：nis_print_directory
 // 地址：0x14e0c
 // 组件：libnsl-2.30.so

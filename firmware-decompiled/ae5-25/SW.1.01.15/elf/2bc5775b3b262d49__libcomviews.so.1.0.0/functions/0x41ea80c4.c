@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算微 QR 指定版本/纠错级别的数据位长度，表项为 0 时返回 0。
 // 名称：MQRspec_getDataLengthBit
 // 地址：0x41ea80c4
 // 组件：libcomviews.so.1.0.0

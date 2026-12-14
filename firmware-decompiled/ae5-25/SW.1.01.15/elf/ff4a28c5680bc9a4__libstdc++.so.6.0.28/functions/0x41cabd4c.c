@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar5 与掩码 0x4000 按位与的结果是否为零。
+// 功能：实现 _S_format_float：转换、编码或序列化数据；调用 std::__num_base::_S_format_float，操作全局量 LAB_41cabdd8、LAB_41cabdba，根据条件分支处理，读写参数对象字段。
 // 名称：_S_format_float
 // 地址：0x41cabd4c
 // 组件：libstdc++.so.6.0.28

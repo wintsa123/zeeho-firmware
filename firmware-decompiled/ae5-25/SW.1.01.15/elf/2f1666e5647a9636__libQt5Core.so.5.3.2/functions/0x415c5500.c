@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransition::targetStates、QAbstractTransition::sourceState 的调用。
+// 功能：实现 computeStatesToExit：处理相关业务逻辑；调用 QStateMachinePrivate::computeStatesToExit、QAbstractTransition::targetStates、FUN_415c5fe2、QAbstractTransition::sourceState、FUN_415c6766，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：computeStatesToExit
 // 地址：0x415c5500
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdrGetAttributePointer 的调用。
+// 功能：实现 CsrBtUtilSdrGetAttributeUuid：查询、读取或获取所需数据；调用 CsrBtUtilSdrGetAttributePointer、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtUtilSdrGetAttributeUuid
 // 地址：0x28d1a8
 // 组件：libGbtsTask.so

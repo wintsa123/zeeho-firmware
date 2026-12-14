@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：实现 filtersBackgroundInterrupt：处理相关业务逻辑；调用 software_udf。
 // 名称：filtersBackgroundInterrupt
 // 地址：0x119060
 // 组件：libGbtsTask.so

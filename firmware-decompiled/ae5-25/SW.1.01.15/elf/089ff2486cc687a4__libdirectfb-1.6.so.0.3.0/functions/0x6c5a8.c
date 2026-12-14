@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 ImageProviderDispatch_Create：解析输入并执行相应处理流程；调用 direct_calloc、direct_messages_warn、ImageProvider_Init_Dispatch、Core_GetIdentity、fusion_call_add_permissions，使用字符串 "ImageProviderDispatch_Create"，并访问全局量 LAB_0006c698_1，根据条件分支处理。
 // 名称：ImageProviderDispatch_Create
 // 地址：0x6c5a8
 // 组件：libdirectfb-1.6.so.0.3.0

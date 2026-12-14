@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、EXhalbtcoutsrc_BindBtCoexWithAdapter 的调用。
+// 功能：实现 EXhalbtcoutsrc_InitlizeVariables：处理相关业务逻辑；调用 __init_waitqueue_head、EXhalbtcoutsrc_BindBtCoexWithAdapter、_rtw_mutex_init、rtw_init_timer、_rtw_init_sema，使用字符串 "&x->wait"，包含循环遍历，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_InitlizeVariables
 // 地址：0xab126
 // 组件：8821cs.ko

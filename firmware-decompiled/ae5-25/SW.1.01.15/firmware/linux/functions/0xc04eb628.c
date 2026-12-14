@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ovl_want_write 的调用。
+// 功能：创建 overlay 对象通用入口：获取写权限、按 mode 新建 overlay inode 并用父 inode 初始化属主，copy_up 父目录后调用 ovl_create_or_link 创建底层对象，失败时 iput 并释放写权限。
 // 名称：ovl_create_object
 // 地址：0xc04eb628
 // 组件：Linux

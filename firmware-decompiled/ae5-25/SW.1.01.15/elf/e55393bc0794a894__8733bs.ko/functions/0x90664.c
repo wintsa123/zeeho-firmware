@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_restrict_trx_path_bmp_by_trx_num_lmt 的调用。
+// 功能：实现 rtw_hal_rfpath_init：初始化、分配或创建对象并建立所需关联；调用 printk、rtw_restrict_trx_path_bmp_by_trx_num_lmt、trx_bmp_to_rf_type、_dump_rf_path，使用字符串 "%s%sRTW: ERROR %s hal_spec.rf_reg_trx_path_bm…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_rfpath_init
 // 地址：0x90664
 // 组件：8733bs.ko

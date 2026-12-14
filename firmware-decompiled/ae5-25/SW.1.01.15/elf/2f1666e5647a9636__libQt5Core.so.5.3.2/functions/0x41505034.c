@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：实现 freeData：清理、释放相关资源或注销对象；调用 QMapDataBase::freeData、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：freeData
 // 地址：0x41505034
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor 的调用。
+// 功能：实现 readyToControlUILayer：处理相关业务逻辑；调用 videoin::BpVideoIn::readyToControlUILayer、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：readyToControlUILayer
 // 地址：0x19afe
 // 组件：libvideoin_service.so

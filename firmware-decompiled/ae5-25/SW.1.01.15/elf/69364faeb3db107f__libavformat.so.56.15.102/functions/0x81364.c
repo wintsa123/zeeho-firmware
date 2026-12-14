@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、FUN_000805c8、FUN_000800ec、FUN_000800bc、FUN_000801a0，使用字符串 "Seek on stream index %d at timestamp %lld wit…"，并访问全局量 DAT_000c4840，根据条件分支处理。
 // 名称：FUN_00081364
 // 地址：0x81364
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConvertTimestampToLocalTimeStruct、strftime 的调用。
+// 功能：DateTime::ToLocalTimeString()：把时间戳转换为本地 tm，再用 strftime 写入 100 字节缓冲并构造返回字符串。
 // 名称：ToLocalTimeString[abi:cxx11]
 // 地址：0x3407d0
 // 组件：libaws-cpp-sdk-core.so

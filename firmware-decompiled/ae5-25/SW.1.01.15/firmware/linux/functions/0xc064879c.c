@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按名称查找已注册的 generic netlink 家族：遍历家族哈希桶链表，用 strcmp 比较家族名，命中返回家族指针，未找到返回 NULL。
 // 名称：genl_family_find_byname
 // 地址：0xc064879c
 // 组件：Linux

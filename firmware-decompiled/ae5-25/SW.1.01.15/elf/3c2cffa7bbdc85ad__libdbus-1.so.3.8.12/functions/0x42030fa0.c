@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat、getsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __fxstat、getsockopt、__errno_location，操作全局量 LAB_42031006、LAB_42030fcc，根据条件分支处理，返回处理结果。
 // 名称：FUN_42030fa0
 // 地址：0x42030fa0
 // 组件：libdbus-1.so.3.8.12

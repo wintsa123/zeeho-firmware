@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_GENCB_set_old、BN_is_prime_fasttest_ex 的调用。
+// 功能：实现 BN_is_prime_fasttest：检查条件或比较数据并返回判断结果；调用 BN_GENCB_set_old、BN_is_prime_fasttest_ex，返回处理结果。
 // 名称：BN_is_prime_fasttest
 // 地址：0x8c148
 // 组件：libcrypto.so.1.1

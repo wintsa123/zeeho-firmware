@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::to_time_t、Time::GMTime 的调用。
+// 功能：DateTime::ConvertTimestampToGmtStruct：将内部时间点经 to_time_t 转换后用 Time::GMTime 得到 UTC tm。
 // 名称：ConvertTimestampToGmtStruct
 // 地址：0x3412cc
 // 组件：libaws-cpp-sdk-core.so

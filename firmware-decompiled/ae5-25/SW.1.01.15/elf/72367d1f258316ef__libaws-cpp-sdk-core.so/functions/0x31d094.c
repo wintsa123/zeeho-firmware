@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateArray、VectorSignedToFloat 的调用。
+// 功能：由 int 数组创建 cJSON 数值数组，逐个创建节点并链接，失败时清理返回空
 // 名称：cJSON_AS4CPP_CreateIntArray
 // 地址：0x31d094
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __declare_contiguous 的调用。
+// 功能：厂商连续内存声明入口：把请求大小、对齐与地址上限等参数转交 __declare_contiguous，完成 CMA 连续区申请并返回结果。
 // 名称：gcma_declare_contiguous
 // 地址：0xc07e76ee
 // 组件：Linux

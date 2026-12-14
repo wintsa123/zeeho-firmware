@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSL_version_num、curl_msnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OpenSSL_version_num、curl_msnprintf，使用字符串 "%s/%lx.%lx.%lx%s"，根据条件分支处理。
 // 名称：FUN_000522f8
 // 地址：0x522f8
 // 组件：libcurl.so

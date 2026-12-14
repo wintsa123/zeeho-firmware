@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 定时器 settime 辅助：取得时钟描述符，调用驱动 clock_timer_settime，并把结果写回用户 timespec 与剩余时间。
 // 名称：pc_timer_settime
 // 地址：0xc044d568
 // 组件：Linux

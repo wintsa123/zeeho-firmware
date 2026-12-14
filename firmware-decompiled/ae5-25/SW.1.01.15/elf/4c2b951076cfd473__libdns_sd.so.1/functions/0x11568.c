@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog、put_string 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、syslog、memset、put_string，使用字符串 "dnssd_clientstub create_hdr: malloc failed"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011568
 // 地址：0x11568
 // 组件：libdns_sd.so.1

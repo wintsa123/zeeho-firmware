@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_getIncomingCall：查询、读取或获取所需数据；调用 spbt::BpBlueToothImpl::btPhoneMgr_BTPhone_getIncomingCall、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，使用字符串 "IBlueTooth"，并访问全局量 …
 // 名称：btPhoneMgr_BTPhone_getIncomingCall
 // 地址：0x3f618
 // 组件：libspbluetooth.so

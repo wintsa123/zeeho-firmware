@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、CARRY4 的调用。
+// 功能：投递 H1 chunk 数据段：按 offset 0x30/0x38 的 64 位块内进度取出本次数据，调用 body 回调（非末块标志为 0）并推进游标；块结束时把状态切到 FUN_0042df3d，回调失败返回 -1
 // 名称：FUN_0042dfc0
 // 地址：0x42dfc0
 // 组件：libaws-cpp-sdk-core.so

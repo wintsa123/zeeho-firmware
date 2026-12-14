@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_pages_final、clear_inode 的调用。
+// 功能：驱逐 FUSE inode：截断页缓存并 clear_inode，若仍有 nlookup 引用计数则向用户态排入 FUSE_FORGET 请求（nodeid、generation、nlookup），随后清零计数。
 // 名称：fuse_evict_inode
 // 地址：0xc04e72f8
 // 组件：Linux

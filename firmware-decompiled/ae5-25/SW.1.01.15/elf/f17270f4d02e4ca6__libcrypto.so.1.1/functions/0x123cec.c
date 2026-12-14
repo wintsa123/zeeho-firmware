@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、ASN1_ENUMERATED_get 的调用。
+// 功能：实现 OCSP_RESPONSE_print：输出日志或调试信息；调用 BIO_puts、ASN1_ENUMERATED_get、OCSP_response_status_str、BIO_printf、s，使用字符串 "OCSP Response Data: "，并访问全局量 LAB_00123f14，根据条件分支处理。
 // 名称：OCSP_RESPONSE_print
 // 地址：0x123cec
 // 组件：libcrypto.so.1.1

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 43 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 43 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
 原件路径 `filesystems/rootfs/lib/libmemusage.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · malloc、realloc、calloc。以下功能依据静态注释推断。
+共享库 · mmap、mmap64、mremap。以下功能依据静态注释推断。
 
-- [0x113b4](functions/0x113b4.c) 分配堆内存。
-- [0x11534](functions/0x11534.c) 调整已分配内存的大小。
-- [0x117f4](functions/0x117f4.c) 分配清零的内存。
+- [0x11a50](functions/0x11a50.c) 实现 mmap：处理相关业务逻辑；调用 FUN\_0001113c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_00010f20，操作全局量 DAT\_000230b8、DAT\_000230cc，根据条件分支处理，包含循环遍历。
+- [0x11c30](functions/0x11c30.c) 实现 mmap64：处理相关业务逻辑；调用 FUN\_0001113c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_00010f20，操作全局量 DAT\_000230b8、DAT\_000230d0，根据条件分支处理，包含循环遍历。
+- [0x11e14](functions/0x11e14.c) 实现 mremap：处理相关业务逻辑；调用 block、FUN\_0001113c、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT\_000230b8、DAT\_000230d4，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x113b4](functions/0x113b4.c) → [0x1113c](functions/0x1113c.c) · [0x113b4](functions/0x113b4.c) → [0x10f20](functions/0x10f20.c) · [0x11534](functions/0x11534.c) → [0x1113c](functions/0x1113c.c) · [0x11534](functions/0x11534.c) → [0x10f20](functions/0x10f20.c) · [0x117f4](functions/0x117f4.c) → [0x1113c](functions/0x1113c.c)
+[0x11a50](functions/0x11a50.c) → [0x1113c](functions/0x1113c.c) · [0x11a50](functions/0x11a50.c) → [0x10f20](functions/0x10f20.c) · [0x11c30](functions/0x11c30.c) → [0x1113c](functions/0x1113c.c) · [0x11c30](functions/0x11c30.c) → [0x10f20](functions/0x10f20.c) · [0x11e14](functions/0x11e14.c) → [0x1113c](functions/0x1113c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

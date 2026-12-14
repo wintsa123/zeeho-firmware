@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__lock_task_sighand 的调用。
+// 功能：删除进程或线程 CPU timer：校验指针后锁 sighand 并从 timer 链表摘除、释放 task 引用
 // 名称：posix_cpu_timer_del
 // 地址：0xc0447188
 // 组件：Linux

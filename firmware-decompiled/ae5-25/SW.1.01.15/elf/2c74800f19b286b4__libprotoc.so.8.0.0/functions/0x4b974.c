@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetCommonFieldVariables、memcmp 的调用。
+// 功能：实现 GenerateFieldAccessorDeclarations：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateFieldAccessorDeclarations、FUN_0004a680、SetCommonFieldVariables、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std…
 // 名称：GenerateFieldAccessorDeclarations
 // 地址：0x4b974
 // 组件：libprotoc.so.8.0.0

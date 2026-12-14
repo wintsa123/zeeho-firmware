@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 av_memcpy_backptr：处理相关业务逻辑；调用 memset、memcpy，操作全局量 LAB_00024b7c、LAB_00017910，根据条件分支处理，包含循环遍历。
 // 名称：av_memcpy_backptr
 // 地址：0x24ad4
 // 组件：libavutil.so.54.15.100

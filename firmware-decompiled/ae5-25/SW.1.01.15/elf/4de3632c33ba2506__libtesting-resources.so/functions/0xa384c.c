@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindLastPathSeparator、FilePath 的调用。
+// 功能：返回去掉目录部分后的文件名。
 // 名称：RemoveDirectoryName
 // 地址：0xa384c
 // 组件：libtesting-resources.so

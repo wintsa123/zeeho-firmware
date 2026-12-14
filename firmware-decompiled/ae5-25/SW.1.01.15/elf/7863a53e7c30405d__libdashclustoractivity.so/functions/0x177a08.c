@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectView::keyReleaseEvent：输出按键释放调试日志并打印 QKeyEvent 的按键码，不做其它处理。
 // 名称：keyReleaseEvent
 // 地址：0x177a08
 // 组件：libdashclustoractivity.so

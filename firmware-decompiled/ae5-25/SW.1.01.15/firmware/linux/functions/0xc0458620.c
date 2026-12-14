@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_add_cftypes 的调用。
+// 功能：以 legacy 方式注册 cftype 数组：逐个把 cftype flags 置上 0x20000（CFTYPE_LEGACY），再调用 cgroup_add_cftypes 注册。
 // 名称：cgroup_add_legacy_cftypes
 // 地址：0xc0458620
 // 组件：Linux

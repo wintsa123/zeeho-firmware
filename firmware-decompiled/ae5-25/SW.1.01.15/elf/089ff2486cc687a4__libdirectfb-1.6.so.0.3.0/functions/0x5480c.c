@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_layer_id_translated：处理相关业务逻辑；操作全局量 DAT_000c0c5c，根据条件分支处理，返回处理结果。
 // 名称：dfb_layer_id_translated
 // 地址：0x5480c
 // 组件：libdirectfb-1.6.so.0.3.0

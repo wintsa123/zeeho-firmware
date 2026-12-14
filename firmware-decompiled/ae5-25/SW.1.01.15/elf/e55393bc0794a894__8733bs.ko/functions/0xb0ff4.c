@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733b_gethwreg 的调用。
+// 功能：实现 rtl8733b_read_wmmedca_reg：查询、读取或获取所需数据；调用 rtl8733b_gethwreg，读写参数对象字段。
 // 名称：rtl8733b_read_wmmedca_reg
 // 地址：0xb0ff4
 // 组件：8733bs.ko

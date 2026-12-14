@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_rate2plcp 的调用。
+// 功能：实现 phydm_get_plcp：查询、读取或获取所需数据；调用 phydm_rate2plcp，读写参数对象字段。
 // 名称：phydm_get_plcp
 // 地址：0xda76c
 // 组件：8821cs.ko

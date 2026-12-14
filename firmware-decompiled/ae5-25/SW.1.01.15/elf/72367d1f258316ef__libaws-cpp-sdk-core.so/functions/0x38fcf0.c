@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::DateTime::Now、Aws::Utils::DateTime::GetHour 的调用。
+// 功能：DefaultLogSystem 后台日志写入循环：加锁取日志缓冲，按小时/GMT 日期切换日志流文件并写入日志行；受停止标志控制并在退出前刷新。
 // 名称：FUN_0038fcf0
 // 地址：0x38fcf0
 // 组件：libaws-cpp-sdk-core.so

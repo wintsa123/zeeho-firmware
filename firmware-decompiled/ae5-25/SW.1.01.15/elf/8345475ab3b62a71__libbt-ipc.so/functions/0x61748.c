@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、big_endian_store_16 的调用。
+// 功能：向 SDP 缓冲区追加 128 位 UUID 元素并更新外围序列长度。
 // 名称：de_add_uuid128
 // 地址：0x61748
 // 组件：libbt-ipc.so

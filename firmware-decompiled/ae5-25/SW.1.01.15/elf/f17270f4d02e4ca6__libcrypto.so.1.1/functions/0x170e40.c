@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memchr 的调用。
+// 功能：实现 X509_check_host：检查条件或比较数据并返回判断结果；调用 strlen、memchr、FUN_001701cc，操作全局量 LAB_00170e74，根据条件分支处理。
 // 名称：X509_check_host
 // 地址：0x170e40
 // 组件：libcrypto.so.1.1

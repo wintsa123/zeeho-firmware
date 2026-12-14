@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 value & 0xff 分派处理分支。
+// 功能：实现 SSL_alert_desc_string：处理相关业务逻辑；使用字符串 "CN"，按多分支选择处理路径，返回处理结果。
 // 名称：SSL_alert_desc_string
 // 地址：0x3aecc
 // 组件：libssl.so.1.1

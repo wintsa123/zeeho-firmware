@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_is_valid、aws_fatal_assert 的调用。
+// 功能：判断哈希迭代器是否结束：校验迭代器及状态合法，比较当前槽下标与槽数是否相等，返回是否完成。
 // 名称：aws_hash_iter_done
 // 地址：0x567538
 // 组件：libaws-cpp-sdk-core.so

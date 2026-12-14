@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003cd9c、FUN_00034170、FUN_0002a944、FUN_00033258、FUN_0002bf38，使用字符串 "CompleteRecordNatMap called with unknown Auth…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0002c3d0
 // 地址：0x2c3d0
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、IDirectFBSurface_StopAll 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettimeofday、printf、IDirectFBSurface_StopAll、pthread_mutex_lock、dfb_gfxcard_stop_drawing，使用字符串 "[DirectFB] %d FPS "，并访问全局量 DAT_000c0f28，根据条件分支处理。
 // 名称：FUN_00065964
 // 地址：0x65964
 // 组件：libdirectfb-1.6.so.0.3.0

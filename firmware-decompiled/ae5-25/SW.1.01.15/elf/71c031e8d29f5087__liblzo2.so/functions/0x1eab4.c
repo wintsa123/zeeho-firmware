@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 lzo1y_999_compress_internal：转换、编码或序列化数据；调用 memset、memcpy、FUN_0001e46c、FUN_0001e360、FUN_0001e2e4，操作全局量 LAB_0001ec10、LAB_0001ec74，根据条件分支处理，包含循环遍历。
 // 名称：lzo1y_999_compress_internal
 // 地址：0x1eab4
 // 组件：liblzo2.so

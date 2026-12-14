@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c4 处的操作。
+// 功能：实现 SSL_CTX_set_srp_verify_param_callback：检查条件或比较数据并返回判断结果；调用 block，读写参数对象字段，返回处理结果。
 // 名称：SSL_CTX_set_srp_verify_param_callback
 // 地址：0x53c5c
 // 组件：libssl.so.1.1

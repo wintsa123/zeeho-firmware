@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOf、VectorImpl::removeItemsAt 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 android::SortedVectorImpl::remove、indexOf、VectorImpl::removeItemsAt，根据条件分支处理，返回处理结果。
 // 名称：remove
 // 地址：0x1e5c0
 // 组件：libutils.so

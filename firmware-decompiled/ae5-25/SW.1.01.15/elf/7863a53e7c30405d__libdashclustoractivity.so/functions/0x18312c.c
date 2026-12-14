@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DialogConnect::signal_setMenu、QMessageLogger::debug 的调用。
+// 功能：DialogConnect 元调用分派（qt_static_metacall）：按方法索引分派：0 signal_setMenu、1 slot_callprogress(显示并置状态3、计时器启动)、2 slot_callidle、3 来电计时刷新(slot_callProcessingTimeOut)、4 隐藏停表、5 接听呼叫 AcceptCall/状态3、6 拒接 RejectCall、7 LeftOperator_TimerSlot 定时器超时清理；含日志、Api_BtPhone 状态查询。
 // 名称：FUN_0018312c
 // 地址：0x18312c
 // 组件：libdashclustoractivity.so

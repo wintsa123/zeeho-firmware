@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、wake_up_process 的调用。
+// 功能：请求暂停指定内核线程：关中断置位 SHOULD_PARK 并唤醒线程，等待其 PARKED 完成量，超时或线程已退出时返回错误。
 // 名称：kthread_park
 // 地址：0xc042f7a0
 // 组件：Linux

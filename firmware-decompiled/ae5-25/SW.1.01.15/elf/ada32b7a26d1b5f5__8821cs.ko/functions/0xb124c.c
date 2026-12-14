@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、EFUSE_ShadowMapUpdate 的调用。
+// 功能：实现 rtl8821c_read_efuse：查询、读取或获取所需数据；调用 _rtw_read8、EFUSE_ShadowMapUpdate、check_phy_efuse_tx_power_info_valid、Hal_readPGDataFromConfigFile、printk，使用字符串 "%s%sRTW: %s: <WARN> invalid phy efuse and rea…"，并访问全局量 LAB_000b1286，根据条件分支处理。
 // 名称：rtl8821c_read_efuse
 // 地址：0xb124c
 // 组件：8821cs.ko

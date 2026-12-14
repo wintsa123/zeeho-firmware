@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Split 的调用。
+// 功能：StringUtils::Split(const string&, char)：按给定分隔符把字符串切成 vector<string>，使用默认 SplitOptions。
 // 名称：Split
 // 地址：0x34bdf0
 // 组件：libaws-cpp-sdk-core.so

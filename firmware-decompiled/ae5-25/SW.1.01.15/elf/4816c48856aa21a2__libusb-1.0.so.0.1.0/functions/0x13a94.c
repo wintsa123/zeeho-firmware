@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_control_transfer 的调用。
+// 功能：实现 libusb_get_configuration：查询、读取或获取所需数据；调用 FUN_00013230、FUN_00018bf8、libusb_control_transfer，使用字符串 "libusb_get_configuration"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_get_configuration
 // 地址：0x13a94
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取 gadget 产品名字符串：取偏移 -8 的字符串指针，为空用空串后带换行输出。
 // 名称：gadget_strings_product_show
 // 地址：0xc05d1588
 // 组件：Linux

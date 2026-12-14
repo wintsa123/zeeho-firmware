@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_dump_line、nl_cache_mngt_require_safe 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_dump_line、nl_cache_mngt_require_safe、nl_dump、rtnl_link_i2name、nl_cache_put，使用字符串 "%s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00041728
 // 地址：0x41728
 // 组件：libnl-route-3.so.200.26.0

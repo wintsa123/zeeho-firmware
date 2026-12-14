@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：获取远端设备名：找到连接后若已缓存名称则返回名称指针并通知名称回调，未缓存则置位连接请求位 0x40 并返回 0 以异步查询。
 // 名称：lib_gap_get_remote_device_name
 // 地址：0x59768
 // 组件：libbt-ipc.so

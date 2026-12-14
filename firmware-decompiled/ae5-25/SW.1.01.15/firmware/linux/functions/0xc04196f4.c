@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、dbg_printf 的调用。
+// 功能：从调试命令缓冲区中按空格跳过当前词并定位下一个十进制或十六进制整数，调用 _kstrtoul 解析并回写游标，解析失败时打印错误。
 // 名称：getNextParam.constprop.0
 // 地址：0xc04196f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、sysctl_head_finish 的调用。
+// 功能：对 sysctl 文件执行 poll：grab_header 获取 header（失败返回 0x18），若表项有 proc_handler 与 poll 结构，则在 poll 回调存在且表项可调用时先调用 poll 回调，再比较 file->private_data 中缓存的事件与 poll->event；事件变化则更新缓存并返回 0x4b（POLLPRI 就绪），否则返回 0x145（默认可读就绪），最后 sysctl_head_finish 释放 header。
 // 名称：proc_sys_poll
 // 地址：0xc04cae10
 // 组件：Linux

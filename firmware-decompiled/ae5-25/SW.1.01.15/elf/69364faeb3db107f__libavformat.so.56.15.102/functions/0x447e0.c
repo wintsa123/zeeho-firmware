@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl24、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl24、avio_skip、avio_rl16、avio_seek、av_log，使用字符串 "invalid chunk size: %u, offset: %lld "，并访问全局量 LAB_000448b6，根据条件分支处理。
 // 名称：FUN_000447e0
 // 地址：0x447e0
 // 组件：libavformat.so.56.15.102

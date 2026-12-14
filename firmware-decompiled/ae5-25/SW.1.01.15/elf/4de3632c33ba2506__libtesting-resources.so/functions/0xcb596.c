@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 list 的元素计数增加给定增量 n。
 // 名称：_M_inc_size
 // 地址：0xcb596
 // 组件：libtesting-resources.so

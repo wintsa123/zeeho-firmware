@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、seq_printf 的调用。
+// 功能：输出 psched 全局参数 proc 文件：以 4 组 %08x 打印时钟分辨率与包调度换算参数，最后一列为 1e9/DAT_c08008a0。
 // 名称：psched_show
 // 地址：0xc063efc0
 // 组件：Linux

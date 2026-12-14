@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrFileRemove 的调用。
+// 功能：实现 CsrBtRemove：清理、释放相关资源或注销对象；调用 CsrFileRemove、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtRemove
 // 地址：0x13d958
 // 组件：libGbtsTask.so

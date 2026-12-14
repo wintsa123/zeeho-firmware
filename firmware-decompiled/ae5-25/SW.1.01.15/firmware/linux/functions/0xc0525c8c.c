@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的发送路径（__blk_send_generic.constprop.0），调用 blk_get_request、blk_rq_set_block_pc、blk_execute_rq。
+// 功能：发送不带数据的通用 SCSI 命令：获取块请求、设置 block pc 与 6 字节 CDB（首字节 0x1b），同步 blk_execute_rq 后释放请求。
 // 名称：__blk_send_generic.constprop.0
 // 地址：0xc0525c8c
 // 组件：Linux

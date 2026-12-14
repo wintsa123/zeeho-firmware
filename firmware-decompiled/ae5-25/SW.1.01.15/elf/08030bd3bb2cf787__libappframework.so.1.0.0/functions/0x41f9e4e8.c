@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QForeachContainer、condition 的调用。
+// 功能：收集活动显示信息：遍历活动哈希表，取每个活动的属性对象，筛选 activityType 为 1 的活动及其 activityType 为 0 的子项，将 ActivityDispInfo 共享指针追加到返回的 QVector。
 // 名称：getDsplInfo
 // 地址：0x41f9e4e8
 // 组件：libappframework.so.1.0.0

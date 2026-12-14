@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ChannelHandler::GetSlot 的调用。
+// 功能：完成 TLS 协商：取 ChannelHandler slot，调用 TLS 处理器回调函数完成握手并传递结果码。
 // 名称：CompleteTlsNegotiation
 // 地址：0x4009ee
 // 组件：libaws-cpp-sdk-core.so

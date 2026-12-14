@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：客户端连接建立回调：错误码为 0 时用 allocator 构造 shared_ptr<UnmanagedConnection>，成功则调用 setup 回调并把连接弱引用存入回调数据；失败则释放底层连接并回传错误码。
 // 名称：s_onClientConnectionSetup
 // 地址：0x3f5ff8
 // 组件：libaws-cpp-sdk-core.so

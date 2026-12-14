@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf16 的调用。
+// 功能：实现 fieldSerial：处理相关业务逻辑；调用 QSqlResultPrivate::fieldSerial、QString::fromUtf16，包含循环遍历，返回处理结果。
 // 名称：fieldSerial
 // 地址：0x231e0
 // 组件：libQt5Sql.so.5.3.2

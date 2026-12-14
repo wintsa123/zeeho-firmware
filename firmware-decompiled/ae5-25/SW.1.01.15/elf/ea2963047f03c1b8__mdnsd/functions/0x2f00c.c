@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00033258、FUN_00011c32、FUN_0003cd9c、FUN_0003330c、FUN_00030fde，使用字符串 "uDNS_SetupWABQueries"，并访问全局量 DAT_0007aca4，根据条件分支处理。
 // 名称：FUN_0002f00c
 // 地址：0x2f00c
 // 组件：mdnsd

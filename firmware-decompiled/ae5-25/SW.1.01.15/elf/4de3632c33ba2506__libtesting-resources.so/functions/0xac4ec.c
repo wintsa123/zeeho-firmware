@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::c_str 的调用。
+// 功能：根据 TERM 环境变量、终端类型与 GTEST 相关开关判断是否应启用彩色输出。
 // 名称：ShouldUseColor
 // 地址：0xac4ec
 // 组件：libtesting-resources.so

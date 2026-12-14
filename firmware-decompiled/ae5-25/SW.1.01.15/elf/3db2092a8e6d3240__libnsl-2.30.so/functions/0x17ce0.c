@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nis_lookup、calloc 的调用。
+// 功能：实现 nis_getservlist：处理相关业务逻辑；调用 nis_lookup、malloc、calloc、free、nis_freeresult，操作全局量 LAB_00017db4、LAB_00017d60，根据条件分支处理，包含循环遍历。
 // 名称：nis_getservlist
 // 地址：0x17ce0
 // 组件：libnsl-2.30.so

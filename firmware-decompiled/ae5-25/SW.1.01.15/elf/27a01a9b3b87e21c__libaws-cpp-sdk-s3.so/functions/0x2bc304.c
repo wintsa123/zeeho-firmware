@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::__cxx11::string,std::__cxx11::string_const&>：处理相关业务逻辑；调用 emplace<std::__cxx11::string, std::__cxx11::string const&>、_M_emplace_unique<std::__cxx11::string,std::__cxx11::string_const&>。
 // 名称：emplace<std::__cxx11::string,std::__cxx11::string_const&>
 // 地址：0x2bc304
 // 组件：libaws-cpp-sdk-s3.so

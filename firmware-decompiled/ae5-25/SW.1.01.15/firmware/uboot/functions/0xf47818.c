@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、s、FUN_00f58db0，使用字符串 "yaffs: checkpoint invalidate of %d blocks "，并访问全局量 LAB_00f5e6e8_1，根据条件分支处理。
 // 名称：FUN_00f47818
 // 地址：0xf47818
 // 组件：U-Boot

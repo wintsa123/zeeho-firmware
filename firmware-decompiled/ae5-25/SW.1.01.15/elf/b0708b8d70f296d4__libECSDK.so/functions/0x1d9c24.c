@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、asn1_do_lock 的调用。
+// 功能：实现 ASN1_item_ex_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_malloc、memset、asn1_do_lock、asn1_enc_init、asn1_get_field_ptr，使用字符串 "tasn_new.c"，并访问全局量 LAB_001d9cd4，按多分支选择处理路径。
 // 名称：ASN1_item_ex_new
 // 地址：0x1d9c24
 // 组件：libECSDK.so

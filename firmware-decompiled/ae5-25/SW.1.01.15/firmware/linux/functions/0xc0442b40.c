@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：rcu_sync_enter 的起始步骤：把状态置为 GP_ENTER 并记录需要启动的新宽限期
 // 名称：rcu_sync_enter_start
 // 地址：0xc0442b40
 // 组件：Linux

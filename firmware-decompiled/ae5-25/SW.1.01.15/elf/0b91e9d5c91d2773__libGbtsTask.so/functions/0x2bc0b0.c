@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_ParseWithOpts。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、__stack_chk_fail，操作全局量 DAT_004784ec，根据条件分支处理。
 // 名称：FUN_002bc0b0
 // 地址：0x2bc0b0
 // 组件：libGbtsTask.so

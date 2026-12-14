@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupUsbTest::returnBtnClicked：打印返回日志，发出 exitEqSig 信号并关闭界面。
 // 名称：returnBtnClicked
 // 地址：0x8ba60
 // 组件：libsetupviews.so.1.0.0

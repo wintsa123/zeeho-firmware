@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 pfc_get_gpio_level：查询、读取或获取所需数据；调用 spplfctrl::PlatformControl::pfc_get_gpio_level、open64、__android_log_print、ioctl、__errno_location，使用字符串 "/dev/sp_gpio"，并访问全局量 LAB_00021394，根据条件分支处理。
 // 名称：pfc_get_gpio_level
 // 地址：0x2131c
 // 组件：libpfc_service.so

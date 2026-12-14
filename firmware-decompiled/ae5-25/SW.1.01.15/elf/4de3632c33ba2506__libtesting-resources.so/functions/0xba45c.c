@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：将 char const* 字符串以带引号和转义的形式打印到输出流。
 // 名称：Print
 // 地址：0xba45c
 // 组件：libtesting-resources.so

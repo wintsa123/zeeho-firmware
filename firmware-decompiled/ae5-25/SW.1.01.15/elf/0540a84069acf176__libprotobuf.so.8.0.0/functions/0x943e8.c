@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateInit2_、inflate 的调用。
+// 功能：实现 Inflate：处理相关业务逻辑；调用 google::protobuf::io::GzipInputStream::Inflate、inflateInit2_、inflate，使用字符串 "1.2.11"，根据条件分支处理，读写参数对象字段。
 // 名称：Inflate
 // 地址：0x943e8
 // 组件：libprotobuf.so.8.0.0

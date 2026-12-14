@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regfree、String8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、regfree、android::String8::~String8、android::RefBase::~RefBase，操作全局量 DAT_00042828、PTR_LAB_00023b24_1_0004284c，读写参数对象字段，返回处理结果。
 // 名称：FUN_00023b1c
 // 地址：0x23b1c
 // 组件：device_server

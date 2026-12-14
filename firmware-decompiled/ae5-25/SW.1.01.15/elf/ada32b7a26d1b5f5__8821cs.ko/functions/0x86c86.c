@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_hw_rate_map_test 的调用。
+// 功能：实现 proc_get_hw_rate_map_test：检查条件或比较数据并返回判断结果；调用 dump_hw_rate_map_test，返回处理结果。
 // 名称：proc_get_hw_rate_map_test
 // 地址：0x86c86
 // 组件：8821cs.ko

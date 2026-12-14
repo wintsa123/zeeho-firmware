@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 pid 编号转换到指定 pid 命名空间：比较 pid 的 level 与 namespace 层级，返回对应 upid 的 nr，越界返回 0。
 // 名称：pid_nr_ns
 // 地址：0xc042e0fc
 // 组件：Linux

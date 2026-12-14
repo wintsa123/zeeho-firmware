@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::currentThreadId 的调用。
+// 功能：实现 tryLockForWrite：设置、写入或发送数据；调用 QReadWriteLock::tryLockForWrite、FUN_414de02c、QThread::currentThreadId、FUN_414debf8，操作全局量 LAB_414ded5e，根据条件分支处理，读写参数对象字段。
 // 名称：tryLockForWrite
 // 地址：0x414ded38
 // 组件：libQt5Core.so.5.3.2

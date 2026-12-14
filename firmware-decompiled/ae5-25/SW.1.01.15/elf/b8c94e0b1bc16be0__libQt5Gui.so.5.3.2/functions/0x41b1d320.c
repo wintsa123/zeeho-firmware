@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemize、attributes 的调用。
+// 功能：实现 elidedText：处理相关业务逻辑；调用 QTextEngine::elidedText、itemize、attributes、FUN_41b1dfc0、shape，操作全局量 DAT_41bcc758、LAB_41b1d558，根据条件分支处理，包含循环遍历。
 // 名称：elidedText
 // 地址：0x41b1d320
 // 组件：libQt5Gui.so.5.3.2

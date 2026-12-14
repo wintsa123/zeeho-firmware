@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_flush_pending_frames、ip6_flush_pending_frames 的调用。
+// 功能：刷新 UDPv6 待发送帧：释放 UDP 层与 IPv6 层挂起的 cork 分片数据。
 // 名称：udp_v6_flush_pending_frames
 // 地址：0xc06acef0
 // 组件：Linux

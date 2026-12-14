@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<Aws::S3::Model::ObjectVersion*>,Aws::S3::Model::ObjectVersi…：复制、移动或整理数据；使用常量 0x002f9058。
 // 名称：uninitialized_copy<std::move_iterator<Aws::S3::Model::ObjectVersion*>,Aws::S3::Model::ObjectVersion*>
 // 地址：0x2f9042
 // 组件：libaws-cpp-sdk-s3.so

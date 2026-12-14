@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_attach_channel、dfb_windowstack_lock 的调用。
+// 功能：实现 dfb_wm_attach：处理相关业务逻辑；调用 fusion_reactor_attach_channel、dfb_windowstack_lock、dfb_wm_enum_windows、direct_messages_warn、dfb_windowstack_unlock，使用字符串 "dfb_wm_attach"，并访问全局量 DAT_000c0f24，根据条件分支处理。
 // 名称：dfb_wm_attach
 // 地址：0x5ff20
 // 组件：libdirectfb-1.6.so.0.3.0

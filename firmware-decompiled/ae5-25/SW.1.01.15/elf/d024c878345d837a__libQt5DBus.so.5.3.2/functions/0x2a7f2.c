@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::QDBusMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusMessage::QDBusMessage，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002a7f2
 // 地址：0x2a7f2
 // 组件：libQt5DBus.so.5.3.2

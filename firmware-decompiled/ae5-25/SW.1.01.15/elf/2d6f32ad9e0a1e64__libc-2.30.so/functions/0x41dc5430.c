@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmap、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mmap、FUN_41dc3bdc、chunk2mem、ExclusiveAccess、hasExclusiveAccess，使用字符串 "((INTERNAL_SIZE_T) chunk2mem (mm) & MALLOC_AL…"，并访问全局量 LAB_41dc5634，根据条件分支处理。
 // 名称：FUN_41dc5430
 // 地址：0x41dc5430
 // 组件：libc-2.30.so

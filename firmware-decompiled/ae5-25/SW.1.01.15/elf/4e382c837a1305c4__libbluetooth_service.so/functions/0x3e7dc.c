@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_M_erase 的调用。
+// 功能：实现 bt_phone_send_mgr_msg：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、spbt::BlueToothServerToApplicationEventHandler::getInstance、__cxa_guard_acquire、_M_erase、__cxa_guard_release，使用字符串 "bt_phone_send_mgr_msg %d "，并访问全局量 PTR_BTServiceCbk_00068754，根据条件分支处理。
 // 名称：bt_phone_send_mgr_msg
 // 地址：0x3e7dc
 // 组件：libbluetooth_service.so

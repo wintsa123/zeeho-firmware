@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_payload_reserve 的调用。
+// 功能：通用密钥实例化回调：key->payload 为空时把 prep 中准备好的数据指针赋给 key，并调用 key_payload_reserve 调整用户配额。
 // 名称：generic_key_instantiate
 // 地址：0xc04ffbc0
 // 组件：Linux

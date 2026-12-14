@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_delayed_work_on 的调用。
+// 功能：实现 mmc_detect_change：处理相关业务逻辑；调用 queue_delayed_work_on，读写参数对象字段。
 // 名称：mmc_detect_change
 // 地址：0x10a94
 // 组件：mmc_core.ko

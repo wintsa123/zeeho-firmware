@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按索引复制优先队列容器元素：索引小于长度时 memcpy 到输出并返回 0，越界上报错误码 10
 // 名称：FUN_0057923c
 // 地址：0x57923c
 // 组件：libaws-cpp-sdk-core.so

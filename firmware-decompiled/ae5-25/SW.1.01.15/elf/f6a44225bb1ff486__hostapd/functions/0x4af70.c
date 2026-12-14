@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_alloc、nlmsg_append 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nlmsg_alloc、FUN_000497fc、nlmsg_append、FUN_0004973c、FUN_00048272，使用字符串 "nl80211: command failed err=%d"，并访问全局量 LAB_0004b086，根据条件分支处理。
 // 名称：FUN_0004af70
 // 地址：0x4af70
 // 组件：hostapd

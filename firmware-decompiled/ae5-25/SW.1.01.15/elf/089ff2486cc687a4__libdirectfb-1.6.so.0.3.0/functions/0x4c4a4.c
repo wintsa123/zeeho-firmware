@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、dfb_clip_blit_flipped_rotated 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_gfxcard_start_drawing、FUN_00048ab8、dfb_clip_blit_flipped_rotated、FUN_000490d0、gAcquire，操作全局量 LAB_0004c722，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004c4a4
 // 地址：0x4c4a4
 // 组件：libdirectfb-1.6.so.0.3.0

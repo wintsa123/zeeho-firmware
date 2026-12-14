@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat::QAudioFormat、QAudioFormat::setSampleRate 的调用。
+// 功能：实现 preferredFormat：转换、编码或序列化数据；调用 QMagicsoundAudioDeviceInfo::preferredFormat、QAudioFormat::QAudioFormat、QAudioFormat::setSampleRate、QAudioFormat::setChannelCount、QAudioFormat::setByteOrder，使用字符串 "audio/pcm"，根据条件分支处理，读写参数对象字段。
 // 名称：preferredFormat
 // 地址：0x18c20
 // 组件：libqtaudio_magicsound.so.1.0.0

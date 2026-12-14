@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 mobilesync_anchors_new：初始化、分配或创建对象并建立所需关联；调用 malloc、strdup，根据条件分支处理，返回处理结果。
 // 名称：mobilesync_anchors_new
 // 地址：0x1e490
 // 组件：libimobiledevice-1.0.so.6.0.1

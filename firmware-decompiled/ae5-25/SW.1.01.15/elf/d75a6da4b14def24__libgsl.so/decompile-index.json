@@ -9,7 +9,7 @@
     "external": 55,
     "entries": 148,
     "functions": 93,
-    "unconfirmed": 27,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -597,9 +597,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11610.c",
-      "sha256": "b596559679701c81a2a0fbd292d74b072293cf2b228226b86334af0a161df96c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36763de5454b62f21effb6791f1a35fcf7c19c29cfcc0bd2d5ccd40fe08f9c3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、pthread_mutex_init、strncpy、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1167c",
@@ -607,9 +608,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1167c.c",
-      "sha256": "40c2578de5b1392784fe4b5117eb5f532f56ba41078a8238a680d134c272942e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dbb07bec9e61a74bab82e78bf9b8c0a41c220199aa8c02066cdcd7fa03de770",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、pthread_mutex_init、strncpy、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x116ec",
@@ -617,9 +619,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116ec.c",
-      "sha256": "9a8a7acdfddfe0fa35486a4a7e07d4ecbea499c14a4149eef52fbf8384f8a940",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5941798e9e5f10a28cb917ffe44dacc275705345524662286f2d6a86ac9eaf6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、s、pthread_mutex_lock、pthread_mutex_unlock、pthread_mutex_destroy；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: mutex id is null …\"；并访问全局量 LAB_00011714"
     },
     {
       "address": "0x11770",
@@ -645,9 +648,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11778.c",
-      "sha256": "a0bac7904aaf71115d954b4eb832cf1d385aed1bcabd058b8d35e1a55cda7bf6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fb880f9419eac9476d506a7d399cb569156bde8cac60d089f24869b30182290",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、pthread_mutex_init、sem_init、strncpy；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11842",
@@ -655,9 +659,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11842.c",
-      "sha256": "670d3ce8b90591b6a488cddb1e099130ceb1478d2f530f23d6aa570cd894b228",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e02bebede56331799965431cf3e2f090f46ce9822d9e6a23660dbbfca1cbebfc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、sem_destroy、pthread_mutex_unlock、pthread_mutex_destroy、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1187c",
@@ -665,9 +670,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1187c.c",
-      "sha256": "58bdd4abce9674cedec8254d43835d69eea8a5643b1813bf5def0f223109ce21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "630c841f27ed83c755d9112319edf5351aee8d2ada6de184ed71f6b9c87ee484",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 s、pthread_mutex_lock、printf、memcpy、sem_post；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: The queueId is in…\"；根据条件分支处理"
     },
     {
       "address": "0x1196c",
@@ -675,9 +681,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1196c.c",
-      "sha256": "62ed01b1039469bc1c03432c9e6e8e7db843082cae9f2788f7d8739ef320b956",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8218e44f031a292937ea49dd87e5bba099b49f9f0df9dbcacc6645d9a8ae26c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 s、pthread_mutex_lock、printf、memcpy、sem_post；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: The queueId is in…\"；根据条件分支处理"
     },
     {
       "address": "0x11a60",
@@ -685,9 +692,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a60.c",
-      "sha256": "54a741b5083fcd6126bdde0925d7e63a1619a7d28745f3c5c4a00468cdf1d173",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61903963cac04cd732b169c69b0061aaea45909fea6790a82a91a5e3d92dd8fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、sem_wait、sem_trywait、sem_timedwait、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11b90",
@@ -695,9 +703,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b90.c",
-      "sha256": "1b9d187a17b515377ddb4e2f18a5abd8ddef85529f4fe163a1655389f0651a9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ac4b64ba2b4644e13e22b5f392520855d62d07718dcfe927355a76b467880b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11bc8",
@@ -705,9 +714,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11bc8.c",
-      "sha256": "f5d812ce23ebf9d6c6fe962583cc6e48ecb85a3ac9c2856f11965fc2a80a7346",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db10e22a6ae59beefcbc6234de06b8c259a243ec2c948bb6bf66a346528522b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、s；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: The queueId is in…\"；根据条件分支处理"
     },
     {
       "address": "0x11c08",
@@ -715,9 +725,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c08.c",
-      "sha256": "6ee6400946928f4b08913bca358e19a264872c279adb5d68b886a877dd3df25c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fde7bd143eaac5f984afc9c158d052189133711619bb7e71dc7365590082043",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、s、pthread_mutex_lock；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: The queueId is in…\"；根据条件分支处理"
     },
     {
       "address": "0x11c28",
@@ -725,9 +736,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c28.c",
-      "sha256": "7c82ae35dd987002adc5c5c360e350382396b49d300ff4b99984fd5eaeea786d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f973c23fcf5a2c7d3fb9bae775182df7d9c0586e747fcb9a683c20f1191e70e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、s、pthread_mutex_unlock；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: The queueId is in…\"；根据条件分支处理"
     },
     {
       "address": "0x11c48",
@@ -735,9 +747,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c48.c",
-      "sha256": "30a05d42b3da8ce4e3c4fde1489f90943cf8f730da9df6d3d7e3dd4d482c1a07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b4dc238fae751218eb2c101c0c4ab60dd91cc8d39dfe1abfc68d1672c02cbae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、sem_init、pthread_mutex_init、strncpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11cba",
@@ -745,9 +758,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11cba.c",
-      "sha256": "30689bd935c8d7345d27222a1537c8d936644c646b0d1885f878d191e0277b94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7d8f328171fbc2e0ff188ca54478798654d47f0a965094e86eb9194909f0b06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、sem_destroy、pthread_mutex_unlock、pthread_mutex_destroy、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11d00",
@@ -755,9 +769,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d00.c",
-      "sha256": "ab19cf2f404145a6e62b7b0cfbd08ef26ba667a192c2e4448cef6ebd6cf59635",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf1aaa9392f2ade958cb2ed50be9c6e4558c87d29573ed368b4b043a675d3af8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、sem_getvalue、sem_post、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11d50",
@@ -765,9 +780,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d50.c",
-      "sha256": "34d907343c1a15d3fbcebc17853b5b60488098b4adea3efcb97e53aa830244fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c292d2b02a2e12634b0c71ae7941f15649e981b862932d85a89a1173f40a6a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、sem_wait、sem_trywait、sem_timedwait、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11df4",
@@ -784,9 +800,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11f5c.c",
-      "sha256": "2023bff1d773c0d20032906737d793e7cd36e6631320b892108a271e3c1b795e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afd5ac2d965dda23662e10e2bc4d2480a751da7160aaf85064086d4285c14ad7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、pthread_setspecific、printf、s、pthread_mutex_destroy；使用字符串 \"[gsl]to run thread cleanup\"；并访问全局量 DAT_000230f8"
     },
     {
       "address": "0x1200c",
@@ -794,9 +811,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1200c.c",
-      "sha256": "ca780f825668b1a854063b5afdaeaa72829a10fac91b88508f7af9f8c35b0842",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbcfcb71b6264eb1cba369d547a50a8f102be4dffe86c8eb035daec4c006d57c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、pthread_attr_init、strerror、s；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: pthread_attr_init…\"；并访问全局量 LAB_00012060"
     },
     {
       "address": "0x12220",
@@ -804,9 +822,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12220.c",
-      "sha256": "a164bf2d66bc600606e502cf494ff7eaa40ebd78ff4561217562103183905952",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35cb4121b89ef648c5b48bf37e05b1ea661375c5261a2704d4be12521432e78d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_exit"
     },
     {
       "address": "0x12228",
@@ -814,9 +833,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12228.c",
-      "sha256": "bb911dfb966163a7ecd340f1aa6f2c9c4351f49483c01f2f6dbbc19e8293e054",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a292a21410d878f94268b5afdf30938e74a78b713e8d5e200f071166e684547",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、s；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: ## No implement %…\"；根据条件分支处理"
     },
     {
       "address": "0x12254",
@@ -824,9 +844,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12254.c",
-      "sha256": "45ebc227f09ad25585b0302f7a9d32e905e16ab8d496465a7bb26d7b3293c923",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7caa8988b3169b7a1ff2ea306227eacde7c5df845e9822cf6a0f19beb2aea251",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 nanosleep、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x12294",
@@ -834,9 +855,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12294.c",
-      "sha256": "e5c7c2ba5c265018dd8169b78c7319df9e317fb83b64454d4ddb246f278cf5cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54be0d3380454358383ef3f9f0a7dd2f9bd2df2cd2001f796d4d0b7da751a035",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011374、DAT_000230f8"
     },
     {
       "address": "0x122a4",
@@ -871,9 +893,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122ae.c",
-      "sha256": "2a265c92d99f56f5c08edde1bfdeb89a871d5dd740693115c43cb885d75cfe19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a1b9527e80a72f9e9d2fc4f1035d5c5ffdb23639cb894f552bfd63aae78e352",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_cond_signal；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x122dc",
@@ -881,9 +904,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122dc.c",
-      "sha256": "5a5b43202073ae982236b212f91933c7c55d6d1b14e836671f05612e86a833f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eaaa1f4cfeb2578bd295117d1b81724f33d560101b67cf623f82a765009902b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、timer_create、strncpy、pthread_mutex_init；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: timer_settime,err…\"；并访问全局量 LAB_000123ec"
     },
     {
       "address": "0x12414",
@@ -900,9 +924,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x124f4.c",
-      "sha256": "ae19d41782bb7a8ae6f75920e0f56affe0d32f2b0fa1231f10c344ef673da8f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d2fd75f9b1c57a92c63e71002c806734ed5a9afc2e86fa0ccd2028f486ebd99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、timer_settime、pthread_mutex_unlock、__errno_location、printf；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: timer_settime,err…\"；根据条件分支处理"
     },
     {
       "address": "0x12550",
@@ -910,9 +935,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12550.c",
-      "sha256": "62853e6f4e63eb4014f50ddae8d142aba90949ccf17f510ba53af39f80bcbd3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13aa92cabaaf0fef1ec687f9ad5f12c4560936072da944431694887519bbfc7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、timer_settime、pthread_mutex_unlock、__errno_location、printf；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: timer_settime,err…\"；根据条件分支处理"
     },
     {
       "address": "0x125d8",
@@ -920,9 +946,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x125d8.c",
-      "sha256": "bf6ab96e657fcf4d52588cb612f5bee80982b3126369ca76f0282305bc1cd09f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a50864ddf50f6074c2a3c0fb5b41f683d76a52f097d3e4d2b42a7c6267e1f32b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、timer_settime、pthread_mutex_unlock、__errno_location、printf；使用字符串 \"[gsl][gsl]Err-%s(),line=%d: timer_settime,err…\"；根据条件分支处理"
     },
     {
       "address": "0x12664",

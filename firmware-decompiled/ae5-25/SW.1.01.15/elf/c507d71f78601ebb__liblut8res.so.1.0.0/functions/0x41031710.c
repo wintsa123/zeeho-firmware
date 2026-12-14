@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packImage、QPixmap::fromImage 的调用。
+// 功能：packPixmap：把资源头与像素数据经 packImage 生成的 QImage 用 QPixmap::fromImage 转成 QPixmap 并写入调用方提供的返回对象。
 // 名称：packPixmap
 // 地址：0x41031710
 // 组件：liblut8res.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、disableIRQinterrupts 的调用。
+// 功能：设置设备默认授权 sysfs 属性：解析整数并置位/清除设备 flags 的 0x100 位。
 // 名称：authorized_default_store
 // 地址：0xc05bf8e8
 // 组件：Linux

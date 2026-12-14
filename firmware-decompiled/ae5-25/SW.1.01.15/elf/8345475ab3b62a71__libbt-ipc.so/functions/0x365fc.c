@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pbapc_is_phonebook_downloading、bw_debug 的调用。
+// 功能：查询电话本是否正在下载，并将布尔结果写入输出参数。
 // 名称：BTPhoneMgr_isPhonebookDownloading
 // 地址：0x365fc
 // 组件：libbt-ipc.so

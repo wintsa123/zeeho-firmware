@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、QVariant::QVariant 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QComboBox::clear、QPersistentModelIndex::operator_cast_to_QModelIndex_、QVariant::QVariant、FUN_418cda0c、QVariant::~QVariant，返回处理结果。
 // 名称：clear
 // 地址：0x418ca252
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、VectorShiftRight、CARRY4、FUN_00038900、select，使用字符串 "_core_sysdep_network_recv, errno: %d, %s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001a5a4
 // 地址：0x1a5a4
 // 组件：libaiot.so

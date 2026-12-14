@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0001d3ec 是否为空。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_get_next_error_library、ERR_put_error、ERR_add_error_data、memset、RSA_new_method，使用字符串 "e_sureware.c"，并访问全局量 DAT_0001d3ec，根据条件分支处理。
 // 名称：FUN_000134b0
 // 地址：0x134b0
 // 组件：libsureware.so

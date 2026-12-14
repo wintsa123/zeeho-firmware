@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_register_service、memcpy 的调用。
+// 功能：注册 HID 设备的 L2CAP 与 SDP 服务：注册 PSM 0x11/0x13，构造含服务名的 SDP 记录并提交。
 // 名称：lib_hid_device_register_service
 // 地址：0x77c24
 // 组件：libbt-ipc.so

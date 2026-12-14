@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeregisterStream 的调用。
+// 功能：注销当前流在 ios_base 的 pword 回调并 Delete 底层 iostream，随后置空指针。
 // 名称：ReleaseStream
 // 地址：0x391d3c
 // 组件：libaws-cpp-sdk-core.so

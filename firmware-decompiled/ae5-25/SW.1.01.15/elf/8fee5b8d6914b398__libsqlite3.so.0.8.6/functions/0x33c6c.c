@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007dbd8、CARRY4、FUN_0001b9a8、__errno_location、FUN_000335c4，使用字符串 "ftruncate"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033c6c
 // 地址：0x33c6c
 // 组件：libsqlite3.so.0.8.6

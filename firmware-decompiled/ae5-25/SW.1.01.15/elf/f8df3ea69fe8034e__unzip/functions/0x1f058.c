@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorCompareEqual 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 undefined1、malloc、SUB168、FUN_00018d10、FUN_00018f0c，操作全局量 DAT_000c18ac、DAT_000d19f8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f058
 // 地址：0x1f058
 // 组件：unzip

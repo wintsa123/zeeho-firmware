@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 SetSymlinkTarget：设置、写入或发送数据；调用 AlibabaCloud::OSS::CreateSymlinkRequest::SetSymlinkTarget、allocator、std::__cxx11::string::string、ObjectMetaData::addHeader、std::__cxx11::string::~string，使用字符串 "x-oss-symlink-target"，返回处理结果。
 // 名称：SetSymlinkTarget
 // 地址：0x1dfca8
 // 组件：libalibabacloud-oss-cpp-sdk.so

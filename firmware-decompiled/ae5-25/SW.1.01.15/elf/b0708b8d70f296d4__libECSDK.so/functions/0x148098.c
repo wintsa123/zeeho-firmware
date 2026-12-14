@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSPlatformMemZero、sigaction 的调用。
+// 功能：实现 mDNSPosixListenForSignalInEventLoop：初始化、分配或创建对象并建立所需关联；调用 mDNSPlatformMemZero、sigaction、sigaddset，操作全局量 LAB_00146ce8_1、DAT_0036d4ac，返回处理结果。
 // 名称：mDNSPosixListenForSignalInEventLoop
 // 地址：0x148098
 // 组件：libECSDK.so

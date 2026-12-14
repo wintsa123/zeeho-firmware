@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rowAt、columnAt 的调用。
+// 功能：实现 indexAt：处理相关业务逻辑；调用 QTableView::indexAt、FUN_419296cc、rowAt、columnAt、FUN_4193704e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：indexAt
 // 地址：0x41937080
 // 组件：libQt5Widgets.so.5.3.2

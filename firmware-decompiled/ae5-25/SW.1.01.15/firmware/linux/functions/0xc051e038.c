@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_stack_limits、CARRY4 的调用。
+// 功能：按分区起始扇区对齐累计下层限制：取块设备队列 limits 并把分区偏移传给 blk_stack_limits 作为拓扑对齐基准。
 // 名称：bdev_stack_limits
 // 地址：0xc051e038
 // 组件：Linux

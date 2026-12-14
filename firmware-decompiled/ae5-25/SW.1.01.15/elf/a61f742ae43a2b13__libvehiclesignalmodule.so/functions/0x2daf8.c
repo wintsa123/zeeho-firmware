@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：输出 VehicleSignalModule::reverseGear 被调用的调试日志，当前实现无其他逻辑并返回 0。
 // 名称：reverseGear
 // 地址：0x2daf8
 // 组件：libvehiclesignalmodule.so

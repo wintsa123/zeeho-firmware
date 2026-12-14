@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_acquire_spin_lock 的调用。
+// 功能：实现 phy_dp_calibrate_8821c：处理相关业务逻辑；调用 printk、odm_acquire_spin_lock、odm_release_spin_lock、odm_get_current_time、_phy_dpd_calibrate_8821c，使用字符串 "%s%sRTW: [RF] [DPK] In PHY, dm->dpk_en == %x "，根据条件分支处理，读写参数对象字段。
 // 名称：phy_dp_calibrate_8821c
 // 地址：0x101a3a
 // 组件：8821cs.ko

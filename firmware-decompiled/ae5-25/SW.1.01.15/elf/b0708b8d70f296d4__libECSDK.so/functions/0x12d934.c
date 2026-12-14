@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 CarbitECSDK::LicenseManager::release、ecLog、pthread_mutex_lock、std::__throw_system_error、stopLicenseCheck，使用字符串 "INFO"，并访问全局量 LAB_0012d98a，根据条件分支处理。
 // 名称：release
 // 地址：0x12d934
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、de_get_len_safe 的调用。
+// 功能：处理 SDP ServiceSearchRequest：筛选匹配服务搜索模式的记录，生成含句柄数量、句柄列表和续读计数的事务响应。
 // 名称：sdp_handle_service_search_request
 // 地址：0x61efc
 // 组件：libbt-ipc.so

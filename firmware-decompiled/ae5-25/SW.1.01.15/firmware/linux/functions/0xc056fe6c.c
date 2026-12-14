@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap_page_range_part_0、__vunmap 的调用。
+// 功能：销毁内核虚拟映射：先检查当前页标志，必要时 unmap 页范围，再释放映射。
 // 名称：_DestoryKernelVirtualMapping
 // 地址：0xc056fe6c
 // 组件：Linux

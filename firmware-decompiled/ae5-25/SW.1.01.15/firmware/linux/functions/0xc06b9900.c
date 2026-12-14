@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、call_rcu_sched 的调用。
+// 功能：flowlabel垃圾回收：遍历全局哈希表回收无引用或过期的flowlabel，call_rcu_sched回收节点并重设GC定时器。
 // 名称：ip6_fl_gc
 // 地址：0xc06b9900
 // 组件：Linux

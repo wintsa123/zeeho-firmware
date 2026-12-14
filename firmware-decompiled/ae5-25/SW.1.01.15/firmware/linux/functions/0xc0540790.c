@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断地址 addr 是否位于通用池某 chunk 范围内：持锁遍历 chunk 比较边界，并对齐到 chunk 的 start/end 检查，返回布尔值。
 // 名称：addr_in_gen_pool
 // 地址：0xc0540790
 // 组件：Linux

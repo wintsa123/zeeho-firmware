@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 IPv4 接口 link 属性的 AF 数据大小：设备存在 in_dev 时返回 0x80，否则返回 0。
 // 名称：inet_get_link_af_size
 // 地址：0xc0677a2c
 // 组件：Linux

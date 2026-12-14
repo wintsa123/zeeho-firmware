@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、OPENSSL_LH_doall_arg 的调用。
+// 功能：实现 ENGINE_unregister_EC：清理、释放相关资源或注销对象；调用 CRYPTO_THREAD_write_lock、OPENSSL_LH_doall_arg、CRYPTO_THREAD_unlock，操作全局量 DAT_001df5b4、DAT_001dca90，根据条件分支处理。
 // 名称：ENGINE_unregister_EC
 // 地址：0xff3fc
 // 组件：libcrypto.so.1.1

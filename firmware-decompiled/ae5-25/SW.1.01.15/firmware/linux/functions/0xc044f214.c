@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、tick_do_update_jiffies64 的调用。
+// 功能：nohz 模式下的时钟事件回调：清空临近到期状态，更新 jiffies 和进程统计，并推进调度 hrtimer、重新编程下一次 tick。
 // 名称：tick_nohz_handler
 // 地址：0xc044f214
 // 组件：Linux

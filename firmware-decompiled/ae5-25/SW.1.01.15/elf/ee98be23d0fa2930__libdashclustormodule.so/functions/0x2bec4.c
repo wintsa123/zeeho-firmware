@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：记录 960 设备2连接状态（写 this[0x433]）并发出 m_signal_mbtDevice2ConStatus。
 // 名称：dashclustorModule_recBtDevice2ConStatus
 // 地址：0x2bec4
 // 组件：libdashclustormodule.so

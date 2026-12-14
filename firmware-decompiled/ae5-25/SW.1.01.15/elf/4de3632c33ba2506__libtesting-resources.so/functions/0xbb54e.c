@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeInMillis 的调用。
+// 功能：将 --gtest_random_seed 配置值归一化为 1..99999 的随机种子，0 时取当前时间。
 // 名称：GetRandomSeedFromFlag
 // 地址：0xbb54e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、__devinet_sysctl_unregister 的调用。
+// 功能：退出 IPv4 地址配置 net 命名空间：注销 net+0x120 的 devinet sysctl 表并释放表参数，__devinet_sysctl_unregister 注销 net->devconf_all 与 devconf_default(偏移 +0x138/+0x134)，最后 kfree 两个 per-net devconf 结构。
 // 名称：devinet_exit_net
 // 地址：0xc06cc5e8
 // 组件：Linux

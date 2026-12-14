@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kmem_cache_free 的调用。
+// 功能：释放外置名字 dentry：通过 container_of 从 dentry 找到 external_name 对象，kfree 归还名字对象并用 kmem_cache_free 归还 dentry slab。
 // 名称：__d_free_external
 // 地址：0xc04a00b4
 // 组件：Linux

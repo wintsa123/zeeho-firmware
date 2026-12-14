@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：为新 skb 设置初始 TSO 分段数与 gso_size，并维护分片计数。
 // 名称：tcp_init_tso_segs
 // 地址：0xc0666638
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、mmap_init 的调用。
+// 功能：创建进程管理所需 slab 缓存：sighand_cache、signal_cache、files_cache、fs_cache、mm_struct、vm_area_struct，并调用 mmap_init、nsproxy_cache_init 完成配套初始化。
 // 名称：proc_caches_init
 // 地址：0xc07e2476
 // 组件：Linux

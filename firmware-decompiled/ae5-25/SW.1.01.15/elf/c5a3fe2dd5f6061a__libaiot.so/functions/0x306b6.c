@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_bitlen、mbedtls_mpi_init 的调用。
+// 功能：实现 mbedtls_mpi_write_string：设置、写入或发送数据；调用 mbedtls_mpi_bitlen、mbedtls_mpi_init、mbedtls_mpi_copy、FUN_00030648、mbedtls_mpi_free，使用字符串 "0123456789ABCDEF"，并访问全局量 LAB_00030732，根据条件分支处理。
 // 名称：mbedtls_mpi_write_string
 // 地址：0x306b6
 // 组件：libaiot.so

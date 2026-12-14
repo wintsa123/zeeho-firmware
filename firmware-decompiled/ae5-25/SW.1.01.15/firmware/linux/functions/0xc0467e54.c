@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__get_free_pages 的调用。
+// 功能：按字节数分配页：用 LZCOUNT 计算所需 order 后调用 __get_free_pages，并调用 make_alloc_exact 拆分释放多余页。
 // 名称：alloc_pages_exact
 // 地址：0xc0467e54
 // 组件：Linux

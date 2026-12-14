@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kthread_insert_work 的调用。
+// 功能：kthread 延迟工作定时器回调：校验定时器所属 work 的状态，到期后将 work 插入 worker 队列并唤醒线程。
 // 名称：kthread_delayed_work_timer_fn
 // 地址：0xc042fc2c
 // 组件：Linux

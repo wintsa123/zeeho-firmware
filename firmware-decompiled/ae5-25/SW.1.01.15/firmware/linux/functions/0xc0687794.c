@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_diag_lock_handler、mutex_unlock 的调用。
+// 功能：执行inet_diag dump：调用handler的dump回调遍历socket，使用后解锁handler。
 // 名称：__inet_diag_dump
 // 地址：0xc0687794
 // 组件：Linux

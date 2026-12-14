@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的等待路径（nand_wait_ready），调用 _cond_resched。
+// 功能：等待 NAND 芯片就绪：循环检查 READY 状态位，在超时时间内允许调度，超时则返回错误。
 // 名称：nand_wait_ready
 // 地址：0xc05aeed8
 // 组件：Linux

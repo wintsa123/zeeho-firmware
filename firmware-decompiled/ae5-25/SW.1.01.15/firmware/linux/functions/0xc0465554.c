@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把单个释放页归还 buddy 空闲列表：按 pageblock migratetype 选择列表，更新 zone 的 free_area 计数并挂链。
 // 名称：free_one_page
 // 地址：0xc0465554
 // 组件：Linux

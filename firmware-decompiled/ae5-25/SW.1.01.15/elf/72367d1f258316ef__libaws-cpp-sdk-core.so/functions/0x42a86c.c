@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：请求切换协议：检查待发送流链表是否为空，为空则置协议切换标志与错误码基准 0x80b 并返回 0；仍有待处理流时记录日志并返回错误码 0x26
 // 名称：FUN_0042a86c
 // 地址：0x42a86c
 // 组件：libaws-cpp-sdk-core.so

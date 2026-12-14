@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、tc_fill_qdisc 的调用。
+// 功能：构造并发送 qdisc 变更通知：分配 skb，先填充新 qdisc 的 RTM_NEWQDISC 消息、再按条件填充旧 qdisc 的 RTM_DELQDISC 消息，最后通过 rtnetlink_send 广播；分配失败返回 -ENOBUFS。
 // 名称：qdisc_notify.constprop.0
 // 地址：0xc063f498
 // 组件：Linux

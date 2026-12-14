@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkReadHead、CIDME_GetCidcbWithHandle 的调用。
+// 功能：实现 CH_DataRx：处理相关业务逻辑；调用 CsrMblkReadHead、CIDME_GetCidcbWithHandle、CsrMblkGetLength、dm_acl_is_ble、SIGH_SignalReceive，操作全局量 LAB_0026d14e、LAB_0026d240，根据条件分支处理，读写参数对象字段。
 // 名称：CH_DataRx
 // 地址：0x26d124
 // 组件：libGbtsTask.so

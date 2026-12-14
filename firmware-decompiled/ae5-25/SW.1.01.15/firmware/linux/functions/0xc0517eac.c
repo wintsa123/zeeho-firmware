@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_page_to_iter、__free_pages 的调用。
+// 功能：结束拷贝式用户 bio：读方向把 bvec 页内容通过 copy_page_to_iter 复制回用户 iovec，失败返回 -EFAULT；随后释放所有临时页、私有 map_data 和 bio 引用。
 // 名称：bio_uncopy_user
 // 地址：0xc0517eac
 // 组件：Linux

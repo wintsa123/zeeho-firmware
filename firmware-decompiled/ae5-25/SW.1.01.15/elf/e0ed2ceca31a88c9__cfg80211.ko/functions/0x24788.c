@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、nla_parse 的调用。
+// 功能：实现 nl80211_testmode_dump：输出日志或调试信息；调用 rtnl_lock、nla_parse、FUN_000241b0、cfg80211_rdev_by_wiphy_idx、genlmsg_put，使用字符串 "include/net/netlink.h"，并访问全局量 DAT_000353cc，根据条件分支处理。
 // 名称：nl80211_testmode_dump
 // 地址：0x24788
 // 组件：cfg80211.ko

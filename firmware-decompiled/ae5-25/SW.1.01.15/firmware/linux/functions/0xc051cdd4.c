@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sysfs 写队列写缓存策略：解析 write back、write through 或 none，置位或清除 WRITE_CACHE/FUA 标志，非法输入返回 -EINVAL。
 // 名称：queue_wc_store
 // 地址：0xc051cdd4
 // 组件：Linux

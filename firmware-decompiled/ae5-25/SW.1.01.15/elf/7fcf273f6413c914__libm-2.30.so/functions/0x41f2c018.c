@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SUB84 的调用。
+// 功能：实现 log2：输出日志或调试信息；调用 CARRY4、FUN_41f40188、FUN_41f401bc、VectorSignedToFloat，操作全局量 DAT_41f62058、DAT_41f624f0，根据条件分支处理，返回处理结果。
 // 名称：log2
 // 地址：0x41f2c018
 // 组件：libm-2.30.so

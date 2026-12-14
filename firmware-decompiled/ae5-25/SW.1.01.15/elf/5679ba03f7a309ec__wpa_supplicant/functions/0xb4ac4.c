@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000200aa、FUN_000204c8、memcmp、__ctype_b_loc，使用字符串 "P2PS: CPT name list is too long, expected up …"，并访问全局量 DAT_00142a52，根据条件分支处理。
 // 名称：FUN_000b4ac4
 // 地址：0xb4ac4
 // 组件：wpa_supplicant

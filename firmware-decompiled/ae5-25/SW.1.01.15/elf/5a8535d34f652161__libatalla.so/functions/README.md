@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 58 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 58 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10dcc → 0x1102c → 0x11e64 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11bc0 → 0x11bd0 → 0x11144 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -64,13 +64,13 @@
 | [0x11008](0x11008.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1102c](0x1102c.c) | `FUN_0001102c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x110dc](0x110dc.c) | `_FINI_0` | ELF 退出清理，0x1a440 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10ff0 调用 \_\_cxa\_finalize，再调用 0x1102c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x11144](0x11144.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x1118c](0x1118c.c) | `FUN_0001118c` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x11214](0x11214.c) | `FUN_00011214` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11454](0x11454.c) | `FUN_00011454` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x11678](0x11678.c) | `FUN_00011678` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11a38](0x11a38.c) | `FUN_00011a38` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11b1c](0x11b1c.c) | `FUN_00011b1c` | 功能未能确认；可见对 BN\_init、BN\_mod\_mul 的调用。 | 待确认 | — |
-| [0x11bc0](0x11bc0.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x11bd0](0x11bd0.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x11144](0x11144.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001a124，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1118c](0x1118c.c) | `FUN_0001118c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_free、ERR\_unload\_strings，操作全局量 DAT\_0001a444、DAT\_0001a328，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11214](0x11214.c) | `FUN_00011214` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_free、BUF\_strdup，使用字符串 "e\_atalla.c"，并访问全局量 DAT\_0001a448，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11454](0x11454.c) | `FUN_00011454` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DSO\_load、ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_bind\_func、DSO\_free，使用字符串 "atasi"，并访问全局量 DAT\_0001a44c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11678](0x11678.c) | `FUN_00011678` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_CTX\_start、BN\_CTX\_get、bn\_expand2，使用字符串 "e\_atalla.c"，并访问全局量 DAT\_0001a44c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11a38](0x11a38.c) | `FUN_00011a38` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、FUN\_00011678，使用字符串 "e\_atalla.c"，并访问全局量 DAT\_0001a44c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11b1c](0x11b1c.c) | `FUN_00011b1c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN\_init、FUN\_00011678、BN\_mod\_mul、BN\_free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11bc0](0x11bc0.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11bd0](0x11bd0.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "atalla"，并访问全局量 DAT\_0001a3b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11e64](0x11e64.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

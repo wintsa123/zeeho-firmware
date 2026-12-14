@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mempool_alloc 的调用。
+// 功能：按向量数量从分级 slab 缓存或 bvec mempool 分配 bvec 数组：按 1、4、16、64、128 等档位选择缓存并记录编码后的池编号，常规缓存失败且允许回收时回退 mempool。
 // 名称：bvec_alloc
 // 地址：0xc0517b00
 // 组件：Linux

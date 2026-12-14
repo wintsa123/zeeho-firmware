@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rl64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_skip、avio_rl64、avformat_new_stream、avio_seek、FUN_00048ef8，使用字符串 "unknown format version"，并访问全局量 DAT_000ae028，根据条件分支处理。
 // 名称：FUN_00035918
 // 地址：0x35918
 // 组件：libavformat.so.56.15.102

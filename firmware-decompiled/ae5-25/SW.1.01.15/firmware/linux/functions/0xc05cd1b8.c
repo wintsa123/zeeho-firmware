@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_stor_reset_common.constprop.0），调用 usb_stor_control_msg、init_wait_entry、prepare_to_wait_event。
+// 功能：usb-storage 复位公共流程：发送复位控制请求、轮询等待设备就绪标志，必要时清除端点 halt。
 // 名称：usb_stor_reset_common.constprop.0
 // 地址：0xc05cd1b8
 // 组件：Linux

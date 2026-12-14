@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：ERTM 重传定时器回调：在目标信道置重传标志、重置发送记录并重新安排重传定时器。
 // 名称：FUN_0005f658
 // 地址：0x5f658
 // 组件：libbt-ipc.so

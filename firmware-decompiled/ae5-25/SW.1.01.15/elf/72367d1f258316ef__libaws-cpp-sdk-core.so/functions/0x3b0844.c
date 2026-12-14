@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造 CRT SigV4 HTTP 请求签名器共享对象，返回 shared_ptr。
 // 名称：MakeShared<Aws::Crt::Auth::Sigv4HttpRequestSigner>
 // 地址：0x3b0844
 // 组件：libaws-cpp-sdk-core.so

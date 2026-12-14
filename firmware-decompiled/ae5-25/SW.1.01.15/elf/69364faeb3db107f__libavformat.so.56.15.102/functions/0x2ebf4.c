@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl16、avio_r8 的调用。
+// 功能：实现 avio_rl24：处理相关业务逻辑；调用 avio_rl16、avio_r8，返回处理结果。
 // 名称：avio_rl24
 // 地址：0x2ebf4
 // 组件：libavformat.so.56.15.102

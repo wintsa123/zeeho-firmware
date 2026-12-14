@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_IncreaseScanDeviceNum：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，使用常量 0x44f0、0xa388，返回处理结果。
 // 名称：hal_btcoex_IncreaseScanDeviceNum
 // 地址：0xa98e0
 // 组件：8733bs.ko

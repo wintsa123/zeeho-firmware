@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_enable_ex：中止执行流程或报告断言失败；调用 spbt::SPBlueToothImpl::BTSrv_enable_ex、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、abort、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_enable_ex"，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_enable_ex
 // 地址：0x32760
 // 组件：libspbluetooth.so

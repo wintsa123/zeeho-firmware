@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shift_buffer、cosineModulateSynth4 的调用。
+// 功能：4 子带 SBC 合成：按块移位历史缓冲、执行余弦调制与 40 点合成窗，输出 PCM 样本。
 // 名称：OI_SBC_SynthFrame_4SB
 // 地址：0x7ed44
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、memcpy 的调用。
+// 功能：实现 RSA_padding_check_none：检查条件或比较数据并返回判断结果；调用 ERR_put_error、memset、memcpy，使用字符串 "rsa_none.c"，根据条件分支处理，返回处理结果。
 // 名称：RSA_padding_check_none
 // 地址：0x1caad4
 // 组件：libECSDK.so

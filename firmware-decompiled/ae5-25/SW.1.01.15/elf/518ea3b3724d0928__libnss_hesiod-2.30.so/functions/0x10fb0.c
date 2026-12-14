@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __res_mkquery、__res_send 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __res_mkquery、__res_send、coprocessor_movefromRt、__dn_skipname、malloc，操作全局量 LAB_00011026、LAB_00011114，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00010fb0
 // 地址：0x10fb0
 // 组件：libnss_hesiod-2.30.so

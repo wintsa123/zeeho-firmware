@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：解析AF_PACKET发送的virtio_net元数据：按vnet_hdr设置gso类型与校验和字段并返回错误。
 // 名称：__packet_snd_vnet_parse
 // 地址：0xc06c0360
 // 组件：Linux

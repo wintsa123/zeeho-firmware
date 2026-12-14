@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_change_carrier 的调用。
+// 功能：修改设备 carrier 状态：仅在 netif_running 时将新状态转成布尔传给 dev_change_carrier，否则返回 -EINVAL。
 // 名称：change_carrier
 // 地址：0xc063b130
 // 组件：Linux

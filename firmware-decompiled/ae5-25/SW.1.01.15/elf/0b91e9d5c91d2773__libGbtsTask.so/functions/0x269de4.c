@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 sm_find_by_tbdaddr_and_trans：查询、读取或获取所需数据；调用 dm_acl_find_by_tbdaddr_acl_type、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_find_by_tbdaddr_and_trans
 // 地址：0x269de4
 // 组件：libGbtsTask.so

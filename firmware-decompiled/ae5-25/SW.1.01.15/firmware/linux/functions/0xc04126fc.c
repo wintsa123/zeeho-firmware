@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_contiguous、__dma_remap 的调用。
+// 功能：CMA 分配器释放：若为 remap 型则先解除映射，再调用 dma_release_from_contiguous
 // 名称：cma_allocator_free
 // 地址：0xc04126fc
 // 组件：Linux

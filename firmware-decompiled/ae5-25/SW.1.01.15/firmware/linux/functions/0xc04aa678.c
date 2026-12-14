@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：打开 simple_attr 文件：从 _DAT_c08424b0 缓存分配 attr 结构，保存 show/set 回调(param_3/param_4)、inode->i_private 数据(0x120)与私有参数，__mutex_init 初始化 attr->mutex，把结构挂到 file->private_data(0x78)，调用 nonseekable_open 禁止 lseek 并返回其结果；分配失败返回 -ENOMEM。
 // 名称：simple_attr_open
 // 地址：0xc04aa678
 // 组件：Linux

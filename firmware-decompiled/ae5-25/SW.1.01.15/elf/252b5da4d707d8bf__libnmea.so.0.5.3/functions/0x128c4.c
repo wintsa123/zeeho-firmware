@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x84 处的操作。
+// 功能：实现 nmea_igen_static_reset：清理、释放相关资源或注销对象；读写参数对象字段，使用常量 0x10e。
 // 名称：nmea_igen_static_reset
 // 地址：0x128c4
 // 组件：libnmea.so.0.5.3

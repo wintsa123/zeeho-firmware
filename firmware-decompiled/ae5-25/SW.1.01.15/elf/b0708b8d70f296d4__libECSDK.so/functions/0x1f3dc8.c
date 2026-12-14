@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_delete、sk_num 的调用。
+// 功能：实现 OBJ_NAME_remove：清理、释放相关资源或注销对象；调用 lh_delete、sk_num、sk_value、CRYPTO_free，操作全局量 DAT_00372c58、DAT_00372c54，根据条件分支处理，返回处理结果。
 // 名称：OBJ_NAME_remove
 // 地址：0x1f3dc8
 // 组件：libECSDK.so

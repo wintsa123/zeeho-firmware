@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintDescriptor、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 PrintMessageDescriptors：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintMessageDescriptors、PrintDescriptor、google::protobuf::io::Printer::Print，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PrintMessageDescriptors
 // 地址：0x6e858
 // 组件：libprotoc.so.8.0.0

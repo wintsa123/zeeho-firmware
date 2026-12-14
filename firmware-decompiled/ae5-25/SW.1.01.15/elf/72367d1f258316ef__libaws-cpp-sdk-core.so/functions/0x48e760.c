@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在 server_psk 扩展写入服务端选中的 PSK 身份索引
 // 名称：FUN_0048e760
 // 地址：0x48e760
 // 组件：libaws-cpp-sdk-core.so

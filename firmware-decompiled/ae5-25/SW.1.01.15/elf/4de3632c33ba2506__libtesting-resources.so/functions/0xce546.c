@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_default_n_1<true>::__uninit_default_n，对 n 个 EditType 默认初始化并返回尾指针。
 // 名称：__uninitialized_default_n<testing::internal::edit_distance::EditType*,unsigned_int>
 // 地址：0xce546
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：在 pagefault_disable 的用户访问上下文中执行 futex 原子 cmpxchg，将比较/交换后的旧值写到输出参数并返回操作状态。
 // 名称：cmpxchg_futex_value_locked
 // 地址：0xc044fd4c
 // 组件：Linux

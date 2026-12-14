@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msecsTo、__aeabi_ldivmod 的调用。
+// 功能：实现 secsTo：处理相关业务逻辑；调用 QDateTime::secsTo、msecsTo、__aeabi_ldivmod，返回处理结果。
 // 名称：secsTo
 // 地址：0x414f366e
 // 组件：libQt5Core.so.5.3.2

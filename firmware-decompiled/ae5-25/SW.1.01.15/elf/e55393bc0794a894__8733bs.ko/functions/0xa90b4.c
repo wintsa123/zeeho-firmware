@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EXhalbtcoutsrc_CoexTimerCheck、rtw_btc_ex_timerup_notify 的调用。
+// 功能：实现 EXhalbtcoutsrc_status_monitor：处理相关业务逻辑；调用 EXhalbtcoutsrc_CoexTimerCheck、rtw_btc_ex_timerup_notify、EXhalbtcoutsrc_WLStatusCheck、rtw_btc_ex_wl_status_change_notify、rtw_btc_ex_periodical，根据条件分支处理。
 // 名称：EXhalbtcoutsrc_status_monitor
 // 地址：0xa90b4
 // 组件：8733bs.ko

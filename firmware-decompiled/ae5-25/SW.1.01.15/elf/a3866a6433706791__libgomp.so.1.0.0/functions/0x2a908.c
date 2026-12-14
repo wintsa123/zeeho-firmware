@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOMP_target_data：处理相关业务逻辑；调用 FUN_0002a118、FUN_00028854、coprocessor_movefromRt、FUN_00025344，操作全局量 DAT_000421d0，根据条件分支处理，读写参数对象字段。
 // 名称：GOMP_target_data
 // 地址：0x2a908
 // 组件：libgomp.so.1.0.0

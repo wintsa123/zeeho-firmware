@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、__assert_fail 的调用。
+// 功能：初始化组件注册表：加锁并清空就绪标志/组件表，为后续注册准备全局状态。
 // 名称：InitComponentRegistry
 // 地址：0x38c270
 // 组件：libaws-cpp-sdk-core.so

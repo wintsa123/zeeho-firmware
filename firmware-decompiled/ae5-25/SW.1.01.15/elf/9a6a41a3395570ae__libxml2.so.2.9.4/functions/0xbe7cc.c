@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlFreePattern 的调用。
+// 功能：实现 xmlPatterncompile：处理相关业务逻辑；调用 xmlStrndup、xmlFreePattern、FUN_000bd6cc、FUN_000bd8b0、xmlDictReference，操作全局量 LAB_000bef86、LAB_000bed0e，按多分支选择处理路径，包含循环遍历。
 // 名称：xmlPatterncompile
 // 地址：0xbe7cc
 // 组件：libxml2.so.2.9.4

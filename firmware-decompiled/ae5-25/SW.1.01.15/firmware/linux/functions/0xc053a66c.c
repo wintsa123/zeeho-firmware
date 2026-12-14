@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sanity、get_pages_array 的调用。
+// 功能：类似 iov_iter_get_pages 但由函数内部自动分配页数组：估算页数后调用 get_pages_array，再锁定用户页或取 pipe 页；失败时 kvfree 页数组并返回错误码。
 // 名称：iov_iter_get_pages_alloc
 // 地址：0xc053a66c
 // 组件：Linux

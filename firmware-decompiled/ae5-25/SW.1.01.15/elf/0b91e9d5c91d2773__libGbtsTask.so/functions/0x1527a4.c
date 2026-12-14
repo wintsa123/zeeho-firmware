@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPacCmSdsRegisterReqHandler 的调用。
+// 功能：实现 CsrBtPacCmSdsRegistertCfmHandler：处理相关业务逻辑；调用 block、CsrBtPacCmSdsRegisterReqHandler，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtPacCmSdsRegistertCfmHandler
 // 地址：0x1527a4
 // 组件：libGbtsTask.so

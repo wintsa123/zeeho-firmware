@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_pton、__errno_location 的调用。
+// 功能：实现 thunk_FUN_0019d240：处理相关业务逻辑；调用 inet_pton、FUN_001b1204、memset、FUN_00195738、FUN_001a1ea8，使用字符串 "%d"，并访问全局量 DAT_003624ec，根据条件分支处理。
 // 名称：thunk_FUN_0019d240
 // 地址：0x1b0a08
 // 组件：libECSDK.so

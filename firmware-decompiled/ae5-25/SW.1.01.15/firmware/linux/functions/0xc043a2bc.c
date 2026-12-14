@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：atomic_t 等待回调：仅当 key 匹配且 atomic_t 值已为 0 时调用 default_wake_function 唤醒并把等待节点移出队列。
 // 名称：wake_atomic_t_function
 // 地址：0xc043a2bc
 // 组件：Linux

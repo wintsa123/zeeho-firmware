@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_BuildDataWriteCfm 的调用。
+// 功能：实现 CH_AbortElement：处理异常、断言或终止执行流程；调用 CsrPmemAlloc、L2CA_BuildDataWriteCfm、L2CA_PutMessage、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CH_AbortElement
 // 地址：0x26d470
 // 组件：libGbtsTask.so

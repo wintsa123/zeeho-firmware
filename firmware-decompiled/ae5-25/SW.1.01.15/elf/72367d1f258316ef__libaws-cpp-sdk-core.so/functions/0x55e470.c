@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：带推测执行防护的字节游标推进：长度不足时通过 aws_nospec_mask 掩码清零游标与返回切片，足够时前移指针并返回已消费部分。
 // 名称：aws_byte_cursor_advance_nospec
 // 地址：0x55e470
 // 组件：libaws-cpp-sdk-core.so

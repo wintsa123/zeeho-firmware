@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol 的调用。
+// 功能：解析并写入 int 类型设备属性：用 simple_strtol 按 base 0 转换，输入无数字则报 -EINVAL。
 // 名称：device_store_int
 // 地址：0xc0582cd8
 // 组件：Linux

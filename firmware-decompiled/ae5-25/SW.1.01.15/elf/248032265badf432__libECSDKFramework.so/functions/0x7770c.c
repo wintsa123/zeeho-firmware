@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StreamWriterBuilder::StreamWriterBuilder、hasComment 的调用。
+// 功能：Json::Value::toStyledString：用默认 StreamWriterBuilder 的 writeString 序列化 Value，若含注释则在结果前加换行，最后补齐结尾换行。
 // 名称：toStyledString[abi:cxx11]
 // 地址：0x7770c
 // 组件：libECSDKFramework.so

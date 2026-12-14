@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateArray、GetLength 的调用。
+// 功能：JsonValue::AsArray：把 JsonValue 重建为 cJSON 数组并用传入 Aws::Array<JsonValue> 填充元素。（参数：Aws::Utils::Array<Aws::Utils::Json::JsonValue> const&）
 // 名称：AsArray
 // 地址：0x368e58
 // 组件：libaws-cpp-sdk-core.so

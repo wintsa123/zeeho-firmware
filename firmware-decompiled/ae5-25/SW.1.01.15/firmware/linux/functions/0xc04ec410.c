@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_workdir、warn_slowpath_null 的调用。
+// 功能：复制单个下层对象到 upper：校验 workdir、锁住 workdir 与父目录，若 upper 不存在则创建同类型真实对象（普通文件复制数据、符号链接复制目标），复制 xattr/属性/时间戳并把新 dentry 实例化到 overlay。
 // 名称：ovl_copy_up_one
 // 地址：0xc04ec410
 // 组件：Linux

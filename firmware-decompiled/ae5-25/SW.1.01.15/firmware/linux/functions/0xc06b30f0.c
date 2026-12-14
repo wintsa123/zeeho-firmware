@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在设备上增加IPv6组播组：RTNL持锁校验，查找mc_list或分配新mc条目并初始化地址、地址类型与定时器，挂链后调用igmp6_group_added，已存在则递增引用。
 // 名称：ipv6_dev_mc_inc
 // 地址：0xc06b30f0
 // 组件：Linux

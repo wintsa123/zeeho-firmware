@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io_schedule_timeout 的调用。
+// 功能：位等待的 IO 睡眠动作(bit_wait_io)：调用 io_schedule_timeout(0x7fffffff) 进入带 IO 计数的长等待，醒来后同样按唤醒模式与任务 thread_info flags 判断是否因信号返回 -EINTR(-4)，否则返回0。
 // 名称：bit_wait_io
 // 地址：0xc06cd524
 // 组件：Linux

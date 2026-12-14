@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、SPWifiEventListenerImpl::registApEventListener 的调用。
+// 功能：实现 registApEventListener：中止执行流程或报告断言失败；调用 spnetwork::SPWifiManagerImpl::registApEventListener、FUN_00015e20、__assert_fail、SPWifiEventListenerImpl::registApEventListener、FUN_00015f04，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：registApEventListener
 // 地址：0x16f28
 // 组件：libspwifi_manager.so.1.11.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的归还路径（yaffs_put_chunk_in_file），调用 software_udf、yaffs_chunk_del_part_0、yaffs_add_find_tnode_0。
+// 功能：把 chunk 记录进文件映射：type 1 通过 yaffs_add_find_tnode_0 建立 tnode 映射并替换/删除旧 chunk，其他对象类型直接删除旧 chunk；同时维护文件的 chunk 计数。
 // 名称：yaffs_put_chunk_in_file
 // 地址：0xc04f208c
 // 组件：Linux

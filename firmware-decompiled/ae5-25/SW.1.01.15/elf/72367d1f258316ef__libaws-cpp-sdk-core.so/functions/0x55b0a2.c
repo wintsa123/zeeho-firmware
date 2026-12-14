@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_byte_buf_write_to_capacity。
+// 功能：返回两个无符号数中的较小值。
 // 名称：FUN_0055b0a2
 // 地址：0x55b0a2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的传输路径（usb_stor_bulk_transfer_sglist.part.0），调用 usb_sg_init、usb_sg_cancel、usb_sg_wait。
+// 功能：用 usb_sg 接口对 scatterlist 做批量传输：初始化 SG 请求、设置传输中标志、等待完成或取消，并翻译结果。
 // 名称：usb_stor_bulk_transfer_sglist.part.0
 // 地址：0xc05cce64
 // 组件：Linux

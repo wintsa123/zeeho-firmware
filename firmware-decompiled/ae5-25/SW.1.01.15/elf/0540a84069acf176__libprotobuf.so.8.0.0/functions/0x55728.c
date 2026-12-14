@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::Mutex、GoogleOnceInitImpl 的调用。
+// 功能：实现 InitLogSilencerCount：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::InitLogSilencerCount、operator_new、Mutex::Mutex、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0，操作全局量 DAT_000c1318、PTR__FunctionClosure0_000becbc，根据条件分支处理，读写参数对象字段。
 // 名称：InitLogSilencerCount
 // 地址：0x55728
 // 组件：libprotobuf.so.8.0.0

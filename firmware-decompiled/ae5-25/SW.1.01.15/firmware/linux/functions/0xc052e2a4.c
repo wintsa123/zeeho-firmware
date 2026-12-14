@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在模块 __bug_table 中按异常地址查找对应 bug_entry
 // 名称：find_bug.part.0
 // 地址：0xc052e2a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator 的调用。
+// 功能：allocator_traits<StlAllocator<char>>::_S_select：用源 allocator 构造并返回一个 StlAllocator<char> 副本。
 // 名称：_S_select<Aws::Crt::StlAllocator<char>const>
 // 地址：0x401134
 // 组件：libaws-cpp-sdk-core.so

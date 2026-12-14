@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 sdp_free_downstream_primitive：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0028414e，根据条件分支处理，读写参数对象字段。
 // 名称：sdp_free_downstream_primitive
 // 地址：0x28410c
 // 组件：libGbtsTask.so

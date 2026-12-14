@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、platform_device_register 的调用。
+// 功能：注册 CFCP 按键平台设备及驱动；设备注册失败时打印错误码并返回。
 // 名称：cfcp_keypad_init
 // 地址：0xc06161ac
 // 组件：Linux

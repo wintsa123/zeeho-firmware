@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nlmsg_append 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nla_nest_start、nlmsg_append、rtnl_link_fill_info、nla_nest_end，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0003c13c
 // 地址：0x3c13c
 // 组件：libnl-route-3.so.200.26.0

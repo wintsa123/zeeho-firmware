@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、__dev_get_by_name 的调用。
+// 功能：解析启动设备基础参数：用 sprintf 拼出 name+index 后查询已注册设备，找到返回 1；否则遍历 netdev_boot_setup 表按名称匹配并返回其保存的 base 值，未匹配返回 0。
 // 名称：netdev_boot_base
 // 地址：0xc06282ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放动态分配的链接目标缓冲区(kfree 路径)：对小于 0x11 的特殊指针直接忽略；否则由指针换算出页/页描述符，检查页标志位(compound_head 低位)并修正指针，最终调用 ___cache_free 归还从 slab 缓存分配的对象。
 // 名称：kfree_link
 // 地址：0xc04aa6e8
 // 组件：Linux

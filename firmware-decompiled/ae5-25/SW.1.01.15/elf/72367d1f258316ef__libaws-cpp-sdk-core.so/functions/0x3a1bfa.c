@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2b46。
+// 功能：从 AdjustClockSkew 回调捕获区取出上下文指针。
 // 名称：FUN_003a1bfa
 // 地址：0x3a1bfa
 // 组件：libaws-cpp-sdk-core.so

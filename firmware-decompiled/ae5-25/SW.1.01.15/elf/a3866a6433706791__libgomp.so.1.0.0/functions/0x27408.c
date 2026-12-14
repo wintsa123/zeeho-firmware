@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00025b20、FUN_00026e00、builtin_strncpy、memcpy、FUN_00026f24，使用字符串 "/sys/devices/system/cpu/cpu"，并访问全局量 DAT_00042498，根据条件分支处理。
 // 名称：FUN_00027408
 // 地址：0x27408
 // 组件：libgomp.so.1.0.0

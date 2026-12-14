@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rtnl_unlock 的调用。
+// 功能：实现 nl80211_post_doit：设置、写入或发送数据；调用 disableIRQinterrupts、rtnl_unlock、__memzero，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_post_doit
 // 地址：0x227d0
 // 组件：cfg80211.ko

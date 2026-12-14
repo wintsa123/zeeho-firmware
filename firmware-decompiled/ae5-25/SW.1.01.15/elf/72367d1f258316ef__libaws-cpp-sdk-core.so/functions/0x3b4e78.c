@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造输出文件流 ofstream，把文件路径与打开模式转发给构造函数，返回 shared_ptr。
 // 名称：MakeShared<std::ofstream,char_const*,std::_Ios_Openmode>
 // 地址：0x3b4e78
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：按 / 切分输入路径，去掉空段并处理相对路径标记，将各段追加到 URI 路径段 vector
 // 名称：AddPathSegments<std::__cxx11::string>
 // 地址：0x325094
 // 组件：libaws-cpp-sdk-core.so

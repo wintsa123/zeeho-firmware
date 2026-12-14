@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__isolate_free_page 的调用。
+// 功能：隔离 pageblock 内的空闲页：遍历 PFN 调 __isolate_free_page 并加入空闲链表，更新跳过标志。
 // 名称：isolate_freepages_block
 // 地址：0xc047712c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、clocksource_unbind 的调用。
+// 功能：注销 clocksource：加锁后调用 clocksource_unbind 处理当前/空闲状态，再从全局 clocksource 链表移除并释放名称。
 // 名称：clocksource_unregister
 // 地址：0xc044bee8
 // 组件：Linux

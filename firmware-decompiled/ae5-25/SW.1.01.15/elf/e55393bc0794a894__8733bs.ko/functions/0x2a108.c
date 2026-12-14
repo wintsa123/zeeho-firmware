@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_ie 的调用。
+// 功能：实现 rtw_update_ht_cap：设置、写入或发送数据；调用 printk、rtw_get_ie、hal_chk_bw_cap、set_mcs_rate_by_mask、s，使用字符串 "%s%sRTW: +rtw_update_ht_cap() "，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_update_ht_cap
 // 地址：0x2a108
 // 组件：8733bs.ko

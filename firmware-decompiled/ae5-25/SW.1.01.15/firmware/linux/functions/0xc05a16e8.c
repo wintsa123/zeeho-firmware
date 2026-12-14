@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags、sd_print_result 的调用。
+// 功能：启动/停止磁盘：构造 START STOP UNIT CDB（按参数选择启动或停转并考虑设备电源状态），发送命令，失败时打印结果与 sense 头。
 // 名称：sd_start_stop_device
 // 地址：0xc05a16e8
 // 组件：Linux

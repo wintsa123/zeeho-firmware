@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：调用底层 akcipher 算法的 exit 回调（相对偏移 -0x20）清理 tfm 上下文。
 // 名称：crypto_akcipher_exit_tfm
 // 地址：0xc0509624
 // 组件：Linux

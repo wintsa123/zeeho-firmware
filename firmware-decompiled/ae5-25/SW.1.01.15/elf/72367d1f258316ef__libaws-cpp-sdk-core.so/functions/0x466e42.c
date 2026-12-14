@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 socket 当前是否处于打开状态
 // 名称：aws_socket_is_open
 // 地址：0x466e42
 // 组件：libaws-cpp-sdk-core.so

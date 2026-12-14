@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMetaMethod::fromSignalImpl 的调用。
+// 功能：实现 disconnectNotify：清理、释放相关资源或注销对象；调用 QDBusConnectionInterface::disconnectNotify、DataMemoryBarrier、__cxa_guard_acquire、QMetaMethod::fromSignalImpl、__cxa_guard_release，操作全局量 DAT_00059068、DAT_0005906c，根据条件分支处理，返回处理结果。
 // 名称：disconnectNotify
 // 地址：0x23fe8
 // 组件：libQt5DBus.so.5.3.2

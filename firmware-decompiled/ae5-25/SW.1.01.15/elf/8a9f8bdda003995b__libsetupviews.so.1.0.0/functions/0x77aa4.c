@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpSetupSlider::currentValue、append 的调用。
+// 功能：SetupEqView::getEqDataList：遍历 EQ 滑块列表，逐个读取 SpSetupSlider::currentValue 并追加到返回的 QList<int>。
 // 名称：getEqDataList
 // 地址：0x77aa4
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<void**,void**,std::allocator<void*>>：处理相关业务逻辑；调用 std::__relocate_a<void**, void**, std::allocator<void*> >、std::__relocate_a<void**,void**,std::allocator<void*>>、__niter_base<void**>、__relocate_a_1<void*,void*>。
 // 名称：__relocate_a<void**,void**,std::allocator<void*>>
 // 地址：0x1d7ec4
 // 组件：libalibabacloud-oss-cpp-sdk.so

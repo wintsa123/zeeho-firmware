@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ServiceDiscoverer、android::RefBase::incStrong 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 accessory::ServiceDiscoverer::self、pthread_mutex_lock、operator_new、ServiceDiscoverer、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x21a2c
 // 组件：libservice_framework_1_0.so.0.0.0

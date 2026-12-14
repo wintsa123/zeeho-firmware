@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：终止 HFP 铃声播放：调用 HAL 音频停止接口(参数2)并记录日志。
 // 名称：hfp_sink_terminate_ringtone
 // 地址：0x49380
 // 组件：libbt-ipc.so

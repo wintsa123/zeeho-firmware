@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5Init、strlen 的调用。
+// 功能：实现 GOC_MD5_supper_check：检查条件或比较数据并返回判断结果；调用 MD5Init、strlen、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。
 // 名称：GOC_MD5_supper_check
 // 地址：0x2fd68
 // 组件：libGbtsDriver.so

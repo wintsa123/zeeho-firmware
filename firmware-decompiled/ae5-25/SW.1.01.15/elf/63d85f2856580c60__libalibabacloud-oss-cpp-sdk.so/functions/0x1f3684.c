@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssObjectRequest::specialParameters_abi_cxx11_、begin 的调用。
+// 功能：实现 specialParameters[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::GetObjectRequest::specialParameters_abi_cxx11_、OssObjectRequest::specialParameters_abi_cxx11_、begin、end、std::__cxx11::string::empty，使用字符串 "x-oss-process"，根据条件分支处理，包含循环遍历。
 // 名称：specialParameters[abi:cxx11]
 // 地址：0x1f3684
 // 组件：libalibabacloud-oss-cpp-sdk.so

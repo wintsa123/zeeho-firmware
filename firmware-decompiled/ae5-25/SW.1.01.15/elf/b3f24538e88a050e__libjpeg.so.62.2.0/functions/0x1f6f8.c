@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 jinit_marker_writer：处理相关业务逻辑；操作全局量 LAB_0001e854_1、LAB_0001e094_1，读写参数对象字段，使用常量 0x15c。
 // 名称：jinit_marker_writer
 // 地址：0x1f6f8
 // 组件：libjpeg.so.62.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::GetName_abi_cxx11_ 的调用。
+// 功能：BuiltInParameters 查询辅助：按名称比较 EndpointParameter 并返回匹配项编号/长度编码，用于 GetParameter。
 // 名称：FUN_00383fdc
 // 地址：0x383fdc
 // 组件：libaws-cpp-sdk-core.so

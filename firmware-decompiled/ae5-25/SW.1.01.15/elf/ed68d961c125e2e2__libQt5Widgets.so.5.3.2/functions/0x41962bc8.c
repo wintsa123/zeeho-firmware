@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_419630f0。
+// 功能：实现 getContentsMargins：查询、读取或获取所需数据；调用 QGraphicsLayout::getContentsMargins、FUN_419630f0，返回处理结果。
 // 名称：getContentsMargins
 // 地址：0x41962bc8
 // 组件：libQt5Widgets.so.5.3.2

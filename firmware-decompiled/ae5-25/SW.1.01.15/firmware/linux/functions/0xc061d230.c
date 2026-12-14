@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：把线性 skb 截断到 len 并同步 tail 指针；若报文含分片则按告警分支返回。
 // 名称：skb_trim
 // 地址：0xc061d230
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：注销设备的接收 handler：在接收回调仍为空时 dump_stack 并打印告警，否则将 dev->rx_handler 清空并调用 synchronize_net 等待在途 RX 处理路径退出。
 // 名称：netdev_rx_handler_unregister
 // 地址：0xc062458c
 // 组件：Linux

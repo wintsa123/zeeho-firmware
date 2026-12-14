@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 diag_printf 的调用。
+// 功能：诊断追踪：输出函数退出日志 [文件:行] exit
 // 名称：diagTraceFuncExit
 // 地址：0xc0415438
 // 组件：Linux

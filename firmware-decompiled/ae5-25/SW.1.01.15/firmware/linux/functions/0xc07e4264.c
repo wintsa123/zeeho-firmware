@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool 的调用。
+// 功能：解析 nohz= 启动参数：使用 kstrtobool 设置嘀嗒无时钟（tick_nohz）全局开关。
 // 名称：setup_tick_nohz
 // 地址：0xc07e4264
 // 组件：Linux

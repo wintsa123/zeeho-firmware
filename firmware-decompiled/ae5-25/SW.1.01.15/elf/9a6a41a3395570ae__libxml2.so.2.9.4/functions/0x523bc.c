@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrncasecmp、__xmlIOErr 的调用。
+// 功能：实现 xmlNoNetExternalEntityLoader：处理相关业务逻辑；调用 FUN_00050588、xmlStrncasecmp、__xmlIOErr、FUN_000524a0，操作全局量 DAT_000c725c、DAT_000c7254，根据条件分支处理，返回处理结果。
 // 名称：xmlNoNetExternalEntityLoader
 // 地址：0x523bc
 // 组件：libxml2.so.2.9.4

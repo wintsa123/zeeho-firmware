@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phy_is_tx_power_by_rate_needed 的调用。
+// 功能：实现 dump_tx_power_ext_info：输出日志或调试信息；调用 printk、phy_is_tx_power_by_rate_needed、phy_is_tx_power_limit_needed、seq_printf，使用字符串 "UNKNOWN"，并访问全局量 LAB_0009f1e2，根据条件分支处理。
 // 名称：dump_tx_power_ext_info
 // 地址：0x9f17e
 // 组件：8733bs.ko

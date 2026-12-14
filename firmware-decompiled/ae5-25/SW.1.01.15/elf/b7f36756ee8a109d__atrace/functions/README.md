@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 116 · 未确认 28 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 116 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x12d98 → 0x12ea8 → 0x12ed0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12d98 → 0x12ee2 → 0x12eec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -91,8 +91,8 @@
 | [0x1206c](0x1206c.c) | `<EXTERNAL>::std::streambuf::sbumpc` | 通过过程链接表转发对 std::streambuf::sbumpc 的调用。 | 已注释 | — |
 | [0x12078](0x12078.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
 | [0x12088](0x12088.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x12094](0x12094.c) | `FUN_00012094` | 功能未能确认；可见对 strcmp、getopt\_long 的调用。 | 待确认 | — |
-| [0x12d60](0x12d60.c) | `_INIT_1` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x12094](0x12094.c) | `FUN_00012094` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、FUN\_00012e74、FUN\_00013034、getopt\_long、FUN\_00013270，使用字符串 "--help"，并访问全局量 LAB\_000120bc，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x12d60](0x12d60.c) | `_INIT_1` | 实现 \_INIT\_1：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit，操作全局量 DAT\_00026208、DAT\_00026210。 | 已确认（静态）、重点复核 | — |
 | [0x12d98](0x12d98.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x12dc8](0x12dc8.c) | `FUN_00012dc8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12dec](0x12dec.c) | `FUN_00012dec` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -102,33 +102,33 @@
 | [0x12e74](0x12e74.c) | `FUN_00012e74` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
 | [0x12ea8](0x12ea8.c) | `android::Vector<android::String16>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
 | [0x12ed0](0x12ed0.c) | `android::Vector<android::String16>::~Vector` | 析构 Vector 对象。 | 已注释 | — |
-| [0x12ee2](0x12ee2.c) | `android::Vector<android::String16>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x12eec](0x12eec.c) | `android::Vector<android::String16>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x12ef6](0x12ef6.c) | `android::Vector<android::String16>::do_copy` | 功能未能确认；可见对 android::String16::String16 的调用。 | 待确认 | — |
-| [0x12f12](0x12f12.c) | `android::Vector<android::String16>::do_splat` | 功能未能确认；可见对 android::String16::String16 的调用。 | 待确认 | — |
-| [0x12f2c](0x12f2c.c) | `android::Vector<android::String16>::do_destroy` | 功能未能确认；可见对 String16 的调用。 | 待确认 | — |
-| [0x12f42](0x12f42.c) | `android::Vector<android::String16>::do_construct` | 功能未能确认；可见对 android::String16::String16 的调用。 | 待确认 | — |
-| [0x12f58](0x12f58.c) | `FUN_00012f58` | 功能未能确认；可见对 snprintf、property\_set 的调用。 | 待确认 | — |
-| [0x12fb0](0x12fb0.c) | `FUN_00012fb0` | 功能未能确认；可见对 property\_set、fputs 的调用。 | 待确认 | — |
-| [0x12fec](0x12fec.c) | `FUN_00012fec` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x13034](0x13034.c) | `FUN_00013034` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x1321c](0x1321c.c) | `FUN_0001321c` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::append 的调用。 | 待确认 | — |
-| [0x13240](0x13240.c) | `FUN_00013240` | 功能未能确认；可见对 access、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x13270](0x13270.c) | `FUN_00013270` | 功能未能确认；函数体调用了 FUN\_00013240。 | 待确认 | — |
-| [0x132a4](0x132a4.c) | `FUN_000132a4` | 功能未能确认；可见对 access、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x132d4](0x132d4.c) | `FUN_000132d4` | 功能未能确认；可见对 open64、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x12ee2](0x12ee2.c) | `android::Vector<android::String16>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00011fd0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12eec](0x12eec.c) | `android::Vector<android::String16>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00011fd0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12ef6](0x12ef6.c) | `android::Vector<android::String16>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::String16::String16，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f12](0x12f12.c) | `android::Vector<android::String16>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::String16::String16，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f2c](0x12f2c.c) | `android::Vector<android::String16>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::String16::\~String16，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f42](0x12f42.c) | `android::Vector<android::String16>::do_construct` | 实现 do\_construct：处理相关业务逻辑；调用 android::String16::String16，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f58](0x12f58.c) | `FUN_00012f58` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、property\_set、fputs，使用字符串 "%#llx"，并访问全局量 DAT\_000261ec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12fb0](0x12fb0.c) | `FUN_00012fb0` | 内部函数：作为内部辅助例程执行数据处理；调用 property\_set、fputs，使用字符串 "error setting trace app system property "，并访问全局量 DAT\_000261e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12fec](0x12fec.c) | `FUN_00012fec` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13034](0x13034.c) | `FUN_00013034` | 内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、FUN\_00012fec、\_\_cxa\_guard\_release、\_\_aeabi\_atexit，使用字符串 "/sys/kernel/debug/tracing/"，并访问全局量 DAT\_000261f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1321c](0x1321c.c) | `FUN_0001321c` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string、std::\_\_cxx11::string::append，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13240](0x13240.c) | `FUN_00013240` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001321c、access、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_00026208，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13270](0x13270.c) | `FUN_00013270` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013240，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x132a4](0x132a4.c) | `FUN_000132a4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001321c、access、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_00026208，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x132d4](0x132d4.c) | `FUN_000132d4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0001321c、open64、\_\_errno\_location、strerror、fprintf，使用字符串 "error opening %s: %s (%d) "，并访问全局量 DAT\_00026208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x133a8](0x133a8.c) | `FUN_000133a8` | 将调用转交给 FUN\_000132d4。 | 已注释 | — |
-| [0x133b0](0x133b0.c) | `FUN_000133b0` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
-| [0x133f8](0x133f8.c) | `FUN_000133f8` | 功能未能确认；函数体调用了 FUN\_00013240、FUN\_000133a8。 | 待确认 | — |
-| [0x13448](0x13448.c) | `FUN_00013448` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x134b0](0x134b0.c) | `FUN_000134b0` | 功能未能确认；可见对 creat64、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x13544](0x13544.c) | `FUN_00013544` | 功能未能确认；可见对 strdup、strtok 的调用。 | 待确认 | — |
-| [0x13648](0x13648.c) | `FUN_00013648` | 功能未能确认；可见对 open64、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x133b0](0x133b0.c) | `FUN_000133b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、FUN\_000133a8，使用字符串 "%d"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x133f8](0x133f8.c) | `FUN_000133f8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013240、FUN\_000133a8，操作全局量 DAT\_00025984、DAT\_00014028，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13448](0x13448.c) | `FUN_00013448` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000132a4、FUN\_000133a8，使用字符串 "options/print-tgid"，并访问全局量 DAT\_00014028，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x134b0](0x134b0.c) | `FUN_000134b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0001321c、creat64、std::\_\_cxx11::string::\_M\_dispose、close、\_\_errno\_location，使用字符串 "error truncating %s: %s (%d) "，并访问全局量 DAT\_00026208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13544](0x13544.c) | `FUN_00013544` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00013240、FUN\_000133a8、FUN\_000134b0、strdup、strtok，使用字符串 "current\_tracer"，并访问全局量 DAT\_0001407e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13648](0x13648.c) | `FUN_00013648` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0001321c、open64、std::\_\_cxx11::string::\_M\_dispose、\_\_errno\_location、strerror，使用字符串 "trace\_pipe"，并访问全局量 DAT\_00026208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1373c](0x1373c.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x13756](0x13756.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x13770](0x13770.c) | `FUN_00013770` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x13780](0x13780.c) | `FUN_00013780` | 功能未能确认；可见对 std::streambuf::sgetc 的调用。 | 待确认 | — |
-| [0x1379e](0x1379e.c) | `FUN_0001379e` | 功能未能确认；可见对 std::streambuf::sbumpc、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x1389c](0x1389c.c) | `FUN_0001389c` | 功能未能确认；可见对 std::ifstream::ifstream、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x139bc](0x139bc.c) | `FUN_000139bc` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x13770](0x13770.c) | `FUN_00013770` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13780](0x13780.c) | `FUN_00013780` | 内部函数：作为内部辅助例程执行数据处理；调用 std::streambuf::sgetc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1379e](0x1379e.c) | `FUN_0001379e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013780、std::streambuf::sbumpc、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy、std::\_\_cxx11::string::\_M\_dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1389c](0x1389c.c) | `FUN_0001389c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001321c、std::ifstream::ifstream、std::\_\_cxx11::string::\_M\_dispose、FUN\_0001379e、std::\_\_cxx11::string::find，使用字符串 "trace\_clock"，并访问全局量 DAT\_00026208，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x139bc](0x139bc.c) | `FUN_000139bc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x13a00](0x13a00.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

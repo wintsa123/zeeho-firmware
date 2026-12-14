@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：设置验证器允许的证书链最大深度；先检查 param_1、param_2 是否为空；返回计算结果或状态码。
 // 名称：FUN_004ec5c0
 // 地址：0x4ec5c0
 // 组件：libaws-cpp-sdk-core.so

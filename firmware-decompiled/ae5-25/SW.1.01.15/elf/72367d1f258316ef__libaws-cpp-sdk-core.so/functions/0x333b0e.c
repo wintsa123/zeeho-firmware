@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、Free 的调用。
+// 功能：释放 std::string 数组：逐个调用元素析构后按数组分配器归还内存
 // 名称：DeleteArray<std::__cxx11::string>
 // 地址：0x333b0e
 // 组件：libaws-cpp-sdk-core.so

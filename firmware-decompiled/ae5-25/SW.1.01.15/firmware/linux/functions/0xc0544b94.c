@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mempool_free 的调用。
+// 功能：把 scatterlist 内存归还到 SG 缓冲池：由条目数用 LZCOUNT 计算阶数并选择 mempool，调用 mempool_free 归还，条目数非法时 software_udf 报错。
 // 名称：sg_pool_free
 // 地址：0xc0544b94
 // 组件：Linux

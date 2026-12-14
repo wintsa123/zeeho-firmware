@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::hasShrunk 的调用。
+// 功能：实现 terminateActiveAnimations：处理异常、断言或终止执行流程；调用 QStateMachinePrivate::terminateActiveAnimations、FUN_415c72ec、FUN_415c6adc、FUN_414d5780、FUN_414d5570，使用字符串 "2finished()"，并访问全局量 LAB_415c33de，根据条件分支处理。
 // 名称：terminateActiveAnimations
 // 地址：0x415c33b6
 // 组件：libQt5Core.so.5.3.2

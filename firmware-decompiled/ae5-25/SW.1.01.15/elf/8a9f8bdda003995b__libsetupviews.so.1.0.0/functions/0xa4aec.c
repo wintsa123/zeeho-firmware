@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupViewImpl::exitSetupSig、ExclusiveAccess 的调用。
+// 功能：SetupViewImpl 信号分发器：param_2==0 时按信号索引执行 exitSetupSig(0)、switchToHome(带 QString 参数)(1)、changeLayout(2)、refreshBar(3)；param_2==10 时校验并清理旧连接方法记录。
 // 名称：FUN_000a4aec
 // 地址：0xa4aec
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update、QAction::activate 的调用。
+// 功能：实现 enterEvent：处理相关业务逻辑；调用 QToolButton::enterEvent、QWidget::update、QAction::activate，根据条件分支处理，返回处理结果。
 // 名称：enterEvent
 // 地址：0x41904dd8
 // 组件：libQt5Widgets.so.5.3.2

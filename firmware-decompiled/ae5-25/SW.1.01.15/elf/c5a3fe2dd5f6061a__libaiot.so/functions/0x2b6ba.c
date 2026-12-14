@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0x10 处的函数指针间接调用。
+// 功能：实现 mbedtls_md_starts：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffaf00、0x0002b6c4，返回处理结果。
 // 名称：mbedtls_md_starts
 // 地址：0x2b6ba
 // 组件：libaiot.so

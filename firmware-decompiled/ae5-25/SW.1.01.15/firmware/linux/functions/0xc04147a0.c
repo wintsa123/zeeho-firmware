@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、do_DataAbort 的调用。
+// 功能：v7 早期数据中止入口：读取 DFSR 与 DFAR 后调用 do_DataAbort
 // 名称：v7_early_abort
 // 地址：0xc04147a0
 // 组件：Linux

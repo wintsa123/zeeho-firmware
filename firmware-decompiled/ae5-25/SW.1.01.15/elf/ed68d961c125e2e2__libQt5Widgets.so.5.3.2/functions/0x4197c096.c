@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsViewPrivate::updateInputMethodSensitivity、QWidget::focusInEvent 的调用。
+// 功能：实现 focusInEvent：处理相关业务逻辑；调用 QGraphicsView::focusInEvent、QGraphicsViewPrivate::updateInputMethodSensitivity、QWidget::focusInEvent、FUN_4186e0fe、QCoreApplication::sendEvent，根据条件分支处理，返回处理结果。
 // 名称：focusInEvent
 // 地址：0x4197c096
 // 组件：libQt5Widgets.so.5.3.2

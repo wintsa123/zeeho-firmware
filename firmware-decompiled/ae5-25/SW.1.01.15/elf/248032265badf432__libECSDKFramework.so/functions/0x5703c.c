@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报车速事件（type 2），携带速度、布尔标志和另一浮点值。
 // 名称：uploadVehicleSpeed
 // 地址：0x5703c
 // 组件：libECSDKFramework.so

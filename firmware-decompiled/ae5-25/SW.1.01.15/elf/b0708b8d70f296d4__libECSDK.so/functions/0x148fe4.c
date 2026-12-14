@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、mDNSv4AddrIsRFC1918 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 LogMsgWithLevel、mDNSv4AddrIsRFC1918、mDNS_Register、mDNS_Deregister，使用字符串 "RegisterHostnameRecord: registration cancelle…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00148fe4
 // 地址：0x148fe4
 // 组件：libECSDK.so

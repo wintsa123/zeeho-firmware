@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_BuildDataWriteCfm 的调用。
+// 功能：实现 L2CA_DataWriteCfm：设置、写入或发送数据；调用 CsrPmemAlloc、L2CA_BuildDataWriteCfm、__stack_chk_fail、L2CA_PutMessage，根据条件分支处理。
 // 名称：L2CA_DataWriteCfm
 // 地址：0x275a0c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_0001bf30、FUN_0001b304、FUN_0001dd14、std::__cxx11::string::_M_dispose、strcmp，使用字符串 "apple"，并访问全局量 LAB_0001e320，根据条件分支处理。
 // 名称：FUN_0001e284
 // 地址：0x1e284
 // 组件：device_server

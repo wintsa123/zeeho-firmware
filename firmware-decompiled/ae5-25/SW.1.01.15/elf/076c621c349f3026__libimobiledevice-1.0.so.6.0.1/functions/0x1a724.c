@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 puVar1 偏移 6 处的操作。
+// 功能：实现 afc_client_new_with_service_client：初始化、分配或创建对象并建立所需关联；调用 malloc、free、FUN_00022d24，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_client_new_with_service_client
 // 地址：0x1a724
 // 组件：libimobiledevice-1.0.so.6.0.1

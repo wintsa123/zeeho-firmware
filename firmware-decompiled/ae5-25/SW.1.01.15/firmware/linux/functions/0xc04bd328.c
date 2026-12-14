@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：从完成环读取 AIO 事件到用户空间：加锁 ctx+0x88 mutex，读环 head/tail（ring+0x8/+0xc）；若 head==tail 且 ctx->dead（+0x1c）非 0，则无事件时把 *param_5 置 -EINVAL 返回 true；否则按环大小取模计算可读事件数，循环 arm_copy_to_user 复制事件结构并推进 head，flush_dcache_page 刷新页缓存后解锁；累加已读计数到 *param_5，达到 min_nr(param_2) 返回 true，否则 false
 // 名称：aio_read_events
 // 地址：0xc04bd328
 // 组件：Linux

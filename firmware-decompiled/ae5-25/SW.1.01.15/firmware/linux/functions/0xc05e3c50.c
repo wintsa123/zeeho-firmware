@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、serio_queue_event 的调用。
+// 功能：serio 中断/接收处理：保存事件数据，若端口未挂接驱动则在收到数据且驱动请求重连时入队 SERIO_RESCAN 事件，否则回调端口处理函数。
 // 名称：FUN_c05e3c50
 // 地址：0xc05e3c50
 // 组件：Linux

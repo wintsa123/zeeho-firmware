@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、fusion_ref_up 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ioctl、fusion_ref_up、dfb_surface_lock_buffer、dfb_surface_unlock_buffer、dfb_surface_set_field，使用字符串 "DirectFB/Video4Linux: dfb_surface_ref() faile…"，并访问全局量 LAB_000117b4，根据条件分支处理。
 // 名称：FUN_00011648
 // 地址：0x11648
 // 组件：libidirectfbvideoprovider_v4l.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、traverse 的调用。
+// 功能：seq_file 的 lseek 实现：加锁后按 SEEK_SET/SEEK_CUR 计算目标偏移，命中缓存位置则直接返回；否则调用 traverse 逐项重放到目标位置，失败时清零缓存与偏移并返回错误，最后同步 seq->read_pos 与 file->f_pos
 // 名称：seq_lseek
 // 地址：0xc04a80a0
 // 组件：Linux

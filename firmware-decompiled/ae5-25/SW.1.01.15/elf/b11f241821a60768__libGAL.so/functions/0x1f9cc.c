@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 gcsRECT_RelativeRotation：处理相关业务逻辑；操作全局量 DAT_0001fa10、LAB_0001f9fc，按多分支选择处理路径，读写参数对象字段，使用常量 0x3fffffff、0xc0000000、0x0001fa0e。
 // 名称：gcsRECT_RelativeRotation
 // 地址：0x1f9cc
 // 组件：libGAL.so

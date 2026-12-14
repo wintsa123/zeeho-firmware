@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock、rtw_end_of_queue_search 的调用。
+// 功能：实现 rtw_free_recvframe_queue：清理、释放相关资源或注销对象；调用 _rtw_spinlock、rtw_end_of_queue_search、rtw_free_recvframe、_rtw_spinunlock，包含循环遍历，读写参数对象字段。
 // 名称：rtw_free_recvframe_queue
 // 地址：0x49e54
 // 组件：8821cs.ko

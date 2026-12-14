@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial 的调用。
+// 功能：BPF 辅助函数 bpf_csum_diff：对两段缓冲分别计算 csum_partial，按 seed 合并 32 位差值并折叠进位，返回新的校验和值。
 // 名称：bpf_csum_diff
 // 地址：0xc0638988
 // 组件：Linux

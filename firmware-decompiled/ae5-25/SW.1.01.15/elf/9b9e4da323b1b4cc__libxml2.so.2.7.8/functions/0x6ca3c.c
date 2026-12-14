@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRMutexLock、getenv 的调用。
+// 功能：实现 xmlInitializeCatalog：初始化、分配或创建对象并建立所需关联；调用 FUN_0006abf8、xmlRMutexLock、getenv、FUN_0006a542、xmlStrndup，使用字符串 "XML_DEBUG_CATALOG"，并访问全局量 DAT_000d7248，根据条件分支处理。
 // 名称：xmlInitializeCatalog
 // 地址：0x6ca3c
 // 组件：libxml2.so.2.7.8

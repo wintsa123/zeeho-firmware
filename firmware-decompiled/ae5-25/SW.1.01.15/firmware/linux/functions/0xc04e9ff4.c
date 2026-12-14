@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 overlay inode 的真实 inode 指针：把带低位标记的值写入 +0x120 并返回 0。
 // 名称：ovl_inode_set
 // 地址：0xc04e9ff4
 // 组件：Linux

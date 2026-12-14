@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nalg_quant、FUN_ram_02d31168、FUN_ram_02d40fec、FUN_ram_02d41110、FUN_ram_02d45cc8，使用字符串 "assertion failed: K>0 alg_quant() needs at le…"，并访问全局量 LAB_ram_02d41316，根据条件分支处理。
 // 名称：FUN_ram_02d412c0
 // 地址：0x2d412c0
 // 组件：eCos

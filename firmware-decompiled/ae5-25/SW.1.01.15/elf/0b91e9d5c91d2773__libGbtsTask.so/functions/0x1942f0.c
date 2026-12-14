@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrCmnListIterateAllowRemove 的调用。
+// 功能：实现 CsrBtSdGattHandler：处理相关业务逻辑；调用 block、CsrCmnListSearch、CsrCmnListIterateAllowRemove、CsrPmemAlloc、memset，使用字符串 "Changing currentDevice->gattDbState state fro…"，并访问全局量 DAT_001947b5，按多分支选择处理路径。
 // 名称：CsrBtSdGattHandler
 // 地址：0x1942f0
 // 组件：libGbtsTask.so

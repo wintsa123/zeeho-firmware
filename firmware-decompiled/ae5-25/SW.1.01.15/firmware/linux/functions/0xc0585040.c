@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 virtual_device_parent、bus_register 的调用。
+// 功能：注册虚拟子系统：取 virtual_device_parent 作为父设备，注册总线后创建子系统根设备。
 // 名称：subsys_virtual_register
 // 地址：0xc0585040
 // 组件：Linux

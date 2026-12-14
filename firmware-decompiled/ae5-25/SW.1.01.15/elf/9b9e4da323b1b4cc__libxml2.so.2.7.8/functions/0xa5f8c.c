@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、xmlXPathNewContext 的调用。
+// 功能：实现 xmlSchematronNewValidCtxt：初始化、分配或创建对象并建立所需关联；调用 __xmlSimpleError、memset、xmlXPathNewContext、FUN_000a4d50、xmlSchematronFreeValidCtxt，使用字符串 "allocating validation context"，根据条件分支处理，包含循环遍历。
 // 名称：xmlSchematronNewValidCtxt
 // 地址：0xa5f8c
 // 组件：libxml2.so.2.7.8

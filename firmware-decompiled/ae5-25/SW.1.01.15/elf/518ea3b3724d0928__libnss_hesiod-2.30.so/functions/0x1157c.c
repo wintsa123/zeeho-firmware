@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、strtol 的调用。
+// 功能：实现 _nss_hesiod_initgroups_dyn：处理相关业务逻辑；调用 FUN_000111e0、FUN_000113dc、FUN_000111ac、coprocessor_movefromRt、strtol，使用字符串 "grplist"，并访问全局量 LAB_000115f8，根据条件分支处理。
 // 名称：_nss_hesiod_initgroups_dyn
 // 地址：0x1157c
 // 组件：libnss_hesiod-2.30.so

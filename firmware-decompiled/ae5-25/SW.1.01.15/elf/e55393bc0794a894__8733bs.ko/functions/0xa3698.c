@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_txpwr_user_target、phy_get_txpwr_by_rate 的调用。
+// 功能：实现 phy_get_txpwr_target：查询、读取或获取所需数据；调用 phy_get_txpwr_user_target、phy_get_txpwr_by_rate、rtw_btcoex_query_reduced_wl_pwr_lvl、rtw_hal_get_txpwr_target_extra_bias、phy_get_txpwr_regd_lmt，根据条件分支处理，读写参数对象字段。
 // 名称：phy_get_txpwr_target
 // 地址：0xa3698
 // 组件：8733bs.ko

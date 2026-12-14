@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、property_get、__errno_location、strtoimax、s，使用字符串 "cutils:V/properties: %s(%s,%lld) - overflow"，并访问全局量 LAB_421854d2，根据条件分支处理。
 // 名称：FUN_4218544c
 // 地址：0x4218544c
 // 组件：libcutils.so

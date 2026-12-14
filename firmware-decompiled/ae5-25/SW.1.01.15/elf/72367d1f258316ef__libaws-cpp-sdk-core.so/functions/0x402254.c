@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x20。
+// 功能：校验 MQTT UTF-8 字符码点是否合法：拒绝控制字符、0x7f–0x9f、0xfffe/0xffff 及 0xfdd0–0xfdef 非字符，其他码点返回 0，非法时上报错误 0x1429。
 // 名称：FUN_00402254
 // 地址：0x402254
 // 组件：libaws-cpp-sdk-core.so

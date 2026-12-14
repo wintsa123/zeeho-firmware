@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 statfs_by_dentry 的调用。
+// 功能：vfs_statfs 封装：调用 statfs_by_dentry 填充 kstatfs，成功后根据挂载超级块 s_flags 的只读/同步/异步/挂载标志位以及底层块设备 s_bdev? 的只读状态，合成 ST_* 标志写入 kstatfs 偏移 0x40 字段，包含固定 0x20 位。
 // 名称：vfs_statfs
 // 地址：0xc04aeb38
 // 组件：Linux

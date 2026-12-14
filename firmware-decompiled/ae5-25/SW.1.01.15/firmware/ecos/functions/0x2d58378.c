@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d55a1c、FUN_ram_02d625da。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d55a1c、FUN_ram_02d625da、FUN_ram_02e6869e、FUN_ram_02d57c14、s，使用字符串 "On LinkPTTN: Transfered Target: PGCN:[%d] PGN…"，根据条件分支处理。
 // 名称：FUN_ram_02d58378
 // 地址：0x2d58378
 // 组件：eCos

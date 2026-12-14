@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_release、aws_byte_buf_clean_up 的调用。
+// 功能：销毁 HEADERS/PUSH_PROMISE 帧：释放头列表引用、清理头块字节缓冲并释放帧结构自身
 // 名称：FUN_0043ee4c
 // 地址：0x43ee4c
 // 组件：libaws-cpp-sdk-core.so

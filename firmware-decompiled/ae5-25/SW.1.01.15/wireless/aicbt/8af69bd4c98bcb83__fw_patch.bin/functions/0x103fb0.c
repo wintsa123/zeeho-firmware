@@ -1,4 +1,4 @@
-// 功能：功能未能确认。在临界区准备 0x5c 字节对象并安装回调，写入索引表并按输入参数配置硬件时序字段，完成后恢复原中断状态。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x0008214c、enableIRQinterrupts，操作全局量 LAB_001045c0、LAB_00103fee，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00103fb0
 // 地址：0x103fb0
 // 组件：fw_patch.bin

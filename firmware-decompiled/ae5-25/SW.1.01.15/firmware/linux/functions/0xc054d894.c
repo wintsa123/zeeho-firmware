@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_notify、__clk_recalc_rates 的调用。
+// 功能：重算时钟速率并递归子树：若 clk_hw_ops->recalc_rate 存在则由硬件给出新速率，否则继承 core->parent->rate（无父则 0），写回 core->rate（+0x20）；旧速率与新速率不同且注册了 notifier 时调用 __clk_notify 通知，随后沿 children 递归重算所有子时钟。
 // 名称：__clk_recalc_rates
 // 地址：0xc054d894
 // 组件：Linux

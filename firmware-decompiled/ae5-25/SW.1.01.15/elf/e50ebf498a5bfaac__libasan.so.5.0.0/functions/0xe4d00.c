@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、pthread_self 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000ed6e4、pthread_attr_init、pthread_self、pthread_getattr_np、VectorShiftRight，使用字符串 "__rlimit_resource"，并访问全局量 LAB_000e4dc8，根据条件分支处理。
 // 名称：FUN_000e4d00
 // 地址：0xe4d00
 // 组件：libasan.so.5.0.0

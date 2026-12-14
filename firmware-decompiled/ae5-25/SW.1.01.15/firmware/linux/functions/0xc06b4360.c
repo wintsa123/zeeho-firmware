@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 igmp6_group_dropped、__local_bh_enable_ip 的调用。
+// 功能：设备多播映射失效处理：遍历idev的mc_list调用igmp6_group_dropped，清理设备多播过滤与组状态。
 // 名称：ipv6_mc_unmap
 // 地址：0xc06b4360
 // 组件：Linux

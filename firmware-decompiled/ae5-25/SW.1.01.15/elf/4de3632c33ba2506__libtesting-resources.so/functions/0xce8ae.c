@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：在 map<string,unsigned int> 红黑树中按 string 键查找唯一插入位置：已存在时返回结点与空父指针，否则返回空结点与最后访问的父结点。
 // 名称：_M_get_insert_unique_pos
 // 地址：0xce8ae
 // 组件：libtesting-resources.so

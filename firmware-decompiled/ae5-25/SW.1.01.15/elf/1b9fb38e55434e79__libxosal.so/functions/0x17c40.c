@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64 的调用。
+// 功能：实现 chunkmem_open：初始化、分配或创建对象并建立所需关联；调用 open64、printf，使用字符串 "/dev/chunkmem"，根据条件分支处理，返回处理结果。
 // 名称：chunkmem_open
 // 地址：0x17c40
 // 组件：libxosal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、CARRY4 的调用。
+// 功能：处理 BLKDISCARD ioctl：要求设备可写，从用户空间读取起始与长度两个 64 位值，校验 512 字节对齐且不越界后调用 blkdev_issue_discard。
 // 名称：blk_ioctl_discard
 // 地址：0xc0523628
 // 组件：Linux

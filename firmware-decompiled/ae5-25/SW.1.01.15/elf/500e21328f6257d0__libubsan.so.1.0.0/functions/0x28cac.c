@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_create_state 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_backtrace_create_state、FUN_00018ff0，使用字符串 "/proc/self/exe"，并访问全局量 DAT_0002895d，根据条件分支处理。
 // 名称：FUN_00028cac
 // 地址：0x28cac
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EscapeJavadoc、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 WriteMethodDocComment：设置、写入或发送数据；调用 google::protobuf::compiler::java::WriteMethodDocComment、google::protobuf::MethodDescriptor::DebugString_abi_cxx11_、FUN_00068180、EscapeJavadoc、google::protobuf::io::Printer::Print，使用字符串 "/** * <code>$def$</code> "，根据条件分…
 // 名称：WriteMethodDocComment
 // 地址：0x687ac
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_still_in_host_queue、warn_slowpath_null 的调用。
+// 功能：重传指定 TCP skb：检查主机队列、裁剪到 MSS、必要时拆分/重分配并重写选项，重置重传标记后调用 __tcp_transmit_skb，更新重传计数。
 // 名称：__tcp_retransmit_skb
 // 地址：0xc0669390
 // 组件：Linux

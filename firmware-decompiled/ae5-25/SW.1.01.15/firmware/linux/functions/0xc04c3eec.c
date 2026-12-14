@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、match_token 的调用。
+// 功能：proc_parse_options：解析 proc 挂载选项串；strsep 按逗号分割，match_token 识别 gid= 或 hidepid=，match_int 解析数值，gid 写 pidns 偏移 0x54，hidepid 限定 0..2 写 0x58，非法项 printk 报错并返回 0。
 // 名称：proc_parse_options
 // 地址：0xc04c3eec
 // 组件：Linux

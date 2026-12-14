@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QVector::reallocData。
+// 功能：析构 QVector 中的 QSharedPointer 区间：每 8 字节一项，非空时释放引用数据。
 // 名称：FUN_41f9df62
 // 地址：0x41f9df62
 // 组件：libappframework.so.1.0.0

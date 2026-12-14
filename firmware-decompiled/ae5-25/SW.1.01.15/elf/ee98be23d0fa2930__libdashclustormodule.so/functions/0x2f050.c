@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：模块收尾 final：仅打印日志并返回 0。
 // 名称：final
 // 地址：0x2f050
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QLabel*> 扩容分离辅助：调用 QListData::detach_grow 扩容并把前后元素分段搬移，返回新元素槽地址。
 // 名称：detach_helper_grow
 // 地址：0x7e1b2
 // 组件：libcfeasyconnect.so

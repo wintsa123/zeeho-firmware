@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AcquireRef 的调用。
+// 功能：InputStream C 回调 s_Acquire：增加输入流包装对象的引用计数。
 // 名称：s_Acquire
 // 地址：0x3ff57e
 // 组件：libaws-cpp-sdk-core.so

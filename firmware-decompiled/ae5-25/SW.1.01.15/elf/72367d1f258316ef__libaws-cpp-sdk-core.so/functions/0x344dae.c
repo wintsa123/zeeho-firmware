@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：_Rb_tree 的 _M_get_insert_unique_pos：从根按键比较下行，返回可插入位置或发现重复键时的既有节点。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x344dae
 // 组件：libaws-cpp-sdk-core.so

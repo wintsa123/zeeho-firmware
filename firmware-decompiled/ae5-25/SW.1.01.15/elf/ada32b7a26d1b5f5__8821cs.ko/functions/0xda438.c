@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_print_rate_2_buff 的调用。
+// 功能：实现 phydm_c2h_ra_report_handler：处理相关业务逻辑；调用 memset、printk、phydm_print_rate_2_buff、s、phydm_rate_order_compute，使用字符串 "%s%sRTW: [PHYDM] [%d] PER=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_c2h_ra_report_handler
 // 地址：0xda438
 // 组件：8821cs.ko

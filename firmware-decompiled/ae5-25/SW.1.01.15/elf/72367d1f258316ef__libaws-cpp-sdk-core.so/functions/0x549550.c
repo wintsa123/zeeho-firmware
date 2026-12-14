@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_005494e8。
+// 功能：返回当前 TLV 的类型标签；入参 param_1，主要调用 FUN_005494e8，返回单字节标志/状态。
 // 名称：aws_der_decoder_tlv_type
 // 地址：0x549550
 // 组件：libaws-cpp-sdk-core.so

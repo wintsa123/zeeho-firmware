@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_rq_map_user），调用 import_single_range、blk_rq_map_user_iov。
+// 功能：映射单一用户地址范围到请求：构造 iov_iter 后转调 blk_rq_map_user_iov，失败返回错误码。
 // 名称：blk_rq_map_user
 // 地址：0xc051e664
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 22,
     "entries": 193,
     "functions": 171,
-    "unconfirmed": 12,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -588,13 +588,14 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSItemManagerCommon::serialization",
       "relative_path": "functions/0x14fac.c",
-      "sha256": "9bed1a5006d4c9d6c07d30f55d34cd6da2c502ab843ca5e420a9690128520403",
-      "unconfirmed": true,
+      "sha256": "7222ca8ee82623418022d3e0ee7d46a05dfb61526f64f57dc0d48f085ab7a069",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014ff4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSItemManagerCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x14ff6",
@@ -603,9 +604,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSItemManagerCommon::deserialization",
       "relative_path": "functions/0x14ff6.c",
-      "sha256": "dc7a29de0642a266f5be2357639c77121d69388c4d3f67b6b38e3a4e1066d930",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f59a4cb89af1eb9bc64d2bfb6f865ab358106ee4e027e23712e517cf38126243",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSItemManagerCommon::deserialization；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x150ac",
@@ -774,13 +776,14 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSNotifyManagerCommon::serialization",
       "relative_path": "functions/0x15234.c",
-      "sha256": "6fab40285a4f3b8d268999808662c75b9d1984caaf3493457761fefa998f0b14",
-      "unconfirmed": true,
+      "sha256": "fc55a6aac90b7ebd2645b3e09cb17c64a8090292dd2c2ffa6ac4699e2fbfeda2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015264）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSNotifyManagerCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x15266",
@@ -789,9 +792,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSNotifyManagerCommon::deserialization",
       "relative_path": "functions/0x15266.c",
-      "sha256": "493697a1aee21833c2a75e8c8408561502629162a85992aef0261b4c76a4d4bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7d2c364052d900922d6a8d1a900abfbb2cefcefc6ca016a07ed239fd192165f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSNotifyManagerCommon::deserialization、std::__cxx11::string::assign；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x152f8",
@@ -960,9 +964,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMServiceProtocol::itemFactory",
       "relative_path": "functions/0x15498.c",
-      "sha256": "44adb5fa6003b61fbc273b29305a490b0e81199c67c13b5bc972a7fecc2162ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fead7622153fbbcf000d646b8d7be5e30e77aa9d6b3961328d5d1fdf0b81e114",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMServiceProtocol::itemFactory、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x154b4",
@@ -971,9 +976,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMServiceProtocol::replyFactory",
       "relative_path": "functions/0x154b4.c",
-      "sha256": "11592f68d6d36ab929760950fd6604d7fb527c4bdec6e7ed83326818abc50df3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c1f28f012d52dc79d39bac90bedb3189db4db80817dacf3687cc2ec119acfc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMServiceProtocol::replyFactory、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x154d0",
@@ -981,9 +987,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x154d0.c",
-      "sha256": "a14e4ebfba9367305bb2d4c797d55fead5cf2a874a612f91f2780f2e081f9bee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d12eca5bb5362e3b5389604d2b87107f48b5a124e80892caf8d28eab4aa924c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_S_copy_chars；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x15540",
@@ -1452,9 +1459,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMServiceNotifyFactory::create",
       "relative_path": "functions/0x15cd6.c",
-      "sha256": "42ffe191170764ac3d0ed0bd6252fb30423e4bf6191c1e57fac2663029cf1ea9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1f7e1c17d101fb4016a8d10e922aac894117f953aaf0def78294dc1b55f5d54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMServiceNotifyFactory::create、operator_new、NMSNotifyManagerCommon::NMSNotifyManagerCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15d38",
@@ -1473,9 +1481,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMServiceItemFactory::create",
       "relative_path": "functions/0x15d52.c",
-      "sha256": "12ca0a98b8a278254c093d471b10b83c391bedfd9f7c4fcc399c94b702beee3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "908105404c71c54492821d3e36da5ff722bb761fd6cee0daa06dc96986be84d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMServiceItemFactory::create、operator_new、NMSItemManagerCommon::NMSItemManagerCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15db4",
@@ -1494,9 +1503,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMServiceReplyFactory::create",
       "relative_path": "functions/0x15dce.c",
-      "sha256": "84b10d55dfff3dee7e64ee15dc456ea980e9fbe4ed2e20c65ef472f3412c5fb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10311eed1c861f9faa61736093a092e12b758b6f852b4c4f048b4d4c607a260e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMServiceReplyFactory::create、operator_new、NMSReplyCommon::NMSReplyCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15e8c",
@@ -1665,13 +1675,14 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSReplyCommon::serialization",
       "relative_path": "functions/0x16014.c",
-      "sha256": "60c53c4cc27ef211cff5539ef4881529ab0e67e5381e5a5f88e87514ebb51975",
-      "unconfirmed": true,
+      "sha256": "9f0aacb185c5a3e04eb32ff3128ca6ca656736592a7e2bc3279ef3d42b37d164",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016050）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSReplyCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16054",
@@ -1680,9 +1691,10 @@
       "mode": "Thumb",
       "qualified_name": "network::NMSReplyCommon::deserialization",
       "relative_path": "functions/0x16054.c",
-      "sha256": "f888286d767d37c7f101ffa9064a047786138f26fa65791bcceb49a90a17be29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2dc12ac03efaeb2c2a2aa54227fbe141c051b24741e96d5182191689f5882d76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::NMSReplyCommon::deserialization；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16124",

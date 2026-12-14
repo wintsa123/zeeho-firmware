@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::auto_power_off：自动熄屏/关机延时设置槽；param_1 为 1–3 时经 vtable+0x490(host,param_1) 设置并置 this[0x21c]=1，其余值经 vtable+0x494 关闭该功能并清 this[0x21c]=0。
 // 名称：auto_power_off
 // 地址：0x1079cc
 // 组件：libdashclustoractivity.so

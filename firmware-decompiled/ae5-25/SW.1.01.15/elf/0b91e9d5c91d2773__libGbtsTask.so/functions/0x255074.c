@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtHcishimInsertLengthByOpcode 的调用。
+// 功能：实现 CsrBtHcishimHciCommandReq：处理相关业务逻辑；调用 CsrPmemAlloc、memset、CsrBtHcishimInsertLengthByOpcode、CsrBtConvertHciCommand、ap_is_log_enable，使用字符串 "hci not found cmd op_code : 0x%04x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtHcishimHciCommandReq
 // 地址：0x255074
 // 组件：libGbtsTask.so

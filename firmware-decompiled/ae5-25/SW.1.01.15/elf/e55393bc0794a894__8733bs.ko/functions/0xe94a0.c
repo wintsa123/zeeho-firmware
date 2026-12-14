@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、printk 的调用。
+// 功能：实现 phydm_read_cckpd_para_type4：查询、读取或获取所需数据；调用 odm_get_bb_reg、printk，使用字符串 "%s%sRTW: [PHYDM] bw=%dM, Nrx=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_read_cckpd_para_type4
 // 地址：0xe94a0
 // 组件：8733bs.ko

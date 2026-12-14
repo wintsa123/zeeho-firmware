@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_write32 的调用。
+// 功能：实现 ResetPhyRxPktCount：清理、释放相关资源或注销对象；调用 _rtw_write32，包含循环遍历。
 // 名称：ResetPhyRxPktCount
 // 地址：0x1196f0
 // 组件：8733bs.ko

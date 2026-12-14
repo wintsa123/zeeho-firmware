@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00044c5c、webrtc::Config::default_value<webrtc::ExperimentalAgc>、__cxa_guard_acquire、operator_new、__cxa_guard_release，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00044cac
 // 地址：0x44cac
 // 组件：gocsdk

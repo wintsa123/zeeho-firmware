@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mempcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、strlen、mempcpy、stpcpy、FUN_41da36b8，使用字符串 "@ [%p]"，并访问全局量 DAT_41e62ecc，根据条件分支处理。
 // 名称：FUN_41dc895c
 // 地址：0x41dc895c
 // 组件：libc-2.30.so

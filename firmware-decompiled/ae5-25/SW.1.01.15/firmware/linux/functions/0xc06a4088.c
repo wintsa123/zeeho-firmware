@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、fib6_rule_lookup 的调用。
+// 功能：为发送路径解析 IPv6 输出路由：按 flags 与 socket 补全 flowi6，查 FIB 并返回目的项或错误码。
 // 名称：ip6_route_output_flags
 // 地址：0xc06a4088
 // 组件：Linux

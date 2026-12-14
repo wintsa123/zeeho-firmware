@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_init、aws_byte_cursor_from_c_str 的调用。
+// 功能：初始化 AWS 签名忽略表：建立请求头、授权头、查询参数三个哈希表并注册 x-amzn-trace-id、User-Agent 及签名相关字段。
 // 名称：aws_signing_init_signing_tables
 // 地址：0x40c7bc
 // 组件：libaws-cpp-sdk-core.so

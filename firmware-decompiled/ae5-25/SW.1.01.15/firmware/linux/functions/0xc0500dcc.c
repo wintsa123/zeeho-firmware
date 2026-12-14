@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、up_write 的调用。
+// 功能：__key_link_end：结束链接流程：出错时 assoc_array_cancel_edit 取消编辑，成功时通过 key_payload_reserve 调整配额，最后释放写锁。
 // 名称：__key_link_end
 // 地址：0xc0500dcc
 // 组件：Linux

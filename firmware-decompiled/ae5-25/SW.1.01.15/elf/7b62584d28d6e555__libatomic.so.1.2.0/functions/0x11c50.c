@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __atomic_exchange_1、__atomic_exchange_2 的调用。
+// 功能：实现 __atomic_exchange：处理相关业务逻辑；调用 __atomic_exchange_1、__atomic_exchange_2、DataMemoryBarrier、memcpy、ExclusiveAccess，操作全局量 DAT_00026084、LAB_00011ca6，按多分支选择处理路径，包含循环遍历。
 // 名称：__atomic_exchange
 // 地址：0x11c50
 // 组件：libatomic.so.1.2.0

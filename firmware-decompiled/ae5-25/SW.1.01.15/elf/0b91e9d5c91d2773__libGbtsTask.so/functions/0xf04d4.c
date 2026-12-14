@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__android_log_print 的调用。
+// 功能：实现 ap_send_current_connect_addr：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、software_udf、__android_log_print、__stack_chk_fail，操作全局量 DAT_0047a7a4、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：ap_send_current_connect_addr
 // 地址：0xf04d4
 // 组件：libGbtsTask.so

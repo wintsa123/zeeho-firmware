@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vzalloc_node 的调用。
+// 功能：向通用分配池添加一段虚拟内存 chunk：用 vzalloc_node 分配 chunk 与位图，换算起始位/位数并预置已用区、更新 avail 与 size，持锁链入链表，失败返回 -ENOMEM。
 // 名称：gen_pool_add_virt
 // 地址：0xc05401b8
 // 组件：Linux

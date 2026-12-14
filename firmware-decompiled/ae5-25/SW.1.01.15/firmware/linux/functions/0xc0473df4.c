@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__kmalloc_track_caller 的调用。
+// 功能：复制字符串到新分配的内核内存，长度来自 strlen。
 // 名称：kstrdup
 // 地址：0xc0473df4
 // 组件：Linux

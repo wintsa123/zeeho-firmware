@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start、QElapsedTimer::elapsed 的调用。
+// 功能：实现 waitForReadyRead：查询、读取或获取所需数据；调用 QProcess::waitForReadyRead、QElapsedTimer::start、FUN_41578394、FUN_4155c8c2、QElapsedTimer::elapsed，操作全局量 LAB_41578a44、LAB_41578a68，根据条件分支处理，包含循环遍历。
 // 名称：waitForReadyRead
 // 地址：0x4155a924
 // 组件：libQt5Core.so.5.3.2

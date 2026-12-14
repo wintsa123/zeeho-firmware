@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_rf_reg 的调用。
+// 功能：实现 _txgapk_track_gap_search_8733b：查询、读取或获取所需数据；调用 printk、odm_set_rf_reg、odm_get_rf_reg、odm_set_bb_reg、_txgapk_psd_one_shot_8733b，使用字符串 "%s%sRTW: [RF] [TXGAPK] ======>/****** PAD GAP…"，根据条件分支处理，包含循环遍历。
 // 名称：_txgapk_track_gap_search_8733b
 // 地址：0x10c31c
 // 组件：8733bs.ko

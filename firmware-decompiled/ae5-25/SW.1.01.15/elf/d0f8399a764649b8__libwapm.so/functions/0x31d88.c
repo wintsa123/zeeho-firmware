@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DownsampleBy2、WebRtcSpl_Sqrt 的调用。
+// 功能：实现 WebRtcAgc_ProcessVad：解析输入并执行相应处理流程；调用 WebRtcSpl_DownsampleBy2、WebRtcSpl_Sqrt、WebRtcSpl_DivW32W16ResW16、WebRtcSpl_DivW32W16，操作全局量 LAB_00031f20，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAgc_ProcessVad
 // 地址：0x31d88
 // 组件：libwapm.so

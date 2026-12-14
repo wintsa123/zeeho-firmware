@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cmd_filter、_rtw_enqueue_cmd 的调用。
+// 功能：实现 rtw_enqueue_cmd：设置、写入或发送数据；调用 rtw_cmd_filter、_rtw_enqueue_cmd、_rtw_up_sema、printk、cmdsz，使用字符串 "%s%sRTW: %s failed due to obj->cmdsz(%d) > MA…"，并访问全局量 LAB_0001035e，根据条件分支处理。
 // 名称：rtw_enqueue_cmd
 // 地址：0x10316
 // 组件：8733bs.ko

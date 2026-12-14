@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、perror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ioctl、perror、exit、read，使用字符串 "ioctl FIONREAD failed"，根据条件分支处理。
 // 名称：FUN_00011508
 // 地址：0x11508
 // 组件：inetcat

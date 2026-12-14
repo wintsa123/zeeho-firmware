@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、__kmalloc 的调用。
+// 功能：向 /dev/kmsg 写入：从用户空间拷贝文本，解析可选的 <level> 前缀后用 printk_emit 输出，并按速率限制打印，失败时记录并返回错误。
 // 名称：devkmsg_write
 // 地址：0xc043dc94
 // 组件：Linux

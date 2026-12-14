@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、unlazy_walk 的调用。
+// 功能：核心路径遍历：逐段取组件，处理“/”重复、权限检查、RCU-walk 与 ref-walk 切换、组件长度限制、调用 walk_component，末段停止时更新 atime 并预取下一段；出错回滚 nameidata。
 // 名称：link_path_walk
 // 地址：0xc049a114
 // 组件：Linux

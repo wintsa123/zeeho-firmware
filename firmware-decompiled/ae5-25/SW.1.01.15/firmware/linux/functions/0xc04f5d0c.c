@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_checkpt_flush_buffer、SBORROW4 的调用。
+// 功能：写入 checkpoint 数据流：把数据逐字节拷贝进 checkpoint 缓冲并累计校验和/异或校验值，缓冲满时调用 yaffs2_checkpt_flush_buffer 刷到 NAND，返回已写入字节数。
 // 名称：yaffs2_checkpt_wr
 // 地址：0xc04f5d0c
 // 组件：Linux

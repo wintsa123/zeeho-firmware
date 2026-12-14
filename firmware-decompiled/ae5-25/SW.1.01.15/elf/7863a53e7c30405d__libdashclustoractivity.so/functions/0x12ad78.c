@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList 节点复制辅助：把源区间 [param_3,param_2) 逐个元素复制到目标区间并调用 RefCount::ref 递增共享引用。
 // 名称：FUN_0012ad78
 // 地址：0x12ad78
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 EndpointParameter const_iterator 的距离：取底指针差并按每个对象0x3c字节换算为元素个数。
 // 名称：operator-
 // 地址：0x3bea4c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、string_abi_cxx11_ 的调用。
+// 功能：生成带编号/后缀的文件名：将前缀、编号、后缀拼接后与目录经 ConcatPaths 合并。
 // 名称：MakeFileName
 // 地址：0xa3974
 // 组件：libtesting-resources.so

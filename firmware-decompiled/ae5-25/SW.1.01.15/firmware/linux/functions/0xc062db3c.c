@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__hw_addr_add_ex 的调用。
+// 功能：初始化设备地址列表：建立空链表并向 dev->dev_addrs 添加一条全零的 32 字节永久地址，成功后把 dev->dev_addr 指向该项的地址区。
 // 名称：dev_addr_init
 // 地址：0xc062db3c
 // 组件：Linux

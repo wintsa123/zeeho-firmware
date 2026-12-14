@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、ClientUiRender::ClientUiRender 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 video::SPVideoUiRender::create、LogPrint、name、operator_new、ClientUiRender::ClientUiRender，使用字符串 "<2>[-lvideo][%s %s %s %d] WRN:"，根据条件分支处理，返回处理结果。
 // 名称：create
 // 地址：0x14804
 // 组件：libvideo.so

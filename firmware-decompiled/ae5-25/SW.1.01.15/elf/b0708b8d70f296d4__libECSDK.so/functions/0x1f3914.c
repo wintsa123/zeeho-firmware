@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_set_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_CTX_set_flags，操作全局量 LAB_001f3930_1，返回处理结果。
 // 名称：FUN_001f3914
 // 地址：0x1f3914
 // 组件：libECSDK.so

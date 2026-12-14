@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_put 的调用。
+// 功能：kernfs 目录 file_operations.release 回调：从 file->private_data 取出 readdir 游标对应的 kernfs_node，调用 kernfs_put 释放其引用并返回 0。
 // 名称：kernfs_dir_fop_release
 // 地址：0xc04cca08
 // 组件：Linux

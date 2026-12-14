@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：实现 userial_recv_rawdata_hook：查询、读取或获取所需数据；调用 write、__errno_location、RtbAllocate、memcpy、RtbQueueTail，操作全局量 DAT_0003b580、DAT_0003b420，根据条件分支处理，包含循环遍历。
 // 名称：userial_recv_rawdata_hook
 // 地址：0x17dac
 // 组件：libbt-vendor.so

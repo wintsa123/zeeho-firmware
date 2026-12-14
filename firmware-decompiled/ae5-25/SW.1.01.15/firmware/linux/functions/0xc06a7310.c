@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 rt6_info 路由项：递减引用并在归零时用 call_rcu_sched 延迟释放，同时释放每 CPU 指标。
 // 名称：rt6_release
 // 地址：0xc06a7310
 // 组件：Linux

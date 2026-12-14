@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、task_will_free_mem 的调用。
+// 功能：OOM 主处理：检查是否禁用与约束，构造 oom_control，通知内存 cgroup/notifier，尝试回收或选择受害者执行 oom_kill_process；按 panic_on_oom 配置打印并可能 panic。
 // 名称：out_of_memory
 // 地址：0xc0464e7c
 // 组件：Linux

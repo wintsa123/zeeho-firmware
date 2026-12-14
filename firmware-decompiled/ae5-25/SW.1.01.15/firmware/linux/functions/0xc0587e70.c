@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：transport class 的 configure 钩子：调用 tc->configure 回调配置 class device（若已定义）。
 // 名称：transport_configure
 // 地址：0xc0587e70
 // 组件：Linux

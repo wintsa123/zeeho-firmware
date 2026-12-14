@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::CaseInsensitiveCStringEquals、EqFailure 的调用。
+// 功能：CmpHelperSTRCASEEQ：忽略大小写比较两个 C 字符串是否相等，失败时调用 EqFailure。
 // 名称：CmpHelperSTRCASEEQ
 // 地址：0xa9990
 // 组件：libtesting-resources.so

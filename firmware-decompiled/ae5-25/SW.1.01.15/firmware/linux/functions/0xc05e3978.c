@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 端口 extra 标识字节，输出两位十六进制值。
 // 名称：extra_show
 // 地址：0xc05e3978
 // 组件：Linux

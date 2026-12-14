@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、HashingUtils::HashString 的调用。
+// 功能：按内容类型名（application/json/octet-stream 等）查找并返回 ContentType 枚举。
 // 名称：GetContentTypeForName
 // 地址：0x364124
 // 组件：libaws-cpp-sdk-core.so

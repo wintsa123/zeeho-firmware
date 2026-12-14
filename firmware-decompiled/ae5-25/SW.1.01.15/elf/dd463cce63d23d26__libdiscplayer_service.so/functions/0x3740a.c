@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DVD_Set_VideoDisplayMode：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::DVD_Set_VideoDisplayMode，操作全局量 LAB_00029a90，返回处理结果。
 // 名称：DVD_Set_VideoDisplayMode
 // 地址：0x3740a
 // 组件：libdiscplayer_service.so

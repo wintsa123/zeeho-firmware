@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 RCU 读侧按 ifindex 查找网络设备，通过 dev_index_head 哈希链表匹配后返回未取引用的 dev 指针，未找到返回 NULL。
 // 名称：dev_get_by_index_rcu
 // 地址：0xc062394c
 // 组件：Linux

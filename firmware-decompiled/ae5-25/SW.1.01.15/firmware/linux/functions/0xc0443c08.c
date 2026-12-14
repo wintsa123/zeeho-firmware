@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：安全相加两个 timespec64，溢出时返回最大时间值
 // 名称：timespec64_add_safe
 // 地址：0xc0443c08
 // 组件：Linux

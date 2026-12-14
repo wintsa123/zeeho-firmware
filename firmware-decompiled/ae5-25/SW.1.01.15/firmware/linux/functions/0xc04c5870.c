@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：next_tgid：/proc 下 pid 目录迭代器；释放上一个 task 引用后循环 find_ge_pid 查找 pid，跳过非线程组 leader 的 pid（pid_task 的 thread_group_leader 检查），找到则递增 task 引用并返回 pid 号与 task。
 // 名称：next_tgid
 // 地址：0xc04c5870
 // 组件：Linux

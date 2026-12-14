@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ChannelHandler C 回调 s_ProcessReadMessage：把 aws_io_message 转发给对象虚表的 process_read_message（偏移 8）。
 // 名称：s_ProcessReadMessage
 // 地址：0x40164c
 // 组件：libaws-cpp-sdk-core.so

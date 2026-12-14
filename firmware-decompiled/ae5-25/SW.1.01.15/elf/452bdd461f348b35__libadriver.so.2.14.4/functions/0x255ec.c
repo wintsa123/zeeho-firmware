@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、exit 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 SpMediaStream::init、audioPrint、exit、AudioGetSysTimeMs、AUDIF_CmdProcess，使用字符串 "<1>[%s %s %s %d] INF:"，根据条件分支处理，读写参数对象字段。
 // 名称：init
 // 地址：0x255ec
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append、QByteArray::reallocData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415710b8、FUN_41573670、FUN_41560a9c、QString::append、FUN_41573598，使用字符串 ".XXXXXX"，并访问全局量 LAB_415606d8，根据条件分支处理。
 // 名称：FUN_41560640
 // 地址：0x41560640
 // 组件：libQt5Core.so.5.3.2

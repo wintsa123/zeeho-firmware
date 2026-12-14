@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrAmHandler：处理相关业务逻辑；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrBccmdFreeUpstreamMessageContents、CsrPmemFree，操作全局量 PTR_CsrAmSaveMessage_004683f8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmHandler
 // 地址：0x297adc
 // 组件：libGbtsTask.so

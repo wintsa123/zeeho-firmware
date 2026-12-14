@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按按键码分发基础按键事件到音量、播放、ASR、蓝牙可见性等处理函数。
 // 名称：baseKeyEvent
 // 地址：0x42097c88
 // 组件：libinfomodule.so

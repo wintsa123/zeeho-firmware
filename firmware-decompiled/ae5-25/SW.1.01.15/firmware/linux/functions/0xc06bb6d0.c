@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_input 的调用。
+// 功能：隧道模式xfrm入站：以解码后的地址与SPI调用xfrm_input处理IPv6安全报文。
 // 名称：xfrm6_rcv_tnl
 // 地址：0xc06bb6d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPVolumeImpl::SPVolumeImpl、SPVolumeImpl 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 sp_volume::SPVolumeManagerCallbackWapper::detach、SPVolumeImpl::SPVolumeImpl、pthread_mutex_lock、pthread_mutex_unlock、SPVolumeImpl::~SPVolumeImpl，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x138b4
 // 组件：libvolume_manager.so.2.4.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：关闭 signalfd：kfree 释放 file->private_data 中的 signalfd_ctx，返回 0
 // 名称：signalfd_release
 // 地址：0xc04bb5b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 sqlite3_bind_parameter_index：初始化、分配或创建对象并建立所需关联；调用 strlen、FUN_000255d0，根据条件分支处理。
 // 名称：sqlite3_bind_parameter_index
 // 地址：0x25610
 // 组件：libsqlite3.so.0.8.6

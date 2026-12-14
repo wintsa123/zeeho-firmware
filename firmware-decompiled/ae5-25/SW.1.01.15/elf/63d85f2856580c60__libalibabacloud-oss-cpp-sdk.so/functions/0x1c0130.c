@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、std::isfinite 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、snprintf、std::isfinite、FUN_001b5ff0、strchr，使用字符串 "%%.%ug"，根据条件分支处理，返回处理结果。
 // 名称：FUN_001c0130
 // 地址：0x1c0130
 // 组件：libalibabacloud-oss-cpp-sdk.so

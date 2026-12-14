@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、tolower 的调用。
+// 功能：实现 lookup_classname<char_const*>：查询、读取或获取所需数据；调用 std::__cxx11::regex_traits<char>::lookup_classname<char const*>、std::__cxx11::regex_traits<char>::lookup_classname<char_const*>、std::use_facet<std::ctype<char>>、std::__cxx11::string::string、tolower，操作全局量 DAT_…
 // 名称：lookup_classname<char_const*>
 // 地址：0x23d400
 // 组件：libalibabacloud-oss-cpp-sdk.so

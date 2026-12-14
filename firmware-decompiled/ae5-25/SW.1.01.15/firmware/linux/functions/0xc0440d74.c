@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（__irq_set_handler），调用 __irq_get_desc_lock、__irq_do_set_handler、__irq_put_desc_unlock。
+// 功能：持描述符锁调用 __irq_do_set_handler，为指定 IRQ 安装新的 handle_irq 流控处理函数
 // 名称：__irq_set_handler
 // 地址：0xc0440d74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、rtnl_is_locked 的调用。
+// 功能：实现 reg_todo：处理相关业务逻辑；调用 rtnl_lock、rtnl_is_locked、printk、dump_stack、kfree，使用字符串 "net/wireless/reg.c"，并访问全局量 DAT_00035314，按多分支选择处理路径。
 // 名称：reg_todo
 // 地址：0x14c04
 // 组件：cfg80211.ko

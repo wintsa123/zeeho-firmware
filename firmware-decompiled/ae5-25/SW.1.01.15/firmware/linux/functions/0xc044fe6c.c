@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：修复 PI futex 的 owner：循环读取用户态 futex 字并通过 CAS 更新 owner/tid 位，把 pi_state 从旧 owner 链表迁移到新 owner，失败时处理页故障后重试。
 // 名称：fixup_pi_state_owner
 // 地址：0xc044fe6c
 // 组件：Linux

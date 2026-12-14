@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：析构 QSharedPointer<WorkItem> 区间：对 [_first,_last) 内每个 WorkItem 智能指针调用析构。
 // 名称：__destroy<QSharedPointer<spappframework::WorkItem>*>
 // 地址：0x41f980b8
 // 组件：libappframework.so.1.0.0

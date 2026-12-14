@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 transact：处理相关业务逻辑；调用 resourcemanager::ClientPortImpl::transact、pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，返回处理结果。
 // 名称：transact
 // 地址：0x23f32
 // 组件：libresourcemanager_client.so

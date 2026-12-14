@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get0_EC_KEY、EC_KEY_get0_group 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b23d8、EVP_PKEY_get0_EC_KEY、EC_KEY_get0_group、BN_new、EC_GROUP_get_curve_GFp，操作全局量 LAB_000b24f8、LAB_000b24e4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b243c
 // 地址：0xb243c
 // 组件：wpa_supplicant

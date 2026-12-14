@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRect::moveTo、QWidget::setGeometry 的调用。
+// 功能：IconGrid 翻页：按页号与布局方向计算偏移矩形并移动网格控件几何。
 // 名称：changeToPage
 // 地址：0x41e9cc6c
 // 组件：libcomviews.so.1.0.0

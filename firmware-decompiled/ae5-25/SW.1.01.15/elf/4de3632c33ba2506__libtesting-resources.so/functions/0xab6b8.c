@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：根据套件名、测试名、类型/值参数和代码位置构造 TestInfo，向内建 UnitTestImpl 注册并返回该对象。
 // 名称：MakeAndRegisterTestInfo
 // 地址：0xab6b8
 // 组件：libtesting-resources.so

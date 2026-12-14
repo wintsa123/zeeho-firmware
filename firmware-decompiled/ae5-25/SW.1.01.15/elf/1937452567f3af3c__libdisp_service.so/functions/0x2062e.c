@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetActivePlane 的调用。
+// 功能：实现 GetActivePlane：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetActivePlane、MID_DISP_GetActivePlane，读写参数对象字段，返回处理结果。
 // 名称：GetActivePlane
 // 地址：0x2062e
 // 组件：libdisp_service.so

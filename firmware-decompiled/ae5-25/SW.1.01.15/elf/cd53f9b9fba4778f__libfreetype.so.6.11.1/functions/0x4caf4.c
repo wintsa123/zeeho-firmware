@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：实现 ft_lzwstate_reset：清理、释放相关资源或注销对象；读写参数对象字段。
 // 名称：ft_lzwstate_reset
 // 地址：0x4caf4
 // 组件：libfreetype.so.6.11.1

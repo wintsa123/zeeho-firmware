@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_get_device_info、dfb_gfxcard_get_driver_info 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_gfxcard_get_device_info、dfb_gfxcard_get_driver_info、dfb_gfxcard_memory_length、direct_snputs，读写参数对象字段，返回处理结果。
 // 名称：FUN_000360fc
 // 地址：0x360fc
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020ae4、FUN_00020a34。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020ae4、FUN_00020a34、FUN_0001faa0、FUN_00020f40，使用字符串 "RRM-NEIGHBOR-REP-REQUEST-FAILED"，并访问全局量 LAB_000b46b6，根据条件分支处理。
 // 名称：FUN_000b469a
 // 地址：0xb469a
 // 组件：wpa_supplicant

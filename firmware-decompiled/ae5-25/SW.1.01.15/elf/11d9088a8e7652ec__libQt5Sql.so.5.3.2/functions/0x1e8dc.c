@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isActive、QSqlError::QSqlError 的调用。
+// 功能：实现 finish：处理相关业务逻辑；调用 QSqlQuery::finish、isActive、QSqlError::QSqlError、QSqlError::~QSqlError、FUN_0001f4a6，根据条件分支处理，返回处理结果。
 // 名称：finish
 // 地址：0x1e8dc
 // 组件：libQt5Sql.so.5.3.2

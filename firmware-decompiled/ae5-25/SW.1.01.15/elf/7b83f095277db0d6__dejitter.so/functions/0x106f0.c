@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、tslib_parse_vars 的调用。
+// 功能：实现 dejitter_mod_init：初始化、分配或创建对象并建立所需关联；调用 calloc、tslib_parse_vars、free，操作全局量 PTR_FUN_00010598_1_00020ee0、DAT_00020eec，根据条件分支处理，返回处理结果。
 // 名称：dejitter_mod_init
 // 地址：0x106f0
 // 组件：dejitter.so

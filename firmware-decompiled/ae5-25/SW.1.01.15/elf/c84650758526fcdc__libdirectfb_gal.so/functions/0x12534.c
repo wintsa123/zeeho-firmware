@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 directfb_gal_ctor：处理相关业务逻辑；操作全局量 LAB_00012470、UNK_00019424。
 // 名称：directfb_gal_ctor
 // 地址：0x12534
 // 组件：libdirectfb_gal.so

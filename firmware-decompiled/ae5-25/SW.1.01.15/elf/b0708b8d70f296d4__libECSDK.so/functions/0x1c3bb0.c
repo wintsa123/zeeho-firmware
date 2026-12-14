@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_snprintf 的调用。
+// 功能：实现 BN_options：处理相关业务逻辑；调用 BIO_snprintf、bn，使用字符串 "bn(%d,%d)"，并访问全局量 DAT_0037277c，根据条件分支处理。
 // 名称：BN_options
 // 地址：0x1c3bb0
 // 组件：libECSDK.so

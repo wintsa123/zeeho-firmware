@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_move_memory 的调用。
+// 功能：实现 odm_c2h_ra_para_report_handler：处理相关业务逻辑；调用 printk、odm_move_memory，使用字符串 "%s%sRTW: [PHYDM] [%s] [mode: %d]-------------…"，根据条件分支处理，包含循环遍历。
 // 名称：odm_c2h_ra_para_report_handler
 // 地址：0xd7c0a
 // 组件：8821cs.ko

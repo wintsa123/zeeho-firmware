@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::split、QHashData::nextNode 的调用。
+// 功能：实现 availableTimeZoneIds：处理相关业务逻辑；调用 QTimeZonePrivate::availableTimeZoneIds、FUN_415160fc、QByteArray::split、FUN_415177fc、FUN_41515bde，操作全局量 DAT_4164a8f0、DAT_4164b6f4，根据条件分支处理，包含循环遍历。
 // 名称：availableTimeZoneIds
 // 地址：0x415171f8
 // 组件：libQt5Core.so.5.3.2

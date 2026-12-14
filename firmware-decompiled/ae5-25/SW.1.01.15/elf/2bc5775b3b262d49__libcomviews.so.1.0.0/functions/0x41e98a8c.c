@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、spappframework::UIManager::getDeskTopRect 的调用。
+// 功能：显示 CarPlay 确认对话框：延迟创建/复用 ComDialog 并设置文案按钮，启动超时定时器并连接按钮点击槽。
 // 名称：showcarplayconfirmdialogSlot
 // 地址：0x41e98a8c
 // 组件：libcomviews.so.1.0.0

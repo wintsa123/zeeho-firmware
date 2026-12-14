@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_channel_to_frequency、__aeabi_idiv 的调用。
+// 功能：实现 cfg80211_wext_freq：处理相关业务逻辑；调用 ieee80211_channel_to_frequency、__aeabi_idiv，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：cfg80211_wext_freq
 // 地址：0x2c814
 // 组件：cfg80211.ko

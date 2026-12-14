@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：输出 loop 设备的分区扫描标志（partscan）为 0 或 1。
 // 名称：loop_attr_do_show_partscan
 // 地址：0xc0590ce8
 // 组件：Linux

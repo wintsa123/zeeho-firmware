@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __const_、_Any_data::_M_access 的调用。
+// 功能：实现 _M_clone：复制、移动或整理数据；调用 __const_、_Any_data::_M_access、operator_new，返回处理结果。
 // 名称：_M_clone
 // 地址：0x21f452
 // 组件：libalibabacloud-oss-cpp-sdk.so

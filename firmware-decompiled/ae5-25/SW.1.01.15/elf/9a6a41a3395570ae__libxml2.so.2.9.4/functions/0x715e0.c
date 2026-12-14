@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathParseName：解析输入并执行相应处理流程；调用 xmlStrndup、xmlXPathErr、FUN_000686e4、xmlCharInRange、xmlCopyChar，操作全局量 LAB_00068856、LAB_000688f0，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathParseName
 // 地址：0x715e0
 // 组件：libxml2.so.2.9.4

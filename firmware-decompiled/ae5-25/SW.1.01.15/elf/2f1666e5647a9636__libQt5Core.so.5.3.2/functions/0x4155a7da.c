@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QNonContiguousByteDeviceFactory::create、FUN_414d7b82、operator_new、FUN_4155a75e、FUN_4155a738，根据条件分支处理，返回处理结果。
 // 名称：create
 // 地址：0x4155a7da
 // 组件：libQt5Core.so.5.3.2

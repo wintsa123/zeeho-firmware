@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：清除指定蓝牙设备的连接拒绝规则，返回底层调用是否非零。
 // 名称：BTIMPL_ClearDenyConnection
 // 地址：0x3ba54
 // 组件：libbluetoothmodule.so

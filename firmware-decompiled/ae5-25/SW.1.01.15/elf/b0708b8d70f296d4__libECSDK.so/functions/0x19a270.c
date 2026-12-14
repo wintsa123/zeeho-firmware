@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a1ea8、FUN_001991d8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a1ea8、FUN_001991d8、FUN_0019b2c4、FUN_00198400、FUN_00198bc4，使用字符串 "IwESaIwEE7replaceEN9__gnu_cxx17__normal_itera…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0019a270
 // 地址：0x19a270
 // 组件：libECSDK.so

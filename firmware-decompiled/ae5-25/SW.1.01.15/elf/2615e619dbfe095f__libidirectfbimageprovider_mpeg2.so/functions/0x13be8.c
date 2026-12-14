@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Show_Bits、MPEG2_Flush_Buffer 的调用。
+// 功能：实现 MPEG2_Get_coded_block_pattern：查询、读取或获取所需数据；调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer、puts，使用字符串 "Invalid coded_block_pattern code"，并访问全局量 DAT_000166e1，根据条件分支处理。
 // 名称：MPEG2_Get_coded_block_pattern
 // 地址：0x13be8
 // 组件：libidirectfbimageprovider_mpeg2.so

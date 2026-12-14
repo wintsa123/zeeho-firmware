@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_iface_bcmc_id_set：设置、写入或发送数据；读写参数对象字段，使用常量 0x47dc、0x158。
 // 名称：rtw_iface_bcmc_id_set
 // 地址：0x412b2
 // 组件：8821cs.ko

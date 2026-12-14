@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的解析路径（i2c_parse_fw_timings），调用 __memzero、device_property_read_u32_array。
+// 功能：解析固件中的 I2C 时序参数：读取 clock-frequency、scl/sda rising/falling-time-ns、scl internal-delay-ns 等设备树属性，换算并填充 i2c_timings 结构，未提供时保留默认值。
 // 名称：i2c_parse_fw_timings
 // 地址：0xc05ebb60
 // 组件：Linux

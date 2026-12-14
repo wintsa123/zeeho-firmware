@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、hidraw_send_report 的调用。
+// 功能：hidraw 写入口：持全局 hidraw 互斥锁，把用户数据经 hidraw_send_report 按输出报告方式发出。
 // 名称：hidraw_write
 // 地址：0xc060c908
 // 组件：Linux

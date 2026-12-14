@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::u32string::data、std::__cxx11::u32string::size 的调用。
+// 功能：PrintU32StringTo(u32string const&,ostream*)：按 UTF-32 内容转义打印字符串。
 // 名称：PrintU32StringTo
 // 地址：0xa5720
 // 组件：libtesting-resources.so

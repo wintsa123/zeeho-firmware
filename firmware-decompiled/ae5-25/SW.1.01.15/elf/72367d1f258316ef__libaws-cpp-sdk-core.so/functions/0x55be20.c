@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：从字节游标复制初始化字节缓冲区：校验游标有效，按游标长度申请内存并拷贝内容，设置长度、容量和分配器。
 // 名称：aws_byte_buf_init_copy_from_cursor
 // 地址：0x55be20
 // 组件：libaws-cpp-sdk-core.so

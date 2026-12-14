@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_copy、BN_GF2m_poly2arr 的调用。
+// 功能：实现 ec_GF2m_simple_group_set_curve：设置、写入或发送数据；调用 BN_copy、BN_GF2m_poly2arr、ERR_put_error、BN_GF2m_mod_arr、bn_expand2，使用字符串 "ec2_smpl.c"，根据条件分支处理，包含循环遍历。
 // 名称：ec_GF2m_simple_group_set_curve
 // 地址：0x200dfc
 // 组件：libECSDK.so

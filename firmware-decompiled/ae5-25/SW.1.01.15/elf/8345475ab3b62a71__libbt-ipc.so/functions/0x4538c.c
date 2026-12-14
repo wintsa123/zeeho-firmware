@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：加载蓝牙默认配置与外部 btDefSetting.json：解析键值对并校验型号、串口、HFP/A2DP/AVRCP/SPP 等开关后写入全局配置。
 // 名称：FUN_0004538c
 // 地址：0x4538c
 // 组件：libbt-ipc.so

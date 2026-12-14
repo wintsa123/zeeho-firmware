@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配清零的内存的操作。
+// 功能：实现 rtnl_route_nh_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc，根据条件分支处理。
 // 名称：rtnl_route_nh_alloc
 // 地址：0x42c58
 // 组件：libnl-route-3.so.200.26.0

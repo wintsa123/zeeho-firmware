@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QJsonDocument::fromBinaryData 的调用。
+// 功能：实现 metaData：处理相关业务逻辑；调用 QStaticPlugin::metaData、QByteArray::QByteArray、QJsonDocument::fromBinaryData、FUN_414d7bbc、QJsonDocument::object，返回处理结果。
 // 名称：metaData
 // 地址：0x41593394
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 forced_memzero、dbg_rtw_mfree 的调用。
+// 功能：实现 bin_clear_free：清理、释放相关资源或注销对象；调用 dbg_rtw_mfree，使用字符串 "bin_clear_free"，根据条件分支处理。
 // 名称：bin_clear_free
 // 地址：0x6763e
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_loop_get_time_stamp、blueware_create_event 的调用。
+// 功能：检查连接超时并发出 L2CAP 连接超时事件：当前时间超过记录+10000ms时组装事件并派发。
 // 名称：FUN_0005632c
 // 地址：0x5632c
 // 组件：libbt-ipc.so

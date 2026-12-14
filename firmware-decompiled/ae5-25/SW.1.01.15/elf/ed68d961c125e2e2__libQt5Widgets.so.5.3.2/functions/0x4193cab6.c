@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::QRegion、QPersistentModelIndex::parent 的调用。
+// 功能：实现 visualRegionForSelection：处理相关业务逻辑；调用 QTreeView::visualRegionForSelection、QRegion::QRegion、FUN_4193bb32、FUN_4192ec30、QPersistentModelIndex::parent，操作全局量 LAB_4193cb06、LAB_4193cbda，根据条件分支处理，包含循环遍历。
 // 名称：visualRegionForSelection
 // 地址：0x4193cab6
 // 组件：libQt5Widgets.so.5.3.2

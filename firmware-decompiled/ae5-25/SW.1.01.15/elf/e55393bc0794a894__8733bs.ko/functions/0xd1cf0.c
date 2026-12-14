@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_pause_func 的调用。
+// 功能：实现 phydm_pause_dm_by_asso_pkt：处理相关业务逻辑；调用 printk、phydm_pause_func、odm_write_dig，使用字符串 "Pause"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_pause_dm_by_asso_pkt
 // 地址：0xd1cf0
 // 组件：8733bs.ko

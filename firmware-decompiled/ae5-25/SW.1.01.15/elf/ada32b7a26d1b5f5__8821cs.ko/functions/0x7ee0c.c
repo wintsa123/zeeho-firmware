@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、netdev_open 的调用。
+// 功能：实现 cfg80211_rtw_change_iface：处理相关业务逻辑；调用 printk、s、netdev_open、_rtw_pwr_wakeup、rtw_ps_deny，使用字符串 "%s%sRTW: %s(%s) type=%d, hw_port:%d "，并访问全局量 LAB_0007f08c，按多分支选择处理路径。
 // 名称：cfg80211_rtw_change_iface
 // 地址：0x7ee0c
 // 组件：8821cs.ko

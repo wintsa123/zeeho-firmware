@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：AIO 上下文用户引用释放阶段：关中断遍历 ctx->active_reqs（+0x80）链表，对每个 kiocb 调用 kiocb_cancel 并摘链；开中断后 percpu_ref_kill_and_confirm 终止 users 引用计数，再执行一次引用释放，计数归零时调用 release 回调
 // 名称：free_ioctx_users
 // 地址：0xc04bcd7c
 // 组件：Linux

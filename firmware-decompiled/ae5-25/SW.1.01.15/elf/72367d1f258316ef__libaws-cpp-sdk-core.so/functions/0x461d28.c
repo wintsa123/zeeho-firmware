@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_memory_pool_init、aws_memory_pool_clean_up 的调用。
+// 功能：初始化消息池：设定消息容量上限、分配器并建立内存池
 // 名称：aws_message_pool_init
 // 地址：0x461d28
 // 组件：libaws-cpp-sdk-core.so

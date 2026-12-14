@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的刷新路径（blk_flush_plug_list），调用 blk_mq_flush_plug_list、list_sort、software_udf。
+// 功能：刷新当前 plug：执行 pre-flush 回调，按队列对请求排序，MQ 请求送入 softirq 列表，legacy 请求插入调度器与派发队列，最后逐队列调用派发函数。
 // 名称：blk_flush_plug_list
 // 地址：0xc051c33c
 // 组件：Linux

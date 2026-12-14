@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、__errno_location 的调用。
+// 功能：实现 direct_thread_set_name：设置、写入或发送数据；调用 pthread_once、__errno_location、errno2result、pthread_getspecific、direct_calloc，使用字符串 "direct_thread_set_name"，并访问全局量 DAT_000366e4，根据条件分支处理。
 // 名称：direct_thread_set_name
 // 地址：0x20608
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strdup、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、av_strdup、strlen、av_log、av_find_input_format，使用字符串 "The input index filename is too short to gues…"，并访问全局量 LAB_00061ea8，根据条件分支处理。
 // 名称：FUN_000618a8
 // 地址：0x618a8
 // 组件：libavformat.so.56.15.102

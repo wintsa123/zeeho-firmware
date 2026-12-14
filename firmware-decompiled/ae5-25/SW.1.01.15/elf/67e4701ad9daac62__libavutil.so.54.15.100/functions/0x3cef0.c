@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、av_log 的调用。
+// 功能：实现 av_timecode_init_from_string：初始化、分配或创建对象并建立所需关联；调用 __isoc99_sscanf、av_log、FUN_0003e3d0，使用字符串 "%d:%d:%d%c%d"，并访问全局量 LAB_0003d008，根据条件分支处理。
 // 名称：av_timecode_init_from_string
 // 地址：0x3cef0
 // 组件：libavutil.so.54.15.100

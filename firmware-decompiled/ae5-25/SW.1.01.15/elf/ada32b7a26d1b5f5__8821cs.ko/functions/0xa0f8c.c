@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_txpwr_by_rate、__aeabi_idiv 的调用。
+// 功能：实现 phy_get_txpwr_by_rate_single_mbm：查询、读取或获取所需数据；调用 phy_get_txpwr_by_rate、__aeabi_idiv，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：phy_get_txpwr_by_rate_single_mbm
 // 地址：0xa0f8c
 // 组件：8821cs.ko

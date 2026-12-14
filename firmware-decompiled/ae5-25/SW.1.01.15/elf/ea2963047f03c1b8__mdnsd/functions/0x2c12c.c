@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2[0x39] 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0002bf38、FUN_00030fde、FUN_00030da4、FUN_00034170、FUN_0003cd9c，使用字符串 "UpdateOneSRVRecord: Resource Record %s Target…"，并访问全局量 LAB_0002c164，按多分支选择处理路径。
 // 名称：FUN_0002c12c
 // 地址：0x2c12c
 // 组件：mdnsd

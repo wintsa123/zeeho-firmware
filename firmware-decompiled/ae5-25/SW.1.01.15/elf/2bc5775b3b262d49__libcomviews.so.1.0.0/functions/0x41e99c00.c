@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、data 的调用。
+// 功能：音频流类型音量变化处理：若列表已存在则更新模型并刷新，否则新建 ComListView 绑定旋转/退出/按键/刷新信号并发送 setupmodule 事件。
 // 名称：streamTypeVolumeChanged
 // 地址：0x41e99c00
 // 组件：libcomviews.so.1.0.0

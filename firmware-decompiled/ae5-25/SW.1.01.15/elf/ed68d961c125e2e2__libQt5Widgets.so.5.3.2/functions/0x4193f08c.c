@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeView::indexRowSizeHint 的调用。
+// 功能：实现 itemHeight：处理相关业务逻辑；调用 QTreeViewPrivate::itemHeight、FUN_418cd85a、QTreeView::indexRowSizeHint、FUN_4194304a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：itemHeight
 // 地址：0x4193f08c
 // 组件：libQt5Widgets.so.5.3.2

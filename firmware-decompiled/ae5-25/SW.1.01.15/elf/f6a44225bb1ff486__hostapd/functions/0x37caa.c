@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_000337a0、underflow、FUN_0003380c、FUN_000337d8，使用字符串 "WPA: EAPOL-Key Key Data underflow (ie=%d len=…"，并访问全局量 LAB_00037d8e，根据条件分支处理。
 // 名称：FUN_00037caa
 // 地址：0x37caa
 // 组件：hostapd

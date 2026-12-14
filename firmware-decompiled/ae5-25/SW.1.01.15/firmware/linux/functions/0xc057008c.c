@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、class_destroy 的调用。
+// 功能：卸载 galcore GPU 驱动：销毁字符设备、类、中断/调试资源并停止 GAL 设备。
 // 名称：gpu_remove
 // 地址：0xc057008c
 // 组件：Linux

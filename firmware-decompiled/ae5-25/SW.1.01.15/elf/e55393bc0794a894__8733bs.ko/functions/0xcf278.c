@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_parsing_cfo 的调用。
+// 功能：实现 phydm_get_physts_1_others_jgr3：查询、读取或获取所需数据；调用 phydm_parsing_cfo，操作全局量 LAB_000cf2a4，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_physts_1_others_jgr3
 // 地址：0xcf278
 // 组件：8733bs.ko

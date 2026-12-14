@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DateTime::operator>：把 this 与参数的内部 time_point 交给 std::chrono 比较，返回是否晚于后者。
 // 名称：operator>
 // 地址：0x340634
 // 组件：libaws-cpp-sdk-core.so

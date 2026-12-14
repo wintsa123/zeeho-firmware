@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::AddBool、operator_new__ 的调用。
+// 功能：实现 AddBool：设置、写入或发送数据；调用 google::protobuf::internal::GeneratedMessageReflection::AddBool、FUN_00083f14、FUN_00084040、ExtensionSet::AddBool、operator_new__，使用字符串 "AddBool"，根据条件分支处理，读写参数对象字段。
 // 名称：AddBool
 // 地址：0x85fdc
 // 组件：libprotobuf.so.8.0.0

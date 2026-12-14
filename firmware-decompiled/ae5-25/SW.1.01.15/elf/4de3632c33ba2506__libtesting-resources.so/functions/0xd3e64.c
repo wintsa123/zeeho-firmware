@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：返回 allocator<double> 的副本（__gnu_cxx::__alloc_traits 的 select_on_copy 包装）。
 // 名称：_S_select_on_copy
 // 地址：0xd3e64
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把会话标识复制到调用方缓冲并返回长度
 // 名称：s2n_connection_get_session_id
 // 地址：0x4a3184
 // 组件：libaws-cpp-sdk-core.so

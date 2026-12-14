@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_real、vfs_statfs 的调用。
+// 功能：overlay statfs：用根目录对应的真实路径调用 vfs_statfs，成功后将 f_type 改为 overlayfs 魔数 0x794c7630 并把统计中的对应字段提升到 sb_info 记录的下限。
 // 名称：ovl_statfs
 // 地址：0xc04e99c4
 // 组件：Linux

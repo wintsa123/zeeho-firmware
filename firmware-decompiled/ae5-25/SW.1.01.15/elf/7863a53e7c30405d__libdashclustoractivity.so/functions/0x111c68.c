@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TextElement、allocate 的调用。
+// 功能：QVector<TextElement>::reallocData：按容量 0x20 字节元素重分配数据块，新增槽位用默认值初始化、缩容时析构多余元素，并释放旧块。
 // 名称：reallocData
 // 地址：0x111c68
 // 组件：libdashclustoractivity.so

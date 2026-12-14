@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toRgb、toHsl 的调用。
+// 功能：实现 toHsl：处理相关业务逻辑；调用 QColor::toHsl、toRgb、invalidate、VectorSignedToFloat、FUN_41ad8038，操作全局量 LAB_41b610e4、LAB_41b61148，根据条件分支处理，返回处理结果。
 // 名称：toHsl
 // 地址：0x41b60fe8
 // 组件：libQt5Gui.so.5.3.2

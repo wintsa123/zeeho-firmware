@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu_gfp 的调用。
+// 功能：初始化 percpu_ref 引用计数器：用 __alloc_percpu_gfp 分配每 CPU 计数区，设置释放回调与标志、初始引用计数为 1，失败返回 -ENOMEM。
 // 名称：percpu_ref_init
 // 地址：0xc053c0b0
 // 组件：Linux

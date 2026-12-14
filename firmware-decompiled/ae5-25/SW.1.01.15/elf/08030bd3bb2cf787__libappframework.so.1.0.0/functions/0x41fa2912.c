@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回空特殊信息：输出首字段置 0、偏移 8 的字段置 0x80000000。
 // 名称：getActivitySpecialInfo
 // 地址：0x41fa2912
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、VectorUnsignedToFloat 的调用。
+// 功能：api_data_demo：用全局计数器生成演示用车辆数据（速度/里程/温度等），按 DAT_3669c 和 DAT_366a4 做上下缓动与取模。
 // 名称：api_data_demo
 // 地址：0x1f9b0
 // 组件：libnipcmodule.so

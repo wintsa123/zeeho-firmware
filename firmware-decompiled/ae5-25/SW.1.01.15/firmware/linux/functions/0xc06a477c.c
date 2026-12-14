@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_run_gc、__local_bh_enable_ip 的调用。
+// 功能：IPv6 目的项垃圾回收：调用 fib6_run_gc 清理过期路由与缓存克隆。
 // 名称：ip6_dst_gc
 // 地址：0xc06a477c
 // 组件：Linux

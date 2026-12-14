@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtoul 的调用。
+// 功能：实现 mnt_init_debug：输出日志或调试信息；调用 getenv、strtoul、strcmp、strdup、strtok_r，使用字符串 "LIBMOUNT_DEBUG"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_init_debug
 // 地址：0x1b5f0
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的配置路径（scsi_setup_cmnd），调用 __memzero、software_udf、scsi_init_io。
+// 功能：为请求准备 SCSI CDB：按读写方向设置命令码，调用 host 的 init_command/prep_fn 及 scsi_init_io。
 // 名称：scsi_setup_cmnd
 // 地址：0xc0599efc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 GetNodeIndex：查询、读取或获取所需数据；调用 PList::Array::GetNodeIndex，操作全局量 LAB_00016642、LAB_0001668a，根据条件分支处理，包含循环遍历。
 // 名称：GetNodeIndex
 // 地址：0x1660c
 // 组件：libplist++-2.0.so.3.3.0

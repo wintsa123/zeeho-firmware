@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_write_bbreg 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_hal_write_bbreg，操作全局量 LAB_000a9ea4、LAB_000a9e2a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a9da8
 // 地址：0xa9da8
 // 组件：8733bs.ko

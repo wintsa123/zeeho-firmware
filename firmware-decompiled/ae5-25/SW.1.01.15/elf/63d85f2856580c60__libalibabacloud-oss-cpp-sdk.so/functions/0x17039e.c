@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListObjectsRequest::ListObjectsRequest、ListObjectsRequest::setPrefix 的调用。
+// 功能：实现 ListObjects：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListObjects、ListObjectsRequest::ListObjectsRequest、ListObjectsRequest::setPrefix、FUN_0017cf3a、FUN_0018c914，读写参数对象字段，返回处理结果。
 // 名称：ListObjects
 // 地址：0x17039e
 // 组件：libalibabacloud-oss-cpp-sdk.so

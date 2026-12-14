@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BIO_clear_flags：清理、释放相关资源或注销对象；对传入参数执行基本运算并返回结果。
 // 名称：BIO_clear_flags
 // 地址：0x7ce5c
 // 组件：libcrypto.so.1.1

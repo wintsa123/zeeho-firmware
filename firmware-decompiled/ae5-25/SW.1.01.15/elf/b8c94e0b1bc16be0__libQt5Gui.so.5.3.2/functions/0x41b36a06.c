@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::blockFormat、QTextCursor::QTextCursor 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextBlock::blockFormat、QTextCursor::QTextCursor、QTextCursor::charFormat、QTextCursor::~QTextCursor、QTextCharFormat::font，操作全局量 LAB_41b36d10、LAB_41b36e5e，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41b36a06
 // 地址：0x41b36a06
 // 组件：libQt5Gui.so.5.3.2

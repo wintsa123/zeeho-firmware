@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 generateByteOrderMark：处理相关业务逻辑；调用 QTextStream::generateByteOrderMark，返回处理结果。
 // 名称：generateByteOrderMark
 // 地址：0x4155d630
 // 组件：libQt5Core.so.5.3.2

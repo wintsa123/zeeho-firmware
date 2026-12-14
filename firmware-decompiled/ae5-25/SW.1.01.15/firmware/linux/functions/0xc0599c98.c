@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的初始化路径（scsi_init_sgtable），调用 sg_alloc_table_chained、blk_rq_map_sg、software_udf。
+// 功能：为 SCSI 请求建立 scatter-gather 表并映射请求数据，返回 sg 数量。
 // 名称：scsi_init_sgtable
 // 地址：0xc0599c98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_datagram_dst_update 的调用。
+// 功能：套接字释放回调：dst缓存失效时调用ip6_datagram_dst_update刷新IPv6路由缓存。
 // 名称：ip6_datagram_release_cb
 // 地址：0xc06b8924
 // 组件：Linux

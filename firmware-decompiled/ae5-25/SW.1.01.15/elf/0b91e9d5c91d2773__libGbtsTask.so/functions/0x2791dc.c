@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_timer_start 的调用。
+// 功能：实现 att_pend_set：设置、写入或发送数据；调用 att_timer_start、__stack_chk_fail，操作全局量 LAB_0027920e，根据条件分支处理，读写参数对象字段。
 // 名称：att_pend_set
 // 地址：0x2791dc
 // 组件：libGbtsTask.so

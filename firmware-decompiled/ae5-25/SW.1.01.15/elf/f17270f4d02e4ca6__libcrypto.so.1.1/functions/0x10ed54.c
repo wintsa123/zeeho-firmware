@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0。
+// 功能：实现 EVP_PKEY_set1_tls_encodedpoint：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：EVP_PKEY_set1_tls_encodedpoint
 // 地址：0x10ed54
 // 组件：libcrypto.so.1.1

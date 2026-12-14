@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_allows_async_probing_part_0 的调用。
+// 功能：查询驱动异步探测策略：probe_type 为 1 强制允许、2 禁止，其他情况读取模块 async_probe 标志。
 // 名称：driver_allows_async_probing
 // 地址：0xc0585c04
 // 组件：Linux

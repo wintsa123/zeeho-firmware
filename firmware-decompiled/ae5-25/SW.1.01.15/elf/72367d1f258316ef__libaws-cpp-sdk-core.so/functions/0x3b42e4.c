@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：在字符动态数组末尾预留 count 个连续元素：按需扩容后返回新增区间起始指针并增加长度。
 // 名称：PushArr
 // 地址：0x3b42e4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：设置 GOEP 客户端连接的 OBEX Connection ID。
 // 名称：goep_client_set_connection_id
 // 地址：0x6ea34
 // 组件：libbt-ipc.so

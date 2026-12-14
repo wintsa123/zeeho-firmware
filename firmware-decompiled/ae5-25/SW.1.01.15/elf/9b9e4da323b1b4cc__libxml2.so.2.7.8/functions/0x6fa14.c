@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar3 | uVar2。
+// 功能：实现 xmlGetUTF8Char：查询、读取或获取所需数据；操作全局量 LAB_0006fad0、LAB_0006fa98，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。
 // 名称：xmlGetUTF8Char
 // 地址：0x6fa14
 // 组件：libxml2.so.2.7.8

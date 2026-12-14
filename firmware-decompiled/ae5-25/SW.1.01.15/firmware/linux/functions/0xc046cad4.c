@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用地址空间 a_ops->invalidatepage 失效单页，未提供回调时回退 block_invalidatepage。
 // 名称：do_invalidatepage
 // 地址：0xc046cad4
 // 组件：Linux

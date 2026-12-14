@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_unref 的调用。
+// 功能：实现 dbus_message_new_method_call：输出日志或调试信息；调用 FUN_4202c04c、FUN_420211ac、FUN_4202112c、_dbus_check_is_valid_path、FUN_4202114c，使用字符串 "dbus_message_new_method_call"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_message_new_method_call
 // 地址：0x42021af4
 // 组件：libdbus-1.so.3.8.12

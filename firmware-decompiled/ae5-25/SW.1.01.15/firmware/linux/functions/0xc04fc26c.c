@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_check、ipcperms 的调用。
+// 功能：msgrcv 实现：获取队列并检查权限，按 msgtyp 遍历消息链表（testmsg），无匹配时按 flags/超时等待；命中后摘除消息、更新队列计数、唤醒发送方（ss_wakeup）并释放消息给调用者。
 // 名称：do_msgrcv
 // 地址：0xc04fc26c
 // 组件：Linux

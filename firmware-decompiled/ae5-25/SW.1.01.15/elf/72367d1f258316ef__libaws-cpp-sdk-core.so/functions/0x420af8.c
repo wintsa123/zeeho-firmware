@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_string、aws_string_new_from_array 的调用。
+// 功能：设置签名结果普通属性：按名称复制键字符串、按字节游标复制值字符串并插入属性哈希表，任何失败销毁临时字符串返回 -1。
 // 名称：aws_signing_result_set_property
 // 地址：0x420af8
 // 组件：libaws-cpp-sdk-core.so

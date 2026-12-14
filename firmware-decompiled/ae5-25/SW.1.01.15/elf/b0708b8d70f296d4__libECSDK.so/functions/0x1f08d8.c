@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、CRYPTO_malloc 的调用。
+// 功能：实现 policy_cache_set：设置、写入或发送数据；调用 CRYPTO_lock、CRYPTO_malloc、X509_get_ext_d2i、ASN1_INTEGER_get、POLICY_CONSTRAINTS_free，使用字符串 "pcy_cache.c"，并访问全局量 LAB_001f0958，根据条件分支处理。
 // 名称：policy_cache_set
 // 地址：0x1f08d8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha256_init、mbedtls_debug_print_msg 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_sha256_init、mbedtls_debug_print_msg、mbedtls_sha256_clone、mbedtls_sha256_finish_ret、mbedtls_debug_print_buf，使用字符串 "external/mbedtls/library/ssl_tls.c"，读写参数对象字段。
 // 名称：FUN_000260b8
 // 地址：0x260b8
 // 组件：libaiot.so

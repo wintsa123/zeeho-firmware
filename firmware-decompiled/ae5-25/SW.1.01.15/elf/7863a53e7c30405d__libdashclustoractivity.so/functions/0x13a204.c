@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：AmbientLight::Init：设置标题 DAT_0019ee9b、this+0x90=5；读取系统属性 persist.sys.ambientlight（默认 "yes"）；构造 6 项配置列表（DAT_0019ef45、DAT_0019ef52、DAT_0019ef5f 三个 type 2 开关项，以及 ECO/STREET/SPORT 三个关联页面 "AmbientLightSetting" 的子页项），赋给 this+0x8c 并 InitListView；连接 Menu::signal_clearSelect→slot_ClearSelect；IpcModule 存在时注册 _tStrInfo_SetIt3 元类型并连接 m_signal_setItem3→slot_setItem3_updata。
 // 名称：Init
 // 地址：0x13a204
 // 组件：libdashclustoractivity.so

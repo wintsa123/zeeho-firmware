@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、tcp_write_xmit 的调用。
+// 功能：在单次调用中发送一个 skb，用于快速路径或小数据发送：调用 tcp_write_xmit 并返回发送结果。
 // 名称：tcp_push_one
 // 地址：0xc066936c
 // 组件：Linux

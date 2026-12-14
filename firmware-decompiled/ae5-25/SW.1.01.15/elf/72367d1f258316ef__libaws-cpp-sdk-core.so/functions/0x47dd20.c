@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_ctrl、RSA_pkey_ctx_ctrl 的调用。
+// 功能：设置 EVP 签名上下文的 RSA 摘要算法与 MGF1 参数
 // 名称：FUN_0047dd20
 // 地址：0x47dd20
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word 的调用。
+// 功能：实现 ec_GFp_simple_point_set_to_infinity：设置、写入或发送数据；调用 BN_set_word，读写参数对象字段，返回处理结果。
 // 名称：ec_GFp_simple_point_set_to_infinity
 // 地址：0x232a2c
 // 组件：libECSDK.so

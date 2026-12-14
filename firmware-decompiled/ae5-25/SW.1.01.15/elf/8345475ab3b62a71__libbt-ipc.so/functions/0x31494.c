@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、bw_debug 的调用。
+// 功能：打开配置的蓝牙芯片串口，配置 raw 模式、波特率和流控后注册到 Blueware 轮询。
 // 名称：FUN_00031494
 // 地址：0x31494
 // 组件：libbt-ipc.so

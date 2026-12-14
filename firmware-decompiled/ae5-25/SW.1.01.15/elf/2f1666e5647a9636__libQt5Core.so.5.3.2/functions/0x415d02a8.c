@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qEnvironmentVariableIsEmpty、QFile::fileName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qEnvironmentVariableIsEmpty、FUN_415cfa9a、FUN_415d1040、QFile::fileName、QStandardPaths::writableLocation，使用字符串 "QT_NO_MIME_CACHE"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_415d02a8
 // 地址：0x415d02a8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_ns_capable、nla_parse 的调用。
+// 功能：处理 RTM_NEWTFILTER/DELTFILTER/GETTFILTER：校验 netlink 权限并解析属性，定位设备、父 qdisc 及类操作集，取出/查找 tcf_proto 链；删除时按句柄清空整链或删除单个过滤器，创建/修改时分配 tcf_proto、按 kind 查找分类器 ops（必要时 request_module cls_%s）、调用 ops->init/change 增改规则，成功后发送通知并释放类引用。
 // 名称：tc_ctl_tfilter
 // 地址：0xc0640930
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_reflect_period_percpu、SBORROW4 的调用。
+// 功能：汇总 percpu 版 fprop 各 CPU 计数并计算全局占比
 // 名称：fprop_fraction_percpu
 // 地址：0xc052e8e0
 // 组件：Linux

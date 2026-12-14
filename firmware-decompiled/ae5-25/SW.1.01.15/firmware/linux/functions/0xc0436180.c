@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_vtime_delta、account_system_time 的调用。
+// 功能：系统态虚拟时间结算：调用 get_vtime_delta 取本次增量，再以 account_system_time 记入内核态时间统计。
 // 名称：__vtime_account_system
 // 地址：0xc0436180
 // 组件：Linux

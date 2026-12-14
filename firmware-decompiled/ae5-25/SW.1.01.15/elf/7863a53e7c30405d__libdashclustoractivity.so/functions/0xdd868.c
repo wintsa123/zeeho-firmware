@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：StateStop::WriteErrorTime(long long)：把密码错误时间戳写入系统属性 persist.settings.pswd.errortime（十进制字符串）并打日志。
 // 名称：WriteErrorTime
 // 地址：0xdd868
 // 组件：libdashclustoractivity.so

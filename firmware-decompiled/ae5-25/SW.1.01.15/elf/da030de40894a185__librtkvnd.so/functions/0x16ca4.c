@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 upio_set_bluetooth_power、usleep 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 upio_set_bluetooth_power、usleep、hw_config_start、userial_vendor_usb_ioctl、hw_usb_config_start，使用字符串 "get usb info fail"，并访问全局量 DAT_00028fec，按多分支选择处理路径。
 // 名称：FUN_00016ca4
 // 地址：0x16ca4
 // 组件：librtkvnd.so

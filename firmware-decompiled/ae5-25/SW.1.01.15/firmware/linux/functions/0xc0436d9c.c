@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_forward、hrtimer_start_range_ns 的调用。
+// 功能：启动 CFS 带宽周期定时器：把带宽的 slack 定时器状态置位，hrtimer_forward 将周期定时器推进到下一周期并以软中断模式 hrtimer_start_range_ns 启动。
 // 名称：start_cfs_bandwidth.part.0
 // 地址：0xc0436d9c
 // 组件：Linux

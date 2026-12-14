@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：Aws::Delete<Directory>：指针非空时按虚表偏移调整地址、调用虚析构函数，然后用 Aws::Free 释放对象内存。
 // 名称：Delete<Aws::FileSystem::Directory>
 // 地址：0x3441bc
 // 组件：libaws-cpp-sdk-core.so

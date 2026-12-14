@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_counted_base 的调用。
+// 功能：构造 _Sp_counted_ptr_inplace<HttpClientStream> 控制块：初始化 _Sp_counted_base、设置 vtable，并在内嵌存储上构造 allocator 与指针。
 // 名称：FUN_003f70c8
 // 地址：0x3f70c8
 // 组件：libaws-cpp-sdk-core.so

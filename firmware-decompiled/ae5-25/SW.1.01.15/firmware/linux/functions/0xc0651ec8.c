@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_addr_onlink、ip_fib_check_default 的调用。
+// 功能：校验并执行 ICMP 重定向：检查新网关是否可达、是否属于本机网段，查找或创建邻居并更新 FIB 重定向异常，最后通知网络事件链。
 // 名称：__ip_do_redirect
 // 地址：0xc0651ec8
 // 组件：Linux

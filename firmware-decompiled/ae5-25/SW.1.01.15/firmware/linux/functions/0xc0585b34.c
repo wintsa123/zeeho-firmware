@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_deferred_probe_add、mutex_lock 的调用。
+// 功能：驱动 attach 回调用：对设备执行总线 match，若返回 defer 则入延迟队列；否则锁 bus/device 后对未绑定设备调用 driver_probe_device。
 // 名称：__driver_attach
 // 地址：0xc0585b34
 // 组件：Linux

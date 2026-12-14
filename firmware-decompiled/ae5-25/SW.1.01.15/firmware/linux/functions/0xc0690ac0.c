@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、kfree_skb 的调用。
+// 功能：恢复 xfrm 输出：取状态执行 transform、检查过期、必要时扩容 skb，循环处理多层 SA 并最终交给 dst_output。
 // 名称：xfrm_output_resume
 // 地址：0xc0690ac0
 // 组件：Linux

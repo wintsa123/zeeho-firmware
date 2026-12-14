@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_SetupResourceRecord、AppendDomainLabel 的调用。
+// 功能：实现 putHINFO：设置、写入或发送数据；调用 mDNS_SetupResourceRecord、AppendDomainLabel、AppendDomainName、mDNSPlatformMemCopy、PutResourceRecordTTLWithLimit，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：putHINFO
 // 地址：0x1542bc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、skb_copy_bits 的调用。
+// 功能：尝试把 skb 合并进已有 head：条件满足时把分片迁移到 head 的 frag 列表并合并线性尾部数据，返回合并是否成功。
 // 名称：skb_try_coalesce
 // 地址：0xc061d008
 // 组件：Linux

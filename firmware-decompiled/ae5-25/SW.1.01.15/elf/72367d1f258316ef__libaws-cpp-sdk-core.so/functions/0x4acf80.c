@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_client_cert_used。
+// 功能：按连接 +0x6b4 的状态机类型选择状态表并返回当前状态
 // 名称：FUN_004acf80
 // 地址：0x4acf80
 // 组件：libaws-cpp-sdk-core.so

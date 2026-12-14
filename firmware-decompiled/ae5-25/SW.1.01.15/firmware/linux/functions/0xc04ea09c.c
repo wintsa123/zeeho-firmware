@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dentry_real、ovl_override_creds 的调用。
+// 功能：overlay 列出扩展属性：在覆盖凭证下对真实 dentry 调用 vfs_listxattr，随后原地过滤掉 trusted.overlay.* 名称以及非 CAP_SYS_ADMIN 用户的 trusted.* 名称并调整返回长度。
 // 名称：ovl_listxattr
 // 地址：0xc04ea09c
 // 组件：Linux

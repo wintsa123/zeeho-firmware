@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimation::state、QWidget::update 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418fa900、FUN_418fa8f6、FUN_418faa76、FUN_418f84ba、FUN_418fa91c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418f89e0
 // 地址：0x418f89e0
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_queue_empty 的调用。
+// 功能：实现 rtw_update_scanned_network：设置、写入或发送数据；调用 rtw_end_of_queue_search、_rtw_queue_empty、printk、scanned_queue、_rtw_memcpy，使用字符串 "%s%sRTW: %s => ssid:%s ,bssid:%02x:%02x:%02x:…"，并访问全局量 LAB_000274b0，根据条件分支处理。
 // 名称：rtw_update_scanned_network
 // 地址：0x272e4
 // 组件：8733bs.ko

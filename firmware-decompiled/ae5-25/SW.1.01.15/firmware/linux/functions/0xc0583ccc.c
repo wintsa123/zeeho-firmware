@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、klist_init 的调用。
+// 功能：初始化 device_private 辅助结构：分配私有块、建立父子关系和 async 链表头。
 // 名称：device_private_init
 // 地址：0xc0583ccc
 // 组件：Linux

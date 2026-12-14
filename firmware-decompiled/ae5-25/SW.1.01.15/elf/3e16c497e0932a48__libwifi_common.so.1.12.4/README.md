@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 221 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 221 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
 原件路径 `filesystems/spsdk/lib/libwifi_common.so.1.12.4`
 
@@ -16,9 +16,9 @@
 
 无线网络。以下功能依据静态注释推断。
 
-- [0x164e4](functions/0x164e4.c) 直接返回常量 2。
-- [0x164e8](functions/0x164e8.c) 直接返回常量 3。
-- [0x167a8](functions/0x167a8.c) 析构 ServiceItem 对象。
+- [0x163b4](functions/0x163b4.c) 实现 toString\[abi:cxx11\]：处理相关业务逻辑；调用 network::VendorSpecificConfig::toString\_abi\_cxx11\_、std::\_\_cxx11::string::\_S\_copy\_chars、sprintf、std::\_\_cxx11::string::append，使用字符串 "%02X"，根据条件分支处理，包含循环遍历。
+- [0x164ec](functions/0x164ec.c) 实现 serialization：处理相关业务逻辑；调用 network::WMSItemCommon::serialization，读写参数对象字段，返回处理结果。
+- [0x1654a](functions/0x1654a.c) 实现 serialization：处理相关业务逻辑；调用 network::WMSItemConfig::serialization，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

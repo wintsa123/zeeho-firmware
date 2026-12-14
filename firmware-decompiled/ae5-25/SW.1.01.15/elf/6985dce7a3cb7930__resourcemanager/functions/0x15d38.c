@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00015d1c、FUN_00014660、FUN_00015d02、FUN_00015ce8、android::RefBase::~RefBase，操作全局量 PTR_LAB_00014fc4_1_0003dba4、PTR_LAB_00015df8_1_0003dc00，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00015d38
 // 地址：0x15d38
 // 组件：resourcemanager

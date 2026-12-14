@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：实现 lh_retrieve：处理相关业务逻辑；调用 __aeabi_uidivmod，操作全局量 LAB_001d0b58，根据条件分支处理，包含循环遍历。
 // 名称：lh_retrieve
 // 地址：0x1d0af8
 // 组件：libECSDK.so

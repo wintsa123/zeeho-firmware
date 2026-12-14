@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflateResetKeep 的调用。
+// 功能：实现 deflateReset：清理、释放相关资源或注销对象；调用 deflateResetKeep、memset，操作全局量 DAT_0002ce62、DAT_0002ce60，根据条件分支处理，读写参数对象字段。
 // 名称：deflateReset
 // 地址：0x12d4c
 // 组件：libz.so.1.2.8

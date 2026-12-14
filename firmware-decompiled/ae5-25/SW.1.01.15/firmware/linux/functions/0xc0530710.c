@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：销毁 per-netns 的 uevent netlink 套接字并释放该 net 结构
 // 名称：uevent_net_exit
 // 地址：0xc0530710
 // 组件：Linux

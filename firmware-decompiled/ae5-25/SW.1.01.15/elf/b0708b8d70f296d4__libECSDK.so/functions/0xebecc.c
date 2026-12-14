@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_FUN 的调用。
+// 功能：实现 _FUN：处理相关业务逻辑；调用 lambda、__tls_get_addr，操作全局量 PTR_0032d308，返回处理结果。
 // 名称：_FUN
 // 地址：0xebecc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sf_markstate、__local_bh_enable_ip 的调用。
+// 功能：从IPv6组播源过滤集合删除源地址：按组过滤模式遍历源表，调用ip6_mc_del1_src移除匹配项，经sf_setstate重算状态并mld_ifc_event通知变化。
 // 名称：ip6_mc_del_src
 // 地址：0xc06b19e8
 // 组件：Linux

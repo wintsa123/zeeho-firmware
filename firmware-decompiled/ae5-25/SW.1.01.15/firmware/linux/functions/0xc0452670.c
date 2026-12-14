@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strlen 的调用。
+// 功能：在 module_mutex 保护下按名称查找模块，若模块存在且加载状态不为 Live 则返回 false，否则返回 true。
 // 名称：finished_loading
 // 地址：0xc0452670
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、vmalloc_to_page 的调用。
+// 功能：把内核缓冲区数据写入 vmalloc 虚拟地址：按 vm_struct 分块定位目标区域，通过 aligned_vwrite/memcpy 逐页写入并跳过空洞，处理页偏移与长度边界，返回写入字节数。
 // 名称：vwrite
 // 地址：0xc0483d10
 // 组件：Linux

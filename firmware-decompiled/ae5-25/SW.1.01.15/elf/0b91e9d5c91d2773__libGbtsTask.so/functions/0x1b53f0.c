@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 param_1 偏移 0x5b 处的操作。
+// 功能：实现 CsrBtCmSdcSearchReqHandler：查询、读取或获取所需数据；调用 FUN_001b5198、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSdcSearchReqHandler
 // 地址：0x1b53f0
 // 组件：libGbtsTask.so

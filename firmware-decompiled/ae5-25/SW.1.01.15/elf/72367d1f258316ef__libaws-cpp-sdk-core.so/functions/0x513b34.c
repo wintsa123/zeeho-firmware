@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HKDF 密钥派生：执行 HKDF-Extract 提取伪随机密钥；先检查 param_1、param_3、param_4、param_5 是否为空；主要调用 FUN_00513b04；返回计算结果或状态码。
 // 名称：FUN_00513b34
 // 地址：0x513b34
 // 组件：libaws-cpp-sdk-core.so

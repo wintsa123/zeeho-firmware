@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_socket_is_open、aws_logger_get 的调用。
+// 功能：清理 socket：关闭未关闭的描述符并释放引用计数
 // 名称：aws_socket_clean_up
 // 地址：0x46380c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 SBORROW4、FUN_41dd9ac8、FUN_41dd9adc、FUN_41dd83b0、FUN_41dd9d2c，使用字符串 "num_types == 2"，并访问全局量 DAT_41e630ec，根据条件分支处理。
 // 名称：FUN_41dda9f4
 // 地址：0x41dda9f4
 // 组件：libc-2.30.so

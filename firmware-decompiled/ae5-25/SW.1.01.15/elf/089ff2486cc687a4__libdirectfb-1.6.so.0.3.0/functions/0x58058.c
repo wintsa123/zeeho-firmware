@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 dfb_surface_dump_buffer：输出日志或调试信息；调用 fusion_skirmish_prevail、fusion_skirmish_dismiss、__aeabi_uidivmod、dfb_surface_buffer_dump，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_surface_dump_buffer
 // 地址：0x58058
 // 组件：libdirectfb-1.6.so.0.3.0

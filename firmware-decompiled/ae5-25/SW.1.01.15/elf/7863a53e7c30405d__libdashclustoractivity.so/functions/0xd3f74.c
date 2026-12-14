@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EGGSobj_show、QString::QString 的调用。
+// 功能：platformtheme::PGEARobj_showInit(bool)：根据参数显示/隐藏挡位与节日彩蛋界面；参数为假时隐藏彩蛋、把 this+0x1ec 控件背景设为黑色；为真时读取档位状态决定显示 P 档或 H 档图片（this+0x428 图形项，this[0x1e0] 标志），并调用 EGGSobj_show 与 PgearUiSheet 显示对应场景，最后保存 this[0x55c]=param_1。
 // 名称：PGEARobj_showInit
 // 地址：0xd3f74
 // 组件：libdashclustoractivity.so

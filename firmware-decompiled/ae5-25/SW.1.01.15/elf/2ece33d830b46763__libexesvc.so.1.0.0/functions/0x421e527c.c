@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：QList<QString>::indexOf(QString const&, int from)：from 为负时先加列表长度并钳到 0，随后从 from 开始逐个调用 QString 相等比较，找到返回元素下标，否则返回 -1。
 // 名称：indexOf
 // 地址：0x421e527c
 // 组件：libexesvc.so.1.0.0

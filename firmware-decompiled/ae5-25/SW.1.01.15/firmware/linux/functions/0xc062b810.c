@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：设置完整 RSS 配置：读取当前 indir_size/key_size，拷贝用户 hash/key/indir 参数，分配缓冲并校验重定向表后调用驱动 set_rxfh。
 // 名称：ethtool_set_rxfh
 // 地址：0xc062b810
 // 组件：Linux

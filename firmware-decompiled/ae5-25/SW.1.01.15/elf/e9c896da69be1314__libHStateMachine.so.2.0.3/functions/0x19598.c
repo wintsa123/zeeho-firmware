@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、__assert_fail 的调用。
+// 功能：实现 invokeExitMethods：中止执行流程或报告断言失败；调用 HierarchicalStateMachine::SmHandler::invokeExitMethods、AutoTrace::AutoTrace、__assert_fail、shared_ptr、putRef，使用字符串 "SmHandler"，根据条件分支处理，包含循环遍历。
 // 名称：invokeExitMethods
 // 地址：0x19598
 // 组件：libHStateMachine.so.2.0.3

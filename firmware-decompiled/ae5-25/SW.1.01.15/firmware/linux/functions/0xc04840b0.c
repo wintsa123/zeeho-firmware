@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range 的调用。
+// 功能：在指定 numa node 上分配零初始化 vmalloc 内存：调用 __vmalloc_node_range，传入 node、GFP_KERNEL|__GFP_ZERO、PAGE_KERNEL 与调用者返回地址。
 // 名称：vmalloc_node
 // 地址：0xc04840b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：以发送 RST_STREAM 关闭流：确认通道线程，状态置为 CLOSED，创建 RST_STREAM 帧入队，保存错误码并通知连接流已关闭，同时日志记录状态转换
 // 名称：FUN_00441bb4
 // 地址：0x441bb4
 // 组件：libaws-cpp-sdk-core.so

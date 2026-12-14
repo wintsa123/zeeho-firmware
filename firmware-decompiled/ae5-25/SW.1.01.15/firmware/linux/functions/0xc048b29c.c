@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、drain_array_constprop_0 的调用。
+// 功能：SLUB 每 CPU 缓存周期回收工作回调：遍历 kmem_cache 链表中长时间未使用的缓存，尝试加锁后清空 per-CPU 数组与空闲链表，再按 round_jiffies_relative 重新排队延迟工作以持续回收。
 // 名称：cache_reap
 // 地址：0xc048b29c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：块层软中断完成处理：关中断摘下当前 CPU 的 softirq_done 链表，逐项调用请求队列注册的 softirq_done_fn 完成请求，再开中断。
 // 名称：blk_done_softirq
 // 地址：0xc051ff30
 // 组件：Linux

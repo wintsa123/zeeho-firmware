@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_select_window、tcp_send_ack 的调用。
+// 功能：判断是否需要立即发送 ACK：根据接收窗口、延迟确认计数与数据量决定立即 tcp_send_ack 或安排延迟 ACK。
 // 名称：__tcp_ack_snd_check
 // 地址：0xc065fdfc
 // 组件：Linux

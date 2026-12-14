@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SsoSession::SetSsoStartUrl：将起始 URL 复制到 ssoStartUrl 成员。
 // 名称：SetSsoStartUrl
 // 地址：0x3a4886
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SsoSession::SetSsoRegion：将区域字符串复制到 ssoRegion 成员。
 // 名称：SetSsoRegion
 // 地址：0x3a4850
 // 组件：libaws-cpp-sdk-core.so

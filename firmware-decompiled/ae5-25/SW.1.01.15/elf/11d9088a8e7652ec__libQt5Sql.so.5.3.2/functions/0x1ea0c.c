@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::indexOf、QSqlRecord 的调用。
+// 功能：实现 value：处理相关业务逻辑；调用 QSqlQuery::value、QSqlRecord::indexOf、QSqlRecord::~QSqlRecord、FUN_0001f3dc、FUN_0001f3ae，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：value
 // 地址：0x1ea0c
 // 组件：libQt5Sql.so.5.3.2

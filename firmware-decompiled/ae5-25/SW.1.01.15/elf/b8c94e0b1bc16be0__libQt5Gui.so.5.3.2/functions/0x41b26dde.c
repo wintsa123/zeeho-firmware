@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::append 的调用。
+// 功能：实现 text：处理相关业务逻辑；调用 QTextFragment::text、FUN_41ad6a76、FUN_41b27636、QString::QString、QString::append，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：text
 // 地址：0x41b26dde
 // 组件：libQt5Gui.so.5.3.2

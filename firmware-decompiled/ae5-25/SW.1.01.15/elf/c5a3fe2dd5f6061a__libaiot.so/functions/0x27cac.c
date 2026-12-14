@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_calloc、mbedtls_debug_print_msg 的调用。
+// 功能：实现 mbedtls_ssl_setup：处理相关业务逻辑；调用 mbedtls_calloc、FUN_00026590、FUN_00027b6a、mbedtls_debug_print_msg、alloc，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_00027ce4，根据条件分支处理。
 // 名称：mbedtls_ssl_setup
 // 地址：0x27cac
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的刷新路径（kthread_flush_worker），调用 __init_waitqueue_head、kthread_queue_work、wait_for_completion。
+// 功能：刷新 kthread_worker：构造带完成量的 flush 工作并排队，等待完成量确保之前的工作全部执行完。
 // 名称：kthread_flush_worker
 // 地址：0xc042fbd8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::GetInstance、MCUCOMModule::mcucom_get_ride_info_record 的调用。
+// 功能：RideDataInfo::GetRideInfoRecord：MCU 单例存在时调用 mcucom_get_ride_info_record 获取记录并打印状态字节；若状态字节 !=0xcf 且 s=1 直接 setShowType 返回；否则清空记录 list 并重置月份列表，按状态 s：0/3 不处理，1 时 this+0x90=1、SetRideInfo 写入记录、参数为真时 writeDataToFile，2 时 this+0x90=4，其他置 2；若 this+0xe0==1 则 readDataFromFile，最后 setShowType 并打印 m_valueValid/sta/状态日志。
 // 名称：GetRideInfoRecord
 // 地址：0x12e430
 // 组件：libdashclustoractivity.so

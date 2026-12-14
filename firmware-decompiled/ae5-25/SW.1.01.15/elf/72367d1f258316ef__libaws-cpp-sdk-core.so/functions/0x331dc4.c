@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以移动赋值把 ErrorMarshaller 的 unique_ptr 安装到资源客户端成员 this+0x44
 // 名称：SetErrorMarshaller
 // 地址：0x331dc4
 // 组件：libaws-cpp-sdk-core.so

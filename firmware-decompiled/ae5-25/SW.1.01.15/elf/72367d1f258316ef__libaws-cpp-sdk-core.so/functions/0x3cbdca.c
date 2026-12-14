@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、_M_valptr 的调用。
+// 功能：销毁并回收 std::thread::id→std::thread 的一个哈希节点：调用 allocator destroy 后 deallocate(ptr,1)。
 // 名称：_M_deallocate_node
 // 地址：0x3cbdca
 // 组件：libaws-cpp-sdk-core.so

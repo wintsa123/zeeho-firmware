@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的关闭路径（uart_port_shutdown），调用 __wake_up、synchronize_irq。
+// 功能：关闭 UART 端口硬件：唤醒等待者，调用驱动 shutdown 并 synchronize_irq 确保中断结束。
 // 名称：uart_port_shutdown
 // 地址：0xc05646b8
 // 组件：Linux

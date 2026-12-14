@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 FTC_CMapCache_Lookup。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004adc8、FUN_0004ac00、FUN_0004ad38，操作全局量 LAB_0004b020、LAB_0004b00a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004aeec
 // 地址：0x4aeec
 // 组件：libfreetype.so.6.11.1

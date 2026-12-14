@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016324、FUN_00016408。
+// 功能：实现 p2pConnect：初始化、分配或创建对象并建立所需关联；调用 spnetwork::SPWifiManagerImpl::p2pConnect、FUN_00016324、FUN_00016408，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：p2pConnect
 // 地址：0x16c20
 // 组件：libspwifi_manager.so.1.12.4

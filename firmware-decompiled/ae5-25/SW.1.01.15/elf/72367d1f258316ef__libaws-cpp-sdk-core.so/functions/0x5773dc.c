@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：动态初始化日志模块数组列表：断言 list/alloc/item_size，计算容量并申请内存，空项填 0xdd，设置 allocator/item_size，返回状态
 // 名称：FUN_005773dc
 // 地址：0x5773dc
 // 组件：libaws-cpp-sdk-core.so

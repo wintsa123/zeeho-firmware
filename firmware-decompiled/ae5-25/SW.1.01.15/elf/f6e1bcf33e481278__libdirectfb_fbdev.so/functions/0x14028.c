@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、direct_try_open 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getenv、direct_try_open、direct_messages_error、fcntl、__errno_location，使用字符串 "FRAMEBUFFER"，并访问全局量 LAB_00014050，根据条件分支处理。
 // 名称：FUN_00014028
 // 地址：0x14028
 // 组件：libdirectfb_fbdev.so

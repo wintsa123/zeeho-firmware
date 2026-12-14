@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_write_txagc_1byte_8733b：设置、写入或发送数据；调用 printk、odm_set_bb_reg、x，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，按多分支选择处理路径，读写参数对象字段。
 // 名称：phydm_write_txagc_1byte_8733b
 // 地址：0xfdf5c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：实现 ASN1_STRING_set：设置、写入或发送数据；调用 strlen、CRYPTO_malloc、memcpy、CRYPTO_realloc、ERR_put_error，使用字符串 "asn1_lib.c"，并访问全局量 LAB_001e1370，根据条件分支处理。
 // 名称：ASN1_STRING_set
 // 地址：0x1e12e8
 // 组件：libECSDK.so

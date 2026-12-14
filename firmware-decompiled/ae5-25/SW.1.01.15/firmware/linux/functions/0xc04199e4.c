@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 executeCmd_constprop_0、dbg_printf 的调用。
+// 功能：串口 SysRq 命令行的字符状态机：累积字符、处理退格与回车换行，缓冲区满 0x100 时触发 executeCmd 执行并清空缓冲。
 // 名称：sysrqCheckState
 // 地址：0xc04199e4
 // 组件：Linux

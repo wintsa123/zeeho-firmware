@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_resolved_endpoint_get_properties、ByteCursorToStringView 的调用。
+// 功能：读取端点解析结果中的 properties：取 properties 的 ByteCursor 转 string_view，包装为 Optional 返回。
 // 名称：GetProperties
 // 地址：0x3f3448
 // 组件：libaws-cpp-sdk-core.so

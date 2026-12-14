@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减自定义密钥操作处理器引用计数，归零时销毁
 // 名称：aws_custom_key_op_handler_release
 // 地址：0x46f0fe
 // 组件：libaws-cpp-sdk-core.so

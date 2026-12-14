@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_unref 的调用。
+// 功能：实现 avcodec_flush_buffers：复制、移动或整理数据；调用 FUN_002c2a38、av_frame_unref，根据条件分支处理，读写参数对象字段。
 // 名称：avcodec_flush_buffers
 // 地址：0x342464
 // 组件：libavcodec.so.56.13.100

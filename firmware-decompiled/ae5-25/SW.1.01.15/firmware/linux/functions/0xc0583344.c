@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：回收 class glue 目录 kobject：检查引用计数和父目录状态，必要时删除目录并释放引用。
 // 名称：cleanup_glue_dir.part.0
 // 地址：0xc0583344
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、odm_write_4byte 的调用。
+// 功能：实现 _iqk_rx_iqk_gain_search_fail_8821c：查询、读取或获取所需数据；调用 builtin_strncpy、odm_write_4byte、printk、_iqk_set_gnt_wl_gnt_bt、_iqk_check_cal_8821c，使用字符串 "\t\x12\x1b$"，并访问全局量 DAT_001b6274，根据条件分支处理。
 // 名称：_iqk_rx_iqk_gain_search_fail_8821c
 // 地址：0xfced8
 // 组件：8821cs.ko

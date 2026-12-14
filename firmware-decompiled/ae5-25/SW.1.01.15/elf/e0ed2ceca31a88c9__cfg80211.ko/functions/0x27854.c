@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __genl_register_family、netlink_register_notifier 的调用。
+// 功能：实现 nl80211_init：初始化、分配或创建对象并建立所需关联；调用 __genl_register_family、netlink_register_notifier、genl_unregister_family，使用字符串 "config"，并访问全局量 DAT_00035408，根据条件分支处理。
 // 名称：nl80211_init
 // 地址：0x27854
 // 组件：cfg80211.ko

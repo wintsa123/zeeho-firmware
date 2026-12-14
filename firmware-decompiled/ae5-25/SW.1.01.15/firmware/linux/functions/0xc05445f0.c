@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve、mmiocpy 的调用。
+// 功能：向 skb 追加 64 位对齐的 netlink 属性：检查 skb 尾部空间，足够时调用 __nla_put_64bit 写入属性头和负载，空间不足返回 -ENOSPC。
 // 名称：nla_put_64bit
 // 地址：0xc05445f0
 // 组件：Linux

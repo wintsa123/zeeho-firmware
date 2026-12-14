@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DateTime、aws_date_time_init_now 的调用。
+// 功能：构造当前时刻的 DateTime：先默认初始化，再调用 aws_date_time_init_now 写入当前时间。
 // 名称：Now
 // 地址：0x3e8a4e
 // 组件：libaws-cpp-sdk-core.so

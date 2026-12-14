@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8，使用字符串 "WPS: Update local configuration based on the …"，并访问全局量 LAB_00077ad8，根据条件分支处理。
 // 名称：FUN_00077aca
 // 地址：0x77aca
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建 cJSON 数字节点：分配节点、设类型为3并把 double 参数写入值字段。
 // 名称：cJSON_CreateNumber
 // 地址：0x43bc4
 // 组件：libbt-ipc.so

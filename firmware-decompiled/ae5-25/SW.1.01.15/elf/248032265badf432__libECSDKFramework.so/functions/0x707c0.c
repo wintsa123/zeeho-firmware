@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、parse 的调用。
+// 功能：Reader::parse(std::string const&, Value&, bool) 重载：将字符串内容复制到内部文档缓冲，再按 begin/end 指针调用区间版 parse。
 // 名称：parse
 // 地址：0x707c0
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_GetCidcb、L2CA_CullConfigPtrs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CIDME_GetCidcb、L2CA_CullConfigPtrs、L2CA_ConfigRspCs、FUN_0027008c、FUN_00270888，操作全局量 LAB_0027139e、LAB_0027136e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00271344
 // 地址：0x271344
 // 组件：libGbtsTask.so

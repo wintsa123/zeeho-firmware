@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy、sg_init_table 的调用。
+// 功能：ESN 生成认证标签：当认证数据长度非 0 时，用 sg_init_table 和 scatterwalk_ffwd 构造跳过 ESN 区段的输入，调用 crypto_ahash_digest 计算摘要，同步完成后经 genicv_tail 写标签，异步则返回等待。
 // 名称：crypto_authenc_esn_genicv
 // 地址：0xc05109b8
 // 组件：Linux

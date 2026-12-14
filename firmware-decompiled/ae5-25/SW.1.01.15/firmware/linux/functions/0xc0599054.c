@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__kmalloc 的调用。
+// 功能：发送 MODE SELECT(6/10) 向设备写入模式参数页，完成数据拷贝和结果检查。
 // 名称：scsi_mode_select
 // 地址：0xc0599054
 // 组件：Linux

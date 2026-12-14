@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、hci_send_bccmd_packet 的调用。
+// 功能：发起 CSR PSKey 读取：分配并填充 key id/长度/零值缓冲，调用 BCCMD 0x7003 读命令并记录待处理 key id。
 // 名称：csr_pskey_read
 // 地址：0x7897c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_chk_acast_dev 的调用。
+// 功能：检查地址是否属于某网络命名空间任一设备的任播地址：遍历设备调用 ipv6_chk_acast_dev。
 // 名称：ipv6_chk_acast_addr
 // 地址：0xc0698c08
 // 组件：Linux

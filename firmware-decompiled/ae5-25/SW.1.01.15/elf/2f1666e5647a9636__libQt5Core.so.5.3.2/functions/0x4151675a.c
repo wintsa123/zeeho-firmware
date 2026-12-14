@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QString::fromUtf8_helper 的调用。
+// 功能：实现 isoOffsetFormat：转换、编码或序列化数据；调用 QTimeZonePrivate::isoOffsetFormat、__aeabi_idiv、QString::fromUtf8_helper、QString::arg、__aeabi_idivmod，根据条件分支处理，返回处理结果。
 // 名称：isoOffsetFormat
 // 地址：0x4151675a
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007c44e、FUN_0007c2f0、FUN_000204c8、FUN_0007c310、FUN_000252fa，使用字符串 "IKEV2: No Encrypted payload in SA_AUTH"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007c7fa
 // 地址：0x7c7fa
 // 组件：wpa_supplicant

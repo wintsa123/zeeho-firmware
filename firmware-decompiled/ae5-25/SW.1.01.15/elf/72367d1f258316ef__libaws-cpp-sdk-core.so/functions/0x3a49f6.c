@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetRegion：设置 region 字符串成员。
 // 名称：SetRegion
 // 地址：0x3a49f6
 // 组件：libaws-cpp-sdk-core.so

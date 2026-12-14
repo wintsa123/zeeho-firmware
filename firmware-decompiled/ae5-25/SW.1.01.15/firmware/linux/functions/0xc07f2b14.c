@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_init、register_net_sysctl 的调用。
+// 功能：初始化网络命名空间的 IPv6 分片参数：设置高位与低位内存阈值及超时，初始化分片 rhashtable 并注册 sysctl，失败时释放。
 // 名称：ipv6_frags_init_net
 // 地址：0xc07f2b14
 // 组件：Linux

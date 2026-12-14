@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 bytesReady：处理相关业务逻辑；调用 QMagicsoundAudioInput::bytesReady，返回处理结果。
 // 名称：bytesReady
 // 地址：0x19a6c
 // 组件：libqtaudio_magicsound.so.1.0.0

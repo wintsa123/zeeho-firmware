@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001ce78、FUN_00019cec、FUN_00050674、FUN_00050744、thunk_FUN_00050744，使用字符串 "Unsupported SASL authentication mechanism"，并访问全局量 LAB_00022358，按多分支选择处理路径。
 // 名称：FUN_000222a4
 // 地址：0x222a4
 // 组件：libcurl.so

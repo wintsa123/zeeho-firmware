@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、Announcer 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 service_framework::Announcer::self、DataMemoryBarrier、__cxa_guard_acquire、Announcer、__cxa_guard_release，操作全局量 DAT_0002f228、DAT_0002f22c，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x16e18
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RequestContext::GetNativeHandle、aws_endpoints_rule_engine_resolve 的调用。
+// 功能：执行端点规则引擎解析：取 RequestContext 的原生句柄调用 aws_endpoints_rule_engine_resolve，并把返回的 resolved endpoint 包装成 ResolutionOutcome。
 // 名称：Resolve
 // 地址：0x3f3588
 // 组件：libaws-cpp-sdk-core.so

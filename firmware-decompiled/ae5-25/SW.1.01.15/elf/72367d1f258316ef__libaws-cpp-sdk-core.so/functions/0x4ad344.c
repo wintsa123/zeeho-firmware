@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：要求 TLS1.3 并设置握手类型 0x10（HelloRetryRequest）标志及 early data 检查
 // 名称：FUN_004ad344
 // 地址：0x4ad344
 // 组件：libaws-cpp-sdk-core.so

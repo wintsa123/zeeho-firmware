@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：TestPartResultArray::size：返回结果向量元素数量。
 // 名称：size
 // 地址：0xa595c
 // 组件：libtesting-resources.so

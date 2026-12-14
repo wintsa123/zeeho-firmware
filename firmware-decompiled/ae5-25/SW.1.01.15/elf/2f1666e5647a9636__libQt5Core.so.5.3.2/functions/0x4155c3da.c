@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::aboutToClose、kill 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 QProcess::close、QIODevice::aboutToClose、kill、waitForFinished、QIODevice::close，包含循环遍历，返回处理结果。
 // 名称：close
 // 地址：0x4155c3da
 // 组件：libQt5Core.so.5.3.2

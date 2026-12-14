@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_default_init_rwnd、tcp_sndbuf_expand 的调用。
+// 功能：初始化 TCP 缓冲区空间：按路由 MTU/BDP 调整接收和发送缓冲区上限，设置初始窗口并处理窗口缩放。
 // 名称：tcp_init_buffer_space
 // 地址：0xc066277c
 // 组件：Linux

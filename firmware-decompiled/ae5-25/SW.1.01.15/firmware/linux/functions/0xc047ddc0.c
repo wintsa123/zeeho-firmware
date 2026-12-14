@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：special mapping 缺页处理：旧式映射按 pgoff 从 vm_private_data 的页面数组取页；否则调用自定义 vm_ops->fault 或按 vm_pgoff 偏移索引页面数组，get_page 后设 vmf->page，越界返回 VM_FAULT_SIGBUS。
 // 名称：special_mapping_fault
 // 地址：0xc047ddc0
 // 组件：Linux

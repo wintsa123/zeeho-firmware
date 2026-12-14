@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的写入路径（i2c_smbus_write_block_data），调用 i2c_smbus_xfer。
+// 功能：写入 SMBus 块数据（BLOCK_DATA）：把 length 与 values 拷入块缓冲，以 command 为寄存器发起写事务。
 // 名称：i2c_smbus_write_block_data
 // 地址：0xc05ec93c
 // 组件：Linux

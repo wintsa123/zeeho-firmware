@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimeZonePrivate::QTimeZonePrivate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTimeZonePrivate::QTimeZonePrivate、FUN_415169cc、FUN_414d7bbc、FUN_414d7bdc，操作全局量 PTR_FUN_41516248_1_41786c44、DAT_4164bed4，读写参数对象字段，返回处理结果。
 // 名称：FUN_41516a0a
 // 地址：0x41516a0a
 // 组件：libQt5Core.so.5.3.2

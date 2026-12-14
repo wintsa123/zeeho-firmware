@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：IsAllowedIp 校验凭据提供者 HTTP URI 中的主机 IP 字符串，解析 IPv4/IPv6 并判断其是否属于回环（127.0.0.0/8、::1）或 EC2/ECS 元数据允许地址（169.254.170.2/23、fd00:ec2::23），拒绝非法格式地址。
 // 名称：IsAllowedIp
 // 地址：0x36db38
 // 组件：libaws-cpp-sdk-core.so

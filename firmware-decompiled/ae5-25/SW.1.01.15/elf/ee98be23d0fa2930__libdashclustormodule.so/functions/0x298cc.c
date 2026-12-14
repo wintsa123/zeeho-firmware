@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：更新通话进度：保存传入字符串到 this+0x4c0 并发出 m_signal_mbtCallProgress。
 // 名称：dashclutorModule_btCallProcess
 // 地址：0x298cc
 // 组件：libdashclustormodule.so

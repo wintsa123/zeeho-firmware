@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_METHOD_openssl、CRYPTO_zalloc 的调用。
+// 功能：实现 DSO_new：初始化、分配或创建对象并建立所需关联；调用 DSO_METHOD_openssl、CRYPTO_zalloc、ERR_put_error、OPENSSL_sk_new_null、CRYPTO_free，使用字符串 "crypto/dso/dso_lib.c"，并访问全局量 DAT_001dc9a8，根据条件分支处理。
 // 名称：DSO_new
 // 地址：0xb0fcc
 // 组件：libcrypto.so.1.1

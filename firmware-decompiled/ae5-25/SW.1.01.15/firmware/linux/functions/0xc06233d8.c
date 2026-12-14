@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：从 flow_keys 计算流哈希：若全局 siphash 密钥未初始化则用 get_random_bytes 生成，对规范化键做 siphash 并返回 32 位哈希。
 // 名称：flow_hash_from_keys
 // 地址：0xc06233d8
 // 组件：Linux

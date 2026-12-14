@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00058010。
+// 功能：请求读取本地蓝牙地址，置位 HCI 栈待处理标志 0x04 后运行状态机。
 // 名称：lib_gap_retrieve_local_addr
 // 地址：0x5dcd0
 // 组件：libbt-ipc.so

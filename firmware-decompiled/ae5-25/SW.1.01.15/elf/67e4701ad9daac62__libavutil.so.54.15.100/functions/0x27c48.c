@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、VectorSignedToFloat 的调用。
+// 功能：实现 av_get_double：查询、读取或获取所需数据；调用 av_opt_find2、FUN_0003e99c、VectorSignedToFloat，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：av_get_double
 // 地址：0x27c48
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 shash tfm：保存 descsize 字段并根据算法异步标志设置 tfm 的 async 位。
 // 名称：crypto_shash_init_tfm
 // 地址：0xc0508eb4
 // 组件：Linux

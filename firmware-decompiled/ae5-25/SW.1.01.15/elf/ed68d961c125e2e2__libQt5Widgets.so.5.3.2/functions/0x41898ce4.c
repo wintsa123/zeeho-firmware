@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLower、QFactoryLoader::indexOf 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 block、QStyleFactory::create、QString::toLower、FUN_41898c68、QFactoryLoader::indexOf，使用字符串 "windows"，并访问全局量 DAT_41a3a5e4，根据条件分支处理。
 // 名称：create
 // 地址：0x41898ce4
 // 组件：libQt5Widgets.so.5.3.2

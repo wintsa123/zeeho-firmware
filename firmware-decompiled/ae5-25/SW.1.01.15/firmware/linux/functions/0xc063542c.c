@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_capable、nla_parse 的调用。
+// 功能：处理 FDB 条目删除（RTM_DELNEIGH+NTF_FDB）：校验 CAP_NET_ADMIN，解析地址/VLAN 属性，调用驱动 ndo_fdb_del 或默认单播/多播列表删除，并发送 FDB 通知。
 // 名称：rtnl_fdb_del
 // 地址：0xc063542c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42056784、FUN_420564a0、FUN_42056c7c、FUN_4205665c、FUN_420574a8，使用字符串 "libpng does not support gamma+background+rgb_…"，并访问全局量 LAB_4205e4aa，根据条件分支处理。
 // 名称：FUN_4205e478
 // 地址：0x4205e478
 // 组件：libpng16.so.16.37.0

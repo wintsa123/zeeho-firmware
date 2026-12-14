@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、snprintf 的调用。
+// 功能：u32 数组 debugfs 文件的 open 处理：按数组长度分配文本缓冲，用 snprintf 将各元素以空格分隔、末元素换行格式化为字符串，并设置 nonseekable_open。
 // 名称：u32_array_open
 // 地址：0xc04eddd0
 // 组件：Linux

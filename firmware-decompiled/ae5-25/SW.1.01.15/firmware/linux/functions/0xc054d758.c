@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的禁用路径（clk_core_disable_lock），调用 clk_enable_lock、clk_core_disable、clk_enable_unlock。
+// 功能：原子关闭时钟：调用 clk_enable_lock 取得锁与中断状态，调用 clk_core_disable 关闭 core（含父链逐级减计数），再调用 clk_enable_unlock 解锁并恢复中断。
 // 名称：clk_core_disable_lock
 // 地址：0xc054d758
 // 组件：Linux

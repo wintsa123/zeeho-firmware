@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlsym、dlerror 的调用。
+// 功能：用 dlsym 按名称查找共享库函数地址
 // 名称：aws_shared_library_find_function
 // 地址：0x474a96
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog 的调用。
+// 功能：实现 initialize：初始化、分配或创建对象并建立所需关联；调用 CarbitECSDK::Mirror::initialize、ecLog，使用字符串 "INFO"，读写参数对象字段，返回处理结果。
 // 名称：initialize
 // 地址：0xf6c00
 // 组件：libECSDK.so

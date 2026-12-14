@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：显示蓝牙电话图标：若父对象 +0x5c 的图形项存在则 addItem 并 setPos(336,0)。
 // 名称：NewBtPhoneImg
 // 地址：0x16dc2c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::failed_test_suite_count 的调用。
+// 功能：返回失败测试数量（委托给 UnitTestImpl::failed_test_suite_count 的兼容旧接口）。
 // 名称：failed_test_case_count
 // 地址：0xb3e7c
 // 组件：libtesting-resources.so

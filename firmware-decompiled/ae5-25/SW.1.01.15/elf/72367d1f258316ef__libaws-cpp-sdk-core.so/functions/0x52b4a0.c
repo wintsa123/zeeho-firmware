@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 生成客户端会话 ID；入参 param_1，主要调用 FUN_004e2f84、FUN_004f3c00、FUN_004f9b04、FUN_004fbab4，并写入 p1+0x88 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0052b4a0
 // 地址：0x52b4a0
 // 组件：libaws-cpp-sdk-core.so

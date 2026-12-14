@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_alloc、__asan_internal_memcmp 的调用。
+// 功能：实现 __asan_backtrace_uncompress_zdebug：处理相关业务逻辑；调用 __asan_backtrace_alloc、__asan_internal_memcmp、FUN_00037010、__asan_backtrace_free，操作全局量 DAT_00041e4c，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_backtrace_uncompress_zdebug
 // 地址：0x38070
 // 组件：libubsan.so.1.0.0

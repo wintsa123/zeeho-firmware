@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：QRcode_encodeDataStructured：以模式 2 追加原始数据到指定版本/纠错等级的 QRinput，再走结构化拆分编码流程。
 // 名称：QRcode_encodeDataStructured
 // 地址：0x17a842
 // 组件：libdashclustoractivity.so

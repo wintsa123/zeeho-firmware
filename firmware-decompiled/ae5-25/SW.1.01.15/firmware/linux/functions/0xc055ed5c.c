@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、__get_user_2 的调用。
+// 功能：设置新式 Unicode 屏幕翻译表：console_lock 下从用户态读取 512 字节 Unicode 表并更新映射。
 // 名称：con_set_trans_new
 // 地址：0xc055ed5c
 // 组件：Linux

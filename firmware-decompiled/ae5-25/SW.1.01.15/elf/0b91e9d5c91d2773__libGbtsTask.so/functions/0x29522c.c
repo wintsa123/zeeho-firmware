@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kfifo_out_peek 的调用。
+// 功能：实现 __kfifo_out：处理相关业务逻辑；调用 __kfifo_out_peek、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：__kfifo_out
 // 地址：0x29522c
 // 组件：libGbtsTask.so

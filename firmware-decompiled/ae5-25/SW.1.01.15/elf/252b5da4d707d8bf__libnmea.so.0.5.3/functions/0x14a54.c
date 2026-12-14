@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、nmea_calc_crc 的调用。
+// 功能：实现 nmea_printf：处理相关业务逻辑；调用 vsnprintf、nmea_calc_crc、snprintf、memset，使用字符串 "*%02X\r "，根据条件分支处理，读写参数对象字段。
 // 名称：nmea_printf
 // 地址：0x14a54
 // 组件：libnmea.so.0.5.3

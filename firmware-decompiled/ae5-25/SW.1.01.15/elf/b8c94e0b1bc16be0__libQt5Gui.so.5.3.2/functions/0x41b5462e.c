@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extractHeaderField、QVariant 的调用。
+// 功能：实现 minLeftBearing：处理相关业务逻辑；调用 QFontEngineQPA::minLeftBearing、extractHeaderField、FUN_41b54b2c、QVariant::~QVariant，返回处理结果。
 // 名称：minLeftBearing
 // 地址：0x41b5462e
 // 组件：libQt5Gui.so.5.3.2

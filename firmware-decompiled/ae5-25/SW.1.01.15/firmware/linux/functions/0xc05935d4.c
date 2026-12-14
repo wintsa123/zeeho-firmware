@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_read 的调用。
+// 功能：输出 zram 记录的已用内存峰值（mem_used_max），必要时换算为字节。
 // 名称：mem_used_max_show
 // 地址：0xc05935d4
 // 组件：Linux

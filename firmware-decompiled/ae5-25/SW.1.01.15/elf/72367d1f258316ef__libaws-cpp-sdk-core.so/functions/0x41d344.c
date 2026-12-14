@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_mem_release 的调用。
+// 功能：X.509 凭据提供者析构函数：调用关停回调并释放提供者结构内存。
 // 名称：FUN_0041d344
 // 地址：0x41d344
 // 组件：libaws-cpp-sdk-core.so

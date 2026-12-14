@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：恢复 USB 总线：检查 HCD 已挂起状态，调用驱动 bus_resume 回调，清除挂起位并恢复根 hub/子设备状态；失败时调用 usb_hc_died 并返回错误。
 // 名称：hcd_bus_resume
 // 地址：0xc05c0fb4
 // 组件：Linux

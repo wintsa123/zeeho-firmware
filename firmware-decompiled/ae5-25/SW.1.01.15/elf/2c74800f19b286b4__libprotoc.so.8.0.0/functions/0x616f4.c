@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetJavaType、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateEqualsCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::PrimitiveFieldGenerator::GenerateEqualsCode、GetJavaType、google::protobuf::io::Printer::Print、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogM…
 // 名称：GenerateEqualsCode
 // 地址：0x616f4
 // 组件：libprotoc.so.8.0.0

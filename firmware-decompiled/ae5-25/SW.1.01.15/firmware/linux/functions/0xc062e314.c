@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_unsync、__dev_set_rx_mode 的调用。
+// 功能：解除设备单播列表的多目标同步，调用 __hw_addr_unsync 清理共享条目。
 // 名称：dev_uc_unsync
 // 地址：0xc062e314
 // 组件：Linux

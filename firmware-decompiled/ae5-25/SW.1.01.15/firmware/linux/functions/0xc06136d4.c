@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、dev_err 的调用。
+// 功能：写入 flush 请求：仅接受值 1，调用传感器类的 flush 回调并返回写入长度，其他值或空回调报错。
 // 名称：sensors_flush_store
 // 地址：0xc06136d4
 // 组件：Linux

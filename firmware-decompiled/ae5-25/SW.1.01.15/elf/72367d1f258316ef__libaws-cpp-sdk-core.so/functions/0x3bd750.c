@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、___ 的调用。
+// 功能：管理 std::function<void(Profile&, string const&)> 内部包装的 Profile 成员函数指针：按操作码克隆或销毁包装对象，并区分是否为空。
 // 名称：_M_manager
 // 地址：0x3bd750
 // 组件：libaws-cpp-sdk-core.so

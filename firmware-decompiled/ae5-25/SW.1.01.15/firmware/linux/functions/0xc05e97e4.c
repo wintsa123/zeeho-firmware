@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的注册路径（rtc_device_register），调用 ida_simple_get、kmem_cache_alloc、ida_simple_remove。
+// 功能：注册 RTC 设备：从 IDA 分配设备号，分配并清零 rtc_device，初始化互斥锁、等待队列、闹钟定时器和 hrtimer，设置 rtc%d 设备名与驱动 ops，读取初始闹钟并校验，最后 device_register 发布设备。
 // 名称：rtc_device_register
 // 地址：0xc05e97e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、av_log、VectorSignedToFloat、cos、VectorUnsignedToFloat，使用字符串 "floor0 dec: booknumber too high! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00375000
 // 地址：0x375000
 // 组件：libavcodec.so.56.13.100

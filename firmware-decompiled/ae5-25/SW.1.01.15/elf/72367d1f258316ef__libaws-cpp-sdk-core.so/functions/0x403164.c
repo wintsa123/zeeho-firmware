@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_array 的调用。
+// 功能：从缓冲区解析 headers 列表：校验 headers/buffer 及长度上限 0x20001，用 ByteCursor 逐项读取 name_len/name/type/value 并构造 aws_event_stream_header_value_pair 加入列表。
 // 名称：aws_event_stream_read_headers_from_buffer
 // 地址：0x403164
 // 组件：libaws-cpp-sdk-core.so

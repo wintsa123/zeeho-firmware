@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、input_handler_for_each_handle 的调用。
+// 功能：控制台扬声器发声：向各键盘 handler 注入 EV_SND 音调事件，并设置定时器在指定时长后停止。
 // 名称：kd_mksound
 // 地址：0xc055ccc4
 // 组件：Linux

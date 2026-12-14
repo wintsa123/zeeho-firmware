@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCB_RetryCidFifoPop、MCB_FindProtocol 的调用。
+// 功能：实现 MCB_ConnectReq：初始化、分配或创建对象并建立所需关联；调用 MCB_RetryCidFifoPop、MCB_FindProtocol、CIDME_NewCidcb、L2CA_ConnectCfm、tbdaddr_copy_from_public_bd_addr，操作全局量 LAB_0026f560，根据条件分支处理，读写参数对象字段。
 // 名称：MCB_ConnectReq
 // 地址：0x26f4a4
 // 组件：libGbtsTask.so

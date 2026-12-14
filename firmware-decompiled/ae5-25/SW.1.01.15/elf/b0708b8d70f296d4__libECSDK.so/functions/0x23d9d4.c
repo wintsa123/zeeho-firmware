@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::string 的调用。
+// 功能：实现 negative_sign：转换、编码或序列化数据；调用 std::string::string，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：negative_sign
 // 地址：0x23d9d4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_mod_sub_quick、BN_mod_add_quick 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_mod_sub_quick、BN_mod_add_quick、BN_mod_lshift_quick、EC_POINT_copy，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000f6ac0
 // 地址：0xf6ac0
 // 组件：libcrypto.so.1.1

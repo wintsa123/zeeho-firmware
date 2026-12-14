@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_write_chunk_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_error、FUN_000256e0、png_write_chunk_data、png_write_chunk_end，使用字符串 "length exceeds PNG maxima"，根据条件分支处理。
 // 名称：FUN_0002580a
 // 地址：0x2580a
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、big_endian_store_16 的调用。
+// 功能：向 OBEX 消息追加 TYPE 头（0x42，ASCII MIME 类型含终止符）。
 // 名称：obex_message_builder_header_add_type
 // 地址：0x6f908
 // 组件：libbt-ipc.so

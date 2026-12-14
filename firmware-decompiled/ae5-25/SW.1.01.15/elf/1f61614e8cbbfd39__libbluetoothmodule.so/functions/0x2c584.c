@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<_BTAddr>::detach_helper：写时复制时 QListData::detach 后为每个 6 字节 _BTAddr 元素 operator_new(6) 深拷贝，再释放旧数据。
 // 名称：detach_helper
 // 地址：0x2c584
 // 组件：libbluetoothmodule.so

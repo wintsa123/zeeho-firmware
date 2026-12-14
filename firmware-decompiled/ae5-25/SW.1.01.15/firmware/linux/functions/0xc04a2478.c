@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：设置 inode 的 i_flags 位：用原子操作 OR 入指定标志，并在参数异常时 WARN；保证标志变化对并发读者可见。
 // 名称：inode_set_flags
 // 地址：0xc04a2478
 // 组件：Linux

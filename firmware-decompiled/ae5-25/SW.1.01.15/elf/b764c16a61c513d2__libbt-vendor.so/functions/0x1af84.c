@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_settime 的调用。
+// 功能：实现 h5_start_hw_init_ready_timer：初始化、分配或创建对象并建立所需关联；调用 timer_settime，操作全局量 DAT_0003d2e0，返回处理结果。
 // 名称：h5_start_hw_init_ready_timer
 // 地址：0x1af84
 // 组件：libbt-vendor.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 90 · 未确认 22 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 90 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/qt/plugins/platforms/libqminimal.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · qt\_plugin\_query\_metadata。以下功能依据静态注释推断。
+共享库 · qt\_plugin\_instance。以下功能依据静态注释推断。
 
-- [0x132e0](functions/0x132e0.c) 返回表达式 &amp;DAT\_00013f18 的值。
-- [0x131e8](functions/0x131e8.c) 直接返回，伪代码中未见其他操作。
-- [0x13214](functions/0x13214.c) 直接返回，伪代码中未见其他操作。
+- [0x132ec](functions/0x132ec.c) 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_00025134、DAT\_00025138，根据条件分支处理，读写参数对象字段。
+- [0x133bc](functions/0x133bc.c) 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformIntegrationPlugin::\~QPlatformIntegrationPlugin，操作全局量 PTR\_LAB\_0001328e\_1\_00024c98，返回处理结果。
+- [0x133e6](functions/0x133e6.c) 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 
-[0x12ea8](functions/0x12ea8.c) → [0x131c4](functions/0x131c4.c) · [0x13248](functions/0x13248.c) → [0x131e8](functions/0x131e8.c) · [0x132ec](functions/0x132ec.c) → [0x13426](functions/0x13426.c) · [0x133d4](functions/0x133d4.c) → [0x133bc](functions/0x133bc.c) · [0x13400](functions/0x13400.c) → [0x133e6](functions/0x133e6.c)
+[0x132ec](functions/0x132ec.c) → [0x13426](functions/0x13426.c) · [0x12ea8](functions/0x12ea8.c) → [0x131c4](functions/0x131c4.c) · [0x13248](functions/0x13248.c) → [0x131e8](functions/0x131e8.c) · [0x133d4](functions/0x133d4.c) → [0x133bc](functions/0x133bc.c) · [0x13400](functions/0x13400.c) → [0x133e6](functions/0x133e6.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

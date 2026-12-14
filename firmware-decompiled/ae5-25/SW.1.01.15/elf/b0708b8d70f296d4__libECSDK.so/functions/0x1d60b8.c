@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_verify_init 的调用。
+// 功能：实现 EVP_DigestVerifyInit：检查条件或比较数据并返回判断结果；调用 EVP_PKEY_CTX_new、EVP_PKEY_verify_init、EVP_PKEY_CTX_ctrl、EVP_DigestInit_ex、EVP_PKEY_get_default_digest_nid，使用字符串 "m_sigver.c"，并访问全局量 LAB_001d60de，根据条件分支处理。
 // 名称：EVP_DigestVerifyInit
 // 地址：0x1d60b8
 // 组件：libECSDK.so

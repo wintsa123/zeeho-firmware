@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractListModel::index 的调用。
+// 功能：PhoneBookListModel::index：调用 QAbstractListModel::index(row,column,parent) 构造模型索引并返回（反编译返回值显示为 param_1，属寄存器/内联混淆）。
 // 名称：index
 // 地址：0x12348c
 // 组件：libdashclustoractivity.so

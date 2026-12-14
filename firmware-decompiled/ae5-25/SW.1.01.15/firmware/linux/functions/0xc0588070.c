@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get 的调用。
+// 功能：判断 property set 类型 fwnode 是否包含指定属性：调用 pset_prop_get 查找并返回布尔结果。
 // 名称：__fwnode_property_present
 // 地址：0xc0588070
 // 组件：Linux

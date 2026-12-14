@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、open 的调用。
+// 功能：实现 PowerUpChip：处理相关业务逻辑；调用 driver_get_log_level、fprintf、enable、retentionMode、open，使用字符串 "[GOC-D] %s enable(%d) retentionMode(%d) %s"，根据条件分支处理，返回处理结果。
 // 名称：PowerUpChip
 // 地址：0x2ef60
 // 组件：libGbtsDriver.so

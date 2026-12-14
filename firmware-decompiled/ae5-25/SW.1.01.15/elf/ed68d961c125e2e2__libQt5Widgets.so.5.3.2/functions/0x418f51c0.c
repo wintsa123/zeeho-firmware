@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::move、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418f60aa、FUN_418f6090、FUN_418f609a、FUN_418f6294、QListData::move，使用字符串 "qt_splithandle_"，并访问全局量 LAB_418f5232，根据条件分支处理。
 // 名称：FUN_418f51c0
 // 地址：0x418f51c0
 // 组件：libQt5Widgets.so.5.3.2

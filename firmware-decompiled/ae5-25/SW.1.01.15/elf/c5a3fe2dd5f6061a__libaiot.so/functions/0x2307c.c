@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int、mbedtls_mpi_cmp_mpi 的调用。
+// 功能：实现 mbedtls_rsa_deduce_primes：处理相关业务逻辑；调用 mbedtls_mpi_cmp_int、mbedtls_mpi_cmp_mpi、mbedtls_mpi_init、mbedtls_mpi_mul_mpi、mbedtls_mpi_sub_int，操作全局量 DAT_0003c6e0、UNK_0003c710，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_rsa_deduce_primes
 // 地址：0x2307c
 // 组件：libaiot.so

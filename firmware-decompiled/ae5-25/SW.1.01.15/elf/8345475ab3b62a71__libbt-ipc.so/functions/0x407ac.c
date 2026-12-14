@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、strlen 的调用。
+// 功能：获取指定序号的已配对设备信息：param_1 为 0-3 的槽位号，按 supported_profile 掩码过滤，输出地址与设备名。
 // 名称：app_get_paired_device
 // 地址：0x407ac
 // 组件：libbt-ipc.so

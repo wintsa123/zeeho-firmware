@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、__assert_fail、get、device::DeviceManagerNotifierDeathRecipient::DeviceManagerNotifierDeathRecipient、android::RefBase::incStrong，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001e1a0
 // 地址：0x1e1a0
 // 组件：libdevice_common.so.2.0.6

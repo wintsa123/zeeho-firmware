@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、netdev_err 的调用。
+// 功能：实现 cfg80211_upload_connect_keys：初始化、分配或创建对象并建立所需关联；调用 software_udf、netdev_err、kzfree，使用字符串 "failed to set defkey %d "，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_upload_connect_keys
 // 地址：0x13398
 // 组件：cfg80211.ko

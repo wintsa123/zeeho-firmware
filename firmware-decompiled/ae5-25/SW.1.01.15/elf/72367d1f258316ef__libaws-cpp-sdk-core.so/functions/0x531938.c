@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取原始扩展；入参 param_1、param_2、param_3，主要调用 FUN_004881a4、FUN_0053026c、FUN_0053163c、FUN_004fbab4，并写入 p1+0x10、p1+0x1f0 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_has_extension
 // 地址：0x531938
 // 组件：libaws-cpp-sdk-core.so

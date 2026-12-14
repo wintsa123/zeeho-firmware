@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_KEY_get_enc_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000c61ac、ERR_put_error、EC_KEY_get_enc_flags、EC_KEY_set_enc_flags、i2d_ECPrivateKey，使用字符串 "crypto/ec/ec_ameth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c6240
 // 地址：0xc6240
 // 组件：libcrypto.so.1.1

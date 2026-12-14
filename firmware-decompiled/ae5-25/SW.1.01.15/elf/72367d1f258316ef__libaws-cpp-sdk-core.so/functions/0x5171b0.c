@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSL_version_num、s2n_get_openssl_version 的调用。
+// 功能：libcrypto 运行库兼容性检查：校验运行时 libcrypto 版本号与期望版本匹配；主要调用 s2n_get_openssl_version；返回计算结果或状态码。
 // 名称：FUN_005171b0
 // 地址：0x5171b0
 // 组件：libaws-cpp-sdk-core.so

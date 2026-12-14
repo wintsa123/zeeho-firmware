@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _S_do_relocate：处理相关业务逻辑；调用 std::allocator<std::shared_ptr<Aws::Client::AWSAuthSigner>>>。
 // 名称：_S_do_relocate
 // 地址：0x2f3c5e
 // 组件：libaws-cpp-sdk-s3.so

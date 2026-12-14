@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dynamicPageCount 的调用。
+// 功能：实现 pageCount：检查条件或比较数据并返回判断结果；调用 QTextDocumentLayout::pageCount、FUN_41b3cd18、dynamicPageCount，返回处理结果。
 // 名称：pageCount
 // 地址：0x41b3ac3a
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsInvalid、strcmp 的调用。
+// 功能：递归比较两个 cJSON 节点：先比较类型与键名，再按数字/字符串/数组/对象语义逐项比较并返回是否相等
 // 名称：cJSON_AS4CPP_Compare
 // 地址：0x31d8c0
 // 组件：libaws-cpp-sdk-core.so

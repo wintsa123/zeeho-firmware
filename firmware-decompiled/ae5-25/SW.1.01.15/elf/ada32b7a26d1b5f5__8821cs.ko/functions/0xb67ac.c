@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_sctx_done_err 的调用。
+// 功能：实现 _halmac_event_indication：处理相关业务逻辑；调用 printk、id、status、rtw_sctx_done_err、enough，使用字符串 "%s%sRTW: %s: %s "，并访问全局量 LAB_000b6b96，按多分支选择处理路径。
 // 名称：_halmac_event_indication
 // 地址：0xb67ac
 // 组件：8821cs.ko

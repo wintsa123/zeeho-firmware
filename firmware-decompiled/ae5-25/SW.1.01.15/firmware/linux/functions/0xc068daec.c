@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重放定时器回调：SA 处于有效态（km.state==2）时置位状态标志 0x1。
 // 名称：xfrm_replay_timer_handler
 // 地址：0xc068daec
 // 组件：Linux

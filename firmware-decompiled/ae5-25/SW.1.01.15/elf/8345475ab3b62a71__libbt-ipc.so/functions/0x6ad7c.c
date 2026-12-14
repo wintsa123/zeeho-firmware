@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：轮询所有 RFCOMM 信道，在 L2CAP 可发送且存在待发数据/信用时向回调发送 MORE_SPACE 指示。
 // 名称：FUN_0006ad7c
 // 地址：0x6ad7c
 // 组件：libbt-ipc.so

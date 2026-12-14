@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：运行任务：断言 task->fn 非空，按日志级别决定是否记录运行/状态信息，清零任务调度标志位（偏移+0x20），然后以 task、task->arg、传入状态调用任务函数指针。
 // 名称：aws_task_run
 // 地址：0x56f754
 // 组件：libaws-cpp-sdk-core.so

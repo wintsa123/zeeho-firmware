@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：设置 interval timer：校验时间值、停止旧定时器，按类型配置 hrtimer 或 CPU 定时器并计算剩余时间
 // 名称：do_setitimer
 // 地址：0xc0445b34
 // 组件：Linux

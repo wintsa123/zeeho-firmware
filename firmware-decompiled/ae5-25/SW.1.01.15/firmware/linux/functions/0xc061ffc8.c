@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：数据报 socket 的 poll 回调：按接收队列/错误队列是否非空、shutdown 状态与发送空间返回 EPOLLIN/EPOLLOUT/EPOLLERR/EPOLLHUP，并对可读事件登记等待队列。
 // 名称：datagram_poll
 // 地址：0xc061ffc8
 // 组件：Linux

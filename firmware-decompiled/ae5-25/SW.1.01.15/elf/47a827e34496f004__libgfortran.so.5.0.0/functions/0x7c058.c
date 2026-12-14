@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 _gfortran_mminloc2_4_s1：处理相关业务逻辑；调用 FUN_00023b80、memcmp，使用字符串 "Funny sized logical array"，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_mminloc2_4_s1
 // 地址：0x7c058
 // 组件：libgfortran.so.5.0.0

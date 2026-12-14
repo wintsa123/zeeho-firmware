@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_calloc、png_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_calloc、png_malloc、FUN_0001672c、FUN_00027150、VectorSignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00016b18
 // 地址：0x16b18
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x10 处的函数指针间接调用。
+// 功能：执行 pernet_operations 的退出回调：遍历 net_exit_list 链表，对每个 net 调用 ops->exit(net)，最后若提供 exit_batch 则调用之。
 // 名称：ops_exit_list
 // 地址：0xc0621e88
 // 组件：Linux

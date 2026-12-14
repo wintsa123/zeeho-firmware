@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QDateTime::time 的调用。
+// 功能：SetupTime::getSysTime：读取当前系统时间，将小时和分钟分别写入两个出参。
 // 名称：getSysTime
 // 地址：0x8628c
 // 组件：libsetupviews.so.1.0.0

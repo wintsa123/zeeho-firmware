@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 4 处的操作。
+// 功能：实现 xmlRelaxNGValidateFullElement：检查条件或比较数据并返回判断结果；调用 FUN_000acfe4、FUN_000b29bc、FUN_000ad928，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlRelaxNGValidateFullElement
 // 地址：0xb5588
 // 组件：libxml2.so.2.9.4

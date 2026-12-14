@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：向 mark 链表按 group 顺序插入 mark：空表直接插入；非空时按 fsnotify_compare_groups 顺序定位，找到同 group 的 mark 时若 param_3 为 0 返回 -EEXIST，否则插入其后；成功返回 0
 // 名称：fsnotify_add_mark_list
 // 地址：0xc04b91e0
 // 组件：Linux

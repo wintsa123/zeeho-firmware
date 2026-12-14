@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：非原子引用计数加法：直接读取 *param_1 旧值并写回旧值+param_2，返回旧值。
 // 名称：FUN_003ecf9e
 // 地址：0x3ecf9e
 // 组件：libaws-cpp-sdk-core.so

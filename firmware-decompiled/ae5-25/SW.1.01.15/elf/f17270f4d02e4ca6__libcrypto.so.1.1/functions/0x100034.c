@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_THREAD_run_once 的调用。
+// 功能：实现 ERR_get_state：查询、读取或获取所需数据；调用 OPENSSL_init_crypto、CRYPTO_THREAD_run_once、CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local、CRYPTO_zalloc，使用字符串 "crypto/err/err.c"，并访问全局量 DAT_001ddfa0，根据条件分支处理。
 // 名称：ERR_get_state
 // 地址：0x100034
 // 组件：libcrypto.so.1.1

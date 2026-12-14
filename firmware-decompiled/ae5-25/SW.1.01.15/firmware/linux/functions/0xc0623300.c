@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__skb_flow_dissect 的调用。
+// 功能：按指定扰动值计算 skb 流哈希：做 flow dissect 提取 flow_keys，用 siphash（全局密钥与扰动值）计算并返回哈希值，不写入 skb。
 // 名称：skb_get_hash_perturb
 // 地址：0xc0623300
 // 组件：Linux

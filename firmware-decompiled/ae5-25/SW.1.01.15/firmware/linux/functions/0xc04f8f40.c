@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、yaffs_check_alloc_available 的调用。
+// 功能：处理文件写入空洞：当写入偏移超过文件当前大小时，申请清零的临时缓冲并以 yaffs_do_file_wr 分块写入零数据填满空洞，失败则用 yaffs_resize_file_down 回滚并更新对象头，返回 1。
 // 名称：yaffs2_handle_hole
 // 地址：0xc04f8f40
 // 组件：Linux

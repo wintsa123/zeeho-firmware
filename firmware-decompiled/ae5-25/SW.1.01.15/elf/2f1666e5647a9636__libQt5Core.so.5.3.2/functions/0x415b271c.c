@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::convert 的调用。
+// 功能：实现 toSizeF：检查条件或比较数据并返回判断结果；调用 QVariant::toSizeF、FUN_415b19e4、QMetaType::convert、FUN_415b1d30，操作全局量 LAB_415b2732，根据条件分支处理，返回处理结果。
 // 名称：toSizeF
 // 地址：0x415b271c
 // 组件：libQt5Core.so.5.3.2

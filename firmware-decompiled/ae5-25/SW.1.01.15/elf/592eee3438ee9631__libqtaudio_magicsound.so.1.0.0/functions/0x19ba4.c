@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、close 的调用。
+// 功能：实现 suspend：处理相关业务逻辑；调用 QMagicsoundAudioInput::suspend、QTimer::stop、close、setError、setState，根据条件分支处理，返回处理结果。
 // 名称：suspend
 // 地址：0x19ba4
 // 组件：libqtaudio_magicsound.so.1.0.0

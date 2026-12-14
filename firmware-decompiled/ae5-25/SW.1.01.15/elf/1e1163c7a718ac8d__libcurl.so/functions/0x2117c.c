@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 time、CARRY4、curl_msnprintf、memcpy、FUN_0002bc28，使用字符串 "%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c"，并访问全局量 DAT_00075880，根据条件分支处理。
 // 名称：FUN_0002117c
 // 地址：0x2117c
 // 组件：libcurl.so

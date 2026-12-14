@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_track_caller、mmiocpy 的调用。
+// 功能：分配并复制指定长度内存块。
 // 名称：kmemdup
 // 地址：0xc0473e44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_getvalue、sem_post 的调用。
+// 功能：实现 signal：执行同步、等待或加解锁操作；调用 XOSAL::Semaphore::signal、sem_getvalue、sem_post、__errno_location、LogPrint，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：signal
 // 地址：0x16320
 // 组件：libxosal.so

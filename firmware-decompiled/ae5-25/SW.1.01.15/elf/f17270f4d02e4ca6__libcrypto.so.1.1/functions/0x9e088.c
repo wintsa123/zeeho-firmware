@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_ALGOR_new 的调用。
+// 功能：实现 CMS_add0_recipient_password：设置、写入或发送数据；调用 FUN_0009bac8、ERR_put_error、X509_ALGOR_new、EVP_CIPHER_CTX_free、EVP_CIPHER_CTX_new，使用字符串 "crypto/cms/cms_pwri.c"，并访问全局量 LAB_0009e24a，根据条件分支处理。
 // 名称：CMS_add0_recipient_password
 // 地址：0x9e088
 // 组件：libcrypto.so.1.1

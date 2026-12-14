@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按线程数创建事件循环组，为每个事件循环分配线程并启动
 // 名称：aws_event_loop_group_new
 // 地址：0x458744
 // 组件：libaws-cpp-sdk-core.so

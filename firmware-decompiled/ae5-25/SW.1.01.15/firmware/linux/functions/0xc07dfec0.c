@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hasExclusiveAccess 的调用。
+// 功能：用户态 64 位原子比较交换(__kuser_cmpxchg64)：循环读取 *param_3 的旧值与 param_2(kuser_cmpxchg64 的期望旧值)比较，若相等则通过独占访问检查 hasExclusiveAccess(*param_3) 在无并发干扰时写入 param_1(新值)；成功返回0，比较不符或独占失败返回 -1(调用者重试)。
 // 名称：__kuser_cmpxchg64
 // 地址：0xc07dfec0
 // 组件：Linux

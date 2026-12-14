@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、ExclusiveAccess 的调用。
+// 功能：实现 regexec：处理相关业务逻辑；调用 strlen、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，操作全局量 LAB_41df54c2，根据条件分支处理，包含循环遍历。
 // 名称：regexec
 // 地址：0x41df5480
 // 组件：libc-2.30.so

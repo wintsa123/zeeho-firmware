@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、sprintf 的调用。
+// 功能：sysfs date 显示回调：读取 RTC 当前时间并通过 sprintf 输出 YYYY-MM-DD 格式的 date 属性。
 // 名称：date_show
 // 地址：0xc05eb280
 // 组件：Linux

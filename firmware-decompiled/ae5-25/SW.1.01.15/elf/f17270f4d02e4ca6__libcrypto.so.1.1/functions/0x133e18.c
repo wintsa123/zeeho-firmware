@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、CRYPTO_THREAD_get_current_id 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 getpid、CRYPTO_THREAD_get_current_id、clock_gettime、gettimeofday、time，根据条件分支处理。
 // 名称：FUN_00133e18
 // 地址：0x133e18
 // 组件：libcrypto.so.1.1

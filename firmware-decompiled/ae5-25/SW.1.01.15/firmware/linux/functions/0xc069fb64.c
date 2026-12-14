@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：创建 RFC4941 临时隐私地址：生成随机 IID、检查重复与前缀有效性、分配地址对象并启动 DAD，同时将旧临时地址标记为弃用。
 // 名称：ipv6_create_tempaddr
 // 地址：0xc069fb64
 // 组件：Linux

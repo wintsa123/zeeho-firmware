@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_indirect_write_reg 的调用。
+// 功能：实现 _iqk_set_gnt_bt_low：设置、写入或发送数据；调用 _iqk_indirect_write_reg。
 // 名称：_iqk_set_gnt_bt_low
 // 地址：0xfbb28
 // 组件：8821cs.ko

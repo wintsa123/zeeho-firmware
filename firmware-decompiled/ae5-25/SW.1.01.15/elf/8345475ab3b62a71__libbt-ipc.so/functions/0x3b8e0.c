@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。
+// 功能：解析 6 字节蓝牙地址与连接选项参数（单字符 0/1）后调用 btAPI_Central_Connect 发起 LE 连接。
 // 名称：FUN_0003b8e0
 // 地址：0x3b8e0
 // 组件：libbt-ipc.so

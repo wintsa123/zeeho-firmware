@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yxml_init、yxml_parse 的调用。
+// 功能：用 yxml 解析联系人 XML，在 card/name 元素中提取姓名并通过 hfp_sink_set_call_name 上报。
 // 名称：FUN_0004ea68
 // 地址：0x4ea68
 // 组件：libbt-ipc.so

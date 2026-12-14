@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swiotlb_bounce、disableIRQinterrupts 的调用。
+// 功能：释放单缓冲区占用的 SWIOTLB 槽：按方向把反弹缓冲区数据拷回原始缓冲区，关中断清除占用位并减少使用计数。
 // 名称：swiotlb_tbl_unmap_single
 // 地址：0xc05433b0
 // 组件：Linux

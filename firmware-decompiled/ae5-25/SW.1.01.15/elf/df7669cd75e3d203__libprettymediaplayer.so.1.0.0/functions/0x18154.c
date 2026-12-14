@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keys、QList 的调用。
+// 功能：实现 availableMetaData：处理相关业务逻辑；调用 QFunnyMetaDataProvider::availableMetaData、keys、QList，返回处理结果。
 // 名称：availableMetaData
 // 地址：0x18154
 // 组件：libprettymediaplayer.so.1.0.0

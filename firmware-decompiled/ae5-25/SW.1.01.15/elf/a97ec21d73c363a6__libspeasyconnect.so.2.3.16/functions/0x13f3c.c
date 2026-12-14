@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 speasyconnect::atomic::add 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00018470、FUN_00013ee2、speasyconnect::atomic::add、FUN_00012d9e、FUN_00012d8e，操作全局量 PTR_FUN_000187cc_1_0002c898，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013f3c
 // 地址：0x13f3c
 // 组件：libspeasyconnect.so.2.3.16

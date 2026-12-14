@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_crt_statistics_tls_init、aws_channel_task_init 的调用。
+// 功能：初始化 TLS 通道共享处理器：清空统计、创建超时任务与互斥资源
 // 名称：aws_tls_channel_handler_shared_init
 // 地址：0x46f438
 // 组件：libaws-cpp-sdk-core.so

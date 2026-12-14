@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、__tls_get_addr 的调用。
+// 功能：std::call_once 内部 lambda（另一重载）：转发成员函数指针及 setter 参数到状态对象的 _M_set_result 调用。
 // 名称：operator()
 // 地址：0x3fbbe8
 // 组件：libaws-cpp-sdk-core.so

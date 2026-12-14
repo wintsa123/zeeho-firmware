@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::keyboardModifiers、QItemSelectionModel::isSelected 的调用。
+// 功能：实现 selectionCommand：处理相关业务逻辑；调用 QAbstractItemView::selectionCommand、QGuiApplication::keyboardModifiers、FUN_4186e0fe、QItemSelectionModel::isSelected、FUN_41923b4c，操作全局量 LAB_419248da、LAB_419248d8，按多分支选择处理路径，读写参数对象字段。
 // 名称：selectionCommand
 // 地址：0x41925758
 // 组件：libQt5Widgets.so.5.3.2

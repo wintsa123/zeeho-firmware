@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建 cJSON true 节点：分配节点并设类型 2、整数值 1
 // 名称：cJSON_CreateTrue
 // 地址：0x576398
 // 组件：libaws-cpp-sdk-core.so

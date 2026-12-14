@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_frequency_table_cpuinfo、printk 的调用。
+// 功能：软件 boost 状态切换：根据 enable 遍历 policy 并调整 min_freq 到 boost 频率后重新验证频率表。
 // 名称：cpufreq_boost_set_sw
 // 地址：0xc05f0d58
 // 组件：Linux

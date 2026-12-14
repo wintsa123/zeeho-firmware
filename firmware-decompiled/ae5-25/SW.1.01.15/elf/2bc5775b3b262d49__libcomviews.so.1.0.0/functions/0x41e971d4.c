@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：销毁 QList<QString> 数据区：从尾部起逐个析构 QString 后释放列表数据头。
 // 名称：FUN_41e971d4
 // 地址：0x41e971d4
 // 组件：libcomviews.so.1.0.0

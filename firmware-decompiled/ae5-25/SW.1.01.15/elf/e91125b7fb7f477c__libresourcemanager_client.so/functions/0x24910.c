@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::IPCThreadState::self 的调用。
+// 功能：实现 dump：输出日志或调试信息；调用 resourcemanager::BnTransportChannelCToS::dump、android::String8::String8、android::IPCThreadState::self、android::IPCThreadState::getCallingPid、android::IPCThreadState::getCallingUid，根据条件分支处理，返回处理结果。
 // 名称：dump
 // 地址：0x24910
 // 组件：libresourcemanager_client.so

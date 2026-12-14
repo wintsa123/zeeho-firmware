@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_set_l2h_th_ini_carrier_sense：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x334c000、0x217。
 // 名称：phydm_set_l2h_th_ini_carrier_sense
 // 地址：0xdae40
 // 组件：8821cs.ko

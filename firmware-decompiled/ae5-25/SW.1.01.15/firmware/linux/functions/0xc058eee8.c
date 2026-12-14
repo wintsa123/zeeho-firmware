@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_can_raw_write、regmap_writeable 的调用。
+// 功能：同步 rbtree 缓存块：遍历块内寄存器判断脏位并逐个写回，可合并为 raw 写。
 // 名称：regcache_sync_block
 // 地址：0xc058eee8
 // 组件：Linux

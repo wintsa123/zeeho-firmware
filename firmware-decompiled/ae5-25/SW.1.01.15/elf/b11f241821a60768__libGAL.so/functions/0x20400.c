@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoDUMP_DumpData、gcoOS_DeviceControl 的调用。
+// 功能：实现 gcoBUFFER_Commit：处理相关业务逻辑；调用 gcoDUMP_DumpData、gcoOS_DeviceControl、FUN_0002396c、FUN_00023924、gcoOS_DebugStatus2Name，操作全局量 DAT_00055530、DAT_0005549c，根据条件分支处理，包含循环遍历。
 // 名称：gcoBUFFER_Commit
 // 地址：0x20400
 // 组件：libGAL.so

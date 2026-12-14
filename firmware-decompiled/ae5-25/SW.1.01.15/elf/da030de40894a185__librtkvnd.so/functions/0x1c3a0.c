@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、bw_debug 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf、bw_debug，操作全局量 DAT_000489a8、DAT_0002a52c，根据条件分支处理。
 // 名称：FUN_0001c3a0
 // 地址：0x1c3a0
 // 组件：librtkvnd.so

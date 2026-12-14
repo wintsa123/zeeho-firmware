@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：std::string 区间构造辅助函数（JSON 组件内静态版本），从区间构造字符串。
 // 名称：FUN_0006b118
 // 地址：0x6b118
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、MCUCOMModule::mcucom_set_resetMaintanceODO 的调用。
+// 功能：StatusDataInfo::RightLongOperator：在状态就绪（this[0xb8]!=0）且（剩余保养里程<1，或配置位允许且剩余天数==0）时，调用 MCUCOMModule::mcucom_set_resetMaintanceODO(字节 *(this+0x88) 低字节) 请求重置保养里程并打印日志。
 // 名称：RightLongOperator
 // 地址：0x133bd8
 // 组件：libdashclustoractivity.so

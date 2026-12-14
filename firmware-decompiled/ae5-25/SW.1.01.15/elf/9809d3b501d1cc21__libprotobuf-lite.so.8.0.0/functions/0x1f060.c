@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MaybeNewExtension、RepeatedPtrFieldBase::Reserve 的调用。
+// 功能：实现 AddString[abi:cxx11]：设置、写入或发送数据；调用 google::protobuf::internal::ExtensionSet::AddString_abi_cxx11_、MaybeNewExtension、operator_new、RepeatedPtrFieldBase::Reserve、StringTypeHandlerBase::New_abi_cxx11_，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddString[abi:cxx11]
 // 地址：0x1f060
 // 组件：libprotobuf-lite.so.8.0.0

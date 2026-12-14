@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook、_M_inc_size 的调用。
+// 功能：实现 _M_insert<std::__cxx11::string_const&>：设置、写入或发送数据；调用 _M_insert<std::__cxx11::string const&>、_M_create_node<std::__cxx11::string_const&>、std::__detail::_List_node_base::_M_hook、_M_inc_size。
 // 名称：_M_insert<std::__cxx11::string_const&>
 // 地址：0x1e5048
 // 组件：libalibabacloud-oss-cpp-sdk.so

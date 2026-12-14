@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：增加 inode 硬链接计数：对 i_nlink 原子加一并检查溢出（超过上限时 WARN），用于 vfs_link/目录创建等。
 // 名称：inc_nlink
 // 地址：0xc04a242c
 // 组件：Linux

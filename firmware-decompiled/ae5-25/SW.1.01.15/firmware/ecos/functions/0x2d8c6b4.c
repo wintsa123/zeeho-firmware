@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar15 偏移 0x601 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d9bb18、FUN_ram_02d9bb3c、FUN_ram_02d9bb84、FUN_ram_02d9bbba、FUN_ram_02d9bbda，使用字符串 "Feed QT Successed !! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d8c6b4
 // 地址：0x2d8c6b4
 // 组件：eCos

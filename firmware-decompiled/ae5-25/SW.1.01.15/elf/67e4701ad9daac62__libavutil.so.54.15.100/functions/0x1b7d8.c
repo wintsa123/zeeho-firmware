@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_buffer_is_writable、av_buffer_alloc 的调用。
+// 功能：实现 av_buffer_make_writable：处理相关业务逻辑；调用 av_buffer_is_writable、av_buffer_alloc、memcpy、av_buffer_unref，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_buffer_make_writable
 // 地址：0x1b7d8
 // 组件：libavutil.so.54.15.100

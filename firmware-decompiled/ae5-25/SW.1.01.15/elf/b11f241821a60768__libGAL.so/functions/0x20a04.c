@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoSURF_WrapSurface：处理相关业务逻辑；调用 FUN_00037b3c、FUN_000378e0、FUN_00020638、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534，根据条件分支处理，读写参数对象字段。
 // 名称：gcoSURF_WrapSurface
 // 地址：0x20a04
 // 组件：libGAL.so

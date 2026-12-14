@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable 的调用。
+// 功能：判断写文件时是否要清除 suid/sgid：inode mode 含 S_ISUID/S_ISGID 且任务无 CAP_FSETID 时返回 kill 掩码，否则返回 0。
 // 名称：should_remove_suid
 // 地址：0xc04a2a0c
 // 组件：Linux

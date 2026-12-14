@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::MetadataEntry,Aws::S3::Model::MetadataEntry,std::allocator<Aw…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::MetadataEntry> >、std::allocator<Aws::S3::Model::MetadataEntry>>、move<Aws::S3::Model::MetadataEntry&>、construct<A…
 // 名称：__relocate_object_a<Aws::S3::Model::MetadataEntry,Aws::S3::Model::MetadataEntry,std::allocator<Aws::S3::Model::MetadataEntry>>
 // 地址：0x3041e0
 // 组件：libaws-cpp-sdk-s3.so

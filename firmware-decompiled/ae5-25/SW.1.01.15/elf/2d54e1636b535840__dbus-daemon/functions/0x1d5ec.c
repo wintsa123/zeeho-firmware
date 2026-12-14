@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001bdd4、FUN_0001d1d4。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001bdd4、FUN_0001d1d4、FUN_0002fac0、FUN_0002fb48、FUN_0002fa9c，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001d5ec
 // 地址：0x1d5ec
 // 组件：dbus-daemon

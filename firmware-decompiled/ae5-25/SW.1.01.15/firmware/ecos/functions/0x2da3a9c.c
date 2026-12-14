@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar8 与掩码 0x180 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02d1bb36、FUN_ram_02d10b6c、FUN_ram_02d1bb26、FUN_ram_02da3a1c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_ram_02da3a9c
 // 地址：0x2da3a9c
 // 组件：eCos

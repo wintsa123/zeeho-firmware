@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：停止MLD一般查询定时器：del_timer删除idev的mc_gq_timer。
 // 名称：mld_gq_stop_timer
 // 地址：0xc06b1dc0
 // 组件：Linux

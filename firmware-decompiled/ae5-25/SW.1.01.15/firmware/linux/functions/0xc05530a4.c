@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：tty ioctl 通用分发：paranoia 校验后处理 TIOCEXCL/TIOCSCTTY/TIOCSETD/TIOCSBRK 等命令，其余转 tty_mode_ioctl、线路规程或驱动 ioctl 回调
 // 名称：tty_ioctl
 // 地址：0xc05530a4
 // 组件：Linux

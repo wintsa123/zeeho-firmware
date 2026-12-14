@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x268 处的函数指针间接调用。
+// 功能：标准读 OOB 实现：设置列地址后发送 READOOB 命令，读取指定的 page_data 区到 OOB 缓冲。
 // 名称：nand_read_oob_std
 // 地址：0xc05ad3f0
 // 组件：Linux

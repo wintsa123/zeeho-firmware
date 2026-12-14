@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：记录 netlink socket 接收溢出：置 RX_OVERFLOW 标志，首次溢出时设置 sk_err=EAGAIN 并触发 data_ready；随后原子递增 sk_drops 计数。
 // 名称：netlink_overrun
 // 地址：0xc0645c6c
 // 组件：Linux

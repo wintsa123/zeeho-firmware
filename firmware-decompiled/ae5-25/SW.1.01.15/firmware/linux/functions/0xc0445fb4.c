@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_try_to_cancel 的调用。
+// 功能：删除 POSIX timer 关联的 hrtimer 并返回取消结果
 // 名称：common_timer_del
 // 地址：0xc0445fb4
 // 组件：Linux

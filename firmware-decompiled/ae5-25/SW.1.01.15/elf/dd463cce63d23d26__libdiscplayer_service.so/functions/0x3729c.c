@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DI_IF_Finalize 的调用。
+// 功能：实现 DI_Finalize：清理、释放相关资源或注销对象；调用 spdiscplayer::DiscPlayer::DI_Finalize、DI_IF_Finalize，读写参数对象字段，返回处理结果。
 // 名称：DI_Finalize
 // 地址：0x3729c
 // 组件：libdiscplayer_service.so

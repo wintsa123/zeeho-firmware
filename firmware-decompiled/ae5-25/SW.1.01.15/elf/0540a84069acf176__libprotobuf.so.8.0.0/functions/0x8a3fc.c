@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CheckFieldIndex 的调用。
+// 功能：实现 GetLocation：查询、读取或获取所需数据；调用 google::protobuf::TextFormat::ParseInfoTree::GetLocation、CheckFieldIndex，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GetLocation
 // 地址：0x8a3fc
 // 组件：libprotobuf.so.8.0.0

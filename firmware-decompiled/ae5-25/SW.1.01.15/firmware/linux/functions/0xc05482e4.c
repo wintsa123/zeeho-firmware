@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiochip_request_own_desc、gpiod_configure_flags_constprop_0 的调用。
+// 功能：申请并独占（hog）一条 GPIO：取 desc->chip，调用 gpiochip_request_own_desc(chip, offset, name) 申请；成功后调用 gpiod_configure_flags_constprop_0(desc, flags, val) 配置方向与电气属性，配置成功置位 desc 的 hog 标志 0x800 并以 printk 打印引脚名与 input 或 output/high、output/low 状态；申请或配置失败则 printk 错误码并 __gpiod_free 释放，返回错误码。
 // 名称：gpiod_hog
 // 地址：0xc05482e4
 // 组件：Linux

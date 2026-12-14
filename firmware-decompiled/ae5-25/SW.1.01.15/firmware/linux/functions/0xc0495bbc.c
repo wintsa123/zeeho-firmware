@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 exec 参数字符串所在页：原子递减 page->_count，归零时 __put_page 归还页
 // 名称：put_arg_page
 // 地址：0xc0495bbc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：设置 GIC 中断状态：state=0 挂起（ISPENDR +0x200/ICPENDR +0x280）、state=1 激活（ISACTIVER +0x300/ICACTIVER +0x380）、state=2 屏蔽（ISENABLER +0x100/ICENABLER +0x180）；val 决定置位或清除，向对应寄存器写 1<<(irq&31)，其他 state 返回 -EINVAL。
 // 名称：gic_irq_set_irqchip_state
 // 地址：0xc0545258
 // 组件：Linux

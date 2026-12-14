@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListItem::ListItem、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 PushFront：设置、写入或发送数据；调用 webrtc::ListWrapper::PushFront、operator_new、ListItem::ListItem、CriticalSectionScoped::CriticalSectionScoped、PushFrontImpl，返回处理结果。
 // 名称：PushFront
 // 地址：0x41b2a
 // 组件：libwapm.so

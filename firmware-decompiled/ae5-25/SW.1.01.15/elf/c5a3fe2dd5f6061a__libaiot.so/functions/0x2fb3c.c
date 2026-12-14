@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_lset 的调用。
+// 功能：实现 mbedtls_mpi_shift_r：处理相关业务逻辑；调用 mbedtls_mpi_lset，操作全局量 LAB_0002fb5a，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_mpi_shift_r
 // 地址：0x2fb3c
 // 组件：libaiot.so

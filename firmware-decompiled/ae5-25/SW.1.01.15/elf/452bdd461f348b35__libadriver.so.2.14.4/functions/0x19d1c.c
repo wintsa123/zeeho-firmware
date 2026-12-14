@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、AUDIF_CmdProcess 的调用。
+// 功能：实现 unInit：清理、释放相关资源或注销对象；调用 SpAdcWithRt::unInit、PerformanceChecker::PerformanceChecker、AUDIF_CmdProcess、AUDIF_Clean_Audio_Buf、AUDIF_Free_Bsbuf_Virt，使用字符串 "spaudif_8388/SpAdcwithRt.cpp"，根据条件分支处理，读写参数对象字段。
 // 名称：unInit
 // 地址：0x19d1c
 // 组件：libadriver.so.2.14.4

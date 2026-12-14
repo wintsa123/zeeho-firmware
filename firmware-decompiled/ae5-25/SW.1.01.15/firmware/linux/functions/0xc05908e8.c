@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_get_val_endian 的调用。
+// 功能：根据 I2C adapter 功能和 regmap 位宽/端序选择 SMBus 或 I2C 读写函数表，不匹配返回 -EOPNOTSUPP。
 // 名称：regmap_get_i2c_bus
 // 地址：0xc05908e8
 // 组件：Linux

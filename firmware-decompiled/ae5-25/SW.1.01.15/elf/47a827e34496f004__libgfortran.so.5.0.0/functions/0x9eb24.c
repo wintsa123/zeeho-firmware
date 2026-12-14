@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0009e610。
+// 功能：实现 _gfortran_eoshift2_2：处理相关业务逻辑；调用 FUN_0009e610，操作全局量 DAT_000b1a80，根据条件分支处理。
 // 名称：_gfortran_eoshift2_2
 // 地址：0x9eb24
 // 组件：libgfortran.so.5.0.0

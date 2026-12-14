@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：回收僵尸任务：刷新 proc、解除 ptrace、释放 POSIX CPU 定时器、把 utime/stime 累计到信号结构、清理 pid、sighand、信号队列，并通过 RCU 延迟释放 task_struct。
 // 名称：release_task
 // 地址：0xc041f890
 // 组件：Linux

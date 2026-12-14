@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、printk 的调用。
+// 功能：实现 phydm_dig_abs_boundary_decision：处理相关业务逻辑；调用 odm_get_bb_reg、printk，使用字符串 "%s%sRTW: [PHYDM] Abs{Max, Min}={0x%x, 0x%x}, …"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dig_abs_boundary_decision
 // 地址：0xd608a
 // 组件：8821cs.ko

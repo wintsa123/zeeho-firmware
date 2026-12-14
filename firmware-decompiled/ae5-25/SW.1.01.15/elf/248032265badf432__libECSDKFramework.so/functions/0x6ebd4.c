@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_mutate 的调用。
+// 功能：OurReader::decodeString(Token&, string&)：按 token 的起止区间逐字节解码 JSON 字符串，处理反斜杠转义与 \u 码点（含代理对）并追加到输出 std::string，遇未转义双引号结束。
 // 名称：decodeString
 // 地址：0x6ebd4
 // 组件：libECSDKFramework.so

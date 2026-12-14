@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_chain_up_ref、OPENSSL_sk_pop_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0002e2c8、X509_chain_up_ref、OPENSSL_sk_pop_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002e370
 // 地址：0x2e370
 // 组件：libssl.so.1.1

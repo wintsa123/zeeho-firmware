@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查当前 tick 设备的特性位，返回其是否支持单次(oneshot)模式。
 // 名称：tick_is_oneshot_available
 // 地址：0xc044eb08
 // 组件：Linux

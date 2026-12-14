@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_spinlock_init 的调用。
+// 功能：实现 _rtw_init_stainfo：初始化、分配或创建对象并建立所需关联；调用 _rtw_memset、_rtw_spinlock_init、_rtw_init_listhead、_rtw_init_queue、_rtw_init_sta_xmit_priv，读写参数对象字段。
 // 名称：_rtw_init_stainfo
 // 地址：0x4d9a4
 // 组件：8733bs.ko

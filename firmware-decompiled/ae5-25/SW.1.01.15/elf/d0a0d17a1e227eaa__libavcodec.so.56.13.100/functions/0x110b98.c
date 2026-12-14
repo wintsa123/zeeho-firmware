@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、LZCOUNT 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0013f424、FUN_001109a4、FUN_00110604、software_udf、LZCOUNT，使用字符串 "AVC: nal size %d "，并访问全局量 DAT_0002afd0，按多分支选择处理路径。
 // 名称：FUN_00110b98
 // 地址：0x110b98
 // 组件：libavcodec.so.56.13.100

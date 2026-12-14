@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_clone_fast、bio_put 的调用。
+// 功能：为请求克隆复制源请求的 bio 链：逐个 bio_clone_fast 并按回调替换 bio，挂到目标请求上，同时复制请求标志、数据长度和完成回调，失败时回滚已克隆 bio。
 // 名称：blk_rq_prep_clone
 // 地址：0xc051a454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算 vector<testing::TestSuite*> 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::TestSuite*)）。
 // 名称：operator-
 // 地址：0xcd140
 // 组件：libtesting-resources.so

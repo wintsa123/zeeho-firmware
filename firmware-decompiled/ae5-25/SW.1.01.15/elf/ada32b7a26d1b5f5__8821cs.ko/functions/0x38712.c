@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_client_associated_to_ap、is_client_associated_to_ibss 的调用。
+// 功能：实现 linked_status_chk：处理相关业务逻辑；调用 is_client_associated_to_ap、is_client_associated_to_ibss、_rtw_init_listhead、rtw_end_of_queue_search、chk_adhoc_peer_is_alive，使用字符串 "%s%sRTW: %s(%s) ibss expire %02x:%02x:%02x:%0…"，并访问全局量 LAB_00038764，根据条件分支处理。
 // 名称：linked_status_chk
 // 地址：0x38712
 // 组件：8821cs.ko

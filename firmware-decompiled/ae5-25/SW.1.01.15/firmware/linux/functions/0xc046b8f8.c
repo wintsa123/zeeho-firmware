@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：pagevec 回调：将活动匿名/文件页降级为非活动页，更新 lruvec 链表与计数。
 // 名称：lru_deactivate_fn
 // 地址：0xc046b8f8
 // 组件：Linux

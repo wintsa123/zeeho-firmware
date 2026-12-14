@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 4。
+// 功能：计算哈希表键的 Jenkins 哈希（hash2 变体）：结合 hash_rnd 参数按键长度分块做位移加乘混合，返回 32 位哈希值。
 // 名称：rhashtable_jhash2
 // 地址：0xc053ca38
 // 组件：Linux

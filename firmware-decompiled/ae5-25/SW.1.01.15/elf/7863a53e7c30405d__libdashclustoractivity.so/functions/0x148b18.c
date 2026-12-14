@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<configListItem*> 拷贝辅助：逐个拷贝指针并调用 QtPrivate::RefCount::ref。
 // 名称：FUN_00148b18
 // 地址：0x148b18
 // 组件：libdashclustoractivity.so

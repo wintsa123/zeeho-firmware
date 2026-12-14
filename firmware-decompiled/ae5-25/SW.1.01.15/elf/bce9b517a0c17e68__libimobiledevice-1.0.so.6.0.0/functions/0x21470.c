@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_free 的调用。
+// 功能：实现 preboard_client_free：清理、释放相关资源或注销对象；调用 FUN_00022bbc、FUN_00022bb8、property_list_service_client_free、free，操作全局量 DAT_00025e5c，根据条件分支处理，读写参数对象字段。
 // 名称：preboard_client_free
 // 地址：0x21470
 // 组件：libimobiledevice-1.0.so.6.0.0

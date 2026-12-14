@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init 的调用。
+// 功能：为 POSIX timer 初始化 hrtimer：按 clockid 选择 base 并绑定回调
 // 名称：common_timer_create
 // 地址：0xc0445fcc
 // 组件：Linux

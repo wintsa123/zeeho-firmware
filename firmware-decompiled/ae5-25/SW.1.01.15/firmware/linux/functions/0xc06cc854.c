@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：清理 IPv6 地址标签策略表(可延迟回收)：遍历全局链表 _DAT_c084ec08 的各节点，把节点从双向链表摘除并清空反向指针，递减节点引用计数，归零时 call_rcu_sched 延迟释放(回调 0xc06a30c9)。
 // 名称：ip6addrlbl_net_exit
 // 地址：0xc06cc854
 // 组件：Linux

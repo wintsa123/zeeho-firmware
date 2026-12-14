@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：设置 GPIO 去抖时间：校验描述符与芯片，要求芯片实现 get(+0x28) 与 set_debounce(+0x30) 回调并调用写入去抖值，未实现返回 -ENOTSUPP。
 // 名称：gpiod_set_debounce
 // 地址：0xc05470dc
 // 组件：Linux

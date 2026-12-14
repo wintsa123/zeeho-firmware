@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_group_get_loop_count、aws_event_loop_group_get_loop_at 的调用。
+// 功能：判断给定事件循环是否属于指定事件循环组
 // 名称：FUN_0045613c
 // 地址：0x45613c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00353fc4。
+// 功能：SetCRC32CFactory：调用 FUN_00353fc4 获取全局 CRC32C 工厂槽位并赋值传入的 shared_ptr<HashFactory>。
 // 名称：SetCRC32CFactory
 // 地址：0x354de6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、debugfs_create_file_unsafe 的调用。
+// 功能：创建 u32 数组 debugfs 文件：kmem_cache_alloc 分配数组指针与长度描述结构，填入参数后调用 debugfs_create_file_unsafe 建立文件。
 // 名称：debugfs_create_u32_array
 // 地址：0xc04edc20
 // 组件：Linux

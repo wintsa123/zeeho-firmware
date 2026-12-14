@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_fiq_as_nmi 的调用。
+// 功能：SVC 模式 FIQ 入口：保存现场、切换栈后调用 handle_fiq_as_nmi
 // 名称：__fiq_svc
 // 地址：0xc04103e0
 // 组件：Linux

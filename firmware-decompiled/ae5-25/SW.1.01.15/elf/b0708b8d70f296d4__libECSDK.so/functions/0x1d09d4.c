@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、CRYPTO_free 的调用。
+// 功能：实现 lh_delete：清理、释放相关资源或注销对象；调用 __aeabi_uidivmod、CRYPTO_free、__aeabi_uidiv、CRYPTO_realloc，使用字符串 "lhash.c"，并访问全局量 LAB_001d0a36，根据条件分支处理。
 // 名称：lh_delete
 // 地址：0x1d09d4
 // 组件：libECSDK.so

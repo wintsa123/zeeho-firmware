@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_cmn_info_set、halrf_rf_k_connect_trigger 的调用。
+// 功能：实现 rtw_phydm_iqk_trigger_all：处理相关业务逻辑；调用 halrf_cmn_info_set、halrf_rf_k_connect_trigger，读写参数对象字段。
 // 名称：rtw_phydm_iqk_trigger_all
 // 地址：0xa436c
 // 组件：8733bs.ko

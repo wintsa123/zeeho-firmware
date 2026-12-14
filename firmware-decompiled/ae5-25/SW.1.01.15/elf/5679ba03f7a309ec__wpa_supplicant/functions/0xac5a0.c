@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ac3a0、FUN_000204c8、FUN_00020f40、FUN_000af1e0、FUN_000ac38c，使用字符串 "SSL: eap_tls_process_input - pending tls_out …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ac5a0
 // 地址：0xac5a0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：发送 ECDHE 参数：根据协商曲线生成或复用 EVP 密钥并把公钥序列化到输出 stuffer；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051b7a4
 // 地址：0x51b7a4
 // 组件：libaws-cpp-sdk-core.so

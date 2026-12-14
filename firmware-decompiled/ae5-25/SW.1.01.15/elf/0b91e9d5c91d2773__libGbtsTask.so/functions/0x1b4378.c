@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RfcDisconnectReqSend、CsrHciDeRegisterScoHandle 的调用。
+// 功能：实现 CsrBtCmDmSyncDisconnectRfcHandler：清理、释放相关资源或注销对象；调用 RfcDisconnectReqSend、FUN_001b3f00、CsrHciDeRegisterScoHandle、CsrBtCmScoFreePacketTypeArray、__stack_chk_fail，操作全局量 LAB_001b43d0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSyncDisconnectRfcHandler
 // 地址：0x1b4378
 // 组件：libGbtsTask.so

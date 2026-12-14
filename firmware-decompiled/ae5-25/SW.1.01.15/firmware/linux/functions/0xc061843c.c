@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：安装 socket 路由缓存：释放旧 dst，保存新 dst 并增加引用，根据 dst 的 route_caps 计算 sk_route_caps/sk_route_nocaps 和 MSS 标志。
 // 名称：sk_setup_caps
 // 地址：0xc061843c
 // 组件：Linux

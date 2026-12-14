@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、__local_bh_enable_ip 的调用。
+// 功能：销毁 dst 条目：循环调用 dst_ops->destroy 释放协议私有数据，释放关联设备/邻居/metrics/子 dst 等资源；若引用计数仍不为 0 则返回非 0 以便重新入队。
 // 名称：dst_destroy
 // 地址：0xc062e648
 // 组件：Linux

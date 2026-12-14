@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_from_bin 的调用。
+// 功能：实现 FromBin：处理相关业务逻辑；调用 PList::Structure::FromBin、plist_from_bin、FUN_00016040，读写参数对象字段，返回处理结果。
 // 名称：FromBin
 // 地址：0x16238
 // 组件：libplist++-2.0.so.3.3.0

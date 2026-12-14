@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::SetValue 的调用。
+// 功能：分配 XMLDeclaration 节点并设置声明文本，返回新节点。
 // 名称：NewDeclaration
 // 地址：0x388fec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_done 的调用。
+// 功能：TCP 写超时错误收尾：递增 TIMEOUT 统计，将套接字错误码置为 ETIMEDOUT，并调用 tcp_done 结束连接。
 // 名称：tcp_write_err
 // 地址：0xc066a558
 // 组件：Linux

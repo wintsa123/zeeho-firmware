@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 png_set_benign_errors：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x1c0、0xff8fffff、0x700000。
 // 名称：png_set_benign_errors
 // 地址：0x22fb6
 // 组件：libpng16.so.16.2.0

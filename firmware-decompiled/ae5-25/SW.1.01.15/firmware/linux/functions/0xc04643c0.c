@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：向 mempool 归还元素：若空闲队列未满则入队并唤醒等待者，否则直接调用 pool->free 回调归还底层分配器。
 // 名称：mempool_free
 // 地址：0xc04643c0
 // 组件：Linux

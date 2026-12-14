@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_ether_proto2str、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_ether_proto2str、nl_dump，使用字符串 "prio %u protocol %s"，读写参数对象字段。
 // 名称：FUN_00029cec
 // 地址：0x29cec
 // 组件：libnl-route-3.so.200.26.0

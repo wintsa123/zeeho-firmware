@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_cluster、fat_ent_read 的调用。
+// 功能：把新分配的簇链接到 inode 簇链：fat_get_cluster 找尾簇，fat_ent_read/写设置下一个簇，必要时更新 inode 目录项并校验簇数一致性。
 // 名称：fat_chain_add
 // 地址：0xc04dbb68
 // 组件：Linux

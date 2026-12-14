@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBTCoexRejectAMPDU 的调用。
+// 功能：实现 rtw_rx_ampdu_is_accept：检查条件或比较数据并返回判断结果；调用 rtw_btcoex_IsBTCoexRejectAMPDU，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_rx_ampdu_is_accept
 // 地址：0x2e618
 // 组件：8733bs.ko

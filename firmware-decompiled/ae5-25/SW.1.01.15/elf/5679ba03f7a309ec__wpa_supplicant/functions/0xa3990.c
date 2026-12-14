@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a38f4、FUN_000204c8、FUN_000a37f8、FUN_000256e6，使用字符串 "GAS: Failed to send Action frame to %02x:%02x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a3990
 // 地址：0xa3990
 // 组件：wpa_supplicant

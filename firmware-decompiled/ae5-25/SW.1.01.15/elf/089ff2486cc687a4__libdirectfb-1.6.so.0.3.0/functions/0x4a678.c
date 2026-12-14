@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、dfb_clip_rectangle 的调用。
+// 功能：实现 dfb_gfxcard_fillspans：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、FUN_00048ab8、dfb_clip_rectangle、direct_free，使用字符串 "dfb_gfxcard_fillspans"，并访问全局量 LAB_0004aa86，根据条件分支处理。
 // 名称：dfb_gfxcard_fillspans
 // 地址：0x4a678
 // 组件：libdirectfb-1.6.so.0.3.0

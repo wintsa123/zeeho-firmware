@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal_enterMenu、GetInstance 的调用。
+// 功能：Menu::SetMenuIndex：按索引切换主菜单当前显示页（1 连接、2 CallInfo、3 DialogConnect、4 连接、5 Music、6 ZeehoSet、9 CustomButtons、10 MessageCenter，其余 MenuSet）；连接页额外调用 NewSkipConnectionView(0)，并维护 this+0x8c 状态字节。
 // 名称：SetMenuIndex
 // 地址：0x117c90
 // 组件：libdashclustoractivity.so

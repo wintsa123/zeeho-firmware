@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_recalc_accuracies 的调用。
+// 功能：重新计算时钟精度：初始精度取父 core 的 accuracy（parent+0x4c，无父则为 0）；若 ops->recalc_accuracy（+0x3c）存在则调用它（传 core->hw）并把返回值写入 core->accuracy（+0x4c）；随后递归对 children 链表（core+0x54 起始，节点偏移 -0x16 字）中每个子时钟调用本函数刷新精度。
 // 名称：__clk_recalc_accuracies
 // 地址：0xc054d38c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimation::start、QMessageLogger::debug 的调用。
+// 功能：platformtheme::Animation_Mend_init：媒体退场动画启动入口，启动 this+0x520 的 QAbstractAnimation 并输出日志。
 // 名称：Animation_Mend_init
 // 地址：0xd4b50
 // 组件：libdashclustoractivity.so

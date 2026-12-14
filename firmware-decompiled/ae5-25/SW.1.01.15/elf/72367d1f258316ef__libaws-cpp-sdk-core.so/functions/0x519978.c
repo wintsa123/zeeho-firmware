@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 客户端 Cookie 接收；入参 param_1、param_2，主要调用 FUN_004fc1fc、FUN_00484c16、FUN_00482df8、FUN_004fbfd8，并写入 p2+0x10、p1+0xc64 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00519978
 // 地址：0x519978
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018db86。
+// 功能：实现 ProcessObject：解析输入并执行相应处理流程；调用 AlibabaCloud::OSS::OssClient::ProcessObject、FUN_0017cf3a、FUN_0018db86，返回处理结果。
 // 名称：ProcessObject
 // 地址：0x170d02
 // 组件：libalibabacloud-oss-cpp-sdk.so

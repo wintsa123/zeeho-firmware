@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_allow_resize、memblock_get_current_limit 的调用。
+// 功能：初始化物理内存管理区(bootmem_init)：memblock_allow_resize 允许调整，取 memblock 上限与 DRAM 起止地址计算起始页框；清零 meminfo 后统计可用页数(减去各 memblock 区域占用)，free_area_init_node(0, &meminfo, start_pfn) 建立节点0的 page 表与 zone(含 min/max_low_pfn/max_pfn 全局值)，初始化伙伴系统所需结构。
 // 名称：bootmem_init
 // 地址：0xc07e049e
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：QMetaTypeId<std::vector<int>>::qt_metatype_id：惰性注册 std::vector<int> 的 Qt 元类型；缓存 id 为 0 时取 QMetaType::typeName(2) 类型名，构造 QByteArray 拼接固定前缀后调用 qRegisterNormalizedMetaType<std::vector<int>> 注册，写内存屏障并缓存返回 id。
 // 名称：qt_metatype_id
 // 地址：0xfa4a4
 // 组件：libdashclustoractivity.so

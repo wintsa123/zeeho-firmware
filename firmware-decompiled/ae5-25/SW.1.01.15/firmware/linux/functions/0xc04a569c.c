@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_list_next 的调用。
+// 功能：mounts seq_file 迭代器的 next：调用 seq_list_next 推进 mount 链表节点，并同步 proc_mounts 中缓存的命名空间/位置信息。
 // 名称：m_next
 // 地址：0xc04a569c
 // 组件：Linux

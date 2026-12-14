@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_memcpy 的调用。
+// 功能：实现 rtw_update_wiphy_regd：设置、写入或发送数据；调用 dbg_rtw_zmalloc、_rtw_memcpy、rtw_ch2freq_by_band、printk、s，使用字符串 "rtw_build_wiphy_regd"，并访问全局量 LAB_00085140，根据条件分支处理。
 // 名称：rtw_update_wiphy_regd
 // 地址：0x84ede
 // 组件：8821cs.ko

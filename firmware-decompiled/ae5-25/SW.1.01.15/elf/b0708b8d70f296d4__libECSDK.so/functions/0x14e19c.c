@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_、LogMsgWithLevel 的调用。
+// 功能：实现 uDNS_ReceiveMsg：查询、读取或获取所需数据；调用 debugf_、FUN_001488b0、LogMsgWithLevel、DisposeTCPConn、FUN_0014bb94，使用字符串 "uDNS_ReceiveMsg from %#-15a with %2d Question…"，并访问全局量 DAT_002bacb4，根据条件分支处理。
 // 名称：uDNS_ReceiveMsg
 // 地址：0x14e19c
 // 组件：libECSDK.so

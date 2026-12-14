@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_4 写入 iVar1 偏移 0x90 处的操作。
+// 功能：实现 deflateTune：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffe。
 // 名称：deflateTune
 // 地址：0x12e6e
 // 组件：libz.so.1.2.8

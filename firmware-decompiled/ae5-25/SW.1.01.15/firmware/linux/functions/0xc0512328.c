@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_entropy_collector_free 的调用。
+// 功能：Jitterentropy CAPI 清理：若上下文 +0x40 的收集器存在则调用 jent_entropy_collector_free 释放，并将指针清零。
 // 名称：jent_kcapi_cleanup
 // 地址：0xc0512328
 // 组件：Linux

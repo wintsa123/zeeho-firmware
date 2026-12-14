@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009c7b6、FUN_00067560、FUN_0009742a、FUN_0009c5da、FUN_000986b4，使用字符串 "download timed out"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_000675f0
 // 地址：0x675f0
 // 组件：busybox

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_gro_receive 的调用。
+// 功能：IPIP 隧道 GRO 接收包装：若未设置封装标志则置位后调用 inet_gro_receive，已处理过的封装报文设置 flush 标记并返回 0。
 // 名称：ipip_gro_receive
 // 地址：0xc067acc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_2 偏移 0xc 处的操作。
+// 功能：实现 xmlBufSetInputBaseCur：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x7ffffffe，返回处理结果。
 // 名称：xmlBufSetInputBaseCur
 // 地址：0x82fa4
 // 组件：libxml2.so.2.9.4

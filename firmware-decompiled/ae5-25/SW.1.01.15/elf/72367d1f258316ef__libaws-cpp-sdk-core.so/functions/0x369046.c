@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：JsonValue::AsObject：把 JsonValue 重建为对象节点，复制或移动传入 JsonValue 的内容。（参数：Aws::Utils::Json::JsonValue&&）
 // 名称：AsObject
 // 地址：0x369046
 // 组件：libaws-cpp-sdk-core.so

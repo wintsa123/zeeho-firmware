@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_ap_mesh_ifbmp、rtw_mi_get_ld_sta_ifbmp 的调用。
+// 功能：实现 rtw_dfs_ch_switch_hdl：处理相关业务逻辑；调用 rtw_mi_get_ap_mesh_ifbmp、rtw_mi_get_ld_sta_ifbmp、rtw_hal_macid_sleep_all_used、rtw_chset_search_ch、rtw_chset_is_ch_non_ocp，使用字符串 "%s%sRTW: %s switch to ch%d, then disconnect w…"，并访问全局量 LAB_00012c18，根据条件分支处理。
 // 名称：rtw_dfs_ch_switch_hdl
 // 地址：0x12bc0
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_node_alloc、software_udf 的调用。
+// 功能：在 radix 树中为指定索引创建缺失的节点链，返回叶槽指针
 // 名称：__radix_tree_create
 // 地址：0xc0531a8c
 // 组件：Linux

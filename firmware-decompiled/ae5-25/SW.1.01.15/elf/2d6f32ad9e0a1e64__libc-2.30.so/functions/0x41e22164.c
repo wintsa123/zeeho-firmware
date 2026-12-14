@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 getrpcent：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、coprocessor_movefromRt，操作全局量 DAT_41e640fc、LAB_41e22184，根据条件分支处理，包含循环遍历。
 // 名称：getrpcent
 // 地址：0x41e22164
 // 组件：libc-2.30.so

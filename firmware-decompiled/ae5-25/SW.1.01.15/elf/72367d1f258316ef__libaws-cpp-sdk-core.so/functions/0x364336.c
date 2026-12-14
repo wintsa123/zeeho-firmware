@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：静态初始化保护函数：当参数为 1/0xffff 时构造 DAT_00688f3c 处的 ios_base::Init 并注册退出析构；该全局对象参与消息内容类型哈希表的初始化。
 // 名称：FUN_00364336
 // 地址：0x364336
 // 组件：libaws-cpp-sdk-core.so

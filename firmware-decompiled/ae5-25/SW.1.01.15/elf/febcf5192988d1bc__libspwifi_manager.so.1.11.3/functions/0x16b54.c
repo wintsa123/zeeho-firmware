@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPWifiEventListenerImpl、android::RefBase::incStrong 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::self、FUN_00015e20、operator_new、SPWifiEventListenerImpl、android::RefBase::incStrong，使用字符串 "SPWifiManagerImpl"，并访问全局量 DAT_000179cf，根据条件分支处理。
 // 名称：self
 // 地址：0x16b54
 // 组件：libspwifi_manager.so.1.11.3

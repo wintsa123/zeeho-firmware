@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：实现 GetUnderlyingData：查询、读取或获取所需数据；调用 get，返回处理结果。
 // 名称：GetUnderlyingData
 // 地址：0x2c09c8
 // 组件：libaws-cpp-sdk-s3.so

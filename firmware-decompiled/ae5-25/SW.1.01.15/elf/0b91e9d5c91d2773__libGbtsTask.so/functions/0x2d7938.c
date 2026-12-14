@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002d54d0。
+// 功能：实现 CsrBtGattConnFsmPrivateCentralScanEnable：初始化、分配或创建对象并建立所需关联；调用 FUN_002d54d0、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattConnFsmPrivateCentralScanEnable
 // 地址：0x2d7938
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、obex_message_builder_header_add_word 的调用。
+// 功能：初始化 OBEX ABORT 请求（opcode 0xff）并追加 Connection ID 头。
 // 名称：obex_message_builder_request_create_abort
 // 地址：0x6f7d0
 // 组件：libbt-ipc.so

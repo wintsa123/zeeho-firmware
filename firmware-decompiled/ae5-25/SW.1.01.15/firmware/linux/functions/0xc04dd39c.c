@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、vfat_find 的调用。
+// 功能：VFAT 查找：加锁 vfat_find 定位目录项，fat_build_inode 建立 inode，处理已有别名（d_find_alias/d_move）并 d_splice_alias 返回。
 // 名称：vfat_lookup
 // 地址：0xc04dd39c
 // 组件：Linux

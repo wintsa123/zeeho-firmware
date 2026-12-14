@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_del、kobject_put 的调用。
+// 功能：注销设备：调用 device_del 从总线/sysfs 移除，再减少 kobject 引用计数。
 // 名称：device_unregister
 // 地址：0xc0583540
 // 组件：Linux

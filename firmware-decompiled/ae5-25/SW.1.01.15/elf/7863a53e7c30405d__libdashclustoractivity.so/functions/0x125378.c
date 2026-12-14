@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ZeehoSet Init 中可见建立信号连接，间接调用目标待核。
+// 功能：ZeehoSet::Init：设置标题串（this+0x68）与类型 1（this+0x90）；按 ConfigWord 配置字节的位构造本页配置项列表（LastDataInfo/CurrentDataInfo、条件项 RideDataInfo、PkwhDataInfo、条件项 StatusDataInfo，各带选中/未选中图标与工厂类名），赋给 this+0x8c 并初始化列表视图；连接 MCU 服务到期时间戳信号到 updateTimeunix、DashTheme04 前后设备未学习信号到 updateFrontDeviceNoLearn/updateRearDeviceNoLearn，最后调用 BaseWidget::reinitTire。
 // 名称：Init
 // 地址：0x125378
 // 组件：libdashclustoractivity.so

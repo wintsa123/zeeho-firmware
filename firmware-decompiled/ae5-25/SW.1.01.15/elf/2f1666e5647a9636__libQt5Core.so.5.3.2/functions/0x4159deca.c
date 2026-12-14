@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 propertyCount、QMetaProperty::QMetaProperty 的调用。
+// 功能：实现 userProperty：处理相关业务逻辑；调用 QMetaObject::userProperty、propertyCount、QMetaProperty::QMetaProperty、property、QMetaProperty::isUser，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：userProperty
 // 地址：0x4159deca
 // 组件：libQt5Core.so.5.3.2

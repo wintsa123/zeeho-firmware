@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、memcmp 的调用。
+// 功能：获取远端设备的 Class of Device：优先返回连接记录 +0x44 缓存值，否则在 16 项查询缓存中按地址匹配并返回其设备类字段。
 // 名称：lib_gap_get_remote_cod
 // 地址：0x57c14
 // 组件：libbt-ipc.so

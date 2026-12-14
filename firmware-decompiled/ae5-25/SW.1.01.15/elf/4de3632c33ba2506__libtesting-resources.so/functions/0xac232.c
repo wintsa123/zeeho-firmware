@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将套件内 test_indices_ 恢复为注册顺序（索引等于下标）。
 // 名称：UnshuffleTests
 // 地址：0xac232
 // 组件：libtesting-resources.so

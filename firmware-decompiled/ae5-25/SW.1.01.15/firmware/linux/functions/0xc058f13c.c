@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、__udivsi3 的调用。
+// 功能：同步 rbtree 缓存选中范围的寄存器并等待异步完成。
 // 名称：regcache_rbtree_sync
 // 地址：0xc058f13c
 // 组件：Linux

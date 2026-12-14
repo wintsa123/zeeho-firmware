@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_send_ack_constprop_0 的调用。
+// 功能：为 request_sock 或 TIME_WAIT 场景发送 ACK：按状态取监听/请求套接字的 snd_nxt 与窗口，解析入包端口、序号和窗口缩放信息后调用 tcp_v4_send_ack 发送。
 // 名称：tcp_v4_reqsk_send_ack
 // 地址：0xc066c8b4
 // 组件：Linux

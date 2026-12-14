@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_set_offset），调用 mutex_lock、mutex_unlock。
+// 功能：设置 RTC 时钟偏移：持 ops 互斥锁检查驱动是否实现 set_offset，调用回调写入偏移值并解锁。
 // 名称：rtc_set_offset
 // 地址：0xc05ea758
 // 组件：Linux

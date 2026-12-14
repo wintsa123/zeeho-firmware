@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、strcmp 的调用。
+// 功能：sysfs provisioning_mode 写回调：需 CAP_SYS_ADMIN 且设备非只读；比较 unmap、writesame_16、writesame_10、writesame_zero、disabled 等字符串，调用 sd_config_discard 设定对应精简配置模式。
 // 名称：provisioning_mode_store
 // 地址：0xc059fd24
 // 组件：Linux

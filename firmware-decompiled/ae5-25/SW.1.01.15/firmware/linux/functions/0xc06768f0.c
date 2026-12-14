@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、__memzero 的调用。
+// 功能：实现 ARP 设备 ioctl：处理 SIOCDARP/SIOCGARP/SIOCSARP，做权限检查、从用户态拷入 arp_req 并校验硬件类型与标志，按设备名查找设备后调用 arp_req_set/arp_req_delete 或查询 neigh 并回填 arp_req 到用户态。
 // 名称：arp_ioctl
 // 地址：0xc06768f0
 // 组件：Linux

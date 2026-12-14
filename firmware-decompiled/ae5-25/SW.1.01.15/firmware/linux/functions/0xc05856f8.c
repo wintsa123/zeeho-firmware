@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_allows_async_probing_part_0、async_synchronize_full 的调用。
+// 功能：解除设备驱动绑定：同步异步探测、恢复电源、移除 sysfs 链接、通知总线 UNBIND，调用 remove 回调并释放 devres 与电源管理状态。
 // 名称：__device_release_driver
 // 地址：0xc05856f8
 // 组件：Linux

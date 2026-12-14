@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_addr_type_dev_table、inet_addr_onlink 的调用。
+// 功能：发送 ARP 请求：根据 arp_announce 配置和目标路由选择源地址，读取邻居硬件地址或触发邻居通知，按设备禁止标志决定发送 ARP 请求或调用 neigh_app_ns。
 // 名称：arp_solicit
 // 地址：0xc0676548
 // 组件：Linux

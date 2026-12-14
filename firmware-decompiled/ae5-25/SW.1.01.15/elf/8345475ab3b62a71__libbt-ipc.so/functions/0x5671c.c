@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_packet_buffer_reserved 的调用。
+// 功能：判断经典蓝牙 ACL 包当前是否可发送：检查包缓冲/传输层，并按连接类型统计空闲槽位。
 // 名称：hci_can_send_acl_classic_packet_now
 // 地址：0x5671c
 // 组件：libbt-ipc.so

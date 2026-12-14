@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_selector_match、HintPreloadData 的调用。
+// 功能：查询套接字绑定策略：读取 sk_policy[dir]，校验 family/选择器/mark 后返回并递增引用。
 // 名称：xfrm_sk_policy_lookup
 // 地址：0xc068c0c8
 // 组件：Linux

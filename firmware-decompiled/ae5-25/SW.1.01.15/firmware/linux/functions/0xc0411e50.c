@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_cache_maint_page 的调用。
+// 功能：DMA 单页映射：非 DMA_ATTR_SKIP_CPU_SYNC 时先做 cache 维护，再返回设备可用的 DMA 地址
 // 名称：arm_dma_map_page
 // 地址：0xc0411e50
 // 组件：Linux

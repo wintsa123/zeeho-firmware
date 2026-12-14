@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strequal 的调用。
+// 功能：实现 curl_easy_header：处理相关业务逻辑；调用 FUN_000351b8、curl_strequal，操作全局量 LAB_0002b766，根据条件分支处理，包含循环遍历。
 // 名称：curl_easy_header
 // 地址：0x2b674
 // 组件：libcurl.so

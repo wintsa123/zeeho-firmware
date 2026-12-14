@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：添加 BLE GATT Primary Service：记录 gattId 与 UUID 长度，十六进制打印 UUID 字节后返回 0（无实际注册动作）。
 // 名称：BleGattMgr_addPrimaryService
 // 地址：0x38174
 // 组件：libbt-ipc.so

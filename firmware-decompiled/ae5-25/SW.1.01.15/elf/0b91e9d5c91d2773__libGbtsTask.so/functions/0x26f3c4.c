@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、CH_Connect 的调用。
+// 功能：实现 MCB_PingReq：处理相关业务逻辑；调用 tbdaddr_copy_from_public_bd_addr、CH_Connect、SIG_SignalCreateEchoReq、SIGH_SignalSend、L2CA_PingCfm，根据条件分支处理，读写参数对象字段。
 // 名称：MCB_PingReq
 // 地址：0x26f3c4
 // 组件：libGbtsTask.so

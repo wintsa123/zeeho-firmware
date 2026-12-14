@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、showNextLevel 的调用。
+// 功能：SetupView::setupShowCheckedLevel：当传入的 SetupItem 共享指针非空且 show 标志为真时，调用 showNextLevel 进入其下一级设置菜单。
 // 名称：setupShowCheckedLevel
 // 地址：0x6dcfc
 // 组件：libsetupviews.so.1.0.0

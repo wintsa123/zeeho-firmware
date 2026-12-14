@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_complete_async_scans 的调用。
+// 功能：按指定 channel/target/lun 范围扫描 host：检查 host 状态与参数，等待异步扫描并使用 autopm 后执行扫描。
 // 名称：scsi_scan_host_selected
 // 地址：0xc059cc34
 // 组件：Linux

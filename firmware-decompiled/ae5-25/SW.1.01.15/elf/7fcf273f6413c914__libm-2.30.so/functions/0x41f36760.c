@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、VectorSignedToFloat 的调用。
+// 功能：实现 erfcf：处理相关业务逻辑；调用 ABS、VectorSignedToFloat、expf32、coprocessor_movefromRt，操作全局量 LAB_41f36a78，根据条件分支处理，读写参数对象字段。
 // 名称：erfcf
 // 地址：0x41f36760
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、ERR_put_error、ASN1_TYPE_unpack_sequence、RSA_PSS_PARAMS_free、FUN_0013747c，使用字符串 "crypto/rsa/rsa_ameth.c"，并访问全局量 LAB_00137d9a，根据条件分支处理。
 // 名称：FUN_00137d2c
 // 地址：0x137d2c
 // 组件：libcrypto.so.1.1

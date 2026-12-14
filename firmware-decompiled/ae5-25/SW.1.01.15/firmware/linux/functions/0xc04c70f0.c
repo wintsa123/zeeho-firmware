@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __proc_create、proc_register 的调用。
+// 功能：创建挂载点用的 proc 目录条目：__proc_create 以给定名字在 proc 根或解析出的父目录下分配 pde（模式 0x416d = S_IFDIR|0555，nlink=2），data 与 proc_iops/proc_fops 均置空，递增父目录条目计数后调用 proc_register 注册；注册失败时回滚父计数、kfree 并返回 0。
 // 名称：proc_create_mount_point
 // 地址：0xc04c70f0
 // 组件：Linux

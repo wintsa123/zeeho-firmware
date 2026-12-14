@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_printk 的调用。
+// 功能：dev_printk 通用入口：把可变参数打包为 va_list 后调用 __dev_printk。
 // 名称：dev_printk
 // 地址：0xc0583820
 // 组件：Linux

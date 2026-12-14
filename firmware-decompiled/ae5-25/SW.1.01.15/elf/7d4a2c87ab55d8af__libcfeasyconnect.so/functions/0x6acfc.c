@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：模式减按钮点击处理：记录调试日志后，经 this+0x44 处 UI 对象的虚表槽 +0xe4 分派。
 // 名称：button_click_mode_sub
 // 地址：0x6acfc
 // 组件：libcfeasyconnect.so

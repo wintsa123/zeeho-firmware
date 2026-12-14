@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：在状态机 +0x68 锁对象保护下，把状态机 +0x44 链表（每节点含 2 个 std::string 和 3 个 int）深拷贝到 param_1 的新链表并返回记录数。
 // 名称：FUN_00012fa8
 // 地址：0x12fa8
 // 组件：ec_manager_service

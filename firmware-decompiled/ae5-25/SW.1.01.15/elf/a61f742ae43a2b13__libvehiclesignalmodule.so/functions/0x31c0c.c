@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：logctrl 的状态日志回调：状态码不等于 -0x40e 时把 "message=<param_2>" 输出到 QDebug，始终返回 0。
 // 名称：demo_state_logcb
 // 地址：0x31c0c
 // 组件：libvehiclesignalmodule.so

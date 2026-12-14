@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_error、FUN_0002765c，使用字符串 "ASCII conversion buffer too small"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00015e90
 // 地址：0x15e90
 // 组件：libpng16.so.16.2.0

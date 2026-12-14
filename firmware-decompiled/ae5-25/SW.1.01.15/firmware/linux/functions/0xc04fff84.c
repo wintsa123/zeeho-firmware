@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、strcmp 的调用。
+// 功能：按名称查找密钥类型：读锁下遍历 key_types_list 并用 strcmp 匹配类型名，返回 type 或错误指针。
 // 名称：key_type_lookup
 // 地址：0xc04fff84
 // 组件：Linux

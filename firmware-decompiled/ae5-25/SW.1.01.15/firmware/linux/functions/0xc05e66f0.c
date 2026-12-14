@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_cap_abs），调用 input_print_bitmap。
+// 功能：sysfs 显示设备支持的绝对轴（EV_ABS）能力位图，调用 input_print_bitmap 输出。
 // 名称：input_dev_show_cap_abs
 // 地址：0xc05e66f0
 // 组件：Linux

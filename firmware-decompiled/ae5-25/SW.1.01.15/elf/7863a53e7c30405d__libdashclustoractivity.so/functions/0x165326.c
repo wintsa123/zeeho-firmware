@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CommonMessageBox slot_OK 中可见启动定时器。
+// 功能：消息框确认槽：读取 setItem4 提示音开关并播放提示音；若对话框状态字段有效则记录确认并启动定时器，否则调用 btnClicked(0) 并 deleteLater。
 // 名称：slot_OK
 // 地址：0x165326
 // 组件：libdashclustoractivity.so

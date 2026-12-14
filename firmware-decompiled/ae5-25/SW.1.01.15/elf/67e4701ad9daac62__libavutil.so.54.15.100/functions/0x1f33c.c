@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、av_malloc 的调用。
+// 功能：实现 av_expr_parse：解析输入并执行相应处理流程；调用 strlen、av_malloc、av_isspace、FUN_0001e6d8、FUN_0001db90，使用字符串 "Invalid chars \'%s\' at the end of expression…"，并访问全局量 LAB_0001f3a4，根据条件分支处理。
 // 名称：av_expr_parse
 // 地址：0x1f33c
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get、_S_is_eof 的调用。
+// 功能：实现 _M_at_eof：处理相关业务逻辑；调用 _M_get、_S_is_eof，返回处理结果。
 // 名称：_M_at_eof
 // 地址：0x1a15b8
 // 组件：libalibabacloud-oss-cpp-sdk.so

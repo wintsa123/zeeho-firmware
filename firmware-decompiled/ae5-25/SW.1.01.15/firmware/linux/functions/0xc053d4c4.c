@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_count、software_udf 的调用。
+// 功能：once 完成后的延迟清理：检查静态键引用计数后调用 static_key_slow_dec 递减，并 kfree 释放 work 结构；计数非法时 software_udf 触发 BUG。
 // 名称：once_deferred
 // 地址：0xc053d4c4
 // 组件：Linux

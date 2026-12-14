@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetQueryString_abi_cxx11_、std::__cxx11::string::string 的调用。
+// 功能：解析 URI 查询串为键值 multimap，按参数决定是否对键值进行 URL 解码
 // 名称：GetQueryStringParameters[abi:cxx11]
 // 地址：0x323d4c
 // 组件：libaws-cpp-sdk-core.so

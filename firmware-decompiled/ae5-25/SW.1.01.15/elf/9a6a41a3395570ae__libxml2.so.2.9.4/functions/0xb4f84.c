@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashFree、xmlFreeDoc 的调用。
+// 功能：实现 xmlRelaxNGFreeParserCtxt：清理、释放相关资源或注销对象；调用 FUN_000abb90、xmlHashFree、FUN_000b3064、FUN_000abaa0、xmlFreeDoc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlRelaxNGFreeParserCtxt
 // 地址：0xb4f84
 // 组件：libxml2.so.2.9.4

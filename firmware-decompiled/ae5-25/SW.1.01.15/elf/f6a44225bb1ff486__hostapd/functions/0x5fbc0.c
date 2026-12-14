@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_000337a0，使用字符串 "DPP: Found matching own bootstrapping informa…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005fbc0
 // 地址：0x5fbc0
 // 组件：hostapd

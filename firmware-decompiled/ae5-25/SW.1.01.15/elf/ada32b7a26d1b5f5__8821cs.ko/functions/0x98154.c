@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_tx_beacon_hdl 的调用。
+// 功能：实现 rtw_hal_set_fw_rsvd_page：设置、写入或发送数据；调用 FUN_00097a30、rtw_mi_tx_beacon_hdl，根据条件分支处理。
 // 名称：rtw_hal_set_fw_rsvd_page
 // 地址：0x98154
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化 array_list：校验参数、按 item_size 计算容量并分配内存，用 0xdd 填充后设置容量/元素大小，失败清零结构并返回 -1。
 // 名称：FUN_00406058
 // 地址：0x406058
 // 组件：libaws-cpp-sdk-core.so

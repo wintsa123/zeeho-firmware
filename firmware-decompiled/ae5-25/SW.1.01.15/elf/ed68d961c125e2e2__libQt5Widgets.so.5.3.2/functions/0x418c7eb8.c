@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QToolButton 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QToolButton::~QToolButton，操作全局量 PTR_LAB_418c3abc_1_41a292e4、PTR_LAB_418c7ed8_1_41a293c0，读写参数对象字段，返回处理结果。
 // 名称：FUN_418c7eb8
 // 地址：0x418c7eb8
 // 组件：libQt5Widgets.so.5.3.2

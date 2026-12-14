@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_destroy_info_struct、png_free 的调用。
+// 功能：实现 png_destroy_read_struct：清理、释放相关资源或注销对象；调用 png_destroy_info_struct、FUN_00016dd0、png_free、FUN_00014968、inflateEnd，根据条件分支处理，读写参数对象字段。
 // 名称：png_destroy_read_struct
 // 地址：0x1b77c
 // 组件：libpng16.so.16.2.0

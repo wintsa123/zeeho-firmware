@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 profile_ckfifo_len、memcpy 的调用。
+// 功能：实现 hidd_fifo_input：处理相关业务逻辑；调用 profile_ckfifo_len、memcpy、profile_ckfifo_in、ap_is_log_enable、get_log_level，使用字符串 "%s data input fifo err ret:%d,datalen:%d"，并访问全局量 DAT_0047a850，根据条件分支处理。
 // 名称：hidd_fifo_input
 // 地址：0x105ca8
 // 组件：libGbtsTask.so

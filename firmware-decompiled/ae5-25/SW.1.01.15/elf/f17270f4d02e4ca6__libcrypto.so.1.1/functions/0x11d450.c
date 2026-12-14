@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_gcm128_finish、memcpy 的调用。
+// 功能：实现 CRYPTO_gcm128_tag：处理相关业务逻辑；调用 CRYPTO_gcm128_finish、memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_gcm128_tag
 // 地址：0x11d450
 // 组件：libcrypto.so.1.1

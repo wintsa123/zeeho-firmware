@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_ioc_init），调用 kmem_cache_create。
+// 功能：创建 blkdev_ioc slab 缓存，为块设备 ioctl 操作使用的临时结构提供内存池。
 // 名称：blk_ioc_init
 // 地址：0xc07e938e
 // 组件：Linux

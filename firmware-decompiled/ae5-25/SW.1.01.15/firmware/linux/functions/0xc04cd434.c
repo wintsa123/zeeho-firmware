@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_name_hash 的调用。
+// 功能：把新 kernfs_node 挂入父目录：持 kernfs_mutex，校验命名空间匹配与节点类型（仅目录节点），检查目录未移除且父节点有效；对目录计算 name hash 存 node+0x20，调用 kernfs_link_sibling 插入红黑树并刷新父 iattr 时间戳；解锁后如 root 已激活则 kernfs_activate(node)；返回 0、-ENOENT(-2) 或 -EINVAL(-22)，命名空间冲突打印 invalid/required 警告。
 // 名称：kernfs_add_one
 // 地址：0xc04cd434
 // 组件：Linux

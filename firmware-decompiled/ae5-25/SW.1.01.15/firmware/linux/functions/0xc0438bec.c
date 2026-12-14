@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dequeue_rt_stack、__enqueue_rt_entity 的调用。
+// 功能：RT 实体入队：先用 dequeue_rt_stack 清理旧位置，再逐级 __enqueue_rt_entity，最后 enqueue_top_rt_rq 更新顶层计数。
 // 名称：enqueue_rt_entity
 // 地址：0xc0438bec
 // 组件：Linux

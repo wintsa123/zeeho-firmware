@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x140 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建 cJSON 对象引用节点：设置类型 0x140 并引用传入对象子节点
 // 名称：cJSON_CreateObjectReference
 // 地址：0x576550
 // 组件：libaws-cpp-sdk-core.so

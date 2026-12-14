@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：shash 异步适配 export：调用底层 shash 的 export 回调导出转换状态。
 // 名称：shash_async_export
 // 地址：0xc0508e7c
 // 组件：Linux

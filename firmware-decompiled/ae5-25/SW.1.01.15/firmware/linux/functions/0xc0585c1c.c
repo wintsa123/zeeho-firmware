@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device、mutex_lock 的调用。
+// 功能：解除驱动与所有设备绑定：循环取驱动设备链表中未处理的设备，加锁后对仍绑定该驱动的设备调用 __device_release_driver。
 // 名称：driver_detach
 // 地址：0xc0585c1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock_part_0、CARRY4 的调用。
+// 功能：停用任务：更新 rq 时钟后调用 dequeue_task 把任务从运行队列摘下，递减 nr_running 并更新负载与抢占状态。
 // 名称：deactivate_task
 // 地址：0xc0433fb8
 // 组件：Linux

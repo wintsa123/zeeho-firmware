@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TraceImpl::GetTrace、TraceImpl::SetTraceCallbackImpl 的调用。
+// 功能：实现 SetTraceCallback：输出日志或调试信息；调用 webrtc::Trace::SetTraceCallback、TraceImpl::GetTrace、TraceImpl::SetTraceCallbackImpl、ReturnTrace，根据条件分支处理，返回处理结果。
 // 名称：SetTraceCallback
 // 地址：0x42850
 // 组件：libwapm.so

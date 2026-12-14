@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭文件流的操作。
+// 功能：实现 wpa_debug_close_file：清理、释放相关资源或注销对象；调用 fclose、free，操作全局量 DAT_000342d8、DAT_000342e4，根据条件分支处理。
 // 名称：wpa_debug_close_file
 // 地址：0x195b8
 // 组件：libwpa_cli.so

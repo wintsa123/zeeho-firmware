@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_local_out 的调用。
+// 功能：IPv6本地上层输出入口：调用__ip6_local_out并经dst_output发送。
 // 名称：ip6_local_out
 // 地址：0xc06beefc
 // 组件：Linux

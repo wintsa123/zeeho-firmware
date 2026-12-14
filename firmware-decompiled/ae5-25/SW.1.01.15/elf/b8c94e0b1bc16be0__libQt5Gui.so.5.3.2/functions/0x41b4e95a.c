@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、operator_delete 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QStaticText::detach、operator_new、FUN_41b4e7a4、FUN_41aefe48、FUN_41ad7834，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x41b4e95a
 // 组件：libQt5Gui.so.5.3.2

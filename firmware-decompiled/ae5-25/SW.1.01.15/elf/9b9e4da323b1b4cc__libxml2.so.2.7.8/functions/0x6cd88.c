@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRMutexLock、xmlStrEqual 的调用。
+// 功能：实现 xmlCatalogAdd：设置、写入或发送数据；调用 FUN_0006abf8、xmlRMutexLock、xmlStrEqual、FUN_0006a542、FUN_0006aca4，使用字符串 "catalog"，并访问全局量 DAT_000d7248，根据条件分支处理。
 // 名称：xmlCatalogAdd
 // 地址：0x6cd88
 // 组件：libxml2.so.2.7.8

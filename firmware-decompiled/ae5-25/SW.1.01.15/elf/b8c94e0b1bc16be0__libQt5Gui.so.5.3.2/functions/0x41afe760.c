@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageReader::error、error 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 block、QMovie::start、FUN_41afe4a6、QImageReader::error、error，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：start
 // 地址：0x41afe760
 // 组件：libQt5Gui.so.5.3.2

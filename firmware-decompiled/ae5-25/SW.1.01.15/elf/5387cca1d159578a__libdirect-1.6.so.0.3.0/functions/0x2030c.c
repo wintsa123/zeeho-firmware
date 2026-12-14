@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、__errno_location 的调用。
+// 功能：实现 direct_thread_init：初始化、分配或创建对象并建立所需关联；调用 pthread_once、__errno_location、errno2result、pthread_attr_init、pthread_attr_setinheritsched，使用字符串 "Direct/Thread: Could not set scheduling polic…"，并访问全局量 DAT_000366e4，按多分支选择处理路径。
 // 名称：direct_thread_init
 // 地址：0x2030c
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_get_audio_connection_by_sco_handle、hfp_get_active_call 的调用。
+// 功能：实现 inComingBcspSound：处理相关业务逻辑；调用 hfp_get_audio_connection_by_sco_handle、hfp_get_active_call、get_time_s、hfp_audio_is_msbc、ap_is_log_enable，使用字符串 "%s %ld B/s len:%d"，并访问全局量 DAT_0047da60，根据条件分支处理。
 // 名称：inComingBcspSound
 // 地址：0x12e70c
 // 组件：libGbtsTask.so

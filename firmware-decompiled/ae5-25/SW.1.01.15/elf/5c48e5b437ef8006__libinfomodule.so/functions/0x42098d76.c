@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、createNode 的调用。
+// 功能：在活动依赖表（this+0x10 的 QMap<QString,QStringList>）中登记活动到其依赖列表的映射。
 // 名称：regActivityDepends
 // 地址：0x42098d76
 // 组件：libinfomodule.so

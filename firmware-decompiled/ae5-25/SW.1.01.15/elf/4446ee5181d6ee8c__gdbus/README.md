@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 134 · 未确认 30 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 134 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/gdbus`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x9f2c](functions/0x9f2c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x9a74](functions/0x9a74.c) 调用 FUN\_00009f68 并返回其结果。
-- [0x9f68](functions/0x9f68.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0xa060](functions/0xa060.c) 内部函数：作为内部辅助例程执行数据处理；调用 g\_string\_insert\_c，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0xa11c](functions/0xa11c.c) 内部函数：作为内部辅助例程执行数据处理；调用 g\_assertion\_message\_expr，使用字符串 "GLib-GIO"，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 

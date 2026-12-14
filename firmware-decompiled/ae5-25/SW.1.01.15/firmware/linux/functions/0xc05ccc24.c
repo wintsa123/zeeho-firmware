@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_msg_common 的调用。
+// 功能：usb-storage 控制传输封装：填充 setup 包字段、设置控制 URB 并调用 usb_stor_msg_common 同步发送，返回传输结果。
 // 名称：usb_stor_control_msg
 // 地址：0xc05ccc24
 // 组件：Linux

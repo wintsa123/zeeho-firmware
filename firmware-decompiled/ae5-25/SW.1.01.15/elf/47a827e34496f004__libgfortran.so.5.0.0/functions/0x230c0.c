@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 _gfortran_convert_char4_to_char1：转换、编码或序列化数据；调用 FUN_0002298c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_gfortran_convert_char4_to_char1
 // 地址：0x230c0
 // 组件：libgfortran.so.5.0.0

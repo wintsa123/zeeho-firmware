@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_manager_deinit、direct_free 的调用。
+// 功能：实现 dfb_font_manager_destroy：清理、释放相关资源或注销对象；调用 dfb_font_manager_deinit、direct_free，返回处理结果。
 // 名称：dfb_font_manager_destroy
 // 地址：0x471bc
 // 组件：libdirectfb-1.6.so.0.3.0

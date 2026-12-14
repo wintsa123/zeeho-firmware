@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：SpHomeIcon::iconName() const：返回偏移 0x5c 的 QString 成员并调用 QtPrivate::RefCount::ref 增加隐式共享引用计数。
 // 名称：iconName
 // 地址：0x41fe6c18
 // 组件：libcomwidgets.so.1.0.0

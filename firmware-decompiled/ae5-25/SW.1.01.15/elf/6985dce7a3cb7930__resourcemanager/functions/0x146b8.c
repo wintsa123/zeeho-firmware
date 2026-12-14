@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::SortedVectorImpl、FUN_000145a8、android::RefBase::incStrong、android::RefBase::decStrong、FUN_00014600，使用字符串 "ArbitrationMachine"，并访问全局量 PTR_FUN_000141e8_1_0003d7fc，根据条件分支处理。
 // 名称：FUN_000146b8
 // 地址：0x146b8
 // 组件：resourcemanager

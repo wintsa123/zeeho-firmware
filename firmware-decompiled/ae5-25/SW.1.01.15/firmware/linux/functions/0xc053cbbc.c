@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、mutex_lock 的调用。
+// 功能：清空并销毁哈希表：取消延迟重哈希工作、加锁逐桶遍历并对每个元素调用 free_fn 回调，处理完释放桶表后解锁。
 // 名称：rhashtable_free_and_destroy
 // 地址：0xc053cbbc
 // 组件：Linux

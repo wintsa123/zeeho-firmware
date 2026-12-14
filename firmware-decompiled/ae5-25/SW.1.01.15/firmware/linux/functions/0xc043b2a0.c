@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把当前任务作为 waiter 阻塞到 rt_mutex：将 waiter 入队并设置 owner，若已有 waiter 则沿 PI 链调整优先级，最后触发 rt_mutex_adjust_prio_chain。
 // 名称：task_blocks_on_rt_mutex
 // 地址：0xc043b2a0
 // 组件：Linux

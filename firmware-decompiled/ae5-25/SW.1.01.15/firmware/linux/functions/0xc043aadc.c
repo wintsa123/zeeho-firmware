@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：非阻塞尝试获取 rwsem 读锁：基于 count 的原子操作测试并递增读者计数，成功返回 1，失败返回 0。
 // 名称：down_read_trylock
 // 地址：0xc043aadc
 // 组件：Linux

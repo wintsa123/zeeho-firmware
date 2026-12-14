@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：实现 _M_access<Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_con…：处理相关业务逻辑；调用 lambda、Aws::S3::S3ClientConfiguration::identityProviderSupplier::_lambda、_M_access。
 // 名称：_M_access<Aws::S3::S3ClientConfiguration::identityProviderSupplier::{lambda(Aws::S3::S3Client_const&)#1}*>
 // 地址：0x2e07f6
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：投屏状态变化槽：打印状态参数，状态值为 4 时调用 deleteLater 关闭当前弹窗。
 // 名称：slot_enterMotoplayCancle
 // 地址：0x165f30
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：设置 unix 套接字的 peek 偏移：持锁校验偏移非负并写入 u->peek_off。
 // 名称：unix_set_peek_off
 // 地址：0xc0694b4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、flow_hash_from_keys 的调用。
+// 功能：根据 IPv6 flowi6 填充 flow_keys 并调用 flow_hash_from_keys 计算流哈希，包含完整的 16 字节地址与端口信息。
 // 名称：__get_hash_from_flowi6
 // 地址：0xc06235e4
 // 组件：Linux

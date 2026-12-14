@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 区间内平凡析构的 int 元素执行空操作。
 // 名称：_Destroy<int*>
 // 地址：0xcbea2
 // 组件：libtesting-resources.so

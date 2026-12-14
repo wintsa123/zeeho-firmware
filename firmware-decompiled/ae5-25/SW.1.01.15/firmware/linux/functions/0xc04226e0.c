@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：jiffies 单位转换：读时按 jiffies/100 输出，写时将值乘 100（负值取反），并做上限检查。
 // 名称：do_proc_dointvec_jiffies_conv
 // 地址：0xc04226e0
 // 组件：Linux

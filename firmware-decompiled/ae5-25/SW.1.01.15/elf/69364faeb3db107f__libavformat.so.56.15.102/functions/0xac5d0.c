@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_new_stream、FUN_0009f3a4、avio_skip、avio_r8、avio_rl16，使用字符串 "YOP has invalid header "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ac5d0
 // 地址：0xac5d0
 // 组件：libavformat.so.56.15.102

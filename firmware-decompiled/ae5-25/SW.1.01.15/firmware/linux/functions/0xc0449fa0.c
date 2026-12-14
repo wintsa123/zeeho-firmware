@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_persistent_clock 的调用。
+// 功能：兼容旧式 32 位接口读取持久时钟：调用 read_persistent_clock 取得秒和纳秒，将秒做符号扩展后组装为 timespec64。
 // 名称：FUN_c0449fa0
 // 地址：0xc0449fa0
 // 组件：Linux

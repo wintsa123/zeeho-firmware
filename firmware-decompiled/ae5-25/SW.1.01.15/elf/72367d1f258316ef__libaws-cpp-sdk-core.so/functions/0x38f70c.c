@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、CryptoBuffer 的调用。
+// 功能：重置 KeyWrap 的 EVP 上下文与输出缓存，准备下一轮密钥包装/解包。
 // 名称：Reset
 // 地址：0x38f70c
 // 组件：libaws-cpp-sdk-core.so

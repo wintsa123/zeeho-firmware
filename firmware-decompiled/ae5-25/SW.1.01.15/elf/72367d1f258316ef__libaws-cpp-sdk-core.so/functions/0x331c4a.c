@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x48 处的操作。
+// 功能：保存凭据过期时间及是否使用短期凭据标志到成员 this+0x48 起
 // 名称：SetExpiration
 // 地址：0x331c4a
 // 组件：libaws-cpp-sdk-core.so

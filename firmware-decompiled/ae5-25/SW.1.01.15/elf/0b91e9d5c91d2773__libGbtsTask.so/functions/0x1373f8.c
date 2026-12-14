@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 char_for_nibble 的调用。
+// 功能：实现 uuid128_to_str：处理相关业务逻辑；调用 char_for_nibble、__stack_chk_fail，操作全局量 DAT_0047db20、DAT_0047db21，根据条件分支处理，包含循环遍历。
 // 名称：uuid128_to_str
 // 地址：0x1373f8
 // 组件：libGbtsTask.so

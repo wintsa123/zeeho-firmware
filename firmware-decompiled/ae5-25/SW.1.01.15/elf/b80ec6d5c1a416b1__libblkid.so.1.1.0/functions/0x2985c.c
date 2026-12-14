@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strrchr、strncmp、__ctype_b_loc、__xstat64，使用字符串 "/dm-"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002985c
 // 地址：0x2985c
 // 组件：libblkid.so.1.1.0

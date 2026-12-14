@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_set_percpu_devid、irq_domain_set_info 的调用。
+// 功能：把 GIC 硬件中断映射到 Linux IRQ：hwirq<0x20 的 SGI/PPI 先 irq_set_percpu_devid 再 irq_domain_set_info 绑定 percpu handler 与 chip 数据，并用 irq_modify_status 设置状态 0x1000；hwirq>=0x20 调用 irq_domain_set_info 绑定常规流处理并清除状态 0x400，返回 0。
 // 名称：gic_irq_domain_map
 // 地址：0xc0545458
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_new 的调用。
+// 功能：实现 SRP_Verify_B_mod_N：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、BN_new、BN_nnmod、BN_is_zero、BN_CTX_free，根据条件分支处理，返回处理结果。
 // 名称：SRP_Verify_B_mod_N
 // 地址：0x14d700
 // 组件：libcrypto.so.1.1

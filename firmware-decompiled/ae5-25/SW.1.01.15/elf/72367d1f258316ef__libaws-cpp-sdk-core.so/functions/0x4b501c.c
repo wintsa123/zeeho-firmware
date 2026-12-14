@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：检查 ECDHE 曲线是否包含在策略允许列表中；先检查 param_1、param_2、param_3 是否为空；返回计算结果或状态码。
 // 名称：FUN_004b501c
 // 地址：0x4b501c
 // 组件：libaws-cpp-sdk-core.so

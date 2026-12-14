@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：解除 kernfs 二进制文件的所有文件映射：若节点无 0x80 mmap 标志直接返回；关中断并尝试原子增加 kn->open_node 引用；持 kernfs_open_file_mutex 遍历 open_node 的打开文件链表，对每个 open_file 用 unmap_mapping_range 解除对应文件的全部映射，防止节点删除后仍有 mmap 访问；最后调用 kernfs_put_open_node 释放 open_node 计数。
 // 名称：kernfs_unmap_bin_file
 // 地址：0xc04ce2a8
 // 组件：Linux

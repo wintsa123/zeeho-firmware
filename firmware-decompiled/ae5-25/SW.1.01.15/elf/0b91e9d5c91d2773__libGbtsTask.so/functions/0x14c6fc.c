@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtHiddCmRegisterInitHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCml2caRegisterReq_struct、CsrBtCmPutMessageDownstream、FUN_0014be58、CsrGeneralExceptionWithInfo、__stack_chk_fail，使用字符串 "Unknown PSM"，并访问全局量 DAT_0030255c，根据条件分支处理。
 // 名称：CsrBtHiddCmRegisterInitHandler
 // 地址：0x14c6fc
 // 组件：libGbtsTask.so

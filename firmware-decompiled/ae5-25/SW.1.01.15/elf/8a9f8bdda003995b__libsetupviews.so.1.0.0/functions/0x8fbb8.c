@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::x、VectorSignedToFloat 的调用。
+// 功能：SetupFilterArea::moveLine：根据控件位置与区域宽高计算滤波曲线斜率，判断点是否落在控制点/曲线附近，斜率变化超过 0.05 时更新 this+0x38 并重绘，同时置位 this+0x3d。
 // 名称：moveLine
 // 地址：0x8fbb8
 // 组件：libsetupviews.so.1.0.0

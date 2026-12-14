@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RuntimeError::RuntimeError 的调用。
+// 功能：实现 throwRuntimeError：构造异常对象并抛出异常；调用 Json::throwRuntimeError、__cxa_allocate_exception、RuntimeError::RuntimeError、__cxa_throw，返回处理结果。
 // 名称：throwRuntimeError
 // 地址：0x178f00
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASN1_OBJECT_free 的调用。
+// 功能：实现 X509_NAME_ENTRY_set_object：设置、写入或发送数据；调用 ERR_put_error、ASN1_OBJECT_free、OBJ_dup，使用字符串 "crypto/x509/x509name.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_ENTRY_set_object
 // 地址：0x160d90
 // 组件：libcrypto.so.1.1

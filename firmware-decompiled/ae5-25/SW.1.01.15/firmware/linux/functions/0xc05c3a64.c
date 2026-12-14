@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的归还路径（usb_autopm_put_interface），调用 __pm_runtime_idle。
+// 功能：接口级自动挂起：递减使用计数后同步触发运行时 idle，并把设备自动挂起状态写回。
 // 名称：usb_autopm_put_interface
 // 地址：0xc05c3a64
 // 组件：Linux

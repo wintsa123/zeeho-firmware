@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_002c2b8c、av_log、FUN_0013a4e4、abort、FUN_002c2c7c，使用字符串 "Attempt to start a frame outside SETUP state "，并访问全局量 LAB_001424b2，根据条件分支处理。
 // 名称：FUN_00141e44
 // 地址：0x141e44
 // 组件：libavcodec.so.56.13.100

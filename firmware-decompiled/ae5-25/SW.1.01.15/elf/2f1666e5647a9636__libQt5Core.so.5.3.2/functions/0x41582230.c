@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::model、QPersistentModelIndex::parent 的调用。
+// 功能：实现 intersected：处理相关业务逻辑；调用 QItemSelectionRange::intersected、QPersistentModelIndex::model、QPersistentModelIndex::parent、FUN_4157fc28、QPersistentModelIndex::row，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：intersected
 // 地址：0x41582230
 // 组件：libQt5Core.so.5.3.2

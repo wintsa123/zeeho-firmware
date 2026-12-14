@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：遍历 map 中各键值对，依次调用单参数版本追加到查询字符串
 // 名称：AddQueryStringParameter
 // 地址：0x3241a0
 // 组件：libaws-cpp-sdk-core.so

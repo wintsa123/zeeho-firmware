@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::TestSuiteNameIs::TestSuiteNameIs、_Iter_pred 的调用。
+// 功能：把 TestSuiteNameIs 谓词移动构造并包装为 _Iter_pred 迭代谓词返回。
 // 名称：__pred_iter<testing::internal::TestSuiteNameIs>
 // 地址：0xc8250
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：btGetMusicInfo，打印模块中 BtMusicInfo 的总时长、曲目号、标题/艺术家/专辑/流派字段，发送 m_signal_btGetMusicInfo，并在总时长变化时刷新播放时间并记录总时长。
 // 名称：btGetMusicInfo
 // 地址：0x38118
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_00f999e0 与掩码 0x200000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f461f4、FUN_00f4d318、FUN_00f19ce4，使用字符串 "yaffs: Added object %d to dirty directories "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f4d78c
 // 地址：0xf4d78c
 // 组件：U-Boot

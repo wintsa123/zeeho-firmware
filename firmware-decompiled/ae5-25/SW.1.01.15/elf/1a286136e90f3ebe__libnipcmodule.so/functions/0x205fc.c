@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 api_data_normal、api_data_self 的调用。
+// 功能：api_data_update：按模式字节分派车辆数据生成（0 normal、1 self、2 test、3 demo），4 忽略，其他打印 mode error。
 // 名称：api_data_update
 // 地址：0x205fc
 // 组件：libnipcmodule.so

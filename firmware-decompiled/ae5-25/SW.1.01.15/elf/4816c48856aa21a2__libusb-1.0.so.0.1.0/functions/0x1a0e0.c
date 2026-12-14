@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、opendir 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 snprintf、FUN_00013230、opendir、__errno_location、readdir，使用字符串 "%s/%03d"，并访问全局量 DAT_00030244，根据条件分支处理。
 // 名称：FUN_0001a0e0
 // 地址：0x1a0e0
 // 组件：libusb-1.0.so.0.1.0

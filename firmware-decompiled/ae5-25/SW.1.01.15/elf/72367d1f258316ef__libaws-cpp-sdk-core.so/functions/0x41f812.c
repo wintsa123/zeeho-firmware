@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_is_anonymous、aws_signing_build_canonical_request 的调用。
+// 功能：签名状态机的执行与收尾：未记录错误时，若凭据非匿名则依次构建规范化请求、待签字符串与授权值并记录调试日志，任一步失败写入错误码；最终回调用户函数并销毁签名状态。
 // 名称：FUN_0041f812
 // 地址：0x41f812
 // 组件：libaws-cpp-sdk-core.so

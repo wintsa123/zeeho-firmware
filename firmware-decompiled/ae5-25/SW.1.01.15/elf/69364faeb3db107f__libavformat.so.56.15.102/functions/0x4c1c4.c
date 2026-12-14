@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_read、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_read、avio_seek、avio_feof、avio_skip、SBORROW4，使用字符串 "time"，并访问全局量 LAB_0004c308，按多分支选择处理路径。
 // 名称：FUN_0004c1c4
 // 地址：0x4c1c4
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_release_user_pages），调用 set_page_dirty_lock、__put_page。
+// 功能：释放请求引用的用户页：按 nr_pages 遍历页数组，写方向先 set_page_dirty_lock，再递减页引用并在归零时释放。
 // 名称：fuse_release_user_pages
 // 地址：0xc04e359c
 // 组件：Linux

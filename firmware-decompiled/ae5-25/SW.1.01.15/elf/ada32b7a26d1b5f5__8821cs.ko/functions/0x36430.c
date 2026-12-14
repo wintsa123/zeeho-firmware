@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_rx_probe_request、process_probe_req_p2p_ie 的调用。
+// 功能：实现 OnProbeReq：处理相关业务逻辑；调用 rtw_cfg80211_rx_probe_request、process_probe_req_p2p_ie、report_survey_event、p2p_listen_state_process、rtw_get_ie，操作全局量 LAB_00036462、LAB_00036564，根据条件分支处理，读写参数对象字段。
 // 名称：OnProbeReq
 // 地址：0x36430
 // 组件：8821cs.ko

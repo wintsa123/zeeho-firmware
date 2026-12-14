@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_gen_cookie 的调用。
+// 功能：校验 sock_diag 请求携带的 cookie：全 0xff 通配时放行，否则调用 sock_gen_cookie 生成/读取 socket cookie 并比较，不符返回 -ENOENT。
 // 名称：sock_diag_check_cookie
 // 地址：0xc0639120
 // 组件：Linux

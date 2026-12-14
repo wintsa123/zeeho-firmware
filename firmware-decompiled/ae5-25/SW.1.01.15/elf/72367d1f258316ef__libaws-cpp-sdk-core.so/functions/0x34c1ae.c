@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、vector 的调用。
+// 功能：StringUtils::SplitOnLine(const string&)：用 stringstream 逐行读取输入，把每个非空行 push_back 到结果 vector 并返回。
 // 名称：SplitOnLine
 // 地址：0x34c1ae
 // 组件：libaws-cpp-sdk-core.so

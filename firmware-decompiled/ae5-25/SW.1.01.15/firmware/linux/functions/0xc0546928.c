@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：读取 GPIO line event：读取长度小于 16 字节返回 -EINVAL；FIFO 为空时在等待队列上睡眠（非阻塞 O_NONBLOCK 直接退出循环）；加互斥锁 interruption-aware 后用 __kfifo_to_user 从 FIFO 复制事件到用户缓冲，返回实际读取字节数；无事件且收到信号返回 -EAGAIN，被信号打断等待返回 -ERESTARTSYS。
 // 名称：lineevent_read
 // 地址：0xc0546928
 // 组件：Linux

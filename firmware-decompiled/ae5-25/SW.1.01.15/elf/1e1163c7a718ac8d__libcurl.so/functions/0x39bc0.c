@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0xbab1e。
+// 功能：实现 curl_multi_poll：执行同步、等待或加解锁操作；调用 FUN_0003986c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_multi_poll
 // 地址：0x39bc0
 // 组件：libcurl.so

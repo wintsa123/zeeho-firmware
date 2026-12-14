@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_001722cc 是否为空。
+// 功能：PBAP 客户端 471 行事件/协议处理器：处理 GOEP 连接与 OBEX 响应，解析电话簿数据、查询结果与分页，构造 CONNECT/GET/SETPATH/ABORT 请求并回调事件。
 // 名称：FUN_0006fbb0
 // 地址：0x6fbb0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddFromAddrOnly、__android_log_print 的调用。
+// 功能：实现 CsrBtSdReadAvailableServicesReqIdleState：查询、读取或获取所需数据；调用 CsrBtSdUtilDLAddFromAddrOnly、__stack_chk_fail、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "GocBtSdRestartServiceSearch"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdReadAvailableServicesReqIdleState
 // 地址：0x18c328
 // 组件：libGbtsTask.so

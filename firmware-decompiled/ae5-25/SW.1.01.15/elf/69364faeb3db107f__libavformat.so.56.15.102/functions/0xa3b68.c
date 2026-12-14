@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_alloc_context、av_log 的调用。
+// 功能：实现 avformat_open_input：初始化、分配或创建对象并建立所需关联；调用 avformat_alloc_context、av_log、av_dict_copy、av_opt_set_dict、av_probe_input_format2，使用字符串 "Input context has not been properly allocated…"，并访问全局量 LAB_000a3d1a，根据条件分支处理。
 // 名称：avformat_open_input
 // 地址：0xa3b68
 // 组件：libavformat.so.56.15.102

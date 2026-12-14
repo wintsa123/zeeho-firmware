@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoll、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00044d50、FUN_0002d894、strtoll、SBORROW4、av_malloc，使用字符串 "inflate return value: %d, %s "，并访问全局量 LAB_00046252，根据条件分支处理。
 // 名称：FUN_00046080
 // 地址：0x46080
 // 组件：libavformat.so.56.15.102

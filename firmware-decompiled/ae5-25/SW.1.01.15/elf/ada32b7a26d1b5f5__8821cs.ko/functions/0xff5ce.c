@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、printk 的调用。
+// 功能：实现 _dpk_readsram_8821c：处理相关业务逻辑；调用 odm_write_4byte、printk、odm_read_4byte、ODM_delay_ms，使用字符串 "%s%sRTW: [RF] [DPK] SRAM value!!! "，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_readsram_8821c
 // 地址：0xff5ce
 // 组件：8821cs.ko

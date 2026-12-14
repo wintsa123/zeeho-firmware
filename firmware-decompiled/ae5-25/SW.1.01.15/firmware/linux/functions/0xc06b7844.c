@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：处理IPv6 Router Alert逐跳选项：把告警值保存到skb的路由告警字段，长度非法时kfree_skb返回错误。
 // 名称：ipv6_hop_ra
 // 地址：0xc06b7844
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 发送 early data；入参 param_1、param_2、param_3、param_4、param_5，主要调用 FUN_004a7d80、FUN_0053793c、FUN_004a7e4c、FUN_004fbab4，返回处理结果。
 // 名称：s2n_send_early_data
 // 地址：0x537fd8
 // 组件：libaws-cpp-sdk-core.so

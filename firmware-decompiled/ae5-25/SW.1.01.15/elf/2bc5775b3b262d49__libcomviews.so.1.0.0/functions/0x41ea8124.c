@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回微 QR 指定编码模式/版本的长度指示位数。
 // 名称：MQRspec_lengthIndicator
 // 地址：0x41ea8124
 // 组件：libcomviews.so.1.0.0

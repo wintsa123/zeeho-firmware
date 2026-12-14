@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::styleHints、QStyleHints::setFocusOnTouchRelease 的调用。
+// 功能：实现 giveFocusAccordingToFocusPolicy：处理相关业务逻辑；调用 QApplicationPrivate::giveFocusAccordingToFocusPolicy、QGuiApplication::styleHints、QStyleHints::setFocusOnTouchRelease、QWidget::isEnabled、QRect::contains，操作全局量 LAB_4186fe60、LAB_4186fe56，根据条件分支处理，包含循环遍历。
 // 名称：giveFocusAccordingToFocusPolicy
 // 地址：0x4186fe18
 // 组件：libQt5Widgets.so.5.3.2

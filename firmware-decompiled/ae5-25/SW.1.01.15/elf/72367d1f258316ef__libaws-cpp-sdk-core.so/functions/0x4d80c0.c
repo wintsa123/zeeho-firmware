@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：计算 iovec 仍未发送的字节数：在 param_2 个缓冲区中扣除 param_3 字节的发送额度，累计剩余长度并检查溢出，全部额度用尽时把剩余量写入 *param_4，失败返回 -1。
 // 名称：FUN_004d80c0
 // 地址：0x4d80c0
 // 组件：libaws-cpp-sdk-core.so

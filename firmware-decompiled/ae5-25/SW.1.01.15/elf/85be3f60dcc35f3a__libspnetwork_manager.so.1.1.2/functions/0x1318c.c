@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 do_move_backward：复制、移动或整理数据；操作全局量 LAB_00012fa8。
 // 名称：do_move_backward
 // 地址：0x1318c
 // 组件：libspnetwork_manager.so.1.1.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_read、mmput 的调用。
+// 功能：m_next：/proc/pid/maps seq_file 的下一项迭代；递增 64 位位置计数，从当前 VMA 的 vm_next 或文件映射的后续 vma 取下一项，遍历结束则 up_read 释读锁并 mmput 结束。
 // 名称：m_next
 // 地址：0xc04c28a4
 // 组件：Linux

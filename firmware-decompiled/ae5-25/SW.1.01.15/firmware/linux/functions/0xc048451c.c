@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：清除 PTE 的 young/accessed 位并返回其原先状态：读取旧 PTE 判断 young，若置位则清除对应位、set_pte_at 更新并 flush_tlb_page。
 // 名称：ptep_clear_flush_young
 // 地址：0xc048451c
 // 组件：Linux

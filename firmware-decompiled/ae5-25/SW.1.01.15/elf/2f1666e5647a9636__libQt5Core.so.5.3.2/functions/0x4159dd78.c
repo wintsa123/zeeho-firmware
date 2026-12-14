@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 revision：处理相关业务逻辑；调用 QMetaProperty::revision，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：revision
 // 地址：0x4159dd78
 // 组件：libQt5Core.so.5.3.2

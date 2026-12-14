@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Clear、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 Parse：解析输入并执行相应处理流程；调用 neb::CJsonObject::Parse、Clear、FUN_0001492c、std::__cxx11::string::_M_create、FUN_00014870，使用字符串 "basic_string::append"，并访问全局量 PTR__CJsonObject_00029ef0，根据条件分支处理。
 // 名称：Parse
 // 地址：0x17000
 // 组件：libCJsonObject.so.1.0.0

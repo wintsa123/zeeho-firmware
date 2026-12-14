@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssClient::CompleteMultipartUpload 的调用。
+// 功能：实现 CompleteMultipartUpload：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssEncryptionClient::CompleteMultipartUpload、OssClient::CompleteMultipartUpload，返回处理结果。
 // 名称：CompleteMultipartUpload
 // 地址：0x1ad544
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 netlink bind：校验 sockaddr 长度/族，处理指定 pid 或自动绑定，检查组权限与 net->netlink_bind 回调，按 groups 位图逐组绑定并在失败时回滚，最后更新订阅计数与 listeners。
 // 名称：netlink_bind
 // 地址：0xc0647c80
 // 组件：Linux

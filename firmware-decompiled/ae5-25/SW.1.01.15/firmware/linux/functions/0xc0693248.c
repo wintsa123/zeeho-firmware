@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_bysel_ctx、xfrm_policy_byid 的调用。
+// 功能：处理策略查询请求：按 id 或 selector 查找策略，通知 KM、构造响应并释放引用。
 // 名称：xfrm_get_policy
 // 地址：0xc0693248
 // 组件：Linux

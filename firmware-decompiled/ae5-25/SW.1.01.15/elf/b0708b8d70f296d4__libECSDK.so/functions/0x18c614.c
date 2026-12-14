@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_DocChange、x_Adjust 的调用。
+// 功能：实现 x_RemoveElem：清理、释放相关资源或注销对象；调用 ECSDK_MARKUP::CMarkup::x_RemoveElem、x_DocChange、operator_delete、x_Adjust、x_UnlinkElem，使用字符串 "[ECTimerManager]run: end"，并访问全局量 LAB_0018c6c0，根据条件分支处理。
 // 名称：x_RemoveElem
 // 地址：0x18c614
 // 组件：libECSDK.so

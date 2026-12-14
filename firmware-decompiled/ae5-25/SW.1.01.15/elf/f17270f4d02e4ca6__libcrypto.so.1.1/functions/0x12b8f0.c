@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS5_pbe2_set、EVP_PBE_find 的调用。
+// 功能：实现 PKCS8_encrypt：转换、编码或序列化数据；调用 PKCS5_pbe2_set、EVP_PBE_find、ERR_clear_error、PKCS5_pbe_set、PKCS5_pbe2_set_iv，使用字符串 "crypto/pkcs12/p12_p8e.c"，根据条件分支处理。
 // 名称：PKCS8_encrypt
 // 地址：0x12b8f0
 // 组件：libcrypto.so.1.1

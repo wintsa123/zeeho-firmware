@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、strlen 的调用。
+// 功能：实现 getLicenseFields：查询、读取或获取所需数据；调用 CarbitECSDK::ECContext::getLicenseFields、pthread_mutex_lock、std::__throw_system_error、strlen、FUN_0011a0e8，使用字符串 "ASDF!@#$asdf1234"，根据条件分支处理，读写参数对象字段。
 // 名称：getLicenseFields
 // 地址：0x11b4bc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、pthread_setspecific 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 coprocessor_movefromRt、FUN_00019d80、pthread_setspecific、FUN_00025384，操作全局量 DAT_00042490、LAB_000242ee，根据条件分支处理，返回处理结果。
 // 名称：FUN_000242b4
 // 地址：0x242b4
 // 组件：libgomp.so.1.0.0

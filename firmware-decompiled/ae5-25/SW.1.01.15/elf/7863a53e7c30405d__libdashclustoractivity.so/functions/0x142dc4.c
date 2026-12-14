@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：刷新时间显示：读取当前时间格式化为 hh:mm，按 12/24 小时制补充 AM/PM 后写入标题显示。
 // 名称：UpdataTimeshow
 // 地址：0x142dc4
 // 组件：libdashclustoractivity.so

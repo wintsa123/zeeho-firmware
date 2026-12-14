@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_doulongvec_minmax、writeback_set_ratelimit 的调用。
+// 功能：dirty_bytes 的 sysctl 处理器：写入变化后刷新限流并清零 dirty_ratio。
 // 名称：dirty_bytes_handler
 // 地址：0xc046a65c
 // 组件：Linux

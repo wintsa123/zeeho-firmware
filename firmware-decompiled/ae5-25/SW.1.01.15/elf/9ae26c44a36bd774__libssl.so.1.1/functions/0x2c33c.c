@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、RAND_bytes 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 time、RAND_bytes、builtin_memcpy，使用字符串 "DOWN"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002c33c
 // 地址：0x2c33c
 // 组件：libssl.so.1.1

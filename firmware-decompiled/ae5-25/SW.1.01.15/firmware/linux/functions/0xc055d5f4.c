@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 k_unicode_part_0 的调用。
+// 功能：盲文键组合提交：把当前组合的盲文点阵与 0x2800 合并成 Unicode 盲文码点并调用 k_unicode_part_0 输出，随后清零组合状态。
 // 名称：k_brlcommit.constprop.0
 // 地址：0xc055d5f4
 // 组件：Linux

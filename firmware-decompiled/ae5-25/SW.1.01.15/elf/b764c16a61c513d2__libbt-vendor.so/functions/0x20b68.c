@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Heartbeat_cleanup、pthread_mutex_init 的调用。
+// 功能：实现 Heartbeat_init：初始化、分配或创建对象并建立所需关联；调用 Heartbeat_cleanup、FUN_000208dc、pthread_mutex_init、get_heartbeat_from_hardware、poll_init，操作全局量 DAT_0003d7e0、DAT_0003d7f8，根据条件分支处理，读写参数对象字段。
 // 名称：Heartbeat_init
 // 地址：0x20b68
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、search_my_process_keyrings 的调用。
+// 功能：show 函数用于 /proc/keys：对单个 key 检查当前进程是否持有/拥有其权限，获取时间戳并输出序列号、标志、引用计数、过期时间、权限、uid/gid、类型与描述等行信息。
 // 名称：proc_keys_show
 // 地址：0xc0503664
 // 组件：Linux

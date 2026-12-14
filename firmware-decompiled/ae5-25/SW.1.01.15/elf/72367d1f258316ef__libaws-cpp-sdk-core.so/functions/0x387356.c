@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLDocument::Identify、StrPair::StrPair 的调用。
+// 功能：XMLNode::ParseDeep 解析当前节点的子节点循环：跳过前导空白，调用 XMLDocument::Identify 判断下一个节点类型，调用其虚 ParseDeep 并把新节点挂到子节点链表；子节点解析失败时释放节点并通过 SetError 记录错误，直到遇到结束标签或文档错误。
 // 名称：ParseDeep
 // 地址：0x387356
 // 组件：libaws-cpp-sdk-core.so

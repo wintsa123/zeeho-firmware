@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_reverse_to_str、bw_debug 的调用。
+// 功能：按类型与记录区间分配通话记录缓冲（每记录 0x144 字节）并发送 AT+PBDOWN=<类型+1>,<条数> 请求下载历史记录。
 // 名称：BTPhoneMgr_BTPhonebook_loadHistoryLogData
 // 地址：0x36ebc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、direct_messages_info 的调用。
+// 功能：实现 direct_find_best_memcpy：查询、读取或获取所需数据；调用 strcmp、direct_messages_info、direct_malloc、memcpy、direct_clock_get_time，使用字符串 "Direct/Memcpy: Forced to use %s "，并访问全局量 DAT_00035428，根据条件分支处理。
 // 名称：direct_find_best_memcpy
 // 地址：0x19910
 // 组件：libdirect-1.6.so.0.3.0

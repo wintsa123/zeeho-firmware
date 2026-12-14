@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_mutex_unlock 的调用。
+// 功能：实现 _fusion_event_dispatcher_process：解析输入并执行相应处理流程；调用 direct_mutex_lock、direct_mutex_unlock、pthread_cond_wait、__errno_location、errno2result，操作全局量 LAB_000140b8、LAB_000141f4，根据条件分支处理，包含循环遍历。
 // 名称：_fusion_event_dispatcher_process
 // 地址：0x14058
 // 组件：libfusion-1.6.so.0.3.0

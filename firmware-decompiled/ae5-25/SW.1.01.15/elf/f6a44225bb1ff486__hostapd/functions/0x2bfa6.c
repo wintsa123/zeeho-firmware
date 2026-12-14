@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a490、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a490、FUN_000337a0，使用字符串 "WPA: Ensure group state machine running for V…"，并访问全局量 LAB_0002bfce，根据条件分支处理。
 // 名称：FUN_0002bfa6
 // 地址：0x2bfa6
 // 组件：hostapd

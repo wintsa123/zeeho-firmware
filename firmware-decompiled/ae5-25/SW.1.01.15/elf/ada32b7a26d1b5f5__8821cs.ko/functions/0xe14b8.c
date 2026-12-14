@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_1byte、odm_set_mac_reg 的调用。
+// 功能：实现 phydm_la_set_mac_iq_dump：输出日志或调试信息；调用 odm_write_1byte、odm_set_mac_reg、printk、phydm_la_set_trig_src、odm_get_mac_reg，使用字符串 "[MAC_trig] ref_mask=(0x%x), ref_value=(0x%x),…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_la_set_mac_iq_dump
 // 地址：0xe14b8
 // 组件：8821cs.ko

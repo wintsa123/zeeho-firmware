@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater、MessageInQueue 的调用。
+// 功能：处理 AVRCP 跟踪状态刷新定时消息：按事件号分别取消或投递0x39/0x3a消息并检查 A2DP 状态。
 // 名称：FUN_00047158
 // 地址：0x47158
 // 组件：libbt-ipc.so

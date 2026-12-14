@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、QColor::alpha 的调用。
+// 功能：实现 fillRect：处理相关业务逻辑；调用 QBlitterPaintEngine::fillRect、FUN_41b7df32、QColor::alpha、FUN_41b7d1be、FUN_41aee078，操作全局量 LAB_41b7d78a，根据条件分支处理，包含循环遍历。
 // 名称：fillRect
 // 地址：0x41b7dbda
 // 组件：libQt5Gui.so.5.3.2

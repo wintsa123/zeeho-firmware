@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_def_var、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_hal_get_def_var、printk、rtw_hal_get_txbuff_rsvd_page_num、MaxRsvdPageBufSize、MAX_CMDBUF_SZ，使用字符串 "%s%sRTW: ERROR [Error]: %s, PageSize is zero!…"，并访问全局量 LAB_00097f7c，根据条件分支处理。
 // 名称：FUN_00097a30
 // 地址：0x97a30
 // 组件：8821cs.ko

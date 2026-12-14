@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_initialize、dev_set_name 的调用。
+// 功能：注册网络设备的 kobject：device_initialize/device_add 注册 device，创建 queues kset，初始化 RX/TX 队列 kobject 并启用内存分配无 IO 限制；失败时回滚队列、注销 kset 并 device_del。
 // 名称：netdev_register_kobject
 // 地址：0xc063b9c0
 // 组件：Linux

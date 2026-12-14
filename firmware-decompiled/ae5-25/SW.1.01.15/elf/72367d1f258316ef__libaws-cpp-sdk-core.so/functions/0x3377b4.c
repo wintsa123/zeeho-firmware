@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在红黑树中按 std::string_const 键比较查找第一个不小于给定键的节点
 // 名称：_M_lower_bound
 // 地址：0x3377b4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：带内存屏障的引用计数原子调整（无返回值）：独占访问确认后原地累加 *param_1 += param_2。
 // 名称：FUN_003ecf6e
 // 地址：0x3ecf6e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit 的调用。
+// 功能：可中断且带超时的页位等待：设置超时值（-30000 微秒基准）并调用 __wait_on_bit，返回剩余时间或错误。
 // 名称：wait_on_page_bit_killable_timeout
 // 地址：0xc0461734
 // 组件：Linux

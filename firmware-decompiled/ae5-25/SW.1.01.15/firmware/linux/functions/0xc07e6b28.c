@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar2 != 0xffffffff。
+// 功能：检查给定物理地址是否落在 memblock.reserved 保留区域内：对保留区数组按地址做二分查找，命中返回真。
 // 名称：memblock_is_reserved
 // 地址：0xc07e6b28
 // 组件：Linux

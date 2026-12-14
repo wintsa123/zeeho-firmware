@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_bprint_init_for_buffer、av_bprint_channel_layout 的调用。
+// 功能：实现 av_get_channel_layout_string：查询、读取或获取所需数据；调用 av_bprint_init_for_buffer、av_bprint_channel_layout。
 // 名称：av_get_channel_layout_string
 // 地址：0x1c5b0
 // 组件：libavutil.so.54.15.100

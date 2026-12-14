@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_read 的调用。
+// 功能：寄存器读取公开接口：加锁后调用 _regmap_read，解锁返回。
 // 名称：regmap_read
 // 地址：0xc058d4ec
 // 组件：Linux

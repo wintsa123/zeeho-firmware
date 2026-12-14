@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 SetSrcConvolution：设置、写入或发送数据；调用 DirectFB::IGraphicsState_Requestor::SetSrcConvolution、fusion_call_execute3、direct_messages_derror、CoreGraphicsState_Call，使用字符串 "%s: CoreGraphicsState_Call( CoreGraphicsState…"，根据条件分支处理，读写参数对象字段。
 // 名称：SetSrcConvolution
 // 地址：0x392a0
 // 组件：libdirectfb-1.6.so.0.3.0

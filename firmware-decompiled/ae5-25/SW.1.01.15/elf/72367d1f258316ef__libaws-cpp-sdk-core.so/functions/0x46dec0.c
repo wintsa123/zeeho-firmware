@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fseek 的调用。
+// 功能：文件输入流 seek：调用 fseek 并将失败映射为错误码
 // 名称：FUN_0046dec0
 // 地址：0x46dec0
 // 组件：libaws-cpp-sdk-core.so

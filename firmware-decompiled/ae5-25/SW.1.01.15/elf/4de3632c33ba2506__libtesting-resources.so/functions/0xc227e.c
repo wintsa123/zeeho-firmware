@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：统计 vector<TestInfo*> 中满足给定谓词的测试用例信息数量。
 // 名称：CountIf<std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>,bool(*)(testing::TestInfo_const*)>
 // 地址：0xc227e
 // 组件：libtesting-resources.so

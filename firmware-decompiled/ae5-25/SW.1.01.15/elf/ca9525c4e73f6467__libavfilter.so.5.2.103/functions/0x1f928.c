@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_calloc、av_asprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_calloc、av_asprintf、FUN_000387a8，操作全局量 LAB_0001f9bc、DAT_0007e490，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f928
 // 地址：0x1f928
 // 组件：libavfilter.so.5.2.103

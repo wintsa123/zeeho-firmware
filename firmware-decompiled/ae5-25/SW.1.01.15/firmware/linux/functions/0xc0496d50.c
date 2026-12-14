@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断路径是否不可执行（noexec 挂载）：检查 mount 的 MNT_NOEXEC 标志或 superblock 的 MS_NOEXEC 标志，返回 0/1
 // 名称：path_noexec
 // 地址：0xc0496d50
 // 组件：Linux

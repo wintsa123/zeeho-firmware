@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：重新调整任务优先级：取 pi_waiters 中最高优先级 waiter，若高于当前优先级则调用 rt_mutex_adjust_prio_chain 传播优先级继承。
 // 名称：rt_mutex_adjust_pi
 // 地址：0xc043b4cc
 // 组件：Linux

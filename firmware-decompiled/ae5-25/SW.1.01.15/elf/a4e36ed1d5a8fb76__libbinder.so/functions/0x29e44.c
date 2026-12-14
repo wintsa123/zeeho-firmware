@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::createWeak、android::RefBase::weakref_type::decWeak 的调用。
+// 功能：实现 linkToDeath：处理相关业务逻辑；调用 android::BpBinder::linkToDeath、android::RefBase::createWeak、android::RefBase::weakref_type::decWeak、__android_log_assert、wp，使用字符串 "recipient == NULL"，并访问全局量 PTR__Vector_00044e30，根据条件分支处理。
 // 名称：linkToDeath
 // 地址：0x29e44
 // 组件：libbinder.so

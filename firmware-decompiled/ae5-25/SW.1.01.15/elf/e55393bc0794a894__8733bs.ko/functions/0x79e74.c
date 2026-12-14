@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_lps_ctrl_wk_cmd 的调用。
+// 功能：实现 cfg80211_rtw_set_power_mgmt：设置、写入或发送数据；调用 printk、s、rtw_lps_ctrl_wk_cmd，使用字符串 "%s%sRTW: %s(%s) enabled:%u, timeout:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rtw_set_power_mgmt
 // 地址：0x79e74
 // 组件：8733bs.ko

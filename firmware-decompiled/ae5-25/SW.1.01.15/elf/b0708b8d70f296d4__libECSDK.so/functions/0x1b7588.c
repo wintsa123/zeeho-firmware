@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
+// 功能：实现 ERR_set_implementation：设置、写入或发送数据；调用 CRYPTO_lock，使用字符串 "err.c"，并访问全局量 DAT_00371218，根据条件分支处理。
 // 名称：ERR_set_implementation
 // 地址：0x1b7588
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_command_normalize_sense、__memzero 的调用。
+// 功能：sd 命令完成处理：根据 sense/结果更新残余字节或完成状态；对 WRITE SAME 与 DISCARD 相关命令在成功后调整设备能力配置，错误时返回未处理状态让块层重试。
 // 名称：sd_done
 // 地址：0xc05a02b8
 // 组件：Linux

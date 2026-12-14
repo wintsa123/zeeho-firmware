@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_release_buffers），调用 sg_free_table_chained、__memzero。
+// 功能：释放 SCSI 命令缓冲区：释放 sg 表并清零相关字段，便于命令复用。
 // 名称：scsi_release_buffers
 // 地址：0xc05994d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、module_flags 的调用。
+// 功能：打印当前加载的模块列表及其 taint 状态：遍历 modules 链表输出各模块 flags 与名字，并输出 taint 字符串。
 // 名称：print_modules
 // 地址：0xc046131c
 // 组件：Linux

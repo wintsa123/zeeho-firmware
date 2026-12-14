@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 InitEcModule 中可见建立信号连接，间接调用目标待核。
+// 功能：DashTheme01::InitEcModule：查询 info 模块并转成 InfoModulePlugin，检查 "easyconnect" 模块是否就绪；未就绪则连接 ModuleManager 的 moduleStateChanged 到 slot_MoudleConnect 等待，已就绪则直接调用 ConnectEcModule 建立信号连接。
 // 名称：InitEcModule
 // 地址：0xbf4d0
 // 组件：libdashclustoractivity.so

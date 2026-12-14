@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按名称和类型查找平台设备资源：遍历 resource 数组，比较 flags&0x1f00 类型并 strcmp 资源名。
 // 名称：platform_get_resource_byname
 // 地址：0xc0586510
 // 组件：Linux

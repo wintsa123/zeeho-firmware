@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00276740、CsrMblkDestroy、CsrPmemFree、timer_cancel、FUN_00276a6c，操作全局量 LAB_00276afc、LAB_00276ba8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00276abc
 // 地址：0x276abc
 // 组件：libGbtsTask.so

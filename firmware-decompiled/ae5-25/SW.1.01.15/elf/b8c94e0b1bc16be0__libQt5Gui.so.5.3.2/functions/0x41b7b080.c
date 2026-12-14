@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVectorPath 的调用。
+// 功能：实现 fillRect：处理相关业务逻辑；调用 QPaintEngineEx::fillRect、QVectorPath::~QVectorPath，读写参数对象字段，返回处理结果。
 // 名称：fillRect
 // 地址：0x41b7b080
 // 组件：libQt5Gui.so.5.3.2

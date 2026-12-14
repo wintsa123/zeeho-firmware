@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupUsbForm::setupUi：构建 USB 测试界面，1024x600，背景图 06_bg.png、返回按钮、5 个 QGroupBox（端口/速度/UPHY/测试模式/主从模式）、13 个 QRadioButton、1 个 QCheckBox、4 个 SpIconButton，设置红色指示器样式表、字体与几何尺寸，末尾 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x8a638
 // 组件：libsetupviews.so.1.0.0

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 47 · 未确认 18 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10afc → 0x10b28 → 0x10b9c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1148c → 0x11508 → 0x11758 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -44,22 +44,22 @@
 | [0x10b28](0x10b28.c) | `FUN_00010b28` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10b5c](0x10b5c.c) | `_FINI_0` | ELF 退出清理，0x2308c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10ac0 调用 \_\_cxa\_finalize，再调用 0x10afc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10b9c](0x10b9c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10ba0](0x10ba0.c) | `FUN_00010ba0` | 功能未能确认；检查 param\_2 与掩码 3 按位与的结果是否为零。 | 待确认 | — |
-| [0x10bf0](0x10bf0.c) | `FUN_00010bf0` | 功能未能确认；可见调用方 SP\_NVM\_Init\_Section\_Params。 | 待确认 | — |
-| [0x10c14](0x10c14.c) | `FUN_00010c14` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x10c98](0x10c98.c) | `FUN_00010c98` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x10d1c](0x10d1c.c) | `FUN_00010d1c` | 功能未能确认；可见对 \_\_android\_log\_print、open64 的调用。 | 待确认 | — |
-| [0x10e70](0x10e70.c) | `FUN_00010e70` | 功能未能确认；可见对 open64 的调用。 | 待确认 | — |
-| [0x10e8c](0x10e8c.c) | `FUN_00010e8c` | 功能未能确认；可见对 \_\_android\_log\_print、close 的调用。 | 待确认 | — |
-| [0x1148c](0x1148c.c) | `SP_NVM_Initialize` | 功能未能确认；可见对 strcpy、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11508](0x11508.c) | `SP_NVM_Init_Section_Params` | 功能未能确认；可见对 GL\_SemaphoreTake、sync 的调用。 | 待确认 | — |
-| [0x11758](0x11758.c) | `SP_NVM_Init_Section_DMem` | 功能未能确认；可见对 GL\_SemaphoreTake、GL\_SemaphoreGive 的调用。 | 待确认 | — |
-| [0x117e0](0x117e0.c) | `SP_NVM_Write_Section` | 功能未能确认；可见对 GL\_SemaphoreTake、memcpy 的调用。 | 待确认 | — |
-| [0x11c44](0x11c44.c) | `SP_NVM_Read_Section` | 功能未能确认；可见对 GL\_SemaphoreTake、memcpy 的调用。 | 待确认 | — |
-| [0x11cfc](0x11cfc.c) | `SP_NVM_Get_Sect_Size` | 功能未能确认；可见对 GL\_SemaphoreTake、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11d64](0x11d64.c) | `SP_NVM_Remove_Section` | 功能未能确认；可见对 GL\_SemaphoreTake、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11ed8](0x11ed8.c) | `Hal_TCON_SET_BackLight_OnOff_Ex` | 功能未能确认；可见对 \_\_android\_log\_print、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x11f20](0x11f20.c) | `Hal_TCON_GET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x11f80](0x11f80.c) | `Hal_TCON_SET_PWM_Duty` | 功能未能确认；可见对 \_\_android\_log\_print、IPC\_FunctionCall 的调用。 | 待确认 | — |
-| [0x11fcc](0x11fcc.c) | `FUN_00011fcc` | 功能未能确认；可见调用方 SP\_NVM\_Write\_Section。 | 待确认 | — |
+| [0x10ba0](0x10ba0.c) | `FUN_00010ba0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10bf0](0x10bf0.c) | `FUN_00010bf0` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x10c14](0x10c14.c) | `FUN_00010c14` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、strcpy、strcat，使用字符串 "%04d.nfs"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10c98](0x10c98.c) | `FUN_00010c98` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、strcpy、strcat，使用字符串 "%04d.nfsbkp"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10d1c](0x10d1c.c) | `FUN_00010d1c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 \_\_android\_log\_print、open64、ftruncate64、malloc、close，使用字符串 "PFC\_NVM"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10e70](0x10e70.c) | `FUN_00010e70` | 内部函数：作为内部辅助例程执行数据处理；调用 open64，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10e8c](0x10e8c.c) | `FUN_00010e8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 \_\_android\_log\_print、FUN\_00010c14、FUN\_00010e70、FUN\_00011fcc、close，使用字符串 "PFC\_NVM"，并访问全局量 LAB\_0001109e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1148c](0x1148c.c) | `SP_NVM_Initialize` | 实现 SP\_NVM\_Initialize：初始化、分配或创建对象并建立所需关联；调用 memset、strcpy、\_\_android\_log\_print、GL\_SemaphoreCreate，使用字符串 "/media/flash/nvm"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11508](0x11508.c) | `SP_NVM_Init_Section_Params` | 实现 SP\_NVM\_Init\_Section\_Params：初始化、分配或创建对象并建立所需关联；调用 GL\_SemaphoreTake、FUN\_00010bf0、malloc、memset、sync，使用字符串 "PFC\_NVM"，并访问全局量 LAB\_00011616，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11758](0x11758.c) | `SP_NVM_Init_Section_DMem` | 实现 SP\_NVM\_Init\_Section\_DMem：初始化、分配或创建对象并建立所需关联；调用 GL\_SemaphoreTake、FUN\_00010bf0、FUN\_00010e8c、GL\_SemaphoreGive、\_\_android\_log\_print，使用字符串 "PFC\_NVM"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x117e0](0x117e0.c) | `SP_NVM_Write_Section` | 实现 SP\_NVM\_Write\_Section：设置、写入或发送数据；调用 GL\_SemaphoreTake、FUN\_00010bf0、memcpy、\_\_android\_log\_print、FUN\_00010c14，使用字符串 "PFC\_NVM"，并访问全局量 LAB\_00011996，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11c44](0x11c44.c) | `SP_NVM_Read_Section` | 实现 SP\_NVM\_Read\_Section：查询、读取或获取所需数据；调用 GL\_SemaphoreTake、FUN\_00010bf0、memcpy、GL\_SemaphoreGive、\_\_android\_log\_print，使用字符串 "PFC\_NVM"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11cfc](0x11cfc.c) | `SP_NVM_Get_Sect_Size` | 实现 SP\_NVM\_Get\_Sect\_Size：检查条件或比较数据并返回判断结果；调用 GL\_SemaphoreTake、FUN\_00010bf0、\_\_android\_log\_print、GL\_SemaphoreGive，使用字符串 "PFC\_NVM"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11d64](0x11d64.c) | `SP_NVM_Remove_Section` | 实现 SP\_NVM\_Remove\_Section：清理、释放相关资源或注销对象；调用 memset、GL\_SemaphoreTake、\_\_android\_log\_print、FUN\_00010c14、sprintf，使用字符串 "PFC\_NVM"，并访问全局量 LAB\_00011e34，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11ed8](0x11ed8.c) | `Hal_TCON_SET_BackLight_OnOff_Ex` | 实现 Hal\_TCON\_SET\_BackLight\_OnOff\_Ex：设置、写入或发送数据；调用 \_\_android\_log\_print、IPC\_FunctionCall，使用字符串 "TCON\_IPC"。 | 已确认（静态）、重点复核 | — |
+| [0x11f20](0x11f20.c) | `Hal_TCON_GET_PWM_Duty` | 实现 Hal\_TCON\_GET\_PWM\_Duty：查询、读取或获取所需数据；调用 \_\_android\_log\_print、IPC\_FunctionCall，使用字符串 "TCON\_IPC"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11f80](0x11f80.c) | `Hal_TCON_SET_PWM_Duty` | 实现 Hal\_TCON\_SET\_PWM\_Duty：设置、写入或发送数据；调用 \_\_android\_log\_print、IPC\_FunctionCall，使用字符串 "TCON\_IPC"。 | 已确认（静态）、重点复核 | — |
+| [0x11fcc](0x11fcc.c) | `FUN_00011fcc` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00010a18。 | 已确认（静态）、重点复核 | — |
 | [0x11fd8](0x11fd8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

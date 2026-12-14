@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindAttribute、XMLAttribute::Value 的调用。
+// 功能：查找指定名称的属性；若同时给定期望值则先做字符串相等比较，匹配时返回属性值指针，否则返回空。
 // 名称：Attribute
 // 地址：0x388144
 // 组件：libaws-cpp-sdk-core.so

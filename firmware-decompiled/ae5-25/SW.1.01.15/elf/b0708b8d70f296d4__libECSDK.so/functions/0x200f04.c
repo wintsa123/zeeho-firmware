@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits 的调用。
+// 功能：实现 ec_GF2m_simple_group_get_degree：查询、读取或获取所需数据；调用 BN_num_bits，读写参数对象字段，返回处理结果。
 // 名称：ec_GF2m_simple_group_get_degree
 // 地址：0x200f04
 // 组件：libECSDK.so

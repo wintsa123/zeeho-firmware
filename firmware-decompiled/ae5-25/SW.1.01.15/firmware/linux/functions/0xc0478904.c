@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_interval_tree_subtree_search 的调用。
+// 功能：求 interval tree 中下一个与 [start,last] 区间相交的节点：从当前节点沿右子树或父链前进并比较区间，返回后续 VMA 或 NULL。
 // 名称：vma_interval_tree_iter_next
 // 地址：0xc0478904
 // 组件：Linux

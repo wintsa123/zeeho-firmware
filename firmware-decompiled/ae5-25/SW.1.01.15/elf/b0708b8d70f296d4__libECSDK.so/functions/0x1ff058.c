@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_GROUP_method_of、EC_METHOD_get_field_type 的调用。
+// 功能：实现 ec_group_get_curve：查询、读取或获取所需数据；调用 EC_GROUP_method_of、EC_METHOD_get_field_type、EC_GROUP_get_curve_GF2m、EC_GROUP_get_curve_GFp，根据条件分支处理，返回处理结果。
 // 名称：ec_group_get_curve
 // 地址：0x1ff058
 // 组件：libECSDK.so

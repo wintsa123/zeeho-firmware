@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00519f10、FUN_004fbab4。
+// 功能：s2n 客户端 early data 指示是否应发送；入参 param_1，主要调用 FUN_00519f10、FUN_004fbab4、FUN_004ad578、FUN_0051cce0，返回单字节标志/状态。
 // 名称：FUN_0051a640
 // 地址：0x51a640
 // 组件：libaws-cpp-sdk-core.so

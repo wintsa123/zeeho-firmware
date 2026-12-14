@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_group、sysfs_merge_group 的调用。
+// 功能：为设备创建 PM sysfs：先建立 power 属性组，再按设备标志合并 wakeup/QoS/runtime 属性组，失败逐级回滚。
 // 名称：dpm_sysfs_add
 // 地址：0xc0589498
 // 组件：Linux

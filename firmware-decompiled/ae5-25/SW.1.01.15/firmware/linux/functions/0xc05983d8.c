@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的刷新路径（scsi_eh_flush_done_q），调用 scsi_noretry_cmd、scsi_finish_command、scsi_queue_insert。
+// 功能：刷新错误处理完成队列：对每个命令按 no-retry 判断直接完成或重新排队。
 // 名称：scsi_eh_flush_done_q
 // 地址：0xc05983d8
 // 组件：Linux

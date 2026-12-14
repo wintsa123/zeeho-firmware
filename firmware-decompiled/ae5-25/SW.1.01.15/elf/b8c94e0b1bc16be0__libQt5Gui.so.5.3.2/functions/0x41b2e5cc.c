@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormatCollection::format、QTextFormat::objectIndex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextFormatCollection::format、QTextFormat::objectIndex、QTextFormat::~QTextFormat、FUN_41b2e57c。
 // 名称：FUN_41b2e5cc
 // 地址：0x41b2e5cc
 // 组件：libQt5Gui.so.5.3.2

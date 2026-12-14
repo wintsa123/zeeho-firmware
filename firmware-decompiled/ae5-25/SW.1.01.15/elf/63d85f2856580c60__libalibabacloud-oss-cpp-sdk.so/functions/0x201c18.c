@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<AlibabaCloud::OSS::ObjectSummary_const*,AlibabaCloud::OSS::ObjectSummary*,…：复制、移动或整理数据；对传入参数执行基本运算并返回结果。
 // 名称：__uninitialized_copy_a<AlibabaCloud::OSS::ObjectSummary_const*,AlibabaCloud::OSS::ObjectSummary*,AlibabaCloud::OSS::ObjectSummary>
 // 地址：0x201c18
 // 组件：libalibabacloud-oss-cpp-sdk.so

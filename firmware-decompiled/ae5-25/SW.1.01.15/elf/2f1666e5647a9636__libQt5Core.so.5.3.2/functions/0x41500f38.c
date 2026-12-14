@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::isNull 的调用。
+// 功能：实现 uiLanguages：处理相关业务逻辑；调用 QLocale::uiLanguages、FUN_414ff458、FUN_414fd468、QVariant::~QVariant、QVariant::isNull，根据条件分支处理，返回处理结果。
 // 名称：uiLanguages
 // 地址：0x41500f38
 // 组件：libQt5Core.so.5.3.2

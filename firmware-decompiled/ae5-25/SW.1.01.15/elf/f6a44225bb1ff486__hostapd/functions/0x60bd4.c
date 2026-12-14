@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000337a0、FUN_00060558。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_00060558、FUN_00033dac，使用字符串 "DPP: Build Authentication Response"，并访问全局量 DAT_000d02f4，根据条件分支处理。
 // 名称：FUN_00060bd4
 // 地址：0x60bd4
 // 组件：hostapd

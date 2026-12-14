@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：从 zspage 分配一个对象槽：取出 zspage 对象 bitmap 中空闲位，设置对象 handle 与偏移，更新 zspage 使用计数
 // 名称：obj_malloc
 // 地址：0xc048d97c
 // 组件：Linux

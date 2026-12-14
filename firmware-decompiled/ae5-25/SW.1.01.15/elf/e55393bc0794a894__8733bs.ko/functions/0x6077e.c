@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_btcoex_LpsVal、rtw_set_ps_mode 的调用。
+// 功能：实现 rtw_btcoex_LPS_Enter：处理相关业务逻辑；调用 hal_btcoex_LpsVal、rtw_set_ps_mode，使用字符串 "BTCOEX"，读写参数对象字段。
 // 名称：rtw_btcoex_LPS_Enter
 // 地址：0x6077e
 // 组件：8733bs.ko

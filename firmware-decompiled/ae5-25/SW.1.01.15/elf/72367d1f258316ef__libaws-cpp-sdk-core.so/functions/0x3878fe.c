@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::ParseText、XMLDocument::SetError 的调用。
+// 功能：XMLComment::ParseDeep 把注释内容读到 "-->" 为止（跳过起始位置），通过 ParseText 保存文本，未找到结束符时调用 SetError 记录缺少注释结束标记的错误。
 // 名称：ParseDeep
 // 地址：0x3878fe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、strlen 的调用。
+// 功能：从 C 字符串创建 aws_string：断言分配器和 C 字符串非空，用 strlen 计算长度后委托 aws_string_new_from_array 复制内容。
 // 名称：aws_string_new_from_c_str
 // 地址：0x56de16
 // 组件：libaws-cpp-sdk-core.so

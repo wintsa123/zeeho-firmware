@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_insert_int<unsigned_long_long>：设置、写入或发送数据；调用 std::char_traits<wchar_t> > >::_M_insert_int<unsigned long long>、std::char_traits<wchar_t>>>:: _M_insert_int<unsigned_long_long>、locale::id::_M_id、operator_new、_M_cache，操作全局量 PTR____numpunct_cache_41d63ee0，…
 // 名称：_M_insert_int<unsigned_long_long>
 // 地址：0x41d10f8c
 // 组件：libstdc++.so.6.0.28

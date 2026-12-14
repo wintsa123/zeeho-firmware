@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleGattMgr_Connect 的调用。
+// 功能：实现 bleGattMgr_Connect：初始化、分配或创建对象并建立所需关联；调用 spbt::RG440_BlueTooth::bleGattMgr_Connect、__android_log_print、BleGattMgr_Connect，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleGattMgr_Connect
 // 地址：0x21294
 // 组件：libmodule_bluetooth_service.so

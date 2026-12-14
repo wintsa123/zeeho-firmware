@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 authority[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::Url::authority_abi_cxx11_、isValid、std::__cxx11::ostringstream::ostringstream、userInfo_abi_cxx11_、std::__cxx11::string::empty，根据条件分支处理，返回处理结果。
 // 名称：authority[abi:cxx11]
 // 地址：0x1da36c
 // 组件：libalibabacloud-oss-cpp-sdk.so

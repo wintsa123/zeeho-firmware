@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 BlueToothModuleImpl::~BlueToothModuleImpl。
+// 功能：释放带引用计数的共享对象：弱引用计数归零时调用销毁回调，强引用计数归零时释放内存。
 // 名称：FUN_00036e58
 // 地址：0x36e58
 // 组件：libbluetoothmodule.so

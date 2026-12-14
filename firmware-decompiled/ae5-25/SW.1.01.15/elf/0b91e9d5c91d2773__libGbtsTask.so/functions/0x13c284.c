@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAppTaskInitFw、CsrBtAppTaskInitBt 的调用。
+// 功能：实现 CsrSchedTaskInit：初始化、分配或创建对象并建立所需关联；调用 CsrBtAppTaskInitFw、CsrBtAppTaskInitBt、CsrSchedRegisterTask、ap_has_ble、ap_has_spp，使用字符串 "CSR_BT_APP_HOGH"，并访问全局量 DAT_0030e384，根据条件分支处理。
 // 名称：CsrSchedTaskInit
 // 地址：0x13c284
 // 组件：libGbtsTask.so

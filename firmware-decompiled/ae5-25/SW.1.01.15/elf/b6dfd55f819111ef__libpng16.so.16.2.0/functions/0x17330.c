@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc 的调用。
+// 功能：实现 png_warning：输出日志或调试信息；调用 fprintf、fputc，使用字符串 "libpng warning: %s"，根据条件分支处理，包含循环遍历。
 // 名称：png_warning
 // 地址：0x17330
 // 组件：libpng16.so.16.2.0

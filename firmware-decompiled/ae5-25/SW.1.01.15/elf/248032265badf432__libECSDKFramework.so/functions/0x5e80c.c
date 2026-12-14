@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
+// 功能：ECSDKFrameworkImpl::resumeMirror，调用底层 SDK 恢复镜像并记录结果。
 // 名称：resumeMirror
 // 地址：0x5e80c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：调用 tuple get<0> 取出 MonitoringInterface* 后经 _M_ptr 返回裸指针，并把 unique_ptr 内部的指针置空完成所有权释放。
 // 名称：release
 // 地址：0x33b6a6
 // 组件：libaws-cpp-sdk-core.so

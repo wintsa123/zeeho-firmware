@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、SimpleBestFitAllocator::allocate 的调用。
+// 功能：实现 allocate：初始化、分配或创建对象并建立所需关联；调用 android::MemoryDealer::allocate、allocator、SimpleBestFitAllocator::allocate、android::RefBase::incStrong、heap，根据条件分支处理，返回处理结果。
 // 名称：allocate
 // 地址：0x2f720
 // 组件：libbinder.so

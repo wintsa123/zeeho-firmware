@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_rs_char 的调用。
+// 功能：free_rs_cache：遍历 RS 缓存链表 DAT_021370e8，逐项调用 free_rs_char 释放并最终把表头置空。
 // 名称：free_rs_cache
 // 地址：0x17bf04
 // 组件：libdashclustoractivity.so

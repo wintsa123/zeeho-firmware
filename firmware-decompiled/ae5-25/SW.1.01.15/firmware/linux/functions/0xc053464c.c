@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip4_string 的调用。
+// 功能：压缩 IPv6 地址表示：省略最长连续零段并以 :: 代替，支持 IPv4 混合格式
 // 名称：ip6_compressed_string
 // 地址：0xc053464c
 // 组件：Linux

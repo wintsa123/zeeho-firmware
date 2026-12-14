@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：实现 cfcp_uio_send_msg：设置、写入或发送数据；调用 __alloc_skb、skb_put、memcpy、netlink_broadcast、printk，使用字符串 "sdssgl cfcp_uio_socket_upg. "，并访问全局量 DAT_00018ebc，根据条件分支处理。
 // 名称：cfcp_uio_send_msg
 // 地址：0x10688
 // 组件：rcar-taurus-cfcp.ko

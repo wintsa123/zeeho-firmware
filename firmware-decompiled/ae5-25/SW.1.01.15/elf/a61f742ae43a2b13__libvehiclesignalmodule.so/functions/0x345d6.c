@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：按 this+0xed0 的校验和算法编号（1–4），把 PartState 偏移 +0x4c 的校验和字符串写入 CompletedPart 对应字段并置位其 has 标志。
 // 名称：SetChecksumForAlgorithm
 // 地址：0x345d6
 // 组件：libvehiclesignalmodule.so

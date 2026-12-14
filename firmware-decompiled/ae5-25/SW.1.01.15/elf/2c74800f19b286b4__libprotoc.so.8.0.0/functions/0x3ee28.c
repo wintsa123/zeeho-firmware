@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::VerifyVersion、CodeGeneratorRequest::CodeGeneratorRequest 的调用。
+// 功能：实现 protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto：设置、写入或发送数据；调用 google::protobuf::compiler::protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto、google::protobuf::internal::VerifyVersion、google::protobuf::protobuf_AddDesc_google_2f…
 // 名称：protobuf_AddDesc_google_2fprotobuf_2fcompiler_2fplugin_2eproto
 // 地址：0x3ee28
 // 组件：libprotoc.so.8.0.0

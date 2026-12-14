@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_child 的调用。
+// 功能：取 css 子树最右（最后一个）后代：优先沿最后一个子节点下潜，叶子处用 css_next_child 寻找下一个分支，直到无子节点可用。
 // 名称：css_rightmost_descendant
 // 地址：0xc045892c
 // 组件：Linux

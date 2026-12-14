@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpClient::EnableRequestProcessing 的调用。
+// 功能：打开 AWSClient 的请求处理开关，恢复正常请求构造与发送流程。
 // 名称：EnableRequestProcessing
 // 地址：0x394406
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fpos、std::streambuf::pptr 的调用。
+// 功能：SimpleStreamBuf seekoff：按目录/偏移计算新位置并调整 get/put 指针，检查范围后返回位置。
 // 名称：seekoff
 // 地址：0x3923ba
 // 组件：libaws-cpp-sdk-core.so

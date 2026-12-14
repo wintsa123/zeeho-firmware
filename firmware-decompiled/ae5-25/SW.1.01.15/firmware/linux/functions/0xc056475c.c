@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的启动路径（uart_start），调用 __uart_start、__wake_up。
+// 功能：启动串口发送：加锁取端口并调用 __uart_start 触发发送。
 // 名称：uart_start
 // 地址：0xc056475c
 // 组件：Linux

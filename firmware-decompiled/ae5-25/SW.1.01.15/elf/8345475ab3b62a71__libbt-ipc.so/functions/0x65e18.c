@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：请求 AVBP 浏览“正在播放”项目数量。
 // 名称：lib_avbp_ct_browse_now_playing_nr
 // 地址：0x65e18
 // 组件：libbt-ipc.so

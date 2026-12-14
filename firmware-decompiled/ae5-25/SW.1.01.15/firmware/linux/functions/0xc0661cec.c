@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、__tcp_push_pending_frames 的调用。
+// 功能：在恢复状态下触发重传或新发送：根据当前 MSS 与拥塞窗口调用 __tcp_push_pending_frames 或 tcp_xmit_retransmit_queue。
 // 名称：tcp_xmit_recovery.part.0
 // 地址：0xc0661cec
 // 组件：Linux

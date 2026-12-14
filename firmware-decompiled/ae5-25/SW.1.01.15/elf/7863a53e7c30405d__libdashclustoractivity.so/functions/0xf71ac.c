@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DAT_021366dd 执行掩码为 1 的按位异或操作。
+// 功能：BaseWidget::show4HzBlinkLight：4Hz 闪烁指示灯切换；若灯状态字段 this+0xd4 不等于 2，则取 this+0x48 的灯对象指针，按其状态调用虚函数（vtable+0xdc 带参数 1，随后依全局 DAT_021366dd 选 vtable+0xd4 或 +0xd8 启动/停止切换）；最后翻转 DAT_021366dd 标志。
 // 名称：show4HzBlinkLight
 // 地址：0xf71ac
 // 组件：libdashclustoractivity.so

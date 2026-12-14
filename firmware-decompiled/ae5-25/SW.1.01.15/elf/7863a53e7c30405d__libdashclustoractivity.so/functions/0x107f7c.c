@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_charge_power：充电电量显示槽；param_1 为 0 或 0xffff 时输出 0；否则当配置字字节 10 不为 0x1b 时把 param_1 减去 0x7530，再统一经 vtable+0x4a8 传出。
 // 名称：slots_charge_power
 // 地址：0x107f7c
 // 组件：libdashclustoractivity.so

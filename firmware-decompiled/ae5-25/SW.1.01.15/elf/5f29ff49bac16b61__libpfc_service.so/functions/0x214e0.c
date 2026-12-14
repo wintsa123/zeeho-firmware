@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getBTMAC、getenv 的调用。
+// 功能：实现 pfc_get_bt_mac：查询、读取或获取所需数据；调用 spplfctrl::PlatformControl::pfc_get_bt_mac、getBTMAC、getenv、strlen、md5，使用字符串 "SP_CONFIG_MODEL_GEMINI_BUILD_TIME"，根据条件分支处理，包含循环遍历。
 // 名称：pfc_get_bt_mac
 // 地址：0x214e0
 // 组件：libpfc_service.so

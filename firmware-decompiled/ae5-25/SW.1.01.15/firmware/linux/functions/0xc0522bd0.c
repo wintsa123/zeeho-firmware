@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_has_free_tags），调用 sbitmap_any_bit_clear。
+// 功能：判断 tag set 是否还有空闲标签：检查各 hctx 的 sbitmap 是否存在未置位位。
 // 名称：blk_mq_has_free_tags
 // 地址：0xc0522bd0
 // 组件：Linux

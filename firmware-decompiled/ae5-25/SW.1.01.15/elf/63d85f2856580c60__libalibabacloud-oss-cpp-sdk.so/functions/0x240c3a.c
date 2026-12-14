@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::unique。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00243c66、FUN_00243d24、std::move<char&>，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00240c3a
 // 地址：0x240c3a
 // 组件：libalibabacloud-oss-cpp-sdk.so

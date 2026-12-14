@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap_page_range_part_0、rb_insert_color 的调用。
+// 功能：把 vmap_area 插入全局 vmap_area_root 红黑树与 vmap_area_list：按地址搜索父节点，检测与其他区域重叠（bug 时调用陷阱），设置红黑节点与链表指针。
 // 名称：__insert_vmap_area
 // 地址：0xc04829f4
 // 组件：Linux

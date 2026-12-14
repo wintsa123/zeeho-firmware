@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<aws_signable,...> 的 tuple 第 0 项（指针）：__get_helper<0u> 返回 _Tuple_impl 首元素地址，供 reset/移动访问。
 // 名称：__get_helper<0u,aws_signable*,std::function<void(aws_signable*)>>
 // 地址：0x3f2e1a
 // 组件：libaws-cpp-sdk-core.so

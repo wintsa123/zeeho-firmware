@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的创建路径（usb_hub_create_port_device），调用 kmem_cache_alloc、_set_bit、dev_set_name。
+// 功能：为 hub 端口创建 usb_port 设备：分配端口对象与名称、注册设备、初始化互斥锁与 PM QoS/runtime PM，并尝试 link_peers。
 // 名称：usb_hub_create_port_device
 // 地址：0xc05cb69c
 // 组件：Linux

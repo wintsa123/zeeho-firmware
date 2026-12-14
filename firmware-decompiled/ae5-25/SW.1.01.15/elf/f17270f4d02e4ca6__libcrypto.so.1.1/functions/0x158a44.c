@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse 的调用。
+// 功能：实现 WHIRLPOOL_Final：处理相关业务逻辑；调用 memset、FUN_0015710c、OPENSSL_cleanse，操作全局量 LAB_00158a9a，根据条件分支处理，包含循环遍历。
 // 名称：WHIRLPOOL_Final
 // 地址：0x158a44
 // 组件：libcrypto.so.1.1

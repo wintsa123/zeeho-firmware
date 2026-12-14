@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向底层 SCSI 驱动派发命令：调用 hostt->queuecommand 或队列化接口，处理返回状态并记录错误/忙计数。
 // 名称：scsi_dispatch_cmd
 // 地址：0xc0599268
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、PageMovable 的调用。
+// 功能：把已迁移数据搬到新页：对可移动页调用 a_ops->migratepage，普通页按脏页/写回状态调用 migrate_page，最后删除旧页迁移 pte 并更新 rmap
 // 名称：move_to_new_page
 // 地址：0xc048c72c
 // 组件：Linux

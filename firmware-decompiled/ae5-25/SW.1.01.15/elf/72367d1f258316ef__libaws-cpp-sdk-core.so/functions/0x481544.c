@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：获取当前线程记录的 s2n 堆栈跟踪内容
 // 名称：s2n_get_stacktrace
 // 地址：0x481544
 // 组件：libaws-cpp-sdk-core.so

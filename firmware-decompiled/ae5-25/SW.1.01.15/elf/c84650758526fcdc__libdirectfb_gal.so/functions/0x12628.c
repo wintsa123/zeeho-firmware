@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gco2D_ColorLine、direct_messages_warn 的调用。
+// 功能：实现 _Line：处理相关业务逻辑；调用 gco2D_ColorLine、direct_messages_warn，使用字符串 "_Line"，根据条件分支处理，读写参数对象字段。
 // 名称：_Line
 // 地址：0x12628
 // 组件：libdirectfb_gal.so

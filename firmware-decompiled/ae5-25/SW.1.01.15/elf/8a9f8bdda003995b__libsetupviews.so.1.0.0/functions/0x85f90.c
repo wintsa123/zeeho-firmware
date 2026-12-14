@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupTimeForm::setupUi：构建时间设置界面，1024x600 窗口、黑色 SpMaskBackground 容器与圆角子面板、嵌套 QHBoxLayout/QVBoxLayout 和多个弹簧，设置 holdMouseEvent 属性、窗口标题并连接默认槽。
 // 名称：setupUi
 // 地址：0x85f90
 // 组件：libsetupviews.so.1.0.0

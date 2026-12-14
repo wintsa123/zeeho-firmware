@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Allocate、gckOS_ZeroMemory 的调用。
+// 功能：构造 GAL 默认内存分配器对象，分配描述符、创建页缓存并挂接分配/释放/调试回调。
 // 名称：_DefaultAlloctorInit
 // 地址：0xc056fc18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把对象首字段设为 AWSErrorMarshaller 基类虚表地址，完成基类构造初始化
 // 名称：FUN_00331ee0
 // 地址：0x331ee0
 // 组件：libaws-cpp-sdk-core.so

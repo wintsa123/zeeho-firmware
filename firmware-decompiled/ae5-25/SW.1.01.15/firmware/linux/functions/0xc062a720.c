@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设置网卡链路参数：优先走 set_link_ksettings，若仅实现旧 set_settings 则先把 legacy 结构转换为 link_ksettings 再调用，并检查 RTNL 锁。
 // 名称：ethtool_set_settings
 // 地址：0xc062a720
 // 组件：Linux

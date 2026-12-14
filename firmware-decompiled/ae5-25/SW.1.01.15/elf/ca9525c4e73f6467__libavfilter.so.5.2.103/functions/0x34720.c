@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_get_channel_layout_nb_channels 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_frame_alloc、av_get_channel_layout_nb_channels、av_log、abort、av_frame_set_channels，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00034720
 // 地址：0x34720
 // 组件：libavfilter.so.5.2.103

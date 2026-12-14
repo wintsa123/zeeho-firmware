@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 DH_check_pub_key：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_set_word、BN_cmp，操作全局量 LAB_00209c9e、LAB_00209ca0，根据条件分支处理，返回处理结果。
 // 名称：DH_check_pub_key
 // 地址：0x209c70
 // 组件：libECSDK.so

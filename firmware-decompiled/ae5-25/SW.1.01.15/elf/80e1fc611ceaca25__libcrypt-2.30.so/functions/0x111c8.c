@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strtoul 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strncmp、strtoul、strcspn、strlen、__libc_alloca_cutoff，使用字符串 "rounds="，并访问全局量 LAB_00011284，根据条件分支处理。
 // 名称：FUN_000111c8
 // 地址：0x111c8
 // 组件：libcrypt-2.30.so

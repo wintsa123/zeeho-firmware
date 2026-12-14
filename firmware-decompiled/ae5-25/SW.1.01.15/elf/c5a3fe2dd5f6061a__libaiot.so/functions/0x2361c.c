@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_sub_int 的调用。
+// 功能：实现 mbedtls_rsa_deduce_crt：处理相关业务逻辑；调用 mbedtls_mpi_init、mbedtls_mpi_sub_int、mbedtls_mpi_mod_mpi、mbedtls_mpi_inv_mod、mbedtls_mpi_free，根据条件分支处理。
 // 名称：mbedtls_rsa_deduce_crt
 // 地址：0x2361c
 // 组件：libaiot.so

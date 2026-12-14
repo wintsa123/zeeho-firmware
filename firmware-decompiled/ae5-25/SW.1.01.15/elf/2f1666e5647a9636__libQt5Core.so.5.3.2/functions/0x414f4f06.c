@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::split、QString::endsWith 的调用。
+// 功能：实现 fromString：处理相关业务逻辑；调用 QDateTime::fromString、QString::split、FUN_414f55d0、FUN_414f2f0e、FUN_414d5462，操作全局量 LAB_414f5190、LAB_414f51c6，按多分支选择处理路径，包含循环遍历。
 // 名称：fromString
 // 地址：0x414f4f06
 // 组件：libQt5Core.so.5.3.2

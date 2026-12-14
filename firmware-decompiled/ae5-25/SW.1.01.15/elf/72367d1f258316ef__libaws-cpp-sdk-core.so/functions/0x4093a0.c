@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_byte_buf_eq 的调用。
+// 功能：IMDS 请求收尾：处理 401（使缓存 token 失效并按开关回退/切换 v2 重试），否则回调结果并释放请求涉及的重试令牌。
 // 名称：FUN_004093a0
 // 地址：0x4093a0
 // 组件：libaws-cpp-sdk-core.so

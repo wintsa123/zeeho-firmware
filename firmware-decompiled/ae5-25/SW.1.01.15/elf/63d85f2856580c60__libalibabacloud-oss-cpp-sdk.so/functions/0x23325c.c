@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_regex_error、_M_eat_class 的调用。
+// 功能：实现 _M_scan_in_bracket：解析输入并执行相应处理流程；调用 __throw_regex_error、_M_eat_class、std::__cxx11::string::assign、_ScannerBase::_M_is_ecma、_ScannerBase::_M_is_awk，使用字符串 "Unexpected end of regex when in bracket expre…"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_scan_in_bracket
 // 地址：0x23325c
 // 组件：libalibabacloud-oss-cpp-sdk.so

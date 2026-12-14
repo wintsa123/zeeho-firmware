@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 SetStereoDepth：设置、写入或发送数据；调用 DirectFB::ILayerContext_Requestor::SetStereoDepth、fusion_call_execute3、direct_messages_derror、CoreLayerContext_Call，使用字符串 "%s: CoreLayerContext_Call( CoreLayerContext_S…"，根据条件分支处理，返回处理结果。
 // 名称：SetStereoDepth
 // 地址：0x3dcec
 // 组件：libdirectfb-1.6.so.0.3.0

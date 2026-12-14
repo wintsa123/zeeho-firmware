@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 ungetChar：处理相关业务逻辑；调用 QIODevice::ungetChar、FUN_41559b00、FUN_41559b90、QMessageLogger::warning，使用字符串 "QIODevice::read: device not open"，根据条件分支处理，读写参数对象字段。
 // 名称：ungetChar
 // 地址：0x41559756
 // 组件：libQt5Core.so.5.3.2

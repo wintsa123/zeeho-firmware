@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec、do_cpu_nanosleep 的调用。
+// 功能：CPU nanosleep 被信号打断后的重启：恢复剩余时间结构并再次调用 do_cpu_nanosleep
 // 名称：posix_cpu_nsleep_restart
 // 地址：0xc0447c70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat_dir_empty 的调用。
+// 功能：VFAT 删除目录：检查目录为空，vfat_find 找到项，fat_remove_entries 删除条目，更新链接数和时间并 detach inode。
 // 名称：vfat_rmdir
 // 地址：0xc04dd0c0
 // 组件：Linux

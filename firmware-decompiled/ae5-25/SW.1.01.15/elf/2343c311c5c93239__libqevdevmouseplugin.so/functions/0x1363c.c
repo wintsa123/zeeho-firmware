@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::split、QString::startsWith 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::split、FUN_0001282e、QString::startsWith、QString::mid、QString::toInt，使用字符串 "nocompress"，并访问全局量 LAB_000136fc，根据条件分支处理。
 // 名称：FUN_0001363c
 // 地址：0x1363c
 // 组件：libqevdevmouseplugin.so

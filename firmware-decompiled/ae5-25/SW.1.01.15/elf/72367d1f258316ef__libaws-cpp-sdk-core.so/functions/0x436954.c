@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_frame_new_ping、aws_logger_get 的调用。
+// 功能：发送 PING ACK：调用 aws_h2_frame_new_ping(allocator,1,opaque) 创建 ACK 帧并加入出站队列，创建失败时记录错误并返回 H2 错误
 // 名称：FUN_00436954
 // 地址：0x436954
 // 组件：libaws-cpp-sdk-core.so

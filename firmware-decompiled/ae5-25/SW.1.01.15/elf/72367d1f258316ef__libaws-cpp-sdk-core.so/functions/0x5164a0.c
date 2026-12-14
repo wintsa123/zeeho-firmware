@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HMAC 计算层：深拷贝 HMAC 状态到输出对象；把结果写入输出参数 *param_1；主要调用 block、FUN_00515874、FUN_004fbab4、FUN_00512af8；返回计算结果或状态码。
 // 名称：FUN_005164a0
 // 地址：0x5164a0
 // 组件：libaws-cpp-sdk-core.so

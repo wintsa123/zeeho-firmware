@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、dup2 的调用。
+// 功能：恢复被重定向的文件描述符，关闭临时文件并读取其中捕获的内容返回。
 // 名称：GetCapturedString[abi:cxx11]
 // 地址：0xbd248
 // 组件：libtesting-resources.so

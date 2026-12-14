@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneHoverEvent::pos、QRectF::contains 的调用。
+// 功能：实现 hoverMoveEvent：复制、移动或整理数据；调用 QGraphicsProxyWidget::hoverMoveEvent、FUN_4186e0fe、FUN_41966228、QGraphicsSceneHoverEvent::pos、QRectF::contains，根据条件分支处理，返回处理结果。
 // 名称：hoverMoveEvent
 // 地址：0x41965782
 // 组件：libQt5Widgets.so.5.3.2

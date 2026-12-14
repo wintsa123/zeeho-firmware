@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 eeprom_mask_parser_88xx：处理相关业务逻辑；使用字符串 "[ERR]efuse idx:0x%X "，并访问全局量 LAB_000c0d1c，根据条件分支处理，包含循环遍历。
 // 名称：eeprom_mask_parser_88xx
 // 地址：0xc0c00
 // 组件：8821cs.ko

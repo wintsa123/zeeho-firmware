@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、klist_iter_init_node 的调用。
+// 功能：注销子系统接口：从总线接口链表摘除，并对所有设备调用 remove_dev 回调。
 // 名称：subsys_interface_unregister
 // 地址：0xc0584abc
 // 组件：Linux

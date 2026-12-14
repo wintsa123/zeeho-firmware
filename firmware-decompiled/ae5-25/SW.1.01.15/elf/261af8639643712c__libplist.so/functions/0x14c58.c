@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_plist_data、memcpy 的调用。
+// 功能：实现 plist_new_data：初始化、分配或创建对象并建立所需关联；调用 plist_new_plist_data、malloc、memcpy、plist_new_node。
 // 名称：plist_new_data
 // 地址：0x14c58
 // 组件：libplist.so

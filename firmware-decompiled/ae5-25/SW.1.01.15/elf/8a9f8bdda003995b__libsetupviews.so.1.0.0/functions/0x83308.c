@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QLabel::setText 的调用。
+// 功能：SetupDisplayView::reflashData：取当前显示设置项，更新其名称标签与进度条的取值范围和当前值。
 // 名称：reflashData
 // 地址：0x83308
 // 组件：libsetupviews.so.1.0.0

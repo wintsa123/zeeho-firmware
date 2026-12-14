@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 10。
+// 功能：实现 av_get_alt_sample_fmt：查询、读取或获取所需数据；操作全局量 DAT_0004556c、DAT_00045570，根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：av_get_alt_sample_fmt
 // 地址：0x2e648
 // 组件：libavutil.so.54.15.100

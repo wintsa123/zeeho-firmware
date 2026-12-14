@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：打开设备的内部实现：校验状态与 IFF_UP、调用驱动 ndo_open、设置 carrier 与随机池、刷新接收模式并激活 qdisc 队列。
 // 名称：__dev_open
 // 地址：0xc06293b4
 // 组件：Linux

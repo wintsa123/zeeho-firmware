@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按 acquire 序号查 SA：遍历状态哈希桶比对 sequence 字段并原子加引用。
 // 名称：__xfrm_find_acq_byseq
 // 地址：0xc068e290
 // 组件：Linux

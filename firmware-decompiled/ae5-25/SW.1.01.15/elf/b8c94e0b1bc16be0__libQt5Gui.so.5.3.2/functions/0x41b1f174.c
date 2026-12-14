@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b22946。
+// 功能：实现 leadingIncluded：处理相关业务逻辑；调用 QTextLine::leadingIncluded、FUN_41b22946，返回处理结果。
 // 名称：leadingIncluded
 // 地址：0x41b1f174
 // 组件：libQt5Gui.so.5.3.2

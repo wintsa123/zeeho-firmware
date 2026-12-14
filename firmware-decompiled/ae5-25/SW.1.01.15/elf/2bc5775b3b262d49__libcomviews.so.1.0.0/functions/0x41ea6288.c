@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、round 的调用。
+// 功能：把滑块 X 坐标换算为音量：x*18/207 后四舍五入。
 // 名称：xposConvert2Volume
 // 地址：0x41ea6288
 // 组件：libcomviews.so.1.0.0

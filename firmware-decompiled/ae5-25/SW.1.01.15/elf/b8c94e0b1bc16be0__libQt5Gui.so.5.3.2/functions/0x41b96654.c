@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::controlPointRect、pathToRect 的调用。
+// 功能：实现 intersect：处理相关业务逻辑；调用 QPathClipper::intersect、QPainterPath::controlPointRect、pathToRect、QPainterPath::elementCount、FUN_41b97e32，操作全局量 LAB_41b967ca、LAB_41b967cc，根据条件分支处理，包含循环遍历。
 // 名称：intersect
 // 地址：0x41b96654
 // 组件：libQt5Gui.so.5.3.2

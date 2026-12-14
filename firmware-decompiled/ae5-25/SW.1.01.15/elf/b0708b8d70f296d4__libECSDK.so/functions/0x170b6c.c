@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、pthread_cond_broadcast 的调用。
+// 功能：实现 handler_stop：清理、释放相关资源或注销对象；调用 ecLog、pthread_mutex_lock、pthread_mutex_unlock、pthread_cond_broadcast、pthread_self，使用字符串 "INFO"，并访问全局量 DAT_0029ecec，根据条件分支处理。
 // 名称：handler_stop
 // 地址：0x170b6c
 // 组件：libECSDK.so

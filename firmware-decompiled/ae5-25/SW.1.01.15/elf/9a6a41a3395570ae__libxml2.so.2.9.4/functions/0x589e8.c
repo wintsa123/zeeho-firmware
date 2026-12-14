@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashLookup 的调用。
+// 功能：实现 xmlValidateNotationUse：检查条件或比较数据并返回判断结果；调用 xmlHashLookup、FUN_000554e8，使用字符串 "NOTATION %s is not declared "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlValidateNotationUse
 // 地址：0x589e8
 // 组件：libxml2.so.2.9.4

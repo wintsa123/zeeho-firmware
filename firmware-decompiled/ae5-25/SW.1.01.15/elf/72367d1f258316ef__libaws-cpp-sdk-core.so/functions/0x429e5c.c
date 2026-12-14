@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：在调用线程内关闭 H1 连接：错误码为 0 时改用 3，带全部关闭标志调用内部关闭函数
 // 名称：FUN_00429e5c
 // 地址：0x429e5c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、IpcModule::ipc_set_setItem4 的调用。
+// 功能：长按打开自动断电槽：读取 setItem4 配置项，把其中两处字节置 1（CONCAT11(1,..) 与 auStack_18[2]=1）后经 ipc_set_setItem4 写回。
 // 名称：OpenAutoShutDownLong
 // 地址：0x173ef0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、configfs_get_name 的调用。
+// 功能：创建 configfs 子目录：检查重名，configfs_create 建立 inode/dentry，configfs_make_dirent 登记 dirent，inc_nlink 更新父目录链接数。
 // 名称：configfs_create_dir
 // 地址：0xc04d0bd8
 // 组件：Linux

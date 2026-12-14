@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、printk 的调用。
+// 功能：实现 rtw_rx_dbg_monitor_ip_statistic：处理相关业务逻辑；调用 _rtw_memcmp、printk、iperf_err_cnt、iperf_seq、rtw_dbg_rx_iperf_udp_data_chk，使用字符串 "%s%sRTW: %s : %s-err iperf_err_cnt(%u), iperf…"，并访问全局量 LAB_000423e6，根据条件分支处理。
 // 名称：rtw_rx_dbg_monitor_ip_statistic
 // 地址：0x42228
 // 组件：8733bs.ko

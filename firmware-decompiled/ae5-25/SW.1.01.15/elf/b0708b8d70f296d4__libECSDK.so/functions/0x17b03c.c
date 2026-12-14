@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 getMemberNames[abi:cxx11]：查询、读取或获取所需数据；调用 Json::Value::getMemberNames_abi_cxx11_、std::__cxx11::ostringstream::ostringstream、Json::Value::getMemberNames、std::__cxx11::stringbuf::str、throwLogicError，使用字符串 "in Json::Value::getMemberNames(), value must …"，根据…
 // 名称：getMemberNames[abi:cxx11]
 // 地址：0x17b03c
 // 组件：libECSDK.so

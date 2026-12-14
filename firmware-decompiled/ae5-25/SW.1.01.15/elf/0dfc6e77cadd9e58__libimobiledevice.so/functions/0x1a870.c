@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idevice_connection_disable_ssl 的调用。
+// 功能：实现 service_disable_ssl：清理、释放相关资源或注销对象；调用 idevice_connection_disable_ssl，操作全局量 DAT_000255e4，根据条件分支处理，读写参数对象字段。
 // 名称：service_disable_ssl
 // 地址：0x1a870
 // 组件：libimobiledevice.so

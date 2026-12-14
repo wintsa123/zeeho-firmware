@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bsearch 的调用。
+// 功能：在默认值数组中用 bsearch 查找指定寄存器。
 // 名称：regcache_lookup_reg
 // 地址：0xc058ecb0
 // 组件：Linux

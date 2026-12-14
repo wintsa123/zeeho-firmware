@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的分配路径（yaffs_alloc_raw_tnode），调用 software_udf、__kmalloc、kmem_cache_alloc。
+// 功能：从 raw tnode 池分配一个 tnode：若空闲链为空则 __kmalloc 申请 100 个 tnode 组成块并用 kmem_cache_alloc 分配描述节点挂入链表，随后从空闲链弹出并递减空闲计数。
 // 名称：yaffs_alloc_raw_tnode
 // 地址：0xc04f7918
 // 组件：Linux

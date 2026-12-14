@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、memcpy 的调用。
+// 功能：Json::Value::dupPayload：按类型深拷贝源 Value 的负载：标量直接复制，字符串 malloc 复制（或 duplicateAndPrefixStringValue），数组/对象复制整棵红黑树并递归拷贝元素。
 // 名称：dupPayload
 // 地址：0x76b58
 // 组件：libECSDKFramework.so

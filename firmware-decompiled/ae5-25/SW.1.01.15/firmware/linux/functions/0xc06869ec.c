@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 4 处的函数指针间接调用。
+// 功能：tunnel64（IPv6-in-IPv4）ICMP错误处理：转交tunnel64错误处理函数（此处空/直接返回）。
 // 名称：tunnel64_err
 // 地址：0xc06869ec
 // 组件：Linux

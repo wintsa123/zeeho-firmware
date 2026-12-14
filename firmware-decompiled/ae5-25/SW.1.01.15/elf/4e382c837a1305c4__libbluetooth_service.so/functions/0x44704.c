@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __android_log_print、abort、_M_realloc_insert<_DeviceProfileConnectInform_const&>，使用字符串 "ProfileConnectManager"，并访问全局量 DAT_0006ba8c，根据条件分支处理。
 // 名称：FUN_00044704
 // 地址：0x44704
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _extract_crng_constprop_0、_crng_backtrack_protect_constprop_0 的调用。
+// 功能：获取指定长度密码学随机字节：CRNG 就绪时从 CRNG 提取，未就绪时回退 extract_buf，并做回溯保护。
 // 名称：get_random_bytes
 // 地址：0xc05695c8
 // 组件：Linux

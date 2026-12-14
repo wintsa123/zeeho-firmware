@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、find 的调用。
+// 功能：实现 setupTempStateStackWithStatesToEnter：中止执行流程或报告断言失败；调用 HierarchicalStateMachine::SmHandler::setupTempStateStackWithStatesToEnter、AutoTrace::AutoTrace、find、__assert_fail、end，使用字符串 "SmHandler"，并访问全局量 LAB_00019b6a，根据条件分支处理。
 // 名称：setupTempStateStackWithStatesToEnter
 // 地址：0x19ab8
 // 组件：libHStateMachine.so.2.0.3

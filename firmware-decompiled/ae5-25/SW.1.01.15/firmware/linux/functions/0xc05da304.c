@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Android Gadget 解绑配置：遍历全局 android_config 的 functions 链表，对每个已绑定函数调用其 unbind_config 回调（含参数）。
 // 名称：android_unbind_config
 // 地址：0xc05da304
 // 组件：Linux

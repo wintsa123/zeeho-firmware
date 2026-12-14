@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 STRM_BUF_Reset 的调用。
+// 功能：实现 SOBJ_STRM_BUF_Reset：清理、释放相关资源或注销对象；调用 STRM_BUF_Reset，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SOBJ_STRM_BUF_Reset
 // 地址：0x1db34
 // 组件：libpregine.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的刷新路径（fuse_flush_writepages），调用 fuse_send_writepage。
+// 功能：刷新 inode 排队的写页请求：当允许写回且 inode+0x168 队列非空时，逐个摘链并以 inode 当前大小范围调用 fuse_send_writepage。
 // 名称：fuse_flush_writepages
 // 地址：0xc04e6268
 // 组件：Linux

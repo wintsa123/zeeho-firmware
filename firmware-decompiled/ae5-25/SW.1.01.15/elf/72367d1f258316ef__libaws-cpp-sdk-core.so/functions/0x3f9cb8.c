@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_set_body_stream、shared_ptr 的调用。
+// 功能：设置请求体（std::istream 重载）：先清空旧 body，非空时用 MakeShared 创建 StdIOStreamInputStream 包装器并保存到成员，再调用 InputStream 重载把底层流交给 C 消息。
 // 名称：SetBody
 // 地址：0x3f9cb8
 // 组件：libaws-cpp-sdk-core.so

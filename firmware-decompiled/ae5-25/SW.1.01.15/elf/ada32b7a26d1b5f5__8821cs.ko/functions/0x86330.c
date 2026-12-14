@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_wpas_info：查询、读取或获取所需数据；调用 fi、android、printk、seq_printf，使用字符串 "w1.fi (0)"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_wpas_info
 // 地址：0x86330
 // 组件：8821cs.ko

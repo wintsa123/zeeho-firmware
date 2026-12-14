@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_new 的调用。
+// 功能：实现 PKCS7_ENCRYPT_new：转换、编码或序列化数据；调用 ASN1_item_new，返回处理结果。
 // 名称：PKCS7_ENCRYPT_new
 // 地址：0x1bb5fc
 // 组件：libECSDK.so

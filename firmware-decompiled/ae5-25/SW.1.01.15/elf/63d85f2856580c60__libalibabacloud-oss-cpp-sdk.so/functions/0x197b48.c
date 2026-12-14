@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<AlibabaCloud::OSS::HttpRequest,std::allocator<AlibabaCloud::OSS::HttpRequest>,Ali…：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。
 // 名称：allocate_shared<AlibabaCloud::OSS::HttpRequest,std::allocator<AlibabaCloud::OSS::HttpRequest>,AlibabaCloud::OSS::Http::Method&>
 // 地址：0x197b48
 // 组件：libalibabacloud-oss-cpp-sdk.so

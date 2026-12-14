@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoll 的调用。
+// 功能：StringUtils::ConvertToInt64(const char*)：空指针返回 0，否则调用 atoll 解析并返回 long long。
 // 名称：ConvertToInt64
 // 地址：0x34c81e
 // 组件：libaws-cpp-sdk-core.so

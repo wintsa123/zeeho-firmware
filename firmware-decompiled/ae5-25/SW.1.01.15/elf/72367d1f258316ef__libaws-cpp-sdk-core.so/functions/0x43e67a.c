@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_write_be24 的调用。
+// 功能：写出 9 字节 HTTP/2 帧头：24 位长度、8 位类型、8 位标志和 32 位流 ID，并断言全部写入成功
 // 名称：FUN_0043e67a
 // 地址：0x43e67a
 // 组件：libaws-cpp-sdk-core.so

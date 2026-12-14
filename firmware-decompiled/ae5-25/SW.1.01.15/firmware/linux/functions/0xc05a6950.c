@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、blk_get_request 的调用。
+// 功能：sg 写命令公共实现：分配请求对象，获取块请求并设置为 pass-through，拷贝用户 CDB 与数据（支持 iov 与间接缓冲），设置超时并提交块层，处理错误与自动 PM。
 // 名称：sg_common_write.constprop.0
 // 地址：0xc05a6950
 // 组件：Linux

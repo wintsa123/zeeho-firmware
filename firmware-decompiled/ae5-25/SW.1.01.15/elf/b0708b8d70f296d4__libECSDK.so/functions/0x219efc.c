@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 CMS_RecipientInfo_kekri_get0_id：查询、读取或获取所需数据；调用 ERR_put_error，使用字符串 "cms_env.c"，并访问全局量 LAB_00219f5e，根据条件分支处理。
 // 名称：CMS_RecipientInfo_kekri_get0_id
 // 地址：0x219efc
 // 组件：libECSDK.so

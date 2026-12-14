@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_splice_bits 的调用。
+// 功能：TCP splice 读取时使用的 recv_actor 回调：把 skb 数据经 skb_splice_bits 拼接到管道页。
 // 名称：tcp_splice_data_recv
 // 地址：0xc065bf04
 // 组件：Linux

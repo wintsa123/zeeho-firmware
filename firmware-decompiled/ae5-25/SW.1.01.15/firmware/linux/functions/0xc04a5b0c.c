@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_vfsmnt、mount_fs 的调用。
+// 功能：vfs_kern_mount 的主体：分配 vfsmount 后调用 mount_fs 获取根 dentry 并填充 superblock/flags/root/devname，处理 MNT_INTERNAL 等标志；失败时释放 mount 并返回错误指针。
 // 名称：vfs_kern_mount.part.0
 // 地址：0xc04a5b0c
 // 组件：Linux

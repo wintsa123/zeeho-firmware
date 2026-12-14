@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtBdAddrEq 的调用。
+// 功能：实现 dm_acl_lp_write_always_master_devices_req：设置、写入或发送数据；调用 CsrPmemAlloc、CsrBtBdAddrEq、CsrPmemFree、__stack_chk_fail、DM_SendMessage，操作全局量 DAT_0047f35c、LAB_0025eb08，根据条件分支处理，包含循环遍历。
 // 名称：dm_acl_lp_write_always_master_devices_req
 // 地址：0x25ea64
 // 组件：libGbtsTask.so

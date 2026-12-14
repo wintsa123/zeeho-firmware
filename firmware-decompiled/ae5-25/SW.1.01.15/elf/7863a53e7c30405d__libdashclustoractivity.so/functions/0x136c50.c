@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DialogConnect slot_callProcessingTimeOut 中可见请求重绘。
+// 功能：DialogConnect::slot_callProcessingTimeOut：定时刷新通话时长：BtPhone 对象为空时取 shared_null，否则调用 Api_BtPhone::api_getCalltime 取计时字符串替换 this+0x70，再经 QString::right 截取后存回；随后打印 Api_BtPhone 单例 +0x84/+0x88/+0x8c 三个 QString 字段并刷新界面。
 // 名称：slot_callProcessingTimeOut
 // 地址：0x136c50
 // 组件：libdashclustoractivity.so

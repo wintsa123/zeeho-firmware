@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、std::__cxx11::string::_M_create、memcpy，操作全局量 LAB_00010ec6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010ea0
 // 地址：0x10ea0
 // 组件：protoc

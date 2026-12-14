@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module、mutex_lock 的调用。
+// 功能：获取并锁住diag handler：查handlers表，缺失时以net-pf-%d-proto-%d-type-%d-%d请求模块并mutex_lock。
 // 名称：inet_diag_lock_handler
 // 地址：0xc0687744
 // 组件：Linux

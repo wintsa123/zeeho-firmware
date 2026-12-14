@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_credentials_new_anonymous 的调用。
+// 功能：创建匿名凭证提供者：分配提供者结构、创建匿名凭证、初始化基础虚表并保存用户设置的回调与上下文。
 // 名称：aws_credentials_provider_new_anonymous
 // 地址：0x411116
 // 组件：libaws-cpp-sdk-core.so

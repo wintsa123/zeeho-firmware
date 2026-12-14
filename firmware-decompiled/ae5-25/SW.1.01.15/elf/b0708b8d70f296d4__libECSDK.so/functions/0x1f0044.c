@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、OBJ_txt2obj 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、OBJ_txt2obj、ERR_put_error、ERR_add_error_data、X509V3_get_value_int，使用字符串 "language"，并访问全局量 LAB_001f0368，根据条件分支处理。
 // 名称：FUN_001f0044
 // 地址：0x1f0044
 // 组件：libECSDK.so

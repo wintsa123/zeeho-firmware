@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_MapUserMemory、gcoHAL_GetHardwareType 的调用。
+// 功能：实现 gcoSURF_MapUserSurface：处理相关业务逻辑；调用 gcoHAL_MapUserMemory、gcoHAL_GetHardwareType、FUN_00037b3c、FUN_000378e0、FUN_00020638，操作全局量 DAT_00055534、LAB_00020b22，根据条件分支处理，读写参数对象字段。
 // 名称：gcoSURF_MapUserSurface
 // 地址：0x20b00
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00273d50。
+// 功能：实现 SIGH_SignalQueueEmptyWithCid：执行同步、等待或加解锁操作；调用 FUN_00273d50、__stack_chk_fail，操作全局量 LAB_0027444a，根据条件分支处理，包含循环遍历。
 // 名称：SIGH_SignalQueueEmptyWithCid
 // 地址：0x274424
 // 组件：libGbtsTask.so

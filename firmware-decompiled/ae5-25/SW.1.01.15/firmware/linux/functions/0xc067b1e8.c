@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_recv_error 的调用。
+// 功能：IPv4套接字接收错误队列消息：转调ip_recv_error从sk_error_queue取错误并拷贝控制信息给用户。
 // 名称：inet_recv_error
 // 地址：0xc067b1e8
 // 组件：Linux

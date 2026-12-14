@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的归还路径（fuse_conn_put），调用 fuse_request_free。
+// 功能：递减 FUSE 连接引用计数：归零时释放预留给 forget 队列的请求对象并调用连接 destroy 回调；此函数带跳转目标未完全恢复告警。
 // 名称：fuse_conn_put
 // 地址：0xc04e778c
 // 组件：Linux

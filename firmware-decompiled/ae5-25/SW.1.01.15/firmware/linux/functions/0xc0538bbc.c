@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：只释放 flex_array 的分页 parts 存储而不释放结构体本身：遍历 parts 槽位并对每个已分配页调用 kfree。
 // 名称：flex_array_free_parts
 // 地址：0xc0538bbc
 // 组件：Linux

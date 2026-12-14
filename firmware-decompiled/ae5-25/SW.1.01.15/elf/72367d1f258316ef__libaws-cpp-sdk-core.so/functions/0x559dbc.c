@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：通用内存重分配：校验分配器与回调，新大小为0时释放并置空，否则优先走 mem_realloc 回调或 acquire/copy/release，失败返回错误。
 // 名称：aws_mem_realloc
 // 地址：0x559dbc
 // 组件：libaws-cpp-sdk-core.so

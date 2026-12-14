@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RideInfo_t 的调用。
+// 功能：删除 RideInfo_t 指针区间：逆序取出指针，非空时调用 RideInfo_t 析构并按 0x2c 字节 operator_delete。
 // 名称：FUN_0012adb2
 // 地址：0x12adb2
 // 组件：libdashclustoractivity.so

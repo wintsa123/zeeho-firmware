@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmp_reply_constprop_0 的调用。
+// 功能：处理 ICMP Echo 请求：基于请求报文构造回显应答，复制标识、序号与负载后调用 icmp_reply 发送，并返回 1 表示已消费报文。
 // 名称：icmp_echo
 // 地址：0xc0677264
 // 组件：Linux

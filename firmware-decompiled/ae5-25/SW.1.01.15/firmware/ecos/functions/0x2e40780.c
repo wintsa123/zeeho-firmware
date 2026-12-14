@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(unaff_gp + 0xec8) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3bf94、FUN_ram_02e6869e、Type，使用字符串 "[Disp][%s:%d] VENC::Invalid HDMI Frame Type (…"，并访问全局量 LAB_ram_02e407ce，按多分支选择处理路径。
 // 名称：FUN_ram_02e40780
 // 地址：0x2e40780
 // 组件：eCos

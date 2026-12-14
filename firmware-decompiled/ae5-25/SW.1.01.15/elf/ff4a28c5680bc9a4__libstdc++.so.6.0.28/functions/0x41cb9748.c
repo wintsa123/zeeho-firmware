@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtoul 的调用。
+// 功能：实现 _M_error：中止执行流程或报告断言失败；调用 __gnu_debug::_Error_formatter::_M_error、getenv、strtoul、sprintf、FUN_41cb86b0，使用字符串 "GLIBCXX_DEBUG_MESSAGE_LENGTH"，并访问全局量 LAB_41cb97a6，按多分支选择处理路径。
 // 名称：_M_error
 // 地址：0x41cb9748
 // 组件：libstdc++.so.6.0.28

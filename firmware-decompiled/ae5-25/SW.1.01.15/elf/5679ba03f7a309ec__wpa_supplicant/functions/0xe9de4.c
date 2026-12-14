@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000252ba、FUN_000dd230、FUN_000dc892、FUN_000204c8、FUN_000c863e，使用字符串 "nl80211: Failed to receive consistent scan re…"，并访问全局量 LAB_000e9e14，根据条件分支处理。
 // 名称：FUN_000e9de4
 // 地址：0xe9de4
 // 组件：wpa_supplicant

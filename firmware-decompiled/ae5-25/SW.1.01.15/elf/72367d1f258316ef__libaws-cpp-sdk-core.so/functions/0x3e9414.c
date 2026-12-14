@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator、basic_string 的调用。
+// 功能：在库初始化时创建并缓存默认错误消息“Failed to parse JSON”与空字符串成功消息，保存到 s_errorMessage 和 s_okMessage 两个 unique_ptr。
 // 名称：OnLibraryInit
 // 地址：0x3e9414
 // 组件：libaws-cpp-sdk-core.so

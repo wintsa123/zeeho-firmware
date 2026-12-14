@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_device、usb_match_one_id_intf 的调用。
+// 功能：组合匹配：先调用 usb_match_device 匹配设备部分，再用 usb_match_one_id_intf 匹配接口部分，两者都匹配才返回真。
 // 名称：usb_match_one_id
 // 地址：0xc05c40a8
 // 组件：Linux

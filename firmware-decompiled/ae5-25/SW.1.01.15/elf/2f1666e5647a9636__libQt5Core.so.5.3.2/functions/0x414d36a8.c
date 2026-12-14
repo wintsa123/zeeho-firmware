@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 qBadAlloc：构造异常对象并抛出异常；调用 __cxa_allocate_exception、__cxa_throw，返回处理结果。
 // 名称：qBadAlloc
 // 地址：0x414d36a8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0009f8a8、av_log、abort、av_mallocz、FUN_00052000，使用字符串 "table size %i does not match needed %i "，并访问全局量 DAT_004556f0，根据条件分支处理。
 // 名称：FUN_0003b688
 // 地址：0x3b688
 // 组件：libavcodec.so.56.13.100

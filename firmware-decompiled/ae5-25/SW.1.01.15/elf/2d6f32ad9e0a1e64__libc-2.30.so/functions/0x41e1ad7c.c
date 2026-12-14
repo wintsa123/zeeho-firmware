@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：实现 herror：处理相关业务逻辑；调用 strlen、coprocessor_movefromRt、hstrerror、FUN_41d88d10，使用字符串 " "，并访问全局量 DAT_41e476f8，根据条件分支处理。
 // 名称：herror
 // 地址：0x41e1ad7c
 // 组件：libc-2.30.so

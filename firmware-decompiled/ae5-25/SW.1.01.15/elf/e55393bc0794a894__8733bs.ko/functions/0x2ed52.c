@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _alloc_mgtxmitframe、printk 的调用。
+// 功能：实现 issue_p2p_GO_request：处理相关业务逻辑；调用 memset、_alloc_mgtxmitframe、printk、update_mgntframe_attrib、_rtw_memset，使用字符串 "%s%sRTW: [%s] In "，根据条件分支处理，包含循环遍历。
 // 名称：issue_p2p_GO_request
 // 地址：0x2ed52
 // 组件：8733bs.ko

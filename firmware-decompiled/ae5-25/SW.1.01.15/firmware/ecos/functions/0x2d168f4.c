@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d10b6c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d10b6c、FUN_ram_02d168a4、FUN_ram_02d60152、FUN_ram_02e6c0a2，使用字符串 "DvdgoCommand"，并访问全局量 DAT_ram_02e75c80，根据条件分支处理。
 // 名称：FUN_ram_02d168f4
 // 地址：0x2d168f4
 // 组件：eCos

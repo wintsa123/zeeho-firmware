@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、get_device 的调用。
+// 功能：将 RTC 设备注册为 alarmtimer 的后端：关中断检查现有 rtc 设备，增加设备引用并保存到 alarmtimer 全局指针。
 // 名称：alarmtimer_rtc_add_device
 // 地址：0xc044de1c
 // 组件：Linux

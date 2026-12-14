@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_printf、getNextParam_constprop_0 的调用。
+// 功能：解析 Sunplus MON 调试命令字符串，支持 lreg/wreg/lw/sw/task/exit 命令，分别调用寄存器打印、寄存器写、物理内存查看与写入、任务信息查看，未知命令打印帮助。
 // 名称：executeCmd.constprop.0
 // 地址：0xc0419798
 // 组件：Linux

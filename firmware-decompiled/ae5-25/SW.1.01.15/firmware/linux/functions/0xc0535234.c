@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 special_hex_number 的调用。
+// 功能：输出 net_device 的位标志（如 priv_flags/features）为十六进制
 // 名称：netdev_bits
 // 地址：0xc0535234
 // 组件：Linux

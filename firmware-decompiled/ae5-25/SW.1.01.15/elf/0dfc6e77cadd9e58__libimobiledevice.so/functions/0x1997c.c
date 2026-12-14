@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instproxy_status_get_current_list、debug_info_real 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 instproxy_status_get_current_list、debug_info_real、plist_array_get_item、plist_copy、plist_array_append_item，使用字符串 "instproxy_append_current_list_to_result_cb"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001997c
 // 地址：0x1997c
 // 组件：libimobiledevice.so

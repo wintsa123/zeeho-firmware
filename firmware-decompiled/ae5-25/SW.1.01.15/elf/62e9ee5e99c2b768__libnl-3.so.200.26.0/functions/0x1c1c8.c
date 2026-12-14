@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_get_proto 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 nlmsg_hdr、fprintf、nlmsg_get_proto、nl_cache_ops_associate_safe、nl_nlmsgtype2str，使用字符串 ".nlmsg_len = %d "，根据条件分支处理。
 // 名称：FUN_0001c1c8
 // 地址：0x1c1c8
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput_part_0 的调用。
+// 功能：dput 入口：若 dentry 为 NULL 直接返回；读取引用计数为 1 时跳转慢路径，否则用 lockref_put_return 快速递减。
 // 名称：dput
 // 地址：0xc04a0ff4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_power_cfg、printk 的调用。
+// 功能：I2CM 电源域开关：调用 sp_power_cfg(0x1a, 开关) 配置 I2CM 模块电源，失败时打印错误日志。
 // 名称：_sp_i2cm_psu_power.part.0
 // 地址：0xc05ee56c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 x_Adjust：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::x_Adjust，操作全局量 LAB_0018c1c8、LAB_0018c1a8，根据条件分支处理，包含循环遍历。
 // 名称：x_Adjust
 // 地址：0x18c17c
 // 组件：libECSDK.so

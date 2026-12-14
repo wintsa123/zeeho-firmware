@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_000409d8、FUN_0001e62c、get_log_level、__android_log_print，使用字符串 "resampler_new unknown type:%d"，并访问全局量 DAT_00088cf8，根据条件分支处理。
 // 名称：FUN_00040b8c
 // 地址：0x40b8c
 // 组件：gocsdk

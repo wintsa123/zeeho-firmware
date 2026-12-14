@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 65 · 未确认 15 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 65 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/glib-genmarshal`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x8f54](functions/0x8f54.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x8d24](functions/0x8d24.c) 调用 FUN\_00008f90 并返回其结果。
-- [0x8f90](functions/0x8f90.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x9088](functions/0x9088.c) 内部函数：作为内部辅助例程执行数据处理；调用 fputc、fwrite、g\_marshal\_value\_peek\_boolean、g\_value\_get\_boolean、g\_marshal\_value\_peek\_char，使用字符串 "#ifdef G\_ENABLE\_DEBUG "，并访问全局量 DAT\_00016ee8。
+- [0x95ac](functions/0x95ac.c) 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、strcmp，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT\_0000e53c，根据条件分支处理。
 
 ## 调用线索
 

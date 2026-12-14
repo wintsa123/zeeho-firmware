@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock、abort_creds 的调用。
+// 功能：释放 bprm 结构：未提交的凭据用 abort_creds 释放并解锁 cred_guard_mutex，file 引用递减、双缓冲 interp 名称释放，最后 kfree bprm
 // 名称：free_bprm
 // 地址：0xc0496388
 // 组件：Linux

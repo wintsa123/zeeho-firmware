@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock、cont_flush_part_0 的调用。
+// 功能：追加续行到 printk continuation 缓冲：记录调用者与时间戳，若级别/调用者变化或缓冲将满则先 cont_flush，再把新文本拼入。
 // 名称：cont_add
 // 地址：0xc043c77c
 // 组件：Linux

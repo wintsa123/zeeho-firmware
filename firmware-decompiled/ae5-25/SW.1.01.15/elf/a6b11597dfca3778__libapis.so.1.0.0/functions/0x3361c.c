@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：OTAControl::demo_bootstrap_recv_handler()：bootstrap 接收回调，类型 1 时分配并复制返回的字符串字段与 16 位长度，类型 2 打印 NOTIFY 日志，类型 0 保存状态码。
 // 名称：demo_bootstrap_recv_handler
 // 地址：0x3361c
 // 组件：libapis.so.1.0.0

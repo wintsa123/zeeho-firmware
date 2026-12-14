@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrQueueLength：检查条件或比较数据并返回判断结果；调用 block，包含循环遍历。
 // 名称：CsrQueueLength
 // 地址：0x2b5fb8
 // 组件：libGbtsTask.so

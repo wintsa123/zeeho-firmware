@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet_hash、__local_bh_enable_ip 的调用。
+// 功能：把IPv6 TCP套接字加入哈希表：关闭BH后调用__inet_hash。
 // 名称：inet6_hash
 // 地址：0xc06bf9c4
 // 组件：Linux

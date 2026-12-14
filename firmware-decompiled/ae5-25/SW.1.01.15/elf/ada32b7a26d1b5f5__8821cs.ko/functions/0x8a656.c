@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sta_traffic_info 的调用。
+// 功能：实现 proc_get_sta_tp_info：查询、读取或获取所需数据；调用 rtw_sta_traffic_info，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：proc_get_sta_tp_info
 // 地址：0x8a656
 // 组件：8821cs.ko

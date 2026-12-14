@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、IsDigit 的调用。
+// 功能：解析十进制自然数字符串到 int：要求非空且首字符为数字，用 strtoull 并检查完全消费、errno 及 int 范围。
 // 名称：ParseNaturalNumber<int>
 // 地址：0xbf5cc
 // 组件：libtesting-resources.so

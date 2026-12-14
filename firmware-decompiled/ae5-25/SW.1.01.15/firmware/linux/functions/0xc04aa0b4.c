@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_cache_page_write_begin、__memzero 的调用。
+// 功能：写开始 write_begin 实现：调用 grab_cache_page_write_begin 取得或分配 page cache 页并存入 *param_7，失败返回 -ENOMEM；若页已是 uptodate 直接返回；非整页写入时把未覆盖的前后区间用 __memzero 清零并 flush_dcache_page，返回 0。
 // 名称：simple_write_begin
 // 地址：0xc04aa0b4
 // 组件：Linux

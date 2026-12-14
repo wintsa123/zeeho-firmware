@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：语言设置页初始化：构造语言列表项并初始化列表视图，注册 IPC setItem1 更新信号，含 English 项。
 // 名称：Init
 // 地址：0x141610
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 流式输出 int：将整数写入文本流并调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x41f98548
 // 组件：libappframework.so.1.0.0

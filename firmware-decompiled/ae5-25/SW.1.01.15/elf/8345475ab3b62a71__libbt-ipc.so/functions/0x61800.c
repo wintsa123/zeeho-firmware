@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_len 的调用。
+// 功能：将 SDP 序列迭代器推进到下一个数据元素。
 // 名称：des_iterator_next
 // 地址：0x61800
 // 组件：libbt-ipc.so

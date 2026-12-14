@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_000204c8、p、abort，使用字符串 "wpabuf %p (size=%lu used=%lu) overflow len=%l…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00020f7a
 // 地址：0x20f7a
 // 组件：wpa_supplicant

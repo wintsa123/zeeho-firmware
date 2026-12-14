@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、ft_mem_realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 SBORROW4、ft_mem_realloc，操作全局量 LAB_000417d8、LAB_000417e8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000416ec
 // 地址：0x416ec
 // 组件：libfreetype.so.6.11.1

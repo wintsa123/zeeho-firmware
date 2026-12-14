@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、memcpy 的调用。
+// 功能：实现 xsgetn：处理相关业务逻辑；调用 std::filebuf::xsgetn、__throw_bad_cast、memcpy、__throw_ios_failure、streambuf::xsgetn，使用字符串 "basic_filebuf::xsgetn error reading the file"，并访问全局量 LAB_0026a9e8，根据条件分支处理。
 // 名称：xsgetn
 // 地址：0x26a998
 // 组件：libECSDK.so

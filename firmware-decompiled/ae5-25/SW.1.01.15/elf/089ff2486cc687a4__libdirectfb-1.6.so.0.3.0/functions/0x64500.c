@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_ref_up 的调用。
+// 功能：实现 IDirectFBSurface_Construct：处理相关业务逻辑；调用 direct_calloc、fusion_ref_up、direct_free、fusion_ref_down、pthread_mutex_lock，操作全局量 LAB_00064a06、LAB_00060868_1，根据条件分支处理，包含循环遍历。
 // 名称：IDirectFBSurface_Construct
 // 地址：0x64500
 // 组件：libdirectfb-1.6.so.0.3.0

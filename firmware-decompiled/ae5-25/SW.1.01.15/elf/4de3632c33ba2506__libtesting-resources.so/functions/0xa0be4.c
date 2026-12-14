@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::death_test_factory 的调用。
+// 功能：DeathTest::Create 静态入口：通过全局 UnitTestImpl 的 death_test_factory 虚调用实际工厂创建死亡测试对象。
 // 名称：Create
 // 地址：0xa0be4
 // 组件：libtesting-resources.so

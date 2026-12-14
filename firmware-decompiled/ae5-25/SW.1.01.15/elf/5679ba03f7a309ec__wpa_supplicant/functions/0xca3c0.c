@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、FUN_000d57ce，使用字符串 "Invalid scan interval %d"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ca3c0
 // 地址：0xca3c0
 // 组件：wpa_supplicant

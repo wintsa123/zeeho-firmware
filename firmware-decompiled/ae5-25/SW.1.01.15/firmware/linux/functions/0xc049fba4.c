@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、prepend_name 的调用。
+// 功能：从 dentry/mount 向上逐级把路径名拼入缓冲：每级先 prepend_name 写“/”与名字，到挂载根时切换到 mnt_parent 的 mountpoint 继续，直到进程根或全局根；供 d_path/__d_path 使用。
 // 名称：prepend_path
 // 地址：0xc049fba4
 // 组件：Linux

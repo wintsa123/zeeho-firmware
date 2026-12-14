@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、strlen 的调用。
+// 功能：实现 PE_FILE_SetSubtitleData：设置、写入或发送数据；调用 malloc、memcpy、strlen、__android_log_print、totalStrLen，使用字符串 "FilePlayerIPC"，并访问全局量 LAB_00019536，根据条件分支处理。
 // 名称：PE_FILE_SetSubtitleData
 // 地址：0x193f8
 // 组件：libpregine.so

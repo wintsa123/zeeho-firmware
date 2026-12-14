@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、EVP_CIPHER_CTX_get_cipher_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_cipher、EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_encrypting、ERR_put_error、CRYPTO_free，使用字符串 "crypto/engine/eng_devcrypto.c"，并访问全局量 LAB_000fc286，按多分支选择处理路径。
 // 名称：FUN_000fc140
 // 地址：0xfc140
 // 组件：libcrypto.so.1.1

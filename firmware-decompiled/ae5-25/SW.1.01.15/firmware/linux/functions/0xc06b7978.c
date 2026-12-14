@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__local_bh_enable_ip 的调用。
+// 功能：接收并解析IPv6目的选项头：拉取扩展头长度后调用ip6_parse_tlv逐项处理，失败释放skb并返回错误。
 // 名称：ipv6_destopt_rcv
 // 地址：0xc06b7978
 // 组件：Linux

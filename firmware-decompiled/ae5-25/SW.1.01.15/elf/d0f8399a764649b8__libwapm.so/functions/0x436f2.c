@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ReleaseLockExclusive：清理、释放相关资源或注销对象；调用 webrtc::RWLockPosix::ReleaseLockExclusive，操作全局量 LAB_00025a44，返回处理结果。
 // 名称：ReleaseLockExclusive
 // 地址：0x436f2
 // 组件：libwapm.so

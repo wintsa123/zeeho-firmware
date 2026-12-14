@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 calc_sbc_frame_len：处理相关业务逻辑；调用 block、LZCOUNT，根据条件分支处理，读写参数对象字段。
 // 名称：calc_sbc_frame_len
 // 地址：0x14fcdc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupRearFilter::reutrnBtnClicked、QtPrivate::RefCount::ref 的调用。
+// 功能：SetupRearFilter 信号分发器：case0 returnBtnClicked、case1 clickTop(QString)、case2 clickType(QString)、case3 clickMethod(QString)、case4 clickSlope(QString)、case5 clickPhase(QString)、case6 slopeChange(int)、case7 adjustPointChange(int,int)。
 // 名称：FUN_000a70fe
 // 地址：0xa70fe
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为栈叠块设备初始化宽松 limits：将各项上限设为可接受下层设备的最大值，关闭需由下层继承的约束，供后续 blk_stack_limits 合并。
 // 名称：blk_set_stacking_limits
 // 地址：0xc051d994
 // 组件：Linux

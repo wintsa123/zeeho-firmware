@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::hasProperty、QTextFormat::boolProperty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextFormat::hasProperty、QTextFormat::boolProperty、QTextFormat::intProperty，操作全局量 LAB_41b18bc0、LAB_41b18bc6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b18b8a
 // 地址：0x41b18b8a
 // 组件：libQt5Gui.so.5.3.2

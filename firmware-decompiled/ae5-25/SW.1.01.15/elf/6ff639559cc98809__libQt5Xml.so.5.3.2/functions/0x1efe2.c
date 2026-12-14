@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nextSibling、isNull 的调用。
+// 功能：实现 nextSiblingElement：处理相关业务逻辑；调用 QDomNode::nextSiblingElement、nextSibling、isNull、QDomNode、QDomElement::QDomElement，操作全局量 LAB_0001f036，根据条件分支处理，包含循环遍历。
 // 名称：nextSiblingElement
 // 地址：0x1efe2
 // 组件：libQt5Xml.so.5.3.2

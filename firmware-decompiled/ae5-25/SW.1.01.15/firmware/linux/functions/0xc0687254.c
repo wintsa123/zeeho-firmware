@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet_lookup_established、__inet_lookup_listener 的调用。
+// 功能：按sockaddr查找单个icsk：解析地址族，调用__inet_lookup_established/__inet_lookup_listener（或IPv6版本），校验cookie后返回socket。
 // 名称：inet_diag_find_one_icsk
 // 地址：0xc0687254
 // 组件：Linux

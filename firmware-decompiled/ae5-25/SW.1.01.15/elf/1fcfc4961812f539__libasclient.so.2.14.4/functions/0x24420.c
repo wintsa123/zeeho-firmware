@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioRingBuffer::getFreeSize 的调用。
+// 功能：实现 bytesFree：清理、释放相关资源或注销对象；调用 ClientSink::bytesFree、pthread_mutex_lock、pthread_mutex_unlock、AudioRingBuffer::getFreeSize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：bytesFree
 // 地址：0x24420
 // 组件：libasclient.so.2.14.4

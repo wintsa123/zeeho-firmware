@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnumGenerator::GenerateMethods、GenerateClassMethods 的调用。
+// 功能：实现 GenerateClassMethods：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateClassMethods、EnumGenerator::GenerateMethods、google::protobuf::io::Printer::Print、FieldGeneratorMap::get、ClassName_abi_cxx11_，使用字符串 "const int $classname$::$consta…
 // 名称：GenerateClassMethods
 // 地址：0x4e1a8
 // 组件：libprotoc.so.8.0.0

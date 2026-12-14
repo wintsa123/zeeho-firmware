@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：errata 收尾：完成 ACTLR 配置并返回合并 v7_crval 的控制寄存器值
 // 名称：__errata_finish
 // 地址：0xc0415002
 // 组件：Linux

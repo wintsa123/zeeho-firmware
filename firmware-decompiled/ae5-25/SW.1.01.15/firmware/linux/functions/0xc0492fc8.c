@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的复制路径（vfs_copy_file_range），调用 rw_verify_area、mnt_want_write_file、do_splice_direct。
+// 功能：复制文件范围 vfs_copy_file_range：校验文件类型、同文件/偏移与只读条件，rw_verify_area 后调用 f_op->copy_file_range，缺省回退 do_splice_direct，并触发 fsnotify 修改事件
 // 名称：vfs_copy_file_range
 // 地址：0xc0492fc8
 // 组件：Linux

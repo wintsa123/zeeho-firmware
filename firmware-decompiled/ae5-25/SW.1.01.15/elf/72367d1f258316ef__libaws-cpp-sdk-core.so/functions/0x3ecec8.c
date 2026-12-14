@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<unsigned char>::allocate：断言内嵌 aws_allocator 非空后调用 aws_mem_acquire 申请 n 字节，供 Base64 输出向量使用。
 // 名称：allocate
 // 地址：0x3ecec8
 // 组件：libaws-cpp-sdk-core.so

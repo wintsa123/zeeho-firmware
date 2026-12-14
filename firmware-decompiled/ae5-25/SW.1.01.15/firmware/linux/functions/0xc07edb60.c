@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_sysctl_init、skb_init 的调用。
+// 功能：初始化 socket 基础层：注册网络 sysctl、创建 skb 与 sock_inode_cache 缓存、注册 sockfs 文件系统并挂载根实例，同时初始化 netfilter 子系统。
 // 名称：sock_init
 // 地址：0xc07edb60
 // 组件：Linux

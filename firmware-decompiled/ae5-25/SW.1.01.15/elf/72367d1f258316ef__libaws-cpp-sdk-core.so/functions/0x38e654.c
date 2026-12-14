@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、GetUnderlyingData 的调用。
+// 功能：AES-GCM FinalizeEncryption：调用 EVP_EncryptFinal_ex 并取出 EVP_CTRL_GCM_GET_TAG 认证标签，组合为密文+tag 结果返回。
 // 名称：FinalizeEncryption
 // 地址：0x38e654
 // 组件：libaws-cpp-sdk-core.so

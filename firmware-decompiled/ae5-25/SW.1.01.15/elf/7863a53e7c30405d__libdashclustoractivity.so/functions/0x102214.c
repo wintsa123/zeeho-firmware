@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_motor_temp：电机温度显示槽；0xff 显示 "--"，否则按 this+0x114 单位标志将 param-40 直接或经 swap::C_to_F 换算后格式化为字符串，经 vtable+0x1c8 更新界面。
 // 名称：slots_motor_temp
 // 地址：0x102214
 // 组件：libdashclustoractivity.so

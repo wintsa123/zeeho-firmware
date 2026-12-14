@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 position：处理相关业务逻辑；调用 QFunnyPlayerControl::position，操作全局量 LAB_000165d0，返回处理结果。
 // 名称：position
 // 地址：0x1717c
 // 组件：libprettymediaplayer.so.1.0.0

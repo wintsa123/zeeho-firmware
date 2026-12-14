@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：实现 avcodec_default_release_buffer：中止执行流程或报告断言失败；调用 av_log、abort、av_frame_unref，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：avcodec_default_release_buffer
 // 地址：0x33f768
 // 组件：libavcodec.so.56.13.100

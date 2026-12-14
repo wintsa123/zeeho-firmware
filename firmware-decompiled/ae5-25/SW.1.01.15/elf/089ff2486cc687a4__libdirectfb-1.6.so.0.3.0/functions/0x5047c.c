@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_input_device_set_keymap_entry：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3a9，返回处理结果。
 // 名称：dfb_input_device_set_keymap_entry
 // 地址：0x5047c
 // 组件：libdirectfb-1.6.so.0.3.0

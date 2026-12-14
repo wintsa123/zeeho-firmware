@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 blkid_tag_next：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x1a5284c，返回处理结果。
 // 名称：blkid_tag_next
 // 地址：0x1d5ec
 // 组件：libblkid.so.1.1.0

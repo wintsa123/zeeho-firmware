@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a47f8。
+// 功能：取得并清空标准输出捕获内容。
 // 名称：GetCapturedStdout[abi:cxx11]
 // 地址：0xa487c
 // 组件：libtesting-resources.so

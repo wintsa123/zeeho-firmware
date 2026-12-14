@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Glyph_Copy、FT_Outline_GetOutsideBorder 的调用。
+// 功能：实现 FT_Glyph_StrokeBorder：处理相关业务逻辑；调用 FT_Glyph_Copy、FT_Outline_GetOutsideBorder、FT_Stroker_ParseOutline、FT_Stroker_GetBorderCounts、FT_Outline_Done，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Glyph_StrokeBorder
 // 地址：0x20ac0
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、mutex_lock 的调用。
+// 功能：/proc/mtd 显示：输出表头 dev/size/erasesize/name，遍历 mtd idr 打印每个设备的编号、容量、擦除块大小与名称。
 // 名称：mtd_proc_show
 // 地址：0xc05a872c
 // 组件：Linux

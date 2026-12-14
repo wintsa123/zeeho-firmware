@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按位设置连接握手类型的扩展标志
 // 名称：FUN_004b18c4
 // 地址：0x4b18c4
 // 组件：libaws-cpp-sdk-core.so

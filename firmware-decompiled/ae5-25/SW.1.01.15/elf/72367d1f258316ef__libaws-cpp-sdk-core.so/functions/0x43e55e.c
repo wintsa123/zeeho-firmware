@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_write_be32 的调用。
+// 功能：向字节缓冲写入 PRIORITY 帧的 5 字节优先级描述：把流依赖 ID 与独占位合并成 big-endian 32 位，再写 1 字节权重
 // 名称：FUN_0043e55e
 // 地址：0x43e55e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<Aws::S3::Model::Rule*,Aws::S3::Model::Rule*,std::allocator<Aws::S3::Model::Rule>>：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::Rule> >、std::allocator<Aws::S3::Model::Rule>>、__niter_base<Aws::S3::Model::Rule*>。
 // 名称：__relocate_a<Aws::S3::Model::Rule*,Aws::S3::Model::Rule*,std::allocator<Aws::S3::Model::Rule>>
 // 地址：0x2fa970
 // 组件：libaws-cpp-sdk-s3.so

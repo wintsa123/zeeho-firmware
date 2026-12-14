@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QXmlAttributes::QXmlAttributes、QXmlNamespaceSupport::QXmlNamespaceSupport 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QXmlAttributes::QXmlAttributes、QXmlNamespaceSupport::QXmlNamespaceSupport、memset、operator_new、QXmlLocator::QXmlLocator，操作全局量 PTR_FUN_000299c4_1_0003ca74，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023fc4
 // 地址：0x23fc4
 // 组件：libQt5Xml.so.5.3.2

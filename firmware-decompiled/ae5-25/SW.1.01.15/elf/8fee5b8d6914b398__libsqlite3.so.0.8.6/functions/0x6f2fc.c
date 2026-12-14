@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sqlite3_strnicmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00060450、FUN_00060a38、FUN_00049f50、FUN_00057de0、FUN_00020c88，使用字符串 "sqlite_master"，并访问全局量 LAB_0006f30e，根据条件分支处理。
 // 名称：FUN_0006f2fc
 // 地址：0x6f2fc
 // 组件：libsqlite3.so.0.8.6

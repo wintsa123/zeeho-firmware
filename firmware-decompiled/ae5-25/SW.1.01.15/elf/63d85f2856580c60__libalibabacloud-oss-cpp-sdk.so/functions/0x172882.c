@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_001907e0。
+// 功能：实现 ListLiveChannel：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListLiveChannel、FUN_0017cf3a、FUN_001907e0，返回处理结果。
 // 名称：ListLiveChannel
 // 地址：0x172882
 // 组件：libalibabacloud-oss-cpp-sdk.so

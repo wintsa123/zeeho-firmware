@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CursorGetPosition：查询、读取或获取所需数据；调用 DirectFB::IWindowStack_Real::CursorGetPosition，操作全局量 LAB_0003064c，读写参数对象字段，返回处理结果。
 // 名称：CursorGetPosition
 // 地址：0x44e8c
 // 组件：libdirectfb-1.6.so.0.3.0

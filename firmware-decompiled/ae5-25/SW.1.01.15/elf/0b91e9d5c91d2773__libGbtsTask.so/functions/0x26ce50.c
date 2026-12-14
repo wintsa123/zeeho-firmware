@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_acl_is_connected 的调用。
+// 功能：实现 CHME_GetConHandleBdAddr：解析输入并执行相应处理流程；调用 dm_acl_find_by_tbdaddr_acl_type、dm_acl_is_connected、__stack_chk_fail，根据条件分支处理。
 // 名称：CHME_GetConHandleBdAddr
 // 地址：0x26ce50
 // 组件：libGbtsTask.so

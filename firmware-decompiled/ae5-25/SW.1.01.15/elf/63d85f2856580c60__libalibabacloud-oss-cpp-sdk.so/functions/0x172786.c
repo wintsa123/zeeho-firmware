@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018ffa0。
+// 功能：实现 PutLiveChannel：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::PutLiveChannel、FUN_0017cf3a、FUN_0018ffa0，返回处理结果。
 // 名称：PutLiveChannel
 // 地址：0x172786
 // 组件：libalibabacloud-oss-cpp-sdk.so

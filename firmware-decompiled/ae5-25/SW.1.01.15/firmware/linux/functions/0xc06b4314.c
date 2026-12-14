@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mld_in_v1_mode、mld_send_initial_cr_part_0 的调用。
+// 功能：IPv6地址DAD完成后恢复组播：MLDv1模式立即mld_send_initial_cr发报告，否则调用mld_dad_start_timer安排初始报告。
 // 名称：ipv6_mc_dad_complete
 // 地址：0xc06b4314
 // 组件：Linux

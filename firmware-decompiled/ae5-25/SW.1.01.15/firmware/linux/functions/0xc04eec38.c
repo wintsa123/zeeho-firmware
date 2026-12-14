@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的释放路径（yaffs_release_space），调用 yaffs_gross_lock、yaffs_gross_unlock。
+// 功能：文件写结束后的空间释放辅助：由 inode 取 yaffs_dev，获取并立即释放全局锁，当前无反链/空间处理逻辑。
 // 名称：yaffs_release_space
 // 地址：0xc04eec38
 // 组件：Linux

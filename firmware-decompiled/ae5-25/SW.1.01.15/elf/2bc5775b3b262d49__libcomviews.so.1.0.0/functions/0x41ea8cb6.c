@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_new2、QRinput_newMQR 的调用。
+// 功能：深拷贝 QRinput：复制版本/纠错及每个数据块内容到新链表。
 // 名称：QRinput_dup
 // 地址：0x41ea8cb6
 // 组件：libcomviews.so.1.0.0

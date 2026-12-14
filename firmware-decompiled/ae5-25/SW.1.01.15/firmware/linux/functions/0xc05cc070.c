@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、blk_queue_max_hw_sectors 的调用。
+// 功能：sysfs 写入 usb-storage 最大硬件扇区数并调用 blk_queue_max_hw_sectors 更新请求队列限制。
 // 名称：max_sectors_store
 // 地址：0xc05cc070
 // 组件：Linux

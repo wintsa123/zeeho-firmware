@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 86 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 86 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x113a0 → 0x11714 → 0x11fe8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x138dc → 0x138ec → 0x1182c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -87,18 +87,18 @@
 | [0x116f0](0x116f0.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11714](0x11714.c) | `FUN_00011714` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x117c4](0x117c4.c) | `_FINI_0` | ELF 退出清理，0x1c64c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x116d8 调用 \_\_cxa\_finalize，再调用 0x11714 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x1182c](0x1182c.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x11938](0x11938.c) | `FUN_00011938` | 功能未能确认；可见对 CRYPTO\_get\_new\_dynlockid 的调用。 | 待确认 | — |
-| [0x11954](0x11954.c) | `FUN_00011954` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x119dc](0x119dc.c) | `FUN_000119dc` | 功能未能确认；可见对 RSA\_get\_ex\_data、CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x11a3c](0x11a3c.c) | `FUN_00011a3c` | 功能未能确认；可见返回表达式 DAT\_0001c66c != 0。 | 待确认 | — |
-| [0x11be4](0x11be4.c) | `FUN_00011be4` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11d28](0x11d28.c) | `FUN_00011d28` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
+| [0x1182c](0x1182c.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001c1fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11938](0x11938.c) | `FUN_00011938` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_get\_new\_dynlockid，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11954](0x11954.c) | `FUN_00011954` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_free、ERR\_unload\_strings，操作全局量 DAT\_0001c650、DAT\_0001c49c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x119dc](0x119dc.c) | `FUN_000119dc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 RSA\_get\_ex\_data、CRYPTO\_free、RSA\_set\_ex\_data，操作全局量 DAT\_0001c4a0、DAT\_0001c658，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11a3c](0x11a3c.c) | `FUN_00011a3c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_0001c66c、DAT\_0001c65c，使用常量 0x400，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11be4](0x11be4.c) | `FUN_00011be4` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、ERR\_add\_error\_data，使用字符串 "e\_chil.c"，并访问全局量 DAT\_0001c66c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11d28](0x11d28.c) | `FUN_00011d28` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、bn\_expand2、ERR\_add\_error\_data，使用字符串 "e\_chil.c"，并访问全局量 DAT\_0001c66c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11fe8](0x11fe8.c) | `FUN_00011fe8` | 将调用转交给 FUN\_00011d28。 | 已注释 | — |
-| [0x124d4](0x124d4.c) | `FUN_000124d4` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x12cc8](0x12cc8.c) | `FUN_00012cc8` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1323c](0x1323c.c) | `FUN_0001323c` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x137e4](0x137e4.c) | `FUN_000137e4` | 功能未能确认；可见对 CRYPTO\_lock、RSA\_new 的调用。 | 待确认 | — |
-| [0x138dc](0x138dc.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x138ec](0x138ec.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x124d4](0x124d4.c) | `FUN_000124d4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DSO\_load、ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_bind\_func、CRYPTO\_get\_dynlock\_create\_callback，使用字符串 "nfhwcrhk"，并访问全局量 DAT\_0001c670，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12cc8](0x12cc8.c) | `FUN_00012cc8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、RSA\_get\_ex\_data、bn\_expand2、ERR\_add\_error\_data，使用字符串 "e\_chil.c"，并访问全局量 DAT\_0001c66c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1323c](0x1323c.c) | `FUN_0001323c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_malloc、RSA\_new\_method、RSA\_set\_ex\_data，使用字符串 "e\_chil.c"，并访问全局量 DAT\_0001c66c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x137e4](0x137e4.c) | `FUN_000137e4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN\_0001323c、CRYPTO\_lock、RSA\_new、RSA\_free、ERR\_get\_next\_error\_library，使用字符串 "e\_chil.c"，并访问全局量 DAT\_0001c654，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x138dc](0x138dc.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x138ec](0x138ec.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "chil"，并访问全局量 DAT\_0001c5d8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13bc4](0x13bc4.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

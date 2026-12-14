@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Any_data::_M_access<std::type_info_const*>、FUN_00191270、FUN_00191256、FUN_001912a8、FUN_001912e4，操作全局量 PTR_vtable_002729e4，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_001911a6
 // 地址：0x1911a6
 // 组件：libalibabacloud-oss-cpp-sdk.so

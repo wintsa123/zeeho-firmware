@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var、input_add_uevent_bm_var 的调用。
+// 功能：生成输入设备 uevent：输出 PRODUCT、PROP、MODALIAS 及各能力位图环境变量。
 // 名称：input_dev_uevent
 // 地址：0xc05e63f8
 // 组件：Linux

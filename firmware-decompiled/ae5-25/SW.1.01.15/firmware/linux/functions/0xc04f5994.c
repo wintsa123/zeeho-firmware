@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__memzero 的调用。
+// 功能：将 checkpoint 缓冲区刷入一个 chunk：取当前 checkpoint 块或新空闲块，设置块状态为 checkpoint(0x70)，写入 NAND 并递增计数，清零缓冲并重建 chunk 头；无可用块返回 0。
 // 名称：yaffs2_checkpt_flush_buffer
 // 地址：0xc04f5994
 // 组件：Linux

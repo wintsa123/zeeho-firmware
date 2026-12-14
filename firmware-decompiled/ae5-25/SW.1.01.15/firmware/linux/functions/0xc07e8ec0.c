@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key 的调用。
+// 功能：创建名为 crypto 的内核工作队列，用于异步执行加密算法与密钥相关任务。
 // 名称：crypto_wq_init
 // 地址：0xc07e8ec0
 // 组件：Linux

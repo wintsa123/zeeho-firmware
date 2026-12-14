@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dbus_signature_iter_init：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：dbus_signature_iter_init
 // 地址：0x4202915c
 // 组件：libdbus-1.so.3.8.12

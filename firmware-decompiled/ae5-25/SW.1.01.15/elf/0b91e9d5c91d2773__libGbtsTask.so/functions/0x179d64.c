@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtHfXStateCmSdsRegisterCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memcpy、__stack_chk_fail、CsrBtCmSdsRegisterReqExtSend、FUN_00179008，操作全局量 DAT_00313e2c、DAT_00313de0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfXStateCmSdsRegisterCfmHandler
 // 地址：0x179d64
 // 组件：libGbtsTask.so

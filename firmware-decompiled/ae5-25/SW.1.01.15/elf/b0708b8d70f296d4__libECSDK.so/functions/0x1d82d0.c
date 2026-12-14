@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 sk_new_null、sk_num、sk_value、sk_push、sk_free，使用字符串 "x_name.c"，并访问全局量 LAB_001d855a，根据条件分支处理。
 // 名称：FUN_001d82d0
 // 地址：0x1d82d0
 // 组件：libECSDK.so

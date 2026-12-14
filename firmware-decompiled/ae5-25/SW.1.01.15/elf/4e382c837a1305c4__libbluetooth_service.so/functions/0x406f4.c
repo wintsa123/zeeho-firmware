@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTPhoneBookCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTPhoneBookCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] Given pValue is NULL but event typ…
 // 名称：BTPhoneBookCbk
 // 地址：0x406f4
 // 组件：libbluetooth_service.so

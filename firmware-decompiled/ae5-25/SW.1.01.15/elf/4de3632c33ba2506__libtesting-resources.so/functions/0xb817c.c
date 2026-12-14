@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo 的调用。
+// 功能：销毁并释放 TestInfo 对象（调用析构后 operator delete），供测试套件析构遍历使用。
 // 名称：FUN_000b817c
 // 地址：0xb817c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TLS_client_method、SSL_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000571b4、FUN_00057120、FUN_00052d70、FUN_00020dc4、TLS_client_method，使用字符串 "No SSLv2 support"，并访问全局量 DAT_00063168，按多分支选择处理路径。
 // 名称：FUN_00053c14
 // 地址：0x53c14
 // 组件：libcurl.so

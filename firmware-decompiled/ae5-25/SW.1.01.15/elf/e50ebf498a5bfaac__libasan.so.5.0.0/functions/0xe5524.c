@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ed6e4、FUN_000e5490。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、IsPowerOfTwo、FUN_000e5490、FUN_000e5414，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e5524
 // 地址：0xe5524
 // 组件：libasan.so.5.0.0

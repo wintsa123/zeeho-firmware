@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformIntegrationPlugin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPlatformIntegrationPlugin::~QPlatformIntegrationPlugin，操作全局量 PTR_LAB_00018ce0_1_0002f9c0，返回处理结果。
 // 名称：FUN_00018dd0
 // 地址：0x18dd0
 // 组件：libqoffscreen.so

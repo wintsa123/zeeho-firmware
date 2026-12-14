@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connectImpl、Connection 的调用。
+// 功能：CustomFunction::slot_dialogInitConnect：从父对象的 DialogControl 取控件指针，连接其 CustomKey 信号到本对象 CustomKeyFunctionSet 槽（int,bool），并将控件指针保存到 this+0x2c。
 // 名称：slot_dialogInitConnect
 // 地址：0xba000
 // 组件：libdashclustoractivity.so

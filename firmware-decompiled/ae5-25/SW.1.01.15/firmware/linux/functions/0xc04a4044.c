@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree、kfree 的调用。
+// 功能：__free_fdtable：释放 fdtable 的 fd 数组、open_fds 位图（可能 vmalloc）以及 fdtable 结构本身。
 // 名称：__free_fdtable
 // 地址：0xc04a4044
 // 组件：Linux

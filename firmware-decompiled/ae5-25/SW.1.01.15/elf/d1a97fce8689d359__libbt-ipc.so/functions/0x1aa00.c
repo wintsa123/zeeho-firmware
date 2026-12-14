@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_Sco_COnnected 的调用。
+// 功能：实现 BTSrv_isScoAudioOn：检查条件或比较数据并返回判断结果；调用 is_Sco_COnnected、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_isScoAudioOn
 // 地址：0x1aa00
 // 组件：libbt-ipc.so

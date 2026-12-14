@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 InitLinkedList：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：InitLinkedList
 // 地址：0x157e60
 // 组件：libECSDK.so

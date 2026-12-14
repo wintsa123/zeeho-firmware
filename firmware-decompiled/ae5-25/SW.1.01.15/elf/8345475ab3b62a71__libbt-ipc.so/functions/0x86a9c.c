@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16ResW16 的调用。
+// 功能：更新模拟 AGC 的门限配置：由模式/最大增益推导门限和扩张参数。
 // 名称：WebRtcAgc_UpdateAgcThresholds
 // 地址：0x86a9c
 // 组件：libbt-ipc.so

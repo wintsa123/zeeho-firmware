@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__wb_update_bandwidth_constprop_0 的调用。
+// 功能：包装 __wb_update_bandwidth：构造 wb_domain 参数并更新 wb 写带宽与阈值。
 // 名称：wb_update_bandwidth
 // 地址：0xc046a480
 // 组件：Linux

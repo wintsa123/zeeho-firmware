@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、CARRY4 的调用。
+// 功能：发送 MLD 报文：构造 IPv6 头与 ICMPv6 MLD 负载、计算校验和，并通过 icmp6_dst_alloc 取得路由后输出。
 // 名称：mld_sendpack
 // 地址：0xc06b1310
 // 组件：Linux

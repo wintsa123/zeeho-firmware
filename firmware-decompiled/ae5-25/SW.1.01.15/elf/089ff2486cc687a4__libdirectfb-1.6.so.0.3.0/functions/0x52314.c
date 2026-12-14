@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_context_lock、dfb_layer_at 的调用。
+// 功能：实现 dfb_layer_context_set_configuration：设置、写入或发送数据；调用 dfb_layer_context_lock、dfb_layer_at、FUN_00050aac、dfb_layer_context_unlock、fusion_ref_up，使用字符串 "Core/Layers: Allocation of layer surface fail…"，并访问全局量 LAB_000523e4，根据条件分支处理。
 // 名称：dfb_layer_context_set_configuration
 // 地址：0x52314
 // 组件：libdirectfb-1.6.so.0.3.0

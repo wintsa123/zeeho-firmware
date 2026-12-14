@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：克隆 early data 配置结构并设置 PSK 的 ALPN 与 early data 上下文
 // 名称：FUN_004a980c
 // 地址：0x4a980c
 // 组件：libaws-cpp-sdk-core.so

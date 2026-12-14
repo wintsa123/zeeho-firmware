@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_l2h_th_ini 的调用。
+// 功能：实现 phydm_adaptivity_init：初始化、分配或创建对象并建立所需关联；调用 printk、phydm_set_l2h_th_ini、phydm_set_l2h_th_ini_carrier_sense、odm_set_bb_reg、phydm_set_edcca_threshold，使用字符串 "[%s] warning! "，并访问全局量 LAB_000db5a4，根据条件分支处理。
 // 名称：phydm_adaptivity_init
 // 地址：0xdb482
 // 组件：8821cs.ko

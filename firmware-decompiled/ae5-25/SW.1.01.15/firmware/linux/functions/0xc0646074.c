@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_alloc、sock_init_data 的调用。
+// 功能：创建 netlink socket 核心结构：sk_alloc 分配 sock、sock_init_data 初始化，按需初始化 cb_mutex 与 wait 队列，记录协议号并设置 sk_destruct 回调。
 // 名称：__netlink_create
 // 地址：0xc0646074
 // 组件：Linux

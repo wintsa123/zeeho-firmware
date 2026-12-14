@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_class_init），调用 __class_create。
+// 功能：创建 tty 设备类并设置其 devnode 回调（地址 0xc0551365），使 tty 设备节点按规则导出属性，返回类创建状态。
 // 名称：tty_class_init
 // 地址：0xc07ea524
 // 组件：Linux

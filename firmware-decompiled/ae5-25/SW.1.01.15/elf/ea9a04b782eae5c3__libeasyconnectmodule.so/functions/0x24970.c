@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：从 C 字符串构造 std::string：按 strlen 结果选择 SSO 内联缓冲或 _M_create 堆分配并复制内容。
 // 名称：FUN_00024970
 // 地址：0x24970
 // 组件：libeasyconnectmodule.so

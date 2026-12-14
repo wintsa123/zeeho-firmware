@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aiot_download_deinit、aiot_mqtt_disconnect 的调用。
+// 功能：OTAControl::deinitalOta()：停止 OTA：清运行标志，必要时 aiot_download_deinit、aiot_mqtt_disconnect、关闭文件 fp 并打印日志，返回 0。
 // 名称：deinitalOta
 // 地址：0x36fbc
 // 组件：libapis.so.1.0.0

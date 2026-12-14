@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNewCString、xmlXPathCastNodeSetToString 的调用。
+// 功能：实现 xmlXPathConvertString：转换、编码或序列化数据；调用 xmlXPathNewCString、xmlXPathCastNodeSetToString、xmlStrdup、xmlXPathCastNumberToString、__xmlGenericError，使用字符串 "false"，并访问全局量 DAT_000cfd98，按多分支选择处理路径。
 // 名称：xmlXPathConvertString
 // 地址：0x6cf94
 // 组件：libxml2.so.2.9.4

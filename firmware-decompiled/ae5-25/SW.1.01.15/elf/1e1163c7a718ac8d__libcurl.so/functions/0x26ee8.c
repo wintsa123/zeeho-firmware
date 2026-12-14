@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、curl_maprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00020dc4、strtoul、FUN_00020e30、curl_maprintf、strchr，使用字符串 "Bad PASV/EPSV response: %03d"，并访问全局量 DAT_00075874，根据条件分支处理。
 // 名称：FUN_00026ee8
 // 地址：0x26ee8
 // 组件：libcurl.so

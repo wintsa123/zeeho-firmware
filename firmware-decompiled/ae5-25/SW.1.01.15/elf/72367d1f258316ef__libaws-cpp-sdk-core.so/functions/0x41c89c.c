@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_credentials_provider_acquire 的调用。
+// 功能：分配 X.509 凭据请求上下文：calloc 0x30 字节，保存分配器与提供者引用并 acquire 提供者、回调/用户数据，初始化 0x400 字节响应缓冲，失败走清理路径。
 // 名称：FUN_0041c89c
 // 地址：0x41c89c
 // 组件：libaws-cpp-sdk-core.so

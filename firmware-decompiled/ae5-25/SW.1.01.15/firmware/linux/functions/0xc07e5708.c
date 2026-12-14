@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_virt_alloc_try_nid_nopanic 的调用。
+// 功能：为 per-CPU 分配器分配结构体内存：按分组数与单元数计算 pcpu_alloc_info、组描述符和单元数组总大小，用 memblock 申请连续区并清零，失败返回空指针。
 // 名称：pcpu_alloc_alloc_info
 // 地址：0xc07e5708
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::btModuleInit：通过 ModuleManager 取名为 “bluetooth” 的模块并 dynamic_cast 到 BlueToothModulePlugin，取出其 BlueToothModule 共享指针替换本对象 this+0x18/+0x1c 中的旧值并释放旧引用，输出 Get BT Module Success/Failed。
 // 名称：btModuleInit
 // 地址：0x15194
 // 组件：libpowermanagermodule.so

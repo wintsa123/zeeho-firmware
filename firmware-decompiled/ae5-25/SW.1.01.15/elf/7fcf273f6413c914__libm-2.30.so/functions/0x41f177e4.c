@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、__atanh_finite 的调用。
+// 功能：实现 atanhf32x：处理相关业务逻辑；调用 ABS、FUN_41f185e0、__atanh_finite，根据条件分支处理，返回处理结果。
 // 名称：atanhf32x
 // 地址：0x41f177e4
 // 组件：libm-2.30.so

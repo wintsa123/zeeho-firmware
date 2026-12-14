@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CH_DataSendQueued 的调用。
+// 功能：实现 SIGH_SignalSend：执行同步、等待或加解锁操作；调用 __stack_chk_fail、CsrPmemAlloc、memset、CH_DataSendQueued，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：SIGH_SignalSend
 // 地址：0x2745fc
 // 组件：libGbtsTask.so

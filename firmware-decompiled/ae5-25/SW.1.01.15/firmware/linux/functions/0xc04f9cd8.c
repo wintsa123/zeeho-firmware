@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：判断块内是否仍有已用 chunk：遍历该块位图的每个字节，任一字节非 0 即返回 1，全部为 0 返回 0。
 // 名称：yaffs_still_some_chunks
 // 地址：0xc04f9cd8
 // 组件：Linux

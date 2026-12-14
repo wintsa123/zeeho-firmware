@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_channel_layout_nb_channels、av_bprintf 的调用。
+// 功能：实现 av_bprint_channel_layout：处理相关业务逻辑；调用 av_get_channel_layout_nb_channels、av_bprintf，使用字符串 "%d channels"，并访问全局量 DAT_00057660，根据条件分支处理。
 // 名称：av_bprint_channel_layout
 // 地址：0x1c494
 // 组件：libavutil.so.54.15.100

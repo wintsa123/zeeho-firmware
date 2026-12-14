@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_timer_cancel、CsrMblkMallocCreate 的调用。
+// 功能：实现 rfc_send_raw_uih_frame：设置、写入或发送数据；调用 rfc_timer_cancel、CsrMblkMallocCreate、CsrPanic、rfc_create_uih_header、write_uint8，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_00281d5a，根据条件分支处理。
 // 名称：rfc_send_raw_uih_frame
 // 地址：0x281cb4
 // 组件：libGbtsTask.so

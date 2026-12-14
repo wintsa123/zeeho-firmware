@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、api_device_bt960init 的调用。
+// 功能：Api_BtDevice 的模块状态回调：当模块名为"bt936"且状态为2时调用 api_device_bt960init 完成蓝牙设备初始化。
 // 名称：moduleStateChanged
 // 地址：0x39974
 // 组件：libdashclustormodule.so

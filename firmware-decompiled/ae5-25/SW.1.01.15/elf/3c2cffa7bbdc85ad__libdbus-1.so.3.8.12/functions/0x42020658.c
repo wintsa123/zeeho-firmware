@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_type_is_valid、dbus_type_is_basic 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4202c560、FUN_4202c74c、FUN_4202c68c、dbus_type_is_valid、dbus_type_is_basic，操作全局量 LAB_42020798、LAB_4202078c，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_42020658
 // 地址：0x42020658
 // 组件：libdbus-1.so.3.8.12

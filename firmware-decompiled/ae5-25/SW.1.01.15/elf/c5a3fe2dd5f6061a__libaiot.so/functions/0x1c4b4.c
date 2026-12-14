@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aiot_sysdep_get_portfile、core_http_init 的调用。
+// 功能：实现 aiot_download_init：初始化、分配或创建对象并建立所需关联；调用 aiot_sysdep_get_portfile、memset、core_http_init、core_http_setopt、core_http_deinit，使用字符串 "DOWNLOAD"，根据条件分支处理，返回处理结果。
 // 名称：aiot_download_init
 // 地址：0x1c4b4
 // 组件：libaiot.so

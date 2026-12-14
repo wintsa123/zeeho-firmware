@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：胎压警告灯：参数0或未启用蓝牙胎压配置时调用 +0x16c，否则调用 +0x168。
 // 名称：slots_lamp_tire_pressure_warn
 // 地址：0x76374
 // 组件：libcfeasyconnect.so

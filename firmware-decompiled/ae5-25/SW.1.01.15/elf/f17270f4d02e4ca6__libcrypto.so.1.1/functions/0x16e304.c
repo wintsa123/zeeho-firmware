@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_EXTENSION_get_data、ASN1_STRING_get0_data 的调用。
+// 功能：实现 X509V3_EXT_print：输出日志或调试信息；调用 X509_EXTENSION_get_data、ASN1_STRING_get0_data、ASN1_STRING_length、X509V3_EXT_get、BIO_printf，使用字符串 "%*s<Not Supported>"，并访问全局量 LAB_0016e490，根据条件分支处理。
 // 名称：X509V3_EXT_print
 // 地址：0x16e304
 // 组件：libcrypto.so.1.1

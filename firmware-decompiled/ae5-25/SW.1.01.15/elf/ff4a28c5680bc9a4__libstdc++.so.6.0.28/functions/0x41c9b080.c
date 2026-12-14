@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday 的调用。
+// 功能：实现 now：处理相关业务逻辑；调用 std::chrono::system_clock::now、gettimeofday，返回处理结果。
 // 名称：now
 // 地址：0x41c9b080
 // 组件：libstdc++.so.6.0.28

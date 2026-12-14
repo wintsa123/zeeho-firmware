@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_mcount_wrapper_check 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _dl_mcount_wrapper_check，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41dbd1b8
 // 地址：0x41dbd1b8
 // 组件：libc-2.30.so

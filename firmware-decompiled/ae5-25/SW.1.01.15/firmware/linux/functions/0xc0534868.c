@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、string_escape_mem 的调用。
+// 功能：转义字符串转换：按转义模式编码不可打印字符后输出
 // 名称：escaped_string
 // 地址：0xc0534868
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d62596、FUN_ram_02d5fe48。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d62596、FUN_ram_02d5fe48、FUN_ram_02e6869e、s、FUN_ram_02d57c14，使用字符串 "On JumpVTS_TT: Transfered Target: TTN:[%d] VT…"，根据条件分支处理。
 // 名称：FUN_ram_02d59802
 // 地址：0x2d59802
 // 组件：eCos

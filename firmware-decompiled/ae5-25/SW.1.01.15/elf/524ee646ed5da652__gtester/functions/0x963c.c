@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_return_if_fail_warning、g_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_return_if_fail_warning、FUN_0000953c、FUN_00009590、g_print、FUN_0000961c，使用字符串 "testcase_close"，并访问全局量 DAT_0001527c，根据条件分支处理。
 // 名称：FUN_0000963c
 // 地址：0x963c
 // 组件：gtester

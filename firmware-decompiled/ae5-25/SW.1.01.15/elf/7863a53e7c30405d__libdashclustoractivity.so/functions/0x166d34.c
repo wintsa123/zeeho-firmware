@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Connection 的调用。
+// 功能：连接蓝牙查找页信号：取 Api_BtPhone 单例存入 +0xb0，把三个 QTimer::timeout 连到搜索/超时/连接失败槽，并把 Api_BtPhone 四个蓝牙信号连到本对象槽函数。
 // 名称：ConnectSignal
 // 地址：0x166d34
 // 组件：libdashclustoractivity.so

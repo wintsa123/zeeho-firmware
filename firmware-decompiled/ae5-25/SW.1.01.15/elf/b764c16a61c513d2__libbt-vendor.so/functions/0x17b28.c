@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbQueueFree 的调用。
+// 功能：实现 userial_quene_close：清理、释放相关资源或注销对象；调用 RtbQueueFree，操作全局量 DAT_0003b58c、DAT_0003b584。
 // 名称：userial_quene_close
 // 地址：0x17b28
 // 组件：libbt-vendor.so

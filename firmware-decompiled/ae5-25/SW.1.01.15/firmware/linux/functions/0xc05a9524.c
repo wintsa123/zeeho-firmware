@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__do_div64 的调用。
+// 功能：拼接设备向量写：按子设备边界复制并调整 iovec，逐段调用 mtd_writev，结束后释放临时 iovec。
 // 名称：concat_writev
 // 地址：0xc05a9524
 // 组件：Linux

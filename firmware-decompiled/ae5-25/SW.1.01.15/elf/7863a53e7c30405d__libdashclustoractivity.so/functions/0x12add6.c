@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<RideInfo_t> 私有节点析构：调用 FUN_0012adb2 逆序释放记录区间后释放 QList 数据块。
 // 名称：FUN_0012add6
 // 地址：0x12add6
 // 组件：libdashclustoractivity.so

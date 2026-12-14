@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建 ECS 凭证提供者：分配 provider 与实现结构，按选项配置 TLS 连接参数并创建 HTTP 连接管理器，复制 endpoint/token/host 字符串并设置超时参数。
 // 名称：aws_credentials_provider_new_ecs
 // 地址：0x4169cc
 // 组件：libaws-cpp-sdk-core.so

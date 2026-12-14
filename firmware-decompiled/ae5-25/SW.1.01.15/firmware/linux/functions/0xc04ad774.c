@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、pipe_lock 的调用。
+// 功能：通用 splice 写入封装：初始化 splice_desc（pos、flags、file、长度），pipe_lock 锁 pipe，调用 __splice_from_pipe 执行指定 actor，pipe_unlock 解锁，返回传输结果。
 // 名称：splice_from_pipe
 // 地址：0xc04ad774
 // 组件：Linux

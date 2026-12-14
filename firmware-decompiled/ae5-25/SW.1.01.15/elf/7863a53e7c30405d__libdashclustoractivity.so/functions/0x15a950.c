@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginResetModel、DeviceListItemData 的调用。
+// 功能：清空设备列表模型：beginResetModel 后遍历析构所有 DeviceListItemData，重置列表为空并 endResetModel。
 // 名称：ClearList
 // 地址：0x15a950
 // 组件：libdashclustoractivity.so

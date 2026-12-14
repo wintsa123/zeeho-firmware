@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：检查IPv6组播地址是否为指定设备或全部设备的成员：遍历设备mc_list比较组地址。
 // 名称：ipv6_chk_mcast_addr
 // 地址：0xc06b3c58
 // 组件：Linux

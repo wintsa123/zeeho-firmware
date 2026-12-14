@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPageSize::QPageSize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPageSize::QPageSize、FUN_41b7694e、FUN_41b768f6，读写参数对象字段。
 // 名称：FUN_41b7697c
 // 地址：0x41b7697c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、__errno_location、fprintf、strerror、d，使用字符串 "%s: error!: cannot open "%s" "，并访问全局量 LAB_0001424e，根据条件分支处理。
 // 名称：FUN_0001420c
 // 地址：0x1420c
 // 组件：nanddump

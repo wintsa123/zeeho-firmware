@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：TransferManager::HandleGetObjectResponse：处理 GET 分片异步结果，写入下载流并更新分片/整体状态，失败时设置错误并回调，最后归还缓冲区。
 // 名称：HandleGetObjectResponse
 // 地址：0x380b8
 // 组件：libvehiclesignalmodule.so

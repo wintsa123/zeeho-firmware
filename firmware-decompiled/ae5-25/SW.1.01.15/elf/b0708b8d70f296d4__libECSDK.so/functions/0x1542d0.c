@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、mDNS_snprintf 的调用。
+// 功能：实现 GetRRDisplayString_rdb：查询、读取或获取所需数据；调用 DNSTypeName、mDNS_snprintf，使用字符串 "%4d %##s %s"，并访问全局量 DAT_002bddf8，按多分支选择处理路径。
 // 名称：GetRRDisplayString_rdb
 // 地址：0x1542d0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41af89a4。
+// 功能：实现 canRead：查询、读取或获取所需数据；调用 QImageReader::canRead、FUN_41af89a4，根据条件分支处理，返回处理结果。
 // 名称：canRead
 // 地址：0x41af8fe2
 // 组件：libQt5Gui.so.5.3.2

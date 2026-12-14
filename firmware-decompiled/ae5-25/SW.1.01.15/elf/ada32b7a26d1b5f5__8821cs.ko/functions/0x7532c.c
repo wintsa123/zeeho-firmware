@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_write_rfreg 的调用。
+// 功能：实现 rtw_wx_write_rf：设置、写入或发送数据；调用 rtw_hal_write_rfreg，读写参数对象字段，返回处理结果。
 // 名称：rtw_wx_write_rf
 // 地址：0x7532c
 // 组件：8821cs.ko

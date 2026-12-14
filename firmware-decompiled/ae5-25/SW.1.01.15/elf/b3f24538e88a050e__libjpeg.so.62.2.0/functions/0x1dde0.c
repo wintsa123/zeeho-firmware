@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 jinit_huff_encoder：处理相关业务逻辑；读写参数对象字段，使用常量 0x16c、0x1d919。
 // 名称：jinit_huff_encoder
 // 地址：0x1dde0
 // 组件：libjpeg.so.62.2.0

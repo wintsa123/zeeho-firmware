@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、Autolock::Autolock 的调用。
+// 功能：实现 postAtFrontOfQueue：设置、写入或发送数据；调用 HierarchicalStateMachine::Looper::postAtFrontOfQueue、AutoTrace::AutoTrace、Autolock::Autolock、Message::Message、GetNowUs，使用字符串 "Looper"，根据条件分支处理，读写参数对象字段。
 // 名称：postAtFrontOfQueue
 // 地址：0x1c4fc
 // 组件：libHStateMachine.so.2.0.3

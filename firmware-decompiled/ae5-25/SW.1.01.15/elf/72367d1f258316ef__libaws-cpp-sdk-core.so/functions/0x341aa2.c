@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Aws::FileSystem::DeepCopyDirectory：校验参数非空后构造源 DirectoryTree，创建目标目录并构造目标树，再以深度优先遍历和复制回调递归复制全部文件，返回是否成功。
 // 名称：FUN_00341aa2
 // 地址：0x341aa2
 // 组件：libaws-cpp-sdk-core.so

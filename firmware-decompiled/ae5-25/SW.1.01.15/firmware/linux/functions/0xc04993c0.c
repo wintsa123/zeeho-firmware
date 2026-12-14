@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_root、follow_dotdot_rcu 的调用。
+// 功能：处理单个路径组件：末段为“.”/“..”时走对应分支（follow_dotdot[_rcu]），否则 lookup_fast/lookup_slow 取 dentry、follow_managed 过挂载；结果若为符号链接则 pick_link 或交给 trailing_symlink。
 // 名称：walk_component
 // 地址：0xc04993c0
 // 组件：Linux

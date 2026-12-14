@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00562c60。
+// 功能：查询错误码所属库名称：查找描述符后返回库名字段，查不到时返回 "Unknown Error Code"。
 // 名称：aws_error_lib_name
 // 地址：0x562d24
 // 组件：libaws-cpp-sdk-core.so

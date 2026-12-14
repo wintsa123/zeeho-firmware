@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、locks_dump_ctx_list 的调用。
+// 功能：释放 inode 的 file_lock_context：取 inode+0xc0 的上下文指针，为空直接返回；若三组链表头（+0、+8、+0x10，对应 FLOCK/POSIX/LEASE）中有非自指项，则 printk 打印设备号与 i_mode 并调用 locks_dump_ctx_list 分别输出 FLOCK、POSIX、LEASE 残留锁列表；最后 kmem_cache_free(DAT_c0800a28) 归还上下文
 // 名称：locks_free_lock_context
 // 地址：0xc04c0218
 // 组件：Linux

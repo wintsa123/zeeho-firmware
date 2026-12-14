@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_get_state、get_global_config 的调用。
+// 功能：将原始 HCI 数据包写入 btsnoop 抓包文件：按全局配置解析日志开关/路径，生成文件头并按时间戳写入记录。
 // 名称：transport_dump_raw
 // 地址：0x75130
 // 组件：libbt-ipc.so

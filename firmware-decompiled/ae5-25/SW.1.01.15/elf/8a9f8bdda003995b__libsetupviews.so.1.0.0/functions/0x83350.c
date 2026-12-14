@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QLabel::setText 的调用。
+// 功能：SetupDisplayView::prevBtnClicked：显示项目索引加 1（超界回绕为 0），并刷新标签与进度条显示当前参数。
 // 名称：prevBtnClicked
 // 地址：0x83350
 // 组件：libsetupviews.so.1.0.0

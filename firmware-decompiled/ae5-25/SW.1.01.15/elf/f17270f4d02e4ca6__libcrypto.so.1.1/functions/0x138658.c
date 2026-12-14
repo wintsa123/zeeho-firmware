@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_BLINDING_free 的调用。
+// 功能：实现 RSA_blinding_off：处理相关业务逻辑；调用 BN_BLINDING_free。
 // 名称：RSA_blinding_off
 // 地址：0x138658
 // 组件：libcrypto.so.1.1

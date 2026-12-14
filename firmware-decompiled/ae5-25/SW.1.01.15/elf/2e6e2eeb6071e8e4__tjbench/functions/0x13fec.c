@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、puts、Inputfile、codec、decompression，使用字符串 "USAGE: %s "，并访问全局量 DAT_0002a2a8，根据条件分支处理。
 // 名称：FUN_00013fec
 // 地址：0x13fec
 // 组件：tjbench

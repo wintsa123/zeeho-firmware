@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ccmp_decrypt、ccmp_256_decrypt 的调用。
+// 功能：实现 _rtw_ccmp_decrypt：处理相关业务逻辑；调用 ccmp_decrypt、ccmp_256_decrypt、_rtw_memcpy、dbg_rtw_mfree、RTW_BUF_DUMP_SEL，使用字符串 "_rtw_ccmp_decrypt"，并访问全局量 LAB_00067748，根据条件分支处理。
 // 名称：_rtw_ccmp_decrypt
 // 地址：0x6772e
 // 组件：8821cs.ko

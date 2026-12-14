@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：初始化文件预读状态：从 backing_dev_info 读取 ra_pages 并设置预读窗口初值。
 // 名称：file_ra_state_init
 // 地址：0xc046aae0
 // 组件：Linux

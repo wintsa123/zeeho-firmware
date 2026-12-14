@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcsRECT_Width、gcsRECT_Height 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcsRECT_Width、FUN_00031640、gcsRECT_Height，操作全局量 DAT_00055550，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000326a4
 // 地址：0x326a4
 // 组件：libGAL.so

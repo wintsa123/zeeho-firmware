@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 密钥与导出器：派生服务端握手流量密钥；先检查 param_1、param_2 是否为空；主要调用 FUN_004e70be、FUN_004fbab4、FUN_004e6c04、FUN_004e77a4；返回计算结果或状态码。
 // 名称：FUN_004e8950
 // 地址：0x4e8950
 // 组件：libaws-cpp-sdk-core.so

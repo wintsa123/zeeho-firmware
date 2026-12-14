@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __log_print、open 的调用。
+// 功能：实现 bt_serial_open：初始化、分配或创建对象并建立所需关联；调用 __log_print、open、__err_print、ioctl、tcgetattr，使用字符串 "uart:%s, baudrate:%d "，并访问全局量 DAT_00012e46，根据条件分支处理。
 // 名称：bt_serial_open
 // 地址：0x11924
 // 组件：libgocdfu.so

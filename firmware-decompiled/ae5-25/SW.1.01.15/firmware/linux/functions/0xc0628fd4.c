@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：修改网络设备名称：校验新名字合法性与唯一性，调用 device_rename 更新 sysfs 对象，维护邻接链接并向通知链发送 NETDEV_CHANGENAME。
 // 名称：dev_change_name
 // 地址：0xc0628fd4
 // 组件：Linux

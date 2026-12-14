@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：实现 get_assoc_AP_Vendor：查询、读取或获取所需数据；调用 builtin_strncpy，使用字符串 "unknown"，按多分支选择处理路径。
 // 名称：get_assoc_AP_Vendor
 // 地址：0x40728
 // 组件：8733bs.ko

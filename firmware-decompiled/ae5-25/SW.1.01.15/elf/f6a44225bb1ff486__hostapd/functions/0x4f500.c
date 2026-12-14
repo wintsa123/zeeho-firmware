@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004f058、FUN_000337a0、FUN_00057d6c、FUN_00057bb0、FUN_0004ee14，使用字符串 "nl80211: Continue using existing interface %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004f500
 // 地址：0x4f500
 // 组件：hostapd

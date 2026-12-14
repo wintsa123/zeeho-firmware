@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_dst_ifdown 的调用。
+// 功能：xfrm dst设备down处理：清理关联的xfrm路由路径，转调通用xfrm_dst_ifdown。
 // 名称：xfrm4_dst_ifdown
 // 地址：0xc0688d8c
 // 组件：Linux

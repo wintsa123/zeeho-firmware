@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_init_spawn 的调用。
+// 功能：crypto_init_spawn2：先校验待派生算法的类型/掩码与 template instance 兼容（(type ^ inst->type) & mask == 0），不兼容返回 -EINVAL，否则调用 crypto_init_spawn 建立派生关系。
 // 名称：crypto_init_spawn2
 // 地址：0xc0505a14
 // 组件：Linux

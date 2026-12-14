@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：在全局flowlabel哈希表中按label、属主与目的地址查找现有项：RCU/BH保护下比较各字段并递增引用计数。
 // 名称：fl_lookup.constprop.0
 // 地址：0xc06b9d74
 // 组件：Linux

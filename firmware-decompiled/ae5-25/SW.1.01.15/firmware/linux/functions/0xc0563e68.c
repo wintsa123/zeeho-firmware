@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hide_cursor、gotoxy 的调用。
+// 功能：设置当前控制台光标坐标：隐藏光标、调用 gotoxy 定位并用 set_cursor 刷新硬件光标。
 // 名称：putconsxy
 // 地址：0xc0563e68
 // 组件：Linux

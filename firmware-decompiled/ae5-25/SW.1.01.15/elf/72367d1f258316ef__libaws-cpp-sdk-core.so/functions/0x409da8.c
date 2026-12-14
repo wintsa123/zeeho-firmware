@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mutex_lock 的调用。
+// 功能：更新 IMDS 客户端的缓存 token：在锁内保存新 token、区域/过期时间和过期标志，再唤醒等待请求队列中的请求。
 // 名称：FUN_00409da8
 // 地址：0x409da8
 // 组件：libaws-cpp-sdk-core.so

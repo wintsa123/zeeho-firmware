@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_condition_variable_notify_one 的调用。
+// 功能：减少未 join 线程计数并唤醒等待者：加全局互斥锁，将计数减1，调用条件变量 DAT_006881a0 的 notify_one，再解锁。
 // 名称：aws_thread_decrement_unjoined_count
 // 地址：0x570404
 // 组件：libaws-cpp-sdk-core.so

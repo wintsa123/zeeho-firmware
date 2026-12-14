@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get、kernfs_find_and_get_ns 的调用。
+// 功能：删除 sysfs 属性组：kernfs_find_and_get_ns 找到组目录后校验节点，调用 remove_files 删除属性；若目录由该组独占则 kernfs_remove，最后释放节点引用。
 // 名称：sysfs_remove_group
 // 地址：0xc04cf208
 // 组件：Linux

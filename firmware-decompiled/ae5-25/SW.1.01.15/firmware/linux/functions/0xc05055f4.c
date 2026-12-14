@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cipher_crypt_unaligned 的调用。
+// 功能：cipher_decrypt 包装：若输入/输出地址按 alg->cra_alignmask 对齐则直接调用底层 decrypt，否则调用 cipher_crypt_unaligned 经对齐缓冲完成解密。
 // 名称：cipher_decrypt_unaligned
 // 地址：0xc05055f4
 // 组件：Linux

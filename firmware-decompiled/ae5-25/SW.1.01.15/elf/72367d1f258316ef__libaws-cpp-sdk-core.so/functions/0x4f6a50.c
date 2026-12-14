@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、__tls_get_addr 的调用。
+// 功能：内存管理：实现内存子系统初始化及安全分配设置；主要调用 sysconf、getenv、FUN_004fc1fc；返回计算结果或状态码。
 // 名称：FUN_004f6a50
 // 地址：0x4f6a50
 // 组件：libaws-cpp-sdk-core.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 87 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 87 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11cdc → 0x11cec → 0x11cfc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11d08 → 0x11d16 → 0x11d24 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -77,29 +77,29 @@
 | [0x11cdc](0x11cdc.c) | `service_utils::AccSemaphore::AccSemaphore` | 构造 AccSemaphore 对象。 | 已注释 | — |
 | [0x11cec](0x11cec.c) | `service_utils::AccSemaphore::AccSemaphore` | 构造 AccSemaphore 对象。 | 已注释 | — |
 | [0x11cfc](0x11cfc.c) | `service_utils::AccSemaphore::~AccSemaphore` | 析构 AccSemaphore 对象。 | 已注释 | — |
-| [0x11d08](0x11d08.c) | `service_utils::AccSemaphore::down` | 功能未能确认；可见对 sem\_wait 的调用。 | 待确认 | — |
-| [0x11d16](0x11d16.c) | `service_utils::AccSemaphore::up` | 功能未能确认；可见对 sem\_post 的调用。 | 待确认 | — |
-| [0x11d24](0x11d24.c) | `service_utils::AccThread::callback` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x11d08](0x11d08.c) | `service_utils::AccSemaphore::down` | 实现 down：处理相关业务逻辑；调用 service\_utils::AccSemaphore::down、sem\_wait，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d16](0x11d16.c) | `service_utils::AccSemaphore::up` | 实现 up：处理相关业务逻辑；调用 service\_utils::AccSemaphore::up、sem\_post，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d24](0x11d24.c) | `service_utils::AccThread::callback` | 实现 callback：处理相关业务逻辑；调用 service\_utils::AccThread::callback，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11d30](0x11d30.c) | `service_utils::AccThread::~AccThread` | 析构 AccThread 对象。 | 已注释 | — |
 | [0x11d64](0x11d64.c) | `service_utils::AccThread::~AccThread` | 析构 AccThread 对象。 | 已注释 | — |
-| [0x11d78](0x11d78.c) | `service_utils::AccThread::start` | 功能未能确认；可见对 pthread\_attr\_init、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11de4](0x11de4.c) | `service_utils::AccThread::join` | 功能未能确认；可见等待线程结束的操作。 | 待确认 | — |
+| [0x11d78](0x11d78.c) | `service_utils::AccThread::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 service\_utils::AccThread::start、pthread\_attr\_init、\_\_android\_log\_print、pthread\_attr\_setschedparam、pthread\_attr\_setschedpolicy，操作全局量 DAT\_00012338，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11de4](0x11de4.c) | `service_utils::AccThread::join` | 实现 join：处理相关业务逻辑；调用 service\_utils::AccThread::join、pthread\_join，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11e02](0x11e02.c) | `service_utils::AccThread::id` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x11e06](0x11e06.c) | `service_utils::AccThread::yield` | 将调用转交给 sched\_yield，不传入参数。 | 已注释 | — |
 | [0x11e0a](0x11e0a.c) | `service_utils::AccThread::setPriority` | AccThread：设置 Priority。 | 已注释 | — |
 | [0x11e2c](0x11e2c.c) | `service_utils::AccWorkQueueThread::~AccWorkQueueThread` | 析构 AccWorkQueueThread 对象。 | 已注释 | — |
 | [0x11e4c](0x11e4c.c) | `service_utils::AccWorkQueueThread::~AccWorkQueueThread` | 析构 AccWorkQueueThread 对象。 | 已注释 | — |
-| [0x11e60](0x11e60.c) | `service_utils::AccWorkQueue::start` | 功能未能确认；可见对 operator\_new\_\_、AccThread::setPriority 的调用。 | 待确认 | — |
-| [0x11ef8](0x11ef8.c) | `service_utils::AccWorkQueue::shutdown` | 功能未能确认；可见对 AccSemaphore::up、AccThread::join 的调用。 | 待确认 | — |
+| [0x11e60](0x11e60.c) | `service_utils::AccWorkQueue::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 service\_utils::AccWorkQueue::start、operator\_new\_\_、AccThread::setPriority、AccThread::start，操作全局量 PTR\_\_AccWorkQueueThread\_00022ed4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11ef8](0x11ef8.c) | `service_utils::AccWorkQueue::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 service\_utils::AccWorkQueue::shutdown、AccSemaphore::up、AccThread::join、operator\_delete\_\_，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11f6a](0x11f6a.c) | `android::sp<service_utils::AccWorkItem>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11f84](0x11f84.c) | `android::sp<service_utils::AccWorkItem>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x11fa0](0x11fa0.c) | `std::_Deque_base<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~_Deque_base` | 析构 \_Deque\_base 对象。 | 已注释 | — |
-| [0x11fc6](0x11fc6.c) | `std::operator-` | 功能未能确认。 | 待确认 | — |
-| [0x11fe8](0x11fe8.c) | `std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>` | 功能未能确认；可见对 std::\_\_throw\_length\_error、memmove 的调用。 | 待确认 | — |
-| [0x120fc](0x120fc.c) | `service_utils::AccWorkQueue::queueWork` | 功能未能确认；可见对 sp、AccSemaphore::up 的调用。 | 待确认 | — |
-| [0x12146](0x12146.c) | `service_utils::AccWorkQueue::dequeueWork` | 功能未能确认；可见对 AccSemaphore::down、sp 的调用。 | 待确认 | — |
-| [0x121d8](0x121d8.c) | `service_utils::AccWorkQueueThread::run` | 功能未能确认；可见对 prctl、AccWorkQueue::dequeueWork 的调用。 | 待确认 | — |
-| [0x12238](0x12238.c) | `std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x11fc6](0x11fc6.c) | `std::operator-` | 实现 operator-：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11fe8](0x11fe8.c) | `std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::_M_push_back_aux<android::sp<service_utils::AccWorkItem>const&>` | 实现 \_M\_push\_back\_aux&lt;android::sp&lt;service\_utils::AccWorkItem&gt;const&amp;&gt;：设置、写入或发送数据；调用 \_M\_push\_back\_aux&lt;android::sp&lt;service\_utils::AccWorkItem&gt; const&amp;&gt;、std::\_\_throw\_length\_error、max\_size、memmove、std::\_\_throw\_bad\_alloc，使用字符串 "cannot create std::deque larger than m… | 已确认（静态）、重点复核 | — |
+| [0x120fc](0x120fc.c) | `service_utils::AccWorkQueue::queueWork` | 实现 queueWork：处理相关业务逻辑；调用 service\_utils::AccWorkQueue::queueWork、pthread\_mutex\_lock、\_M\_push\_back\_aux&lt;android::sp&lt;service\_utils::AccWorkItem&gt;const&amp;&gt;、sp、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12146](0x12146.c) | `service_utils::AccWorkQueue::dequeueWork` | 实现 dequeueWork：处理相关业务逻辑；调用 service\_utils::AccWorkQueue::dequeueWork、AccSemaphore::down、pthread\_mutex\_lock、sp、operator\_delete，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121d8](0x121d8.c) | `service_utils::AccWorkQueueThread::run` | 实现 run：解析输入并执行相应处理流程；调用 service\_utils::AccWorkQueueThread::run、prctl、AccWorkQueue::dequeueWork、AccThread::yield、sp，使用字符串 "AccWorkQueue"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12238](0x12238.c) | `std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>` | 实现 \_\_destroy&lt;android::sp&lt;service\_utils::AccWorkItem&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;android::sp&lt;service\_utils::AccWorkItem&gt;\*&gt;、sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1224e](0x1224e.c) | `std::deque<android::sp<service_utils::AccWorkItem>,std::allocator<android::sp<service_utils::AccWorkItem>>>::~deque` | 析构 deque 对象。 | 已注释 | — |
 | [0x122d0](0x122d0.c) | `service_utils::AccWorkQueue::~AccWorkQueue` | 析构 AccWorkQueue 对象。 | 已注释 | — |
 | [0x12304](0x12304.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

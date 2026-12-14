@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、unregister_netdevice_queue 的调用。
+// 功能：清理命名空间所有隧道：批量注销隧道设备并释放。
 // 名称：ip_tunnel_delete_net
 // 地址：0xc0684be0
 // 组件：Linux

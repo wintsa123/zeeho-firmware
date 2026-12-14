@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getDataLengthBit 的调用。
+// 功能：MQRspec_getDataLength：返回 Micro QR 指定版本/纠错等级的数据区字节数，调用 MQRspec_getDataLengthBit 后加 4 再除 8（带负数修正）。
 // 名称：MQRspec_getDataLength
 // 地址：0x179ed0
 // 组件：libdashclustoractivity.so

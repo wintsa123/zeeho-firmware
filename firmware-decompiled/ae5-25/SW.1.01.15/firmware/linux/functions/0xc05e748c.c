@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event 的调用。
+// 功能：上报 MT 槽位状态：非活动槽位发送 ABS_MT_TRACKING_ID=-1 释放，活动时复用或分配 tracking id 并发送 ABS_MT_TOOL_TYPE/跟踪事件。
 // 名称：input_mt_report_slot_state
 // 地址：0xc05e748c
 // 组件：Linux

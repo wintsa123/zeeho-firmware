@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：实现 quoteString：处理相关业务逻辑；调用 QLocale::quoteString、FUN_414ff458、FUN_414fd468、FUN_41501ef8、QVariant::QVariant，根据条件分支处理，返回处理结果。
 // 名称：quoteString
 // 地址：0x415016e4
 // 组件：libQt5Core.so.5.3.2

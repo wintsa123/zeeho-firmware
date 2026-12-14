@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec 的调用。
+// 功能：随机熵计数 sysctl 读写处理：把输入池熵位数换算为字节数后交给 proc_dointvec 输出。
 // 名称：proc_do_entropy
 // 地址：0xc0568688
 // 组件：Linux

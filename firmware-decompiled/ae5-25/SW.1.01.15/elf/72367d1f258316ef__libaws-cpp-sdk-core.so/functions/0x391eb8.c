@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::pword 的调用。
+// 功能：ios_base 回调：当事件为 erase_event(0) 时把关联的 ResponseStream 指针置空，避免悬空引用。
 // 名称：StreamCallback
 // 地址：0x391eb8
 // 组件：libaws-cpp-sdk-core.so

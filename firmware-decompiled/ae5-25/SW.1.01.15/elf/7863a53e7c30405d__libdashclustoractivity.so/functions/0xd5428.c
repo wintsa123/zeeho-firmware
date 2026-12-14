@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：platformtheme::property_Stack_sync：把 this+0x5dc 起 5 个节日索引与 this+0x5f0 起 5 个时间点分别格式化为字符串列表，以 ":" 连接后写入系统属性 persist.sys.festivalindex 与 persist.sys.festivaltime，并输出调试日志。
 // 名称：property_Stack_sync
 // 地址：0xd5428
 // 组件：libdashclustoractivity.so

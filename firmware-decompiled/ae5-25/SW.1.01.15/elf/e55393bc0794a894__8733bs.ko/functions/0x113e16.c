@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、snprintf 的调用。
+// 功能：实现 rtw_btc_ex_ips_notify：处理相关业务逻辑；调用 printk、FUN_0010ed2c、snprintf、s、FUN_0010e528，使用字符串 "%s%sRTW: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_btc_ex_ips_notify
 // 地址：0x113e16
 // 组件：8733bs.ko

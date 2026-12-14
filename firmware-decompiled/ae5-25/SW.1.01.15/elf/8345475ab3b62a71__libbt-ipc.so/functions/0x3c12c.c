@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、cmdGetSubParameter 的调用。
+// 功能：解析蓝牙地址与角色参数（0/1）后调用 lib_gap_switch_role 请求切换 GAP 角色。
 // 名称：FUN_0003c12c
 // 地址：0x3c12c
 // 组件：libbt-ipc.so

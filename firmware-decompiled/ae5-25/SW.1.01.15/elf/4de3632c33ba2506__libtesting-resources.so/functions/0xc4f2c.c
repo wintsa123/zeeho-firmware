@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回红黑树节点偏移 0x10 处 __aligned_membuf 的存储指针，用于访问 pair<string,TypeParameterizedTestSuiteInfo>。
 // 名称：_M_valptr
 // 地址：0xc4f2c
 // 组件：libtesting-resources.so

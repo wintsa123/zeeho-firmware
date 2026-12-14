@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、Time::TimeGM 的调用。
+// 功能：DateTime::ConvertTimestampStringToTimePoint：分别构造 RFC1123、ISO8601 扩展和基本格式三个解析器尝试解析输入串，取解析成功者的时间点写入输出，均失败时断言报错。
 // 名称：ConvertTimestampStringToTimePoint
 // 地址：0x340ef2
 // 组件：libaws-cpp-sdk-core.so

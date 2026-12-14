@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：KEYCTL_INSTANTIATE 公共实现：取当前 cred 的 request_key_auth 授权并核对目标 key 序列号，解析实例化目标 keyring，从 iov_iter 拷贝负载（kmalloc 或 vmalloc），调用 key_instantiate_and_link 完成实例化与链接，成功后放弃请求授权并 kvfree 释放负载。
 // 名称：keyctl_instantiate_key_common
 // 地址：0xc05019d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、down_write 的调用。
+// 功能：注销 posix_clock：删除字符设备、在 rwsem 写锁下设置注销标志，递减引用计数，必要时调用 release 回调并清理。
 // 名称：posix_clock_unregister
 // 地址：0xc044d72c
 // 组件：Linux

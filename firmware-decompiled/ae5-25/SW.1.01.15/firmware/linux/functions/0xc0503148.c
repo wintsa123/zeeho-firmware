@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：request_key_auth 类型的 read 回调：从 payload 取得授权结构中的描述信息，按用户缓冲大小用 arm_copy_to_user 拷贝请求 key 的描述字符串并返回长度。
 // 名称：request_key_auth_read
 // 地址：0xc0503148
 // 组件：Linux

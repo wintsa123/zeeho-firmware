@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QNonContiguousByteDevice::QNonContiguousByteDevice、QBuffer::buffer 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QNonContiguousByteDevice::QNonContiguousByteDevice、QBuffer::buffer、QByteArray::fromRawData、FUN_414d7bbc、operator_new，使用字符串 "2readyRead()"，并访问全局量 PTR_LAB_415da06c_1_417887e8，读写参数对象字段。
 // 名称：FUN_4155a5f4
 // 地址：0x4155a5f4
 // 组件：libQt5Core.so.5.3.2

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 666 · 未确认 88 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 666 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
 原件路径 `filesystems/spsdk/lib/libasclient.so.2.14.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · setEqualizerType、\~ClientAppSetting。以下功能依据静态注释推断。
+共享库 · requestServerExit、unsetWaterLevel、dumpDataStart。以下功能依据静态注释推断。
 
-- [0x1dae0](functions/0x1dae0.c) ClientAppSetting：设置 EqualizerType。
-- [0x1dbac](functions/0x1dbac.c) 析构 ClientAppSetting 对象。
-- [0x1dbdc](functions/0x1dbdc.c) 析构 ClientAppSetting 对象。
+- [0x209ec](functions/0x209ec.c) 实现 requestServerExit：处理相关业务逻辑；调用 ClientCtrl::requestServerExit、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
+- [0x20a3c](functions/0x20a3c.c) 实现 unsetWaterLevel：处理相关业务逻辑；调用 ClientCtrl::unsetWaterLevel、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
+- [0x20a90](functions/0x20a90.c) 实现 dumpDataStart：初始化、分配或创建对象并建立所需关联；调用 ClientCtrl::dumpDataStart、RemoteCall::callFuncId、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

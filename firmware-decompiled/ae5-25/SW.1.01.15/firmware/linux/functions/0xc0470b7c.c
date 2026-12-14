@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：分配 shmem inode：从 shmem_inode_cache 缓存取对象并返回嵌入的 inode 指针。
 // 名称：shmem_alloc_inode
 // 地址：0xc0470b7c
 // 组件：Linux

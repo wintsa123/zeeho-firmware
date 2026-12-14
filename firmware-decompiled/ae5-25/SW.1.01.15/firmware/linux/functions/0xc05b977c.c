@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_runtime_barrier 的调用。
+// 功能：对 hub 所有端口执行运行时 PM barrier，等待挂起/恢复完成。
 // 名称：hub_pm_barrier_for_all_ports
 // 地址：0xc05b977c
 // 组件：Linux

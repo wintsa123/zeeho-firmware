@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 4 处的操作。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 android::Parcel::Blob::init，读写参数对象字段，返回处理结果。
 // 名称：init
 // 地址：0x2aa3e
 // 组件：libbinder.so

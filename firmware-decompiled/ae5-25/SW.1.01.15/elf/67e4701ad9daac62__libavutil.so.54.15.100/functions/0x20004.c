@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_open、__errno_location 的调用。
+// 功能：实现 av_file_map：处理相关业务逻辑；调用 avpriv_open、__errno_location、av_strerror、av_log、__fxstat64，使用字符串 "Cannot read file \'%s\': %s "，并访问全局量 DAT_00059e7c，根据条件分支处理。
 // 名称：av_file_map
 // 地址：0x20004
 // 组件：libavutil.so.54.15.100

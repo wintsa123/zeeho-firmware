@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、inet_ctl_sock_create 的调用。
+// 功能：为网络命名空间创建 IGMP 多播过滤 proc 节点和 IGMP 控制 socket，失败时释放并删除 proc 项。
 // 名称：igmp_net_init
 // 地址：0xc07efe5c
 // 组件：Linux

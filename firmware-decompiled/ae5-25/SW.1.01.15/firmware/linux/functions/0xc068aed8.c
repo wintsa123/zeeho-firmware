@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 policy_hash_bysel、__local_bh_enable_ip 的调用。
+// 功能：按选择器+安全上下文查策略：计算哈希查桶，匹配后按需摘除并释放，返回策略或错误码。
 // 名称：xfrm_policy_bysel_ctx
 // 地址：0xc068aed8
 // 组件：Linux

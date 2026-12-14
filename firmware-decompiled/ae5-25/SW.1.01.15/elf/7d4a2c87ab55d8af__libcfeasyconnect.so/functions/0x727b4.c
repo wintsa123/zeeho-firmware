@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件接口 slots_lamp_mcu_over_temperature_warn 通过 LAB_00045fc0 间接转交，实际处理方法待核。
+// 功能：控制器过温预警灯槽：以故障位索引 8 调用统一处理子程序。
 // 名称：slots_lamp_mcu_over_temperature_warn
 // 地址：0x727b4
 // 组件：libcfeasyconnect.so

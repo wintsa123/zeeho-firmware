@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gco2D_SetSource：设置、写入或发送数据；操作全局量 DAT_00055520，根据条件分支处理，读写参数对象字段，使用常量 0xffff、0xffffffff、0x2c0。
 // 名称：gco2D_SetSource
 // 地址：0x1c360
 // 组件：libGAL.so

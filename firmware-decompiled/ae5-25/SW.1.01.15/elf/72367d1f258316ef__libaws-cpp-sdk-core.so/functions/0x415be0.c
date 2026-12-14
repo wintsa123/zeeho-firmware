@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：创建委托凭证提供者：断言 options 与 get_credentials 非空，分配结构、初始化基类并保存回调及用户数据。
 // 名称：aws_credentials_provider_new_delegate
 // 地址：0x415be0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_page_fault、coprocessor_movefromRt 的调用。
+// 功能：转换表遍历缺页处理：低地址转 do_page_fault；内核高地址时复制一级页表项并写 TTBR1 建立静态映射
 // 名称：do_translation_fault
 // 地址：0xc0412ca4
 // 组件：Linux

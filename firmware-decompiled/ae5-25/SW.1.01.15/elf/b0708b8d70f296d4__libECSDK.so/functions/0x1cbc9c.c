@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock、ENGINE_finish 的调用。
+// 功能：实现 DSA_free：清理、释放相关资源或注销对象；调用 CRYPTO_add_lock、ENGINE_finish、CRYPTO_free_ex_data、BN_clear_free、CRYPTO_free，使用字符串 "dsa_lib.c"，根据条件分支处理。
 // 名称：DSA_free
 // 地址：0x1cbc9c
 // 组件：libECSDK.so

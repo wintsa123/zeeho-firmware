@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按值创建 future 实现对象并登记结果清理回调
 // 名称：aws_future_impl_new_by_value_with_clean_up
 // 地址：0x45a2d8
 // 组件：libaws-cpp-sdk-core.so

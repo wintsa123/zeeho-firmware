@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：分配并初始化虚拟控制台：分配 vc 与 tty_port，初始化 visual 与默认 unimap，调用 vc_init，创建 vcs sysfs 设备并广播注册事件。
 // 名称：vc_allocate
 // 地址：0xc056189c
 // 组件：Linux

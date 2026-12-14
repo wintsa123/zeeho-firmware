@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_table_index_unsorted、printk 的调用。
+// 功能：设置 policy 目标频率的核心实现：把目标夹在 min/max 之间，调用驱动 target/target_index 回调或频率表解析，并在需要时触发过渡通知与更新 cur。
 // 名称：__cpufreq_driver_target
 // 地址：0xc05f1af8
 // 组件：Linux

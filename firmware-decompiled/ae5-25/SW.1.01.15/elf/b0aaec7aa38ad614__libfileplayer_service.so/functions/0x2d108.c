@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetState：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::GetState，操作全局量 LAB_00022ca8，返回处理结果。
 // 名称：GetState
 // 地址：0x2d108
 // 组件：libfileplayer_service.so

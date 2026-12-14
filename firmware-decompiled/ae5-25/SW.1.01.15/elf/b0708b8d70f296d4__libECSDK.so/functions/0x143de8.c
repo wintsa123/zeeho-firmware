@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 enum2String[abi:cxx11]：处理相关业务逻辑；调用 CarbitECSDK::Util::enum2String_abi_cxx11_、FUN_00142554、std::__cxx11::string::_M_replace，使用字符串 "EC_STATUS_MESSAGE_USER_NOT_AUTH_DEBUG"，按多分支选择处理路径，返回处理结果。
 // 名称：enum2String[abi:cxx11]
 // 地址：0x143de8
 // 组件：libECSDK.so

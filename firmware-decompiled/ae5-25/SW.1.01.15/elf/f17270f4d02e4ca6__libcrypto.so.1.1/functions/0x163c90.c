@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_THREAD_write_lock、CRYPTO_malloc、ERR_put_error、X509_get_ext_d2i、OPENSSL_sk_num，使用字符串 "crypto/x509v3/pcy_cache.c"，并访问全局量 LAB_00163cb6，根据条件分支处理。
 // 名称：FUN_00163c90
 // 地址：0x163c90
 // 组件：libcrypto.so.1.1

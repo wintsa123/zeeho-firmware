@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41580858、FUN_415802c0。
+// 功能：实现 mimeData：处理相关业务逻辑；调用 QAbstractProxyModel::mimeData、FUN_41580858、FUN_415802c0、FUN_4157fd7c，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：mimeData
 // 地址：0x4158180c
 // 组件：libQt5Core.so.5.3.2

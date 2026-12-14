@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 xmlSetFeature：设置、写入或发送数据；调用 strcmp，使用字符串 "validate"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSetFeature
 // 地址：0x9fca4
 // 组件：libxml2.so.2.7.8

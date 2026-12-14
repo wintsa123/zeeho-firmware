@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_3 + 0x30 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000386cc、operator_new、FUN_0002131c、FUN_000214a8、FUN_0003a7c0，使用字符串 "src/ServerAppSetting.cpp"，并访问全局量 DAT_0003cb10，根据条件分支处理。
 // 名称：FUN_000237d0
 // 地址：0x237d0
 // 组件：as_server

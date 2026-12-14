@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__aeabi_idiv 的调用。
+// 功能：实现 phydm_fahm_cal_wgt_avg：处理相关业务逻辑；调用 printk、__aeabi_idiv、pwr、__aeabi_uidiv，使用字符串 "%s%sRTW: [PHYDM] [WARNING]end_i is larger tha…"，并访问全局量 LAB_000e4e14，根据条件分支处理。
 // 名称：phydm_fahm_cal_wgt_avg
 // 地址：0xe4dda
 // 组件：8821cs.ko

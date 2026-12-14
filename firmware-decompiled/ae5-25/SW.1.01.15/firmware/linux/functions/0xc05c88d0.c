@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit、dev_warn 的调用。
+// 功能：USB 接口驱动解绑时通知 usbfs：清除该接口的占用位并销毁属于该接口的异步请求。
 // 名称：driver_disconnect
 // 地址：0xc05c88d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 rtw_sta_mstatus_report：处理相关业务逻辑；调用 rtw_get_stainfo、printk、warn_slowpath_null、rtw_sta_mstatus_disc_rpt，使用字符串 "%s%sRTW: %s %s - mac_addr: %02x:%02x:%02x:%02…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sta_mstatus_report
 // 地址：0x28128
 // 组件：8733bs.ko

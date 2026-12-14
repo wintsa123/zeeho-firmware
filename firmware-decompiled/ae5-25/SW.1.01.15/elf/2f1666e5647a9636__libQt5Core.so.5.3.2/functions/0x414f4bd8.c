@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 currentMSecsSinceEpoch、fromMSecsSinceEpoch 的调用。
+// 功能：实现 currentDateTimeUtc：处理相关业务逻辑；调用 QDateTime::currentDateTimeUtc、currentMSecsSinceEpoch、fromMSecsSinceEpoch，返回处理结果。
 // 名称：currentDateTimeUtc
 // 地址：0x414f4bd8
 // 组件：libQt5Core.so.5.3.2

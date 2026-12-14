@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：恢复出厂时清理用户壁纸：若 /media/flash/userdata/wallpaper 目录存在则调用 removeAllDir 递归删除，返回 0。
 // 名称：slots_factorySeRestoreUser
 // 地址：0x4c4c8
 // 组件：libapis.so.1.0.0

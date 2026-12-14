@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 key_secretkey_is_set：设置、写入或发送数据；调用 memset、FUN_41e250f4，根据条件分支处理，返回处理结果。
 // 名称：key_secretkey_is_set
 // 地址：0x41e251dc
 // 组件：libc-2.30.so

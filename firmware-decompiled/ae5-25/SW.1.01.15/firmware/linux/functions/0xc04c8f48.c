@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_list_start 的调用。
+// 功能：proc/tty 序列的起始回调：先 mutex_lock 锁定全局 tty 互斥量（DAT_c081d79c），然后调用 seq_list_start 在 tty_drivers 链表（DAT_c081d7a8）中按当前位置定位起始节点。
 // 名称：t_start
 // 地址：0xc04c8f48
 // 组件：Linux

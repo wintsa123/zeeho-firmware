@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、call_rcu_sched 的调用。
+// 功能：清空 IPv6 流标签(flowlabel)哈希表：手动加 BH 禁用计数(+0x200)，遍历哈希桶数组(DAT_c084f084 起 0x100 个桶)，对引用计数为0的节点摘链并 call_rcu_sched 延迟释放(回调 0xc06b99b5)，同时递减全局流标签计数 _DAT_c084f484；结束后 __local_bh_enable_ip(0x200) 恢复。
 // 名称：ip6_fl_purge.constprop.0
 // 地址：0xc06cc9f0
 // 组件：Linux

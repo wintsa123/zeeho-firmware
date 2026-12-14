@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：判断给定名称的 profile 是否在映射中：find 后与 end 比较，存在返回 1 否则返回 0。
 // 名称：count
 // 地址：0x3b2836
 // 组件：libaws-cpp-sdk-core.so

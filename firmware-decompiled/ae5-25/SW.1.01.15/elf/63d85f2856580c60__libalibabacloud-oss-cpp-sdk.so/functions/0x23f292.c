@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_map、_M_deallocate_map 的调用。
+// 功能：实现 _M_reallocate_map：处理相关业务逻辑；调用 std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>**>、max<unsigned_int>、_M_allocate_map、_M_deallocate_map、_M_set_node，根据条件分支处理，读写参数对象字段。
 // 名称：_M_reallocate_map
 // 地址：0x23f292
 // 组件：libalibabacloud-oss-cpp-sdk.so

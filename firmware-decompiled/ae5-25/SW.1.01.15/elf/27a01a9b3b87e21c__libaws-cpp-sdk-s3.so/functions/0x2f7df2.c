@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TopicConfiguration 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::TopicConfiguration>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::TopicConfiguration>、Aws::S3::Model::TopicConfiguration::~TopicConfiguration，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::TopicConfiguration>
 // 地址：0x2f7df2
 // 组件：libaws-cpp-sdk-s3.so

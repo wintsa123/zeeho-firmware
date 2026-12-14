@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_get_index_by_NID、X509_NAME_get_entry 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_NAME_get_index_by_NID、X509_NAME_get_entry、X509_NAME_ENTRY_get_data、sk_new、sk_find，操作全局量 LAB_001ea916、DAT_001e992d，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001ea894
 // 地址：0x1ea894
 // 组件：libECSDK.so

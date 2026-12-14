@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type、QTransform::map 的调用。
+// 功能：实现 levelOfDetailFromTransform：转换、编码或序列化数据；调用 QStyleOptionGraphicsItem::levelOfDetailFromTransform、QTransform::type、QTransform::map、QLineF::length、sqrtf，根据条件分支处理，返回处理结果。
 // 名称：levelOfDetailFromTransform
 // 地址：0x418999ee
 // 组件：libQt5Widgets.so.5.3.2

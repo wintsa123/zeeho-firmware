@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的读取路径（i2c_smbus_read_byte_data），调用 i2c_smbus_xfer。
+// 功能：读取指定命令寄存器的单字节数据（SMBus BYTE_DATA），返回读到的字节或负错误码。
 // 名称：i2c_smbus_read_byte_data
 // 地址：0xc05ec864
 // 组件：Linux

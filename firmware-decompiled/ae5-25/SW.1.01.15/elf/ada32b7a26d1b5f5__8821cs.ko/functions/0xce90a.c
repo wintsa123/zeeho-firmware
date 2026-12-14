@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_rf_reg 的调用。
+// 功能：实现 phydm_dump_rf_reg：输出日志或调试信息；调用 printk、odm_get_rf_reg，使用字符串 "%s%sRTW: RF-A========== "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_dump_rf_reg
 // 地址：0xce90a
 // 组件：8821cs.ko

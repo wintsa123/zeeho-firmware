@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSqlRelationalTableModel::clear。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a8e0、FUN_00028fe0，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002a04e
 // 地址：0x2a04e
 // 组件：libQt5Sql.so.5.3.2

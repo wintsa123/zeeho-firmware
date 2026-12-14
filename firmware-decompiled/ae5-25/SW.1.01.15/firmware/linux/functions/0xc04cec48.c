@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_rename_ns 的调用。
+// 功能：把 sysfs 目录移动到新的父 kernfs 节点下：直接调用 kernfs_rename_ns(kobj->sd, new_parent, name, ns)。
 // 名称：sysfs_move_dir_ns
 // 地址：0xc04cec48
 // 组件：Linux

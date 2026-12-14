@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x1c 处的操作。
+// 功能：实现 SharedCtor：处理相关业务逻辑；调用 google::protobuf::compiler::CodeGeneratorResponse::SharedCtor，读写参数对象字段，返回处理结果。
 // 名称：SharedCtor
 // 地址：0x3edb8
 // 组件：libprotoc.so.8.0.0

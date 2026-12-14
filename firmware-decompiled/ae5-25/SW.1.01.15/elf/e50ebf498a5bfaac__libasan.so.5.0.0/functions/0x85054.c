@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_vfprintf 的调用。
+// 功能：实现 __isoc99_fprintf：处理相关业务逻辑；调用 FUN_000d9ddc、__isoc99_vfprintf，操作全局量 DAT_0015ea00、DAT_0015b3b8，根据条件分支处理。
 // 名称：__isoc99_fprintf
 // 地址：0x85054
 // 组件：libasan.so.5.0.0

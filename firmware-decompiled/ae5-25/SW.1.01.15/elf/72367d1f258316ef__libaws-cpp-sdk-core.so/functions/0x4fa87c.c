@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：生成指定范围内的公开随机数；先检查 param_1 是否为空；把结果写入输出参数 *param_3；主要调用 __aeabi_uldivmod、FUN_004f3c00、FUN_004f9b04、FUN_004fbab4；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004fa87c
 // 地址：0x4fa87c
 // 组件：libaws-cpp-sdk-core.so

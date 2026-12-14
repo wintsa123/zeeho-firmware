@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004fc1fc。
+// 功能：检查连接 +0xc68 字段与 0x4fc1fc 条件，判断是否启用 QUIC 传输参数
 // 名称：FUN_0048a6c8
 // 地址：0x48a6c8
 // 组件：libaws-cpp-sdk-core.so

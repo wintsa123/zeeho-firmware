@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mxmlSaveString、strdup 的调用。
+// 功能：实现 mxmlSaveAllocString：初始化、分配或创建对象并建立所需关联；调用 mxmlSaveString、strdup、malloc，根据条件分支处理，返回处理结果。
 // 名称：mxmlSaveAllocString
 // 地址：0x14390
 // 组件：libmxml.so.1.6

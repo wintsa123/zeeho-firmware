@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、Blueware_RemoveProc 的调用。
+// 功能：SPP 状态机切换：登记/注销串口服务、清理 socket 与 profile 状态，并在连接后刷新配对列表。
 // 名称：spp_set_state
 // 地址：0x4dedc
 // 组件：libbt-ipc.so

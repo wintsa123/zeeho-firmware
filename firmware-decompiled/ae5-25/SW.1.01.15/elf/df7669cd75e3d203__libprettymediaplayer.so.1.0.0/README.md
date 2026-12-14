@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 293 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 293 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/qt/plugins/mediaservice/libprettymediaplayer.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~QByteArray、\~QString、QFunnyPlayerControl。以下功能依据静态注释推断。
+共享库 · deref、position、duration。以下功能依据静态注释推断。
 
-- [0x16e92](functions/0x16e92.c) 析构 QByteArray 对象。
-- [0x16eac](functions/0x16eac.c) 析构 QString 对象。
-- [0x16ec8](functions/0x16ec8.c) 构造 QFunnyPlayerControl 对象。
+- [0x16e68](functions/0x16e68.c) 实现 deref：处理相关业务逻辑；调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
+- [0x1717c](functions/0x1717c.c) 实现 position：处理相关业务逻辑；调用 QFunnyPlayerControl::position，操作全局量 LAB\_000165d0，返回处理结果。
+- [0x17182](functions/0x17182.c) 实现 duration：处理相关业务逻辑；调用 QFunnyPlayerControl::duration，操作全局量 LAB\_00016760，返回处理结果。
 
 ## 调用线索
 

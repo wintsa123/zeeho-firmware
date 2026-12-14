@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uncaught_exceptions：处理相关业务逻辑；调用 std::uncaught_exceptions、__cxa_get_globals，返回处理结果。
 // 名称：uncaught_exceptions
 // 地址：0x235f74
 // 组件：libECSDK.so

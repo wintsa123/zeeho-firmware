@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将通话状态回调给上层。
 // 名称：responseCallingStatus
 // 地址：0x18b28
 // 组件：libbt936module.so

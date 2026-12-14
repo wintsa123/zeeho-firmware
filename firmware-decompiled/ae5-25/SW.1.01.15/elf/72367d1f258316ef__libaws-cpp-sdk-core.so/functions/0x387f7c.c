@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::ToStr、StrPair::SetStr 的调用。
+// 功能：将 long long 值经 XMLUtil::ToStr 转为字符串，再以 StrPair::SetStr 覆盖该属性的值。
 // 名称：SetAttribute
 // 地址：0x387f7c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_getspecific 的调用。
+// 功能：实现 __at_thread_exit：处理相关业务逻辑；调用 std::__at_thread_exit、pthread_once、pthread_getspecific、pthread_setspecific，操作全局量 DAT_00375b1c、DAT_00260751，返回处理结果。
 // 名称：__at_thread_exit
 // 地址：0x260830
 // 组件：libECSDK.so

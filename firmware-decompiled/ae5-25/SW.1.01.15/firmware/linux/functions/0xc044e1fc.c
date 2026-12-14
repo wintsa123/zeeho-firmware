@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：将 clock_event_device 的周期计数值按 mult/shift 缩放成纳秒，检查缩放系数有效，并把小于 1000ns 的结果钳到最小值。
 // 名称：cev_delta2ns
 // 地址：0xc044e1fc
 // 组件：Linux

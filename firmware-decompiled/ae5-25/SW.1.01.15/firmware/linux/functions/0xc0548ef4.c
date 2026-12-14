@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：配置 GPIO 输入反相/开漏属性：pin<0x5e 时按 param_2=1/2/3 分别选用 _DAT_c0848160、+0x20、+0x40 寄存器组，按 param_3 清除或置位该引脚位（并保留高 16 位掩码），非法 pin/类型返回 -EINVAL，调试开启时打印结果。
 // 名称：gpio_io_inv_od
 // 地址：0xc0548ef4
 // 组件：Linux

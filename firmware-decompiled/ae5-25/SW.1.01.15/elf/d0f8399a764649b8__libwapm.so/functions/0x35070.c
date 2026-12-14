@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 log、VectorSignedToFloat 的调用。
+// 功能：实现 WebRtcNs_SpeechNoiseProb：处理相关业务逻辑；调用 log、VectorSignedToFloat、NAN、tanh、exp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcNs_SpeechNoiseProb
 // 地址：0x35070
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003bd74、FUN_00024a3c。
+// 功能：实现 curl_easy_send：设置、写入或发送数据；调用 FUN_0003bd74、FUN_00024a3c，根据条件分支处理，读写参数对象字段。
 // 名称：curl_easy_send
 // 地址：0x24ac4
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、printk 的调用。
+// 功能：实现 _rtw_mi_hal_dump_macaddr：输出日志或调试信息；调用 rtw_hal_get_hwreg、printk、port、seq_printf，使用字符串 "%s%sRTW: %s- hw port(%d) mac_addr =%02x:%02x:…"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_mi_hal_dump_macaddr
 // 地址：0x3c328
 // 组件：8733bs.ko

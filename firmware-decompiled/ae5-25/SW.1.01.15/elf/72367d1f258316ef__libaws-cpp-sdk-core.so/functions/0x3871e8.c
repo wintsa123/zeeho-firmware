@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InsertEndChild、InsertChildPreamble 的调用。
+// 功能：XMLNode 的 InsertAfterChild 实现：把子节点插入当前节点链中指定位置之后。
 // 名称：InsertAfterChild
 // 地址：0x3871e8
 // 组件：libaws-cpp-sdk-core.so

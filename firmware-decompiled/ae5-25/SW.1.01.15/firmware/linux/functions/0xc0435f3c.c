@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、HintPreloadData 的调用。
+// 功能：用户态时间记账：累加 task->utime/utimescaled 与进程组 utime，按 nice 是否大于 0 决定计入 cpustat 的 nice 或 user 项，并调用 cpuacct_account_field 与 acct_account_cputime 同步统计。
 // 名称：account_user_time
 // 地址：0xc0435f3c
 // 组件：Linux

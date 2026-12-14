@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：批量把 per-cpu 页列表归还 buddy：遍历 pcp 链表取出页，按 migratetype 调用 free_one_page 归还，更新 pcp 计数与每 zone 统计。
 // 名称：free_pcppages_bulk
 // 地址：0xc04658d8
 // 组件：Linux

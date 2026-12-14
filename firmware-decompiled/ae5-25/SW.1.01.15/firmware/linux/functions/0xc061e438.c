@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_pull_rcsum 的调用。
+// 功能：接收路径剥离 VLAN 标签：共享 skb 时先克隆或扩展头部，将 MAC 头与 VLAN 头重排后 pull 掉 4 字节标签并更新校验和，返回去标签后的 skb，失败释放并返回 NULL。
 // 名称：skb_vlan_untag
 // 地址：0xc061e438
 // 组件：Linux

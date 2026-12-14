@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、BaseTestMemorySystem::AllocateMemory 的调用。
+// 功能：ExactTestMemorySystem 分配入口：加互斥锁，调用基类分配并在对应桶的跟踪链表中记录块地址、大小与调用点。
 // 名称：AllocateMemory
 // 地址：0x9e062
 // 组件：libtesting-resources.so

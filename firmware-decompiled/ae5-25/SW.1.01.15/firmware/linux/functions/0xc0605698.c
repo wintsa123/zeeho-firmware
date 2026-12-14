@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、implement 的调用。
+// 功能：序列化输出报告：清零 report 缓冲后遍历字段调用 implement 把字段值写入报告数据。
 // 名称：hid_output_report
 // 地址：0xc0605698
 // 组件：Linux

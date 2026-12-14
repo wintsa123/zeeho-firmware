@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_point 的调用。
+// 功能：std::chrono::_V2::system_clock::from_time_t：以给定 time_t 秒数构造 seconds duration，再构造 system_clock time_point 返回。
 // 名称：from_time_t
 // 地址：0x3414b0
 // 组件：libaws-cpp-sdk-core.so

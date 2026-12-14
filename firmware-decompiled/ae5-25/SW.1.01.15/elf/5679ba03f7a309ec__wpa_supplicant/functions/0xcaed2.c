@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf8 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001c8f8、FUN_0001e05c、FUN_00083d90、FUN_00042fc2、FUN_00083b80，使用字符串 "Stop ongoing sched_scan to remove network fro…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000caed2
 // 地址：0xcaed2
 // 组件：wpa_supplicant

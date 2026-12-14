@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 usb_interface_cache：循环释放每个 altsetting 的端点数组与接口字符串缓存，再释放缓存本身。
 // 名称：usb_release_interface_cache
 // 地址：0xc05c48b4
 // 组件：Linux

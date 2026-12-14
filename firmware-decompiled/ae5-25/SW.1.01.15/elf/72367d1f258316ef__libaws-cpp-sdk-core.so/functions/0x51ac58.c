@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 生成默认 ECC 密钥共享；入参 param_1、param_2，主要调用 FUN_004a028c、FUN_004ad578、FUN_0050af3c、FUN_00521c6c，并写入 p1+0x264、p1+0x24c 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051ac58
 // 地址：0x51ac58
 // 组件：libaws-cpp-sdk-core.so

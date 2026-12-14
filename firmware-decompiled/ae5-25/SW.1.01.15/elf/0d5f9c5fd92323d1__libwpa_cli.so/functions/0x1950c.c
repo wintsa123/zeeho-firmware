@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strdup 的调用。
+// 功能：实现 wpa_debug_open_file：输出日志或调试信息；调用 strcmp、free、strdup、open、wpa_printf，使用字符串 "%s: Failed to open output file descriptor, us…"，并访问全局量 DAT_000342e4，根据条件分支处理。
 // 名称：wpa_debug_open_file
 // 地址：0x1950c
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、printk 的调用。
+// 功能：初始化 scatterlist 内存池：为各 sgtable 大小创建对应 kmem_cache 与 mempool，任一步失败时回滚已创建的 mempool 与缓存并打印错误。
 // 名称：sg_pool_init
 // 地址：0xc07e9d1e
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_mtd_device 的调用。
+// 功能：打开 MTD 字符设备：持锁按次设备号取得 mtd、检查设备与 OTP 模式并分配 mtdchar 私有结构，失败时归还设备引用。
 // 名称：mtdchar_open
 // 地址：0xc05aa904
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_signable_get_property_list 的调用。
+// 功能：构建规范化请求头块：收集待签头、检查授权头冲突、按规范化比较排序、逐头生成规范行并以换行结尾写入头缓冲。
 // 名称：FUN_0040e6f4
 // 地址：0x40e6f4
 // 组件：libaws-cpp-sdk-core.so

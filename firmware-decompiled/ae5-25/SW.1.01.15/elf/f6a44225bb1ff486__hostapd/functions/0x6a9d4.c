@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005f8a4、FUN_000611ec。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005f8a4、FUN_000611ec、FUN_000337a0、FUN_000338a0、FUN_00023998，使用字符串 "DPP: Sending out pending authentication respo…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006a9d4
 // 地址：0x6a9d4
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QVariant::userType 的调用。
+// 功能：QVariantValueHelper<QList<QString>>::metaType：若 QVariant 已是 QList<QString> 类型则拷贝其列表数据返回，否则先 convert 到目标元类型再取结果，转换失败时返回空 QList。
 // 名称：metaType
 // 地址：0xbb1dc
 // 组件：libdashclustoractivity.so

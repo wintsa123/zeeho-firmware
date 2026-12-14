@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、hard_link_count 的调用。
+// 功能：实现 hard_link_count：构造异常对象并抛出异常；调用 std::filesystem::hard_link_count、_V2::system_category、__cxa_allocate_exception、std::string::string、filesystem_error::filesystem_error，使用字符串 "cannot get link count"，根据条件分支处理，返回处理结果。
 // 名称：hard_link_count
 // 地址：0x41d2e464
 // 组件：libstdc++.so.6.0.28

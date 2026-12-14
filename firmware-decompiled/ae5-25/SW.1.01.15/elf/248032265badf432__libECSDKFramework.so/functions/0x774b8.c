@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::resolveReference(char const*, char const*)：区间键版可写成员访问，逻辑同字符串键版本，但用 [begin,end) 构造带长度标记的 CZString。
 // 名称：resolveReference
 // 地址：0x774b8
 // 组件：libECSDKFramework.so

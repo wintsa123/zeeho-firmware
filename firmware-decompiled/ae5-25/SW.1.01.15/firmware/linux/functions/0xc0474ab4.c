@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_putc 的调用。
+// 功能：输出 /proc/pagetypeinfo：页块阶数、各迁移类型与阶的空闲页计数。
 // 名称：pagetypeinfo_show
 // 地址：0xc0474ab4
 // 组件：Linux

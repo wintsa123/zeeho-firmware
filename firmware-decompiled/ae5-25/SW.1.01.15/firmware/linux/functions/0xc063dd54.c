@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kfree 的调用。
+// 功能：分配 qdisc 对象：按 ops->priv_size+0xc0 分配内存并做 64 字节对齐处理（记录填充偏移），初始化 ops、父 qdisc/队列指针、handle 与引用计数，递增设备引用计数；分配失败返回错误指针。
 // 名称：qdisc_alloc
 // 地址：0xc063dd54
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 640 · 未确认 428 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 640 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
 原件路径 `filesystems/rootfs/lib/libgomp.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · omp\_get\_max\_active\_levels。以下功能依据静态注释推断。
+共享库 · GOMP\_atomic\_start、GOMP\_atomic\_end、GOMP\_barrier。以下功能依据静态注释推断。
 
-- [0x19d80](functions/0x19d80.c) 按请求长度分配内存，失败时报告所需字节数并终止，成功返回分配地址。
-- [0x2e7c8](functions/0x2e7c8.c) 解析线程亲和性格式串，依次拼接文字、转义百分号及线程字段，返回所需总长度。
-- [0x1a1c8](functions/0x1a1c8.c) 返回全局数据 DAT\_000421ec。
+- [0x19dfc](functions/0x19dfc.c) 实现 GOMP\_atomic\_start：初始化、分配或创建对象并建立所需关联；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_000258e4，操作全局量 DAT\_000423b4、LAB\_00019e16，根据条件分支处理，包含循环遍历。
+- [0x19e24](functions/0x19e24.c) 实现 GOMP\_atomic\_end：处理相关业务逻辑；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN\_00025a80，操作全局量 DAT\_000423b4，根据条件分支处理，包含循环遍历。
+- [0x19e48](functions/0x19e48.c) 实现 GOMP\_barrier：处理相关业务逻辑；调用 coprocessor\_movefromRt、FUN\_000262d0，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x19d80](functions/0x19d80.c) → [0x19fd8](functions/0x19fd8.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2e650](functions/0x2e650.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x19fd8](functions/0x19fd8.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2774c](functions/0x2774c.c) · [0x2e7c8](functions/0x2e7c8.c) → [0x2e520](functions/0x2e520.c)
+[0x19dfc](functions/0x19dfc.c) → [0x258e4](functions/0x258e4.c) · [0x19e24](functions/0x19e24.c) → [0x25a80](functions/0x25a80.c) · [0x19e48](functions/0x19e48.c) → [0x262d0](functions/0x262d0.c) · [0x17824](functions/0x17824.c) → [0x19cb8](functions/0x19cb8.c) · [0x17d70](functions/0x17d70.c) → [0x2e7c8](functions/0x2e7c8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_creating、debugfs_get_inode 的调用。
+// 功能：创建 debugfs 目录：start_creating 后分配 inode，设为目录模式 0x41ed、填充目录操作表，递增链接数并 d_instantiate 挂接到 dentry。
 // 名称：debugfs_create_dir
 // 地址：0xc04ecb7c
 // 组件：Linux

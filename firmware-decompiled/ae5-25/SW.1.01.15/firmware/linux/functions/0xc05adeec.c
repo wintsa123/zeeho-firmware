@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__kmalloc 的调用。
+// 功能：完成 NAND 扫描收尾：校验并配置 ECC 方案、页与 OOB 布局、读写页回调，填充 MTD 容量参数并初始化坏块相关设置。
 // 名称：nand_scan_tail
 // 地址：0xc05adeec
 // 组件：Linux

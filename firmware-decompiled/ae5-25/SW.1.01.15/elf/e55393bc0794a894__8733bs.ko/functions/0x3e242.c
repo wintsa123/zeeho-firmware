@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 rtw_sec_cam_map_clr：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_wlan_u…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sec_cam_map_clr
 // 地址：0x3e242
 // 组件：8733bs.ko

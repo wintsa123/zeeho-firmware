@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_delete、__local_bh_enable_ip 的调用。
+// 功能：删除 SA 包装：加锁调用 __xfrm_state_delete 并关 BH。
 // 名称：xfrm_state_delete
 // 地址：0xc068df6c
 // 组件：Linux

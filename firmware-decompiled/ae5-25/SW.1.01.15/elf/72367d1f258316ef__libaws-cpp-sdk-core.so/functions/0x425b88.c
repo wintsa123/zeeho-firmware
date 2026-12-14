@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_connection_manager_system_vtable_is_valid、aws_fatal_assert 的调用。
+// 功能：设置连接管理器的系统 vtable：断言传入 vtable 有效后保存到 manager+4。
 // 名称：aws_http_connection_manager_set_system_vtable
 // 地址：0x425b88
 // 组件：libaws-cpp-sdk-core.so

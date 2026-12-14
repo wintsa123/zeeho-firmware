@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：完成 HTTP/2 处理器关闭：在通道线程断言并清除关闭标志，以错误码 0x80a 终止活动流，清空并释放待激活流哈希表、待激活流队列和待发送帧队列，最后完成通道槽关闭
 // 名称：FUN_004393b0
 // 地址：0x4393b0
 // 组件：libaws-cpp-sdk-core.so

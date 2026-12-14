@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_hash_alloc、xfrm_hash_free 的调用。
+// 功能：扩容 SA 哈希表：分配新桶、把状态迁移重排并同步释放旧表。
 // 名称：xfrm_hash_resize
 // 地址：0xc068ed18
 // 组件：Linux

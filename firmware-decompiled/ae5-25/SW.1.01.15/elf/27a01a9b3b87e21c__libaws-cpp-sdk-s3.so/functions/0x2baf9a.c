@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<Aws::S3::DefaultS3ExpressIdentityProvider,Aws::S3::S3Client_const&>：处理相关业务逻辑；调用 allocator、std::forward<Aws::S3::S3Client_const&>。
 // 名称：MakeShared<Aws::S3::DefaultS3ExpressIdentityProvider,Aws::S3::S3Client_const&>
 // 地址：0x2baf9a
 // 组件：libaws-cpp-sdk-s3.so

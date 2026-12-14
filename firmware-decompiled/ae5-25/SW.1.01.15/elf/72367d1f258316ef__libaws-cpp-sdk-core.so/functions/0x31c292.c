@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：遍历数组子节点链表返回指定下标的元素，非数组或越界返回空
 // 名称：cJSON_AS4CPP_GetArrayItem
 // 地址：0x31c292
 // 组件：libaws-cpp-sdk-core.so

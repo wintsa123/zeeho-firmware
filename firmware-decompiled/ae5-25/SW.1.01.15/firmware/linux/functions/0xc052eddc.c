@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：销毁整个 IDR：遍历并回收全部 radix 树节点
 // 名称：idr_destroy
 // 地址：0xc052eddc
 // 组件：Linux

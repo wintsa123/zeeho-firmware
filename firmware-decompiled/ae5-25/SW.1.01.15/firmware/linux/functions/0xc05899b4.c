@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__dev_pm_qos_add_request 的调用。
+// 功能：互斥锁保护下添加设备 PM QoS 请求，转调 __dev_pm_qos_add_request。
 // 名称：dev_pm_qos_add_request
 // 地址：0xc05899b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x3e 处的操作。
+// 功能：实现 halbtcoutsrc_Post_NormalLps：设置、写入或发送数据；根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_Post_NormalLps
 // 地址：0xa9b20
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000207a4。
+// 功能：实现 database：处理相关业务逻辑；调用 QSqlDatabase::database、FUN_000207a4，返回处理结果。
 // 名称：database
 // 地址：0x20884
 // 组件：libQt5Sql.so.5.3.2

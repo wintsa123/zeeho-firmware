@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_st_ctl_rx、parsing_eapol_packet 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_st_ctl_rx、parsing_eapol_packet、_rtw_get_current_time、printk、rtw_sink_rtp_seq_dbg，使用字符串 "%s%sRTW: Receive unencrypted eapol key "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00049b26
 // 地址：0x49b26
 // 组件：8821cs.ko

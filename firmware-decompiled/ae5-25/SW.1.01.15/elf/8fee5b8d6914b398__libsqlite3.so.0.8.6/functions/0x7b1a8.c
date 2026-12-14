@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_bind_int、sqlite3_step 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007a820、FUN_0001cc4c、FUN_0006ecf4、sqlite3_bind_int、sqlite3_step，操作全局量 LAB_0007b1de，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0007b1a8
 // 地址：0x7b1a8
 // 组件：libsqlite3.so.0.8.6

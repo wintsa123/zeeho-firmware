@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crc32Calc、HintPreloadData 的调用。
+// 功能：CRC32 硬件加速实现：用 CRC32 指令处理对齐后的字节与32字节块并预取数据，最后结算尾部。
 // 名称：aws_checksums_crc32_hw
 // 地址：0x559230
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_find_text 的调用。
+// 功能：xt string 匹配器：调用 skb_find_text 在 skb 的 [from,to] 范围内查找已编译模式串，按 invert 标志返回是否命中。
 // 名称：string_mt
 // 地址：0xc064f79c
 // 组件：Linux

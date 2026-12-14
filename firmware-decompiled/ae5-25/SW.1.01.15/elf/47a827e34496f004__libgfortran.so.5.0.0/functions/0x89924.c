@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：实现 CFI_is_contiguous：检查条件或比较数据并返回判断结果；调用 fwrite、fprintf、array，使用字符串 "CFI_is_contiguous: C descriptor is NULL. "，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：CFI_is_contiguous
 // 地址：0x89924
 // 组件：libgfortran.so.5.0.0

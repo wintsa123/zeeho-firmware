@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、neigh_proc_update 的调用。
+// 功能：邻居 sysctl 普通整数参数读写：调用 proc_dointvec 处理用户读写，写操作成功后执行 neigh_proc_update 触发邻居参数更新。
 // 名称：neigh_proc_dointvec
 // 地址：0xc0631540
 // 组件：Linux

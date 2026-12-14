@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
+// 功能：实现 CsrHciScoDataReqHandler：处理相关业务逻辑；调用 CsrMblkGetLength、CsrPmemAlloc、CsrMblkCopyToMemory、CsrHciInsertScoHeader、FUN_00295964，读写参数对象字段。
 // 名称：CsrHciScoDataReqHandler
 // 地址：0x295c90
 // 组件：libGbtsTask.so

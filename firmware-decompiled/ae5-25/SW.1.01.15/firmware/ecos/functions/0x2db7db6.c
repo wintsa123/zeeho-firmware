@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02db24a0、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db24a0、FUN_ram_02e6869e、FUN_ram_02db24c6、FUN_ram_02dc94be、FUN_ram_02dc943e，使用字符串 "[PE FILE]cur_file_ptr reaches file_size "，并访问全局量 LAB_ram_02db7edc，根据条件分支处理。
 // 名称：FUN_ram_02db7db6
 // 地址：0x2db7db6
 // 组件：eCos

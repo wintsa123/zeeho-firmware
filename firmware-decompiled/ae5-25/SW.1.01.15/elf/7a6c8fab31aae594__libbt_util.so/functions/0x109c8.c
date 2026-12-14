@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、sprintf 的调用。
+// 功能：实现 bd_t2str：处理相关业务逻辑；调用 logsystem_get_level、puts、sprintf，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]bdstr or addr NULL"，根据条件分支处理，返回处理结果。
 // 名称：bd_t2str
 // 地址：0x109c8
 // 组件：libbt_util.so

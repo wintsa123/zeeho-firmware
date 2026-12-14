@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021b42。
+// 功能：实现 errorString：输出日志或调试信息；调用 QXmlDefaultHandler::errorString、FUN_00021b42，使用字符串 "error triggered by consumer"，返回处理结果。
 // 名称：errorString
 // 地址：0x22bec
 // 组件：libQt5Xml.so.5.3.2

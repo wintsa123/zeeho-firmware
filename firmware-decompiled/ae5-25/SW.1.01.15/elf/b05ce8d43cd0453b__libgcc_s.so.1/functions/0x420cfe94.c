@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 __aeabi_idivmod：处理相关业务逻辑；调用 block、FUN_420cfc06，根据条件分支处理。
 // 名称：__aeabi_idivmod
 // 地址：0x420cfe94
 // 组件：libgcc_s.so.1

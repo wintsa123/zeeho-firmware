@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gal_mod、direct_free 的调用。
+// 功能：实现 galFillTriangle：处理相关业务逻辑；调用 gal_mod、direct_free、direct_calloc、scanConvertTriangle、gcoHAL_GetHardwareType，使用字符串 "galFillTriangle"，根据条件分支处理，读写参数对象字段。
 // 名称：galFillTriangle
 // 地址：0x13c5c
 // 组件：libdirectfb_gal.so

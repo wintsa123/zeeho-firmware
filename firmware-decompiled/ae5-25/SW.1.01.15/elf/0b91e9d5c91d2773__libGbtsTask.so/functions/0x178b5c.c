@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtHfHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、CsrBtHfFreeDownstreamMessageContents、CsrGeneralExceptionWithInfo、CsrBtHfHsDeactivateHandler，使用字符串 "Unknown HF prim or undefined state"，并访问全局量 PTR_CsrBtHfXStateActivateReqHandler_00466ea8，根据…
 // 名称：CsrBtHfHandler
 // 地址：0x178b5c
 // 组件：libGbtsTask.so

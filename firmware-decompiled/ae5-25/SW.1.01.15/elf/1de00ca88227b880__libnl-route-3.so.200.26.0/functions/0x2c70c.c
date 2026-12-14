@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data 的调用。
+// 功能：实现 rtnl_u32_get_key：查询、读取或获取所需数据；调用 rtnl_tc_data，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_u32_get_key
 // 地址：0x2c70c
 // 组件：libnl-route-3.so.200.26.0

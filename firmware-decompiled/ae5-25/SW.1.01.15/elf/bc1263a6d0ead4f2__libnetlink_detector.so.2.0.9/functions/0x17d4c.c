@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 do_move_backward：复制、移动或整理数据；操作全局量 LAB_000150d4，返回处理结果。
 // 名称：do_move_backward
 // 地址：0x17d4c
 // 组件：libnetlink_detector.so.2.0.9

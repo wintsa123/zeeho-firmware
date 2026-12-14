@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::SetInternedStr、StrPair::SetStr 的调用。
+// 功能：XMLNode 的 SetValue 实现：设置 XML 节点的名称/文本值，复制或转移传入字符串内容。
 // 名称：SetValue
 // 地址：0x386fac
 // 组件：libaws-cpp-sdk-core.so

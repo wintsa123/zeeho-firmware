@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：app_btphone_setscan，先停止 BLE 扫描、等待 100ms 后启动蓝牙设备发现扫描。
 // 名称：app_btphone_setscan
 // 地址：0x31b88
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memmove 的调用。
+// 功能：加入一帧二元远频谱：平移历史数组、写入当前掩码并计算其 popcount。
 // 名称：WebRtc_AddBinaryFarSpectrum
 // 地址：0x8b2e0
 // 组件：libbt-ipc.so

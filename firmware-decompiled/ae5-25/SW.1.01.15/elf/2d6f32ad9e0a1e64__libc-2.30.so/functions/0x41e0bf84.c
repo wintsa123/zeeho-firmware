@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、coprocessor_movefromRt 的调用。
+// 功能：实现 getspnam_r：处理相关业务逻辑；调用 FUN_41e1eb8c、DataMemoryBarrier、coprocessor_movefromRt、_dl_mcount_wrapper_check、free，使用字符串 "getspnam_r"，并访问全局量 DAT_41e6373c，根据条件分支处理。
 // 名称：getspnam_r
 // 地址：0x41e0bf84
 // 组件：libc-2.30.so

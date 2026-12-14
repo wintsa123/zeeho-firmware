@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getLocationLineAndColumn_abi_cxx11_、std::__cxx11::string::_M_replace 的调用。
+// 功能：Json::Reader::getFormattedErrorMessages，拼接所有解析错误为可读文本。
 // 名称：getFormattedErrorMessages[abi:cxx11]
 // 地址：0x6b8a0
 // 组件：libECSDKFramework.so

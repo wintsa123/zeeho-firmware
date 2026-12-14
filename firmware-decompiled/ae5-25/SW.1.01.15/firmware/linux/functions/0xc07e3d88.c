@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、clocksource_default_clock 的调用。
+// 功能：启动完成时选定最终 clocksource：持锁获取默认时钟源，若尚未选择则调用 __clocksource_select 切换到最合适的已注册时钟源。
 // 名称：clocksource_done_booting
 // 地址：0xc07e3d88
 // 组件：Linux

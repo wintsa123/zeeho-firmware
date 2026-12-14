@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、page_mapping 的调用。
+// 功能：zsmalloc 页隔离回调：根据 page->private 取 zspage，排除迁移中 zspage，按 inuse 分组判断是否可从链表摘取，标记 PG_isolated 并返回 1
 // 名称：zs_page_isolate
 // 地址：0xc048e5b8
 // 组件：Linux

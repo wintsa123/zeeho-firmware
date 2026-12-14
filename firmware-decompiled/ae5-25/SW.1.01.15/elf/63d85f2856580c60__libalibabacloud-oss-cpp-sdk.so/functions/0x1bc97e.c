@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、operator_delete__ 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_001bbf78、FUN_001c438c、operator_delete、__assert_fail、AlibabaCloud::OSS::Json::Value::~Value，使用字符串 "false"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_001bc97e
 // 地址：0x1bc97e
 // 组件：libalibabacloud-oss-cpp-sdk.so

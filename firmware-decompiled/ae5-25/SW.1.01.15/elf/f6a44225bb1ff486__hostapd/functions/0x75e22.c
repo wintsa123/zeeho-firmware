@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_new_by_curve_name、EC_KEY_set_asn1_flag 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000342d6、FUN_00075798、EC_KEY_new_by_curve_name、FUN_000337a0、EC_KEY_set_asn1_flag，使用字符串 "OpenSSL: Failed to generate EC_KEY parameters"，并访问全局量 LAB_00075ede，根据条件分支处理。
 // 名称：FUN_00075e22
 // 地址：0x75e22
 // 组件：hostapd

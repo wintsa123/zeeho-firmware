@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 omp_get_place_proc_ids_8_：查询、读取或获取所需数据；调用 SBORROW4，操作全局量 DAT_00042494、DAT_00042460，根据条件分支处理，包含循环遍历。
 // 名称：omp_get_place_proc_ids_8_
 // 地址：0x269f8
 // 组件：libgomp.so.1.0.0

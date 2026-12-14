@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、aes_gmac 的调用。
+// 功能：实现 _bip_gcmp_protect：处理相关业务逻辑；调用 _rtw_memcpy、aes_gmac、printk，使用字符串 "%s%sRTW: ERROR %s : aes_gmac fail!"，根据条件分支处理，读写参数对象字段。
 // 名称：_bip_gcmp_protect
 // 地址：0x6703e
 // 组件：8733bs.ko

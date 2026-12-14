@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_alloc_range_nid 的调用。
+// 功能：在指定 NUMA 节点分配 memblock 内存的封装：调用 memblock_alloc_range_nid 并传入大小、对齐、起始地址和节点参数。
 // 名称：memblock_alloc_nid
 // 地址：0xc07e676c
 // 组件：Linux

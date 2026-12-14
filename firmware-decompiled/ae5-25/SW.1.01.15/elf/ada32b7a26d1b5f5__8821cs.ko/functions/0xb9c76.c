@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_msleep_os 的调用。
+// 功能：实现 rtw_halmac_iqk：处理相关业务逻辑；调用 FUN_000b7504、printk、rtw_msleep_os、FUN_000b75ac、FUN_000b6fa4，使用字符串 "%s%sRTW: WARN %s: Fail to start IQK, status i…"，并访问全局量 LAB_000b9d10，根据条件分支处理。
 // 名称：rtw_halmac_iqk
 // 地址：0xb9c76
 // 组件：8821cs.ko

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 223 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 223 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spapp/lib/libsysset.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、\~QString、QString。以下功能依据静态注释推断。
+共享库 · entry、ref、deref。以下功能依据静态注释推断。
 
-- [0x42128bc8](functions/0x42128bc8.c) 功能未能确认；可见对 QtPrivate::RefCount::ref、strlen 的调用。
-- [0x4212af38](functions/0x4212af38.c) 析构 QString 对象。
-- [0x4212af8e](functions/0x4212af8e.c) 构造 QString 对象。
+- [0x42128bc8](functions/0x42128bc8.c) QString 静态初始化辅助：复用传入的共享数据引用并对其引用计数加一，将 C 字符串经 QString::fromUtf8\_helper 转成 QString 后 append 到目标对象，用于在 \_INIT\_1 中批量初始化字符串常量。
+- [0x4212af6c](functions/0x4212af6c.c) Qt 共享数据引用计数递增：计数为 0 表示不可引用直接返回 0，为 -1(永久共享)时不再加计数只返回 1，否则自旋等待独占访问后加 1 并返回 1。
+- [0x4212afb0](functions/0x4212afb0.c) Qt 共享数据引用计数递减：计数为 0 返回 false，为 -1 返回 true；否则自旋等待独占访问后减 1，返回剩余计数是否非零（仍被引用）。
 
 ## 调用线索
 

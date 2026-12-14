@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、fusion_call_execute3 的调用。
+// 功能：实现 CreateSurface：初始化、分配或创建对象并建立所需关联；调用 DirectFB::ICore_Requestor::CreateSurface、memcpy、fusion_call_execute3、fusion_object_catch、direct_messages_derror，使用字符串 "%s: Catching surface by ID %u failed! "，根据条件分支处理，读写参数对象字段。
 // 名称：CreateSurface
 // 地址：0x37224
 // 组件：libdirectfb-1.6.so.0.3.0

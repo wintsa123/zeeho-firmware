@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BUF_MEM_new、ERR_put_error、ERR_clear_error、BUF_MEM_grow_clean、BIO_read，使用字符串 "crypto/asn1/a_d2i_fp.c"，并访问全局量 LAB_00066420，根据条件分支处理。
 // 名称：FUN_000663e8
 // 地址：0x663e8
 // 组件：libcrypto.so.1.1

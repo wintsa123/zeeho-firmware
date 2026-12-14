@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、QString::number 的调用。
+// 功能：把毫秒时间值格式化为时分秒字符串：按 3600000/60000/1000 分解，构造 "%1:%2:%3" 并用两位补零参数填充。
 // 名称：formatTime
 // 地址：0x113ab4
 // 组件：libdashclustoractivity.so

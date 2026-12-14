@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、HintPreloadData 的调用。
+// 功能：复制 SCM 文件列表：按原计数 kmemdup 新的 scm_fp_list，为其中每个文件增加引用计数并指向当前用户结构，返回新列表或 NULL。
 // 名称：scm_fp_dup
 // 地址：0xc06215f4
 // 组件：Linux

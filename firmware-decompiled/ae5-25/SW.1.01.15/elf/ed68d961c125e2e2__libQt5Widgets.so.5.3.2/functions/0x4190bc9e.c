@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::position、QTextDocument::redo 的调用。
+// 功能：实现 redo：处理相关业务逻辑；调用 QWidgetTextControl::redo、FUN_4190e36e、QTextCursor::position、QTextDocument::redo、cursorPositionChanged，根据条件分支处理，返回处理结果。
 // 名称：redo
 // 地址：0x4190bc9e
 // 组件：libQt5Widgets.so.5.3.2

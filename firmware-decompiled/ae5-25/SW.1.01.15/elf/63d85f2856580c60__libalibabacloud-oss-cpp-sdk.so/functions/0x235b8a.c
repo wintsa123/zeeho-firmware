@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_dfs、_M_rep_once_more 的调用。
+// 功能：实现 _M_handle_repeat：解析输入并执行相应处理流程；调用 _M_dfs、_M_rep_once_more，根据条件分支处理，读写参数对象字段。
 // 名称：_M_handle_repeat
 // 地址：0x235b8a
 // 组件：libalibabacloud-oss-cpp-sdk.so

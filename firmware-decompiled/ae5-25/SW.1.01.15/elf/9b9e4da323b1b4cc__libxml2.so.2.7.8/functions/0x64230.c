@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathFreeObject 的调用。
+// 功能：实现 xmlXPtrLocationSetAdd：设置、写入或发送数据；调用 xmlXPathFreeObject、FUN_00063bbe，使用字符串 "adding location to set"，并访问全局量 LAB_0006425e，根据条件分支处理。
 // 名称：xmlXPtrLocationSetAdd
 // 地址：0x64230
 // 组件：libxml2.so.2.7.8

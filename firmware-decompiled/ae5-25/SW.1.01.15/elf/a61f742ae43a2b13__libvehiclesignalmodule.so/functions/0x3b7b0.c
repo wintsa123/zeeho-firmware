@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、TransferHandle::GetMultiPartId_abi_cxx11_ 的调用。
+// 功能：多分片上传主流程：初始化分片队列或发起 CreateMultipartUpload，为待传分片读取数据并提交 UploadPart 异步请求，收尾时标记剩余失败分片并更新传输状态。
 // 名称：DoMultiPartUpload
 // 地址：0x3b7b0
 // 组件：libvehiclesignalmodule.so

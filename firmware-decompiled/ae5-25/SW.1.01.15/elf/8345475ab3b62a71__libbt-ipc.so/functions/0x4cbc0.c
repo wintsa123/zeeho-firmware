@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 _FUN_0004cbc8 + 0x4cbd6。
+// 功能：返回 BLE Central 远端设备地址缓冲区指针的访问器（反编译为地址常量表达式）。
 // 名称：le_central_get_remote_addr
 // 地址：0x4cbc0
 // 组件：libbt-ipc.so

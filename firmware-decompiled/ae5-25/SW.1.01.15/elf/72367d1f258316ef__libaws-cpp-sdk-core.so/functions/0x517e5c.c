@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0051427c。
+// 功能：TLS 1.3 Finished 验证值计算：对握手哈希状态取摘要，并用 finished key 做 HMAC/HKDF 提取后写入 finished_verify；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00517e5c
 // 地址：0x517e5c
 // 组件：libaws-cpp-sdk-core.so

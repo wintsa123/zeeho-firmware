@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、simple_strtoul 的调用。
+// 功能：使能/关闭 ALS 采样：输入 0 取消延迟工作并清空 lux 与计数；非 0 排队 als_work 并置使能标志。
 // 名称：als308_enable_store
 // 地址：0xc0594ca4
 // 组件：Linux

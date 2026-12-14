@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、DataMemoryBarrier 的调用。
+// 功能：实现 OPENSSL_LH_stats_bio：处理相关业务逻辑；调用 BIO_printf、DataMemoryBarrier，使用字符串 "num_items = %lu "，读写参数对象字段。
 // 名称：OPENSSL_LH_stats_bio
 // 地址：0x114c10
 // 组件：libcrypto.so.1.1

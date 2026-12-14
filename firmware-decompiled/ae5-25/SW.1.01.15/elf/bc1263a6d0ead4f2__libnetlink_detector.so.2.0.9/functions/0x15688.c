@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __android_log_print、__assert_fail、socket、setNonBlocking、bind，使用字符串 "NetlinkDetector"，并访问全局量 LAB_00015862，按多分支选择处理路径。
 // 名称：FUN_00015688
 // 地址：0x15688
 // 组件：libnetlink_detector.so.2.0.9

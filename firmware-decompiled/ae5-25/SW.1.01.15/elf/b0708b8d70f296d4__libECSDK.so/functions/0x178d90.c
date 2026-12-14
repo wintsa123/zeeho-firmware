@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：实现 increment：处理相关业务逻辑；调用 Json::ValueIteratorBase::increment、std::_Rb_tree_increment，返回处理结果。
 // 名称：increment
 // 地址：0x178d90
 // 组件：libECSDK.so

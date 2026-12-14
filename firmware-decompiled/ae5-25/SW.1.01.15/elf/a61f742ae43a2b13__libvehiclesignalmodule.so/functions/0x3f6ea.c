@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Reuse_or_alloc_node::operator 的调用。
+// 功能：使用 _Reuse_or_alloc_node 节点复用分配器递归深拷贝分片映射红黑树，复用节点并复制键与 shared_ptr<PartState>。
 // 名称：_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Reuse_or_alloc_node>
 // 地址：0x3f6ea
 // 组件：libvehiclesignalmodule.so

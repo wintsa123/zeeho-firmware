@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、crypto_get_session_by_sid 的调用。
+// 功能：执行扩展认证加解密请求：校验操作码并按会话号取上下文，复位散列，根据标志进入 SRTP、TLS 或通用 AEAD 分支，准备用户页 scatterlist 或临时缓冲，调用相应认证/密码处理并写回长度和 IV。
 // 名称：crypto_auth_run
 // 地址：0xc0515af0
 // 组件：Linux

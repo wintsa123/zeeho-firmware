@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 unique_ptr<MonitoringFactory, Aws::Deleter> 的 tuple 中取出索引 1 的 Aws::Deleter 删除器引用。
 // 名称：_M_deleter
 // 地址：0x33ba6c
 // 组件：libaws-cpp-sdk-core.so

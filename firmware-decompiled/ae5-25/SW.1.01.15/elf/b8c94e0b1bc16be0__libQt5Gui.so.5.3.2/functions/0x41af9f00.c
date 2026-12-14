@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6a76。
+// 功能：实现 errorString：输出日志或调试信息；调用 QImageWriter::errorString、FUN_41ad6a76，返回处理结果。
 // 名称：errorString
 // 地址：0x41af9f00
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_markup_error_quark、g_set_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_markup_error_quark、g_set_error、g_ascii_strtoll、SBORROW4、FUN_0000bf10，使用字符串 "nick must be a minimum of 2 characters"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000c17c
 // 地址：0xc17c
 // 组件：glib-compile-schemas

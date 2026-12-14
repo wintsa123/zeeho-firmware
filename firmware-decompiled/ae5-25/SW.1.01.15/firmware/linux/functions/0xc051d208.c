@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：sysfs 读取写缓存策略：QUEUE_FLAG_WRITE_CACHE 置位时输出 write back，否则输出 write through。
 // 名称：queue_wc_show
 // 地址：0xc051d208
 // 组件：Linux

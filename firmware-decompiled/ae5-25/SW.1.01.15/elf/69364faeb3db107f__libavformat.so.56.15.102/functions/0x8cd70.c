@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strspn、av_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、strspn、av_free、av_freep、av_malloc，使用字符串 "\t\r "，并访问全局量 DAT_000ca7f0，按多分支选择处理路径。
 // 名称：FUN_0008cd70
 // 地址：0x8cd70
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注册路径（blk_mq_register_dev），调用 blk_mq_disable_hotplug、kobject_get、kobject_add。
+// 功能：注册 mq 设备 sysfs：禁用热插拔后添加 queue kobject、发送 uevent 并注册全部 hctx，失败时回滚注销。
 // 名称：blk_mq_register_dev
 // 地址：0xc052333c
 // 组件：Linux

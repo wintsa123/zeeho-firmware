@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet::AddVarint、UnknownFieldSet::AddFixed64 的调用。
+// 功能：实现 SetUInt64：设置、写入或发送数据；调用 google::protobuf::DescriptorBuilder::OptionInterpreter::SetUInt64、UnknownFieldSet::AddVarint、UnknownFieldSet::AddFixed64、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/descriptor.cc"，根据条件…
 // 名称：SetUInt64
 // 地址：0x60f7c
 // 组件：libprotobuf.so.8.0.0

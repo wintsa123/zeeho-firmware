@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_suspend 的调用。
+// 功能：设备级自动挂起：以 RPM_AUTO 调用 __pm_runtime_suspend 递减引用并触发挂起。
 // 名称：usb_autosuspend_device
 // 地址：0xc05c4198
 // 组件：Linux

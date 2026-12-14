@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_check_zero 的调用。
+// 功能：推进 SRCU 宽限期批处理状态：切换读写索引、检测旧批次归零并处理回调队列
 // 名称：srcu_advance_batches
 // 地址：0xc0442cf4
 // 组件：Linux

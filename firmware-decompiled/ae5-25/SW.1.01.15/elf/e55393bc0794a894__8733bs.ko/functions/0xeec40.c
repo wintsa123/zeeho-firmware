@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_start_cck_cont_tx_jgr3 的调用。
+// 功能：实现 phydm_start_cck_cont_tx：初始化、分配或创建对象并建立所需关联；调用 phydm_start_cck_cont_tx_jgr3，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_start_cck_cont_tx
 // 地址：0xeec40
 // 组件：8733bs.ko

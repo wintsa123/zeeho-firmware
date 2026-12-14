@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_priv_bytes、BN_bin2bn 的调用。
+// 功能：实现 SSL_srp_server_param_with_username：处理相关业务逻辑；调用 RAND_priv_bytes、BN_bin2bn、OPENSSL_cleanse、SRP_Calc_B，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SSL_srp_server_param_with_username
 // 地址：0x53670
 // 组件：libssl.so.1.1

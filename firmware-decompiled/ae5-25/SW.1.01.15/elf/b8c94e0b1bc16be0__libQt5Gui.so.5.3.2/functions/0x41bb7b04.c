@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 mapRect：处理相关业务逻辑；调用 QMatrix4x4::mapRect、VectorSignedToFloat、FUN_41ad8038、FUN_41bb8cce，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mapRect
 // 地址：0x41bb7b04
 // 组件：libQt5Gui.so.5.3.2

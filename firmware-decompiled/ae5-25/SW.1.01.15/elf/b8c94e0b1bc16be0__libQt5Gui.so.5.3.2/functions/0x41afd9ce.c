@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QImageReader::QImageReader 的调用。
+// 功能：实现 fromFile：处理相关业务逻辑；调用 QPlatformPixmap::fromFile、QByteArray::QByteArray、QImageReader::QImageReader、QImageReader::read、QImageReader::~QImageReader，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fromFile
 // 地址：0x41afd9ce
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：向事件映射表注册 5 个事件处理器：ControlWake、ControlExit、AccWakeSuccessNotice、AccWakeFailedNotice、AccAwakenerIdleNotice 分别绑定到对应处理函数标签。
 // 名称：FUN_00015ef4
 // 地址：0x15ef4
 // 组件：ec_manager_service

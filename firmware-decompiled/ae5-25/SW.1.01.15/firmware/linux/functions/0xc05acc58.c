@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、write_cached_data 的调用。
+// 功能：刷新 mtdblock 缓存：持锁调用 write_cached_data 把缓存数据写回 MTD。
 // 名称：mtdblock_flush
 // 地址：0xc05acc58
 // 组件：Linux

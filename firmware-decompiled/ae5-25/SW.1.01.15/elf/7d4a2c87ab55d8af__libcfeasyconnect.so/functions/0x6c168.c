@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshBleTirePressure、refreshBleTireTemperature 的调用。
+// 功能：后轮蓝牙胎压数据更新：刷新后轮胎压/温度与学习状态，配置允许且数据变化时发送后轮信息信号。
 // 名称：RW_getBleTireRear
 // 地址：0x6c168
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hexdump 的调用。
+// 功能：校验 16 字节 UUID 后建立 RFCOMM/IAP 连接：匹配 IAP UUID 时发送 AT+IAPCONN=<地址>，与已连接 UUID 相同直接返回 0。
 // 名称：BTRfcommMgr_connect
 // 地址：0x372b0
 // 组件：libbt-ipc.so

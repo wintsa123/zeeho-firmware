@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 ehci_irq：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、FUN_00014ca0、FUN_00015270、usb_hcd_resume_root_hub，使用字符串 "fatal error "，并访问全局量 LAB_00015a2c，根据条件分支处理。
 // 名称：ehci_irq
 // 地址：0x15908
 // 组件：ehci-hcd.ko

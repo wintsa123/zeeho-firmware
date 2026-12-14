@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeString、Value::Value 的调用。
+// 功能：解码当前字符串 token 为 std::string 并构造临时 Value，成功后 swapPayload 到 currentValue，同时用 token 起止偏移设置该值的 offsetStart/offsetLimit。
 // 名称：decodeString
 // 地址：0x6f098
 // 组件：libECSDKFramework.so

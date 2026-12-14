@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_dup、ERR_put_error 的调用。
+// 功能：实现 TS_MSG_IMPRINT_set_algo：设置、写入或发送数据；调用 X509_ALGOR_dup、ERR_put_error、X509_ALGOR_free，使用字符串 "crypto/ts/ts_req_utils.c"，根据条件分支处理，读写参数对象字段。
 // 名称：TS_MSG_IMPRINT_set_algo
 // 地址：0x1523e0
 // 组件：libcrypto.so.1.1

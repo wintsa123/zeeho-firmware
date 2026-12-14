@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Array 的调用。
+// 功能：把 16 字节 UUID 原始数据转换为 Util::Array<unsigned char> 视图返回。
 // 名称：operator.cast.to.Array
 // 地址：0x366e88
 // 组件：libaws-cpp-sdk-core.so

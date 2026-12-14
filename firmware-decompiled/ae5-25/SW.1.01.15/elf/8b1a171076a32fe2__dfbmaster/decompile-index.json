@@ -9,7 +9,7 @@
     "external": 11,
     "entries": 32,
     "functions": 21,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -120,9 +120,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10678.c",
-      "sha256": "a8ce43b37e07b9926e5531c0fb0205de094255e2a09f210bb8871714fd1c592b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf646d898f3488e2b596abb27b1abb2c69aae4596e51292678c9eb39951b774d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、DirectFBInit、DirectFBCreate、sigemptyset、sigsuspend；使用字符串 \"DFBMaster: DirectFBCreate() failed! \"；根据条件分支处理"
     },
     {
       "address": "0x106e0",
@@ -148,9 +149,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10738.c",
-      "sha256": "9cbf786bfd2a0703e422c4765f1162eccd886cb909c4f060e626a1958e6efdde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e0dfa59c1ab840195dc87f52cc3936f68fa4a796c6c27c6456fe94a9adc5fb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、DirectFBInit、__cxa_atexit；使用字符串 \"DFBMaster: DirectFBInit() failed! \"；并访问全局量 DAT_0002105c"
     },
     {
       "address": "0x10778",
@@ -158,9 +160,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10778.c",
-      "sha256": "1df79ccf17b52fe4ff43e6618e58dd043bdf4105d99967f41d5ba50c1e5be85d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "135c95421b9148e6caa43b426f7564e058fcd5d2b51b90281edda6f0b666f9dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、DirectFBInit、__cxa_atexit；使用字符串 \"DFBMaster: DirectFBInit() failed! \"；并访问全局量 DAT_0002105c"
     },
     {
       "address": "0x1079c",
@@ -206,9 +209,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10808.c",
-      "sha256": "1242319ad0b219dc8e93a3f00b70b0a744dea6bfdbd983de4b675ee230aced3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98c35e08f19ca3d3477d56edaed013bee9bd9ff1cefffcb9e28eb8def0aa6224",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10868",

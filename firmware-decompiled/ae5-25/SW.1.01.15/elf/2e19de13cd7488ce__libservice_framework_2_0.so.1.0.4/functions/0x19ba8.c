@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_0001989e、std::_Rb_tree_decrement、FUN_00019884、operator_delete，操作全局量 LAB_00019bfe、LAB_00019c1a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00019ba8
 // 地址：0x19ba8
 // 组件：libservice_framework_2_0.so.1.0.4

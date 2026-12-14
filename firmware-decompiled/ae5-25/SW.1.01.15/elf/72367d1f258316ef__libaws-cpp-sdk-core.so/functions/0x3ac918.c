@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：遍历核心 HTTP 指标 map，将指标名转换为 Smithy 指标名并把对应数值记录到 Meter 的直方图/指标中。
 // 名称：EmitCoreHttpMetrics
 // 地址：0x3ac918
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 param_2 偏移 0xc0 处的操作。
+// 功能：处理部分 USB 存储设备访问最后扇区的兼容 hack：检测读写命令与最后 LBA，计数重试并标记对应 quirk。
 // 名称：last_sector_hacks.part.0
 // 地址：0xc05cccc8
 // 组件：Linux

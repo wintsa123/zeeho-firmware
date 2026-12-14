@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0009936c 是否为空。
+// 功能：实现 sqlite3_initialize：初始化、分配或创建对象并建立所需关联；调用 FUN_0001b804、sqlite3_mutex_enter、sqlite3_config、sqlite3_mutex_leave、memset，操作全局量 DAT_000993dc、DAT_000992fc，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_initialize
 // 地址：0x2869c
 // 组件：libsqlite3.so.0.8.6

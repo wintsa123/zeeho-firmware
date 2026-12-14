@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BN_set_negative：设置、写入或发送数据；根据条件分支处理。
 // 名称：BN_set_negative
 // 地址：0x1c1a00
 // 组件：libECSDK.so

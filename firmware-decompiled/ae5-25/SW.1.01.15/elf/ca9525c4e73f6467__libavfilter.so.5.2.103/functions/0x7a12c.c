@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_free 的调用。
+// 功能：实现 avfilter_get_video_buffer_ref_from_arrays：查询、读取或获取所需数据；调用 av_mallocz、av_free，根据条件分支处理。
 // 名称：avfilter_get_video_buffer_ref_from_arrays
 // 地址：0x7a12c
 // 组件：libavfilter.so.5.2.103

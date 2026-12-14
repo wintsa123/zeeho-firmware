@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：radix 树查找核心：按索引下行定位叶节点并返回 item 与 slot 指针
 // 名称：__radix_tree_lookup
 // 地址：0xc0531cb8
 // 组件：Linux

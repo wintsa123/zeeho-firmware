@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_free、QRspec_maximumWords 的调用。
+// 功能：把 QRinput 数据块按模式编码到位流；超最大字数时拆成两块递归编码，覆盖数字/字母数字/8 位/汉字/ECI/FNC1 及微 QR 差异。
 // 名称：FUN_41ea8fa0
 // 地址：0x41ea8fa0
 // 组件：libcomviews.so.1.0.0

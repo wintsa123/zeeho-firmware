@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ErrorStr 的调用。
+// 功能：把当前错误文本输出到 stderr 并追加换行。
 // 名称：PrintError
 // 地址：0x389554
 // 组件：libaws-cpp-sdk-core.so

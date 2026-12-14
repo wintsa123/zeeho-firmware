@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<AlibabaCloud::OSS::DeletedObject*>,AlibabaCloud::OSS::D…：复制、移动或整理数据；使用常量 0x001e44b0。
 // 名称：__uninitialized_copy_a<std::move_iterator<AlibabaCloud::OSS::DeletedObject*>,AlibabaCloud::OSS::DeletedObject*,AlibabaCloud::OSS::DeletedObject>
 // 地址：0x1e449c
 // 组件：libalibabacloud-oss-cpp-sdk.so

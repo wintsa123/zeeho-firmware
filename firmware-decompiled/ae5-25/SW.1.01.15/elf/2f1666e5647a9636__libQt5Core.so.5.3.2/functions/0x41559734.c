@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、write 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 QIODevice::write、strlen，根据条件分支处理，返回处理结果。
 // 名称：write
 // 地址：0x41559734
 // 组件：libQt5Core.so.5.3.2

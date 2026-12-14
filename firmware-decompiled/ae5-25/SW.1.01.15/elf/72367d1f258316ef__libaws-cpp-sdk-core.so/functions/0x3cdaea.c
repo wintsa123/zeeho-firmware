@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在红黑树节点上以 piecewise_construct 就地构造节点值 std::pair<std::string const, Aws::Config::Profile>（键类型 std::string）：按实参 std::piecewise_construct_t const&, std::tuple<std::string&&>, std::tuple<> 分别构造键与值，供 emplace/insert 使用。
 // 名称：_M_construct_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string&&>,std::tuple<>>
 // 地址：0x3cdaea
 // 组件：libaws-cpp-sdk-core.so

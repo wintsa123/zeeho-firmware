@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_value_pair_t、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 indexOfKey：处理相关业务逻辑；调用 key_value_pair_t、android::SortedVectorImpl::indexOf。
 // 名称：indexOfKey
 // 地址：0x17288
 // 组件：libnetlink_detector.so.2.0.9

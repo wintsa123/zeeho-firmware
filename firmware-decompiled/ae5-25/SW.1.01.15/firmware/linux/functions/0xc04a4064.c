@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__vmalloc 的调用。
+// 功能：为 fd 位图分配内存：size 不超过一页用 kmalloc，否则用 vmalloc，失败返回 NULL；兼顾大 fd 表的非连续分配需求。
 // 名称：alloc_fdmem
 // 地址：0xc04a4064
 // 组件：Linux

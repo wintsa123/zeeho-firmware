@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 154 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 154 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libdevice_manager.so.2.0.6`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · startup、shutdown。以下功能依据静态注释推断。
+共享库 · startup、do\_construct、getVersion。以下功能依据静态注释推断。
 
-- [0x145b8](functions/0x145b8.c) 将调用转交给 startup。
-- [0x145ca](functions/0x145ca.c) 通过表中偏移 4 处的函数指针转发调用。
-- [0x145d2](functions/0x145d2.c) 将调用转交给 shutdown。
+- [0x145b0](functions/0x145b0.c) 实现 startup：处理相关业务逻辑；调用 sp\_device::SPDeviceManagerImpl::startup，返回处理结果。
+- [0x145e4](functions/0x145e4.c) 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。
+- [0x145f4](functions/0x145f4.c) 实现 getVersion：查询、读取或获取所需数据；调用 sp\_device::SPDeviceManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.0"，返回处理结果。
 
 ## 调用线索
 

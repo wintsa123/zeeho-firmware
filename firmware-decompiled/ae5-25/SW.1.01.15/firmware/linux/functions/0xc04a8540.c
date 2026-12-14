@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree、kfree 的调用。
+// 功能：单条目 seq_file 释放：取出 seq_file，kvfree 其缓冲区，随后 kfree seq_file 与 single_open 分配的私有回调结构
 // 名称：single_release
 // 地址：0xc04a8540
 // 组件：Linux

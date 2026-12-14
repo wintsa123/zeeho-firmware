@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IInputDevice_Real::ReloadKeymap 的调用。
+// 功能：实现 CoreInputDeviceDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreInputDeviceDispatch__Dispatch、Core_PushIdentity、IInputDevice_Real::ReloadKeymap、IInputDevice_Real::SetConfiguration、Core_PopIdentity，操作全局量 PTR_SetKeymapEntry_000bd854，根据条件分支处理，读写参数对象字段。
 // 名称：CoreInputDeviceDispatch__Dispatch
 // 地址：0x3ce94
 // 组件：libdirectfb-1.6.so.0.3.0

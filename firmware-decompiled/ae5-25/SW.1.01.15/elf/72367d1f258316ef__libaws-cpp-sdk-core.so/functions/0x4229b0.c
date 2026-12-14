@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_get_first_slot 的调用。
+// 功能：获取 HTTP 连接的远程端点：断言连接非空，取 channel 首槽的 socket handler 与 socket，返回 socket+0x74 处的端点。
 // 名称：aws_http_connection_get_remote_endpoint
 // 地址：0x4229b0
 // 组件：libaws-cpp-sdk-core.so

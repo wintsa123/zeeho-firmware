@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 puts、sh、exit，使用字符串 "Usage: mm_daemon [OPTION] Way to terminate…"。
 // 名称：FUN_00011810
 // 地址：0x11810
 // 组件：mm_daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_dev_info_list_find、kfree 的调用。
+// 功能：按键查找并删除单条 devinfo 条目：找到后从链表摘除并释放，未找到返回错误指针。
 // 名称：scsi_dev_info_list_del_keyed
 // 地址：0xc059e5c0
 // 组件：Linux

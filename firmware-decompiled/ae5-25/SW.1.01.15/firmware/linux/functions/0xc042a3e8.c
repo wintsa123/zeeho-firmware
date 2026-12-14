@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：禁用或阻止新的用户态辅助程序：写锁下等待运行计数归零、设置禁用深度，并用等待队列让受限请求睡眠，配合 set_disable_depth 使用。
 // 名称：__usermodehelper_disable
 // 地址：0xc042a3e8
 // 组件：Linux

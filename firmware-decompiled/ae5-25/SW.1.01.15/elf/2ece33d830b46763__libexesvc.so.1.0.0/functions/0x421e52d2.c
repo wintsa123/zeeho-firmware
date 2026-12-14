@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QBasicAtomicOps<4>::ref<int>：自旋等待独占访问后将 int 引用计数加 1，返回新值是否非零。
 // 名称：ref<int>
 // 地址：0x421e52d2
 // 组件：libexesvc.so.1.0.0

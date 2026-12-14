@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_CreateString 的调用。
+// 功能：创建 JSON 字符串值：按分配器从字节游标构造 aws_string，取 C 字符串后调用 cJSON_CreateString 复制，再安全销毁临时字符串并返回新建 JSON 节点。
 // 名称：aws_json_value_new_string
 // 地址：0x568116
 // 组件：libaws-cpp-sdk-core.so

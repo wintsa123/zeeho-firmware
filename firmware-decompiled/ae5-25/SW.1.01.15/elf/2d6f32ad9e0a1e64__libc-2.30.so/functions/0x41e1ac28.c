@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、getsockname 的调用。
+// 功能：实现 __netlink_assert_response：处理异常、断言或终止执行流程；调用 coprocessor_movefromRt、getsockname、snprintf、fcntl、d，使用字符串 "Unexpected error %d on netlink descriptor %d.…"，根据条件分支处理。
 // 名称：__netlink_assert_response
 // 地址：0x41e1ac28
 // 组件：libc-2.30.so

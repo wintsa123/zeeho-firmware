@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0025dcec。
+// 功能：实现 dm_sm_is_ulp_link_authenticated：检查条件或比较数据并返回判断结果；调用 FUN_0025dcec、__stack_chk_fail，根据条件分支处理。
 // 名称：dm_sm_is_ulp_link_authenticated
 // 地址：0x25e4a0
 // 组件：libGbtsTask.so

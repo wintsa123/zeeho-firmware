@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDropEvent::source、QAbstractItemView::dragDropMode 的调用。
+// 功能：实现 dropEvent：处理相关业务逻辑；调用 QTableWidget::dropEvent、QDropEvent::source、QAbstractItemView::dragDropMode、FUN_419351da、takeItem，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dropEvent
 // 地址：0x4194f322
 // 组件：libQt5Widgets.so.5.3.2

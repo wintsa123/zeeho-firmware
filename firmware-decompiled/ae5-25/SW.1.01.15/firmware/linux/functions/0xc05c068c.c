@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的提交路径（usb_hcd_submit_urb），调用 usb_get_urb、usb_hcd_map_urb_for_dma、unmap_urb_for_dma。
+// 功能：向 HCD 提交 urb：校验设备状态与端点、递增 urb 引用、映射 DMA、将 urb 链入端点队列并调用驱动 enqueue，失败或取消时回滚映射并归还 urb。
 // 名称：usb_hcd_submit_urb
 // 地址：0xc05c068c
 // 组件：Linux

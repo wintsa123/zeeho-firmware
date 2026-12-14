@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_link_service_receive_process_message、plist_dict_get_item 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 device_link_service_receive_process_message、plist_dict_get_item、debug_info_real、plist_get_string_val、strcmp，使用字符串 "BackupMessageTypeKey"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001c1c4
 // 地址：0x1c1c4
 // 组件：libimobiledevice.so

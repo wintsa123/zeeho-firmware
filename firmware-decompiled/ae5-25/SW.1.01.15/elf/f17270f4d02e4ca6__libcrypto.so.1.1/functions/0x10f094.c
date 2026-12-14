@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_test_flags、EVP_MD_CTX_new 的调用。
+// 功能：实现 EVP_VerifyFinal：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_test_flags、EVP_MD_CTX_new、ERR_put_error、EVP_MD_CTX_copy_ex、EVP_MD_CTX_free，使用字符串 "crypto/evp/p_verify.c"，并访问全局量 LAB_0010f10e，根据条件分支处理。
 // 名称：EVP_VerifyFinal
 // 地址：0x10f094
 // 组件：libcrypto.so.1.1

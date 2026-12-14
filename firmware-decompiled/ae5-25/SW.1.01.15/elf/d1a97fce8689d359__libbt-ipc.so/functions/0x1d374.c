@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmd_write 的调用。
+// 功能：实现 BTPhoneMgr_clearRingtone：清理、释放相关资源或注销对象；调用 cmd_write、__stack_chk_fail，使用字符串 "RP"，根据条件分支处理。
 // 名称：BTPhoneMgr_clearRingtone
 // 地址：0x1d374
 // 组件：libbt-ipc.so

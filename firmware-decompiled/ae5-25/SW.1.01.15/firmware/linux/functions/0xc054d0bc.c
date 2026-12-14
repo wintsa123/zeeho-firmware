@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的添加路径（clk_add_alias），调用 clk_get_sys、clkdev_create、__clk_put。
+// 功能：为时钟创建别名查找项：根据 dev（dev+0x2c 的 of_node 为空时取 device name）与 con_id 调用 clk_get_sys 找到原时钟，成功后用 clkdev_create 以别名 param_1、dev_id param_2 注册新查找项，随后 __clk_put 释放原句柄；clk_get_sys 失败返回其错误码，clkdev_create 失败返回 -ENODEV。
 // 名称：clk_add_alias
 // 地址：0xc054d0bc
 // 组件：Linux

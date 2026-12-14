@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：把目标速率换算为 divider 寄存器编码：向上取整后校验 power-of-two 必须为 2 的幂及位宽上限，支持 divider 表匹配，不合法返回 -EINVAL
 // 名称：divider_get_val
 // 地址：0xc054f308
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fontTable、QByteArray::reallocData 的调用。
+// 功能：实现 supportedWritingSystems：处理相关业务逻辑；调用 QRawFont::supportedWritingSystems、fontTable、QByteArray::reallocData、QPlatformFontDatabase::writingSystemsFromTrueTypeBits、QSupportedWritingSystems::supported，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：supportedWritingSystems
 // 地址：0x41b5007c
 // 组件：libQt5Gui.so.5.3.2

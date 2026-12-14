@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、GTestLog::GTestLog 的调用。
+// 功能：当同一测试套件被以不同夹具类重复定义时，向 GTestLog 输出带有类型名称的诊断并加重错误计数。
 // 名称：ReportInvalidTestSuiteType
 // 地址：0xab790
 // 组件：libtesting-resources.so

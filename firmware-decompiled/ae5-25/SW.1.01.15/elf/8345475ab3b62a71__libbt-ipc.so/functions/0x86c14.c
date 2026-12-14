@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、VectorPairwiseAdd 的调用。
+// 功能：AGC 静音/近零信号控制：根据输入能量累计计数并执行迟滞衰减、增益封顶和状态复位。
 // 名称：WebRtcAgc_ZeroCtrl
 // 地址：0x86c14
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_result_double、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002ff80、FUN_0001bfac、FUN_0007db7c、sqlite3_result_double，根据条件分支处理。
 // 名称：FUN_00030928
 // 地址：0x30928
 // 组件：libsqlite3.so.0.8.6

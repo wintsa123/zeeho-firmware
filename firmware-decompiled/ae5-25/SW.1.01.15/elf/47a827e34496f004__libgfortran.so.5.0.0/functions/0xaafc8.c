@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_iterate_phdr、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a9f0c、dl_iterate_phdr、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_000a8b8d、LAB_000a8ba4_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000aafc8
 // 地址：0xaafc8
 // 组件：libgfortran.so.5.0.0

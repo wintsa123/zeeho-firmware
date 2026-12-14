@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGestureEvent::activeGestures。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418746d2，返回处理结果。
 // 名称：FUN_4188cc0c
 // 地址：0x4188cc0c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_user_data、sqlite3_value_text 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_user_data、sqlite3_value_text、sqlite3_value_bytes、sqlite3_context_db_handle、sqlite3_db_config，使用字符串 "fts3tokenize disabled"，并访问全局量 LAB_0003f5ba，根据条件分支处理。
 // 名称：FUN_0003f570
 // 地址：0x3f570
 // 组件：libsqlite3.so.0.8.6

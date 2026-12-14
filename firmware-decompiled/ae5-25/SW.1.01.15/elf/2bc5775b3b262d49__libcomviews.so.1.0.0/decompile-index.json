@@ -9,7 +9,7 @@
     "external": 459,
     "entries": 2041,
     "functions": 1582,
-    "unconfirmed": 313,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -7794,9 +7794,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e94708.c",
-      "sha256": "d777303c4e72466a3500389167c877da5b39f3a0a4fdd4207eba967acdf9e8b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16636020eca46473e5f4ad4892840a97d1ae3af75fd83bd8dbc9ee0390bb5767",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "processEntry entry；调用 qInitResources_dialogimages()，并以 __aeabi_atexit(0x41f07040,0x41eabc15,&DAT_41f06f68) 注册析构。"
     },
     {
       "address": "0x41e94730",
@@ -7804,9 +7805,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e94730.c",
-      "sha256": "22dccb94835d1b46e157ff113882732e3a52732c7def8b5f712b6b9957367c99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32bbec0d66c7f75804c3be49a7d0e16f5da578ab2b59219f227c79917d6e3292",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 qInitResources_res_qr()，并以 __aeabi_atexit(&DAT_41f07041,0x41eabc69,&DAT_41f06f68) 注册析构。"
     },
     {
       "address": "0x41e94758",
@@ -7882,9 +7884,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41e94868.c",
-      "sha256": "1e0e134e1bdae5e1c68bdb29411d939bda7f0e85e20dd4badc3a82dd0b50f8d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a0e18eb3a44d2ca8793307c3a18655da073d5b1ddfa582121528e89f9b79536",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug::operator<<(QDebug*,char const*)：param_1 非空时 strlen，QString::fromUtf8_helper 构造 QString，QTextStream::operator<< 后 QString 析构并调用 maybeSpace(this)。"
     },
     {
       "address": "0x41e948b0",
@@ -7947,9 +7950,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseView::customEvent",
       "relative_path": "functions/0x41e949a8.c",
-      "sha256": "318c377b6849d61d4dd79f6b0f9679a7b95a16b1abbbc5cc498a7262b7c049da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc9f9adad50e0d4fb5db9a905164e7cb2b9ed5cb5844ff675d3ac83c56982bda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseView::customEvent(QEvent*)：QMessageLogger::debug 输出 this+0x18 的 QString 与 *(ushort*)(param_1+8) 事件类型；随后通过 vtable+0x24 调用 *(int**)(this+0x1c) 对象的 customEvent。"
     },
     {
       "address": "0x41e94a58",
@@ -7958,9 +7962,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x41e94a58.c",
-      "sha256": "06ccc257863bd609e38ca18e4e83dae3c3776b8a6d604e92d32d84d055120822",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93ef92cb19ba0c92b49d58c5b065e786dbd9a326adcd42addf34bd0f149e6986",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "源注释 QString::fromUtf8(char const*,int)；param_1 非空且 param_2==-1 时执行 strlen(param_1)，然后调用 ::QString::fromUtf8_helper。"
     },
     {
       "address": "0x41e94a78",
@@ -7999,9 +8004,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41e94b14.c",
-      "sha256": "7b89261118603ad0a10fb5311e39ef2235ab2155094fe69223f73875e86c0b94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5a5177c5118bdd605d9c193cffefa8e37d13f0012129519012e44b740a9b1a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 为真取 \"true\"，否则取 \"false\"；QTextStream::operator<<(*(QTextStream**)this,pcVar1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x41e94b3c",
@@ -8010,9 +8016,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41e94b3c.c",
-      "sha256": "5a0071062502b770172cd514c6f377a49eebf063d4deb53004e468730d15d235",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92efa7fdf5c3f338f6b67f6a371389ba9e994f2e538089bb89576715dee59832",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依次以 '\"'、param_1、'\"' 调用 QTextStream::operator<<，最后 maybeSpace(this)。"
     },
     {
       "address": "0x41e94b60",
@@ -8051,9 +8058,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::deref<int>",
       "relative_path": "functions/0x41e94c1c.c",
-      "sha256": "d2f5b416cb679b314df3b01f190a5bde0583023f9201555721901ff0dc7b238c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26c5c9149910d7b082d10b32a8373728a855c687c40211c62656d7094b7275fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环调用 ExclusiveAccess(param_1) 与 hasExclusiveAccess(param_1)，读 iVar2=*param_1 后写回 iVar2-1，返回 iVar2-1!=0。"
     },
     {
       "address": "0x41e94c36",
@@ -8072,9 +8080,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComBar::retranslateUi",
       "relative_path": "functions/0x41e94c4c.c",
-      "sha256": "4a22d2c03c8a046e6a6a2fe7cadb13df3cee69add985ea74b08189cba0d0f133",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad94c9d44389069ba147c1f89a1bd40fd55a199b9590e0e64d8daf7346f98b9a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComBar::retranslateUi：QCoreApplication::translate(\"ComBar\",\"Form\") 后 QWidget::setWindowTitle；translate(\"ComBar\",\"carplay\"/\"AndroidAuto\") 后 SpIconButton::setButtonID(this+0x1c/+0x20)；translate(\"ComBar\",\"btnHome\") 后 setButtonID(this+0x70)；两个 SpDisLabel::setText 接收 shared_null。"
     },
     {
       "address": "0x41e94d54",
@@ -8112,9 +8121,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e94dd2.c",
-      "sha256": "4bf343f06cfd75e2ceddff77224cc5b1e107d1953543b0a08428b47698335ebc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "616ad5a47bed546b575954edd31ccec90848eb31a366ce981d787732d62a1613",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QBasicAtomicOps<4>::deref<int>(param_1+1)，为 0 时执行 (*param_1[2])(param_1) 回调；再 deref(param_1)，为 0 时 operator_delete(param_1)。"
     },
     {
       "address": "0x41e94df8",
@@ -8193,9 +8203,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::signalSlotsConnect",
       "relative_path": "functions/0x41e94e94.c",
-      "sha256": "dd6b50a8d87044a816db1a423b607ba9c30e24799953ddf5cea433d0040a8f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff7077de0c430d6ceb4dfc1e6807302fc488b2d90d2a55a8df8a8f3fa8174d07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseBar::signalSlotsConnect：ModuleManager::self() 经 vtable+0x30 取 \"carplay\" 模块，非空时取对象 vtable+0x40 结果并 QObject::connect(this,\"2btnClickedSigToCp()\",uVar1,\"1btnClickedSigToCp()\")；置 this[0x29]=1 并调用 btnClickedSigToCp(this)。"
     },
     {
       "address": "0x41e94f3c",
@@ -8213,9 +8224,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e94f4c.c",
-      "sha256": "b9bbada119f3662b68266d93e0c2984c47c7755fa6b6f78c6616f1170cf083d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd4da618f2a8c5bf355d64838116bddde6ff19c9ee980475a93a9f5aac5064dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "使用 __dynamic_cast(*in_r1,&spappframework::Module::typeinfo,&InfoModulePlugin::typeinfo,0)；转换成功且 in_r1[1] 非空时以 ExclusiveAccess/hasExclusiveAccess 原子递增对象计数，失败路径调用 QtSharedPointer::ExternalRefCountData::checkQObjectShared；旧引用经 FUN_41e94dd2 释放。"
     },
     {
       "address": "0x41e95000",
@@ -8224,9 +8236,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<SpDisLabel*>::detach_helper_grow",
       "relative_path": "functions/0x41e95000.c",
-      "sha256": "f37a26e959f27457d83bf3896a93d1d470baf88a1c09107b067fc27e0ec0a1a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73766db240841bc94a57f9d318f4daea51e8f364bb2a9cfeb2a5a82e276422a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<SpDisLabel*>::detach_helper_grow：先 QListData::detach_grow，再对前后两段 memcpy，最后 QtPrivate::RefCount::deref(this_00) 为 0 时 QListData::dispose。"
     },
     {
       "address": "0x41e95092",
@@ -8245,9 +8258,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComBar::setupUi",
       "relative_path": "functions/0x41e950c8.c",
-      "sha256": "60899e299cdf1e708801ae2904093b74a56c7be6e109e741c8a1fd9bb0e5b184",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a63ce4dc9b76c2925a183ac0988f6585b1b8238ec6305f4f716e885b4044634",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComBar::setupUi：QWidget::resize(0x7c,600)，new QHBoxLayout 与两个 SpMaskBackground(0x313131)，创建 SpIconButton(this+0x1c/+0x20/+0x70，主页图 \"::/images/01_home_btn.png\")、多个 SpDisLabel(\":/images/01_gsm_off.png\")、QSpacerItem；末尾 retranslateUi 与 QMetaObject::connectSlotsByName。"
     },
     {
       "address": "0x41e95ac4",
@@ -8266,9 +8280,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::btnClicked",
       "relative_path": "functions/0x41e95b40.c",
-      "sha256": "c0df5f4cf5c5b16b09faec504c1e3a191f9d586cd35365c6ac5d3e23a9283f78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77c6507ea7ffad134994ce6c403bc5db0c8081994c769582b7bbe1c4caf4802a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseBar::btnClicked(QString)：日志后 SpIconButton::buttonID() 与 param_2 比较；对 *(this+0x20) 位判断发 \"airplay\"/\"carplay\"、\"autolink\"/\"iosmirror\"；\"home\" 发 btnClickedSig 并按 this[0x29] 走 btnClickedSigToCp 或 signalSlotsConnect；AndroidAuto 分支调用 BaseControl::getInstance、sendUserEvent(\"androidauto\",6,true) 与 showDeviceSelectDialog(\"AndroidAuto\")。"
     },
     {
       "address": "0x41e95d58",
@@ -8277,9 +8292,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::homeLongPress",
       "relative_path": "functions/0x41e95d58.c",
-      "sha256": "92d01253d122f1f5708ac3becc34f2a332547c3df2d20469eda2f07325d029dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bec13ce0cf5ffa8476d3be9a2c8a6cdbc8f982b8b0763c5cf97cde9f77f76bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SpIconButton::setStartTimer；QMessageLogger::debug 输出 \"home long press!\"；BaseControl::getInstance() 后调用 keyASRProcess(0x110024c,true) 与 keyASRProcess(0x110024c,false)。"
     },
     {
       "address": "0x41e95df0",
@@ -8288,9 +8304,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::homeLongRelease",
       "relative_path": "functions/0x41e95df0.c",
-      "sha256": "acd87ab44c3075e385961e84e5d5dfcb0e9d8541d94073396a7fb074aadb7406",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f9850081062b109274bbfaffb8a0f93236f1361af6ea04f2d4dc1794cc06ba5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 与 QDebug::operator<< 依次输出 \"[QT]\",\"[comwidget.cpp]\",\"home long release!\"。"
     },
     {
       "address": "0x41e95e60",
@@ -8299,9 +8316,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::maskClicked",
       "relative_path": "functions/0x41e95e60.c",
-      "sha256": "0a4b968e388101b6ab82995bc3dba73e0bc0ec47e32984d9bc05b5522708f4fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cac2852adb4952bd25a34d46bd054636961d7665234e5dcef74e113751382cbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 \"[BaseBar]maskClicked\" 后经 QDebug 重载输出 QPoint 参数 local_40。"
     },
     {
       "address": "0x41e95f04",
@@ -8330,9 +8348,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::refreshComBar",
       "relative_path": "functions/0x41e96120.c",
-      "sha256": "483af1995d718ffa87aa2cd969c338ac7d1b22c85c0e872ebb87a0bd333adada",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a3ca90fa1e3699ff8489b91251422ce530392ebd9352475b3905b9e94fd7cd3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *(uint*)(this+0x20)；为 0 时 QWidget::hide；按位 0x8/0x100/0x20/0x40/0x80/0x2 分支调用 SpMaskBackground::setPainterColor(0/0xb4/0 等)、setBtSignal、SpDisLabel::setIcon、SpIconButton::setNormalImage(\":/images/01_airplay\" 等) 与 QWidget::show/hide。"
     },
     {
       "address": "0x41e966e4",
@@ -8361,9 +8380,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseBar::entryChangedSlot",
       "relative_path": "functions/0x41e96cf4.c",
-      "sha256": "63f8faed31e22f6998736bf08f0ca21159d4703d75ebfa74953d34fc94bdf5fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56038a5333e8098962f6e1135dcc2ba16e5a45f19461b1c76ac043c900dc2375",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseBar::entryChangedSlot：先与 this+0x2c 比较，相同直接返回；按 buttonID 比较 carplay/AndroidAuto/btnHome 及 QString::operator== 比较 autolink/iosmirror/btphone/btMusicMode/btSignal/airplay，计算 (uVar5,uVar4) 后调用 setState(this,uVar5,uVar4)，末尾 refreshComBar。"
     },
     {
       "address": "0x41e96fa4",
@@ -8372,13 +8392,20 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41e96fa4.c",
-      "sha256": "4faf9b79d131830d383daee3c8af34747029ae9b044472d41c7b19197b737cc4",
-      "unconfirmed": true,
+      "sha256": "65e722fdbf1658a72fc090a4aed16f124dc4855d1b8d60b625de39d1d5c44e62",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x41e96fac）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41e96fac，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41e96fae；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x41e96fac，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41e96fae；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x41e96fac，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x41e96fae；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x41e96fac. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x41e96fb0",
@@ -8387,9 +8414,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x41e96fb0.c",
-      "sha256": "6cbb5cb5cc3d9095d61d3598a70b79a6da218996198a9a3e0c9d10367394d6b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f716ce2e45fc44c15aa827de4d2a4e2b31d4db0c33bf8f4d3c8485c3ec0b585a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "源注释 QString::toLocal8Bit() &&；以 *(int*)(*in_r1+0xc)+*in_r1 作为结束指针调用 QString::toLocal8Bit_helper(in_r0,...)。"
     },
     {
       "address": "0x41e96fc4",
@@ -8398,9 +8426,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x41e96fc4.c",
-      "sha256": "10c29e7afda731f1a5472af5c6eace62c0823f239c12a94f8c7b414c2298a757",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abaf41ed7c1348818a3b4d2582e52e78b6f6d5d68400a2974956c2f616e71faa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x41e96fd8",
@@ -8419,9 +8448,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::dialogTimeSlot",
       "relative_path": "functions/0x41e97000.c",
-      "sha256": "49ba796787b6aed705fddbef9e0e5f9188fe5af3378bbf53696c053f8ef8fcf2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f53f9e74c677b0520ff7558a74e6daa82ef9738053278e1ff43647b41bc74f99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::dialogTimeSlot：依次检查 this+0x14、this+0xc、this+0x10，非空时调用 QObject::deleteLater() 并把该字段写 0。"
     },
     {
       "address": "0x41e9702a",
@@ -8440,9 +8470,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::topdialogClicked",
       "relative_path": "functions/0x41e9702e.c",
-      "sha256": "b09c646c878cea83f88c6961cc909b30792ccab442eac32ed3c3134c445a7c76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb0a6d215d8db54e3c8f99fe250235d0682a502fd7b23e77d0883b56c12ad0f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::topdialogClicked(bool)：param_1 为 false 时调用 dialogTimeSlot(this)，为 true 直接返回。"
     },
     {
       "address": "0x41e97038",
@@ -8471,9 +8502,10 @@
       "mode": "Thumb",
       "qualified_name": "QBasicAtomicOps<4>::ref<int>",
       "relative_path": "functions/0x41e97082.c",
-      "sha256": "01615339b765cbbb55b0d4241931a05535eb3abf4444b0994083daca0355f9f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73727841e375510f8ce2b3034ffa2535919ba819f443f00959bf37627dce5630",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环调用 ExclusiveAccess(param_1) 与 hasExclusiveAccess(param_1)，读 iVar2=*param_1 后写回 iVar2+1，返回 iVar2+1!=0。"
     },
     {
       "address": "0x41e9709c",
@@ -8511,9 +8543,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e970e6.c",
-      "sha256": "89a972459eea0b0af5ea07a7525fdbd95bd71f0474cc0ea156478c86f132d44e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1273fa7d6ef1b0e77fcd1aac7df9fa0aca9d575763815559157e6f8f7b4f8b6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "for 循环把 *(param_3-4+i) 写入 param_1 区间，并对每个元素调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41e97102",
@@ -8542,9 +8575,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QSharedPointer<QPixmap>>::duplicateNode",
       "relative_path": "functions/0x41e97160.c",
-      "sha256": "f48d8d6652b27ef4b8afed865bde7f921ec0b1cf7c0fc8065d1394d08739aceb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe1bd008a18cc50b56abe515a98b2aca2da8de0ae836c18f8e73dc9f7ba38104",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "复制 *(param_1+4) 与 *(param_1+8) 后对 QString 数据调用 QtPrivate::RefCount::ref(this)；值部分调用 QSharedPointer<QPixmap> 拷贝构造（param_1+0xc）。"
     },
     {
       "address": "0x41e97186",
@@ -8572,9 +8606,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e971d4.c",
-      "sha256": "4ecaa1cec49d7209d0c17cb077231bb9d096b95209356e3d8a67add1403d2a69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b23ff89f94ca97021ba06bda17543b73a099aa203d226228b1142211ce39a4c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 element_d+(alloc) 反向到 element_d+(size) 循环调用 QString::~QString，随后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e97200",
@@ -8602,9 +8637,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e97230.c",
-      "sha256": "e28b45cf54d1b89d01503d3ede8e387b106901225adb42fd20cbfae41bebb55d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba118a9c0dac28332a967d0ae468e90f36fc57e515b43f4663dae93044b79454",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(param_1+1) 为 0 时执行 (*param_1[2])(param_1)；再 deref(param_1)，为 0 时 operator_delete(param_1)。"
     },
     {
       "address": "0x41e97256",
@@ -8643,9 +8679,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x41e9728e.c",
-      "sha256": "7a5b5ae9eaca45b412901b4905cb95f1b5c64f70384fb9d8e9b1f000f977267e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83c2bbe9d5874104ca1a1035b913a193540dc85590f05dee674658666eef26aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QString>::detach_helper_grow：先 QListData::detach_grow，随后两次 FUN_41e970e6，最后 QtPrivate::RefCount::deref(this_00) 为 0 时 FUN_41e971d4。"
     },
     {
       "address": "0x41e97306",
@@ -8664,9 +8701,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::data",
       "relative_path": "functions/0x41e97356.c",
-      "sha256": "f8d458431b07579ec622603096ad94cc40d017ff56586b082b824cc843f975f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ffe1eed6344b7e93189138d14f0e5f04aac0e3b57a7c9d1b5e2695f60284c17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *(int*)this 非空且 *(int*)(*(int*)this+4) 非零，返回 *(undefined4*)(this+4)，否则返回 0。"
     },
     {
       "address": "0x41e97364",
@@ -8705,9 +8743,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControlPrivate::refreshStreamTypeVolumes",
       "relative_path": "functions/0x41e973e6.c",
-      "sha256": "92165fdedc899de8da38aecfd0f9a65397518ee29026420e06006d3f60cde112",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68568ddb1b22940bc38abaa13576691e322290ff0f525cec55d35c7d3312fe21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControlPrivate::refreshStreamTypeVolumes：QWeakPointer<QObject>::isNull(this+0xc) 为 0 时取 data 调 ComListView::updateModel(param_2) 与 ComListView::refreshItemAll。"
     },
     {
       "address": "0x41e97412",
@@ -8716,9 +8755,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::exitSelectSlot",
       "relative_path": "functions/0x41e97412.c",
-      "sha256": "eeef5dc8697dce6533f9295345767dc889dfd9464f9a8b107011508835b8bd7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d805e4af4066dad913b98bc9fe472a4234aae320ce067a30408b6ec8e5158c75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::exitSelectSlot：弱指针 this+0x1c 非空时取 data 调 QObject::deleteLater()；this+0x18 非空时 QObject::deleteLater() 并写 0。"
     },
     {
       "address": "0x41e9743a",
@@ -8767,9 +8807,10 @@
       "mode": "Thumb",
       "qualified_name": "QScopedPointerDeleter<BaseControlPrivate>::cleanup",
       "relative_path": "functions/0x41e975d2.c",
-      "sha256": "1c7c8b8a4c0ffa2f8adf85066a1321b9d3c18c1b865e43011d4a16ed2254ada8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c03445c9b1452f2af730adfad0a79f4f2fbf949b62ed1181ebb229fc6d4a1d06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "指针非空时调用 BaseControlPrivate::~BaseControlPrivate(param_1) 与 operator_delete(param_1,0x28)。"
     },
     {
       "address": "0x41e975ec",
@@ -8798,9 +8839,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,int>::copy",
       "relative_path": "functions/0x41e97638.c",
-      "sha256": "af83e550dd5b1d51c79f916e0f9d293ac16386afed294dc1ea86b76222d24316",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f79ddb7d3c3621159a79792a7ee8f432b8d7c5db2ad872afcc907d99451a9cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<QString,int>::copy：QMapDataBase::createNode(0x14,4,false) 建节点，对 *(this+0xc) key 数据 RefCount::ref，拷贝 *(this+0x10) 值与颜色位，递归 copy(左,右) 并回写父指针。"
     },
     {
       "address": "0x41e976a8",
@@ -8839,9 +8881,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::refreshStreamTypeVolumesSlot",
       "relative_path": "functions/0x41e97734.c",
-      "sha256": "1385326bbcc726c966244eedd3ecd33fd7623a6fbedfee053bb34c0f5fa23bf7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc30eb1d89c13703763129959c4f7af55d66f3c0c824df8d005527acc9ad5d93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::refreshStreamTypeVolumesSlot：取 *(param_1+8) 的 BaseControlPrivate，拷贝构造 QMap<QString,int> 后调用 BaseControlPrivate::refreshStreamTypeVolumes，再析构副本。"
     },
     {
       "address": "0x41e9775c",
@@ -8850,9 +8893,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::internalSet",
       "relative_path": "functions/0x41e9775c.c",
-      "sha256": "a94c4155a4f2e8509519ab51ca9894707f52d1489985ab8e469a90d766693462",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9747bc74c773ff8f378a673209dfdc4bf1c1e18013e815654dadb87051d3868",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject>::internalSet：若控制块变化则对 param_1 调 QBasicAtomicOps<4>::ref<int>，对旧块 deref 为 0 时 operator_delete；最后写 this[0] 与 this[4]。"
     },
     {
       "address": "0x41e9778a",
@@ -8861,9 +8905,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x41e9778a.c",
-      "sha256": "043b3cababf4b68cd5df497e257f2b274d8f8582604d087d185b4ad06499cd8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91b4dd37ee7a0cbc8e873b61dc99e0fe45f1d2720fd7b0e37da3b0ed2057c57c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject>::assign<QObject>：in_r1 非空时调用 QtSharedPointer::ExternalRefCountData::getAndRef(in_r1)，再 internalSet，最后 ~QWeakPointer 临时对象。"
     },
     {
       "address": "0x41e977b2",
@@ -8904,9 +8949,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::keyASRProcess",
       "relative_path": "functions/0x41e97938.c",
-      "sha256": "e80a79104c6da81e43c5a14d12655476894c4f390872f90790399e7ed72e3203",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc14e4a8d36f7d38d4d7d16f9be20555fee5cdbd78cc307380d39a5fe313dde3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::keyASRProcess：日志包含 param_1 与 param_2，随后调用 baseKeyEvent(this,param_1,param_2)。"
     },
     {
       "address": "0x41e979c4",
@@ -8915,9 +8961,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::KeyPowerProcess",
       "relative_path": "functions/0x41e979c4.c",
-      "sha256": "21e133cd5a60c9bc6ec6605cc7a56173f8cbeea3fd0966c37ca0f1fa6a2ecfcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cea864cc7d5540a8c13a39b4fbd98cf1c3507b8ac1d8a344c991e026962afc9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::KeyPowerProcess：ModuleManager::self()；日志含 \"Press\"/\"Release\"；param_1 为 false 时经模块对象 vtable+0x40 取返回值，为 0 执行 system(\"poweroff -d 3 -f\")，否则输出 \"ModuleManager poweroff failed\"。"
     },
     {
       "address": "0x41e97b18",
@@ -8936,9 +8983,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::keyReleaseEvent",
       "relative_path": "functions/0x41e97b30.c",
-      "sha256": "fd8fff8c507a676d341dc30702825b226a3ee61e627e6c59131cde3e8e327bd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96010f6cf2cd599efd307481a8c599049f5cda27aaff0f04c57a98c86b9d74cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::keyReleaseEvent：*(int*)(param_1+0x18)==0x1100261 时复用 KeyPowerProcess 实现（system(\"poweroff -d 3 -f\") 与 \"ModuleManager poweroff failed\" 分支），否则调用 baseKeyEvent(this,key,false)。"
     },
     {
       "address": "0x41e97b48",
@@ -8987,9 +9035,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::unsupportedDevicePlugin",
       "relative_path": "functions/0x41e982f0.c",
-      "sha256": "7c9001bd44ff57ba05890fe8027980a3401d0dd1e92f63e27ad44146863beccb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09ba25bed100043b84c7271774e73d32351488753745292b212f8b6815dd6138",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::unsupportedDevicePlugin：构造参数 0x90/0x32/0x251/0x68 的 ComMessage 于 UIManager::getUIHerarchy(0)，包装 NotifyEventInfo(4,2,QWeakPointer,2,0) 装入 SysEvent(NotifyType,...)，QCoreApplication::postEvent(UIManager::getNotifyManagerObj(),...)。"
     },
     {
       "address": "0x41e984a8",
@@ -9018,9 +9067,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::nativeEvent",
       "relative_path": "functions/0x41e987f0.c",
-      "sha256": "f3cafd5d576687134a635786307052c09ab9ccfffbe18e128f640df89e8ccda6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cffb0307f36dbc6c1302af0128739624f7e5dc307316b55739171cb3330fb2a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::nativeEvent：qstrcmp(param_2,\"FLIP\")==0 时调用 FirstFrameMonitor::sendFlushDoneSignal()，返回 qstrcmp 是否等于 0。"
     },
     {
       "address": "0x41e98880",
@@ -9049,9 +9099,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showcarplayconfirmdialogSlot",
       "relative_path": "functions/0x41e98a8c.c",
-      "sha256": "21599340b325f3b78548741db4c5868d04711d4549efd674e1557e22571f2d68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2fed42f177bdd50ffca3dfc73ca3adcb90d166348ffd859ea540c15070d31b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showcarplayconfirmdialogSlot：ComDialog(this+0xc) 为空时用 UIManager::getDeskTopRect/getUIHerarchy new ComDialog(...,2,...) 并 show，否则 setMessage/setbtnNum/QObject::disconnect；this+0x14 定时器 connect 到 confirmCPDialogTimeSlot，启动后 connect btnClicked→showcarplayconfirm_btnClickedSlot。"
     },
     {
       "address": "0x41e98bd4",
@@ -9070,9 +9121,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::ShowCallRequestInfo_btnClickedSlot",
       "relative_path": "functions/0x41e98cf8.c",
-      "sha256": "25a1ae380a734659867efffc775b7d64c20980826a0dcdd78ba4546c74492862",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97cbb1ad309d9554bbac81b28b078fc96e31e0e4b375ae852c1ffb3a94caa629",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::ShowCallRequestInfo_btnClickedSlot：param_2==0 调 ShowCallRequestInfo_OKClicked，==1 调 ShowCallRequestInfo_NOClicked，其他输出 \"id is unknowed.So ignored\"；末尾 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e98e28",
@@ -9081,9 +9133,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::ShowCallRequestInfo_DialogInVisibleSlot",
       "relative_path": "functions/0x41e98e28.c",
-      "sha256": "b274e9ea5158379e7660aeeb3ff7a9836f4345327e4b97ff3b904b0eeb95237d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3581262549da95384046cbbd7ab7c4737b9ba787a77059bb2ad321316ab9549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 \"[basecontrol] ShowCallRequestInfo_DialogInVisibleSlot\" 后调用 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e98ec0",
@@ -9092,9 +9145,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::sysStateChangedSlot",
       "relative_path": "functions/0x41e98ec0.c",
-      "sha256": "a47b4a174357c6607dbb04551f91777d72a336c8d53b4fd4066308be1c913a30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d33e68b29445215d9f3631cd1a76caf1d44d6dce6a6a2337d6083bc4c4806c92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::sysStateChangedSlot：QMessageLogger::debug 输出 module/onoff；QString::toUtf8_helper 后构造 std::string 并 std::string::compare；相等时 ActivityManager::self() 经 vtable+0x30 以 QVariant::toBool 结果调用。"
     },
     {
       "address": "0x41e99030",
@@ -9103,9 +9157,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::reinitializesModuledialog",
       "relative_path": "functions/0x41e99030.c",
-      "sha256": "969cca70ac2037ae8b5a640785bac2cc5655a0f10df8a1ebe29df6d35d92de7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bed9c6f457faccb7e011ee837a8b514e42de79b3ca658be8e9be01924d35109f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::reinitializesModuledialog：ComDialog 为空时用 getDeskTopRect/getUIHerarchy new ComDialog(...,param_3,...) 并 show，否则 setMessage/setbtnNum/disconnect；this+0x14 定时器 connect \"2timeout()\"→\"1dialogTimeSlot()\" 并 QTimer::start。"
     },
     {
       "address": "0x41e99188",
@@ -9114,9 +9169,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::ShowCallRequestInfo",
       "relative_path": "functions/0x41e99188.c",
-      "sha256": "ed81f0bb551b0fb0c1f89f573f099641af63377169ff7ada820120b5608a193b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f378663a3338075977df8b4ac84ab962e6cc48fdc60d2bbcef953849297158f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::ShowCallRequestInfo：AutoPrint；QMetaObject::tr 取文案后 reinitializesModuledialog(this,msg,2,10000)；连接 ComDialog btnClicked→ShowCallRequestInfo_btnClickedSlot。"
     },
     {
       "address": "0x41e99228",
@@ -9125,9 +9181,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showbtpairedmaxdialogSlot",
       "relative_path": "functions/0x41e99228.c",
-      "sha256": "4d19e10052b3ccc9cb1ece4a7200182e7f2a881fcfc20561c2a4943489170b08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fe42d30b75c27aed74ea3e2392f52ba95e33e1277a6d4cc3bfc0122d540c455",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showbtpairedmaxdialogSlot：AutoPrint；QMetaObject::tr 取文案后 reinitializesModuledialog(this,msg,2,10000)；连接 btnClicked→showbtpairedmax_btnClickedSlot。"
     },
     {
       "address": "0x41e992c8",
@@ -9166,9 +9223,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::reinitializesNonInvasivedialog",
       "relative_path": "functions/0x41e994e8.c",
-      "sha256": "6f11448021e46c8c411008aec4a94dc6d8966da4bc329a390559579beb1af3f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a99f66c32ad8d9c8711a5d439d40e6b1e442ece7cdf439adae1bd4123073f09c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::reinitializesNonInvasivedialog：TopDialog 为空时用 getSystemViewRect/getUIHerarchy new TopDialog(...,param_3,...) 并 show，否则 setMessage/setBtnShow/disconnect；this+0x14 定时器 connect 到 dialogTimeSlot 并 start。"
     },
     {
       "address": "0x41e99640",
@@ -9177,9 +9235,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showavailabledialogSlot",
       "relative_path": "functions/0x41e99640.c",
-      "sha256": "a33c4dfaab01bafa259f5dba5cc55466817a67a44aee5039c4bff922fe805fcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08cf42594f4a04fb7db44fa39909aed92ba4d34e9ffea2921d417cef232bd80e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showavailabledialogSlot：AutoPrint；reinitializesNonInvasivedialog(this,msg,0,10000)；连接 dialogClicked(bool)→showavailable_dialogClickedSlot。"
     },
     {
       "address": "0x41e996c0",
@@ -9188,9 +9247,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::customEvent",
       "relative_path": "functions/0x41e996c0.c",
-      "sha256": "fbd6f3514128125e6d8c1b2344ef190689de95589b8c8ee72e3357bff0980101",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "476816ed0f52dcc12b7856901ddf81a99c3fe6ff5c84c04fcf52a7d273e6b467",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::customEvent：按 *(ushort*)(param_1+8) 判 CBKType/BaseType，SysEvent::getEventIdx 分支 0xf/0x10/0x1a/0x21/0x22/0x23/0x24 分别调用 showDeviceSelectDialog、showModuleDialog、showBluetoohVisibledialog、showcarplayconfirmdialogSlot、showbtpairedmaxdialogSlot、showavailabledialogSlot、showCPWirelessTimeoutdialogSlot；BaseType 索引 2/3 调 BaseControlPrivate::showReverseView(true/false)。"
     },
     {
       "address": "0x41e9990c",
@@ -9209,9 +9269,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControlPrivate::streamTypeVolumeChanged",
       "relative_path": "functions/0x41e99c00.c",
-      "sha256": "37d3c0036f32c68671102a1f0c0d7001dce5e45a21c3233cd6ddc8644630851b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "216374a0415c6cab8cc688c5eef7fa49c9541b491d5f4836c37bc8760acda6b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControlPrivate::streamTypeVolumeChanged：QWeakPointer<QObject>::isNull(this+0xc) 为 0 时 updateModel/refreshItemAll/setFocus/timeReset；为 1 时用 getDeskTopRect/getUIHerarchy new ComListView、assign 保存、连接 valueChangeSig/exitListSig/baseKeyEvent/refreshAudioStreamType、可选 setMuteFlag(true)，并 sendUserEvent(\"setupmodule\",0x18,true)。"
     },
     {
       "address": "0x41e99da8",
@@ -9230,9 +9291,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::volumeChangedByRotary",
       "relative_path": "functions/0x41e99dd8.c",
-      "sha256": "42af5a88f12cdfebbbf90ac61d502293d964c1c014e5d622d665f57213034a45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a492e83ef8c4072dd10d900e10f8efcf27bb99ca5da9133a51babc74d04e103",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::volumeChangedByRotary：new EventPrivateData(param_2,QVariant(param_3))，再 sendUserEvent(\"setupmodule\",0x17,QVariant(param_2),0,event)。"
     },
     {
       "address": "0x41e99f38",
@@ -9241,9 +9303,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::exitListSlot",
       "relative_path": "functions/0x41e99f38.c",
-      "sha256": "f55cfcdeaeeeac384181bff8a9b83f7e74d46d2d84791f53b16edc9f152b3d59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eef971c63ed3df6e1b53a4bdc2057b47ddcdad3d659811189be80f35b51bb453",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::exitListSlot：若 BaseControlPrivate 弱指针非空则以 internalSet 清空并析构临时；ActivityManager::self() 非空时经 vtable+0x34 调用；param_1 为 true 时 sendUserEvent(\"setupmodule\",0x18,false,1,...)。"
     },
     {
       "address": "0x41e9a060",
@@ -9252,9 +9315,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::refreshAudioStreamType",
       "relative_path": "functions/0x41e9a060.c",
-      "sha256": "d51dff1a055a7fdb831831729851a72144df53c4d9b2bcef70a75276e2fd0548",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1082b2d42692390c0c9adbc95a51cdeae5cae8933ed889fce918f37baf1bb59e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::refreshAudioStreamType：sendUserEvent(\"setupmodule\",0x19,QVariant(0x80000000),1,...)。"
     },
     {
       "address": "0x41e9a0c8",
@@ -9263,9 +9327,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::confirmCPDialogTimeSlot",
       "relative_path": "functions/0x41e9a0c8.c",
-      "sha256": "18c0fff730d8ff4ce05659b704dd7871e1a6155b331d214cdc4a41d4a6d4863d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efd955d0d48c1e4aecca3df9ed324d56e269abee0cc343e2493d33e349f619b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::confirmCPDialogTimeSlot：sendUserEvent(\"carplay\",0x11,QVariant(true),1,...) 后调用 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e9a138",
@@ -9284,9 +9349,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showcarplayconfirm_btnClickedSlot",
       "relative_path": "functions/0x41e9a2b0.c",
-      "sha256": "3abc72335a024a01e6ffaa46c23561996c32fa5b0f26c6c94d220163efc7ed38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba4b2cc04b8729071efd6dfe7838360dfd460dd911b8afa9f15b53a249fe21fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showcarplayconfirm_btnClickedSlot：param_2==0 → sendUserEvent(\"carplay\",0x10,true)；==1 → sendUserEvent(\"carplay\",0x11,true)；其他输出 \"id is unknowed.So ignored\" 并返回；末尾 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e9a484",
@@ -9295,9 +9361,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showbtpairedmax_btnClickedSlot",
       "relative_path": "functions/0x41e9a484.c",
-      "sha256": "f0e15ff755a30599f7f219eb3c0b2e6292dfdf155bb88e12e0cb4e456ab1feda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75f50cb70eeb89b164d30ebf9eb22a9e38d3f924d48d018a661e0e0c746b23b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showbtpairedmax_btnClickedSlot：param_2==0 → sendUserEvent(\"carplay\",0x13,true)；==1 → sendUserEvent(\"carplay\",0x14,true)；其他输出 \"id is unknowed.So ignored\" 并返回；末尾 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e9a658",
@@ -9306,9 +9373,10 @@
       "mode": "Thumb",
       "qualified_name": "BaseControl::showavailable_dialogClickedSlot",
       "relative_path": "functions/0x41e9a658.c",
-      "sha256": "a616a81db89a53bd4ea3f0ffb2e1943a9fc93bf79b6d615ff3f9be776066e0e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1842d618a591e133b696dfa50c5184f9b4a81deb136a3d36854a5bf3c1cb924",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BaseControl::showavailable_dialogClickedSlot：param_1 为 true 时 sendUserEvent(\"carplay\",0x15,true,1,...)，随后 dialogTimeSlot(this)。"
     },
     {
       "address": "0x41e9a750",
@@ -9367,9 +9435,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::timeReset",
       "relative_path": "functions/0x41e9a770.c",
-      "sha256": "ade73bca42d30d0820f9624a5c55a142550725801776ea0e66086f91bc87ab7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba3359b90a01674b5e6baed89d2757591e510aa5ff861c2f8451070bd3f66452",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::timeReset：若 *(int*)(this+0x18) 非空则调用 QTimer::start(*(int*)(this+0x18))。"
     },
     {
       "address": "0x41e9a77e",
@@ -9388,9 +9457,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeWidget::timeReset",
       "relative_path": "functions/0x41e9a782.c",
-      "sha256": "dc0d251674a882e2a11499ea8081272142851b40aadde0aaa30c045e8a007c58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd4df9f3a9494a02bc7c8e89328e52a7971be6c885851667deae939b3c845498",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeWidget::timeReset：若 *(int*)(this+0x18) 非空则调用 QTimer::start()。"
     },
     {
       "address": "0x41e9a78c",
@@ -9409,9 +9479,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComVolumeForm::retranslateUi",
       "relative_path": "functions/0x41e9a7f8.c",
-      "sha256": "e6f53a01a76f577f45912c7b51767bef89ff6221d1cec074471c9d8c06b4f14d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "575901c901fd5975cef811d9e485825f3fdf21d4e56834365e53cb65e38fc8dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComVolumeForm::retranslateUi：translate(\"ComVolumeForm\",\"Form\")→QWidget::setWindowTitle；translate(\"ComVolumeForm\",\"volume\")→QLabel::setText(*(param_1+0x20))。"
     },
     {
       "address": "0x41e9a86c",
@@ -9439,9 +9510,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9a8d2.c",
-      "sha256": "d254ecd788e3afb781d933748286f5ba9a121730997de621df5bca631df779d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f17919152ddb957bf1acd97cf2bb40a74bf672162beba63d1af6c6debd4e480",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(param_1+1) 为 0 时执行 (*param_1[2])(param_1)；再 deref(param_1)，为 0 时 operator_delete。"
     },
     {
       "address": "0x41e9a8f8",
@@ -9450,9 +9522,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<SpMaskBackground*>::detach_helper_grow",
       "relative_path": "functions/0x41e9a8f8.c",
-      "sha256": "0b54e0c20dfcf134c063ff5833a9198fb359a424de7542795e03852ce88d6860",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d10bec45c0bae74dcba1a08ac2fab62456870f3de00c7ed1dee39df88dba85a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<SpMaskBackground*>::detach_helper_grow：QListData::detach_grow 后两段 memcpy，最后 QtPrivate::RefCount::deref 为 0 时 QListData::dispose。"
     },
     {
       "address": "0x41e9a98a",
@@ -9471,9 +9544,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComVolumeForm::setupUi",
       "relative_path": "functions/0x41e9a9c0.c",
-      "sha256": "37e851db63671748f18c398fb4d4aad295fe4ac129e42dc0f8b563c052d9844b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b97ed3b7700463413e57976483271a67138fb8f6a121cd36824e98d158dd06cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComVolumeForm::setupUi：QWidget::resize(0x400,600)，SpMaskBackground(0/0xbebebe/0x262626 等)，QLabel 标题、SpDisLabel 图标 \":/image/07_icon_volume.png\"，0x114×0x11a 音量背景与 18 个 0xc×0xc 白色分段 SpMaskBackground，末尾 retranslateUi/connectSlotsByName。"
     },
     {
       "address": "0x41e9b804",
@@ -9492,9 +9566,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::muteStateChanged",
       "relative_path": "functions/0x41e9b884.c",
-      "sha256": "09166d854a5b29d1c5e7c931f827a8d41b0b2151364446536da47d9aead6a2b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27301914fa702e68e2ebcc978f439dada9ebfb8e626dab0f3a5ca7ab958298be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::muteStateChanged：比较 (byte)this[0x30]&1 与 param_1，不同则改位、调用 updateMuteIcon(this,param_1) 与 QWidget::update()。"
     },
     {
       "address": "0x41e9b8ac",
@@ -9523,9 +9598,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeWidget::volumeChanged",
       "relative_path": "functions/0x41e9baf8.c",
-      "sha256": "31d7ae0f4e7de1565c7f23f0d22edb8e71f466fa2846f042c76bcd88e3c30697",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc58b2223dc714001d1c7e7793e5ce3ba72aa80149f4d864c88d8503edecd910",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeWidget::volumeChanged：比较 this[0x25] 与 param_2（<0 忽略）变化时写回并 updateVolume；比较 this[0x2c] 与 param_3 变化时 updateMuteIcon；若有变化 QWidget::update()；末尾 timeReset(this)。"
     },
     {
       "address": "0x41e9bb44",
@@ -9614,9 +9690,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::volumeMute",
       "relative_path": "functions/0x41e9c1f0.c",
-      "sha256": "3a7630a7dedaab93ed72444c03b781fa51eaeb29df0e44f5b12c3a6eefa241a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13a3d449648663d9447c87a4262db3c1d050484abd1a216a015447fb0931b6e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::volumeMute：调用 getMuteState(this) 后调用 setMute(SUB41(this,0))，反编译器把返回布尔取反传参丢失。"
     },
     {
       "address": "0x41e9c208",
@@ -9635,9 +9712,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::volumeUp",
       "relative_path": "functions/0x41e9c300.c",
-      "sha256": "bd7daa65ab89656a6f8414a1d02179cb35ae4921c55cef82df4fe7977f95f9d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4cd673cf2edf96fd3140cd7dc0a53a450bf08dc2267cdb85bf94cfe15c99586",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::volumeUp：getMuteState 为 0 时 uVar2=this[0x25]+param_1，超 0x12 钳到 0x12，调用 setSysVolume；否则 setMute；末尾 timeReset(this)。"
     },
     {
       "address": "0x41e9c334",
@@ -9646,9 +9724,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::volumeDown",
       "relative_path": "functions/0x41e9c334.c",
-      "sha256": "bc0c6a750ec3e08f8d5b623b1a6d003d971e96a4a57f75c3e6b0623d678224b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f372e5c32a4287f96baeb3dc5142ba77150c657f25e3e0f4dbd243434a8170f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::volumeDown：getMuteState 为 0 时以 this[0x25]-param_1 做带符号下限钳制后调用 setSysVolume；否则 setMute；末尾 timeReset(this)。"
     },
     {
       "address": "0x41e9c368",
@@ -9657,9 +9736,10 @@
       "mode": "Thumb",
       "qualified_name": "ComVolumeView::systemVolumeChanged",
       "relative_path": "functions/0x41e9c368.c",
-      "sha256": "855181062a3c6c28c5f4c96271b40f3b4d01ad8336100d3f29d5fb85b52bf913",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bdc782796ed9cbc767e30b6f465db1d82c9a6b05d072e373e60cba44d4a90a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComVolumeView::systemVolumeChanged：param_1<0x13 且与 this[0x25] 不同则写回、updateVolume、saveVolumeVal(this+0x2c,this+0x25)；否则输出 \"volume val err:\" 日志。"
     },
     {
       "address": "0x41e9c408",
@@ -9778,9 +9858,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComMessageForm::retranslateUi",
       "relative_path": "functions/0x41e9c6ec.c",
-      "sha256": "312322c4b4b7f3517e312785b7be78dadb8cf54df5c7647a9138f732f919f003",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60656979f1911ad837b89221554143a4df46fc45585bfe248cb3998f056dbbd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComMessageForm::retranslateUi：translate(\"ComMessageForm\",\"Form\")→setWindowTitle；translate(\"ComMessageForm\",\"Message\")→QLabel::setText(*(param_1+0x10))。"
     },
     {
       "address": "0x41e9c760",
@@ -9789,9 +9870,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComMessageForm::setupUi",
       "relative_path": "functions/0x41e9c760.c",
-      "sha256": "f1eef6958465f969f32bdc5ea18a560b8f8f28e3244178aa8de7310bae8d2065",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25bc422b1725007eeff1a6b1f8b2baf650185bdf5d4502c23b9249f0ee219039",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComMessageForm::setupUi：QWidget::resize(0x400,0x70)，SpMaskBackground(0,0,0) 并 QObject::setProperty(\"holdMouseEvent\",true)，QLabel 使用 QPalette 白色(0xff)/灰色(0x787878) QBrush、setWordWrap，SpDisLabel 图标及 QSpacerItem。"
     },
     {
       "address": "0x41e9caa4",
@@ -9859,9 +9941,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cb9c.c",
-      "sha256": "0e739593ee11e2352e227a4dec994abcdae4be27211d76cb9dbdb809630e3830",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdeee132cc03db68631cc190ac1db16fb3931e9f79d8a3c71284c08f403a3c60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "条件 param_3!=param_1 且 param_2-(int)param_1>0 时执行 memcpy(param_1,param_3,param_2-(int)param_1)。"
     },
     {
       "address": "0x41e9cbba",
@@ -9869,9 +9952,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cbba.c",
-      "sha256": "f9fff0b255ecf66c808d3d74df5648d6012df3854d924a8f2629787b3399f57c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ca29b365d278e0e60a8088731d7f77c74740882e203bcc489bfbc29bfb028a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反向遍历 element_d 区间，非空元素调用 operator_delete(*(void**)pDVar2,8)，随后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9cbec",
@@ -9879,9 +9963,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cbec.c",
-      "sha256": "ed2b7bc3f789ffaad0a84c2c25ad5e40afe8e9b845b7fb74aeed63dabf66956e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2ca10528e8d300321157a9e019f9e2fc84296df0598273e52c575d128961226",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qRound(float)：用 in_fpscr 构造 uVar1、NAN(param_1) 判定，分支 (int)(param_1+0.5) 以及 VectorSignedToFloat 与 (int)(param_1-1.0)/(param_1-fVar2) 计算。"
     },
     {
       "address": "0x41e9cc30",
@@ -9890,9 +9975,10 @@
       "mode": "Thumb",
       "qualified_name": "QPointF::toPoint",
       "relative_path": "functions/0x41e9cc30.c",
-      "sha256": "f634dfa5ba74eb57fdf3c33241dec371c99e4f97b241a4e3193f51939036e060",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "417e84c4c9bee68b8338185e5138af15e864685ea2038efb801582584766b9ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 *in_r1 与 in_r1[1] 调用 qRound，结果写入 *in_r0 与 in_r0[1]。"
     },
     {
       "address": "0x41e9cc50",
@@ -9901,9 +9987,10 @@
       "mode": "Thumb",
       "qualified_name": "QRect::moveTo",
       "relative_path": "functions/0x41e9cc50.c",
-      "sha256": "52ec988237bb4301e4fd78d63d24911d3be1b871bf3b0a14b22cb6329bc890f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ff74644d004aea907bdd8751d050e182d489232d687f7991113afac86e45235",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+8 += param_1-*this；this+0xc += param_2-*(this+4)；随后写入 *this=param_1、*(this+4)=param_2。"
     },
     {
       "address": "0x41e9cc6c",
@@ -9912,9 +9999,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::changeToPage",
       "relative_path": "functions/0x41e9cc6c.c",
-      "sha256": "c03889958e160f7c1b19f93dcee0606f56094ee0468eb928decac8cb5b69a690",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35778669a50da6a6d09569e2718cbf8f77a5b07287b1de4cdbc08ed87b221bae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::changeToPage：读 *(this+0x14) 的 QRect 四值，this[0x24] 为 0 时用 -(param_1* *(this+0x2c)) 作 x 偏移，否则用 -(param_1* *(this+0x30)) 作 y 偏移，QRect::moveTo 后 QWidget::setGeometry。"
     },
     {
       "address": "0x41e9cca8",
@@ -9923,9 +10011,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::reSizeBackground",
       "relative_path": "functions/0x41e9cca8.c",
-      "sha256": "5dc43a6cbba8ad63e31722f590a7e57c8102e22c9246483b2dc95d7e36ffa235",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1547c61a371b69d21ed0b7694062308f103399784c9ebbc96befa084678a00ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::reSizeBackground：比较 this+0x1c 页数与 this+0x2c/0x30 尺寸缓存；变化时横向模式下宽=param_1*width，调用 QWidget::setFixedSize，写回缓存。"
     },
     {
       "address": "0x41e9cce8",
@@ -9984,9 +10073,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::moveToTop",
       "relative_path": "functions/0x41e9cd66.c",
-      "sha256": "061b20366f7b2b1e310a2a52a1425d013ecb83da2657cf2d50e861a2edb5427f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5981df00c41797e1f5d79383f31adffe632e78237191fa1a28ef29f632c3dc68",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GridWidget::moveToTop：*(this+0x2c) 非空且 IconGrid::getCurrentPage 非 0 时调用 IconGrid::changeToPage(...,0)。"
     },
     {
       "address": "0x41e9cd82",
@@ -10005,9 +10095,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::mouseMoveEvent",
       "relative_path": "functions/0x41e9cdd0.c",
-      "sha256": "170ad5b969d86a52171823de84cee0f06c559ec2f936a6667a456204687086b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a3bae845c0fc820c6463f56e4001849a9a60385a90b02732cfe6126631017ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GridWidget::mouseMoveEvent：QPointF::toPoint、QWidget::mapToGlobal、QWidget::mouseMoveEvent；*(param_1+0x2c) 非空时 IconGrid::getMovePos(...,&local_28) 成功则写 (param_1+0x18/0x1c) 并 QWidget::setGeometry。"
     },
     {
       "address": "0x41e9ce50",
@@ -10016,9 +10107,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::changePagePoint",
       "relative_path": "functions/0x41e9ce50.c",
-      "sha256": "61537173ada1b09356db944905e1588616433ed2d5b016dd97815e8a292f0715",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31b5fc29f665073a6b5fd4a44ce944e640824adf44cadd50eb5784bf803db98c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GridWidget::changePagePoint：按 param_1、param_2 在 *(this+0x30) 的 QList 中取 SpIconButton，非空时调用 SpIconButton::setIsDown。"
     },
     {
       "address": "0x41e9ce94",
@@ -10027,9 +10119,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::contains",
       "relative_path": "functions/0x41e9ce94.c",
-      "sha256": "7b79e3d315d439d2678316e647901f25cffd07aac2c0f0ec27ea09cdefdd6054",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b028c72e69cb74d302b4cea0274aa8555798ff99e4fdc64937d7e3d0ddd184ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反向遍历 QList<QString> 数据元素，调用 operator==(元素,param_1)，命中返回非 0，遍历结束返回 0。"
     },
     {
       "address": "0x41e9cec4",
@@ -10047,9 +10140,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9ceea.c",
-      "sha256": "15f78a4c3c4b9169640ef38fbd445a1fd85f05ac49fc9316e0980a1e8a2b120c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe0b47d0c366504948f20c657c84f6ddf1d06a7ec5c2fd2db7efd934a6a8123b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 param_3-4 起循环复制到 param_1..param_2，并调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41e9cf06",
@@ -10077,9 +10171,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cf3e.c",
-      "sha256": "4b9a7a745102510578fdd977c039d224ba215922be46c8d62b32e70dbf9c26a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cddd174fe842bf51e4d36f1b64016beb1c0884302748313213a28781f543f829",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对非空 EntranceInfo_t* 调用 EntranceInfo_t::~EntranceInfo_t(this) 与 operator_delete(this,0x10)。"
     },
     {
       "address": "0x41e9cf62",
@@ -10087,9 +10182,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cf62.c",
-      "sha256": "7c101f60301d3b87c1af490c0353b51335bc742cff5b597f5314bdbbb864aa69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ca07b0a9be6889192192051667eed1828ae40a8879f089ee4628b5ab50105b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "以 FUN_41e9cf3e 处理 element_d+(size)..element_d+(alloc) 区间元素，再 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9cf84",
@@ -10098,9 +10194,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::itemClickSlot",
       "relative_path": "functions/0x41e9cf84.c",
-      "sha256": "eab5a218a595b3a180bb01d4b8dafc1831964807f028916a8a90d313b437e073",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f58222aed941a1b4624d8b9d8abf28a989e7ee0da950ead4edaf68fd7254c080",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *param_2 的 QString 数据非空，则 QtPrivate::RefCount::ref 后调用 itemSelect(param_1,QString)。"
     },
     {
       "address": "0x41e9cfb2",
@@ -10108,9 +10205,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9cfb2.c",
-      "sha256": "0ae372504a3abdbd087509e7375f9ffa1d5a19a7c838386830cc6bcf41eed189",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68f0e790a03681309f4cb5db9e5093b0f65ae2a82eb1f97d18eec72efc90f5cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反向 QString 析构循环后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9cfde",
@@ -10149,9 +10247,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<EntranceInfo_t>,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41e9d0bc.c",
-      "sha256": "b76a444d84a6746baefaf056563e4e9d0c13d60e30c45556fcfa6a8c06f8b725",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f1ebd2eb256bb4b26ad1d80512444b4ed471c556a760c03363304411e6c5827",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "取 *(undefined4**)(param_1+0xc)，对 *puVar2 调 QtPrivate::RefCount::deref，为 0 时 FUN_41e9cf62(*puVar2)；随后 operator_delete(puVar2,4)。"
     },
     {
       "address": "0x41e9d0de",
@@ -10180,9 +10279,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::reposWidgets",
       "relative_path": "functions/0x41e9d142.c",
-      "sha256": "6d2a1e29d058512bdb7577da13c213bd8fd9a3bc1bca24611ff0dd6962c49964",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9fdf50aeef7904ae6e09e89a022cb963f32faabb5827f4160dd9d86e507b2fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::reposWidgets：对 param_1 的 QString 列表逐项调用 QMapData<QString,SpHomeIcon*>::findNode(*(this+0x3c))，结果非空且其控件指针非空时 QWidget::setGeometry。"
     },
     {
       "address": "0x41e9d198",
@@ -10191,9 +10291,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<SpIconButton*>::detach_helper_grow",
       "relative_path": "functions/0x41e9d198.c",
-      "sha256": "3f0544755719041396df030809d3c7104426b820c0546d65827b901229c90fa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "942ffa61d89c4b563376edfe0c45bd1d1056849d3cbed74a3127b09d375fcf5c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<SpIconButton*>::detach_helper_grow：QListData::detach_grow 后两次 FUN_41e9cb9c，RefCount::deref 为 0 时 QListData::dispose。"
     },
     {
       "address": "0x41e9d210",
@@ -10212,9 +10313,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,SpHomeIcon*>::destroy",
       "relative_path": "functions/0x41e9d22c.c",
-      "sha256": "bdca717a52139e43158e0766126fd575dbcf9c50cf44b4baee455702bbc313f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "655399f499f5a6db8a763a232968b2cc265d92c219083a157776941a55dde978",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *(this+0xc) 非空则 QMapNode<QString,SpHomeIcon*>::destroySubTree 后 QMapDataBase::freeTree；最后 QMapDataBase::freeData。"
     },
     {
       "address": "0x41e9d24c",
@@ -10243,9 +10345,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPoint>::detach_helper_grow",
       "relative_path": "functions/0x41e9d2b4.c",
-      "sha256": "b457a363bcecb58f65577c0a1bf5543f3a4f86d1f27d15e69643628a261393a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ab3f7413352acf01328a8443c5d51021bded5b96e6ed9ae02c4e6d40f43b9ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QPoint>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9cbba。"
     },
     {
       "address": "0x41e9d386",
@@ -10264,9 +10367,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,GridWidget::IconState>::copy",
       "relative_path": "functions/0x41e9d3f0.c",
-      "sha256": "d94f038b313dc7802bb0d998d48cbeb18131c0b447c2a36d438e89c1720f145c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1df5b313132ead567f041d3005e07cfb1571a7577ef497ddf0504449c55a5eaf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<QString,GridWidget::IconState>::copy：QMapDataBase::createNode(0x14,4,false)、RefCount::ref(*(this+0xc))、拷贝 *(this+0x10)，递归 copy 左右子树并回写父指针。"
     },
     {
       "address": "0x41e9d460",
@@ -10315,9 +10419,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<EntranceInfo_t>::detach_helper_grow",
       "relative_path": "functions/0x41e9d542.c",
-      "sha256": "618083e6683d25e2fe5a3bbfd23f14e13a2548961433f7c73636480221c0b55a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ed88d313180c50d984082603f22132dd52df8440b688baa4dae35a1553de574",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<EntranceInfo_t>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9cf62。"
     },
     {
       "address": "0x41e9d604",
@@ -10336,9 +10441,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<SpIconButton*>::detach_helper",
       "relative_path": "functions/0x41e9d66c.c",
-      "sha256": "35d91c2e285fe54a42708f83468f1853758aaa3f7714050f98c1506e5518470b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2be4607526d3b91a22ef721301e9b6292bec46f409ae5c7e3b091cb8ac24ab1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<SpIconButton*>::detach_helper：QListData::detach 后 FUN_41e9cb9c 拷贝全部元素，RefCount::deref 为 0 时 QListData::dispose。"
     },
     {
       "address": "0x41e9d6b0",
@@ -10347,9 +10453,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,SpHomeIcon*>::copy",
       "relative_path": "functions/0x41e9d6b0.c",
-      "sha256": "dee34146805556a829d4882fbb101680df20cbae551731d6ea0dd40ee3dc2844",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d81c44104bc743785c83fb465155369d6d3bf820f87c3825cb7cd650ce5f3fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<QString,SpHomeIcon*>::copy：QMapDataBase::createNode(0x14,4,false)、RefCount::ref(*(this+0xc))、拷贝 *(this+0x10)，递归 copy 左右子树并回写父指针。"
     },
     {
       "address": "0x41e9d720",
@@ -10408,9 +10515,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::refreshIconGrid",
       "relative_path": "functions/0x41e9db38.c",
-      "sha256": "9c64277df925af3d1e1ddedaca667765fb6b9b1dc3e3660022bcae353b4648e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4723ec39395d849b2beaa148536d47041b8a08f2df92eb66ead9e06b39ea16f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::refreshIconGrid：__aeabi_idiv((count+*(this+0x28)-1)/step) 计算页数并打日志；reSizeBackground(this,页数,param_1)，页数不超当前页时 this[0x18]=页数-1；reposWidgets(this,this+0x38) 与 changeToPage(this,this[0x18])。"
     },
     {
       "address": "0x41e9dc04",
@@ -10439,9 +10547,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::changeState",
       "relative_path": "functions/0x41e9dd5c.c",
-      "sha256": "445571b91f5a63b31588369d33b5c8a27bb19d16ef3402fa8ceff0190192f8f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e96472af29acd68647567a3669b1de9cf3a791d949a8ee01ffaa27ca953a3730",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::changeState：setState(this,param_1,param_2) 返回非 0 时调用 refreshIconGrid(this,this+0x2c)。"
     },
     {
       "address": "0x41e9dd74",
@@ -10450,9 +10559,10 @@
       "mode": "Thumb",
       "qualified_name": "IconGrid::changeStates",
       "relative_path": "functions/0x41e9dd74.c",
-      "sha256": "63e6cd5928ef12780f376ee4988b479b92e2fb58efbf55abad1c4d7f2deb9190",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a88deb29b6cd67c76cdb0da12f891137aa7e689cd762d1963930a9df5367ec80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "IconGrid::changeStates：拷贝 QMap 后用 QMapNodeBase::nextNode 遍历，逐项调用 setState，并输出 debug 日志；结束后若 iVar3 非 0 则 refreshIconGrid(this,this+0x2c)。"
     },
     {
       "address": "0x41e9de98",
@@ -10470,9 +10580,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9e044.c",
-      "sha256": "482c33a2690dd4c601123e6270d8e932e64a0f4efd49616f0dca43ed0b521f42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8f5841091af5a91ac8af15511945e35e7d447d9b3cf3be53acfa69924c00c46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "新建 ExternalRefCountWithCustomDeleter<QList<EntranceInfo_t>,NormalDeleter> 控制块；调用 EntranceInfo::getEntranceInfos 后遍历，若 (local_40&7)==0 输出 \"filter\" 日志，否则 QList<EntranceInfo_t>::append；每次析构临时 EntranceInfo_t。"
     },
     {
       "address": "0x41e9e170",
@@ -10521,9 +10632,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::changePage",
       "relative_path": "functions/0x41e9e22c.c",
-      "sha256": "0f8c6dbccb756dbe0738cdfefb03da8d57a154066d4bcdbb87ee63ae8240314e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e4be5ff5c81f62dc05ad41c936de9088b0c4e2d3a94ca17b30ee177a0e4f128",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GridWidget::changePage：比较当前 QRect 与参数，QVariant(QRect) setEndValue、QEasingCurve(0) setEasingCurve、setDuration、QAbstractAnimation::start；页号不同时 changePagePoint 并 IconGrid::setCurrentPage。"
     },
     {
       "address": "0x41e9e380",
@@ -10582,9 +10694,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::rePosGridWidget",
       "relative_path": "functions/0x41e9ecb8.c",
-      "sha256": "1834546442cf6756401e9639ae11af25d5d9a918265b4798cc40cca4457aa938",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "304f12a171dc4a991edc51877605d58c7833660c4b9ec27a943afa3112860e9a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GridWidget::rePosGridWidget：*(param_1+0x2c) 非空时 QWidget::setGeometry(param_1)，以 (width+1,height+1) 调 IconGrid::resizeGrid，再 initPagePoint。"
     },
     {
       "address": "0x41e9ecec",
@@ -10593,9 +10706,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::changeState",
       "relative_path": "functions/0x41e9ecec.c",
-      "sha256": "57f287f62f22762533934239fe9e7dc66d35884c2eb461bdb7d49d66cbc87cf7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "878df23ec736fbdc7a58da393730714d15029d3b4c5bc3be26c6c6dd3c083a4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0x2c) 非空且 IconGrid::changeState 返回非 0 时调用 initPagePoint(this)。"
     },
     {
       "address": "0x41e9ed06",
@@ -10604,9 +10718,10 @@
       "mode": "Thumb",
       "qualified_name": "GridWidget::changeStates",
       "relative_path": "functions/0x41e9ed06.c",
-      "sha256": "faccc42ba980d5524ae36a4b6ef28d2038fbabd7e34e1495aac785b54e34c31f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f348341442d04e2d7e51364b15fb5e0a1721f8da8f8162a95398f7d6eb6185a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_1+0x2c) 非空且 IconGrid::changeStates 返回非 0 时调用 initPagePoint(param_1)。"
     },
     {
       "address": "0x41e9ed20",
@@ -10693,9 +10808,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9eed6.c",
-      "sha256": "a567b5742c3f91da1081ed4f8e4602145b33f6b8e886de50124e8da2ee8453ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27a99c7d7280bc9b4e2459fa9dd296bb56e613c4ad15ce45ff102ac4302dc009",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从后向前对 *param_2 非空指针执行 (**(code**)(*(int*)*param_2+4))()。"
     },
     {
       "address": "0x41e9eef2",
@@ -10703,9 +10819,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9eef2.c",
-      "sha256": "123117fb30bd3253129c67784640f9f4e79aed0674806aa0b0d5258c6586090f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b08d2bc5c3713325e9560d4db0d7bfb20c16dd2f343ac5d6223bb0230cb03702",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41e9eed6(element_d+(size),element_d+(alloc)) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9ef14",
@@ -10722,9 +10839,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9ef38.c",
-      "sha256": "42dbf557e274937beb1d1f3fd14d6ecff81f76370c7d12e303989120d90a9c1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c365a0e8489e832311ca8f1d74780c75e00aec5bb42f5e1b3befa3f52f236f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从后向前对 *param_2 非空指针执行 (**(code**)(*(int*)*param_2+4))()。"
     },
     {
       "address": "0x41e9ef54",
@@ -10732,9 +10850,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9ef54.c",
-      "sha256": "8193d285c7b8887cd5077405002d83e83a82d5434e158c96df51fb754f21ed8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46d3f5f5f5168dd6c9a6206431c5adf0458886fb1caff9bfb0c497af48a25cda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41e9ef38(element_d+(size),element_d+(alloc)) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9ef76",
@@ -10753,9 +10872,10 @@
       "mode": "Thumb",
       "qualified_name": "QModelIndex::data",
       "relative_path": "functions/0x41e9ef90.c",
-      "sha256": "b17f4064f91eebe3069a7b94e728cf0ec436501d936712faf5922ada2f454d7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d3d224ce10f5f293fddd1262737b3ac10b0cbf3bc16e902e5cd07c74345d2eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *(int*)(in_r1+0xc)==0 则写 *param_1=0、*(param_1+8)=0x80000000，否则 (**(code**)(**(int**)(in_r1+0xc)+0x48))()。"
     },
     {
       "address": "0x41e9efb2",
@@ -10784,9 +10904,10 @@
       "mode": "Thumb",
       "qualified_name": "SetupDevicesModel::data",
       "relative_path": "functions/0x41e9efcc.c",
-      "sha256": "ce2686bbf65f16ad3124acf565b9646be507610f2516de215dfc98bf4298f7e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0131d3e3e4c8ce8dbc130cdb49330c0531fc4674bfd5db4cc15973a98ecc6604",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QModelIndex::isValid；role 0x102 返回 QVariant(0xf00f)、0x103 返回 QPixmap 转 QVariant、0x105 从 param_2+0x10 列表取 QString、0x108 返回 *(param_2+0xc)==idx。"
     },
     {
       "address": "0x41e9f06c",
@@ -10795,9 +10916,10 @@
       "mode": "Thumb",
       "qualified_name": "SetupDevicesModel::index",
       "relative_path": "functions/0x41e9f06c.c",
-      "sha256": "4ab9ac07e080f40a7966cb0fcfafda0609e75157ac75e647f8a604b43c232f5a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abb6bbcf4375d34e38af17ae8255ee0f1b3ef75c4c4d20a4355280b02e4912b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QAbstractListModel::index(param_1,param_2,param_3) 后 return param_1。"
     },
     {
       "address": "0x41e9f07e",
@@ -10816,9 +10938,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::setbtnNum",
       "relative_path": "functions/0x41e9f08a.c",
-      "sha256": "1229d03976926b08f42e04b8d513097a39bd698d87cd3689d6d1d631e668049f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccf36b22d561b45347afc815d4f7b9182226aa0ee85bea8de839361620eab4ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "in_r1==0 时 QWidget::hide；==1 显示两个按钮并隐藏第三个，QSpacerItem::changeSize(...,0,0)；==2 三个按钮 QWidget::show 并 changeSize(...,0x20,0x14)。"
     },
     {
       "address": "0x41e9f0f8",
@@ -10837,9 +10960,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::okClickedSlot",
       "relative_path": "functions/0x41e9f120.c",
-      "sha256": "20d4e04cc7a52935ada24aca117a3ca82957d1f40b038740a91f500800d42cdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0edb81593308ff9b3d74942a8117cba5f2fed4aa9012e3aeabf4c5c6ca4a22b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e944bc)(this,0)。"
     },
     {
       "address": "0x41e9f126",
@@ -10848,9 +10972,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::cancelClickedSlot",
       "relative_path": "functions/0x41e9f126.c",
-      "sha256": "b712ce951bb4b5136f2b9e8c30ec23f92aa9c5843fd128d095b254c139b1d059",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb7e010b3c321724bf656f74651ba47e6654f3c856b6ffcd005da74ae1a8da38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e944bc)(this,1)。"
     },
     {
       "address": "0x41e9f12c",
@@ -10859,9 +10984,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::dialogClickedSlot",
       "relative_path": "functions/0x41e9f12c.c",
-      "sha256": "0fb2ed2291d9ec5bdb78482098220a362f8071ad1c2eddb4b67fb8e44078a13b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9bb116cc33f79977d53935a4399d57e83b99e609323baf1336b87c293358a11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e94628)(this,1)。"
     },
     {
       "address": "0x41e9f132",
@@ -10870,9 +10996,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::backgroundClickedSlot",
       "relative_path": "functions/0x41e9f132.c",
-      "sha256": "ac1c33072944bc0c2414a5eb7fa6b96b17d32e921b195d701e570cbcb44164f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6502d029992325b1dc2e2d8ab890ba1aadb072e97975734b58f65e1e84b3792c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e94628)(this,0)。"
     },
     {
       "address": "0x41e9f138",
@@ -10911,9 +11038,10 @@
       "mode": "Thumb",
       "qualified_name": "TopDialog::okClickedSlot",
       "relative_path": "functions/0x41e9f1c4.c",
-      "sha256": "65260492b6dd585122eac3638d7aeb669bebf1e28ae78aeb09b732d1d660f5cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a6a5dc7292010d9477aee61b78adb2390c28a8c4dee6a399ef6d22093d4977e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e92854)(this,1)。"
     },
     {
       "address": "0x41e9f1ca",
@@ -10922,9 +11050,10 @@
       "mode": "Thumb",
       "qualified_name": "TopDialog::cancelClickedSlot",
       "relative_path": "functions/0x41e9f1ca.c",
-      "sha256": "578bb7c818c60f62993317560be0ee1a794927805dd353a114acbd12bc5d6552",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9fc6ceeeeaaa54705b33d1a5ed73059e65031e158931b10e434778d53a35e00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e92854)(this,2)。"
     },
     {
       "address": "0x41e9f1d0",
@@ -10933,9 +11062,10 @@
       "mode": "Thumb",
       "qualified_name": "TopDialog::dialogClickedSlot",
       "relative_path": "functions/0x41e9f1d0.c",
-      "sha256": "3f6b1425b8242821c2d088c988d1419ff06f4955a282d7b6e996cb04f4bf9a83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5f78d7b1c64bf145d26eafe7784ed18846bb40fb0fef48b464345d9bdcab071",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e942d8)(this,1)。"
     },
     {
       "address": "0x41e9f1d6",
@@ -10944,9 +11074,10 @@
       "mode": "Thumb",
       "qualified_name": "TopDialog::backgroundClickedSlot",
       "relative_path": "functions/0x41e9f1d6.c",
-      "sha256": "d1ad8cad7b04d8c81d0da7fa4be3dad4f62df1163309217ce0ba1271d3fa986d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9bff1b2512434987fb80dbd0e79231097e195bd8dbaffb5d9fa68a92ab6dc1da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(*(code *)&LAB_41e942d8)(this,0)。"
     },
     {
       "address": "0x41e9f1dc",
@@ -10995,9 +11126,10 @@
       "mode": "Thumb",
       "qualified_name": "ComLoading::lightSlot",
       "relative_path": "functions/0x41e9f246.c",
-      "sha256": "f2e7d5f54a188033497d9e36442fd82b697318581697c32c35b5de89630a31dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51d83f155ef20420d963441844950bffe47da77852b02c5184450b60aec653db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComLoading::lightSlot：SpDisLabel::setIcon(*(this+0x18)+0x38)；this[0x28]!=0 时 SpBackgroundImage::setPixmap(*(this+0x18)+0x30)；*(this+0x24)+1>10 时重置为 1。"
     },
     {
       "address": "0x41e9f28a",
@@ -11086,9 +11218,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceModel::index",
       "relative_path": "functions/0x41e9f316.c",
-      "sha256": "9ddb789fe45479e238a7e2eaa1b4e04821e0b83ab039e854ee02740e5b15c5e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b51a6cc841b6390e373f14008dd74d7454841c7dde13dafdab9190a9a13366d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QAbstractListModel::index(param_1,param_2,param_3) 后 return param_1。"
     },
     {
       "address": "0x41e9f328",
@@ -11117,9 +11250,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListModel::data",
       "relative_path": "functions/0x41e9f35c.c",
-      "sha256": "ba6eecadada9c3746fee00d772cd8fb140c031c142443e2b31351348aed008d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "743903898f69a7044332c5b79ba27b2fc22730e1172415bf19521a19a6bd0a22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComListModel::data：QModelIndex::isValid；role 0x103 → QImage::operator_cast_to_QVariant、0x105 → *(param_2+0xc)+0x10 列表 QString、0x102 → QVariant(0xf00f)。"
     },
     {
       "address": "0x41e9f3d0",
@@ -11138,9 +11272,10 @@
       "mode": "Thumb",
       "qualified_name": "__gnu_cxx::__to_xstring<std::__cxx11::string,char>",
       "relative_path": "functions/0x41e9f3d4.c",
-      "sha256": "af37ee8d47009ba37573890977955221f2e03db97f632ad3b8a3e072d014dfe5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecbebdea123d6648374873f2d0932334ae0e44015cb034bccbb87eb64279f623",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__gnu_cxx::__to_xstring：栈缓冲 acStack_a0[128] 中调用 (*param_1)(buf+off,param_2,param_3,0)，长度>0xf 时 _M_create，_S_copy_chars 拷贝并写结尾 0。"
     },
     {
       "address": "0x41e9f43e",
@@ -11159,9 +11294,10 @@
       "mode": "Thumb",
       "qualified_name": "ComList::getListTitle",
       "relative_path": "functions/0x41e9f44c.c",
-      "sha256": "737f2fb5a63017340cdb24d9ec5715620a22b4c43d2b792709714dfe6bbdc881",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37eee1d95a2af586785199b5a5560e2cef3ce5e04b6fb945467c09bc782b968d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComList::getListTitle：*in_r0 = *(RefCount**)(in_r1+0x1c)，并调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41e9f45c",
@@ -11169,9 +11305,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9f45c.c",
-      "sha256": "9c93ab3822eef794a641ad60ecbb5a9543f00a1b18e8532856967e3ac6c021c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a8d8cf7bd0cbf6a34fe4ddb01d9fc7262eaa084dd3127b509f491d278fddb55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 param_3-4 起循环复制到 param_1..param_2，并调用 QtPrivate::RefCount::ref(this)。"
     },
     {
       "address": "0x41e9f478",
@@ -11180,9 +11317,10 @@
       "mode": "Thumb",
       "qualified_name": "SetupDevicesModel::getLightStr",
       "relative_path": "functions/0x41e9f478.c",
-      "sha256": "35432a02ff65a60afc94b94883a7073e6bf2c0ec46af6bed7812e1a62bce4d09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93713e37a6d0e84cbbd4f68a93eee7f77ae305ce9dab9bf7fbc0ec035429aadf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=*(int*)(in_r1+0xc)；越界(<0 或 >=*(in_r1+8)) 时 QMetaObject::tr(in_r0,&staticMetaObject,0x41eb03cc)，否则从 *(in_r1+0x10) 列表取 QString 并 RefCount::ref。"
     },
     {
       "address": "0x41e9f4cc",
@@ -11191,9 +11329,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,int>::duplicateNode",
       "relative_path": "functions/0x41e9f4cc.c",
-      "sha256": "bb228b85bf683f53368321db50af231fa47921729be11337a4237df25a5da7e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d28a65055e72b8d00f83ea81775719c0abae7cf1b5845a724ccb09e16915dceb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHash<QString,int>::duplicateNode：复制 *(param_1+4) 与 *(param_1+8) 后 QtPrivate::RefCount::ref(this)，*(param_2+0xc)=*(param_1+0xc)。"
     },
     {
       "address": "0x41e9f4e8",
@@ -11202,9 +11341,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<unsigned_long_long,QString>::duplicateNode",
       "relative_path": "functions/0x41e9f4e8.c",
-      "sha256": "41b5c81403d3ce7c0015c40041ca6d656451f70b06cb1c65a60633fe1a389e3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab5244a16caf1bd85c5fb945fde2a65454d3c47b70f900974b187e47d7b17402",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHash<unsigned long long,QString>::duplicateNode：拷贝 *(param_1+8)、*(param_1+0xc)，对 *(param_1+0x10) QString 数据 RefCount::ref。"
     },
     {
       "address": "0x41e9f500",
@@ -11212,9 +11352,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9f500.c",
-      "sha256": "90c0ca2a05a763657bb313e8a60b127d02451c6fe8e7917fffaa19c6464ec512",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d91fa4479139be40672a947b0e9cb75a73125bebca028c1c62acb37034bfc81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(8)；*puVar2=*param_2；puVar2[1]=piVar3；piVar3 非空时 QBasicAtomicOps<4>::ref<int>(piVar3) 与 ref<int>(piVar3+4)，结果写入 *param_1。"
     },
     {
       "address": "0x41e9f528",
@@ -11222,9 +11363,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9f528.c",
-      "sha256": "1d50712ffcdd0e426aeb66188571f7408069559b5ab8bdd478be9f4bf172e58c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "288807015e28328f791d34157dc0a2bc7546b705b0f62ee2225f74be766301b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "写 '('，循环 QDebug::operator<<(QString) 以 \", \" 分隔，写 ')'；保存并恢复 *(QTextStream*)(*param_2+0x14)。"
     },
     {
       "address": "0x41e9f5ac",
@@ -11233,9 +11375,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComDialogForm::retranslateUi",
       "relative_path": "functions/0x41e9f5ac.c",
-      "sha256": "5c9f145bd9a84d94382633e785d63c495ae70661043d6ddab62b19dd21fbdd60",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0bdd3e6be57baa7619b0535a77223399af077c22b9aa509f081d26eb2efa878e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComDialogForm::retranslateUi：translate(\"ComDialogForm\",\"Form\")→setWindowTitle；translate(\"ComDialogForm\",\"No Message\")→QLabel::setText(*(param_1+0x2c))。"
     },
     {
       "address": "0x41e9f620",
@@ -11244,9 +11387,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComLoadingForm::retranslateUi",
       "relative_path": "functions/0x41e9f620.c",
-      "sha256": "601535488ae58c250c6bb910d3a49118ea74fceda50418ca41d7567ed321f94d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b64e5bd1e841016ceeeb488e540145d67f6f94520b0bcced055a8e99c533d39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComLoadingForm::retranslateUi：translate(\"ComLoadingForm\",\"Form\")→setWindowTitle；translate(\"ComLoadingForm\",\"Loading...\")→QLabel::setText(*(param_1+0x20))。"
     },
     {
       "address": "0x41e9f694",
@@ -11275,9 +11419,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceSelect::itemClicked",
       "relative_path": "functions/0x41e9f834.c",
-      "sha256": "c12ba6b22675f810b158bd14d729fc8ea6a00a662c96d1bddd20fed59f750507",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5cdeed6d052ee47d9c9373209fc1a2892034766d07fceba0c9cc1c5e1c3c6f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 in_r1>=0 且小于 *(*(param_1+0x1c)+8) 列表长度，则 QList<ComDeviceInfo>::at(this+0x1c+8,in_r1)，RefCount::ref 后调用 selectDeviceSig。"
     },
     {
       "address": "0x41e9f878",
@@ -11286,9 +11431,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceModel::data",
       "relative_path": "functions/0x41e9f878.c",
-      "sha256": "2af5677e807a0de3d5fd36235627154819443d381320e5513551e504f9c153ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ea079d11bb6ef7195e037f25c1dcd7480aa47d7806c36a7cad9c9a2f250f24d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComDeviceModel::data：0x105 从 QList<ComDeviceInfo>::at 取 *(iVar1+4)+0x41 名称，*(param_2+0x10)==0 用 \"USB \" 否则 \"Card \"，QString::arg(\"%1%2\") 组合；0x108 比较 param_2+0x14；0x102 返回 QVariant(0xf000)。"
     },
     {
       "address": "0x41e9f9f0",
@@ -11296,9 +11442,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9f9f0.c",
-      "sha256": "3a64845eb9888a3d36ef1a66914a56d2496235db6e5a043b39b9094319a5921d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb06cfd32219ee7aa977d8dca5f239644eb9b4e4b374a6c863b65a4b54267e03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反向 QString 析构循环后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9fa1c",
@@ -11326,9 +11473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9fa28.c",
-      "sha256": "71d6af10ba3be93571f743685b1604e0d90c1692ea2abac61c089280a7283a37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28568cd5b5901144d33f8106060de3ed8e634b22dd7935acd9e9780ec195513b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对非空 QString* 调用 QString::~QString(this) 与 operator_delete(this,8)。"
     },
     {
       "address": "0x41e9fa4c",
@@ -11336,9 +11484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9fa4c.c",
-      "sha256": "c5bf41b55a5f57129072ca93ad9fd09c63477c265002dc39d213e825b709c3c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54c7fbf8c4010d66b1ef9aafe5c9d3d19b555f92fcaa0a4e188a036fcc326cc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41e9fa28(element_d+(size),element_d+(alloc)) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9fa6e",
@@ -11347,9 +11496,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupDeviceInfo,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x41e9fa6e.c",
-      "sha256": "3dda66f1ef6d8b63e6b82cea5ce78d62d6a0afbfb20b92c972c6a9f59a7021f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "415518be8ebfc1147f64b41f2f36bce5e711c3eacbd3d2afaaa1f4f44f29a038",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "取 *(void**)(param_1+0xc)，非空时 QString::~QString((char*)pvVar1+8) 与 operator_delete(pvVar1,0x10)。"
     },
     {
       "address": "0x41e9fa8c",
@@ -11497,9 +11647,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9fc92.c",
-      "sha256": "4c39d9053654f27bb040942889523b80826e9d5312e60e5fbf05f1e9eadb2094",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "163c8a35a41cc598d50acc7f6b53fe3da7ee7176e233453f5700351e79ac6698",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref<int>(param_1+1) 为 0 时调用 param_1[2]；再 deref(param_1)，为 0 时 operator_delete。"
     },
     {
       "address": "0x41e9fcb8",
@@ -11517,9 +11668,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9fcc8.c",
-      "sha256": "742d8f75d799c1dd8ac39b423a4adaef12399121ad9e373370e8073be0a2a049",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed364b140893dbbc066672aeb8c9a62e096a238224d461d049adbbb96442f834",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "反向遍历，对非空 pvVar1：若 *(int*)((int)pvVar1+4)!=0 调 FUN_41e9fc92，随后 operator_delete(pvVar1,8)。"
     },
     {
       "address": "0x41e9fcee",
@@ -11527,9 +11679,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41e9fcee.c",
-      "sha256": "2bd75cb4e1414e92b404efa69a0b9fb2e621ee50b8b3d70cd830f8720d642d9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b63336967f4f7f94fc007caf0482e4ab604254350a8e01ac8b2e8ceee15cda27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41e9fcc8(element_d+(size),element_d+(alloc)) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x41e9fd10",
@@ -11598,9 +11751,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QSharedPointer<SetupDeviceInfo>>::node_copy",
       "relative_path": "functions/0x41e9fdb0.c",
-      "sha256": "598f2325efe28861ca50c348709756ad98a0699e6075464af4a6385d76f39830",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "773eabbd9919452e711f2dd4636f0744de5de1c1887c22ccd2850df68599f3b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QSharedPointer<SetupDeviceInfo>>::node_copy：每个元素 operator_new(8) 复制指针与控制块，非空时 QBasicAtomicOps<4>::ref(piVar3) 与 ref(piVar3+4)。"
     },
     {
       "address": "0x41e9fe18",
@@ -11609,9 +11763,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QSharedPointer<SetupDeviceInfo>>::detach_helper_grow",
       "relative_path": "functions/0x41e9fe18.c",
-      "sha256": "0a735c441cb1c450d63925ab6ba0fac8b322cd6ebde989db802955b81c31b9ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e67f0048f79a6c6be381b1e4d6a3404e73f3719285b4b2d72568f3a2410c23b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QSharedPointer<SetupDeviceInfo>>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9fcee。"
     },
     {
       "address": "0x41e9feda",
@@ -11640,9 +11795,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QImage>::detach_helper_grow",
       "relative_path": "functions/0x41e9ff92.c",
-      "sha256": "59bdd14f8dae580f1eab1cbbfcab690702ea9dc7ddd0816c8af7c435764a30b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34ebe43cc2c57e7132dd2054749465845a56cfbca96e1184b11aa6eb08bf7b6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QImage>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9ef54。"
     },
     {
       "address": "0x41ea0054",
@@ -11671,9 +11827,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QPixmap>::detach_helper_grow",
       "relative_path": "functions/0x41ea010c.c",
-      "sha256": "2968b7eba25381c906e248eb23ecc047a7aea5b573a252183ee0eb6b4d888503",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c62d20a6c6293dd537b483ba72e193104d05651069adf050e246046475c3d4ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<QPixmap>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9eef2。"
     },
     {
       "address": "0x41ea01ce",
@@ -11692,9 +11849,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<ComDeviceInfo>::node_copy",
       "relative_path": "functions/0x41ea022a.c",
-      "sha256": "bede1668f0456f8362f1449fcca638bee1773a9c39ed38257119138c6c77f133",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca7c89c3a6274bf6dfe446363101c8271e0a464e31b3599874ab67173edc851a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<ComDeviceInfo>::node_copy：每元素 operator_new(8) 复制 QString 数据指针并 QtPrivate::RefCount::ref，同时拷贝另一字段。"
     },
     {
       "address": "0x41ea028c",
@@ -11703,9 +11861,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<ComDeviceInfo>::detach_helper_grow",
       "relative_path": "functions/0x41ea028c.c",
-      "sha256": "44468d176351aee922aff07b41b842258ef7caaf66c469167f931cc8a88454a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "623778975fa755babcde8bdb41a47028ba494e3ea29fdc32ec7b33cc49cf2a9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<ComDeviceInfo>::detach_helper_grow：QListData::detach_grow 后两次 node_copy，RefCount::deref 为 0 时 FUN_41e9fa4c。"
     },
     {
       "address": "0x41ea034e",
@@ -11724,9 +11883,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<ComDeviceInfo>::detach_helper",
       "relative_path": "functions/0x41ea03bc.c",
-      "sha256": "010b6092f7f4d410f060968a9dee1d2f1479464a492157ab83f2b9ade48403b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "089fa9f4e92f06e6b3d5775b7cb7cef01e3ed12d875f7f8c711b5d759e715692",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QList<ComDeviceInfo>::detach_helper(int)：QListData::detach 后调用 node_copy 拷贝全部元素，RefCount::deref 为 0 时 FUN_41e9fa4c。"
     },
     {
       "address": "0x41ea0418",
@@ -11735,9 +11895,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceModel::refreshModel",
       "relative_path": "functions/0x41ea0418.c",
-      "sha256": "93564f4dd944dc2c2e0a11dc259cc18cdadfdabef1c5c9b1f5ca7e18c8e048bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3eac95005306db75e1c64872c4f84f0a01c33f604c837790c1dec24bf426045e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ComDeviceModel::refreshModel：QAbstractItemModel::beginResetModel；双重循环比较相邻元素 *(iVar+4) 并交换，*puVar7>1 时 QList<ComDeviceInfo>::detach_helper，写 *(this+0xc)；endResetModel。"
     },
     {
       "address": "0x41ea04a8",
@@ -11766,9 +11927,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QImage>::copy",
       "relative_path": "functions/0x41ea060e.c",
-      "sha256": "5129f80b8e30fd50144c51f9c3e44c4ce5cf171ea91b10c38ca292c90044639b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "462e2b42a8d88f53c797513aef291b8bc006e1dedee00cfb34ba74d4cdcf6d65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapNode<QString,QImage>::copy：QMapData<QString,QImage>::createNode(param_1,this+0xc,this+0x10,false)，设置颜色位，递归 copy 左右子树并回写父指针。"
     },
     {
       "address": "0x41ea0676",
@@ -11817,9 +11979,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComDialogForm::setupUi",
       "relative_path": "functions/0x41ea07ec.c",
-      "sha256": "b7708bd6765de7a96ce1afd22a361ab811cf7169c40b798a1ed6da7cbe33e46c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9771898b343603c5ab4098249d59ffc2740aefb108f29b2e59b75b897b20580d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "Ui_ComDialogForm::setupUi：QWidget::resize(0x400,600)，黑色 SpMaskBackground 设 holdMouseEvent，面板 0x190×0xdc(0xbebebe)、0xa 圆角、SpDisLabel 图标、白字换行 QLabel，SpIconButton 使用 \":/image/07_no_btn_n.png\"/\":/image/07_yes_btn_n.png\" 及 *_press 图片；末尾 retranslateUi/connectSlotsByName。"
     },
     {
       "address": "0x41ea0f94",
@@ -11838,9 +12001,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComLoadingForm::setupUi",
       "relative_path": "functions/0x41ea1188.c",
-      "sha256": "3394190f1e4bbd91f546632a10f3d811ab4028961aea2adfa8a938d09fe80759",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e05721fd0bd9ebdd7d5cd310b845f454f84cfe164dd0fd559f3822ac85b3487",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWidget::resize(0x400,600)；构造 SpMaskBackground/SpBackgroundImage/SpDisLabel，加载 \":/image/07_loading_bg.png\" 与 \":/image/07_load_01.png\"；结尾调用 retranslateUi 和 QMetaObject::connectSlotsByName。"
     },
     {
       "address": "0x41ea1768",
@@ -11859,9 +12023,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComDeviceSelectForm::setupUi",
       "relative_path": "functions/0x41ea1ed0.c",
-      "sha256": "f5a2fcdd462b961588ac57f23548c08228564a507507c1f5f3981d5dd3a08dee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "829dc5d5f3626aeb5c3fbf3ea3df6f0ba827bde064c01352a33b1137d63b47fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWidget::resize(0x400,600)；加载 \":/image/07_usb.png\"；构造 SpTableList 并 setItemHeight(0x46)、setItemWidth(0x1b3)、setHightColor(红)；translate(\"ComDeviceSelectForm\",\"Form\") 设窗口标题。"
     },
     {
       "address": "0x41ea25d8",
@@ -11920,9 +12085,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDialog::uploadLogProgessUpdate",
       "relative_path": "functions/0x41ea27d8.c",
-      "sha256": "483ef31cc91968b02d5efa5a472cd040b5f7a53d624564531a7ec7f947e6ddd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b4e43cd2922b00eb8b5bc25e194f7c086a7fa3a6496bde0de7a162dfc7d0eda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger debug \"uploadLogProgessUpdate pro ==\"；param_1==0x65/0x66 分支 QLabel::setText；否则 __to_xstring(\"%d\") 与 QString::append(\"%\") 后设置标签。"
     },
     {
       "address": "0x41ea2970",
@@ -11991,9 +12157,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceSelect::itemClied",
       "relative_path": "functions/0x41ea2f28.c",
-      "sha256": "af80d7f0d96521b00c3c2b9baa67ffe2c3f5096deeecf945c4282fb9379a06f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccd118877930c1e8ccb25ff403b2c6d393f639de7c79c0b4db3014e3e656c7cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QModelIndex::isValid 通过后从列表 QSharedPointer<SetupDeviceInfo> 取前两字 ID；QDebug 输出 \"usr selects id\"；调用 changeAADeviceConnectState(param_1,&id)；QObject::deleteLater。"
     },
     {
       "address": "0x41ea306c",
@@ -12002,9 +12169,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceSelect::indexOfDevId",
       "relative_path": "functions/0x41ea306c.c",
-      "sha256": "9ca2bf03c0a8a7228fabfcd3899ba8f4c01913160e478a0eb283d09da94e6297",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd2e70d20d49220c03ad54ad6c792c396d79cc8679787b3f7dda286246e00b19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 *(param_1+0x28) 的 QList<QSharedPointer<SetupDeviceInfo>>，比较 piVar3[0]/piVar3[1] 与入参 r2/r3；空项输出 \"There's null pointer in macList.plz check.\"；越界 return -1。"
     },
     {
       "address": "0x41ea3140",
@@ -12013,9 +12181,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceSelect::curDeviceChanged",
       "relative_path": "functions/0x41ea3140.c",
-      "sha256": "7e9759d47379ff099f7a4ffb85cb98c7266d40013922bb8ba93b7f2bc336eb4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0687136d130cc34246d3d88d1b41a4cc058153b6ce8a6d6bc6fc6020c82beb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 this+0x20 的 SetupDevicesModel 非空：调用 indexOfDevId(id)，SetupDevicesModel::setLightIndex，把结果写入 this+0x24。"
     },
     {
       "address": "0x41ea3160",
@@ -12024,9 +12193,10 @@
       "mode": "Thumb",
       "qualified_name": "ComDeviceSelect::refreshDeiviceList",
       "relative_path": "functions/0x41ea3160.c",
-      "sha256": "f6ecab9d66a3348d2573dfcd01b22c42eeb87ec2027b34cd38509d63fb5931fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27e32ceba8deacd263492466daa6471fe87c1ac9508e9b42ba2a4a413055d8ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "清空 QList<QSharedPointer<SetupDeviceInfo>>；QHashData::nextNode 遍历，operator_new 创建 SetupDeviceInfo(devId,QString) 并 append；匹配 param_1 ID 写 this+0x24；SetupDevicesModel::setListData/setLightIndex；debug 行 2dd/2e3。"
     },
     {
       "address": "0x41ea3528",
@@ -12075,9 +12245,10 @@
       "mode": "Thumb",
       "qualified_name": "ComList::itemClied",
       "relative_path": "functions/0x41ea35e4.c",
-      "sha256": "ce55579e69de6a6f75bd6aa640e71f5636da125d945f376b7691ce1b0c6b1a20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a062973562478ed7e3bcb8cb50ed4fa28b29b1537bc820f52be761c0ddddaca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QModelIndex::isValid；QDebug << local_c << *(param_1+0x1c)；QModelIndex::data + QVariant::toString 取文本；调用 ComList::itemClicked。"
     },
     {
       "address": "0x41ea3704",
@@ -12176,9 +12347,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_PassWordForm::retranslateUi",
       "relative_path": "functions/0x41ea3ea0.c",
-      "sha256": "b0c12b522f515901b87f07ca577890f717717bd01413ef0a6077bdad2cd49ace",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "804ff9004beffa3df36cdf628ebbcc9638f6845f3e5bfa372482861fedab0d8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QCoreApplication::translate(\"PassWordForm\",\"Form\"/\"Input password\")；对 this+0x18 的 QLabel 与 this+0x58..0x7c 的 10 个 SpDisLabel 依次 setText(\"0\"..\"9\")。"
     },
     {
       "address": "0x41ea40f4",
@@ -12237,9 +12409,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_PassWordForm::setupUi",
       "relative_path": "functions/0x41ea4160.c",
-      "sha256": "67b86c6e01cb3b71bc1ffa4c12795456b9109c69f4cef9956c6db8a82e58cd5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "682da487821ba22a598de2f1c360a824174db8b65419f796a18b813d8c386874",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWidget::resize(0x384,600)；加载 \":/image/04_password_2.png\"（4 次）、\":/image/04_del_n.png\"/\"04_del_d.png\"；QGridLayout 添加 10 个 SpDisLabel；setFontColor/setPressFontColor/setNormalBackgroundColor 等；结尾 retranslateUi。"
     },
     {
       "address": "0x41ea5138",
@@ -12258,9 +12431,10 @@
       "mode": "Thumb",
       "qualified_name": "ComPassWord::delaySendFinished",
       "relative_path": "functions/0x41ea5498.c",
-      "sha256": "90254338e38709db472d0a89d708425e8043f614573aea2354165dbbe4db2c6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49f8abd2467308dd1226180a198e819f8791efdb2848b413de8540a9cb41fde5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTimer::stop；QDebug 输出 \"input finished,password:\" 及 *(this+0x28)；调用 ComPassWord::inputFinished(this,*(this+0x28))。"
     },
     {
       "address": "0x41ea551c",
@@ -12289,9 +12463,10 @@
       "mode": "Thumb",
       "qualified_name": "ComPassWord::clickNumBtn",
       "relative_path": "functions/0x41ea5684.c",
-      "sha256": "82e9aeff3f6ef3897f9421a07506fb1567fa0be656b58e14786907e2d20f4167",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae7b7e84caeb561b2fd2313d7418819d71c3113007dabb06798f4f57394050d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较 this+0x24 与输入位列表长度；updateDispaly；QObject::sender + dynamic_cast<SpDisLabel>；text()/toInt()；*(this+0x28)=旧值*10+数字；满位 QTimer::start；超限打印 \"password max is 4.\"。"
     },
     {
       "address": "0x41ea578c",
@@ -12300,9 +12475,10 @@
       "mode": "Thumb",
       "qualified_name": "ComPassWord::clickDeleteBtn",
       "relative_path": "functions/0x41ea578c.c",
-      "sha256": "5eb03c8251906b9e9605a8afb9f99be6b50f9e3692503862a626c246658582f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0046bb42f21cda2ab5de2f24ff4fefefbfa60fadc6ab16172e963036dcfe2c67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug \"clickDeleteBtn\"；this+0x24>0 时减 1、*(this+0x28)/=10；调用 updateDispaly。"
     },
     {
       "address": "0x41ea5828",
@@ -12311,9 +12487,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComToastForm::retranslateUi",
       "relative_path": "functions/0x41ea5828.c",
-      "sha256": "85e8b8ea56e170dbdfa4a37023950b492c817f7077375f7accd67f5663e1d529",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34c8742000a3075a30d31b352b9361ab5d1221e8861458cd1d45ace99b783809",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "translate(\"ComToastForm\",\"Form\")；QLabel::setText(this+0x30,\"TextLabel\") 与 setText(this+0x38,\"No Message\")。"
     },
     {
       "address": "0x41ea58cc",
@@ -12322,9 +12499,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComToastForm::setupUi",
       "relative_path": "functions/0x41ea58cc.c",
-      "sha256": "c261262f467d815bda14239a88f62818343aeccfcff6e37d776109f29cca1135",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae8adabcb373a56ceedaeca65c213eed4ed373328fd2537b36b2ae2d657d4e92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "resize(0x400,600)；SpMaskBackground setPainterColor/setRoundX(10)/setRoundY(10)；setMinimumSize(400)；QLabel setAlignment(0x84)/setWordWrap；结尾 retranslateUi、connectSlotsByName。"
     },
     {
       "address": "0x41ea5de8",
@@ -12413,9 +12591,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ComListViewForm::setupUi",
       "relative_path": "functions/0x41ea5fcc.c",
-      "sha256": "c5d82bb2ac9ee3087e7d8b8b97e98b330ca43736621afff21858aacbb78b4cfb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7108c44ab1fa6e91625ca2a7bd765dcead8beab9ea83faf6a6d460731024684a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "resize(1024,600)；SpMaskBackground setProperty(\"painterColor\")；QListView setFocusPolicy(0)/setEditTriggers(0)；translate(\"ComListViewForm\",\"Form\")。"
     },
     {
       "address": "0x41ea620c",
@@ -12474,9 +12653,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListViewSlider::xposConvert2Volume",
       "relative_path": "functions/0x41ea6288.c",
-      "sha256": "5b0ec4db9d43b8345add680828706aac76a9c808109f641d373078df3fc125f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c43df5cfe4e0dd653d206d05e7dc30bc86683834d66714b4ae9d6608d8231274",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "VectorSignedToFloat(param_1*0x12) 转 double，除以 207.0 后调用 round 并截断为整型返回。"
     },
     {
       "address": "0x41ea62b8",
@@ -12485,9 +12665,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListViewSlider::mouseMoveEvent",
       "relative_path": "functions/0x41ea62b8.c",
-      "sha256": "9f5194158b189f957c78dac49b4628ffcfb358e2f161e37ece0fff51f6742ce1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cba4b5d7d70c0c7f170dd5023fdfc0c2bac149d6642bc25de008e7ae6cd284bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qRound(*(float*)(param_1+0x14)) → xposConvert2Volume；与 QAbstractSlider::value() 比较；不同则 QAbstractSlider::setValue。"
     },
     {
       "address": "0x41ea62e8",
@@ -12546,9 +12727,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListViewItem::refreshSliderLabel",
       "relative_path": "functions/0x41ea6670.c",
-      "sha256": "c2c7ef35afcc51a2861aade90ba514bd389fc73e46fd41ee8b5f9275c6c30580",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b829fdeca50524dd42900e9a190305106bf2ba11f70b6cba731e0fbb87c5549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::QString(\"%1\") 与 QString::arg(param_1)；QLabel::setText(*(this+0x1c))；QWidget::update。"
     },
     {
       "address": "0x41ea66d0",
@@ -12557,9 +12739,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListViewItem::refresh",
       "relative_path": "functions/0x41ea66d0.c",
-      "sha256": "42350b2516ab7807cf2c48933c72877206e07ec4aa3e14ba35a332f59942c080",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b52305aea6ad74e2e05d87852020c13ffe24e6e220efe7fa059d5b169238b273",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QAbstractSlider::setValue(*(param_1+0x20))；QWidget::update；形参 param_1 实为 this。"
     },
     {
       "address": "0x41ea66e4",
@@ -12648,9 +12831,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::timeReset",
       "relative_path": "functions/0x41ea69ba.c",
-      "sha256": "158d0cfa0c73244fafe526f645256a24b3a52a66ef2cb585c235493b26bc788d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e2d8880e773dc09f59056c0555dd4781f5d8fe31d99f5893ea0ac9809946796",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *(this+0x20)!=0 则调用 QTimer::start()。"
     },
     {
       "address": "0x41ea69c4",
@@ -12659,9 +12843,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::timeStop",
       "relative_path": "functions/0x41ea69c4.c",
-      "sha256": "dabfcdd7dd7eda2a4c2fe64bcea31ced688ed1f66c5d443925c8d873af0c7574",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9835407ac74bfcf23280ed922df08ac129c43da74ca4f25af889fe31586cdd4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0x20) 非空且 *(timer+8)>=0 时调用 QTimer::stop()。"
     },
     {
       "address": "0x41ea69d4",
@@ -12710,9 +12895,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::refreshItem",
       "relative_path": "functions/0x41ea6a68.c",
-      "sha256": "497b2194a4d0f0bcb2dd083858aa4870e6494a643555a35ed491bd0ad626e9ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52dbafdf6b4d5448755416dfbfdeb0af5c7b29e75e0b4a7d57fc9fabab7288f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QAbstractItemView::currentIndex + QModelIndex::isValid；QStandardItemModel::itemFromIndex→data(0x104)；QVariant::toInt；indexWidget→dynamic_cast<ComListViewItem>→ComListViewItem::refresh。"
     },
     {
       "address": "0x41ea6afc",
@@ -12721,9 +12907,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::timeOutSlot",
       "relative_path": "functions/0x41ea6afc.c",
-      "sha256": "890433692aa012f8263d42798ab70b4d3a628164bb6d7691181bc3a1cc7be03b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "877abe4075b870eebc0011fa8b32a5246a3e340f9718faba636f7dc83c9f8160",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 exitListSig(this)、stopRefreshTimer(this)、QObject::deleteLater()。"
     },
     {
       "address": "0x41ea6b16",
@@ -12732,9 +12919,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::refreshCurrentIndex",
       "relative_path": "functions/0x41ea6b16.c",
-      "sha256": "4edd26128425069576f42fb94b5799dabe3285d82c6c640bc46ad48b1bcd2d4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29a549a68d41356ecc209bca64ec0442b3f594a5930072f0a4ab22b8216a352e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0x1c)=*param_1；QAbstractItemView::setCurrentIndex；param_2 为真时 QWidget::repaint。"
     },
     {
       "address": "0x41ea6b36",
@@ -12743,9 +12931,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::refreshItemAll",
       "relative_path": "functions/0x41ea6b36.c",
-      "sha256": "a8558aabf829caa8b41e930cb51b5a5aa5bb0eeaf5bd1d7fd687de34dd879091",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a9c903fda6a2613da150d7fdb94a7ae8f9cfe81203d32a69fcf87c332d3a620",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 QStandardItemModel::item/indexFromItem、new ComListViewItem(this,item)、QAbstractItemView::setIndexWidget；当前索引有效则 setCurrentIndex，否则取 item(0) 调 setIndexPress/refreshCurrentIndex；末尾 QWidget::update。"
     },
     {
       "address": "0x41ea6c1a",
@@ -12764,9 +12953,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::itemValueChanged",
       "relative_path": "functions/0x41ea6ccc.c",
-      "sha256": "b03c9985d33cf6ac35e85200271fae96f12f69b7370dd5f845c6ccad3d4db172",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3afccc91ff9a164f78a0a27beded3bfcf5d069981820484b638ac3ac61e8350f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QStandardItemModel::indexFromItem 与 currentIndex 比较；setIndexPress/refreshCurrentIndex；setMuteFlag(false)；updateCurrentIndexModel(param_2)；data(0x102)→toString→valueChangeSig；timeReset。"
     },
     {
       "address": "0x41ea6d82",
@@ -12785,9 +12975,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::itemClicked",
       "relative_path": "functions/0x41ea6d9e.c",
-      "sha256": "26564f45d54ccc260a2e7ee85374a2ae46260b088d118162fb9c406520572754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f077aa2ec9d42d8df4dccc260776eff4d0532f67680713f8c7d6e2f7a2e441eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 setIndexPress、refreshCurrentIndex(...,true)、timeReset。"
     },
     {
       "address": "0x41ea6dc4",
@@ -12796,9 +12987,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::keyDispatch",
       "relative_path": "functions/0x41ea6dc4.c",
-      "sha256": "98ec49159ce86a07c26a99406a6e498b5429a0b0da1e510380eaa111b79cd404",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ae3f33c8c59e17b005bd4d17ceb0e075417bde55d35c9c363eb7d95c9e9b689",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2 为假直接返回；0x1100250/0x1100251 用 getCurrentIndexRoleValue(0x104/0x103) 夹取 ±1；0x1100227/0x110022b 取 currentIndex 调 getNextPrevItemIndex 后 itemClicked；末尾 updateCurrentIndexModel/refreshItem。"
     },
     {
       "address": "0x41ea6ebc",
@@ -12817,9 +13009,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListView::keyReleaseEvent",
       "relative_path": "functions/0x41ea6f28.c",
-      "sha256": "bac9317b799e4450c04cba7b6858b6961a0d9d714e80bd3922ef1094a5758aca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4345223634147f838e846dc6f027d811bae5949cac6791014e846ca56423c69c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "取 QKeyEvent key(*(param_1+0x18))；等于 0x1100227/0x110022b 或 key+0xfeeffdb0<2（即 0x1100250/0x1100251）时 keyDispatch(this,key,false)，否则 baseKeyEvent(this,key,false)。"
     },
     {
       "address": "0x41ea6f58",
@@ -12878,9 +13071,10 @@
       "mode": "Thumb",
       "qualified_name": "ComListViewDelegate::paint",
       "relative_path": "functions/0x41ea704e.c",
-      "sha256": "5da454d01c69bb1962a25db00d089e6c91a33dfca2bbad92fc3493989b17098a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fd20404aef7f25c18d162f95814caac2c0bb8872985791f414e298ad671952e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QModelIndex::isValid 后 QPainter::save；比较 this+8 的索引与 param_3，相等时 QPen(0)/QColor(0x87,0x87,0x87) QBrush 并 drawRects；再用 QColor(4) 作画笔 drawLines；restore。"
     },
     {
       "address": "0x41ea712a",
@@ -12899,9 +13093,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QStandardItem*>::detach_helper_grow",
       "relative_path": "functions/0x41ea7140.c",
-      "sha256": "dc5eb04a97c373a165c20cb2b29fb29e8aa216de03a10883ba0de9f8adf96c78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8590ed97d24368e6531ffae0735879f877d09144b13ab069c49cef0cc57b915",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow 后两次 memcpy 搬移前后段元素；RefCount::deref 为 0 时 QListData::dispose；返回插入位置元素指针。"
     },
     {
       "address": "0x41ea71d4",
@@ -12990,9 +13185,10 @@
       "mode": "Thumb",
       "qualified_name": "LogLoadHelper::uploadLogProgessUpdate",
       "relative_path": "functions/0x41ea75f2.c",
-      "sha256": "2797d9cf5a30056197c64592efa4c43d7e1ae25b58d2fe77914c2946687296c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d3ee18f143806c715076e6d8a568f4eafee20ce58ded67500a0c3ab855223b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+8 非空才处理；debug \"uploadLogProgessUpdate pro ==\"；0x65→\"upload log...failed\"、0x66→\"upload log...finish\"、其余 __to_xstring(\"%d\")+\"%\" 后 QLabel::setText。"
     },
     {
       "address": "0x41ea75fc",
@@ -13000,9 +13196,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea75fc.c",
-      "sha256": "2c66c49c6b7ad0cbc850a009121cb9c5d0bf3d9d8b4d847a63830ca6dba5c7d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d2705631e94914f21deeb7c9ca034ee3518243ab8090afda79a3c18e42981b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "mallloc 风格 malloc(param_2) 成功后 free(param_1[1])；写 *param_1=容量、param_1[1]=缓冲；空指针或分配失败返回 0xffffffff。"
     },
     {
       "address": "0x41ea7626",
@@ -13010,9 +13207,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7626.c",
-      "sha256": "17bff1e23151a01a359ce50d802f4386eb2af21f349c6f5062df447459b4868c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c241bdff345bea17c73cc7bf4494154138673ea2c1ed5373ff1766d40efa3db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "malloc(8) 成功时 *puVar1=0、puVar1[1]=0（长度/缓冲指针）。"
     },
     {
       "address": "0x41ea7638",
@@ -13020,9 +13218,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7638.c",
-      "sha256": "b60736bfb259c55a4e00e72f8ea217550d0a79266c3d08d22b01d9e58f80cf6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76c14e8183f24c892a2e5a22073d484064b03448d972a7964868c9ad0653c79c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较 param_1[0] 容量与 param_2[1] 长度；容量为 0 调 FUN_41ea75fc；否则 malloc(len1+len2)+两次 memcpy+free；返回 0 或 0xffffffff。"
     },
     {
       "address": "0x41ea76ae",
@@ -13030,9 +13229,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea76ae.c",
-      "sha256": "d9b4b4336ceb0d9a20be8dfaa63089e9eb613e418d44fc00a6d99392f3ae174c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7e5227d3c144ce1e93846fd69b542371a4ab20491993fa32b20303e9ecbb3e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "malloc((bits+7)/8)；循环对 8 个位执行 bVar4=(bVar4<<1)|*pbVar6；末尾不足 8 位单独打包；bits 为 0 返回 0。"
     },
     {
       "address": "0x41ea7728",
@@ -13040,9 +13240,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7728.c",
-      "sha256": "30625a59808f274ac55d9009066e7d1f24975fa4440bb1abaa3f4bbae0e04898",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51738c8ace728c61f0dc33a46607e1133a62569c00809ea5221f2e952285312c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "free(*(param_1+4)) 后 free(param_1)；空指针直接返回。"
     },
     {
       "address": "0x41ea7740",
@@ -13050,9 +13251,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7740.c",
-      "sha256": "84103e1e7f0da30d056a3a1cf2c05e85a2487fa50f4ba45ff84d1cb28f89df7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ffa3a1e136d8da40d3162fbcd0b9974a1134cab973ced02c2b6bab6b2a66a30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BitStream_new + FUN_41ea75fc(param_2)；掩码 1<<(n-1) 逐位写 bool 数组；BitStream_append 后 BitStream_free；param_2 为 0 返回 0。"
     },
     {
       "address": "0x41ea77a2",
@@ -13060,9 +13262,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea77a2.c",
-      "sha256": "583038ee2b753cc4609e3aa9598698a0511d598ea36228b6084f07c1e2c912f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c043607f01684e2d3868e1950ab906204b3ac0c914417234626f7b8da0efceb9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BitStream_new + FUN_41ea75fc(len<<3)；每字节用 0x80 掩码逐位写入 bool 数组；BitStream_append 后释放临时位流。"
     },
     {
       "address": "0x41ea780c",
@@ -13070,9 +13273,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea780c.c",
-      "sha256": "a5bcbf40f9d17788a0d46e675d28a0a669526d4c72b796c1175ec7765f91bd54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e1b6a867caa8bc8f6b053487cead5cfa60809e34887ce455bbad01b73a966cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "双重循环遍历 width²；仅当 *(char)>=0（非保留标记）时异或 (~(row+col)&1)；返回值累加 (结果&1)。"
     },
     {
       "address": "0x41ea7846",
@@ -13080,9 +13284,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7846.c",
-      "sha256": "e790035b1c711ee6403347b0d3043065dacff6250ae1b01d6ee6d276d62db720",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "670144fac6f697728569232e129d3fda9b1d7f352589b2b059c311ba32c71057",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "uVar5 从 0xffffffff 逐行递减；非保留单元异或 (uVar5&1)；累加结果最低位返回。"
     },
     {
       "address": "0x41ea78e0",
@@ -13090,9 +13295,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea78e0.c",
-      "sha256": "3a0a60f110fb37b53df78471014a361c96df2ea6b4632e7cd9b07329a84fa67b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7885c40225d22a6fd356c9707d792d70f0263179421e12328243614aacc32e4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__aeabi_idivmod(row+col,3) 余数为 0 时 bVar2=bVar1^1；累加 bVar2&1 返回。"
     },
     {
       "address": "0x41ea7936",
@@ -13100,9 +13306,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7936.c",
-      "sha256": "9cb05eac6934456a3e830899a729d319d98aec03d6a386365a256efab230d61a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a270fd65caf47dcb97874a2f001b628a1280baf9c470e49c7af7bb63adf85e96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "计算 ~((row>>1)+col/3)&1 与字符异或；仅高 bit 为 0 的单元参与；累加最低位。"
     },
     {
       "address": "0x41ea7990",
@@ -13110,9 +13317,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7990.c",
-      "sha256": "bc81ca218c69b464a9365e00dc56e67872d303e1b4faaaf5e29364c6c8617d59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f38d45ef832cde0f4ba1b6a3a1654532421e19843875412c62960b8f73c2645",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "uVar5 逐列累加 row（即 row*col）；__aeabi_idivmod(uVar5,3) 余数与 -(uVar5&1) 比较；条件成立时异或 1。"
     },
     {
       "address": "0x41ea7a06",
@@ -13120,9 +13328,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7a06.c",
-      "sha256": "ba2d281c2c7d799a078a80f4c62568efb267560b9ecaccaac672ab58fe9cd8f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fb067f646dc23c60ab0df0550c0cc11851863a12dcc1c11278ad8f5dfc02802",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar7 逐列累加 row；idivmod(iVar7,3) 余数再与 iVar7 奇偶异或后取最低位。"
     },
     {
       "address": "0x41ea7a78",
@@ -13130,9 +13339,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7a78.c",
-      "sha256": "05ab914757db757361fec01ab3f7924b516ccaa513487601ac9a6963aa67112d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "076a652438c7c492c0c90b09ca7db2e5d8fa8e45ff01bf9aee334540637367f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar6 逐列累加 row 后 __aeabi_idivmod(iVar6,3)；余数与 col+row 异或取 1；累加黑位返回。"
     },
     {
       "address": "0x41ea7ad6",
@@ -13140,9 +13350,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7ad6.c",
-      "sha256": "735a5fbc15b78b6bf42e9e7ecb6e59eadf4c16f092b55339e1c0fcc7880b265d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fc5a5e80fe0217d014f05fdc71c2f3210eef38f2c297133a53afa08d13b48d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 int 数组：run>4 加 run-2；条件判断某 run 等于 len/3 且相邻 run 相等、两侧比例满足时额外加 0x28。"
     },
     {
       "address": "0x41ea7b64",
@@ -13150,9 +13361,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7b64.c",
-      "sha256": "016dcc1f247b38798656c5bc00873712bb7048224be595b782b52c16b9c1bd47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0026ed9c3fd81c65d8c0aa87b24bfe197bbdcb45f69a07abbca4e9d64f5f6f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 *param_2&1 起；相邻字节最低位变化时新增 run 计数，否则累加当前 run；首元素为 1 时先置 param_4[-1]。"
     },
     {
       "address": "0x41ea7bce",
@@ -13160,9 +13372,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7bce.c",
-      "sha256": "57c6f51e891454f5e04b4273eeac5e2cf0778fec3c43bf8e5b9b06a1d6023318",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4b5335d758fd64d06bd0cd96c876391de8e436ddacc4e603adf53b459027af9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检测相邻 2x2 全同色加 3；对每行和每列调 FUN_41ea7b64 生成 run 数组，再调 FUN_41ea7ad6 累加罚分。"
     },
     {
       "address": "0x41ea7c80",
@@ -13170,9 +13383,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7c80.c",
-      "sha256": "aa7c4591acd2a0b1a51f180533983e6eefaeddb826eb3fb1caedf0aae15372a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01ca3b9b23322af9546e8681e43919938d07df59d97c182b69d96c5970c15efe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRspec_getFormatInfo 取格式位；逐位以 0x84/0x85 写入 puVar8 列区与 puVar10 行区，再写底部 7 位；=1 时计数 +2。"
     },
     {
       "address": "0x41ea7d02",
@@ -13180,9 +13394,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7d02.c",
-      "sha256": "cc9376ed5c6f514f4c5f70b13924ad3facb12635cf0b0d7228cb32636d704c96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76319530404d8d7399c898b3d7e933e31f6d7d290ba343d7998d4626a5431be8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3<8 时 malloc(width²)，调用 (&DAT_41f04154)[mask] 与 FUN_41ea7c80；否则 __errno_location()=0x16 并返回 NULL。"
     },
     {
       "address": "0x41ea7d50",
@@ -13190,9 +13405,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7d50.c",
-      "sha256": "3da82dd4d13197f8c507750ad83462d6ff91aa9feec7bbcd8b77f23637a2c0e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a486b7dac232191b29d3373282995729eb763df89f6996dd9766bfd432e874d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环调用 (&DAT_41f04154) 8 个掩膜函数，FUN_41ea7c80 写格式位并用黑位比例与 FUN_41ea7bce 罚分；保留最小者并交换缓冲。"
     },
     {
       "address": "0x41ea7e04",
@@ -13200,9 +13416,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7e04.c",
-      "sha256": "9ac91fc1de2074a96732607fc8a7fe92c7c468d2ff4c9a8680b6256526aff660",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c5b8c0ca7cb4c3881eff684697264ab3f445c8c9b173d4a748a565b08f899e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "uVar2 从 0xffffffff 递减；高 bit 为 0 的单元异或 (uVar2&1)。"
     },
     {
       "address": "0x41ea7e4a",
@@ -13210,9 +13427,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7e4a.c",
-      "sha256": "9928789b595b6a6b9f2fbdc80fdfe8a22d28b6c58d25a63fb9567fc3c23dd17b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5299df2711086588807b402122035bf9ef3a313fadf134f2750ceed1f98e42bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "计算 * (param_2+col) ^ ~((char)(row>>1)+(char)(col/3))&1。"
     },
     {
       "address": "0x41ea7e98",
@@ -13220,9 +13438,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7e98.c",
-      "sha256": "bcab3f8c4a33d90301469fb4252ea932632f800df9051879e292556b7817dd6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f17ef6dd330b14c2be602b90823f8d38d28fda3ceb21fc28ad34a3774c92d7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar5 逐列累加 row；__aeabi_idivmod(iVar5,3) 余数与 (char)iVar5 取反后与 1 相与再异或。"
     },
     {
       "address": "0x41ea7efe",
@@ -13230,9 +13449,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7efe.c",
-      "sha256": "ad03017254141577c9bb4a61f05fc4f445b10076497de6e9ee2f656dd205d854",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9ea2e504ba4845b70ef73990c2fdf0c251d881edbae0b68e3f1298d73244ff7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar5 逐列累加 row；idivmod(iVar5,3) 余数 + col + row 取反后异或。"
     },
     {
       "address": "0x41ea7f50",
@@ -13240,9 +13460,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7f50.c",
-      "sha256": "01241d2b15aefa55892ae280e8bc49aca3f4225beb6b44be27dd7f75c7a62c45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "150c4931fbcd3245ab5c70e8fcbcf1659792b314abdbe9579180698549382184",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "MQRspec_getFormatInfo 取格式位；8 位逐次以 (bit|0x84) 写入 param_3 向上列与 param_2*8+7 横向区。"
     },
     {
       "address": "0x41ea7f94",
@@ -13250,9 +13471,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7f94.c",
-      "sha256": "f7beb5dded97de6b09c4431c5cd22348531c3dd5f2a7ed719d407a27231ee6d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "456cc65446c2a8bd0626c9aa37ac2ce23043565d415971fb8ee06c91918cd317",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3<4 时 MQRspec_getWidth 取宽度并 malloc(w²)，调用 (&DAT_41f04174)[mask] 与 FUN_41ea7f50；否则 errno=0x16。"
     },
     {
       "address": "0x41ea7ff0",
@@ -13260,9 +13482,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea7ff0.c",
-      "sha256": "e82f20ec02aa91cb46e70c7c9ffcde03ae354feee8e9ffe482f3d6fb8406c4ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "731e1799691adf4beef35188e068f9150afab044a9398413b54d525b7f735d6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 (&DAT_41f04174) 4 个掩膜函数并 FUN_41ea7f50；统计 (width*(width-1)) 处斜线与右侧列黑位数，以 iVar6+iVar7*0x10 计算得分并保留较大者。"
     },
     {
       "address": "0x41ea80c4",
@@ -13270,9 +13493,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea80c4.c",
-      "sha256": "7708e10c7070a58fa9f7dc4b2a4038b071631674ea76e90d355510e03b49378b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc34cbb7a38ad29c1032e93e02d60488ff0e56c69b41591bec7c58f2b9cafbb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "查表 DAT_41eb2334[version*5+level]；非 0 时返回 (width-1)²-0x40-eccLen*8。"
     },
     {
       "address": "0x41ea80ec",
@@ -13280,9 +13504,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea80ec.c",
-      "sha256": "a20c6d58938836bc993aa16b6a0bf3cdd0ffcd1b1c7cea3c05ccfa1e1d08d416",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3abd11b4be9afc777ff988fcbea578e8267d208d813eb844e95ec0c22995bfc0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 MQRspec_getDataLengthBit，再计算 (bits+4)/8（负数时 +0xb 修正后 >>3）。"
     },
     {
       "address": "0x41ea80fe",
@@ -13308,9 +13533,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8124.c",
-      "sha256": "6f1fd0a788948dc696812bd53a5d1aa2af75d436c72c6d5f1412bd12c7d33a09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "414b69f248ba2bbc2e630ddd6c1a82b217e8d6bbd78207c96ec69f220ce80589",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "查表 &DAT_41eb2394+(param_2-1+param_1*4)*4。"
     },
     {
       "address": "0x41ea813c",
@@ -13318,9 +13544,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea813c.c",
-      "sha256": "1b4a8d7d0eec8cd6dd7f2804fe5f2945f3265df8ab82d74fe12292107ea586fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09f0409b64c96a5d20f2e96a0e32260f5f5542501f439f3c8dd63a8df239175b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "查表得指示位后 (1<<位数)-1；param_1==3（汉字）时结果乘 2。"
     },
     {
       "address": "0x41ea8168",
@@ -13328,9 +13555,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8168.c",
-      "sha256": "3de8a0ee5686cf9b9de54259a1755e73987f9784eb69fc9c1bc9cbfc3618a948",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00b54394c53de6a078cb86bfa2ea0d7ecda4742362956df09541e0938820e57c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 mode<4、ecc-1<4 且 ecc!=3；由 DAT_41eb23d4 索引再查 DAT_41eb2410 返回。"
     },
     {
       "address": "0x41ea81a4",
@@ -13338,9 +13566,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea81a4.c",
-      "sha256": "c348750e237826f3a41235ee88f7ef0c11aa9321782d70bbdb8abe4aa226f0d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1a5d17ec03e05c0daa5830ee2be99345935ce702c0740fd587f648e1618dda1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "malloc(w²)+memset；复制表 DAT_41eb2490 的 7x7 区域；写定位/分隔/定时标记；缓存指针存 DAT_41f06f84；memcpy 返回新帧。"
     },
     {
       "address": "0x41ea82b4",
@@ -13348,9 +13577,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea82b4.c",
-      "sha256": "3d54952b79a8e0bcdfe507c715cf6ad8895a8a673642f8e46a28afbbe61b21da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d24357a85b3bc316990c90bffa95429708ccb2e2b5358dcba38d4167775963fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 4 次 free(&DAT_41f06f88 起指针) 并写 0。"
     },
     {
       "address": "0x41ea82d4",
@@ -13358,9 +13588,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea82d4.c",
-      "sha256": "62f10be081c06a50490b52cf748d0831c976be4d417f06f39cecd2d058eff821",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5c89d512d7f04f28009f999503d335ba5b42c8c2f1ba04a1191d8d33326a578",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "根据状态字段 version/width/x/y/direction/skip 计算索引，读 *(char*)(frame+idx)>=0 则返回该地址；否则按方向移动并在 x<0 时折返、跳过第 6 列。"
     },
     {
       "address": "0x41ea836e",
@@ -13368,9 +13599,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea836e.c",
-      "sha256": "c83773a03cca6daebd429166467c10405e571dc5fada1da1dd47ff87bf521422",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02dd25d3aae4490162f596950db2af52c252974d6138f8d8b5603b4b147c79a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "free(*(param_1+0xc))、*(param_1+0x10)、*(param_1+0x14)，最后 free(param_1)。"
     },
     {
       "address": "0x41ea8392",
@@ -13378,9 +13610,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8392.c",
-      "sha256": "a104ec0955e9506a5cf08220ed2dacd4c5cdc5f95ef7a7d039b4e47ea2508846",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c93743783e0e05e1caee59c12d541ce7b13978ff570258a9716bfeb2fa4d251",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "free(*(param_1+0xc))、*(param_1+0x10)、*(param_1+0x1c)，最后 free(param_1)。"
     },
     {
       "address": "0x41ea83b6",
@@ -13388,9 +13621,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea83b6.c",
-      "sha256": "492ef5397300f51fd43243ca0901a5ad830ccf45dcd5ffe66b87788bcb778c7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "123d210f20050beb65962e05d5ca463c657abdb3294a68ec5f5309dda6fa56f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "free(*(param_1+8)) 后 free(param_1)；空指针直接返回。"
     },
     {
       "address": "0x41ea83ce",
@@ -13398,9 +13632,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea83ce.c",
-      "sha256": "dc76fcf958cbb8723b3964815c840257eaebe3ea288c4b0f7a9fd41bc93b012f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0afa4a1a4ae3589315f78bc31b816f87eea88fe1d89e61f2ff33ca5af9f35cef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_getByteStream；QRspec_getEccSpec/init_rs/encode_rs_char；QRspec_newFrame/MQRspec_newFrame；FUN_41ea82d4 写位；Mask_mask/MMask_mask 选掩膜；最后 malloc(0xc) 输出 version/width/data。"
     },
     {
       "address": "0x41ea8864",
@@ -13408,9 +13643,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8864.c",
-      "sha256": "a6b13913133b70dbc402dd2140c47959ffbcc490af5db8a348caa98bebbef31d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72874cec272392c2e804f9651f91ad62084d92b412eaf50c05aad34386a5e601",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1==0 置 errno 0x16；param_5 为 2/3 判断 QR 类型；QRinput_new2/QRinput_newMQR；Split_splitStringToQRinput；QRcode_encodeInput；失败 QRinput_free。"
     },
     {
       "address": "0x41ea88c8",
@@ -13418,9 +13654,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea88c8.c",
-      "sha256": "299e0710da6897ab167914588303fd16599ceaa3ecdafb63b352ce1b92dac19d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db19cdd1665505ee0ca151f4163f9ecc67babef8ce0df40adb8fba3876de4a4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1/param_2 非空；QRinput_new2 或 QRinput_newMQR；QRinput_append(input,2,len,data)；QRcode_encodeInput；失败 QRinput_free。"
     },
     {
       "address": "0x41ea891e",
@@ -13455,9 +13692,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8956.c",
-      "sha256": "d566296c769121a0af1930307999fce913c763e5a8b175bef7076fcdbb67160e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1558b8831832d70b345cd988593f762a9230e9b84728a79b74ba1ac5fa2c303c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strlen(param_1) 后调用 FUN_41ea88c8(param_1,len,version,level,0)；字符串为空置 errno 0x16。"
     },
     {
       "address": "0x41ea8986",
@@ -13474,9 +13712,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea899a.c",
-      "sha256": "f161745187fe3ccf2eaff22ac2ffb54afbc327881cc33ab2ee875ad9cfc30672",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f726f1b30476facb7204201d7c31ed7c6b0f929911b3ae949426bf0a29d6c2e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 FUN_41ea88c8(param_1,strlen(param_1),version,level,1)（末参数 1 表示微 QR）。"
     },
     {
       "address": "0x41ea89ca",
@@ -13484,9 +13723,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea89ca.c",
-      "sha256": "be3050a9fc28b59145cb862c5a0c75317489e89ee3fa81a9396c22e7d569ee0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49052baaa7a60d14e148fb29156089f3d1341a2ba304e2c6f1eb47de08c4e81c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while 节点非空：保存 next=node[1]，QRcode_free(node[0])，free(node)。"
     },
     {
       "address": "0x41ea89e4",
@@ -13494,9 +13734,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea89e4.c",
-      "sha256": "3026b9227cdeaf5f6f2f25f578aed82ddde8317e5f4fda22e8d3338dd362fc65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e8817f00eb2c9c2634c1c17d7dce7d1bd23ad1a3208565d499de8ce107a502f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "沿 *(param_1+4) next 指针计数直到 0 返回。"
     },
     {
       "address": "0x41ea89f2",
@@ -13504,9 +13745,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea89f2.c",
-      "sha256": "12dd093e6248b3c235a581a70e1e3b3238e3cdee6f7d76f36ebcf6e4d8fe7576",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec696020c993fe4449f84660348ddcb38bd26294cb6e2cd79b5db18b5d571d48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 *(param_1+8) 的 QRinput 链；malloc(8) 建节点；QRcode_encodeInput；失败 QRcode_List_free(piVar3)。"
     },
     {
       "address": "0x41ea8a42",
@@ -13514,9 +13756,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8a42.c",
-      "sha256": "38a8dcfd1971b000fb0e5493651e1a76904c89c712061ee9922db10476c90b6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce07b94a02549fc7948c71ffadf4535fbd3b8658508e331ba9f9dda36d11e9f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QRinput_splitQRinputToStruct(); 成功则 QRcode_encodeInputStructured；随后 QRinput_Struct_free。"
     },
     {
       "address": "0x41ea8a5e",
@@ -13524,9 +13767,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8a5e.c",
-      "sha256": "899c12409c95d631fe74a1b8b4570bdaa96244c69c44970fcaf1ba4805382de8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb6fbb41668e45dfdefd4150525103718fe91597eef991ab402f70b92e915a7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3<1 置 errno 0x16；QRinput_new2(version,level)；QRinput_append(input,2,len,data)；FUN_41ea8a42；失败 QRinput_free。"
     },
     {
       "address": "0x41ea8aa8",
@@ -13534,9 +13778,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8aa8.c",
-      "sha256": "bf50eac7b5de063443306914a4e122281b9b11c7fc78da05369772bd4a73d7c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc47cefd1de0981a56a35b5a03e4d543b139b9d0161441daaeb89eb6bfff0860",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strlen 后 QRinput_new2(version,level)，QRinput_append(input,2,len,str)，调用 FUN_41ea8a42。"
     },
     {
       "address": "0x41ea8ad0",
@@ -13544,9 +13789,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8ad0.c",
-      "sha256": "a2455ee4e54c6fd6c00a281d4e6b4a55ae86c77ed9f2a0343509b8bb6bd21041",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90e0a84d6442f2662c3dd434fbc88bc6499ecb849f72aba015de52cf78a25dcb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空且 version>0；QRinput_new2；Split_splitStringToQRinput；FUN_41ea8a42；失败 QRinput_free。"
     },
     {
       "address": "0x41ea8b32",
@@ -13554,9 +13800,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8b32.c",
-      "sha256": "68b927944becd47c8a494c0841e14ac546c27facdae9105ab9bd1f0b796f34fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11bb7404459512847349153655a4440d02e05c05b0e1212215342120997d6aae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "非空指针分别写入 3、3、1。"
     },
     {
       "address": "0x41ea8b46",
@@ -13573,9 +13820,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8b50.c",
-      "sha256": "0d1107cf443fa91080aec13b115b1da75c76a39604727bee3d0bc206c6b2d527",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b27372a39cfc29f836fbafa9d7c3d9b0490ad866444d548d26d6feff9e91a9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QRspec_clearCache、MQRspec_clearCache；遍历 DAT_41f0703c 调 free_rs_char 后置空。"
     },
     {
       "address": "0x41ea8b64",
@@ -13583,9 +13831,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8b64.c",
-      "sha256": "8604a51de458cb016cc175eb7349f9842fd685a4e97e28fa8dae0e8e7ee2eb70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa163caf4b1422c34b9fce719b29e7fc437aa137621295550b90174f70e9cdc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 QRinput 节点；*param_1!=4 时对 param_1[2] 的 param_1[1] 字节做 XOR 累加。"
     },
     {
       "address": "0x41ea8b86",
@@ -13593,9 +13842,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8b86.c",
-      "sha256": "2625ffda06ff9bee2ac9b1641258af92c45c9e055a7d25b91e7feb63b1207876",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45916fc5925e76677ad6be9e4a1a224d203fa01312dd1d34f879b93263624212",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "free(*(param_1+8))；BitStream_free(*(param_1+0xc))；free(param_1)。"
     },
     {
       "address": "0x41ea8ba4",
@@ -13612,9 +13862,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8bae.c",
-      "sha256": "9d070a992a8ff851bd671b2ed5dc702de9278206fc297015d0b8c7ee80f20d4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "831f25468d75d7a3617eb51f6121800f34871b5672fdb7df65a93f71aa846847",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "malloc(0x1c)；合法则写 version、level 及 0；非法 __errno_location()=0x16 返回 NULL。"
     },
     {
       "address": "0x41ea8be2",
@@ -13631,9 +13882,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8bea.c",
-      "sha256": "1202629333a76fd34ebf2c69026fc1dd8ecfb8a11fd9c7194320828d3a60ff98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0193df8175cbea3407e9887b6137a0bb2c5e59d5bcb9070af225f80b8918cde0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "MQRspec_getECCLength(version,level) 校验；QRinput_new2；*(iVar1+0x10)=1；失败 errno 0x16。"
     },
     {
       "address": "0x41ea8c18",
@@ -13650,9 +13902,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8c1c.c",
-      "sha256": "dfacd6bc14bad8703f3543e310bc04397ee171ad18f2cae161207d00fa06fb02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "294ddbb0198a45ee57441a1dc55ced6a3dbd3e0b2410cc86ff6af9127f9cebb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 param_1[4]==0 与 param_2<0x29；写 *param_1；否则 errno 0x16。"
     },
     {
       "address": "0x41ea8c3a",
@@ -13669,9 +13922,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8c3e.c",
-      "sha256": "1cabe5b3130f20bdee6ecc74c4ec99ab04963ab1b206e6aac29c7dc719d97b3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf9ff24ff63ed30e0a8ae823ac10959a97301c4fbb4c1ecb02481c7db3beb967",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *(param_1+0x10)==0 与 param_2<4；写 +4；否则 errno 0x16。"
     },
     {
       "address": "0x41ea8c5c",
@@ -13679,9 +13933,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8c5c.c",
-      "sha256": "f84095d85be207fbde19337c793096c00c7b27ab727549bbdaf31e27a72e0bb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f804d14bffebac9deab5491e3ac283d50496b50073aa2b193bad31f9683cc047",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "普通分支检查 version<=40/level<4；微 QR 分支检查 version 1-4 与 MQRspec_getECCLength；写 *param_1 与 param_1[1]。"
     },
     {
       "address": "0x41ea8c96",
@@ -13689,9 +13944,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8c96.c",
-      "sha256": "ece58e70deb93165af8bc7ce1e0e1a53e54ece5e2481e4fa91370406b6a0c28e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c96947b4f6069eb8ab677010ce89a8be0e26c51b8a20170a9a3a9ef28de41d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 *(param_1+8) 链（next 在 +0x10），FUN_41ea8b86 释放块，free(param_1)。"
     },
     {
       "address": "0x41ea8cb6",
@@ -13699,9 +13955,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8cb6.c",
-      "sha256": "0d9eea0c18b00c1019bc2aef12b631ad476677f5bf737d653767c9037b4dd869",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d511fa549232a1ae78b705754c7ef5ce6b03662d7afa9c992eb86598055a783",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_new2/QRinput_newMQR 创建新对象；遍历原链 malloc(0x14) 块、malloc+memcpy 数据，并维护新链表首尾指针。"
     },
     {
       "address": "0x41ea8d2e",
@@ -13709,9 +13966,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8d2e.c",
-      "sha256": "cc5c0307a4f8913d34325ba8b7bd30faace271780f10e2a81ce5be10c49bb573",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83ec815ab60e248922bef3faceba80ea7e5199a5cd8bafbd62e4792c31d58c50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(param_1/3)*10；param_1%3==1 返回 +4、==2 返回 +7，否则原值。"
     },
     {
       "address": "0x41ea8d5c",
@@ -13719,9 +13977,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8d5c.c",
-      "sha256": "f58d9f332435f81e26e7d08e6541593d8ba5e6e7d733bace620b279baf62cd81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c6e74813e421de80ccd39119a0679dcda0873a681b84a0a395b4916e3787be2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(param_1/2)*11；param_1<<0x1f<0（奇数）时加 6。"
     },
     {
       "address": "0x41ea8d70",
@@ -13747,9 +14006,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8d80.c",
-      "sha256": "42ca6db14b36988340acf51c4578a85a7bbe764a379c5306ddb07be64d7c4379",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9013e816cba922cf8818805c2abbae701d19b1d223958aa2f6030f38890bcc9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 4 字节大端拼出值；比较 0x80/0x4000 返回 0xc/0x14/0x1c。"
     },
     {
       "address": "0x41ea8da4",
@@ -13757,9 +14017,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8da4.c",
-      "sha256": "35fe2ec4f6a8bd5dadb4ae1d648d774877ad0ea308f3b0be9086d92662c2d941",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "881878ee419458b40bca79dfa873a2d1868faa255f96b9a65e80a66426a8fe83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 *param_1 模式分派 estimateBits 系列；类型 4/6/7 分别返回 0x14/4/0xc；普通/微 QR 分别用 QRspec 长度指示计算头部与填充；默认返回 0。"
     },
     {
       "address": "0x41ea8e28",
@@ -13767,9 +14028,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8e28.c",
-      "sha256": "ec06855a30620146398a0ab37be54dcad4cb9daf6e58c475762c73ca9ea1560b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2bc076e919e53d464144df6816ebbd061c45e879e31caa620842359b378781c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(param_1)：0 检查 '0'-'9'；1 检查 alnum 表 DAT_41eb24c7；3 检查双字节 Shift-JIS 范围（0x8140/0xE040）；7 长度须为 1；非法返回 -1。"
     },
     {
       "address": "0x41ea8ee8",
@@ -13777,9 +14039,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8ee8.c",
-      "sha256": "78914b5335e1863ef561ff65eabf7bc4b3b14853a88b0e5f6fe67c8122ddd783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06a2df301e3fe4e3a5599885decf65ba78fea3299a4cb3406f8ef92c152b2fe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_check 通过后 malloc(0x14)；len>0 时 malloc(len)+memcpy；设置类型/长度/缓冲及 next=0；失败返回 NULL。"
     },
     {
       "address": "0x41ea8f3a",
@@ -13787,9 +14050,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8f3a.c",
-      "sha256": "eaacc9c937acb17f800b587e03d3cefa4f40b945d3b3176e01213c14e21a4b84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "826639e73a48eac671d4f8c2e667547aa52f83dadfcbdfcb65a29e821734c68b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_41ea8ee8 创建块；更新 *(param_1+8) 首指针与 +0xc 尾指针；返回 0 或 -1。"
     },
     {
       "address": "0x41ea8f64",
@@ -13797,9 +14061,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8f64.c",
-      "sha256": "ef9f77987e48ecb913b9c0587bc0cbefc6dd330daa0257847f9fb3c8e58ae3ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38df130d1f25e514237dd2b04b2980427a75a9f51b25dcc51485241d64a05364",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2<1000000 时 local_c=param_2&0xffffff，调用 QRinput_append(param_1,5,4,&local_c)；否则 errno 0x16。"
     },
     {
       "address": "0x41ea8fa0",
@@ -13807,9 +14072,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea8fa0.c",
-      "sha256": "0794f30e59eb9bcea874041aab23dfce922215ead006e0fec556985598ba525c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6d2221ca34f7d4f4cc9f118edc6c7725d853987354a051b0e76659c78f81ac5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 BitStream；switch(*param_1) 各分支调用 BitStream_appendNum/appendBytes（数字 3 位 10bit、字母数字 11bit、汉字 13bit、ECI 8/16/24bit）；超 QRspec_maximumWords 时按最大字数拆分递归；失败释放位流返回 -1。"
     },
     {
       "address": "0x41ea9434",
@@ -13817,9 +14083,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9434.c",
-      "sha256": "13e79a25cc54f9ed5a96c5890b479694b90d380d98a0800959c34731e02be702",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f84e7b85771bd0e6bd54f48c8125bb4e62517c73a5f82f42b5e43acc3d9c51ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 *(param_1+2) 链；每块 FUN_41ea8fa0 返回值累加；任一块失败返回 -1。"
     },
     {
       "address": "0x41ea945c",
@@ -13827,9 +14094,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea945c.c",
-      "sha256": "50f68e3ad6e18b6566a0eb804113e1daf35c5fdfe3b1fd623939eea7106642e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9d5b3fe0577eed4fb44a5bff644d9c0f9791a559f8ef344dec47f5dc6454c7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "普通 QR 求最小版本并 QRinput_setVersion；FUN_41ea9434 得总位数；QRspec_getDataLength 补零与填充；BitStream_toByte 输出；微 QR 用 MQRspec_getDataLengthBit/填充；失败置 errno 0x22。"
     },
     {
       "address": "0x41ea96fa",
@@ -13837,9 +14105,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea96fa.c",
-      "sha256": "cea8a43cddb8d091f1488d055f7f91888edffd3eaea41c929743ddec0f06558f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "336284b9af14ac53f5178e6be94cc5bfd0d8d0c71699902ca87c21151c23a00b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "malloc(0x10)；写 *puVar1=0、puVar1[1]=0xffffffff、puVar1[2]=0、puVar1[3]=0。"
     },
     {
       "address": "0x41ea9714",
@@ -13856,9 +14125,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9718.c",
-      "sha256": "c93e71fc7a60e6aaf8dea4a145f06b6f34da8b1f789c8518dd297a147965ce6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c4ae694cc86ac5f7252789ede8963bb97f540987a16d12cc6aebc9924e8571d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *(param_2+0x10)==0；malloc(8) 节点{input,next=0}；更新 size/head/tail；否则 errno 0x16。"
     },
     {
       "address": "0x41ea9754",
@@ -13866,9 +14136,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9754.c",
-      "sha256": "8bab144b35495698de3f30a2b2bfb0cb2e4259bebd89a5b3d03bf7a8e9507027",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43868b3d87668e62f17c532b3270d19820bc5c24819ace132002253dce7e3418",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 head 链：QRinput_free(*node)、free(node)；最后 free(container)。"
     },
     {
       "address": "0x41ea977c",
@@ -13876,9 +14147,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea977c.c",
-      "sha256": "7d9edc5a5a878e4ab3b471c525ecba2f618b08bd3db74ce07f4d55fa3cd579d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1ff85ed8d53a765dcede07ce67d4f04ccf8681c78fff1f1c34c3b863cbf1f10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "未设 parity 时用 FUN_41ea8b64 计算各段校验并 QRinput_Struct_setParity；段数>16 或 index==17 置 errno 0x16；FUN_41ea8ee8(4,3,&header) 后头插到各段 QRinput 链。"
     },
     {
       "address": "0x41ea980a",
@@ -13886,9 +14158,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea980a.c",
-      "sha256": "e3ab7a5249980e351efce1cca79bb5d6b4c1da7b973c92d145c4ef48f1a63de2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1a9e1818f0ac7851fc4b67b276fd7c534662270141c20c6a4f3b40dacdf7b01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_dup 复制后按 QRspec_getDataLength*8-20 计算容量；逐块估算位数，按模式换算字符数切分，QRinput_new2 建新段并用 QRinput_Struct_appendInput 入链；>16 段置 errno 0x22；最后调用 QRinput_Struct_insertStructuredAppendHeaders。"
     },
     {
       "address": "0x41ea9a18",
@@ -13896,9 +14169,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9a18.c",
-      "sha256": "f986d7ffb1f34eda4c3951387a2f9a9997b4cf1ee799d997e55704a3887a4c32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb21212fdd0d295c66150b8778a8bf3a197bc2507a24e9c2a201719f4b33e8e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *(param_1+0x10)==0；写 *(param_1+0x14)=1；否则 errno 0x16 返回 -1。"
     },
     {
       "address": "0x41ea9a34",
@@ -13906,9 +14180,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9a34.c",
-      "sha256": "db254cf67d2b650addc6ae285c98049882ee26665496118d33f2031c6e50df55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8acd498de0f5edbf88c895b323a9f75443b57204ca7007b039b2c69a76dfbe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *(param_1+0x10)==0；写 *(param_1+0x18)=param_2、*(param_1+0x14)=2；否则 errno 0x16。"
     },
     {
       "address": "0x41ea9a54",
@@ -13916,9 +14191,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9a54.c",
-      "sha256": "95a906777f19a901cc73dc8bbb306886a89b5b98389be7b77f63acfccb184b26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbcb4c728bc7c4531519799742c0d0576b07089453d7bea3245392cec4fd08e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 &UNK_41eb254c 起 5 行 x 5 字节复制到 frame + y*width + x 区域。"
     },
     {
       "address": "0x41ea9a88",
@@ -13926,9 +14202,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9a88.c",
-      "sha256": "76971150d1ab1977392c1a8b7a3444b915d2f529ce74cb1a5dfa0f1c3b4e3b53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1d653fcf97bd16cddff774858da63756cc7b0ccff1371761d0fe143f093e5ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 &UNK_41eb2567 起 7 行 x 7 字节复制到 frame + y*width + x 区域。"
     },
     {
       "address": "0x41ea9ab8",
@@ -13936,9 +14213,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9ab8.c",
-      "sha256": "2f49c3a751874a82b430cfa91b70c83e7bdfdcc2dee8c082799558f55906ec65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "378db5c64cb56b0fb597ce1327b085678943bb5f1b20f83698f97110e7fc03fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "表 DAT_41eb2598[version] - DAT_41eb25a0[version*7+level]。"
     },
     {
       "address": "0x41ea9ad8",
@@ -13955,9 +14233,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9af0.c",
-      "sha256": "928494571c9a64454644c6a016e53cac594848b35e848ce0c61d80f8bba32043",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2dfe893e720b859186e44a2dcaa0842bc3f5268882d60cdd7d7fb51a12b3691",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 1..40：比较容量表 DAT_41eb2594 对应版本数据位减纠错容量（DAT_41eb2594+level*4+0x28）与 param_1。"
     },
     {
       "address": "0x41ea9b20",
@@ -13983,9 +14262,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9b48.c",
-      "sha256": "4139f52a72cf4ab3cb4f83996162fd0d01a8a48bd7fa9e2fde9a74ffd0f420f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b76e63d2db192f762019dacc23423c7c7d6a8cfa9a12eb6a8e661cb3ac7fa549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_isSplittableMode 检查；按 version<10/<27 分三档，查表 DAT_41eb2a10 返回。"
     },
     {
       "address": "0x41ea9b7c",
@@ -13993,9 +14273,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9b7c.c",
-      "sha256": "857dfd13e96a9618090a2b7538cb2481713ab11d0c1ba3e60f8cdd9dd4f628ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61781fdccbab9eb0c2f61167eb197e470c088781a092f2dccb992164598124da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QRinput_isSplittableMode；按 version 分档查 DAT_41eb2a10；移位后减 1；param_1==3 时乘 2。"
     },
     {
       "address": "0x41ea9bc0",
@@ -14003,9 +14284,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9bc0.c",
-      "sha256": "2a6029369edd5063c2a91539e2a0aebd867459aaa263d801bf0f8a0a061d2d85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4e47c7f93340df2ace806effadc502600e6722df083c39be5671cf222a9f611",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "查表 DAT_41eb2a40 得两组块数；调用 QRspec_getDataLength/getECCLength；整数除法填充 5 个输出字段（含 blocks2 段更长数据块）。"
     },
     {
       "address": "0x41ea9c34",
@@ -14013,9 +14295,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9c34.c",
-      "sha256": "2b63538a865988c2457da0d3e7838c56738aab0479e0da30185832f959ebc7b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dff56d697e2508def840a1c84cef0cd9ab2d8e673421d2091ce54c80879a565f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1-7<0x22 时查表 DAT_41eb2f60。"
     },
     {
       "address": "0x41ea9c50",
@@ -14023,9 +14306,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9c50.c",
-      "sha256": "701c0fa7836b8e6f90010de46deb2910d6b6de8d0f2e63d7ec7b8228363a157e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1861aa2911cf23d9ae447dcbaaedc17dc2e968bcadfbd37883a06d0c27fa64e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<8 时查表 DAT_41eb2fe8[param_1+param_2*8]。"
     },
     {
       "address": "0x41ea9c70",
@@ -14033,9 +14317,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9c70.c",
-      "sha256": "3307a4a7c49b65190caba0bf1b34295113cf3547a07b1e2bff855762fd1ffe44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a987270700629b8ffd505d3f0b7bc392f633288eb05f21753e1f74f5f2db0b30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 DAT_41eb2594 得 width；FUN_41ea9a88/FUN_41ea9a54 画定位与对齐图形；写 0xc0/0x84/0x90 标记与 0x81 暗模块；version>6 用 QRspec_getVersionPattern 写版本信息；缓存 DAT_41f06f98 并 memcpy 返回。"
     },
     {
       "address": "0x41ea9ee4",
@@ -14043,9 +14328,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9ee4.c",
-      "sha256": "903d8caa5c42a2fcbbd1292654eeb40c8d6fcca0152b6af2ed404ab98b856125",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "644ffdcf16b7744870528ae21037aff06587b3dcd3680dbff4deef933d30a43e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 0x28 次 free(&DAT_41f06f9c 起指针) 并写 0。"
     },
     {
       "address": "0x41ea9f04",
@@ -14053,9 +14339,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ea9f04.c",
-      "sha256": "4887b94336a563ce258f03880941aa99019057b92006ff26b46343a37ce8f621",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8e787cd64af219784b3594de66a5a908da740f47456188e3a965df7098ebb5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "以 param_1[1] 为基表，在循环中对 param_2 做按位约简与移位，最终得到 (a*b) 在 GF(256) 上的结果索引。"
     },
     {
       "address": "0x41ea9f1e",
@@ -14081,9 +14368,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa120.c",
-      "sha256": "1b3656c4fccdcd9d418b7f22ebf2fd16e676f79af1d1475c9007909078c03e81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "401e8696ce595800b5f02bb65f129403e4c92504ba12b25343bdca5aa481acfd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "遍历 DAT_41f0703c 链，先取 *(node+0x2c) next，再调 free_rs_char，最后置空。"
     },
     {
       "address": "0x41eaa144",
@@ -14091,9 +14379,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa144.c",
-      "sha256": "b248822d119adcf1e7ba20656e3d67c28ee23e03d0b59c3d565dce5cc27d7dd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d71d557ce023d7eec3e434637e81bf68207d521d0740f8f67687c3130c87210a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "memset(ecc,0,eccsize)；遍历数据长度；用 alpha_to/index_of 表及 FUN_41ea9f04 GF 运算；memmove 移位；写 ecc[eccsize-1]。"
     },
     {
       "address": "0x41eaa1f0",
@@ -14101,9 +14390,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa1f0.c",
-      "sha256": "16f83ba33aa9e5f4d14e5cbe3372be9e92df7e82ccee8c636f039d84234fa799",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "145fd62facbf4d3515994970ace1ca3fedda41329989f87660c25649de2122fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "首字节 0→-1；'0'-'9'→0；alnum 表 DAT_41eb24c7 有效→1；mode==3 且首字节非零、双字节在 Shift-JIS 范围（0x8140/0xE040）→3，否则 2。"
     },
     {
       "address": "0x41eaa25c",
@@ -14111,9 +14401,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa25c.c",
-      "sha256": "ef5416a4f9a61437075fe7a51f0193410d49aef0151713e5d584917be191fd49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f93ecbb9359808e45caba42b290667acc67c8e0f0a5ca73663610a18224cb89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 FUN_41eaa1f0 判型；用 QRinput_estimateBitsMode8/Num/An 与 QRspec_lengthIndicator 比较切换代价；末尾 QRinput_append(param_2,2,len,param_1) 并返回长度。"
     },
     {
       "address": "0x41eaa328",
@@ -14121,9 +14412,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa328.c",
-      "sha256": "c450554c073a85a54998037c059b24fae12733b6ac4685acc27e0fc311c558c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b029e49687c27eb6e07ea9bfc704204738265bc00f8d25226b27d14c342ef98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while 查 alnum 表；QRinput_estimateBitsModeAn/Num 与长度指示比较；调用 FUN_41eaa25c 或 QRinput_append(param_2,1,len,param_1)；失败返回 -1。"
     },
     {
       "address": "0x41eaa414",
@@ -14131,9 +14423,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa414.c",
-      "sha256": "d7ad76d9ff6d7295f96933afc562263a4f4017eb56cdd0c1b7e1b1c377aa5da6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b2760c9e97d3347165b18c550585c3760d3f9c77b8b912afa4b4b36b4703091",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 FUN_41eaa1f0；类型 0 比较数字段后段类型代价选择 append 或 FUN_41eaa25c；1→FUN_41eaa328；3 连续汉字段 append 模式 3；2→FUN_41eaa25c；返回 0 或 -1。"
     },
     {
       "address": "0x41eaa506",
@@ -14150,9 +14443,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa526.c",
-      "sha256": "50d8298e994951c819123a4d43e331260cbdc2b559c834ca75490a9b123b8483",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef13e198e382643411442d11f63e270fee3697bb164a624b5a4a8f52bb8bbf7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 空或首字节 0 置 errno 0x16；param_4!=0 直接 FUN_41eaa414；否则 strdup 后按 FUN_41eaa1f0 预扫描（汉字步进 2）再 FUN_41eaa414 并 free。"
     },
     {
       "address": "0x41eaa580",
@@ -14200,9 +14494,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eaa5d6.c",
-      "sha256": "779388f25359e9637650faae1d9000947a59e288120f47b1cd9ac06991042eeb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f76d7d0a25ff015a46ba9847281b985ece2184f50b5aa916fbd912ed85faf5ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1)，为假时调用 *(param_1+2)(param_1)；再 deref(param_1)，为假时 operator_delete(param_1)。"
     },
     {
       "address": "0x41eaa5fc",
@@ -14261,9 +14556,10 @@
       "mode": "Thumb",
       "qualified_name": "QrInfo::creatQrUiScene",
       "relative_path": "functions/0x41eaa898.c",
-      "sha256": "b965cb81db39e9149c9717f29bff3a1bb36ff0230c20dcae5963f608f96321dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57d0c28fac61251349d21bebad9b46a894d4207afc894f9598642a01bbb1e7ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+0x20==0 时 new QrScene(this,&url)；QWidget::setGeometry(0x58,0x58,0x31f,0x1df)；QDebug 输出 \"creatQrUiScene\"。"
     },
     {
       "address": "0x41eaa9c4",
@@ -14292,9 +14588,10 @@
       "mode": "Thumb",
       "qualified_name": "QrInfo::ecGetQRCodeUrl",
       "relative_path": "functions/0x41eaab40.c",
-      "sha256": "f26af0b876b342ab5b0491c05dbbb060c0c42ac21cf33fd145b2b2e9d80fbafc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da310ca990b44c4ca16054c79327b8d0b6c5867e73ed43c89d214ffe8a22629d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::operator=(this+0x24, *param_2)；QDebug 输出 \"ecGetQRCodeUrl\" 与 \"----mUrlStr:\"。"
     },
     {
       "address": "0x41eaac20",
@@ -14303,9 +14600,10 @@
       "mode": "Thumb",
       "qualified_name": "QrInfo::getWifiName",
       "relative_path": "functions/0x41eaac20.c",
-      "sha256": "e986f24308d75e098b0268aa0f61b96cbc0faab71e056db5a0be4a99f3d5f2fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1f00f551b7fdb0aacdc1ea3217d6c77e75e11ea9626a2fa1837bcb5b7f44e52",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::operator=(this+0x2c, *param_2)；QDebug 输出 \"getWifiName\" 与 \"----wifiName:\"。"
     },
     {
       "address": "0x41eaad0c",
@@ -14324,9 +14622,10 @@
       "mode": "Thumb",
       "qualified_name": "QrInfo::getQRCodeUrl",
       "relative_path": "functions/0x41eaadb4.c",
-      "sha256": "1b77bec7864a3250650b2fa34b6853bd951da8f09e76872402db84a578f1a0df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcc328f18a7e4c7296ff6356ed2da3eb246c0e01185f5c96a5364d107901e35d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QDebug 输出 \"mUrlStr=\" 与 this+0x24；*in_r0=*(in_r1+0x24)，RefCount::ref。"
     },
     {
       "address": "0x41eaae48",
@@ -14365,9 +14664,10 @@
       "mode": "Thumb",
       "qualified_name": "QrInfo::get_qrInfo",
       "relative_path": "functions/0x41eab030.c",
-      "sha256": "55a51992b6beeb82a95dbea5f01483b1f81f054177a41e36ad24217c7feac545",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a50120bf257950f8b19a8ee7042cd0d43d5372425d0a997d0879e39f56af2b1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "仅 QMessageLogger::debug + QDebug << \"[QT]\" << \"[qrinfo]\" << \"get_qrInfo\"。"
     },
     {
       "address": "0x41eab0a0",
@@ -14386,9 +14686,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ecQrCodeUrlForm_6AQ2::retranslateUi",
       "relative_path": "functions/0x41eab0d4.c",
-      "sha256": "61d2a22ef36dc31f273ac35a56aa49e82cfb25911283a0f6a874778b6b5b3839",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70d992bb63b16ed9560ba472c7c7355255ee1b37390ae84d1a8d62bfc731dc1d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "translate(\"ecQrCodeUrlForm_6AQ2\",\"Form\")；5 个 QLabel::setText，其中两个用翻译串 &DAT_41eb3553/&DAT_41eb357e，其余为空串。"
     },
     {
       "address": "0x41eab1c0",
@@ -14417,9 +14718,10 @@
       "mode": "Thumb",
       "qualified_name": "Ui_ecQrCodeUrlForm_6AQ2::setupUi",
       "relative_path": "functions/0x41eab298.c",
-      "sha256": "b22d6a77ae9ee8656f706fcca7107cf267b9692f94a0468819926cd3d051b879",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5167062fede2a9218becc9ee6a273aed04312e22dd4e9d94fcd04ed7127979ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "resize(0x2c8,0x188)；QLabel 构造并 setGeometry；QPixmap 由字符串 &DAT_41eb35c9 构造后 setPixmap；结尾 retranslateUi/connectSlotsByName。"
     },
     {
       "address": "0x41eab5cc",
@@ -14507,9 +14809,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabbcc.c",
-      "sha256": "9ee05c6c5a2d7292deae458818053fb766438aa2068b21715cdcd3396d1e986f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ae046eb4657d7559822b169d270751f2e890a71f04f926c3ad7f06378dfd065",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qRegisterResourceData(1,\"\",\"\",\"\")；返回 1。"
     },
     {
       "address": "0x41eabbf0",
@@ -14517,9 +14820,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabbf0.c",
-      "sha256": "90eeca9583707d276e929b5f5845afaae019c81da618c4faa46cca89cf0996cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2641a9e8ec90204db074fbb6a6225d557f378e52802d0d219fd7586caabcfb17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qUnregisterResourceData(1,\"\",\"\",\"\")；返回 1。"
     },
     {
       "address": "0x41eabc14",
@@ -14527,9 +14831,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabc14.c",
-      "sha256": "9e6832deff0808b6c6226b9d08a5f020a8b1764fae2a132bbf639ad283b071a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7dffa07b41e604470db2274e3fdc733222ea2df373ed2867435fd6bfb604c6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 qCleanupResources_dialogimages()，返回 param_1。"
     },
     {
       "address": "0x41eabc20",
@@ -14537,9 +14842,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabc20.c",
-      "sha256": "eba62b892fb2c1b9930b6654ba2fe5fe0355e70455037b78e2d33696debddb62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e58f83aae968d791452d9f26975dd4ab4f2262a01562954fa2bea104d804096",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qRegisterResourceData(1,\"\",\"\",\"\")；返回 1。"
     },
     {
       "address": "0x41eabc44",
@@ -14547,9 +14853,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabc44.c",
-      "sha256": "9b28ba6118b609d8770caab64d1bbf825490f2f91a9fa20047f4a103a5c95800",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c12621bc85f53670560c544c6a2378a141b9b5a2a25fd71497b0ff30e274e7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "qUnregisterResourceData(1,\"\",\"\",\"\")；返回 1。"
     },
     {
       "address": "0x41eabc68",
@@ -14557,9 +14864,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabc68.c",
-      "sha256": "a4de0d9a5e4f5004e7f6e36d826f8efc8c04b390535f21de901c520e56b064d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97db948c0000087dbaabde6444b8ec45f76f7d17f39f2223d3a720cc287bfbae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 qCleanupResources_res_qr()，返回 param_1。"
     },
     {
       "address": "0x41eabc78",
@@ -14627,9 +14935,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eabd40.c",
-      "sha256": "64dab6b2a60ccdfcf0ff240c55b5beb09dd5c1ec1c9b7c4dff68be30aa76cdde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4beee7490d5c15e418db5fcb3fdb20fb03221e8c5a4758614c99ccf4ef2462e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 为信号调用，按 param_3 case 0-7 分发 btnClickedSig/btnClickedSigToCp/showTimerSlot/btnClicked/homeLongPress/homeLongRelease/maskClicked/entryChangedSlot；param_2==10 比较 btnClickedSig/btnClickedSigToCp 写返回值。"
     },
     {
       "address": "0x41eabe10",
@@ -14886,9 +15195,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eac4c4.c",
-      "sha256": "b1c2c694adda097ee1dbd7f3ae61cfa394869aaedd13865e204a01ff15c669d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7dd3d9fe762d0c5f354740dd5cbef46304e8855811bbed5457d59c93a3a726cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "case 0 setSystemVolume；1 setMuteState；2 syncVolumeInfo；3 deleteLater；4 校验音量<19 后 updateVolume/saveVolumeVal（否则 debug \"volume val err:\"）；5 静音状态变化 updateMuteIcon/update；6 同步 mute/volume 并 debug；param_2==10 回写返回值。"
     },
     {
       "address": "0x41eac570",
@@ -14956,9 +15266,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eac684.c",
-      "sha256": "b12c7fc0db76b051d0e50f14af57f08ca4a7534776e2e2d926f8f8c4fdbd1bdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fa9321a9628a426479b9f89199911579a8f7aebb2206ead3594e52e0a074b06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0/param_3==0 时取 *(param_4[1]) 的 QString，ExclusiveAccess/hasExclusiveAccess 循环增加计数，调 GridWidget::itemSelect；param_2==10 比较函数指针 GridWidget::itemSelect 写返回值。"
     },
     {
       "address": "0x41eac6f0",
@@ -15046,9 +15357,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eac898.c",
-      "sha256": "f5ebf839eaa88616c9d33da7dd74771e5e6ff1b5b6347a0f2bf6a15227b08df9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd5e6dd3cd4ebb69549dd3b11c3dca91d1ef604f2ead2edf0ad43679014b5ce8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3==0 取 QString 调 IconGrid::itemSelect；==1 调 IconGrid::itemClickSlot；param_2==10 比较 IconGrid::itemSelect 写返回值。"
     },
     {
       "address": "0x41eac910",
@@ -15315,9 +15627,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eacd20.c",
-      "sha256": "bed0e0ecbe910c065d51a9667802fe342e5302182ee6bcbe86693c65e9b7fe2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8a3d079821b0a1f2099fcb55eab246cc15568a66856709b61204ae819d528aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 调 FUN_41eaccf0(param_1,param_3,param_4)；param_2==10 比较 ComDialog::btnClicked→*out=0、ComDialog::dialogClicked→*out=1。"
     },
     {
       "address": "0x41eacd70",
@@ -15334,9 +15647,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eacda0.c",
-      "sha256": "67c3b96ad2363f808443c3db3c49d23e7102dd9e762b09c2f18696e6560021e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "652f4d2460814aca6d943c11c8bd5dec7d93998e09f8428b6011e1c259653a2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 调 FUN_41eacd70；param_2==10 比较 TopDialog::btnClicked→*out=0、TopDialog::dialogClicked→*out=1。"
     },
     {
       "address": "0x41eacdf0",
@@ -15344,9 +15658,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eacdf0.c",
-      "sha256": "718d59e67e25a57a61dec7c39f75955ed0a1d6387e60687bc3533ec4abacc390",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb3728135255c264bde1029bcddcbd271c4ff94a637f67a731fd88daec03ca54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0：SpDisLabel::setIcon(*(ctx+0x18)+0x38)，若 *(this+0x28)!=0 则 SpBackgroundImage::setPixmap(+0x30)，帧号 this+0x24 自增并在 >10 时回 1；param_2==1：两次 QTimer::stop + QWidget::hide。"
     },
     {
       "address": "0x41eace10",
@@ -15354,9 +15669,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41eace10.c",
-      "sha256": "9a43741d20a4c8508d0653290dccd8d49961e84cf3c953320219ff759cc5f65a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dcb9f85c6ed16b1b630b686a06af5150b1912a5f7da3ec0bc277b6908bd21156",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3==0 取两个 QString 调 ComList::itemClicked；==1 取 QModelIndex 调 ComList::itemClied；param_2==10 比较 ComList::itemClicked 函数指针写 0。"
     },
     {
       "address": "0x41eace98",
@@ -15573,9 +15889,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ead2e0.c",
-      "sha256": "b0f64a7b989a69bbf60a6dd27913eb2182dc9701ce8c9c23716d9d28e8673768",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13293f0b1904c9cbb7954de771d794afe7f9a3618f51eb34d12d6f684f999238",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3 case0 inputFinished；case1 QMetaObject::activate 发 exit；case2 数字键累加+updateDispaly+满位启动定时器；case3 删除键；case4 stop+inputFinished；param_2==10 比较 ComPassWord::inputFinished/exit 写返回值。"
     },
     {
       "address": "0x41ead360",
@@ -15723,9 +16040,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ead61c.c",
-      "sha256": "9faa8eb94b5e2308d269c0d5a028ce6adaed417a8c502b628b8a346a1d71ffcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2517f9996e6233741b48d43e58491c788c30621a6c6a85e70ca0cc5c59f27561",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3 case 0-6 分别调用 ComListView 各槽；case3 对共享 QString 做 ExclusiveAccess 引用计数后 valueChangeSig；param_2==10 比较五个函数指针写 0-4。"
     },
     {
       "address": "0x41ead72c",
@@ -15882,9 +16200,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41ead9d0.c",
-      "sha256": "af89c4e4ef2562238035f6d52fb59ec180d25fb5113166e8c1d95adf5a3805a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3c2294b3a69ec9843f892bfc59b70a9e30d17ce6fb4a0e36be2d23b7ca18f93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3 case0 QrInfo::getGetQRCodeUrlSig；case1 复制 std::string 调 ecGetQRCodeUrl；case2 sendGetQRCodeUrlSig；case3 复制 string 调 getWifiName；param_2==10 比较 getGetQRCodeUrlSig 写 0。"
     },
     {
       "address": "0x41eada58",

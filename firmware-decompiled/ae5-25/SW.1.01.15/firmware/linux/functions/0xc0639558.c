@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sk_destruct 的调用。
+// 功能：调度 socket 销毁广播：从 kmem_cache 分配工作项，填充 work 回调 sock_diag_broadcast_destroy_work 后 queue_work_on 投递到工作队列；分配失败则直接 sk_destruct。
 // 名称：sock_diag_broadcast_destroy
 // 地址：0xc0639558
 // 组件：Linux

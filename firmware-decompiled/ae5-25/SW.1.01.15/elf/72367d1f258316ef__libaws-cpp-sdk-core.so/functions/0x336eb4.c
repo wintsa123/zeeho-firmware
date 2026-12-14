@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：拷贝返回请求对象中保存的 AWS SessionToken 字符串
 // 名称：GetAwsSessionToken[abi:cxx11]
 // 地址：0x336eb4
 // 组件：libaws-cpp-sdk-core.so

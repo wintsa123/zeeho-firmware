@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_initialize、direct_calloc 的调用。
+// 功能：实现 fusion_enter：处理相关业务逻辑；调用 direct_initialize、direct_calloc、direct_messages_warn、fusion_shm_pool_create、fusion_skirmish_init，使用字符串 "fusion_enter"，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_enter
 // 地址：0x1451c
 // 组件：libfusion-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMutex::QMutex 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、QMutex::QMutex、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_41bfadb0、DAT_41bfadb4，根据条件分支处理，返回处理结果。
 // 名称：FUN_41b7e5e4
 // 地址：0x41b7e5e4
 // 组件：libQt5Gui.so.5.3.2

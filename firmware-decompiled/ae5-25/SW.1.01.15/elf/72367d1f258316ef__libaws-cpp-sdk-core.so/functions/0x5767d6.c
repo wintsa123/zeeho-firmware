@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateNumber 的调用。
+// 功能：从 double 数组创建 cJSON 数组：校验参数，逐个创建数字节点并链接，失败释放
 // 名称：cJSON_CreateDoubleArray
 // 地址：0x5767d6
 // 组件：libaws-cpp-sdk-core.so

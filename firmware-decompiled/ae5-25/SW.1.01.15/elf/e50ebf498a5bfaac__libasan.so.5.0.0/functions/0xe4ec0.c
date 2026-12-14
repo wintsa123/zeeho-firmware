@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlsym 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dlsym、FUN_000e29fc、FUN_000ed6e4、FUN_000e0fd4、IsPowerOfTwo，使用字符串 "_dl_get_tls_static_info"，并访问全局量 DAT_00189ac0，根据条件分支处理。
 // 名称：FUN_000e4ec0
 // 地址：0xe4ec0
 // 组件：libasan.so.5.0.0

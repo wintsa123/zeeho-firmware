@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：请求切换指定连接的主从角色：更新连接角色期望位并置位待处理标志 0x02，由状态机发出角色切换命令。
 // 名称：lib_gap_switch_role
 // 地址：0x596e8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sprintf 的调用。
+// 功能：生成并输出设备的 uevent 环境变量：沿设备链找到可用的 uevent 回调，分配环境缓冲并拼接键值。
 // 名称：uevent_show
 // 地址：0xc0582f40
 // 组件：Linux

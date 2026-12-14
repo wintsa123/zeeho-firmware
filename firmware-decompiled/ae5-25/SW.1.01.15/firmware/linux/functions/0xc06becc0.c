@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注册ICMPv6发送回调：独占写_icmpv6_send函数指针。
 // 名称：inet6_register_icmp_sender
 // 地址：0xc06becc0
 // 组件：Linux

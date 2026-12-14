@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_ra_control、sk_common_release 的调用。
+// 功能：关闭 RAWv6 socket：若协议为 RAW 则撤销 IPv6 路由器通告控制，随后公共释放 socket。
 // 名称：rawv6_close
 // 地址：0xc06aec00
 // 组件：Linux

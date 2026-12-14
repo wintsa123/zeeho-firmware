@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __register_atfork：初始化、分配或创建对象并建立所需关联；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、__libc_dynarray_emplace_enlarge，操作全局量 DAT_41e62b60、LAB_41dc34da，根据条件分支处理，包含循环遍历。
 // 名称：__register_atfork
 // 地址：0x41dc34b4
 // 组件：libc-2.30.so

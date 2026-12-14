@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：allocator_traits<StlAllocator<char> const>::_S_max_size：转调底层 new_allocator<char>::max_size 并返回字符串可分配的最大长度。
 // 名称：_S_max_size<Aws::Crt::StlAllocator<char>const>
 // 地址：0x353942
 // 组件：libaws-cpp-sdk-core.so

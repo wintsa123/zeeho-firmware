@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Print 的调用。
+// 功能：UniversalPrint<unsigned long long>：经 UniversalPrinter<unsigned long long>::Print 输出值。
 // 名称：UniversalPrint<unsigned_long_long>
 // 地址：0x9f242
 // 组件：libtesting-resources.so

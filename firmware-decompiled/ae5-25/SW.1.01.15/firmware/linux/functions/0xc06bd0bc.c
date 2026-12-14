@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_destroy、free_percpu 的调用。
+// 功能：释放SIT隧道设备私有资源：dst_cache_destroy、free_percpu与free_netdev。
 // 名称：ipip6_dev_free
 // 地址：0xc06bd0bc
 // 组件：Linux

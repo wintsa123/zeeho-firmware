@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a9238、FUN_00198744、FUN_00198a5c、FUN_00198db0、FUN_00199114，使用字符串 "easy handle already used in multi handle"，并访问全局量 LAB_00196970，根据条件分支处理。
 // 名称：FUN_00196914
 // 地址：0x196914
 // 组件：libECSDK.so

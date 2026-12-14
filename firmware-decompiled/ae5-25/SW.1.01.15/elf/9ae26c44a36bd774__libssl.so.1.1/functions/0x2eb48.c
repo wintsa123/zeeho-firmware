@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_set_cmp_func、BIO_s_file 的调用。
+// 功能：实现 SSL_add_file_cert_subjects_to_stack：设置、写入或发送数据；调用 OPENSSL_sk_set_cmp_func、BIO_s_file、BIO_new、ERR_put_error、BIO_ctrl，使用字符串 "ssl/ssl_cert.c"，并访问全局量 LAB_0002ebdc，根据条件分支处理。
 // 名称：SSL_add_file_cert_subjects_to_stack
 // 地址：0x2eb48
 // 组件：libssl.so.1.1

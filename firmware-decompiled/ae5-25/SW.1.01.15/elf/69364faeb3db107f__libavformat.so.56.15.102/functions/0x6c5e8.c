@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_feof、avio_r8、avio_seek、avio_read，操作全局量 LAB_0006c5fc、DAT_000bf9b0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006c5e8
 // 地址：0x6c5e8
 // 组件：libavformat.so.56.15.102

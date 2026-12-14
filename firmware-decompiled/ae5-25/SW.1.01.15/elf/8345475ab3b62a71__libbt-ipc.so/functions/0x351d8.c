@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：通过 AT+PLIST 命令删除指定蓝牙地址的配对记录并返回失败标志。
 // 名称：BTSrv_removeBond
 // 地址：0x351d8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::clear、QByteArray::reserve 的调用。
+// 功能：实现 validateChars：检查条件或比较数据并返回判断结果；调用 QLocaleData::validateChars、QByteArray::clear、QByteArray::reserve、FUN_414fcef2、FUN_41501cfa，操作全局量 LAB_414fd810，按多分支选择处理路径，包含循环遍历。
 // 名称：validateChars
 // 地址：0x414fd750
 // 组件：libQt5Core.so.5.3.2

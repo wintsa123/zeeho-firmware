@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__alloc_skb 的调用。
+// 功能：实现 nl80211_notify_wiphy：处理相关业务逻辑；调用 memset、warn_slowpath_null、__alloc_skb、FUN_0001a2bc、kfree_skb，使用字符串 "net/wireless/nl80211.c"，并访问全局量 DAT_00035410，根据条件分支处理。
 // 名称：nl80211_notify_wiphy
 // 地址：0x25f88
 // 组件：cfg80211.ko

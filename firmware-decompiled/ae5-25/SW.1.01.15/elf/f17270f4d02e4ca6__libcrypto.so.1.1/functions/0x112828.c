@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IDEA_encrypt、vrev 的调用。
+// 功能：实现 IDEA_cbc_encrypt：转换、编码或序列化数据；调用 IDEA_encrypt、vrev、CONCAT17、CONCAT16、CONCAT15，操作全局量 LAB_00112a54、LAB_00112a40，按多分支选择处理路径，包含循环遍历。
 // 名称：IDEA_cbc_encrypt
 // 地址：0x112828
 // 组件：libcrypto.so.1.1

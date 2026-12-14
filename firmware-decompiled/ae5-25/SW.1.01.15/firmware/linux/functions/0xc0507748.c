@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_done、__get_free_pages 的调用。
+// 功能：推进 blkcipher walk：按块大小和页边界计算本段可处理长度，处理跨页拷贝或分配临时缓冲，并返回待处理字节数。
 // 名称：blkcipher_walk_next
 // 地址：0xc0507748
 // 组件：Linux

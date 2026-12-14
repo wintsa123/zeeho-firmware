@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 tty_driver 的旧式入口：与 tty_driver_kref_put 相同的引用递减与归零资源清理逻辑
 // 名称：put_tty_driver
 // 地址：0xc0552674
 // 组件：Linux

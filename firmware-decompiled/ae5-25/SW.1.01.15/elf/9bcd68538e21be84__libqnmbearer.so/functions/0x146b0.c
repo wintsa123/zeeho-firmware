@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnection::systemBus、QDBusConnection::connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusConnection::systemBus、FUN_00015fca、FUN_00015fe0、QDBusConnection::connect、FUN_00012fc4，使用字符串 "/org/freedesktop/NetworkManagerSettings"，读写参数对象字段，返回处理结果。
 // 名称：FUN_000146b0
 // 地址：0x146b0
 // 组件：libqnmbearer.so

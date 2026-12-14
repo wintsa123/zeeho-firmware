@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::windowHandle、QWindow::lower 的调用。
+// 功能：实现 lower_sys：处理相关业务逻辑；调用 QWidgetPrivate::lower_sys、FUN_418739be、QWidget::windowHandle、QWindow::lower、setDirtyOpaqueRegion，根据条件分支处理，返回处理结果。
 // 名称：lower_sys
 // 地址：0x41892f80
 // 组件：libQt5Widgets.so.5.3.2

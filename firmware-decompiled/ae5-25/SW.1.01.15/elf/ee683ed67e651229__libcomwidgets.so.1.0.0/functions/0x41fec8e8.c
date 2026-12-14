@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpHomeIcon::itemPress、SpHomeIcon::itemMove 的调用。
+// 功能：SpHomeIcon 的 moc 静态元调用分发器：action 0 按索引分发 itemPress/itemMove/itemRelease/itemClick，action 10 将四个方法映射为索引 0..3。
 // 名称：FUN_41fec8e8
 // 地址：0x41fec8e8
 // 组件：libcomwidgets.so.1.0.0

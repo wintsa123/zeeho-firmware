@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_assign 的调用。
+// 功能：初始化 enable_shared_from_this 的弱引用：将 CredentialsProvider 的 this 指针与 shared_ptr 控制块写入其弱计数对象。
 // 名称：_M_weak_assign<Aws::Crt::Auth::CredentialsProvider>
 // 地址：0x3f095a
 // 组件：libaws-cpp-sdk-core.so

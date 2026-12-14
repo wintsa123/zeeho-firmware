@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 std::pointer_traits<_Hash_node<std::pair<Aws::Crt::basic_string_view<char > const, std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > >, false>*>::pointer_to 的语义取参数对象的地址并转为指针类型 _Hash_node<std::pair<Aws::Crt::basic_string_view<char > const, std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > >, false>*（内部相当于对引用参数取地址），供哈希表分配器/迭代器做指针转换。
 // 名称：pointer_to
 // 地址：0x3de58e
 // 组件：libaws-cpp-sdk-core.so

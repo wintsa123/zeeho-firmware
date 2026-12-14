@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_mem_reclaim、__alloc_skb 的调用。
+// 功能：为 TCP 分配发送 skb：先尝试协议内存调度，内存不足时回收或强制记账，分配失败返回 NULL。
 // 名称：sk_stream_alloc_skb
 // 地址：0xc065e1e8
 // 组件：Linux

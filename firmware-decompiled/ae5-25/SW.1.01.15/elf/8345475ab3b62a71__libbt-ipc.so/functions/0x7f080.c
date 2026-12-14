@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_delay_correction_enabled、memcpy 的调用。
+// 功能：执行 AEC 一帧处理：处理延迟校正与重采样，调度远端/近端帧处理并把残余回声结果写回输出。
 // 名称：WebRtcAec_Process
 // 地址：0x7f080
 // 组件：libbt-ipc.so

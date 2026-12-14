@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算 Base64 解码后的字节数：输入为空返回0，长度须为4的倍数，处理末尾 '=' 填充并做长度乘3溢出检测，写出解码长度或返回错误。
 // 名称：aws_base64_compute_decoded_len
 // 地址：0x5621f8
 // 组件：libaws-cpp-sdk-core.so

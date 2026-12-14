@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HttpSignerCallbackData、aws_mem_release 的调用。
+// 功能：释放 HTTP 签名回调参数：析构 HttpSignerCallbackData 并调用 aws_mem_release 归还其内存。
 // 名称：Delete<Aws::Crt::Auth::HttpSignerCallbackData>
 // 地址：0x3f254c
 // 组件：libaws-cpp-sdk-core.so

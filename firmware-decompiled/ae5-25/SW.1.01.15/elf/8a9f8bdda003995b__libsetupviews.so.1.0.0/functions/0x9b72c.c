@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::indexOf 的调用。
+// 功能：SetupRearFilter::clickSlope：按按钮文本是否含 Add 切换斜率索引 ±1 并在斜率列表长度内回绕，读取当前斜率值，打印 clickSlope 调试日志后调用 changeSlope 与 SetupFilterArea::setSlope。
 // 名称：clickSlope
 // 地址：0x9b72c
 // 组件：libsetupviews.so.1.0.0

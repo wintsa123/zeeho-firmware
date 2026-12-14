@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0042d82c、FUN_00428e3e。
+// 功能：收集连接统计：根据 param_1 的同步状态取得当前连接上下文，调用 FUN_0042d82c 预处理后，把连接统计结构（conn+0x138）作为指针追加到传入的 aws_array_list
 // 名称：FUN_0042d8da
 // 地址：0x42d8da
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的初始化路径（__kthread_init_worker），调用 __memzero。
+// 功能：初始化 kthread_worker：清零 worker 结构，重置工作链表、锁、当前工作指针与关联任务等字段。
 // 名称：__kthread_init_worker
 // 地址：0xc042f9bc
 // 组件：Linux

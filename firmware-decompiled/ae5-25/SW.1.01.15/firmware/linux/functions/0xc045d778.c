@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、disableIRQinterrupts 的调用。
+// 功能：结束一段延迟统计：ktime_get 取当前时间并减去记录的开始时间，非零则在中断保护下将差值累加到延迟累计字段并递增计数。
 // 名称：delayacct_end
 // 地址：0xc045d778
 // 组件：Linux

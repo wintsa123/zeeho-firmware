@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的解锁路径（tty_unlock），调用 mutex_unlock、tty_kref_put、warn_slowpath_fmt。
+// 功能：释放 tty 锁：校验 magic 后释放 tty->legacy_mutex 并 tty_kref_put 减少引用
 // 名称：tty_unlock
 // 地址：0xc0558d64
 // 组件：Linux

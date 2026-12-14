@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BleStartAdv：初始化、分配或创建对象并建立所需关联；调用 spbt::SPBlueToothImpl::BleStartAdv、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BleStartAdv"，根据条件分支处理，返回处理结果。
 // 名称：BleStartAdv
 // 地址：0x368bc
 // 组件：libspbluetooth.so

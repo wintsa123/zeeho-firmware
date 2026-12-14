@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memmove、FUN_00011e34、strlen、malloc、strcpy，使用字符串 "memory - glo"，并访问全局量 DAT_0003f168，根据条件分支处理。
 // 名称：FUN_00011f80
 // 地址：0x11f80
 // 组件：unzip

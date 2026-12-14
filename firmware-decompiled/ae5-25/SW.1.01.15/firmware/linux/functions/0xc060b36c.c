@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hidinput_locate_usage 的调用。
+// 功能：实现 input_dev 的 getkeycode 回调：把 scancode 解析为 keycode、usage 和类型信息，没有对应项时返回 -EINVAL。
 // 名称：hidinput_getkeycode
 // 地址：0xc060b36c
 // 组件：Linux

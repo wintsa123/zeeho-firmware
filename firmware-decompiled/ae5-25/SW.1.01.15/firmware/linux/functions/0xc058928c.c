@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtol、mutex_lock 的调用。
+// 功能：设置设备自动挂起延迟：kstrtol 解析毫秒值，在设备锁内调用 pm_runtime_set_autosuspend_delay 并更新定时器。
 // 名称：autosuspend_delay_ms_store
 // 地址：0xc058928c
 // 组件：Linux

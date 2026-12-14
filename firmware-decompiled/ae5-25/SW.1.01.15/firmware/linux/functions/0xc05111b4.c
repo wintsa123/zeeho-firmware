@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_shash、printk 的调用。
+// 功能：初始化 DRBG 的 hash 内核对象：按 drbg 配置的算法名分配 shash tfm，分配内部 hash 结构并根据 HMAC/普通模式设置回调，失败时 printk 错误并销毁 tfm。
 // 名称：drbg_init_hash_kernel
 // 地址：0xc05111b4
 // 组件：Linux

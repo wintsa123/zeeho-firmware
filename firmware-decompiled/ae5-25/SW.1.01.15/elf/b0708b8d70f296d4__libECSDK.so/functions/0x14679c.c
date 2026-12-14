@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 mDNSInterface_addtxt_item：处理相关业务逻辑；调用 strlen、memcpy，操作全局量 DAT_003635c8、DAT_003634b0，根据条件分支处理，返回处理结果。
 // 名称：mDNSInterface_addtxt_item
 // 地址：0x14679c
 // 组件：libECSDK.so

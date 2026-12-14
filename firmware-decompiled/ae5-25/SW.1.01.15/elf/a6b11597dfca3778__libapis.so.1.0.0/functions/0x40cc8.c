@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode、QtPrivate::RefCount::ref 的调用。
+// 功能：AudioControlPrivate::trackNameFromSpToQt()：在 (this+0x1c) 的 QHash<QString,QString> 中按 QString 键遍历查找节点，找到则把对应值 QString 写入 param_2，未找到输出空串。
 // 名称：trackNameFromSpToQt
 // 地址：0x40cc8
 // 组件：libapis.so.1.0.0

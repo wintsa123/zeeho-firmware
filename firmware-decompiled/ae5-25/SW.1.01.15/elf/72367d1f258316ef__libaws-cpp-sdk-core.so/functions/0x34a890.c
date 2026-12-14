@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：全局 iostream 初始化桩：在 (param_1==1 && param_2==0xffff) 时构造静态 Base64 初始化对象并注册 __aeabi_atexit 析构。
 // 名称：FUN_0034a890
 // 地址：0x34a890
 // 组件：libaws-cpp-sdk-core.so

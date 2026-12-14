@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_recount_segments、bio_phys_segments 的调用。
+// 功能：检查并准备头合并：验证向前合并后的总长度、段边界和最大段数，必要时重新计算段数，返回是否允许合并。
 // 名称：ll_front_merge_fn
 // 地址：0xc051f4a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：读取 GPIO 逻辑电平（原子上下文可用）：desc 空返回 0，IS_ERR 返回原错误并 printk；chip 无效返回 -EINVAL，芯片已移除 dev_warn 返回 0；若芯片需睡眠标记(+0x4c) 非 0 则 warn_slowpath_null（gpiolib.c:0x998）；无 get 回调(+0x24) 返回 -EIO；调用后按 desc 的 active-low 标志（bit6）归一化 0/1，置位时取反。
 // 名称：gpiod_get_value
 // 地址：0xc0546be8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init、klist_next 的调用。
+// 功能：按匹配函数查找设备的子设备，命中后增加其 kobject 引用并返回。
 // 名称：device_find_child
 // 地址：0xc05831f4
 // 组件：Linux

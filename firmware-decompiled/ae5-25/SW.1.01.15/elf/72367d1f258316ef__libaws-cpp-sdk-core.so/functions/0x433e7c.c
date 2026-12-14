@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：向动态数组指定下标写入元素：aws_array_list_ensure_capacity 扩容后按 item_size 将 param_2 复制到数据区，下标达到末尾时调用 FUN_00433ba0 扩展长度，成功返回 0、失败返回 -1
 // 名称：FUN_00433e7c
 // 地址：0x433e7c
 // 组件：libaws-cpp-sdk-core.so

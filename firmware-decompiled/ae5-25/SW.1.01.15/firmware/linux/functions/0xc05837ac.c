@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回设备的驱动程序/总线/类名称字符串，用于日志前缀：优先 dev->driver->name，其次 bus->name、class->name。
 // 名称：dev_driver_string
 // 地址：0xc05837ac
 // 组件：Linux

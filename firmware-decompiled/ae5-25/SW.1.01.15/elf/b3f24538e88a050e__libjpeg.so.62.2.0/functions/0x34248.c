@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、VectorAdd 的调用。
+// 功能：实现 jpeg_idct_5x5：处理相关业务逻辑；调用 VectorMultiply、VectorAdd、VectorSub、VectorShiftLeft、VectorMultiplyAccumulate，读写参数对象字段。
 // 名称：jpeg_idct_5x5
 // 地址：0x34248
 // 组件：libjpeg.so.62.2.0

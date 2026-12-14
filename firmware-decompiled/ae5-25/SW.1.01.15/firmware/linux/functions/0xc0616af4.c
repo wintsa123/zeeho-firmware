@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_alloc、sock_release 的调用。
+// 功能：内核 accept：为监听 socket 分配新的 socket inode，继承类型，调用 ops->accept 建立连接，成功复制 ops 并增加模块引用；失败释放新 socket。
 // 名称：kernel_accept
 // 地址：0xc0616af4
 // 组件：Linux

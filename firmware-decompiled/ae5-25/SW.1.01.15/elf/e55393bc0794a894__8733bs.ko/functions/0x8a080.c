@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memset 的调用。
+// 功能：实现 rtw_mp_rate：处理相关业务逻辑；调用 printk、len、RTW_IWD_MAX_LEN、_rtw_memset、CARRY4，使用字符串 "%s%sRTW: ERROR %s : iw data len(%u) > RTW_IWD…"，并访问全局量 LAB_0008a382，根据条件分支处理。
 // 名称：rtw_mp_rate
 // 地址：0x8a080
 // 组件：8733bs.ko

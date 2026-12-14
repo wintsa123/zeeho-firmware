@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_options_validate_proxy_configuration 的调用。
+// 功能：验证代理配置并按连接类型发起连接：校验通过后解析连接类型，类型 1 调用非隧道代理连接，类型 2 调用隧道代理连接，其他类型抛出错误 0x25；校验失败返回 -1
 // 名称：FUN_00449d98
 // 地址：0x449d98
 // 组件：libaws-cpp-sdk-core.so

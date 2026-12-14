@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSignerByName、Utils::Logging::GetLogSystem 的调用。
+// 功能：检查签名失败响应的 Date/X-Amz-Date 头，计算与本地时钟偏差并重新调整签名器时钟、追加时钟偏差告警日志。
 // 名称：AdjustClockSkew
 // 地址：0x3946bc
 // 组件：libaws-cpp-sdk-core.so

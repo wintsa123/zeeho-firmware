@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kmem_cache_alloc 的调用。
+// 功能：投递 serio 异步事件：关中断下分配事件节点（失败回退栈式处理），按需 try_module_get，挂入全局事件链表并 queue_work_on 调度。
 // 名称：serio_queue_event
 // 地址：0xc05e3804
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMutex::unlock 的调用。
+// 功能：实现 actMessage：输出日志或调试信息；调用 QFunnyPlayerSession::actMessage、QMessageLogger::debug、s、QMutex::unlock、QVariant::userType，使用字符串 "default"，并访问全局量 LAB_0001e14a，按多分支选择处理路径。
 // 名称：actMessage
 // 地址：0x1de84
 // 组件：libfunnyutil.so.1.0.0

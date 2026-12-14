@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 _gfortran_internal_pack：转换、编码或序列化数据；调用 FUN_000229a8、memcpy，操作全局量 LAB_00069424、LAB_0006933c，按多分支选择处理路径，包含循环遍历。
 // 名称：_gfortran_internal_pack
 // 地址：0xa283c
 // 组件：libgfortran.so.5.0.0

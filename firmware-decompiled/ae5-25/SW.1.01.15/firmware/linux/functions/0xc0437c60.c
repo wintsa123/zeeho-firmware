@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_cfs_rq_runtime、update_curr 的调用。
+// 功能：fair 类选择下一个任务：处理 cfs_rq 限流，沿任务组链下行找到最左调度实体，用 put_prev_entity 归还 prev、set_next_entity 设置 next，并更新 curr 后返回对应任务。
 // 名称：pick_next_task_fair
 // 地址：0xc0437c60
 // 组件：Linux

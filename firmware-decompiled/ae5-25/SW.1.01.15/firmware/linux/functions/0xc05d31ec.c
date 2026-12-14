@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var、dev_err 的调用。
+// 功能：生成 UDC 设备 uevent 环境变量：添加 USB_UDC_NAME，若已绑定驱动再添加 USB_UDC_DRIVER。
 // 名称：usb_udc_uevent
 // 地址：0xc05d31ec
 // 组件：Linux

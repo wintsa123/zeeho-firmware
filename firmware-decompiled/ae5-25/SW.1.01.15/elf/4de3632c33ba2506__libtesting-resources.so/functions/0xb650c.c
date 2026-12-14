@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、allocator 的调用。
+// 功能：解析含 @D/@R/@G/@Y/@ 颜色控制符的文本并以相应颜色分段输出。
 // 名称：FUN_000b650c
 // 地址：0xb650c
 // 组件：libtesting-resources.so

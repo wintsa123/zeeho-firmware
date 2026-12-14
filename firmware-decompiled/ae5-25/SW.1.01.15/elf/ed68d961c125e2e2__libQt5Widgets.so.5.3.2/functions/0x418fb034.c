@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTabBar::documentMode 的调用。
+// 功能：实现 documentMode：处理相关业务逻辑；调用 QTabWidget::documentMode、QTabBar::documentMode，返回处理结果。
 // 名称：documentMode
 // 地址：0x418fb034
 // 组件：libQt5Widgets.so.5.3.2

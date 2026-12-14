@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、QString::QString 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001b1b8、FUN_0001c0ba、__aeabi_uidivmod、FUN_0001b190、FUN_0001c81c，操作全局量 LAB_0001c3c4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001c36c
 // 地址：0x1c36c
 // 组件：libqdirectfb.so

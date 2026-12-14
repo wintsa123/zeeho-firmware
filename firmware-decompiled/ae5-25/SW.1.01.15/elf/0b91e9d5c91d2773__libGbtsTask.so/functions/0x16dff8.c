@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
+// 功能：实现 CsrBtAvrcpCtInitiateImagingConnection：处理相关业务逻辑；调用 CsrPmemAlloc、CsrSchedTaskQueueGet、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtInitiateImagingConnection
 // 地址：0x16dff8
 // 组件：libGbtsTask.so

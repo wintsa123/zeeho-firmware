@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jdiv_round_up、jinit_upsampler 的调用。
+// 功能：实现 jpeg_crop_scanline：处理相关业务逻辑；调用 FUN_00044418、jdiv_round_up、jinit_upsampler，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_crop_scanline
 // 地址：0x2399c
 // 组件：libjpeg.so.62.2.0

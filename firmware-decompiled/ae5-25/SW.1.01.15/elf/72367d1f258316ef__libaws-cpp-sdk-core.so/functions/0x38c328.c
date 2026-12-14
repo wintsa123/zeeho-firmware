@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、__assert_fail 的调用。
+// 功能：加锁后将组件以名称/指针登记到全局注册表 map，重复名称按覆盖/拒绝规则处理。
 // 名称：RegisterComponent
 // 地址：0x38c328
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kobject_put 的调用。
+// 功能：动态分配 cdev 的释放回调：从 cdev->list 摘除所有分区项并清零，kfree 释放 cdev 对象，kobject_put 释放其 kobject
 // 名称：cdev_dynamic_release
 // 地址：0xc0495140
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：Mask_makeMask：掩码号<8 时按 width*width 分配矩阵，从表 DAT_02126d00 取对应掩码函数处理，再写格式信息，返回新矩阵；否则 errno=22 返回 NULL。
 // 名称：Mask_makeMask
 // 地址：0x179ae6
 // 组件：libdashclustoractivity.so

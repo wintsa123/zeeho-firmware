@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建 STS Web Identity 凭据提供者：加载参数后初始化提供者基类，按 region/TLS 上下文初始化 TLS 连接选项与 server name，创建 HTTP 连接管理器及重试策略，保存 role_arn、token 文件与 session name 字符串，失败销毁并返回空。
 // 名称：aws_credentials_provider_new_sts_web_identity
 // 地址：0x41c238
 // 组件：libaws-cpp-sdk-core.so

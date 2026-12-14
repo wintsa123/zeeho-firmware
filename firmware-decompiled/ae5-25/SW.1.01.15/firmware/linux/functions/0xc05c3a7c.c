@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的归还路径（usb_autopm_put_interface_async），调用 __pm_runtime_idle。
+// 功能：接口级异步自动挂起：递减使用计数后以 RPM_ASYNC 标志触发 __pm_runtime_idle。
 // 名称：usb_autopm_put_interface_async
 // 地址：0xc05c3a7c
 // 组件：Linux

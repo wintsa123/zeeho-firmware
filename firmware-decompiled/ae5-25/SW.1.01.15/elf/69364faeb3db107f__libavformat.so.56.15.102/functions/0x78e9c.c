@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl64 的调用。
+// 功能：实现 ff_socket_nonblock：处理相关业务逻辑；调用 fcntl64，根据条件分支处理。
 // 名称：ff_socket_nonblock
 // 地址：0x78e9c
 // 组件：libavformat.so.56.15.102

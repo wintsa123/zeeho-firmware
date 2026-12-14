@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorTables 的调用。
+// 功能：实现 STLDeleteContainerPointers<__gnu_cxx::__normal_iterator<google::protobuf::FileDescriptorTables**,…：清理、释放相关资源或注销对象；调用 std::allocator<google::protobuf::FileDescriptorTables*> > > >、std::allocator<google::protobuf::FileDescriptorTables*>>>>、FileDescriptorTa…
 // 名称：STLDeleteContainerPointers<__gnu_cxx::__normal_iterator<google::protobuf::FileDescriptorTables**,std::vector<google::protobuf::FileDescriptorTables*,std::allocator<google::protobuf::FileDescriptorTables*>>>>
 // 地址：0x6d428
 // 组件：libprotobuf.so.8.0.0

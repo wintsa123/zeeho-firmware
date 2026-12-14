@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、inet6_del_protocol 的调用。
+// 功能：注销IPv6 xfrm协议：加锁清除handler、inet6_del_protocol并synchronize_net后解锁。
 // 名称：xfrm6_protocol_deregister
 // 地址：0xc06bbedc
 // 组件：Linux

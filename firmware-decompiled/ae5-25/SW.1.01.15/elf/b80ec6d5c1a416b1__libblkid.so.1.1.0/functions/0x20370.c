@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_partlist_numof_partitions、blkid_partlist_get_partition 的调用。
+// 功能：实现 blkid_partlist_get_partition_by_partno：查询、读取或获取所需数据；调用 blkid_partlist_numof_partitions、blkid_partlist_get_partition、blkid_partition_get_partno，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：blkid_partlist_get_partition_by_partno
 // 地址：0x20370
 // 组件：libblkid.so.1.1.0

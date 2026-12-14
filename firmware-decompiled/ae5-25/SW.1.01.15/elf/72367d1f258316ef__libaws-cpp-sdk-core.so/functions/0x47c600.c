@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用 RSA 公钥加密输入并输出密文
 // 名称：FUN_0047c600
 // 地址：0x47c600
 // 组件：libaws-cpp-sdk-core.so

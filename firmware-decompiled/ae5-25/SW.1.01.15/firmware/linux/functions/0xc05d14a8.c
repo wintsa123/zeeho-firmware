@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou8 的调用。
+// 功能：configfs 写设备描述符 bDeviceSubClass：解析 u8 并写入 gadget 设备描述符偏移 0x27e 字段。
 // 名称：gadget_dev_desc_bDeviceSubClass_store
 // 地址：0xc05d14a8
 // 组件：Linux

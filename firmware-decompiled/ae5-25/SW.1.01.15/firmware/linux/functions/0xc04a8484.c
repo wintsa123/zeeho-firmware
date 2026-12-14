@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree、kfree 的调用。
+// 功能：seq_file 释放回调：取出 file->private_data 的 seq_file，kvfree 其缓冲区后 kfree seq_file 本体
 // 名称：seq_release
 // 地址：0xc04a8484
 // 组件：Linux

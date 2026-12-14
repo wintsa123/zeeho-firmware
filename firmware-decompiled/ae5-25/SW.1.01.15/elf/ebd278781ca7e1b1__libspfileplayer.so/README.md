@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 286 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 125 · 已解释 0 · 剩余疑点 125
+正文 286 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 125 · 已解释 0 · 剩余疑点 125
 
 原件路径 `filesystems/spsdk/lib/libspfileplayer.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · readyToRun、PE\_Open、PE\_Play。以下功能依据静态注释推断。
+共享库 · PE\_FILE\_SetTSPLDRVInfo、PE\_ResumeGoto、RegisterCallback。以下功能依据静态注释推断。
 
-- [0x18cf4](functions/0x18cf4.c) 直接返回常量 0。
-- [0x18cf8](functions/0x18cf8.c) 通过表中偏移 0x24 处的函数指针转发调用。
-- [0x18d00](functions/0x18d00.c) 通过表中偏移 0x28 处的函数指针转发调用。
+- [0x18fe2](functions/0x18fe2.c) 实现 PE\_FILE\_SetTSPLDRVInfo：设置、写入或发送数据；调用 spfileplayer::SPFilePlayerImpl::PE\_FILE\_SetTSPLDRVInfo，读写参数对象字段，返回处理结果。
+- [0x190f0](functions/0x190f0.c) 实现 PE\_ResumeGoto：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::PE\_ResumeGoto，读写参数对象字段，返回处理结果。
+- [0x19144](functions/0x19144.c) 实现 RegisterCallback：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，返回处理结果。
 
 ## 调用线索
 

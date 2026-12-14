@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ifa_byprefix、printk 的调用。
+// 功能：接口添加地址时加入路由：在local表插入本地地址路由，并对广播/网络地址调用fib_magic添加直连与广播路由。
 // 名称：fib_add_ifaddr
 // 地址：0xc067d958
 // 组件：Linux

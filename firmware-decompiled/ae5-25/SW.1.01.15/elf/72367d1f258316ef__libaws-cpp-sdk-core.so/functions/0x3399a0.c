@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：仅调用红黑树节点值的析构函数（销毁 pair<int_const,Aws::Monitoring::HttpClientMetricsType>）
 // 名称：_M_destroy_node
 // 地址：0x3399a0
 // 组件：libaws-cpp-sdk-core.so

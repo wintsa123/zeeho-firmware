@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报车辆位置事件（type 0），携带时间戳与六个浮点坐标/姿态分量。
 // 名称：uploadLocation
 // 地址：0x56cb8
 // 组件：libECSDKFramework.so

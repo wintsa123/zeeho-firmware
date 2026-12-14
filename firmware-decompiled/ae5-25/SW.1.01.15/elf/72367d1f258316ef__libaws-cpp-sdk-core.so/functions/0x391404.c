@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::pptr、std::streambuf::pbase 的调用。
+// 功能：将 streambuf put 区已写入但未提交的数据加锁移入内部共享缓冲/队列并更新写指针。
 // 名称：FlushPutArea
 // 地址：0x391404
 // 组件：libaws-cpp-sdk-core.so

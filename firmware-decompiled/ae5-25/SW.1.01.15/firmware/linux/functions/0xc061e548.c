@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、pskb_expand_head 的调用。
+// 功能：向 skb 压入 VLAN 标签：必要时扩展头部并把原 MAC 头后移，插入协议类型与标签字段，重算校验和（csum_partial）并处理嵌套标签的协议字段。
 // 名称：skb_vlan_push
 // 地址：0xc061e548
 // 组件：Linux

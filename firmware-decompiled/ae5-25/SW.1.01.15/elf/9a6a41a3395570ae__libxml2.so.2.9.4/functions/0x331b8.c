@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericErrorContext、__xmlGenericError 的调用。
+// 功能：实现 xmlSetGenericErrorFunc：输出日志或调试信息；调用 __xmlGenericErrorContext、__xmlGenericError，根据条件分支处理。
 // 名称：xmlSetGenericErrorFunc
 // 地址：0x331b8
 // 组件：libxml2.so.2.9.4

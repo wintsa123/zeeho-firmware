@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_binder_transaction、seq_printf 的调用。
+// 功能：按类型打印 binder work 内容：事务、事务完成、节点工作、死亡通知等。
 // 名称：print_binder_work
 // 地址：0xc060e2c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41f9d844。
+// 功能：ModuleProperty::getDependName：返回依赖模块名列表 QSharedPointer<QStringList>（this+4），并递增引用计数。
 // 名称：getDependName
 // 地址：0x41f9d85a
 // 组件：libappframework.so.1.0.0

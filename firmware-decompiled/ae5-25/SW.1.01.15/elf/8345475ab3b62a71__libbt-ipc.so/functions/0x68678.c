@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_release_audio_connection 的调用。
+// 功能：请求释放 HFP 服务级连接：先请求释放音频，再按当前状态把状态置为 0/0x1a/0x18 以进入断开流程。
 // 名称：hfp_release_service_level_connection
 // 地址：0x68678
 // 组件：libbt-ipc.so

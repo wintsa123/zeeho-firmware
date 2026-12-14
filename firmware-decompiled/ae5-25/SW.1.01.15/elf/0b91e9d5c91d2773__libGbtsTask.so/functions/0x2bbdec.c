@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtBdAddrEq 的调用。
+// 功能：实现 sokcet_on_spp_connected：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtBdAddrEq、__stack_chk_fail，使用字符串 "connectedind spp_id:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：sokcet_on_spp_connected
 // 地址：0x2bbdec
 // 组件：libGbtsTask.so

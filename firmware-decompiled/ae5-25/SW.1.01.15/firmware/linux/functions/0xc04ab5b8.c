@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trylock_super、writeback_sb_inodes 的调用。
+// 功能：遍历 wb 的 inode 队列并按超级块批量写回：取队列头 inode 所属 sb，trylock_super 成功后调用 writeback_sb_inodes 批量写回并 up_read 释放锁；失败则将该 inode redirty_tail 后继续；累计写回数量，达到 wbc->nr_to_write 上限或队列空时返回。
 // 名称：__writeback_inodes_wb
 // 地址：0xc04ab5b8
 // 组件：Linux

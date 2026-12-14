@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：实现 driver_bt_vendor_download_patch：处理相关业务逻辑；调用 driver_get_log_level、fprintf，使用字符串 "[GOC-D] patch by vendor%s"，并访问全局量 DAT_00143ba0，根据条件分支处理。
 // 名称：driver_bt_vendor_download_patch
 // 地址：0x28fac
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __open_nocancel、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __open_nocancel、coprocessor_movefromRt、__read_nocancel、__close_nocancel、strtol，使用字符串 "/proc/sys/crypto/fips_enabled"，并访问全局量 DAT_000270c8，根据条件分支处理。
 // 名称：FUN_00010ad4
 // 地址：0x10ad4
 // 组件：libcrypt-2.30.so

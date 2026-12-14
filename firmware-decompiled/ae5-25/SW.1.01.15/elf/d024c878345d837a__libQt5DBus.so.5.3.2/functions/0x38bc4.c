@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_ref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00038074、operator_new、dbus_message_ref、FUN_00022eda、FUN_00038064，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00038bc4
 // 地址：0x38bc4
 // 组件：libQt5DBus.so.5.3.2

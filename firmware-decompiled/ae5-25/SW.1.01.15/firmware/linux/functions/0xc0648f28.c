@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_family_find_byname、mutex_unlock 的调用。
+// 功能：处理 CTRL_CMD_GETFAMILY 请求：按名称或 id 查找家族，未找到时通过 request_module 尝试加载对应模块，再调用 ctrl_build_family_msg 构造响应并 netlink_unicast 回复。
 // 名称：ctrl_getfamily
 // 地址：0xc0648f28
 // 组件：Linux

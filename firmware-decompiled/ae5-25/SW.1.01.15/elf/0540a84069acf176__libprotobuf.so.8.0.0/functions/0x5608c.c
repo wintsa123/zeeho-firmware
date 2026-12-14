@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 SetRepeatedUInt32：设置、写入或发送数据；调用 google::protobuf::internal::ExtensionSet::SetRepeatedUInt32、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set.cc"，并访问全局量 LAB_000560ec，根据条件分支处理。
 // 名称：SetRepeatedUInt32
 // 地址：0x5608c
 // 组件：libprotobuf.so.8.0.0

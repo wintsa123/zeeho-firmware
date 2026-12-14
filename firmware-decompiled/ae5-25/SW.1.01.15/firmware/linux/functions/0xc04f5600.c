@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的载入路径（yaffs_oh_size_load），调用 yaffs_do_endian_u32。
+// 功能：在对象头结构体中填入 64 位文件大小：把低/高 32 位分别写到 obj+0x124 与 obj+0x1f0，按需调用端序转换。
 // 名称：yaffs_oh_size_load
 // 地址：0xc04f5600
 // 组件：Linux

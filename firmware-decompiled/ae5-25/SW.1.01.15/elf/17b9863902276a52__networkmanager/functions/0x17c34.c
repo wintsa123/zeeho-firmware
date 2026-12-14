@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、sp、FUN_0001787c、android::RefBase::~RefBase，操作全局量 PTR_FUN_00017c34_1_0003d754、PTR_LAB_00017c3c_1_0003d780，读写参数对象字段，返回处理结果。
 // 名称：FUN_00017c34
 // 地址：0x17c34
 // 组件：networkmanager

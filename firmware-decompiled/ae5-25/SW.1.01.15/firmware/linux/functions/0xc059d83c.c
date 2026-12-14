@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、disableIRQinterrupts 的调用。
+// 功能：写事件属性：0/1 清/置 sdev 事件位图中的 thin provisioning soft threshold 位（bit4）。
 // 名称：sdev_store_evt_soft_threshold_reached
 // 地址：0xc059d83c
 // 组件：Linux

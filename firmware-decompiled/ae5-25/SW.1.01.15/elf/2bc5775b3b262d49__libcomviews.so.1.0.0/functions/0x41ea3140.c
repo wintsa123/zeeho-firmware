@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOfDevId、SetupDevicesModel::setLightIndex 的调用。
+// 功能：当前设备变更时按设备 ID 查找索引，更新设备模型高亮项并记录当前索引。
 // 名称：curDeviceChanged
 // 地址：0x41ea3140
 // 组件：libcomviews.so.1.0.0

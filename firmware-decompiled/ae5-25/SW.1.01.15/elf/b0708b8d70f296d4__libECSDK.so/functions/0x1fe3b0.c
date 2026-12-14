@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_EX_DATA_free_all_data 的调用。
+// 功能：实现 EC_GROUP_copy：复制、移动或整理数据；调用 ERR_put_error、EC_EX_DATA_free_all_data、EC_EX_DATA_set_data、BN_MONT_CTX_new、BN_MONT_CTX_copy，使用字符串 "ec_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：EC_GROUP_copy
 // 地址：0x1fe3b0
 // 组件：libECSDK.so

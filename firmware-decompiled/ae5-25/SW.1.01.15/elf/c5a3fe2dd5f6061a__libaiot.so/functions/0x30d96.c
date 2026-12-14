@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_read_binary、mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_mpi_fill_random：处理相关业务逻辑；调用 mbedtls_mpi_read_binary、mbedtls_platform_zeroize，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_mpi_fill_random
 // 地址：0x30d96
 // 组件：libaiot.so

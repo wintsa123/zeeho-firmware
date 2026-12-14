@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、ConnectToHost 的调用。
+// 功能：SimpleUDP::SendData：若对象尚未标记为已连接（偏移 4 的标志不等于 1），先用保存的主机名与端口调用 ConnectToHost，再对底层 fd 执行 send。
 // 名称：SendData
 // 地址：0x33d410
 // 组件：libaws-cpp-sdk-core.so

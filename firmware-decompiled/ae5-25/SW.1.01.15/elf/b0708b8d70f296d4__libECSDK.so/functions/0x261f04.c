@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::wstring::wstring 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、std::__facet_shims::__money_get<wchar_t>、std::__throw_logic_error、std::wstring::wstring、std::wstring::swap，使用字符串 "uninitialized __any_string"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00261f04
 // 地址：0x261f04
 // 组件：libECSDK.so

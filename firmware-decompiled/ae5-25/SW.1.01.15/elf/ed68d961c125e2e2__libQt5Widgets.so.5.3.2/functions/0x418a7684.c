@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon、QIcon 的调用。
+// 功能：实现 unpolish：处理相关业务逻辑；调用 QCommonStyle::unpolish、QIcon::QIcon、QIcon::~QIcon、QStyle::polish，读写参数对象字段，返回处理结果。
 // 名称：unpolish
 // 地址：0x418a7684
 // 组件：libQt5Widgets.so.5.3.2

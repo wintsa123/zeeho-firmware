@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、hrtimer_active 的调用。
+// 功能：计算 POSIX timer 的剩余时间：激活时用 hrtimer_forward 计算到期并转换为 timespec 写回
 // 名称：common_timer_get
 // 地址：0xc0445ed0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x18 处的函数指针间接调用。
+// 功能：composite 时钟的 is_enabled 回调：组装 gate hw 后调用 gate_ops->is_enabled
 // 名称：clk_composite_is_enabled
 // 地址：0xc05504a4
 // 组件：Linux

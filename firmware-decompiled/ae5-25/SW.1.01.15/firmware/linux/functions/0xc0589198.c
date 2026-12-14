@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出设备自动挂起延迟（毫秒）到 sysfs。
 // 名称：autosuspend_delay_ms_show
 // 地址：0xc0589198
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000150d4、QListData::dispose，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000153c0
 // 地址：0x153c0
 // 组件：libqtmedia_audioengine.so

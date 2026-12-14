@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) unsigned char 连续存储执行 std::_Destroy 清理（平凡析构类型无逐个析构操作）并返回结束迭代器。
 // 名称：_Destroy<unsigned_char*,unsigned_char>
 // 地址：0x36395c
 // 组件：libaws-cpp-sdk-core.so

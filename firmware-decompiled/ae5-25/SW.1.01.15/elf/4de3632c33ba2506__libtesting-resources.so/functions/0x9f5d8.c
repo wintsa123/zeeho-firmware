@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Environment::GetEnv_abi_cxx11_、std::__cxx11::string::c_str 的调用。
+// 功能：保存环境变量当前值：读取指定变量并把它以 (名称,值) 追加到全局保存向量。
 // 名称：SaveEnvironmentVariable
 // 地址：0x9f5d8
 // 组件：libtesting-resources.so

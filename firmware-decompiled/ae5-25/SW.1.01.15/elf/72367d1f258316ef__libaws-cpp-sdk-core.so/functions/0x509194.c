@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析并导入对端 ECC 公钥：校验已有 EC 组参数，调用 FUN_005079e0 获取组信息，用 FUN_00507cd0 设置对端公钥点，读取其长度并依次调用 FUN_00484bca、FUN_00509b0c 保存，最后释放 EVP_PKEY。
 // 名称：FUN_00509194
 // 地址：0x509194
 // 组件：libaws-cpp-sdk-core.so

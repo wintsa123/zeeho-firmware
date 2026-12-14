@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、AEvent::findVariant 的调用。
+// 功能：ECSDKToolKitImpl::callECSDKEvent，按事件类型分发工具包请求并回调监听器。
 // 名称：callECSDKEvent
 // 地址：0x67f3c
 // 组件：libECSDKFramework.so

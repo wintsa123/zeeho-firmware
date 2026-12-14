@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_systime_to_ms 的调用。
+// 功能：实现 halbtcoutsrc_AggregationCheck：检查条件或比较数据并返回判断结果；调用 _rtw_get_current_time、_rtw_systime_to_ms、rtw_btcoex_rx_ampdu_apply，操作全局量 DAT_001cb420、LAB_000a7138，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_AggregationCheck
 // 地址：0xa70fe
 // 组件：8733bs.ko

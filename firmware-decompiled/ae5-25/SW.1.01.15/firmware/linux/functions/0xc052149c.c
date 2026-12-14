@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_mq_complete_request），调用 __blk_mq_complete_request。
+// 功能：标记 mq 请求完成：关中断原子置 COMPLETE 位，保存错误码到 rq->errors，若首次完成则进入 __blk_mq_complete_request。
 // 名称：blk_mq_complete_request
 // 地址：0xc052149c
 // 组件：Linux

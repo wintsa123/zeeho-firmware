@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 8 写入 param_2 偏移 0x70 处的操作。
+// 功能：实现 nmea_igen_rotate_reset：清理、释放相关资源或注销对象；包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：nmea_igen_rotate_reset
 // 地址：0x12944
 // 组件：libnmea.so.0.5.3

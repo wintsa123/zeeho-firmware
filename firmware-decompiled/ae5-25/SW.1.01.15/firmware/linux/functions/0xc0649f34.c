@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：netfilter logger 列表的 seq_file next 回调：64 位位置计数加一，超过 13 项返回 NULL，否则返回位置。
 // 名称：seq_next
 // 地址：0xc0649f34
 // 组件：Linux

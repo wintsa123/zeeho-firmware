@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x15 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00083ec4，使用字符串 "EAP: EAP entering state DISCARD"，读写参数对象字段。
 // 名称：FUN_0008402c
 // 地址：0x8402c
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_hal_get_trx_path 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _rtw_memset、rtw_hal_get_trx_path、printk、type、rtw_halmac_send_h2c，使用字符串 "%s%sRTW: ERROR %s: Invalid RF type(0x%x)! "，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000b6564
 // 地址：0xb6564
 // 组件：8733bs.ko

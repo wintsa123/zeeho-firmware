@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：/proc/net/pnp行输出：显示当前协议（MANUAL/RARP/DHCP/BOOTP）及服务器/启动文件信息。
 // 名称：pnp_seq_show
 // 地址：0xc0686e7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_new_null 的调用。
+// 功能：实现 X509at_add1_attr：设置、写入或发送数据；调用 ERR_put_error、OPENSSL_sk_new_null、X509_ATTRIBUTE_dup、OPENSSL_sk_push、X509_ATTRIBUTE_free，使用字符串 "crypto/x509/x509_att.c"，并访问全局量 LAB_0015a85e，根据条件分支处理。
 // 名称：X509at_add1_attr
 // 地址：0x15a814
 // 组件：libcrypto.so.1.1

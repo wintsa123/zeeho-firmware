@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 close、__errno_location、FUN_42031990、dbus_set_error，使用字符串 "Could not close fd %d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4202f2a0
 // 地址：0x4202f2a0
 // 组件：libdbus-1.so.3.8.12

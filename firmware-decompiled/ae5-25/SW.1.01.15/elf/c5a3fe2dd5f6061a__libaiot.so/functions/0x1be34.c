@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_setopt 的调用。
+// 功能：实现 aiot_ntp_setopt：处理相关业务逻辑；调用 FUN_0001bbc0、FUN_0001bc06、core_mqtt_setopt、FUN_0001bbde，操作全局量 LAB_0001bbfc_1、LAB_0001be9e，按多分支选择处理路径，读写参数对象字段。
 // 名称：aiot_ntp_setopt
 // 地址：0x1be34
 // 组件：libaiot.so

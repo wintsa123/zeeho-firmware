@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_get_index_by_OBJ、X509_NAME_get_entry 的调用。
+// 功能：实现 X509_NAME_get_text_by_OBJ：查询、读取或获取所需数据；调用 X509_NAME_get_index_by_OBJ、X509_NAME_get_entry、X509_NAME_ENTRY_get_data、memcpy，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_get_text_by_OBJ
 // 地址：0x1e66a8
 // 组件：libECSDK.so

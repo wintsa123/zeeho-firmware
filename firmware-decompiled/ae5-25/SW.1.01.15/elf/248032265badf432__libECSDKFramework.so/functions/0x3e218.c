@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::nullSingleton 的调用。
+// 功能：初始化 Json 库的 null 与 nullRef 全局单例。
 // 名称：_INIT_2
 // 地址：0x3e218
 // 组件：libECSDKFramework.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 112 · 未确认 25 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 112 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libcorkscrew.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · unwind\_backtrace\_ptrace、free\_backtrace\_symbols、add\_backtrace\_entry。以下功能依据静态注释推断。
+共享库 · unwind\_backtrace、unwind\_backtrace\_thread、get\_backtrace\_symbols。以下功能依据静态注释推断。
 
-- [0x117bc](functions/0x117bc.c) 将调用转交给 unwind\_backtrace\_ptrace\_arch，不传入参数。
-- [0x118ae](functions/0x118ae.c) 调用 free 释放堆内存。
-- [0x11960](functions/0x11960.c) 添加 backtrace\_entry。
+- [0x11640](functions/0x11640.c) 实现 unwind\_backtrace：处理相关业务逻辑；调用 acquire\_my\_map\_info\_list、init\_memory、\_Unwind\_Backtrace、release\_my\_map\_info\_list，操作全局量 LAB\_000115f8\_1，根据条件分支处理，返回处理结果。
+- [0x1168c](functions/0x1168c.c) 实现 unwind\_backtrace\_thread：处理相关业务逻辑；调用 gettid、unwind\_backtrace、memset、sigemptyset、pthread\_mutex\_lock，操作全局量 DAT\_00023124、LAB\_0001175c，根据条件分支处理，包含循环遍历。
+- [0x117c0](functions/0x117c0.c) 实现 get\_backtrace\_symbols：查询、读取或获取所需数据；调用 acquire\_my\_map\_info\_list、find\_map\_info、strdup、dladdr、demangle\_symbol\_name，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

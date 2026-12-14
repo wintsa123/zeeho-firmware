@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32 的调用。
+// 功能：实现 WriteMessage：输出日志或调试信息；调用 google::protobuf::internal::WireFormatLite::WriteMessage、io::CodedOutputStream::WriteVarint32，读写参数对象字段，返回处理结果。
 // 名称：WriteMessage
 // 地址：0x5b390
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::ExtensionSize、LogMessage::LogMessage 的调用。
+// 功能：实现 FieldSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::GeneratedMessageReflection::FieldSize、FUN_00083f14、ExtensionSet::ExtensionSize、LogMessage::LogMessage、LogMessage::~LogMessage，使用字符串 "FieldSize"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FieldSize
 // 地址：0x87a3c
 // 组件：libprotobuf.so.8.0.0

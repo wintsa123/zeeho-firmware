@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __local_bh_enable_ip、memcmp、HintPreloadData、ExclusiveAccess、hasExclusiveAccess，使用字符串 "%s%sRTW: NAT25: Lookup M:%02x%02x%02x%02x%02x…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005e90c
 // 地址：0x5e90c
 // 组件：8733bs.ko

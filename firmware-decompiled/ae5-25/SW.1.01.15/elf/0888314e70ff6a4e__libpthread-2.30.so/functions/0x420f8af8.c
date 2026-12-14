@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_420ffc30，使用字符串 "type == PTHREAD_MUTEX_ERRORCHECK_NP"，并访问全局量 DAT_421122cc，按多分支选择处理路径。
 // 名称：FUN_420f8af8
 // 地址：0x420f8af8
 // 组件：libpthread-2.30.so

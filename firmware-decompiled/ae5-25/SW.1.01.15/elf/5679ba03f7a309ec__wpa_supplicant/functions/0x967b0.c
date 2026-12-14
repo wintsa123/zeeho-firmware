@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x28 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_0009674a，使用字符串 "EAP: EAP entering state SELECT_ACTION"，并访问全局量 LAB_000967e4，根据条件分支处理。
 // 名称：FUN_000967b0
 // 地址：0x967b0
 // 组件：wpa_supplicant

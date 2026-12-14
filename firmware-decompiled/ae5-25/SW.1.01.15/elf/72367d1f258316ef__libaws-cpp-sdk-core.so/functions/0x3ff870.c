@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::clear、min 的调用。
+// 功能：在 std::istream 中移动读写位置：按 seek basis 调 seekg，清除旧状态并校验结果，越界或失败时返回错误。
 // 名称：SeekImpl
 // 地址：0x3ff870
 // 组件：libaws-cpp-sdk-core.so

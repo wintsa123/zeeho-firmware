@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：关闭 loop 设备时递减引用计数；计数归零且开启 autoclear 则调用 loop_clr_fd 清理，否则按状态释放/切换。
 // 名称：lo_release
 // 地址：0xc0591848
 // 组件：Linux

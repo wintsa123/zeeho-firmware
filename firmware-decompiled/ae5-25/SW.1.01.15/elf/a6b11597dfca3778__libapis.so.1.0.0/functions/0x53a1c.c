@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：启用指定 Wi-Fi 接口到目标模式：若当前模式相同则仅记录 already in mode；否则在当前后端网络设备列表中查找该接口，找到且 accName 非空时调用 enableWifiState，未找到或 accName 为空则先“wifi”模式启动并暂存接口名与目标类型待后续恢复。
 // 名称：enable
 // 地址：0x53a1c
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_get_inode、simple_acl_create 的调用。
+// 功能：创建 shmem 节点：按 mode 分配 inode、设置 ACL 并实例化 dentry，更新父目录时间。
 // 名称：shmem_mknod
 // 地址：0xc04713d0
 // 组件：Linux

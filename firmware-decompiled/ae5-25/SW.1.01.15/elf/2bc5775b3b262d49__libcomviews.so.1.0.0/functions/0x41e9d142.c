@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QWidget::setGeometry 的调用。
+// 功能：重排入口图标控件：遍历入口名列表，在 QMap<QString,SpHomeIcon*> 中查找并设置每个部件几何。
 // 名称：reposWidgets
 // 地址：0x41e9d142
 // 组件：libcomviews.so.1.0.0

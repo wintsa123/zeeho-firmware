@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在模式链表中寻找最接近指定 videomode 的模式：遍历每个模式计算 |mode.xres - target.xres| + |mode.yres - target.yres| 的差值，选差值最小者；差值相同时再比较 |mode.refresh - target.refresh| 取更接近者；链表为空返回 NULL。
 // 名称：fb_find_nearest_mode
 // 地址：0xc054c0c8
 // 组件：Linux

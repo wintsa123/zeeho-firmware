@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 serialization：处理相关业务逻辑；调用 service_framework::IPCString::serialization、__android_log_print，使用字符串 "writeCString fail."，根据条件分支处理，返回处理结果。
 // 名称：serialization
 // 地址：0x16908
 // 组件：libservice_framework_2_0.so.1.0.4

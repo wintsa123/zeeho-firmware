@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_public_check：检查条件或比较数据并返回判断结果；调用 ERR_put_error，使用字符串 "crypto/evp/pmeth_gn.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_public_check
 // 地址：0x110810
 // 组件：libcrypto.so.1.1

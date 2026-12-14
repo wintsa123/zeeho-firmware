@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 webinspector_receive：查询、读取或获取所需数据；操作全局量 LAB_00017600。
 // 名称：webinspector_receive
 // 地址：0x1df9c
 // 组件：libimobiledevice.so

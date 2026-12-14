@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_resource 的调用。
+// 功能：请求资源区域：调用 __request_resource 插入到给定父资源下，失败返回 -EBUSY。
 // 名称：request_resource
 // 地址：0xc0421818
 // 组件：Linux

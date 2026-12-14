@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtol、dev_err 的调用。
+// 功能：处理传感器校准命令：解码低 4 位命令，0 调 calibrate 回调；1-9 按索引写校准参数表；10 调 write_cal_params 提交，其余非法。
 // 名称：sensors_calibrate_store
 // 地址：0xc061378c
 // 组件：Linux

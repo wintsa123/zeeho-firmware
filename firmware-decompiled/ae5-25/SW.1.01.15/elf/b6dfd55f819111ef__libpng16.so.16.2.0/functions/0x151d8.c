@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_header_ver、png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_get_header_ver、FUN_00017224、png_warning，使用字符串 "Application built with libpng-"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000151d8
 // 地址：0x151d8
 // 组件：libpng16.so.16.2.0

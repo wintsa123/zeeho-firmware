@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_mod_get、__crypto_alloc_tfm 的调用。
+// 功能：初始化 skcipher tfm：若算法为模板类型则获取模块并创建底层算法实例，否则直接沿用；随后设置 exit 回调并返回。
 // 名称：crypto_skcipher_init_tfm
 // 地址：0xc0508254
 // 组件：Linux

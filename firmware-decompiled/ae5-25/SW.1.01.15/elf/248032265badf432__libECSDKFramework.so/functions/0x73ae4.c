@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::CZString::data 的调用。
+// 功能：ValueIteratorBase::memberName：返回当前节点 key 的 C 字符串数据指针，非字符串键（数组索引）时返回空字符串。
 // 名称：memberName
 // 地址：0x73ae4
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：实现 mbedtls_debug_print_msg：输出日志或调试信息；调用 vsnprintf、FUN_000236d8，操作全局量 DAT_00053738，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_debug_print_msg
 // 地址：0x23850
 // 组件：libaiot.so

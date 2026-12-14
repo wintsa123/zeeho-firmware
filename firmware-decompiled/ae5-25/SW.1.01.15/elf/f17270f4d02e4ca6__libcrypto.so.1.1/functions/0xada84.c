@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_get_word、BN_cmp 的调用。
+// 功能：实现 DH_get_nid：查询、读取或获取所需数据；调用 BN_get_word、BN_cmp、BN_dup、BN_rshift1、BN_free，操作全局量 DAT_001c6b0c、DAT_001c6af8，根据条件分支处理，读写参数对象字段。
 // 名称：DH_get_nid
 // 地址：0xada84
 // 组件：libcrypto.so.1.1

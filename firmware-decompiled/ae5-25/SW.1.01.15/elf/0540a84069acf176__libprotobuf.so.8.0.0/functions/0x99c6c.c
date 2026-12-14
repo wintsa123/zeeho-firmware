@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TryConsumeEndOfDeclaration、TryConsume 的调用。
+// 功能：实现 SkipRestOfBlock：处理相关业务逻辑；调用 google::protobuf::compiler::Parser::SkipRestOfBlock、TryConsumeEndOfDeclaration、TryConsume、io::Tokenizer::Next，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：SkipRestOfBlock
 // 地址：0x99c6c
 // 组件：libprotobuf.so.8.0.0

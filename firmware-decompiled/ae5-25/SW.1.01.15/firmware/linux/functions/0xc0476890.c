@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ksize、kfree 的调用。
+// 功能：释放并清零内核内存：先 ksize 取大小，__memzero 擦除后 kfree。
 // 名称：kzfree
 // 地址：0xc0476890
 // 组件：Linux

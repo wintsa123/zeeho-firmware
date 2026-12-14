@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_quality_scaling、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 jpeg_quality_scaling、__isoc99_sscanf、jpeg_add_quant_table，操作全局量 DAT_000260b0、DAT_00015824，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000126c8
 // 地址：0x126c8
 // 组件：djpeg

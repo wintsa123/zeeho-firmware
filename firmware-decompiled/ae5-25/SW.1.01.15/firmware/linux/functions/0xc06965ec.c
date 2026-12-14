@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 2。
+// 功能：遍历全局 unix 套接字：按哈希桶/序号取下一个 socket 并处理并发移除。
 // 名称：unix_next_socket.constprop.0
 // 地址：0xc06965ec
 // 组件：Linux

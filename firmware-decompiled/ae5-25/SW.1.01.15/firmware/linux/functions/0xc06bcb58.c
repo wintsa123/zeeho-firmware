@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、memmove 的调用。
+// 功能：IPv6 BEET输入解封：pskb_expand_head后重排首部并恢复内层IPv6报文。
 // 名称：xfrm6_beet_input
 // 地址：0xc06bcb58
 // 组件：Linux

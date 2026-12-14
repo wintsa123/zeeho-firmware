@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、rtk_insert_fw_patch_fragment_to_linklist 的调用。
+// 功能：实现 rtk_get_fw_patch_link_list：查询、读取或获取所需数据；调用 bw_debug、rtk_insert_fw_patch_fragment_to_linklist、free，使用字符串 "rtk_get_fw_patch_link_list: fw_ver 0x%08x, f…"，并访问全局量 LAB_00018a08，按多分支选择处理路径。
 // 名称：rtk_get_fw_patch_link_list
 // 地址：0x18950
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、posix::StrError 的调用。
+// 功能：取得当前 errno 的描述字符串。
 // 名称：GetLastErrnoDescription[abi:cxx11]
 // 地址：0xa0990
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msleep、printk 的调用。
+// 功能：实现 qmi8658_acc_calibrate：处理相关业务逻辑；调用 msleep、FUN_0001007c、printk、__memzero、snprintf，使用字符串 "get_acceleration_data failed "，按多分支选择处理路径，包含循环遍历。
 // 名称：qmi8658_acc_calibrate
 // 地址：0x10288
 // 组件：qmi8658.ko

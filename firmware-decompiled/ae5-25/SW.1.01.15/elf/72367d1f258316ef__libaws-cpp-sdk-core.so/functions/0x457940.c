@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化动态数组列表并分配初始容量缓冲区
 // 名称：FUN_00457940
 // 地址：0x457940
 // 组件：libaws-cpp-sdk-core.so

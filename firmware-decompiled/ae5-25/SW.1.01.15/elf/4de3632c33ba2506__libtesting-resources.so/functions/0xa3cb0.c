@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::c_str 的调用。
+// 功能：判断路径是否以目录分隔符 '/' 结尾（gtest 的目录形式判断）。
 // 名称：IsDirectory
 // 地址：0xa3cb0
 // 组件：libtesting-resources.so

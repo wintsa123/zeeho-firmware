@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0xcc 处的函数指针间接调用。
+// 功能：连接页下键：把按键转发给内部子控件，调用其虚表偏移 0xcc 的下键处理。
 // 名称：DownOperator
 // 地址：0x14e620
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTK_btservice_thread_stop、close 的调用。
+// 功能：实现 RTK_btservice_destroyed：处理相关业务逻辑；调用 RTK_btservice_thread_stop、close、sem_destroy、pthread_mutex_lock、ListDeleteNode，操作全局量 DAT_0003d7c0，根据条件分支处理，包含循环遍历。
 // 名称：RTK_btservice_destroyed
 // 地址：0x1e89c
 // 组件：libbt-vendor.so

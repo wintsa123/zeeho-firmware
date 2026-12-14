@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00019cc2、QListData::append、FUN_0001ae4a，根据条件分支处理。
 // 名称：FUN_0001aee8
 // 地址：0x1aee8
 // 组件：libqoffscreen.so

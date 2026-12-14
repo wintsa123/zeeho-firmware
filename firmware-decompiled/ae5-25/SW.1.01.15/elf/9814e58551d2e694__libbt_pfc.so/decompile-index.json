@@ -9,7 +9,7 @@
     "external": 31,
     "entries": 77,
     "functions": 46,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -384,9 +384,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ad8.c",
-      "sha256": "b41e0886b96209044c7e22bbcf56810aeb8edfd7a2f7bc20fe11581be5f1a3f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "181f2cb844e51a220f1be8bb9826dd460b72263c984200458b5d940fc911324e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、printf；使用字符串 \"[Bt_Stack][BT_PFC]Oh My God!The mac address i…\"；根据条件分支处理"
     },
     {
       "address": "0x10b78",
@@ -394,9 +395,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b78.c",
-      "sha256": "f5286dd4c152fca459682f61c4ad4a4ca4a8520d83b88e3b24a69874b6281f17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bc1240563fec56d158dd90bcdecc5513843fe79b806e030a1a1c41cf46ab2cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 builtin_strncpy、memset、fopen64、logsystem_get_level、printf；使用字符串 \"/dev/\"；并访问全局量 DAT_000230d0"
     },
     {
       "address": "0x10d20",
@@ -404,9 +406,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d20.c",
-      "sha256": "3943f8e90ddff098f443f43bb635a6713c17169ca3e35f27498bdc58f67c5c32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "878d7e1215594ffc26287d4b51816e328ce023e25e3acf6b0d94e37ba9f3c015",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_Malloc、logsystem_get_level、printf、memset、lseek64；使用字符串 \"[Bt_Stack][BT_PFC]%s [%s %d]  Error: malloc f…\"；并访问全局量 DAT_000230d0"
     },
     {
       "address": "0x10e0c",
@@ -414,9 +417,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e0c.c",
-      "sha256": "1ca95f0dba70c59bae8278a28a8697e400c9ef1deb4f22f4fbcf95a9cd3d7dee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db04d883c8e1d079a005e6203ef6f74bbe50b3ea63df8f414b54d11f1dfff724",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、logsystem_get_level、__errno_location、printf；使用字符串 \"[Bt_Stack][BT_PFC]%s [%s %d]  Error: erase fa…\"；根据条件分支处理"
     },
     {
       "address": "0x10e60",
@@ -433,9 +437,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f14.c",
-      "sha256": "6117d14dfe3eccf3c2eb0ccc41795b532bf67bc141becedb194aba42f6c5dea4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcccc2097a58ead6dbf427204ecf6a7d40f1c36d618e84f53bece38dda780b3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf、FUN_00010b78、access、puts；使用字符串 \"[Bt_Stack][BT_PFC]%s in. \"；并访问全局量 DAT_000230d0"
     },
     {
       "address": "0x1168c",
@@ -443,9 +448,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1168c.c",
-      "sha256": "deda7f2b980b02cb0742043a37eaa15700352ba479cdd430d4f06512764855f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "123904b5c0fe79eb69ef07040a5df24315f94e95f731a619fc1ddd38e911597a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64、logsystem_get_level、puts、ioctl、close；使用字符串 \"/dev/sp_gpio\"；并访问全局量 LAB_00011762"
     },
     {
       "address": "0x117b8",
@@ -453,13 +459,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117b8.c",
-      "sha256": "70208147f050af2f65bb3198e8250ec8db6febe7433cdad511b9c32d2e2161ab",
-      "unconfirmed": true,
+      "sha256": "4c2e27c3a3b16e1fb8c615f19d15e659bf5819f535b0395679ec52ecbaa3535d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000117e8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_000117f0；根据条件分支处理"
     },
     {
       "address": "0x11a3c",

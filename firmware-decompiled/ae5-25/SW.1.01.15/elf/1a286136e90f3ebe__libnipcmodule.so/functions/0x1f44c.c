@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 4。
+// 功能：Api_VeData::api_logic_cool：把冷却液温度映射为0..6档并做目标值爬升平滑，更新 this+0x77/0x118 等状态与全局去抖标志。
 // 名称：api_logic_cool
 // 地址：0x1f44c
 // 组件：libnipcmodule.so

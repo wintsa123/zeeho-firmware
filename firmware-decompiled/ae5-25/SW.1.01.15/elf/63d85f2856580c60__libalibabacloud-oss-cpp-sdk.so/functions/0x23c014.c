@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 integral_constant::operator_cast_to_bool、_M_apply 的调用。
+// 功能：实现 __equal4<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_itera…：检查条件或比较数据并返回判断结果；调用 _M_apply、lambda、_lambda、integral_constant::operator_cast_to_bool、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>，根据条件分支…
 // 名称：__equal4<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__detail::_Backref_matcher<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__cxx11::regex_traits<char>>::_M_apply(__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>)::{lambda(char,char)#1}>
 // 地址：0x23c014
 // 组件：libalibabacloud-oss-cpp-sdk.so

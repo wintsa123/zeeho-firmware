@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_un_link 的调用。
+// 功能：实现 _IO_wdefault_finish：处理相关业务逻辑；调用 free、_IO_un_link，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_IO_wdefault_finish
 // 地址：0x41dbb320
 // 组件：libc-2.30.so

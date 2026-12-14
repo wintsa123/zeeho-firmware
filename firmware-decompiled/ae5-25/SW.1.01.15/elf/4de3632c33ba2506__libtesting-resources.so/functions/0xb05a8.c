@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出过滤后待运行测试列表的 XML 文档，遍历套件与测试并调用 OutputXmlTestInfo。
 // 名称：PrintXmlTestsList
 // 地址：0xb05a8
 // 组件：libtesting-resources.so

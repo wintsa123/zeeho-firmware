@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_msec2str、nl_dump_line 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00041728、nl_msec2str、nl_dump_line，使用字符串 "key-len %u entry-size %u last-flush %s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00041814
 // 地址：0x41814
 // 组件：libnl-route-3.so.200.26.0

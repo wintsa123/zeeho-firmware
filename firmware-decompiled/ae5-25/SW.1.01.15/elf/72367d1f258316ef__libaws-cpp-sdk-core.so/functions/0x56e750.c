@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_eq_c_str_ignore_case 的调用。
+// 功能：忽略大小写比较 aws_string 与 C 字符串：校验有效性、处理空指针边界后调用 aws_array_eq_c_str_ignore_case 返回结果。
 // 名称：aws_string_eq_c_str_ignore_case
 // 地址：0x56e750
 // 组件：libaws-cpp-sdk-core.so

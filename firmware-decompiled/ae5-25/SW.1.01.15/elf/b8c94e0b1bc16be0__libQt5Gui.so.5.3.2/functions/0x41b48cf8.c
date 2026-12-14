@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QVariant 的调用。
+// 功能：实现 styleFeaturesValue：处理相关业务逻辑；调用 QCss::Declaration::styleFeaturesValue、FUN_41b4ca50、FUN_41b4c9d0、QVariant::toString、FUN_41b46a60，操作全局量 DAT_41beea58，根据条件分支处理，包含循环遍历。
 // 名称：styleFeaturesValue
 // 地址：0x41b48cf8
 // 组件：libQt5Gui.so.5.3.2

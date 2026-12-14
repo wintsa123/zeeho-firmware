@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 控制块释放：对弱引用计数(param_1+1)deref，归零时调用控制块 +8 的删除器；再对强引用计数(param_1)deref，归零则 operator_delete 控制块。
 // 名称：FUN_00014456
 // 地址：0x14456
 // 组件：libpowermanagermodule.so

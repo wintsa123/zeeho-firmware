@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、SDC_Search_Request 的调用。
+// 功能：实现 sdp_sda_handler：处理相关业务逻辑；调用 CsrSchedMessageGet、SDC_Search_Request、SDC_Attribute_Request、SDC_Search_Attribute_Request、SDC_Open_Search_Request，按多分支选择处理路径。
 // 名称：sdp_sda_handler
 // 地址：0x257138
 // 组件：libGbtsTask.so

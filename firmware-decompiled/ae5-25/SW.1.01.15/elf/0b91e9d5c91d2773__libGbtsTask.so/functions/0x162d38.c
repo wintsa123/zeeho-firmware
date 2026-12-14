@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtAvCancelConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtBdAddrEq、CsrBtUtilSdcSearchCancel，使用字符串 "BtAvCancelConnectReqHandler"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtAvCancelConnectReqHandler
 // 地址：0x162d38
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::toHex 的调用。
+// 功能：CallInfo::slot_btphone_telphone_disconnect：仅把 QByteArray 参数转 HEX 并输出调试日志（telphone_disconnect），无其它逻辑。
 // 名称：slot_btphone_telphone_disconnect
 // 地址：0x124ed8
 // 组件：libdashclustoractivity.so

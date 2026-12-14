@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_route_output_flags、dst_release 的调用。
+// 功能：netfilter IPv6路由获取：按flowi6参数ip6_route_output_flags取dst，失败释放并返回错误。
 // 名称：nf_ip6_route
 // 地址：0xc06bbff4
 // 组件：Linux

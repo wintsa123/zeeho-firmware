@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Message::Message、testing::Message::GetString_abi_cxx11_ 的调用。
+// 功能：把 wait 状态格式化为描述文本：退出码、终止信号及 core dumped 标记。
 // 名称：FUN_000a0700
 // 地址：0xa0700
 // 组件：libtesting-resources.so

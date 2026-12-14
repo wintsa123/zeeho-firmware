@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_alloc、memcpy 的调用。
+// 功能：实现 nl_cb_clone：复制、移动或整理数据；调用 nl_cb_alloc、memcpy，根据条件分支处理，返回处理结果。
 // 名称：nl_cb_clone
 // 地址：0x1ab14
 // 组件：libnl-3.so.200.26.0

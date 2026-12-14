@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：设置 HCI 默认语音设置值，非零参数写入 HCI 栈上下文 +0x6a4 的 16 位字段。
 // 名称：hci_set_voice_setting
 // 地址：0x57a54
 // 组件：libbt-ipc.so

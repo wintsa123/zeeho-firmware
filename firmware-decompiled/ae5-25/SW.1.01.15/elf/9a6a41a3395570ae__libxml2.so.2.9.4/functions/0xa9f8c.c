@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlTextReaderQuoteChar：处理相关业务逻辑；根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：xmlTextReaderQuoteChar
 // 地址：0xa9f8c
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、avpriv_split_xiph_headers 的调用。
+// 功能：实现 av_vorbis_parse_init：解析输入并执行相应处理流程；调用 av_mallocz、avpriv_split_xiph_headers、av_log、memcmp、FUN_00374880，使用字符串 "Extradata corrupt. "，并访问全局量 DAT_005bde90，根据条件分支处理。
 // 名称：av_vorbis_parse_init
 // 地址：0x374c28
 // 组件：libavcodec.so.56.13.100

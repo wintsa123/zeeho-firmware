@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mem_is_zero、memcmp 的调用。
+// 功能：HFP HF 通用操作分发器：按操作码建立/释放服务级连接、控制音频连接、发送 AT 指令或关闭流程，并调度对应连接状态机。
 // 名称：lib_hfp_hf_general_operations
 // 地址：0x6a5c4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_sec_cam_cache：输出日志或调试信息；调用 printk、seq_printf、dump_sec_cam_ent_title、dump_sec_cam_ent，使用字符串 "%s%sRTW: SW sec cam cache: "，根据条件分支处理，包含循环遍历。
 // 名称：dump_sec_cam_cache
 // 地址：0x191d2
 // 组件：8821cs.ko

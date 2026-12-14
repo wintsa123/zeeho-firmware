@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：page cache pipe_buffer 的 release 回调：按 compound 页取得 head page，原子递减 page->_refcount(page+0x10)，若降为 0 调用 __put_page 释放页；最后清除 pipe_buffer->flags 的第 0 位(PIPE_BUF_FLAG_LRU)。
 // 名称：page_cache_pipe_buf_release
 // 地址：0xc04ac964
 // 组件：Linux

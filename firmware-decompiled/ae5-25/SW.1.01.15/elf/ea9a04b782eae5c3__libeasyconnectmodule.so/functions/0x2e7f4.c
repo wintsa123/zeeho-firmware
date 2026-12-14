@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::GetQRCodeUrlHandler：记录日志并把传入的二维码 URL 字符串赋值保存到成员 this+0x44。
 // 名称：GetQRCodeUrlHandler
 // 地址：0x2e7f4
 // 组件：libeasyconnectmodule.so

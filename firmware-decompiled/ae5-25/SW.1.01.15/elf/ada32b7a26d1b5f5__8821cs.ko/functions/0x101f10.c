@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halwifionly_phy_set_bb_reg 的调用。
+// 功能：实现 hal8821c_wifi_only_switch_antenna：处理相关业务逻辑；调用 halwifionly_phy_set_bb_reg，操作全局量 DAT_001c9305、DAT_001c9308，根据条件分支处理，读写参数对象字段。
 // 名称：hal8821c_wifi_only_switch_antenna
 // 地址：0x101f10
 // 组件：8821cs.ko

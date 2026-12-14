@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT_ram_9c007abd、DAT_ram_9c007abc，使用常量 0xfffff800、0x7ff、0x100。
 // 名称：FUN_ram_02e2e5ba
 // 地址：0x2e2e5ba
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree、kfree 的调用。
+// 功能：net 命名空间 single_open 文件的 release 回调：从 file->private_data 取 single_open 私有结构，kvfree 释放其中的数据缓冲，再分别 kfree 私有结构与辅助指针，返回 0。
 // 名称：single_release_net
 // 地址：0xc04cb920
 // 组件：Linux

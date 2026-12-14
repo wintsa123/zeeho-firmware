@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、free_percpu 的调用。
+// 功能：销毁每 CPU 目的缓存：缓存未分配时直接返回，否则释放缓存条目的 dst 引用并调用 free_percpu 回收每 CPU 内存。
 // 名称：dst_cache_destroy
 // 地址：0xc063cefc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、std::__cxx11::string::string 的调用。
+// 功能：实现 specialParameters[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::DeleteBucketTaggingRequest::specialParameters_abi_cxx11_、map、std::__cxx11::string::string、Tagging::Tags、begin，使用字符串 "tagging"，根据条件分支处理，包含循环遍历。
 // 名称：specialParameters[abi:cxx11]
 // 地址：0x1e0aa6
 // 组件：libalibabacloud-oss-cpp-sdk.so

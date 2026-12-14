@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetTimeStruct 的调用。
+// 功能：DateTime::GetMinute：调用 GetTimeStruct 获取 tm 后返回分钟字段。
 // 名称：GetMinute
 // 地址：0x340be8
 // 组件：libaws-cpp-sdk-core.so

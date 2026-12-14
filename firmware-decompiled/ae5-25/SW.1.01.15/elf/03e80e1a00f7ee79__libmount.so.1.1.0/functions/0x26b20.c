@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_new_fs 的调用。
+// 功能：实现 mnt_context_get_fs：查询、读取或获取所需数据；调用 mnt_new_fs，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_context_get_fs
 // 地址：0x26b20
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、floor 的调用。
+// 功能：实现 load：查询、读取或获取所需数据；调用 QFontDatabase::load、FUN_41b0bd28、VectorSignedToFloat、floor、NAN，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：load
 // 地址：0x41b167cc
 // 组件：libQt5Gui.so.5.3.2

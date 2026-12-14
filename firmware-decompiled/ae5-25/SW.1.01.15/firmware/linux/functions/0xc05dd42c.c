@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：HID 字符设备写：gadget 未打开或没有可用端点时返回 -ENODEV，写入长度超过 0x40 返回 -EMSGSIZE；分配缓冲并 arm_copy_from_user 拷贝用户数据，等待空闲请求，把数据填充到 usb_request 后 usb_ep_queue 到 IN 端点，返回写入长度。
 // 名称：f_hidg_write
 // 地址：0xc05dd42c
 // 组件：Linux

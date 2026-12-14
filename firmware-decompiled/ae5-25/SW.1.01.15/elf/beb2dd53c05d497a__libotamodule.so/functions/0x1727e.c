@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ref 的调用。
+// 功能：返回 OTAModulePlugin 持有的 OTAModule 的 QSharedPointer 副本并增加共享引用计数。
 // 名称：getOTAModule
 // 地址：0x1727e
 // 组件：libotamodule.so

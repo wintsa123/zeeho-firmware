@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、sk_num 的调用。
+// 功能：实现 asn1_template_print_ctx：输出日志或调试信息；调用 BIO_printf、sk_num、BIO_puts、sk_value、asn1_do_adb，使用字符串 "SET"，并访问全局量 LAB_001df168，按多分支选择处理路径。
 // 名称：asn1_template_print_ctx
 // 地址：0x1df138
 // 组件：libECSDK.so

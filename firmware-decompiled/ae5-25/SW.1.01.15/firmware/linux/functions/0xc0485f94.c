@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断物理地址是否为已映射的 memory 区域：在 memory 中查找对应 region，若存在且不带 MEMBLOCK_NOMAP 标志返回真。
 // 名称：memblock_is_map_memory
 // 地址：0xc0485f94
 // 组件：Linux

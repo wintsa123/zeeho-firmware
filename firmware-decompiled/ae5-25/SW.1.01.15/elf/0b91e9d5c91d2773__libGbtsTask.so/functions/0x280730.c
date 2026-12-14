@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_create_ctrl_frame、rfc_timer_start 的调用。
+// 功能：实现 rfc_af_local_disconnect_request：清理、释放相关资源或注销对象；调用 FUN_0027f27c、rfc_create_ctrl_frame、rfc_timer_start、L2CA_DataWriteReqEx、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_local_disconnect_request
 // 地址：0x280730
 // 组件：libGbtsTask.so

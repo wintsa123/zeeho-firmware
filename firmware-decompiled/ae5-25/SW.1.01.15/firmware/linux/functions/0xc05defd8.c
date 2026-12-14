@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、usb_add_config 的调用。
+// 功能：Android 配置启用控制：配置计数 +0x18 为 0 时 warn_slowpath_null 报错返回；否则计数递减，减到 0 时 usb_add_config 添加 android 配置（bind 回调 0xc05da569）、up 释放信号量唤醒等待线程并打印日志。
 // 名称：android_enable
 // 地址：0xc05defd8
 // 组件：Linux

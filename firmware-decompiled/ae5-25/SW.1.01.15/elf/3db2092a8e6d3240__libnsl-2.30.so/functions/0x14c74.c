@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、xdrstdio_create 的调用。
+// 功能：实现 nis_write_obj：设置、写入或发送数据；调用 fopen、xdrstdio_create、FUN_000175e4、fclose，使用字符串 "wce"，根据条件分支处理，返回处理结果。
 // 名称：nis_write_obj
 // 地址：0x14c74
 // 组件：libnsl-2.30.so

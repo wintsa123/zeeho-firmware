@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、calloc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_420ff0c0、calloc、__assert_fail、ExclusiveAccess，使用字符串 "previous_prio == -1 || (previous_prio >= fifo…"，并访问全局量 DAT_421122cc，根据条件分支处理。
 // 名称：FUN_420ff0e0
 // 地址：0x420ff0e0
 // 组件：libpthread-2.30.so

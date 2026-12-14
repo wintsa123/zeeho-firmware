@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar2 >> 4 分派处理分支。
+// 功能：实现 correctUtfBytes：处理相关业务逻辑；调用 __stack_chk_fail，操作全局量 LAB_001414fa，按多分支选择处理路径，包含循环遍历。
 // 名称：correctUtfBytes
 // 地址：0x1414c4
 // 组件：libGbtsTask.so

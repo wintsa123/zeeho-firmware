@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QLocale::QLocale 的调用。
+// 功能：实现 arg：处理相关业务逻辑；调用 QString::arg、FUN_4150cb4c、QMessageLogger::warning、FUN_414f55f2、FUN_414f5592，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：arg
 // 地址：0x41512404
 // 组件：libQt5Core.so.5.3.2

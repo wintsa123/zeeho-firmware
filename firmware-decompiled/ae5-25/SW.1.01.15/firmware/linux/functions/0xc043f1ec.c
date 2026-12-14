@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_null 的调用。
+// 功能：按 IRQ 号和 dev_id 查找对应的 action，校验线程化处理程序存在后唤醒该 IRQ 线程
 // 名称：irq_wake_thread
 // 地址：0xc043f1ec
 // 组件：Linux

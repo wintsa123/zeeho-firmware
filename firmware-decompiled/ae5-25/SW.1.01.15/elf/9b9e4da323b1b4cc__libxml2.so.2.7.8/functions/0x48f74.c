@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlAllocOutputBufferInternal 的调用。
+// 功能：实现 xmlIOHTTPOpenW：初始化、分配或创建对象并建立所需关联；调用 FUN_00047966、xmlStrdup、xmlAllocOutputBufferInternal、FUN_00048f44，使用字符串 "creating HTTP output context"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlIOHTTPOpenW
 // 地址：0x48f74
 // 组件：libxml2.so.2.7.8

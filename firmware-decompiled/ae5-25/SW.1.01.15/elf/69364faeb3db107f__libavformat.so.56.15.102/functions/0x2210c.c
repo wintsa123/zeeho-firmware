@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、avpriv_ac3_parse_header2 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memcmp、avpriv_ac3_parse_header2、av_log、abort、av_crc_get_table，使用字符串 "BAVCODEC_56"，并访问全局量 LAB_00022186，根据条件分支处理。
 // 名称：FUN_0002210c
 // 地址：0x2210c
 // 组件：libavformat.so.56.15.102

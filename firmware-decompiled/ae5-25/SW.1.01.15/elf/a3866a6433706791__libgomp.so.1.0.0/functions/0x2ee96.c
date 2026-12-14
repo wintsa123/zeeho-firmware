@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_on_device 的调用。
+// 功能：实现 acc_on_device_h_：处理相关业务逻辑；调用 acc_on_device，返回处理结果。
 // 名称：acc_on_device_h_
 // 地址：0x2ee96
 // 组件：libgomp.so.1.0.0

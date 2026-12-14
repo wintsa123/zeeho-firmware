@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __seq_open_private 的调用。
+// 功能：打开 /proc/kallsyms：分配 seq_file 私有迭代器，安装 seq_operations 并初始化名称缓冲区和位置索引。
 // 名称：kallsyms_open
 // 地址：0xc04551f4
 // 组件：Linux

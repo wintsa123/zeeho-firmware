@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x370 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024f92、FUN_000c8dc0、FUN_00020a34、FUN_00020060、FUN_000ca45c，使用字符串 "Previously selected random MAC address has no…"，并访问全局量 LAB_000ca588，根据条件分支处理。
 // 名称：FUN_000ca53c
 // 地址：0xca53c
 // 组件：wpa_supplicant

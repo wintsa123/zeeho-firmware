@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_detach、fusion_ref_down 的调用。
+// 功能：实现 IDirectFBEventBuffer_DetachSurface：清理、释放相关资源或注销对象；调用 fusion_reactor_detach、fusion_ref_down、direct_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：IDirectFBEventBuffer_DetachSurface
 // 地址：0x6f1b0
 // 组件：libdirectfb-1.6.so.0.3.0

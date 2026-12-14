@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、mutex_lock 的调用。
+// 功能：隐藏设备 flags sysfs：先 resume 设备，再移除 flags 属性并释放内部请求，最后 idle。
 // 名称：dev_pm_qos_hide_flags
 // 地址：0xc0589ad0
 // 组件：Linux

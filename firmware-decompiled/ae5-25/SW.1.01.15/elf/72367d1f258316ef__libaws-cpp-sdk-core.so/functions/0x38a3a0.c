@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::StringUtils::ToLower_abi_cxx11_、find 的调用。
+// 功能：将头名转小写后在头 map 中查找，命中返回对应值，缺失时按断言要求记录日志并终止；std::string 返回版本从参数指针填充。
 // 名称：GetHeaderValue[abi:cxx11]
 // 地址：0x38a3a0
 // 组件：libaws-cpp-sdk-core.so

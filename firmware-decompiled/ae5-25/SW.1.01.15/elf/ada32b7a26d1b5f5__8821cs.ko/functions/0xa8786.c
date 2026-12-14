@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memset 的调用。
+// 功能：实现 rtw_acs_select_best_chan：查询、读取或获取所需数据；调用 printk、_rtw_memset、rtw_end_of_queue_search、rtw_chset_search_ch、chan_idx，使用字符串 "%s%sRTW: ERROR %s pbss_nums is null pointer "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_acs_select_best_chan
 // 地址：0xa8786
 // 组件：8821cs.ko

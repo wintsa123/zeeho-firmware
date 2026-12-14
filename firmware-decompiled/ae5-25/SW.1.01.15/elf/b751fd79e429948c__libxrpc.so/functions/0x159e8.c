@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 processRecv：解析输入并执行相应处理流程；调用 TransCaller::processRecv、LogPrint、exit、XOSAL::Listener::closeClient、ASyncTransformor::queue，使用字符串 "<4>[xrpc-serve][%s %s %s %d] BUG:"，并访问全局量 LAB_00015a32，根据条件分支处理。
 // 名称：processRecv
 // 地址：0x159e8
 // 组件：libxrpc.so

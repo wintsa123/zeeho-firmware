@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_pair_list、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 read_pair_list、FUN_00023520、memset、strcpy、addr_to_str，使用字符串 "BleK"，并访问全局量 DAT_0008b2c4，根据条件分支处理。
 // 名称：FUN_0002bbac
 // 地址：0x2bbac
 // 组件：gocsdk

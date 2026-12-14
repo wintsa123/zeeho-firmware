@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc 的调用。
+// 功能：实现 dm_ble_accept_connection_par_update_rsp：设置、写入或发送数据；调用 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc、memset、L2CA_ConnUpdateRsp、send_to_hci，操作全局量 LAB_00263e8a、LAB_00263dc4，根据条件分支处理，读写参数对象字段。
 // 名称：dm_ble_accept_connection_par_update_rsp
 // 地址：0x263d64
 // 组件：libGbtsTask.so

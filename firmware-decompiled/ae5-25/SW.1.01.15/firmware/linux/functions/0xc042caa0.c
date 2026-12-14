@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data、HintPreloadData 的调用。
+// 功能：worker 即将睡眠时更新池统计：读取 worker 的 pool 与 running 计数，增加 idle 计数并检查是否需要唤醒管理者补充 worker，返回是否已唤醒。
 // 名称：wq_worker_sleeping
 // 地址：0xc042caa0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00048fe8 是否为空。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 printf_filter、is_log_enable、get_log_level、__android_log_print、start_with，使用字符串 "goc-ipc"，并访问全局量 DAT_00049024，根据条件分支处理。
 // 名称：FUN_000211c4
 // 地址：0x211c4
 // 组件：libbt-ipc.so

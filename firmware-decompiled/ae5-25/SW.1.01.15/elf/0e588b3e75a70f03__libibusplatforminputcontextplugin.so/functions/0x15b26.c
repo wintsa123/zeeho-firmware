@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00015b0c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00015b0c，返回处理结果。
 // 名称：FUN_00015b26
 // 地址：0x15b26
 // 组件：libibusplatforminputcontextplugin.so

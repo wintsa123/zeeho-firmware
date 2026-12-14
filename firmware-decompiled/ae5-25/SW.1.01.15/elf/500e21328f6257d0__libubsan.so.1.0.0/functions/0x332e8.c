@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002e99c、__asan_internal_memcmp、FUN_000332bc，使用字符串 "_GLOBAL_"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000332e8
 // 地址：0x332e8
 // 组件：libubsan.so.1.0.0

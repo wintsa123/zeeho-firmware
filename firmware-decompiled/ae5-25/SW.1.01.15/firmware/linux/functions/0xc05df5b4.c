@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_open_report、hid_connect 的调用。
+// 功能：配件 HID 设备探测：hid_open_report 打开并解析报告描述符，成功后调用 HID 设备 ll_driver 的 start 回调（+0xdc4 表首项），再 hid_connect(dev, 0x2d) 连接 HID；连接失败时调用表的 stop 回调回滚并返回错误码。
 // 名称：acc_hid_probe
 // 地址：0xc05df5b4
 // 组件：Linux

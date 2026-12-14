@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_mmap、vm_munmap 的调用。
+// 功能：映射 ELF 程序段到用户地址空间：addr 页对齐；由程序头取 p_vaddr（+8）低 12 位与 p_offset（+0x10）计算映射长度；param_6 为 0 时调用 vm_mmap(file,addr,size) 建立映射；否则把总长度按页对齐后 vm_mmap，成功（返回地址 < 0xbf000000 视为非错误）则 vm_munmap 解除超出所需长度的尾部；返回映射地址或错误码
 // 名称：elf_map
 // 地址：0xc04c0bb0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：创建已连接的 unix 套接字对：分配两个 socket、互相设置 peer 并交换凭证。
 // 名称：unix_socketpair
 // 地址：0xc0695298
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 SBORROW4、av_log、CARRY4、strcmp、av_mul_q，使用字符串 "DTS %lli < %lli out of order "，并访问全局量 LAB_0009d606，根据条件分支处理。
 // 名称：FUN_0009d5d0
 // 地址：0x9d5d0
 // 组件：libavformat.so.56.15.102

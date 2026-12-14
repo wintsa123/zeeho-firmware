@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：在通道线程读取并返回流当前状态（流结构偏移 0xf8）
 // 名称：aws_h2_stream_get_state
 // 地址：0x441b64
 // 组件：libaws-cpp-sdk-core.so

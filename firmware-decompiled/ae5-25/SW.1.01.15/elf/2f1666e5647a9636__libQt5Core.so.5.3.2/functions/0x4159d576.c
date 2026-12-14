@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::static_metacall 的调用。
+// 功能：实现 parameterType：处理相关业务逻辑；调用 QMetaMethod::parameterType、FUN_4159f15a、FUN_4159f168、FUN_4159c856、FUN_4159f180，根据条件分支处理，返回处理结果。
 // 名称：parameterType
 // 地址：0x4159d576
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHoghFindConnByAddr、CsrBtHoghFindConnById 的调用。
+// 功能：实现 CsrBtHoghAddConnInst：设置、写入或发送数据；调用 CsrBtHoghFindConnByAddr、CsrBtHoghFindConnById、CsrCmnListElementAddLast、tbdaddr_copy、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtHoghAddConnInst
 // 地址：0x2e80ac
 // 组件：libGbtsTask.so

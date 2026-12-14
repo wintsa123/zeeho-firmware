@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransition::sourceState、QSignalTransition::senderObject 的调用。
+// 功能：实现 maybeRegisterSignalTransition：初始化、分配或创建对象并建立所需关联；调用 QStateMachinePrivate::maybeRegisterSignalTransition、QAbstractTransition::sourceState、FUN_415c80b0、QSignalTransition::senderObject、QObject::thread，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：maybeRegisterSignalTransition
 // 地址：0x415c468c
 // 组件：libQt5Core.so.5.3.2

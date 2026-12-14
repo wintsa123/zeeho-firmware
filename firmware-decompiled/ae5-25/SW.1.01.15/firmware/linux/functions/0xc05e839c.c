@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：把事件位图拷贝给用户：计算有效字节数并 arm_copy_to_user 输出位图。
 // 名称：bits_to_user.constprop.0
 // 地址：0xc05e839c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__memzero 的调用。
+// 功能：从 vmalloc 虚拟地址读取 count 字节到内核缓冲区：按 vm_struct 分块定位，若地址落在 vmalloc 区域则 vmalloc_to_page/aligned_vread 拷贝，空洞部分用 memset 填 0，处理跨页边界，返回已读取长度。
 // 名称：vread
 // 地址：0xc0483b5c
 // 组件：Linux

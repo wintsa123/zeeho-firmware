@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：单字节 NLS 代码页 uni2char：查表将 Unicode 码点转成一个字节，长度不足返回 -ENAMETOOLONG，表中无对应字符返回 -EINVAL。
 // 名称：uni2char
 // 地址：0xc04de720
 // 组件：Linux

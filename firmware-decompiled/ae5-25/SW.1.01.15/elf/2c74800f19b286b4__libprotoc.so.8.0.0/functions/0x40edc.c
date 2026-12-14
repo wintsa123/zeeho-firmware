@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateMethods：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::EnumGenerator::GenerateMethods、std::tuple<std::__cxx11::string&&>,std::tuple<>>、std::__cxx11::string::_M_assign、operator_delete、google::protobuf::io::Printer::Print，使用字符串 "case $number$: "，并访问全…
 // 名称：GenerateMethods
 // 地址：0x40edc
 // 组件：libprotoc.so.8.0.0

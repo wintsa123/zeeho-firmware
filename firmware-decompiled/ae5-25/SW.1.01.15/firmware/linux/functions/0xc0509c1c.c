@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hmac_import 的调用。
+// 功能：初始化 HMAC 计算：调用 hmac_import 以默认 ipad 状态作为初始中间状态。
 // 名称：hmac_init
 // 地址：0xc0509c1c
 // 组件：Linux

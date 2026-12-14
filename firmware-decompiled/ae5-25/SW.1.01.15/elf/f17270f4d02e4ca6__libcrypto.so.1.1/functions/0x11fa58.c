@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse、CRYPTO_memcmp 的调用。
+// 功能：实现 CRYPTO_128_unwrap_pad：处理相关业务逻辑；调用 OPENSSL_cleanse、FUN_0011f748、CRYPTO_memcmp，操作全局量 LAB_0011fad6、DAT_00199dd4，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_128_unwrap_pad
 // 地址：0x11fa58
 // 组件：libcrypto.so.1.1

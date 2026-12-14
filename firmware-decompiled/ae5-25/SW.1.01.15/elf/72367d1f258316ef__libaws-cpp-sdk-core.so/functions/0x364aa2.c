@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 unsigned char* 区间执行 relocate 优化（可平凡移动时 memmove），把源对象迁移到目标缓冲区并返回目标末尾指针。
 // 名称：__relocate_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
 // 地址：0x364aa2
 // 组件：libaws-cpp-sdk-core.so

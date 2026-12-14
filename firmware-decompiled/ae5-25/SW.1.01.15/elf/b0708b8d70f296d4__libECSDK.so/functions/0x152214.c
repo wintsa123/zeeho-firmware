@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_ 的调用。
+// 功能：实现 DeconstructServiceName：处理相关业务逻辑；调用 debugf_，使用字符串 "DeconstructServiceName: FQDN empty!"，并访问全局量 LAB_00152276，根据条件分支处理。
 // 名称：DeconstructServiceName
 // 地址：0x152214
 // 组件：libECSDK.so

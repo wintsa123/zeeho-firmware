@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、empty 的调用。
+// 功能：showmanyc：加锁返回当前可立即读取的字节数（若已 EOF 返回 0，否则报告缓冲量）。
 // 名称：showmanyc
 // 地址：0x3916b6
 // 组件：libaws-cpp-sdk-core.so

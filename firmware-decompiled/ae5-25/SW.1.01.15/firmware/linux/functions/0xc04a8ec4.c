@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy_from_user、vfs_removexattr 的调用。
+// 功能：removexattr 系统调用实现：把用户态属性名拷入 256 字节内核缓冲并检查空串，随后调用 vfs_removexattr 删除属性，返回其结果
 // 名称：removexattr
 // 地址：0xc04a8ec4
 // 组件：Linux

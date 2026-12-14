@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar5 偏移 0x34 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cfcc、FUN_0002cf84、FUN_00049fe0、FUN_000356fc、FUN_0002ceb4，使用字符串 "recursive aggregate queries not supported"，并访问全局量 LAB_00054260，根据条件分支处理。
 // 名称：FUN_00054208
 // 地址：0x54208
 // 组件：libsqlite3.so.0.8.6

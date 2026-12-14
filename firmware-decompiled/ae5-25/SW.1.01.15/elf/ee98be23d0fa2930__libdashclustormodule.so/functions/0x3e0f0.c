@@ -1,4 +1,4 @@
-// 功能：功能未能确认；TTBTGattCbk BTGattCBK 中可见停止定时器。
+// 功能：TTBTGattCbk 的 GATT 事件回调：事件7（发现完成）时若 control[0x73] 非空则停止定时器并调用 BleControl::startScan；事件8（收到特征数据）时停表，取 param_4+0x2c 载荷经 checkDevice 校验后依次调用 BleControl::adapterDeviceId 与 BleControl::analysisData。
 // 名称：BTGattCBK
 // 地址：0x3e0f0
 // 组件：libdashclustormodule.so

@@ -9,7 +9,7 @@
     "external": 26,
     "entries": 143,
     "functions": 117,
-    "unconfirmed": 48,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -562,9 +562,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11878.c",
-      "sha256": "869a83611ad68cae9172fbb2c1fd071b338d38a328fc69199cb5c2e61177d353",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69c29e83a98f7e319a9c9e2c7bc5e732d37751c198ccc3b1ec375aa033fa7eaf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000116a8、PTR_s_HxDpG_00028150"
     },
     {
       "address": "0x11884",
@@ -572,9 +573,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11884.c",
-      "sha256": "4ede59ebcbca6ba87d48c81837cf9dd7b977a819da6f4a4b44cfefc8b9f5485a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d42ba9b2b44e2b2bd0a17160b4fa0714e9fcdcb400a55edcf7eff249d38ea680",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000117a4、PTR_s_HxDpG_00028150"
     },
     {
       "address": "0x11890",
@@ -629,9 +631,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119a8.c",
-      "sha256": "6b54d7c0423513301e38132d0d06cba40021b52292d23c397b8f9aad50e9b71f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71aec7bd2ac7cd9a1c7b6ad158aade97067a57dbbff66af6c1b58a20065c93aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x119d4",
@@ -639,9 +642,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119d4.c",
-      "sha256": "7b471e0f5f01644dfeb3241fb4dd8862dfc0b6999d60233e93bbf713a6fe73f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a12c7eda2556992c104b32dbf341179befc0dff18874e85fcf211151f6ecd589",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x11b28",
@@ -649,9 +653,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b28.c",
-      "sha256": "e84a0e9d1af17af13963e69853f67ef31f6bace5efc4ea688fca0cffc11a6277",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "525a097a763d02834ceca4d3e7715843da68078e994641202bbae178ba897e6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Decode、dfb_surface_lock_buffer、dfb_scale_linear_32、dfb_surface_unlock_buffer；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11ce4",
@@ -659,9 +664,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ce4.c",
-      "sha256": "72e0de38c1b73e4b1a00aeb03ce0e68559fc29d9a2374368df087e2781760d03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e81549d04c329cec45ded09994d4468c98ac79a356759f515b0465ea816efe3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11d58",
@@ -678,9 +684,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d64.c",
-      "sha256": "7bdacbce59951348eedd0d8319778b2875b10e2c2cd18316f62a68573a4c6474",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f53a1a98c264361bab37676b61941b76b4547014ad5d4f67ebba019ecc8faedd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Fill_Buffer；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11e10",
@@ -688,9 +695,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e10.c",
-      "sha256": "a3df7790b7cd40062ad129109badbb712b8721e6a61e170505df100e8b8b9a3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6ead3f6d92d5a58350645b5643ca2eae1237a91bd95dd29c7f7f254cef95524",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Flush_Buffer；读写参数对象字段"
     },
     {
       "address": "0x11e2c",
@@ -698,9 +706,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e2c.c",
-      "sha256": "36ec76a497ba0deba3ffc4b5399127362e713ff5a7bdf72e28dd8956b584ae5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89a7a26c740156c738c42e0584652268b46d55553543dfa4d9784624e4ef18bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer；返回处理结果"
     },
     {
       "address": "0x11e44",
@@ -717,9 +726,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e4c.c",
-      "sha256": "1a00ec68b34903e7a82f7995299a45da1524a9fb0d3cdec55b1dac516b700f6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db4ef2e18c7efd296c64e6cea4726699874b8acb27736099e744b06ce4f92ae0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Luma_DC_dct_diff、MPEG2_Get_Chroma_DC_dct_diff、MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer；使用字符串 \"invalid Huffman code in MPEG2_Decode_MPEG1_In…\"；并访问全局量 LAB_00011f8a"
     },
     {
       "address": "0x120ac",
@@ -727,9 +737,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120ac.c",
-      "sha256": "0f0fe596844fb1c0329ef3ced1782d99b2379deabe740cabd3222fb18c9b3f77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dbc1f3d637a7934a7184294d1e000e72efbc14d5c531d2ed0384e353114b40f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer、MPEG2_Get_Bits、fwrite；使用字符串 \"invalid Huffman code in MPEG2_Decode_MPEG1_No…\"；并访问全局量 LAB_000121b0"
     },
     {
       "address": "0x122c4",
@@ -737,9 +748,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122c4.c",
-      "sha256": "c63264d81493af89e6d5599ec9fe6455e112dd25ecd5b3426c7a9dd8c6df4076",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d215c1cccb5ca5e6ada7e731c2a9511a858caf9794670a9b83b4020183dd7c50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Luma_DC_dct_diff、MPEG2_Get_Chroma_DC_dct_diff、MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer；使用字符串 \"invalid Huffman code in MPEG2_Decode_MPEG2_In…\"；并访问全局量 LAB_000123ec"
     },
     {
       "address": "0x12534",
@@ -747,9 +759,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12534.c",
-      "sha256": "07b4d50dcd9d8a57ad85abc3821ee52123c6012545129a2d18d798a95293416e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "471fbe7f4e1a4ab0a8e28bcaf523312f6ea1b6f0800d41d449f73b7c5214600f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer、MPEG2_Get_Bits、MPEG2_Decode_MPEG2_Intra_Block；使用字符串 \"invalid Huffman code in MPEG2_Decode_MPEG2_No…\"；并访问全局量 LAB_0001263e"
     },
     {
       "address": "0x12748",
@@ -757,9 +770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12748.c",
-      "sha256": "1d7ebc467280d9d4051f6281657778b0ace9b621309ff3366a2cdd70958eb122",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33d01cce4028ae5915e48e6afd66b8e30cdb4daf69486b80732418452e8ede73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits1、MPEG2_Flush_Buffer；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x1276c",
@@ -767,9 +781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1276c.c",
-      "sha256": "1d2ddb420c97760eaeb96c876ddd9c4a055b9309259d5d16068735ed57e36ecb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f78c601be9def72222699f49a07f8447d3a8ee43096e472f8c927ea3c2e6e676",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Flush_Buffer、MPEG2_Show_Bits；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12798",
@@ -777,9 +792,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12798.c",
-      "sha256": "f7d0b8cf2222fbc2ae21d46228411043b4f093b248e3297fca09fdae80fa45de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b298098d0b075cb7ce57e3dcacb04302e5fc40f0958a0e42252b006b80a8c65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits、FUN_00012748；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1282c",
@@ -796,9 +812,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12834.c",
-      "sha256": "be74f288277f18ee1a0303def22357395b1a3bcb345da5571a0a6f96ae478056",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b6cd37cf39a94e470cc07b4ac349a0a3230e36f9893d231dbb64903414d805a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_next_start_code、MPEG2_Show_Bits、MPEG2_Flush_Buffer32、MPEG2_Get_Bits、MPEG2_marker_bit；使用字符串 \"sequence_extension\"；并访问全局量 DAT_000163f0"
     },
     {
       "address": "0x12dcc",
@@ -806,9 +823,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12dcc.c",
-      "sha256": "5d3aa47ead4bf5a9c6202cf94b84a1d5e7d2b33589629f5c40f81257fdde1313",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f79d2e1595612da28e68af230136cae67e6d2d1a742624a6f00a240cd69fc097",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_next_start_code、MPEG2_Get_Bits32、MPEG2_Get_Bits、FUN_00012748、FUN_00012834；使用字符串 \"sequence_header()\"；并访问全局量 DAT_00016471"
     },
     {
       "address": "0x13074",
@@ -816,9 +834,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13074.c",
-      "sha256": "391be8a6f947b9790b8b7f4639d5cb3590d7846f844adace352d1319b737405c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7647d855e7b86ac9f2bc44173d2cd2949cbfcbf326e7c9e230720dff4f59dd6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、MPEG2_next_start_code、MPEG2_Show_Bits、MPEG2_Flush_Buffer32、MPEG2_slice_header；使用字符串 \"odd number of field pictures\"；并访问全局量 LAB_000130e0"
     },
     {
       "address": "0x13990",
@@ -826,9 +845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13990.c",
-      "sha256": "24c635fa2a1c8ddf7c757a28ea72c4d375bdfd0612e16319d8a9d7f7ea6884e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd4ad977f1c2e28f3f0891bbfbb67686f72647dc9424da1d58ca4697d5a646c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Write_Frame、puts；使用字符串 \"last frame incomplete, not stored\"；根据条件分支处理"
     },
     {
       "address": "0x139ac",
@@ -836,9 +856,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139ac.c",
-      "sha256": "ad4ed6a8c72f337cba0968f488ee31ec7fb01324f7ef9bc60abe9f7550b0d0a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8dcd5171d4253e66992119af30778a72aadfdd79939315d7b420424a2cc49443",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits1、puts、MPEG2_Show_Bits、MPEG2_Flush_Buffer；使用字符串 \"Invalid macroblock_type code\"；并访问全局量 DAT_00016659"
     },
     {
       "address": "0x13ae0",
@@ -846,9 +867,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ae0.c",
-      "sha256": "621f9faa0264dd71761bd0e8cc188ce4b2d45b73c5163bb8408313b3d92447e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "888879194581bf5517e7728c64a521884b129169c525e127f9d52718f53ef6f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits1、MPEG2_Show_Bits、MPEG2_Flush_Buffer、printf、code；使用字符串 \"Invalid MPEG2_motion_vector code (MBA %d, pic…\"；并访问全局量 DAT_000166a9"
     },
     {
       "address": "0x13bc4",
@@ -856,9 +878,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13bc4.c",
-      "sha256": "e8d7d30d6d1deadf852e1230f81f950555ee9c705045e8560d922d8f1a1a89e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "227b16d700d705b4b409a0fc25629cbe2f11322a01b8b979b7adf2fa47a33d8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13be8",
@@ -866,9 +889,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13be8.c",
-      "sha256": "106c3771888e2b8481a1498059ab05df651f1d695dc4108a174b19b39990bdf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdb35c152eabc2988d29e81af9aeb9dcb53d4feb7a51e48bb02b36a68e962906",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer、puts；使用字符串 \"Invalid coded_block_pattern code\"；并访问全局量 DAT_000166e1"
     },
     {
       "address": "0x13c84",
@@ -876,9 +900,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c84.c",
-      "sha256": "629f34560805b68473ae5b4849b3570c98395a74132f8d044efcc85a20d6d3d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ba8d8a8b5e2bb45d9275b56679f0879ac1dde9be905c7aad50910acfc52f7a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、puts、MPEG2_Flush_Buffer；使用字符串 \"Invalid macroblock_address_increment code\"；并访问全局量 DAT_000167d1"
     },
     {
       "address": "0x13d2c",
@@ -886,9 +911,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d2c.c",
-      "sha256": "f528bfabd647e54e4fe84585be9493c482c1764cf1d5ceb7861d136519f2c147",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a435a286ddd72608244fad5631fb5e0ff498c8fde6372691459e1256a8c5992d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer、MPEG2_Get_Bits；操作全局量 DAT_000168a0、DAT_000168a1；根据条件分支处理"
     },
     {
       "address": "0x13db4",
@@ -896,9 +922,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13db4.c",
-      "sha256": "1c4dc9961ee088435beeb07ca54ef5b761464ceddcfd9b53e3948717c35e3a64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c15b005c18997a777477e131449daaff11ba87a85a104db0c310bafab77ac2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer、MPEG2_Get_Bits；操作全局量 DAT_00016900、DAT_00016901；根据条件分支处理"
     },
     {
       "address": "0x13e34",
@@ -906,9 +933,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e34.c",
-      "sha256": "3a7619446521bc3b1ee86a7cbaf3e5373fe2c9597aa4a27ccdf9f314edb28023",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71507c1b2c52b91b3cb41e2d4bae3afd0c227d16b64cb6cab15d51439951683e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00013fa0、DAT_00028174；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14144",
@@ -916,9 +944,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14144.c",
-      "sha256": "30b641f0fc5a57528e84f2bf8db28c233dabd28a7edde45e9e7ef367c49328a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0bc0537055eef2ee78688ae7ed728cf84f1446dbc904d2d16054adf96dd452c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00028174、DAT_00028578；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x141a0",
@@ -926,9 +955,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x141a0.c",
-      "sha256": "a79599a86ad0233ffd8fe1d757f18d2243738f3ff240da5b27b99b5eac8a9384",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "deeac06932d50033643f5af582fe77592cfce1c61d1cf467b8302ca5027cc42d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat、cos；操作全局量 DAT_00028978；根据条件分支处理"
     },
     {
       "address": "0x14234",
@@ -936,9 +966,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14234.c",
-      "sha256": "b8bcca18b24700ed1f2097ee742e227d67868ed86aecc9ea6228b1973e970364",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81b1afa7523cace29b3fc13c4481a5336f493491c75e77b062c3e6c2e5abf10f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat、floor；操作全局量 DAT_00028978、DAT_000289b8；根据条件分支处理"
     },
     {
       "address": "0x14324",
@@ -946,9 +977,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14324.c",
-      "sha256": "53e95bf4f8c1442a3fbd04bdc77db9c8021225e2c4d6ec6f81eefa9d82665cb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d7d194b78216ab28a84bcaa52fe013d54c9572b183b003eef949c0a074b2c53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14370",
@@ -956,9 +988,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14370.c",
-      "sha256": "4ed1b934688d53df228fa00ff002d6682d6802bd3680cb3422baa94af5cbea13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05ee45284b119d39eb54cac26634bdb3a51d11aa46695f0693cbac03a1f2d74a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_motion_code、FUN_00014324、MPEG2_Get_Bits、MPEG2_Get_dmvector；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14450",
@@ -966,9 +999,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14450.c",
-      "sha256": "c5ed5e92e01fa628244c8f4188dab213d02356f7d5fe65213646cc94530d9b26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "279ec983bf232ecd326a9df92068719fcb705dcfb3738e6fe71b24e694828e93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Get_Bits、MPEG2_motion_vector；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14520",
@@ -976,9 +1010,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14520.c",
-      "sha256": "aac3380f9f3bd6011b60a67f40e31035c55829415e79832e093266191d8736e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c93bfd24646a539729cebc612930dd7f9cc21444156776ed98f7f1ff8ea1c560",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x5f0、0x5f4"
     },
     {
       "address": "0x145ec",
@@ -986,9 +1021,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x145ec.c",
-      "sha256": "be1f0b4aafc17993637acdd417c706baa74dcf520f0badd2d1ffc68c201f8584",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f082b724cfb7f2c2b44ef5a1f40b069712a1f109ce20a758a472a3e9d99275d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、MPEG2_Initialize_Buffer、MPEG2_Initialize_Fast_IDCT、MPEG2_Get_Hdr、MPEG2_Initialize_Reference_IDCT；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1469c",
@@ -1014,9 +1050,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x146c0.c",
-      "sha256": "187ff90fb4b9ef304d7474a472254d3f6473af6d7e1dfd3d55daedfd572b0739",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6aeaf309cce8e36459db8007624b37f04d0c530142a03fbe8799e064685dea3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、MPEG2_Error、MPEG2_Decode_Picture、MPEG2_Output_Last_Frame_of_Sequence、free；使用字符串 \"backward_reference_frame[] malloc failed \"；并访问全局量 DAT_00016f04"
     },
     {
       "address": "0x14880",
@@ -1024,9 +1061,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14880.c",
-      "sha256": "7b0de51147ca8e23e406b973215067c46cd126942d92eb053924448af45b2430",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8472b97b6c8bd855aeb15155d010461a49ff3ee50f83c3d2706cb10e8315ac18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14b40",
@@ -1034,9 +1072,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b40.c",
-      "sha256": "a2a2d46f06c5c83d9c80d4b59c698625b4a9189c36e84c72e022084954e43806",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fea0b9d27d3e5f4e2b755188c67e6fbd44e8b183c089a8537e439c14a4281438",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014880；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c3c",
@@ -1044,9 +1083,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c3c.c",
-      "sha256": "031fcfb27d0dea60b518afc8f16032eedd7957356b5dca870269a50b32bb0cb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab2acc90a6d7d6b4e07432c921bc1c2f2b815405fe2944019da00b66a658223d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014b40、MPEG2_Dual_Prime_Arithmetic、puts；使用字符串 \"invalid motion_type\"；并访问全局量 LAB_00014de0"
     },
     {
       "address": "0x15308",
@@ -1054,9 +1094,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15308.c",
-      "sha256": "b41f3ea2db6ee5d606ae4b3efe0bc99b4f689ff4f8decf38d975b350be5dc4dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3673f88c1200282949074a4fe516466fea3cbb514c8befa98fa3d6978806020",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1556c",
@@ -1064,9 +1105,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1556c.c",
-      "sha256": "6382795c9119a12230e5657baac47a1d1ca1bf07566a7fd545e573231e54c402",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cdacb01fae94c0ee1decaf9aa7418d53aacbdb489f7e9b5a2f79b428fcfc019",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000155e6、LAB_000155e8；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x159c8",
@@ -1074,9 +1116,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x159c8.c",
-      "sha256": "f189b6c9f50f3c3456f1525277dc37b37ffc990672e341110c2a93297b2fface",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2118fe8a2526dc68529e6486d2d22f33ef6dd94172ee74d7e6e303694c27704",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_malloc、MPEG2_Error、FUN_0001556c、FUN_00015308、direct_free；使用字符串 \"malloc failed\"；并访问全局量 DAT_00016fd4"
     },
     {
       "address": "0x15c5c",
@@ -1084,9 +1127,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c5c.c",
-      "sha256": "e31424ec1c9e37d66bdfe7fdcf0765a4231e785737638856ebd27560881b006e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb683bc542c905e192c15ab566022e243e2eb8f5f154338fae7d38eaea8ad347",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Fill_Buffer；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x15cc4",
@@ -1094,9 +1138,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15cc4.c",
-      "sha256": "5d63d77064a2089a4e248b0f4fa16cb74e8e287d518a05b6c2e59fc568a9ff71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8dab1adedb912efa8ce99cdcfbe4151d754729278cc44097a05990705fb41d6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 MPEG2_Show_Bits、MPEG2_Flush_Buffer32"
     },
     {
       "address": "0x15ce0",
@@ -1104,13 +1149,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ce0.c",
-      "sha256": "0185edecceef74b8fc3c60b8b7e63c9283e77b34d4b46aedef3e157094b56670",
-      "unconfirmed": true,
+      "sha256": "58dab1760e274ebe61aede82878b902773eb43b7982fe820fd90bb64c15e76bd",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015d20）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00015d28；根据条件分支处理"
     },
     {
       "address": "0x15ce6",
@@ -1118,13 +1164,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ce6.c",
-      "sha256": "28e44166f0e6967ab93bbd51b3f6bf712cfb7721f40a8b7617318cda77d60fb5",
-      "unconfirmed": true,
+      "sha256": "bcf7f113125623d115c4daef5a25f5959cc8347ad965801e4aa9ce15e576e4d5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015d20）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT；操作全局量 UNK_00015d28；根据条件分支处理"
     },
     {
       "address": "0x15f74",
@@ -1132,9 +1179,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f74.c",
-      "sha256": "6d0f4b8ca5fd086eea302b0ee92ab6b9ba8c040caf9a6d1c71ae50e4ccffc7b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa3c4dd3aa7e74b76b03b55b3fd3fdb8d65dacf683c7248dc8f9aecd27e225fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00015ce6；根据条件分支处理"
     },
     {
       "address": "0x15f9c",

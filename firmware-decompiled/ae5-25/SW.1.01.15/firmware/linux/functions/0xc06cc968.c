@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release、igmp6_proc_exit 的调用。
+// 功能：退出 IGMPv6 net 命名空间：若 net+0x44c 与 net+0x450 的两个 ICMPv6 控制套接字非空则 sock_release，随后调用 igmp6_proc_exit 删除 proc 条目。
 // 名称：igmp6_net_exit
 // 地址：0xc06cc968
 // 组件：Linux

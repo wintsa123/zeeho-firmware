@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_parentat、putname 的调用。
+// 功能：解析用户路径的父目录：getname_flags 取 filename，path_parentat 完成路径父目录解析，restore_nameidata 恢复 audit 名字上下文，返回 parent path 与最后一段。
 // 名称：filename_parentat
 // 地址：0xc049be60
 // 组件：Linux

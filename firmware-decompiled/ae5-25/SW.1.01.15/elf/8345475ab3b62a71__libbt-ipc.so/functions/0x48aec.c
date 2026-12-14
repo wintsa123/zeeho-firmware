@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avbp_ct_set_browsed_player、bw_debug 的调用。
+// 功能：设置 AVRCP 浏览播放器接口：调用 lib_avbp_ct_set_browsed_player 并切换浏览状态。
 // 名称：btAPI_AVRCP_CT_BROWSING_SetPlayer
 // 地址：0x48aec
 // 组件：libbt-ipc.so

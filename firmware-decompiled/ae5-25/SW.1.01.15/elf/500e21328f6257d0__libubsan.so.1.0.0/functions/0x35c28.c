@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00035b54。
+// 功能：实现 __asan_cplus_demangle_v3：处理相关业务逻辑；调用 FUN_00035b54。
 // 名称：__asan_cplus_demangle_v3
 // 地址：0x35c28
 // 组件：libubsan.so.1.0.0

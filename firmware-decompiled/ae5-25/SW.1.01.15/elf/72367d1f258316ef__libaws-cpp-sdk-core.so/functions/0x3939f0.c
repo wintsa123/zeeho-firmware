@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、FirstChild 的调用。
+// 功能：接受 std::string 标签名的 FirstChild 重载：转 c_str() 后调用 char* 版本。
 // 名称：FirstChild
 // 地址：0x3939f0
 // 组件：libaws-cpp-sdk-core.so

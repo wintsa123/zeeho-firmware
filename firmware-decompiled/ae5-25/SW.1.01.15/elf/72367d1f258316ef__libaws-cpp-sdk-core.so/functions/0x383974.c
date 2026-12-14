@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、allocator 的调用。
+// 功能：BuiltInParameters 的 OverrideEndpoint 实现：用传入值覆盖内置参数中的端点地址并更新对应参数状态。
 // 名称：OverrideEndpoint
 // 地址：0x383974
 // 组件：libaws-cpp-sdk-core.so

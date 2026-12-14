@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _alloc_mgtxmitframe、printk 的调用。
+// 功能：实现 issue_beacon：处理相关业务逻辑；调用 _alloc_mgtxmitframe、printk、update_mgntframe_attrib、_rtw_memset、_rtw_memcpy，使用字符串 "%s%sRTW: %s, alloc mgnt frame fail "，根据条件分支处理，读写参数对象字段。
 // 名称：issue_beacon
 // 地址：0x31a72
 // 组件：8821cs.ko

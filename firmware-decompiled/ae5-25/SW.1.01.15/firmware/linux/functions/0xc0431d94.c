@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kthread_create_on_cpu 的调用。
+// 功能：为指定 CPU 创建 smpboot 线程：分配线程数据，用 kthread_create_on_cpu 创建并 park，失败时释放数据。
 // 名称：__smpboot_create_thread.part.0
 // 地址：0xc0431d94
 // 组件：Linux

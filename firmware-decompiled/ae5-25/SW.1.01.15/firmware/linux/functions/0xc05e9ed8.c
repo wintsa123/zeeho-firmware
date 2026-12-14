@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的移除路径（rtc_timer_remove），调用 timerqueue_del、rtc_ktime_to_tm、__rtc_set_alarm。
+// 功能：从 timerqueue 移除闹钟定时器：删除节点后重新计算最早的闹钟，若存在则调用 __rtc_set_alarm 更新硬件，否则关闭闹钟中断；失败时调度 irqwork 重试。
 // 名称：rtc_timer_remove
 // 地址：0xc05e9ed8
 // 组件：Linux

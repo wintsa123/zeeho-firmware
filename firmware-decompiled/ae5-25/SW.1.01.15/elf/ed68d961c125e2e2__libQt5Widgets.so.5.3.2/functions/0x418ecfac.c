@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418ecea8、FUN_418ece44、QHashData::freeNode、QHashData::rehash，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_418ecfac
 // 地址：0x418ecfac
 // 组件：libQt5Widgets.so.5.3.2

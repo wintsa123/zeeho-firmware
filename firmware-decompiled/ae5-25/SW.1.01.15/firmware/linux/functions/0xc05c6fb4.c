@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示端点传输方向：in、out 或 both。
 // 名称：direction_show
 // 地址：0xc05c6fb4
 // 组件：Linux

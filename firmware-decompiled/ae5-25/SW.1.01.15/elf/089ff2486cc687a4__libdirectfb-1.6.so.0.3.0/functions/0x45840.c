@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_initialize、direct_messages_info 的调用。
+// 功能：实现 dfb_core_create：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、pthread_mutex_unlock、direct_initialize、direct_messages_info、dlopen，使用字符串 "DirectFB/Core: %s Application Core. (2025-04-…"，并访问全局量 DAT_000c0c28，根据条件分支处理。
 // 名称：dfb_core_create
 // 地址：0x45840
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_subtree 的调用。
+// 功能：移除一个 proc 目录项及其子树：pde 非空时以条目名（pde+0x55）和 pde->parent（+0x28）调用 remove_proc_subtree 删除整棵子树。
 // 名称：proc_remove
 // 地址：0xc04c747c
 // 组件：Linux

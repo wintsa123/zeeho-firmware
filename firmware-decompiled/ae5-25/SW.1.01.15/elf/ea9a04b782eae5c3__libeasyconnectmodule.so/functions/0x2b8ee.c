@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::pos、roundf 的调用。
+// 功能：EasyConnectModuleImpl::multiPointsDispatch：遍历触点列表，按下/移动状态（1、2）按事件码 1、取消状态（8）按事件码 0 处理；取前两个触点坐标四舍五入后两次调用 ECIntegration::sendTouchEvent 发送双指触摸，未找到有效触点时也取前两个触点按事件码 0 发送。
 // 名称：multiPointsDispatch
 // 地址：0x2b8ee
 // 组件：libeasyconnectmodule.so

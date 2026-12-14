@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_getFormatInfo 的调用。
+// 功能：写入 QR 格式信息：用 QRspec_getFormatInfo 取得 15 位格式数据，按 0x84=白/0x85=黑 同步写入三个角落的保留模块位置，返回黑位数量×2。
 // 名称：FUN_00179a64
 // 地址：0x179a64
 // 组件：libdashclustoractivity.so

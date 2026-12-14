@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode_pseudo、pde_put 的调用。
+// 功能：proc_get_inode：按 proc_dir_entry 构造 VFS inode；new_inode_pseudo 分配后写入 i_ino、current_time 设置时间戳、proc_inode->pde 指向 pde，按 pde 类型设置 mode/nlink/size，普通目录用 make_empty_dir_inode，文件设置 fops，目录项 size 为空时告警并取默认值。
 // 名称：proc_get_inode
 // 地址：0xc04c3c7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_cmsg、__ip_options_echo 的调用。
+// 功能：解析收到的 IP 辅助控制消息：根据 cmsg 类型填充 pktinfo、ttl、tos、校验和、选项与原始数据，并通过 put_cmsg 交给用户。
 // 名称：ip_cmsg_recv_offset
 // 地址：0xc0657644
 // 组件：Linux

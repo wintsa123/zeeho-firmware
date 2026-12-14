@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __open_nocancel、__write_nocancel 的调用。
+// 功能：实现 sethostid：处理相关业务逻辑；调用 __open_nocancel、__write_nocancel、__close_nocancel、coprocessor_movefromRt，使用字符串 "/etc/hostid"，根据条件分支处理，返回处理结果。
 // 名称：sethostid
 // 地址：0x41e043dc
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_txpwr_by_rate_total_mbm、phy_get_txpwr_by_rate_single_mbm 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 phy_get_txpwr_by_rate_total_mbm、phy_get_txpwr_by_rate_single_mbm，操作全局量 LAB_0009f0da、LAB_0009f108，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009f02c
 // 地址：0x9f02c
 // 组件：8733bs.ko

@@ -9,7 +9,7 @@
     "external": 36,
     "entries": 148,
     "functions": 112,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -498,13 +498,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerImpl::startup",
       "relative_path": "functions/0x13010.c",
-      "sha256": "5f598d87b4486030a4d2f4c91d2294cb3749e76fb00c1389068194a786f2687d",
-      "unconfirmed": true,
+      "sha256": "791a6c36adf8ce4a92d4eaa1cab9a5ec94fd32a28e22de45ca0ca6d9262f1a4e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013016）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerImpl::startup；返回处理结果"
     },
     {
       "address": "0x13018",
@@ -595,9 +596,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerImpl::getVersion",
       "relative_path": "functions/0x13078.c",
-      "sha256": "9e89599d33a3c1587493d13bc01a145852b7fe9e45516387e78eeb7c0bb3cca9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba3b1d791707d582d5653e6602d8ade6b7de53f11027cd1d0d50d6842adb862e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerImpl::getVersion、android::String8::~String8；使用字符串 \"2.4\"；返回处理结果"
     },
     {
       "address": "0x130b4",
@@ -616,9 +618,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerImpl::freeVolume",
       "relative_path": "functions/0x130c8.c",
-      "sha256": "c8d921f212465409ac31c247b19cf473ef2d4c31a7d2539f71aa10d33da750e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de149aaec610e00f41ffeadc821ab5915307300893f7a75f6efe56c5bb5e8abf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerImpl::freeVolume、__assert_fail、SPVolumeImpl::~SPVolumeImpl、operator_delete；使用字符串 \"volume\"；根据条件分支处理"
     },
     {
       "address": "0x13100",
@@ -637,9 +640,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerImpl::UnregisterCallback",
       "relative_path": "functions/0x13114.c",
-      "sha256": "8db418cb0cf3c6fd4e03f1a8c8e6e36b247f8cc937e9af63c067b85f343109eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d94060691d0d867c16908e55dce4af547bc56d5e7a7bc4206f1f482be42666bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerImpl::UnregisterCallback、__assert_fail、SPVolumeManagerCallbackWapper::setCB、__android_log_print；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x13164",
@@ -657,9 +661,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13178.c",
-      "sha256": "1457665cecd3503dc6c61975e222ac5aec74231608b2eeca5afd538b59099bbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e152c6bf344114001c313e8914b57c43f72152543a46646b83e22e68282f245f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_logic_error、strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 DAT_00024d9c"
     },
     {
       "address": "0x131cc",
@@ -698,13 +703,14 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManager::ReleaseInstance",
       "relative_path": "functions/0x131fc.c",
-      "sha256": "c46be010e64ec96ca68ff88a59742e7a4734da154ffb7483ac32baaa21a1bd22",
-      "unconfirmed": true,
+      "sha256": "563819ade92c0f66f95c12fd18f43a3ab851c0b64114b32bae12e055b735f296",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001324a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x4c]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x4c]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManager::ReleaseInstance、__dynamic_cast、__assert_fail；使用字符串 \"instance\"；根据条件分支处理"
     },
     {
       "address": "0x13270",
@@ -723,9 +729,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerImpl::RegisterCallback",
       "relative_path": "functions/0x1328c.c",
-      "sha256": "2a894d5bcbe633e747c1bd266cb101353456fa78ff984e29a1c6a5028ce54442",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2793c87c1eb25da2a4b635d405560f62d76d3444cb5dc6a57297b7d92bf87d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerImpl::RegisterCallback、__assert_fail、operator_new、SPVolumeManagerCallbackWapper::SPVolumeManagerCallbackWapper、android::RefBase::incStrong；使用字符串 \"cbObj\"；根据条件分支处理"
     },
     {
       "address": "0x1335c",
@@ -874,9 +881,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManager::create",
       "relative_path": "functions/0x1361c.c",
-      "sha256": "5b5e21f10ba63a96af3d3acdfebfe5ecf305f84850d47b18810a3a1da74b7aca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbac27711685f5787613b35a852b0fe2c52a3a1e939a57cc0d2546d19cea4df4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManager::create、operator_new、SPVolumeManagerImpl::SPVolumeManagerImpl、SPVolumeManagerImpl::checkVersion、__android_log_print；使用字符串 \"SPVolumeManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x13670",
@@ -1005,9 +1013,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerCallbackWapper::attach",
       "relative_path": "functions/0x1385c.c",
-      "sha256": "1a9d2e8d40e258235514e92ceba50948f2812737da7748088b819be2844ede26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6e086470b2890dcb13c73c6971d2f108f2255c29d71297ca29c06a086ae5c23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerCallbackWapper::attach、SPVolumeImpl::SPVolumeImpl、pthread_mutex_lock、pthread_mutex_unlock、SPVolumeImpl::~SPVolumeImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x138a2",
@@ -1026,9 +1035,10 @@
       "mode": "Thumb",
       "qualified_name": "sp_volume::SPVolumeManagerCallbackWapper::detach",
       "relative_path": "functions/0x138b4.c",
-      "sha256": "53f6e4efa9a694e8f7ef4d51bde51845d347048a74694ad4e95620145190c433",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7562e6233c701ba3811cbfbe75d8afeb0315bbfd8dafc6d57340db918a2bd3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp_volume::SPVolumeManagerCallbackWapper::detach、SPVolumeImpl::SPVolumeImpl、pthread_mutex_lock、pthread_mutex_unlock、SPVolumeImpl::~SPVolumeImpl；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x138fa",

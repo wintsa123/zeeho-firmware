@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv4_mtu、__fib_lookup 的调用。
+// 功能：在 FIB 异常中更新路径 MTU：按 flowi4 查表并比较新 MTU 与现有值，必要时创建或刷新 fnhe 异常项。
 // 名称：__ip_rt_update_pmtu
 // 地址：0xc06519c0
 // 组件：Linux

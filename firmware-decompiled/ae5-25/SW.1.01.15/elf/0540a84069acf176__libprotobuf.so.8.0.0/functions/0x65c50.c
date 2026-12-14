@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux 的调用。
+// 功能：实现 BuildFieldOrExtension：处理相关业务逻辑；调用 google::protobuf::DescriptorBuilder::BuildFieldOrExtension、DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux、std::__cxx11::string::_M_append、ValidateSymbolName，使用字符串 "Repeated fields can\'t have…
 // 名称：BuildFieldOrExtension
 // 地址：0x65c50
 // 组件：libprotobuf.so.8.0.0

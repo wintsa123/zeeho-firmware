@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Message::Message、size 的调用。
+// 功能：把字符串列表格式化为带引号的可读列表：元素用 ", " 分隔，末项前加 "and "。
 // 名称：FUN_000aaa9c
 // 地址：0xaaa9c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：同步进程 vmalloc 页表序列：检测全局 vmalloc_seq 变化后复制对应页表段到 mm->pgd 并更新序号
 // 名称：__check_vmalloc_seq
 // 地址：0xc041318c
 // 组件：Linux

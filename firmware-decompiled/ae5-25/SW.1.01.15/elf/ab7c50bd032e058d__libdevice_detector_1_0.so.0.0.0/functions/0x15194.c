@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogErrorVNL 的调用。
+// 功能：实现 MFiLogError：输出日志或调试信息；调用 MFiLogErrorVNL，操作全局量 DAT_0002718c，根据条件分支处理。
 // 名称：MFiLogError
 // 地址：0x15194
 // 组件：libdevice_detector_1_0.so.0.0.0

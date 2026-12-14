@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nla_nest_start、nla_put、nl_addr_get_len、nl_addr_get_binary_addr、nla_nest_end，操作全局量 LAB_000389f4、LAB_00038a26，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000389d4
 // 地址：0x389d4
 // 组件：libnl-route-3.so.200.26.0

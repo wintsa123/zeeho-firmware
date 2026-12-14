@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QMessageLogger::debug 的调用。
+// 功能：获取蓝牙扫描设备列表：Api_BtPhone 存在时复制其 +0x4b8 处的 QList<BtFoundDeviceInfo> 返回，否则返回空列表。
 // 名称：GetBTPhoneList
 // 地址：0x168b94
 // 组件：libdashclustoractivity.so

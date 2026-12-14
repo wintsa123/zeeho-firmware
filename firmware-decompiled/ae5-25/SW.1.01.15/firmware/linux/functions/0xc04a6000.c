@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_start_write、__mnt_want_write 的调用。
+// 功能：挂载写许可外层入口：先对超级块调用 __sb_start_write 阻止文件系统冻结，再调用 __mnt_want_write 取得 mount 写许可，失败时调用 __sb_end_write 回退并返回错误码
 // 名称：mnt_want_write
 // 地址：0xc04a6000
 // 组件：Linux

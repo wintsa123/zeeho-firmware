@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 NoopTracerProvider，将传入的 NoopTracer unique_ptr 转发构造，返回带 Deleter 的 unique_ptr。
 // 名称：MakeUnique<smithy::components::tracing::NoopTracerProvider,std::unique_ptr<smithy::components::tracing::NoopTracer,Aws::Deleter<smithy::components::tracing::NoopTracer>>>
 // 地址：0x3ae6ae
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::QWidgetPrivate、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidgetPrivate::QWidgetPrivate、QString::fromLatin1_helper，使用字符串 "\x01"，并访问全局量 PTR_FUN_418c0ee4_1_41a28ff4，读写参数对象字段。
 // 名称：FUN_418c1262
 // 地址：0x418c1262
 // 组件：libQt5Widgets.so.5.3.2

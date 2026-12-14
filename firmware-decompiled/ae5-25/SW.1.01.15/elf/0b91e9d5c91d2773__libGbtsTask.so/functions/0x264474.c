@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dm_acl_exists：处理相关业务逻辑；调用 block，包含循环遍历。
 // 名称：dm_acl_exists
 // 地址：0x264474
 // 组件：libGbtsTask.so

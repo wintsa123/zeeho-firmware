@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：关闭 socket 连接并将内部描述符重置为 -1。
 // 名称：CloseConnection
 // 地址：0xbc21c
 // 组件：libtesting-resources.so

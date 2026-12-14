@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hid_kbd_get_state 的调用。
+// 功能：发送 AVRCP 透传命令：仅处理按下状态（param_3==0）的播放/停止/暂停/快进/快退键，优先走 HID 键盘命令，否则发送对应 AT+ 播放控制命令。
 // 名称：BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand
 // 地址：0x376d4
 // 组件：libbt-ipc.so

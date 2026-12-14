@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、QString::fromLatin1_helper、__cxa_guard_release、__aeabi_atexit，使用字符串 "org.freedesktop.DBus"，并访问全局量 DAT_0005920c，根据条件分支处理。
 // 名称：FUN_000401b0
 // 地址：0x401b0
 // 组件：libQt5DBus.so.5.3.2

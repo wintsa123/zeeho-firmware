@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_new_reserve 的调用。
+// 功能：实现 SSL_dup_CA_list：处理相关业务逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_new_reserve、ERR_put_error、OPENSSL_sk_value、X509_NAME_dup，使用字符串 "ssl/ssl_cert.c"，根据条件分支处理，包含循环遍历。
 // 名称：SSL_dup_CA_list
 // 地址：0x2e77c
 // 组件：libssl.so.1.1

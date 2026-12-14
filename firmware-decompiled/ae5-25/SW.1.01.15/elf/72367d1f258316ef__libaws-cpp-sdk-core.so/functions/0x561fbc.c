@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：把十六进制字符串解码为字节写入输出缓冲区：校验游标和缓冲区，计算解码长度并检查容量，逐字符转半字节并合并成字节，非法字符返回错误码8，奇数长度时首字节特殊处理。
 // 名称：aws_hex_decode
 // 地址：0x561fbc
 // 组件：libaws-cpp-sdk-core.so

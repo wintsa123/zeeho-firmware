@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vcard_parser_deinit 的调用。
+// 功能：初始化 vCard 解析器：先反初始化旧状态，再清零上下文并记录回调参数。
 // 名称：vcard_parser_init
 // 地址：0x51234
 // 组件：libbt-ipc.so

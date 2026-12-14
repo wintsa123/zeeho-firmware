@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kick_khubd、usb_submit_urb 的调用。
+// 功能：hub 中断 URB 完成回调：检查中断状态、唤醒 hub 线程，并重新提交中断 URB。
 // 名称：hub_irq
 // 地址：0xc05b9ba0
 // 组件：Linux

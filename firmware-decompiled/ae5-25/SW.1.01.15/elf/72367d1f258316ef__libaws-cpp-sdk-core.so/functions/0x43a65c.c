@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2_frame_type_to_str 的调用。
+// 功能：检查并执行解码器状态切换：若当前帧 payload 小于目标状态要求则产生协议错误码 6，否则记录状态转换、清当前状态标志并切换到目标状态
 // 名称：FUN_0043a65c
 // 地址：0x43a65c
 // 组件：libaws-cpp-sdk-core.so

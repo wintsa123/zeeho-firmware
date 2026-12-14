@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、String8 的调用。
+// 功能：实现 parents：处理相关业务逻辑；调用 sp_device::SPDeviceManagerImpl::parents、android::String8::String8、android::String8::~String8、sp、operator_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：parents
 // 地址：0x14dc8
 // 组件：libdevice_manager.so.2.0.6

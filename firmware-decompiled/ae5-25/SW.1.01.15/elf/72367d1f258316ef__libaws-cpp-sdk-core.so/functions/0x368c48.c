@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithDouble 的调用。
+// 功能：JsonValue::WithDouble：向 JSON 对象以指定键写入 double 值，返回当前 JsonValue。（参数：std::__cxx11::string const&, double）
 // 名称：WithDouble
 // 地址：0x368c48
 // 组件：libaws-cpp-sdk-core.so

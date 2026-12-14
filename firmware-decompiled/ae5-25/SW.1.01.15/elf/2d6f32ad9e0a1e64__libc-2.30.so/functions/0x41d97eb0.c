@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt、strtof64 的调用。
+// 功能：实现 __default_sa_restorer：处理相关业务逻辑；调用 software_interrupt、strtof64。
 // 名称：__default_sa_restorer
 // 地址：0x41d97eb0
 // 组件：libc-2.30.so

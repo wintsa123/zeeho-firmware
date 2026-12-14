@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release 的调用。
+// 功能：退出 NDISC(IPv6 邻居发现)net 命名空间：若 net+0x444 的 NDISC 控制套接字非空则 sock_release 其 sk_socket。
 // 名称：ndisc_net_exit
 // 地址：0xc06cc8f8
 // 组件：Linux

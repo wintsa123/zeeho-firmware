@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509_NAME、EVP_MD_CTX_init 的调用。
+// 功能：实现 X509_NAME_hash_old：处理相关业务逻辑；调用 i2d_X509_NAME、EVP_MD_CTX_init、EVP_MD_CTX_set_flags、EVP_md5、EVP_DigestInit_ex，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_hash_old
 // 地址：0x1e38a4
 // 组件：libECSDK.so

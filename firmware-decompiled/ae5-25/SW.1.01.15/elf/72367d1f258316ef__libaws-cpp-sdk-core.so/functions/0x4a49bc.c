@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取证书中的 SCT 列表数据
 // 名称：s2n_connection_get_sct_list
 // 地址：0x4a49bc
 // 组件：libaws-cpp-sdk-core.so

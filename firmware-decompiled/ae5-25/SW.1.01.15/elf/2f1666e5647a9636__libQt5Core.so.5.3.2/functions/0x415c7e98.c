@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QStateMachinePrivate::computePropertyAssignments。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d7c6a、FUN_414d7b48，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_415c7e98
 // 地址：0x415c7e98
 // 组件：libQt5Core.so.5.3.2

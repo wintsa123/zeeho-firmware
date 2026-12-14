@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setAttribute 的调用。
+// 功能：实现 unsetLayoutDirection：处理相关业务逻辑；调用 QGraphicsWidget::unsetLayoutDirection、setAttribute、FUN_41980a06，返回处理结果。
 // 名称：unsetLayoutDirection
 // 地址：0x4197dd5e
 // 组件：libQt5Widgets.so.5.3.2

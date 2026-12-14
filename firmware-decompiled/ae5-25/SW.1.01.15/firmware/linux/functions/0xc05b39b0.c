@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SPI 总线的等待路径（spi_nand_wait_dev_idle），调用 spi_nand_getfeatures、_cond_resched。
+// 功能：等待 SPI NAND 设备内部操作完成：循环读取 0xC0 特性寄存器的 OIP 位，未就绪时调用 _cond_resched 让出 CPU。
 // 名称：spi_nand_wait_dev_idle
 // 地址：0xc05b39b0
 // 组件：Linux

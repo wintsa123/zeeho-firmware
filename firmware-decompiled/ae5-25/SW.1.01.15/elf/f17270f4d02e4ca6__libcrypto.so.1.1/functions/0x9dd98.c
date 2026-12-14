@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、OPENSSL_sk_num 的调用。
+// 功能：实现 CMS_get1_certs：查询、读取或获取所需数据；调用 OBJ_obj2nid、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_new_null、OPENSSL_sk_push，使用字符串 "crypto/cms/cms_lib.c"，并访问全局量 LAB_0009ddd6，根据条件分支处理。
 // 名称：CMS_get1_certs
 // 地址：0x9dd98
 // 组件：libcrypto.so.1.1

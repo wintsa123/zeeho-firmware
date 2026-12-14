@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、_Function_base 的调用。
+// 功能：用右值 std::function 设置 AmazonWebServiceRequest 的继续请求回调（成员偏移 +0x4c），旧回调随临时对象析构。
 // 名称：SetContinueRequestHandler
 // 地址：0x313a4
 // 组件：libvehiclesignalmodule.so

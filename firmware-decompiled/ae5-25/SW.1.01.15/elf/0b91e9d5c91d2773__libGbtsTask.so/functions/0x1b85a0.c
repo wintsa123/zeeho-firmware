@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmFreeDownstreamMessageContents、CsrBtCmPropgateEvent 的调用。
+// 功能：实现 CsrBtCmLeAdvertiseReqHandler：处理相关业务逻辑；调用 FUN_001b763c、CsrBtCmFreeDownstreamMessageContents、CsrBtCmPropgateEvent、FUN_001b7b70、dm_hci_ulp_set_advertise_enable_req，操作全局量 LAB_001b8610，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeAdvertiseReqHandler
 // 地址：0x1b85a0
 // 组件：libGbtsTask.so

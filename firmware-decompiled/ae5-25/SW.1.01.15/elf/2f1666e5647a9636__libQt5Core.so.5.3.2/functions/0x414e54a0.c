@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414e5308。
+// 功能：实现 indexIn：处理相关业务逻辑；调用 QByteArrayMatcher::indexIn、FUN_414e5308，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：indexIn
 // 地址：0x414e54a0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_InitBuffer、WebRtc_InitDelayEstimator 的调用。
+// 功能：实现 WebRtcAec_InitAec：初始化、分配或创建对象并建立所需关联；调用 WebRtc_InitBuffer、WebRtc_InitDelayEstimator、memset、WebRtcAec_InitMetrics、aec_rdft_init，操作全局量 DAT_35c9539c、LAB_0002c060_1，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAec_InitAec
 // 地址：0x2da90
 // 组件：libwapm.so

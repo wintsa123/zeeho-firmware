@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：playPrevSig，打印 UI 下发上一曲命令日志并以 BtAddr 调用 BlueToothModule::btAudioPlayControl(…,3) 执行上一曲。
 // 名称：playPrevSig
 // 地址：0x38894
 // 组件：libdashclustormodule.so

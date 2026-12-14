@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：实现 __cxa_free_exception：构造异常对象并抛出异常；调用 free、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、pthread_mutex_unlock、__cxa_allocate_exception，操作全局量 DAT_00374028、DAT_0037402c，根据条件分支处理，包含循环遍历。
 // 名称：__cxa_free_exception
 // 地址：0x234f6c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00342e70、FUN_00341aa2。
+// 功能：std::function 管理器的类型擦除操作：按操作码复制、移动、析构或取类型信息，服务于 DeepCopyDirectory 回调。
 // 名称：FUN_00342988
 // 地址：0x342988
 // 组件：libaws-cpp-sdk-core.so

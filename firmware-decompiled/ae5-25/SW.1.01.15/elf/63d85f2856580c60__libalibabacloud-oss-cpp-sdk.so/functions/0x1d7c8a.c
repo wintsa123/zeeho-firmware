@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _S_do_relocate：处理相关业务逻辑；调用 __relocate_a<void**,void**,std::allocator<void*>>，返回处理结果。
 // 名称：_S_do_relocate
 // 地址：0x1d7c8a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup_const、kmem_cache_alloc 的调用。
+// 功能：分配并初始化新的 kernfs_node：kstrdup_const 复制名字，从 _DAT_c0844bf4 slab 分配节点，用 ida_simple_get 在 root ida 中取唯一 ino，初始化 refcount=1、flags=0x80000001、name、mode、类型/命名空间、空 parent 和自引用 rb 节点；任何失败返回 NULL 并释放已分配资源。
 // 名称：__kernfs_new_node
 // 地址：0xc04cc7b0
 // 组件：Linux

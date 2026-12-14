@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_getenv、dfb_config_read 的调用。
+// 功能：实现 dfb_config_init：初始化、分配或创建对象并建立所需关联；调用 direct_getenv、FUN_0007212c、dfb_config_read、strlen、direct_snprintf，使用字符串 "/home7/hh.li/8368prebuilt/prebuiltsrc/thirdpa…"，并访问全局量 DAT_0009d97c，根据条件分支处理。
 // 名称：dfb_config_init
 // 地址：0x75ac4
 // 组件：libdirectfb-1.6.so.0.3.0

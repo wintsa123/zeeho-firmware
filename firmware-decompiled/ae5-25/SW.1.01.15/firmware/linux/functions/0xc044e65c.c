@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、warn_slowpath_null 的调用。
+// 功能：按目标状态切换时钟事件设备，依据状态选择 set_mode、set_periodic 或 set_next_event 回调，校验合法性和回调结果后缓存新状态，异常时发出告警。
 // 名称：clockevents_switch_state
 // 地址：0xc044e65c
 // 组件：Linux

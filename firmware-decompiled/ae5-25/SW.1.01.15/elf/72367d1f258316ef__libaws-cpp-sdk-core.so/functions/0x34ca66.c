@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034cb88。
+// 功能：normal_iterator 版变换执行：调用迭代器类别分发 FUN_0034cb88 逐元素写入转换结果。
 // 名称：FUN_0034ca66
 // 地址：0x34ca66
 // 组件：libaws-cpp-sdk-core.so

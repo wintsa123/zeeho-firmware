@@ -9,7 +9,7 @@
     "external": 19,
     "entries": 52,
     "functions": 33,
-    "unconfirmed": 8,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -200,9 +200,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10898.c",
-      "sha256": "cfd9381d20c978b6de47a54511d3b8af017dce402ae1865ed53f873369aa2e79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7158bd290e436ad2ca19d9b55b52b794dce48d73c33e8070e239d11590190d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、memset、puts、strcmp、fprintf；使用字符串 \" dfbfx v1.6.3 \"；并访问全局量 LAB_00010b22"
     },
     {
       "address": "0x11100",
@@ -228,9 +229,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11158.c",
-      "sha256": "d5d8259db504f2c5830886c24835948f7ac217edcb8ae491fd2a20d4e0216363",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3722f3f896aa701447fd79c002b9dab7828e040a117165d275ef6035135fca91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、__cxa_atexit；使用字符串 \"Invalid characters in color string: \\'%s\\' \"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x11198",
@@ -238,9 +240,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11198.c",
-      "sha256": "2f0f793b3612a3a4e1fcdbeb11d26a7b0bc14c5717014abf24037c2adc9da619",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24f11ffd47661c87fb87c720ae9857930e42be9923c49e7fd01a463dd8c400e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、__cxa_atexit；使用字符串 \"Invalid characters in color string: \\'%s\\' \"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x111bc",
@@ -286,9 +289,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11228.c",
-      "sha256": "a603dde0914d987c4ca1013fa5039929e74d30cf6b8960d124409b260a2f4724",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5528b2a78d9d3617e70f5a37b3ddee285950c9fbebafce1ae68a14d42b0abd7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、strtoul、fprintf；使用字符串 \"Invalid characters in color string: \\'%s\\' \"；根据条件分支处理"
     },
     {
       "address": "0x11278",
@@ -296,9 +300,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11278.c",
-      "sha256": "02c99220e0801b688186185a8a52e76d41ffe0a828eab3f8c19bd9b52ea3d6eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7879ab6f79a91346d54e8663bf6824abddfdff60acb7122423310c6b8843648b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、fprintf、Demonstrator、value、color；使用字符串 \" DirectFB Blitting FX Demonstrator (version %…\"；并访问全局量 DAT_00011ca8"
     },
     {
       "address": "0x11310",
@@ -306,9 +311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11310.c",
-      "sha256": "8275694b4822fb7f36416e6d629c1f9cd0de30d6a697c39514a03fafa8634047",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32ddd55035b03b0d2bdda5f13cde8e7cf2c0c942b80cb27ca35065391a0b7360",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、strcasecmp、fprintf；使用字符串 \"Unknown blend function: \\'%s\\' \"；并访问全局量 DAT_00011d80"
     },
     {
       "address": "0x11368",
@@ -316,13 +322,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11368.c",
-      "sha256": "e636755fc33aab0fe922ba80e89cfec87212485878dabe46a3579a83e0730f74",
-      "unconfirmed": true,
+      "sha256": "688b471708502c00f776dff4cb100655d01b17e32ca5eda317f0a231e03bb571",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000113a8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_000113b0；根据条件分支处理"
     },
     {
       "address": "0x11624",
@@ -330,9 +337,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11624.c",
-      "sha256": "c1288e3d3bc85554574668c074e2e310a1b3ed43dd023353a272563e069fec5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d45a4c8dedeaa0ca160b43fb21f5c524eab1b16e7798f302edbb97559204f6a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11680",

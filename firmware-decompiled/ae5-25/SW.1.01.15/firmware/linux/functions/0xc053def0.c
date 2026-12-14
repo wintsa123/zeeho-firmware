@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hex_dump_to_buffer、printk 的调用。
+// 功能：按指定前缀和宽度打印十六进制转储：逐行调用 hex_dump_to_buffer 格式化后用 printk 输出。
 // 名称：print_hex_dump
 // 地址：0xc053def0
 // 组件：Linux

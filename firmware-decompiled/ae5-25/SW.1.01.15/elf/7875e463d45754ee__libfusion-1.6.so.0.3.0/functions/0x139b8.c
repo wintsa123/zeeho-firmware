@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_ref_down 的调用。
+// 功能：实现 fusion_arena_exit：处理相关业务逻辑；调用 fusion_skirmish_prevail、fusion_ref_down、fusion_ref_zero_trylock、fusion_hash_destroy、fusion_ref_destroy，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_arena_exit
 // 地址：0x139b8
 // 组件：libfusion-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、pfkey_broadcast 的调用。
+// 功能：处理用户下发的 PF_KEY 消息：先 skb_clone 并把副本广播给其它监听者，清零68项扩展头指针表；逐段解析 sadb_ext，按表校验类型、长度、对齐与地址/密钥扩展的长度约束并保存指针，最后按消息类型查 pfkey_handler 表调用处理函数，无处理函数返回-ENOPROTOOPT，格式错误返回-EINVAL。
 // 名称：pfkey_process
 // 地址：0xc06c4c5c
 // 组件：Linux

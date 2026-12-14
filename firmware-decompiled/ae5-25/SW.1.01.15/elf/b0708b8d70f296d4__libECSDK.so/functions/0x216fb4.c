@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_pack 的调用。
+// 功能：实现 PKCS12_pack_authsafes：转换、编码或序列化数据；调用 ASN1_item_pack，返回处理结果。
 // 名称：PKCS12_pack_authsafes
 // 地址：0x216fb4
 // 组件：libECSDK.so

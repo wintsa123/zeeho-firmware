@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair 的调用。
+// 功能：销毁单个 pair<char const*,string> 元素。
 // 名称：_Destroy<std::pair<char_const*,std::__cxx11::string>>
 // 地址：0xa0298
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、rtw_get_bcmc_stainfo 的调用。
+// 功能：实现 cfg80211_rtw_get_key：查询、读取或获取所需数据；调用 rtw_get_stainfo、rtw_get_bcmc_stainfo、printk、s、warn_slowpath_null，使用字符串 "%s%sRTW: WARN %s(%s) unknown cipher:%u "，并访问全局量 LAB_0007c33e，根据条件分支处理。
 // 名称：cfg80211_rtw_get_key
 // 地址：0x7c280
 // 组件：8733bs.ko

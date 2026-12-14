@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/meminfo 表项，输出物理内存与交换空间使用统计。
 // 名称：proc_meminfo_init
 // 地址：0xc07e8528
 // 组件：Linux

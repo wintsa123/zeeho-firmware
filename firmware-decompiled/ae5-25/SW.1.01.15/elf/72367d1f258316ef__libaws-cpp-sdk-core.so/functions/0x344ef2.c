@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：_Rb_tree_node 的 _M_valptr（const 节点）：返回节点值区地址，供只读遍历访问键值。
 // 名称：_M_valptr
 // 地址：0x344ef2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_cmp、X509_get_serialNumber 的调用。
+// 功能：实现 X509_check_akid：检查条件或比较数据并返回判断结果；调用 ASN1_OCTET_STRING_cmp、X509_get_serialNumber、ASN1_INTEGER_cmp、sk_num、sk_value，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509_check_akid
 // 地址：0x1ee880
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、AppendMessage 的调用。
+// 功能：AssertionResult::operator<<(char const* const&)：把 C 字符串指针（空指针打印 "(null)"）追加到断言消息。
 // 名称：operator<<
 // 地址：0x9ed00
 // 组件：libtesting-resources.so

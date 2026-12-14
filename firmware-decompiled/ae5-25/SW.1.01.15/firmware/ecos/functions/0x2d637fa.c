@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 unaff_gp + -0x20110 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1acd0、FUN_ram_02d1adfc、FUN_ram_02d1adb8、FUN_ram_02d1b476、FUN_ram_02e6869e，使用字符串 "NAV_FB Global Semaphore"，并访问全局量 LAB_ram_02d639c6，根据条件分支处理。
 // 名称：FUN_ram_02d637fa
 // 地址：0x2d637fa
 // 组件：eCos

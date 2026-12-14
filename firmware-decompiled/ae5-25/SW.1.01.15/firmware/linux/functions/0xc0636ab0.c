@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、___pskb_trim 的调用。
+// 功能：运行 socket 上的经典 BPF 过滤器：检查 skb 是否共享/非线性，保存并清零 skb 控制块，调用 bpf_prog_run_save_cb 执行过滤程序，结果为 0 时丢弃，否则按 cap 裁剪 skb 并返回 0 或 -EPERM。
 // 名称：sk_filter_trim_cap
 // 地址：0xc0636ab0
 // 组件：Linux

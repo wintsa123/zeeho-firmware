@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：为 std::set<string> 红黑树分配一个结点。
 // 名称：_M_get_node
 // 地址：0xd1c26
 // 组件：libtesting-resources.so

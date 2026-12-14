@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_pull、memcmp 的调用。
+// 功能：实现 rtw_br_client_tx：处理相关业务逻辑；调用 skb_pull、memcmp、scdb_findEntry、__memzero、__local_bh_enable_ip，使用字符串 "rtw_br_client_tx"，并访问全局量 LAB_00058910，根据条件分支处理。
 // 名称：rtw_br_client_tx
 // 地址：0x584da
 // 组件：8821cs.ko

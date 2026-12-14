@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invalidate_bh_lrus、truncate_inode_pages 的调用。
+// 功能：清空块设备页缓存：取 bdev inode 的地址空间，若其中有缓存页则失效 buffer_head LRU 并 truncate_inode_pages 截断全部页
 // 名称：kill_bdev
 // 地址：0xc04b2cc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取解密操作 +0x18 处的输入缓冲长度并写回调用方
 // 名称：FUN_00493fdc
 // 地址：0x493fdc
 // 组件：libaws-cpp-sdk-core.so

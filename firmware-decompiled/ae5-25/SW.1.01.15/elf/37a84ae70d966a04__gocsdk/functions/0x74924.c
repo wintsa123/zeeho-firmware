@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_cast、_M_widen_init 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000724d4、std::__ostream_insert<char,std::char_traits<char>>、std::__throw_bad_cast、_M_widen_init、std::ostream::put，使用字符串 "/home/yangyonghai/code/0_gocsdk/wapm/jni/webr…"，并访问全局量 DAT_000af918，根据条件分支处理。
 // 名称：FUN_00074924
 // 地址：0x74924
 // 组件：gocsdk

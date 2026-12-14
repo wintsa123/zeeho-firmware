@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 companion_proxy_stop_forwarding_service_port：清理、释放相关资源或注销对象；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_uint、companion_proxy_send，使用字符串 "StopForwardingServicePort"，根据条件分支处理，返回处理结果。
 // 名称：companion_proxy_stop_forwarding_service_port
 // 地址：0x21c34
 // 组件：libimobiledevice-1.0.so.6.0.0

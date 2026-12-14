@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置配置的主机名校验回调及上下文
 // 名称：s2n_config_set_verify_host_callback
 // 地址：0x4969e4
 // 组件：libaws-cpp-sdk-core.so

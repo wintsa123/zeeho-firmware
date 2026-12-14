@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读信号量获取失败慢路径(rwsem_down_read_failed)：关中断把 waiter 挂入共享读者等待队列；若队列为空则计数减 0x10001(同时标记读者等待)，否则减1；必要时 __rwsem_mark_wake 唤醒并 wake_up_q；循环设置 TASK_UNINTERRUPTIBLE(2) 后 schedule() 睡眠，直到 waiter 被唤醒(获得读权)清状态返回 sem。
 // 名称：rwsem_down_read_failed
 // 地址：0xc06ce668
 // 组件：Linux

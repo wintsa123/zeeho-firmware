@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::position、visibilityRequest 的调用。
+// 功能：实现 ensureCursorVisible：处理相关业务逻辑；调用 QWidgetTextControl::ensureCursorVisible、QTextCursor::position、FUN_4190a1b4、visibilityRequest、microFocusChanged，返回处理结果。
 // 名称：ensureCursorVisible
 // 地址：0x4190a59c
 // 组件：libQt5Widgets.so.5.3.2

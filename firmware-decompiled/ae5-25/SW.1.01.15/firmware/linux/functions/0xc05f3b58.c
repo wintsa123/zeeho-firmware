@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：增加 gov_attr_set 引用并把属性节点加入属性集合链表。
 // 名称：gov_attr_set_get
 // 地址：0xc05f3b58
 // 组件：Linux

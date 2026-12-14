@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 GOMP_doacross_wait：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt、FUN_0002fc08、FUN_0002fbec、DataMemoryBarrier，操作全局量 LAB_0001df96，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_doacross_wait
 // 地址：0x1de88
 // 组件：libgomp.so.1.0.0

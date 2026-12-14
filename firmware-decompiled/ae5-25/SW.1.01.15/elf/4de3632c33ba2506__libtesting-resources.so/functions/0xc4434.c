@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cbegin、begin 的调用。
+// 功能：vector<char*>::_M_insert_rval：按容量/末尾/中间三种情况选择 realloc、构造插入或 _M_insert_aux，并返回新元素迭代器。
 // 名称：_M_insert_rval
 // 地址：0xc4434
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、validate_nla 的调用。
+// 功能：解析 netlink 属性流到类型索引表：先用 __memzero 清零 tb 数组，遍历属性校验长度后按类型写入 tb[type]，越界或格式错误限速打印 'nla_parse' 告警并返回错误码。
 // 名称：nla_parse
 // 地址：0xc0544430
 // 组件：Linux

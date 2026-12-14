@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_result_get_property_list、aws_byte_cursor_from_string 的调用。
+// 功能：把签名结果应用到 HTTP 请求：先应用 query 参数到路径，再遍历签名结果 headers 属性列表，为每个非空 name/value 调用 aws_http_message_add_header 添加请求头，属性缺失返回错误码 0x22。
 // 名称：aws_apply_signing_result_to_http_request
 // 地址：0x42185c
 // 组件：libaws-cpp-sdk-core.so

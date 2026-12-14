@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：QRinput_setVersion：标准 QR 输入(H+0x10==0)且版本<=40 时设置版本字段，否则 errno=22 返回 -1。
 // 名称：QRinput_setVersion
 // 地址：0x17aa00
 // 组件：libdashclustoractivity.so

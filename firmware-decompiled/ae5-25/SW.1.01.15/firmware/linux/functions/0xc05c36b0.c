@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：检查设备是否允许自动挂起：无配置返回 -EINVAL，遍历接口检查驱动禁用、子设备、blocked 计数与 autosuspend 计数，必要时返回 -EBUSY。
 // 名称：autosuspend_check
 // 地址：0xc05c36b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar2 分派处理分支。
+// 功能：实现 wifirate2_ratetbl_inx：处理相关业务逻辑；按多分支选择处理路径，返回处理结果。
 // 名称：wifirate2_ratetbl_inx
 // 地址：0x400be
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::String8::String8、FUN_00016ffc、android::SortedVectorImpl::indexOf、FUN_000170c4、__android_log_assert，使用字符串 "%s: key not found"，并访问全局量 DAT_00025447，根据条件分支处理。
 // 名称：FUN_000170f0
 // 地址：0x170f0
 // 组件：resourcemanager

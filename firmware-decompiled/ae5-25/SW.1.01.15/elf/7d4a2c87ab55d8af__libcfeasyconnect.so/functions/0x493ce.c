@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QStringList 的 Qt 共享指针自定义 deleter：取控制块 +0xc 处的 QList 指针，析构后 operator delete。
 // 名称：deleter
 // 地址：0x493ce
 // 组件：libcfeasyconnect.so

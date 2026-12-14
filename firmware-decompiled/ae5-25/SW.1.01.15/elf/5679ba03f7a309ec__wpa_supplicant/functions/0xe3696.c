@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、FUN_000256e0、close、FUN_000dd68c、FUN_000eb314，使用字符串 "nl80211: deinit ifname=%s disabled_11b_rates=…"，并访问全局量 LAB_000da584_1，根据条件分支处理。
 // 名称：FUN_000e3696
 // 地址：0xe3696
 // 组件：wpa_supplicant

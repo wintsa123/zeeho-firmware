@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_align_put_bits 的调用。
+// 功能：实现 avpriv_copy_pce_data：复制、移动或整理数据；调用 avpriv_align_put_bits，操作全局量 LAB_00266ebe、LAB_00266e34，根据条件分支处理，包含循环遍历。
 // 名称：avpriv_copy_pce_data
 // 地址：0x266ba4
 // 组件：libavcodec.so.56.13.100

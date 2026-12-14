@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_dequeue_request），调用 software_udf、sched_clock。
+// 功能：把请求从调度器队列取出：确认请求未处于 STARTED 状态，清除相关标志，对带 tag 请求增加队列计数并写入启动时间。
 // 名称：blk_dequeue_request
 // 地址：0xc051bf78
 // 组件：Linux

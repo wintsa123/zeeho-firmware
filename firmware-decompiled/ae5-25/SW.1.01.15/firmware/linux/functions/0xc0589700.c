@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_qos_update_target、pm_qos_read_value 的调用。
+// 功能：将 PM QoS 请求约束应用到目标：按 request type 更新 latency 目标或 flags，并在值变化时调用 notifier/回调。
 // 名称：apply_constraint
 // 地址：0xc0589700
 // 组件：Linux

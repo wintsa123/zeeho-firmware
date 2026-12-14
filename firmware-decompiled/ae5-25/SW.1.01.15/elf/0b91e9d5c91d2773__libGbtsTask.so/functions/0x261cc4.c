@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_start 的调用。
+// 功能：实现 LYM_Initialise：处理相关业务逻辑；调用 timer_start、__stack_chk_fail，操作全局量 DAT_00261bbd，根据条件分支处理。
 // 名称：LYM_Initialise
 // 地址：0x261cc4
 // 组件：libGbtsTask.so

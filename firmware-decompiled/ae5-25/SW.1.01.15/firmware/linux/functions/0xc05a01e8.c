@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_get_sense_info_fld、__udivsi3 的调用。
+// 功能：计算命令已完成字节数：结合 SCSI sense 中的 information field、根请求块大小与传输方向，算出成功传输的字节数用于更新剩余请求。
 // 名称：sd_completed_bytes
 // 地址：0xc05a01e8
 // 组件：Linux

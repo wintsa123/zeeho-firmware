@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、global_dirty_limits 的调用。
+// 功能：准备 vmstat 序列遍历：分配统计快照数组并汇总 dirty 域计数。
 // 名称：vmstat_start
 // 地址：0xc047493c
 // 组件：Linux

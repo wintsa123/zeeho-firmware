@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、check_ielen 的调用。
+// 功能：实现 validate_beacon_len：检查条件或比较数据并返回判断结果；调用 printk、length、check_ielen，使用字符串 "%s%sRTW: %s: incorrect beacon length(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：validate_beacon_len
 // 地址：0x3f620
 // 组件：8821cs.ko

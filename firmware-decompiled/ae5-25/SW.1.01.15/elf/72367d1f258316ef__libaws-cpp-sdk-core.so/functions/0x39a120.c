@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Utils::Logging::GetLogSystem 的调用。
+// 功能：把请求体流与已知内容长度写入 HttpRequest，处理空流/尺寸未知/预签名等情形并设置 Content-Length 等头。
 // 名称：AddContentBodyToRequest
 // 地址：0x39a120
 // 组件：libaws-cpp-sdk-core.so

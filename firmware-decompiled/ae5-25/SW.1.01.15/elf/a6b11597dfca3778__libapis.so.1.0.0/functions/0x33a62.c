@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 共享控制块释放：弱引用计数归零时调用自定义删除器，强引用计数归零时 operator_delete 控制块。
 // 名称：FUN_00033a62
 // 地址：0x33a62
 // 组件：libapis.so.1.0.0

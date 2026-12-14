@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：ptrace 请求分发核心：实现 PEEKDATA/POKEDATA/GETREGSET/SETREGSET/GETSIGINFO/SETSIGINFO/SETOPTIONS/SYSCALL/SEIZE 等请求的读写与状态修改，返回处理结果。
 // 名称：ptrace_request
 // 地址：0xc04244a8
 // 组件：Linux

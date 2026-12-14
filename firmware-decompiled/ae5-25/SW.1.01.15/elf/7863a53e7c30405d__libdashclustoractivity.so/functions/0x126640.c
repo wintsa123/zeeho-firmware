@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::ModeaddOperator：取当前行 OperatorWidget，调用其虚函数 +0xdc(0) 执行模式加操作，并输出 "mode+" 调试日志。
 // 名称：ModeaddOperator
 // 地址：0x126640
 // 组件：libdashclustoractivity.so

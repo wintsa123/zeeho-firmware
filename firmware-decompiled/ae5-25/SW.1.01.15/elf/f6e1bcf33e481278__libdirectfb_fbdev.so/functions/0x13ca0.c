@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_core_is_master、FUN_00013b8c、__errno_location、dfb_core_world、fusion_is_shared，操作全局量 LAB_00013cee，根据条件分支处理，返回处理结果。
 // 名称：FUN_00013ca0
 // 地址：0x13ca0
 // 组件：libdirectfb_fbdev.so

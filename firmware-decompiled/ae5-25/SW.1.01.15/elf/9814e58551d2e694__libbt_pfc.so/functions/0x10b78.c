@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、fopen64 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 builtin_strncpy、memset、fopen64、logsystem_get_level、printf，使用字符串 "/dev/"，并访问全局量 DAT_000230d0，根据条件分支处理。
 // 名称：FUN_00010b78
 // 地址：0x10b78
 // 组件：libbt_pfc.so

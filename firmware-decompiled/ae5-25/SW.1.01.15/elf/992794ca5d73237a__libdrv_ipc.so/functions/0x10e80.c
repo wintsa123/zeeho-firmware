@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、__errno_location 的调用。
+// 功能：实现 rpc_read：查询、读取或获取所需数据；调用 FUN_00010d0c、read、__errno_location，根据条件分支处理，返回处理结果。
 // 名称：rpc_read
 // 地址：0x10e80
 // 组件：libdrv_ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把输入迭代器区间元素拷贝构造到未初始化存储，并处理异常时已构造元素的析构
 // 名称：__uninitialized_copy_a<std::move_iterator<void**>,void**,void*>
 // 地址：0x328198
 // 组件：libaws-cpp-sdk-core.so

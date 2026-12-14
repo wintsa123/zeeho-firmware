@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电池电压显示：无效值 0xffff 显示 "0"，否则按 0.1 比例格式化后送到 UI 槽 +0x1b8。
 // 名称：slots_power_batt_vol
 // 地址：0x6edc0
 // 组件：libcfeasyconnect.so

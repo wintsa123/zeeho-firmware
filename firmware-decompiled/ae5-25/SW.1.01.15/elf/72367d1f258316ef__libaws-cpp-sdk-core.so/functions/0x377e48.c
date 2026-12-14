@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRegion_abi_cxx11_、GetServiceName_abi_cxx11_ 的调用。
+// 功能：AWSAuthV4Signer 的 GenerateSignature 实现：基于待签字符串和派生密钥计算签名，返回签名结果或计算状态。（参数：Aws::Auth::AWSCredentials const&, std::__cxx11::string const&, std::__cxx11::string const& const）
 // 名称：GenerateSignature
 // 地址：0x377e48
 // 组件：libaws-cpp-sdk-core.so

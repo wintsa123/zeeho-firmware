@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通用内存释放：断言分配器及其 mem_release 回调存在，指针非空时调用回调归还内存。
 // 名称：aws_mem_release
 // 地址：0x559d54
 // 组件：libaws-cpp-sdk-core.so

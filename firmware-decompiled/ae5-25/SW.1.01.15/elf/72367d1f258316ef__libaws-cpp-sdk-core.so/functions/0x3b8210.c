@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 NoopMeter 共享对象并返回 shared_ptr。
 // 名称：allocate_shared<smithy::components::tracing::NoopMeter,std::allocator<smithy::components::tracing::NoopMeter>>
 // 地址：0x3b8210
 // 组件：libaws-cpp-sdk-core.so

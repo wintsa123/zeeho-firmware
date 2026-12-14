@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_stereo3d_create_side_data、av_frame_new_side_data 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_stereo3d_create_side_data、av_frame_new_side_data、VectorSignedFixedToFloat、av_display_rotation_set、av_display_matrix_flip，使用字符串 "Invalid POC %d<%d "，并访问全局量 DAT_0002afc0，按多分支选择处理路径。
 // 名称：FUN_0010fe2c
 // 地址：0x10fe2c
 // 组件：libavcodec.so.56.13.100

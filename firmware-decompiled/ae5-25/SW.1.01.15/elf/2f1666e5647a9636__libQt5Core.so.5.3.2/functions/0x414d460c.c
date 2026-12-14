@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 advance：处理相关业务逻辑；调用 QAnimationDriver::advance，操作全局量 LAB_414ce4a8，返回处理结果。
 // 名称：advance
 // 地址：0x414d460c
 // 组件：libQt5Core.so.5.3.2

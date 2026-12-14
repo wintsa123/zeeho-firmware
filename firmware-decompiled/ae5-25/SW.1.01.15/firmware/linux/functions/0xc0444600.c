@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、schedule_timeout 的调用。
+// 功能：以毫秒为单位进行不可中断睡眠，换算成 jiffies 后调用 schedule_timeout
 // 名称：msleep
 // 地址：0xc0444600
 // 组件：Linux

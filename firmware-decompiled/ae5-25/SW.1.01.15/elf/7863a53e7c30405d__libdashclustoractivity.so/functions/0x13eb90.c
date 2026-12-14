@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::toStdString_abi_cxx11_ 的调用。
+// 功能：SystemSet::SetProblemFeedbask：把整数 param_1 转 QString 再转 std::string 写入系统属性 persist.sys.feedback；将段落 DAT_0019f50f 行的状态设为 param_1；当 param_1 为 3（完成/成功）或 0 时调用 WifiControl::getInstance() 并以其结果调用 WifiControl::setStaState 恢复 WiFi 状态；最后刷新选中行。
 // 名称：SetProblemFeedbask
 // 地址：0x13eb90
 // 组件：libdashclustoractivity.so

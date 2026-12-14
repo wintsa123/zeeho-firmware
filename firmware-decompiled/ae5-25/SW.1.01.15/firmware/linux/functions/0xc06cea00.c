@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule、__hrtimer_init 的调用。
+// 功能：高精度相对/绝对超时调度(schedule_hrtimeout_range_clock)：timeout 为NULL时 schedule() 返回 -EINTR(0xfffffffc)；超时值为0直接返回0；否则在栈上初始化 hrtimer，把 expire 与 range 相加得到最晚到期时间并处理溢出，启动 hrtimer_start_range_ns，任务挂起后 schedule() 睡眠，hrtimer_try_to_cancel 取消并判断到期结果，按时完成后返回0，被提前唤醒返回 -EINTR。
 // 名称：schedule_hrtimeout_range_clock
 // 地址：0xc06cea00
 // 组件：Linux

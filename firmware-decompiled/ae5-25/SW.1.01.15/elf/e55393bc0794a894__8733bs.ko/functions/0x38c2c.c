@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_joinbss_reset 的调用。
+// 功能：实现 createbss_hdl：处理相关业务逻辑；调用 warn_slowpath_null、rtw_joinbss_reset、del_timer、flush_all_cam_entry、_rtw_memcpy，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_e…"，根据条件分支处理，包含循环遍历。
 // 名称：createbss_hdl
 // 地址：0x38c2c
 // 组件：8733bs.ko

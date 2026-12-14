@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_1 偏移 0x184 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d87a54、FUN_ram_02e484da、FUN_ram_02e4818a、FUN_ram_02e48576，使用字符串 "[Aud_Timer] Decoder drop all, UpdateDumpAncho…"，并访问全局量 LAB_ram_02d87f92，根据条件分支处理。
 // 名称：FUN_ram_02d87d72
 // 地址：0x2d87d72
 // 组件：eCos

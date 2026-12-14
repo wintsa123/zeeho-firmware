@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001bf148、FUN_001bf50c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bf148、FUN_001bf50c、FUN_001bf52e、FUN_001bde40，根据条件分支处理，返回处理结果。
 // 名称：FUN_001bdef8
 // 地址：0x1bdef8
 // 组件：libalibabacloud-oss-cpp-sdk.so

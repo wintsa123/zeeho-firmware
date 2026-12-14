@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000e29b8、FUN_000204c8、FUN_000d9df8、s、FUN_000eb158，使用字符串 "nl80211: Failed to create a P2P Device interf…"，并访问全局量 DAT_0015b918，根据条件分支处理。
 // 名称：FUN_000e2c1c
 // 地址：0xe2c1c
 // 组件：wpa_supplicant

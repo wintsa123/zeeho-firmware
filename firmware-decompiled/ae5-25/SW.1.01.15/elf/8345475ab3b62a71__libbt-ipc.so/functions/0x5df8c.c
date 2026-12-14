@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_acl_packet_now、hci_reserve_packet_buffer 的调用。
+// 功能：在可发送并预留 ACL 缓冲后，经 LE 信令构造器生成 L2CAP 信令帧并通过 hci_send_acl_packet 发出。
 // 名称：FUN_0005df8c
 // 地址：0x5df8c
 // 组件：libbt-ipc.so

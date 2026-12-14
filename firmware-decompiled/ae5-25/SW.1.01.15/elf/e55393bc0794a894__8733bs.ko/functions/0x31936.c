@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe、update_mgntframe_attrib、_rtw_memset、_rtw_memcpy，使用字符串 "%s%sRTW: BA_starting_seqctrl = %d for TID=%d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00031936
 // 地址：0x31936
 // 组件：8733bs.ko

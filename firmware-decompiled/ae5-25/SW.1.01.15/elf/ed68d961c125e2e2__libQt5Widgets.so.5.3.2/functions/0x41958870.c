@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、QGraphicsItemPrivate::combineTransformToParent 的调用。
+// 功能：实现 mapFromParent：处理相关业务逻辑；调用 QGraphicsItem::mapFromParent、QTransform::QTransform、QGraphicsItemPrivate::combineTransformToParent、QTransform::inverted、QTransform::map，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mapFromParent
 // 地址：0x41958870
 // 组件：libQt5Widgets.so.5.3.2

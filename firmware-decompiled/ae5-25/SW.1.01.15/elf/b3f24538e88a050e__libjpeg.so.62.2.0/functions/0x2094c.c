@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x10] == 3。
+// 功能：实现 jpeg_simple_progression：处理相关业务逻辑；操作全局量 LAB_00020acc、LAB_000209c2，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_simple_progression
 // 地址：0x2094c
 // 组件：libjpeg.so.62.2.0

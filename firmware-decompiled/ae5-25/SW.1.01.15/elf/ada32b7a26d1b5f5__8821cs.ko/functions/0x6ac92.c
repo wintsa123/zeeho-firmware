@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_napi_add、rtw_cfg80211_ndev_res_register 的调用。
+// 功能：实现 rtw_os_ndev_register：初始化、分配或创建对象并建立所需关联；调用 netif_napi_add、rtw_cfg80211_ndev_res_register、netdev_set_default_ethtool_ops、rtw_init_netdev_name、_rtw_memcpy，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/os…"，并访问全局量 LAB_0006acdc，根据条件分支处理。
 // 名称：rtw_os_ndev_register
 // 地址：0x6ac92
 // 组件：8821cs.ko

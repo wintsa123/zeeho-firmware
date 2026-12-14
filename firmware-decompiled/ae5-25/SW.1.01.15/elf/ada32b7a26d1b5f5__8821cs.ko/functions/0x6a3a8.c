@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、strlen 的调用。
+// 功能：实现 loadparam：处理相关业务逻辑；调用 _rtw_memcpy、strlen、strncmp、is_alpha、printk，使用字符串 "00"，并访问全局量 DAT_0017fd74，根据条件分支处理。
 // 名称：loadparam
 // 地址：0x6a3a8
 // 组件：8821cs.ko

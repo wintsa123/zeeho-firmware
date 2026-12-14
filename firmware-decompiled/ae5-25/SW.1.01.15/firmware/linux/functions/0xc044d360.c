@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_posix_clock、up_read 的调用。
+// 功能：posix_clock 字符设备的 poll 入口：取时钟对象并转发到驱动 poll 回调，无回调时返回 0（不可读/写），取对象失败返回 POLLERR。
 // 名称：posix_clock_poll
 // 地址：0xc044d360
 // 组件：Linux

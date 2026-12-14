@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmalloc_slab、disableIRQinterrupts 的调用。
+// 功能：带调用者地址跟踪的 kmalloc：大小上限检查、kmalloc_slab 选缓存、gfp 标志处理与 __GFP_ZERO 清零，快路径取不到时走 cache_alloc_refill
 // 名称：__kmalloc_track_caller
 // 地址：0xc048ae1c
 // 组件：Linux

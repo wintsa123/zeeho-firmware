@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_write_byte_data 的调用。
+// 功能：通过 SMBus 写字节接口写 8 位寄存器，校验寄存器号和值均不超出字节范围。
 // 名称：regmap_smbus_byte_reg_write
 // 地址：0xc0590714
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_bf_debug：输出日志或调试信息；调用 strcmp、snprintf、sscanf，使用字符串 "{BF ver1 :0}, {NO applyV:0; applyV:1; default…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_bf_debug
 // 地址：0xe0f72
 // 组件：8821cs.ko

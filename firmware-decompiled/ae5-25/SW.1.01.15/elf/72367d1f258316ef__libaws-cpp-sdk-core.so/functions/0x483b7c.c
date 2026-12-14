@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：遍历 iovec 数组校验各段指针/长度，将前 count 段内容依次写入 stuffer 并更新写游标
 // 名称：FUN_00483b7c
 // 地址：0x483b7c
 // 组件：libaws-cpp-sdk-core.so

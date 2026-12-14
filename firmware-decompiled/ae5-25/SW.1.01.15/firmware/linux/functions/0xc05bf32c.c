@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reset_usb_powerx 的调用。
+// 功能：复位 USB 设备供电：若设备关联了控制器则调用 reset_usb_powerx 执行供电复位。
 // 名称：Usb_dev_power_reset
 // 地址：0xc05bf32c
 // 组件：Linux

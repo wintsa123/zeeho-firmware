@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_regd_deinit 的调用。
+// 功能：实现 rtw_wiphy_free：清理、释放相关资源或注销对象；调用 printk、s、rtw_regd_deinit、rtw_spt_band_free、wiphy_free，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_wiphy_free
 // 地址：0x84044
 // 组件：8821cs.ko

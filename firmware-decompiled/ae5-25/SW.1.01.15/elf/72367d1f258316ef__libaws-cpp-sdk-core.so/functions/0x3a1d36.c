@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放重试策略回调捕获的上下文指针。
 // 名称：FUN_003a1d36
 // 地址：0x3a1d36
 // 组件：libaws-cpp-sdk-core.so

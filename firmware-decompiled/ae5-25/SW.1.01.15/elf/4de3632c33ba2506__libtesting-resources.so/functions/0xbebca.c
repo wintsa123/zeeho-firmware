@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：std::unique_ptr<InternalRunDeathTestFlag> 的 reset：交换新指针并在旧指针非空时用 default_delete 释放。
 // 名称：reset
 // 地址：0xbebca
 // 组件：libtesting-resources.so

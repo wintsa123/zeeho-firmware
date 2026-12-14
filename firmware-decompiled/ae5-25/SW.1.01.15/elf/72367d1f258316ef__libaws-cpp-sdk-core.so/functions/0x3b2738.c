@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造并返回指向 Profile::SsoSession 字段的 const reference_wrapper。
 // 名称：cref<Aws::Config::Profile::SsoSession>
 // 地址：0x3b2738
 // 组件：libaws-cpp-sdk-core.so

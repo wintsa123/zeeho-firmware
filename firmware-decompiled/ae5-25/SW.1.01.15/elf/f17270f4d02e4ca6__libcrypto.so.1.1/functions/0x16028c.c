@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 X509_VERIFY_PARAM_new：检查条件或比较数据并返回判断结果；调用 CRYPTO_zalloc、ERR_put_error，使用字符串 "crypto/x509/x509_vpm.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_VERIFY_PARAM_new
 // 地址：0x16028c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_strdup、direct_messages_warn 的调用。
+// 功能：实现 direct_processor_init：初始化、分配或创建对象并建立所需关联；调用 direct_strdup、direct_messages_warn、FUN_00020728、direct_fifo_init、direct_thread_create，使用字符串 "direct_processor_init"，根据条件分支处理，读写参数对象字段。
 // 名称：direct_processor_init
 // 地址：0x1a340
 // 组件：libdirect-1.6.so.0.3.0

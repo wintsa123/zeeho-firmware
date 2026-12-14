@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QPixmapCache::Key::Key 的调用。
+// 功能：实现 extraItemCache：处理相关业务逻辑；调用 QGraphicsItemPrivate::extraItemCache、FUN_4195f97c、FUN_41960b18、QVariant::~QVariant、operator_new，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：extraItemCache
 // 地址：0x4195a6de
 // 组件：libQt5Widgets.so.5.3.2

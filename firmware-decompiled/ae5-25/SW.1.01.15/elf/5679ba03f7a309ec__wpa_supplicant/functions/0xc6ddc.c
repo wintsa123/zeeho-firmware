@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c666a、FUN_000c6bec。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c666a、FUN_000c6bec、FUN_000c6940、FUN_000204c8、FUN_00020f40，使用字符串 "GAS: Failed to send Action frame to %02x:%02x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c6ddc
 // 地址：0xc6ddc
 // 组件：wpa_supplicant

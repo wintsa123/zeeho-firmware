@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配清零的内存、复制指定字节数的内存的操作。
+// 功能：实现 plist_new_data：初始化、分配或创建对象并建立所需关联；调用 calloc、malloc、memcpy、FUN_00018254。
 // 名称：plist_new_data
 // 地址：0x17004
 // 组件：libplist-2.0.so.3.3.0

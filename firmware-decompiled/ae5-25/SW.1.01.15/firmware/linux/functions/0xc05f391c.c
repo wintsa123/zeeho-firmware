@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、gov_attr_set_put 的调用。
+// 功能：dbs 调速器退出：释放 policy_dbs 及 gov_attr_set 引用，必要时清理全局 dbs_data 并调用 kfree 释放。
 // 名称：cpufreq_dbs_governor_exit
 // 地址：0xc05f391c
 // 组件：Linux

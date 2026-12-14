@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::topLevelWindows、QWindow::geometry 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::topLevelWindows、FUN_00019fb0、FUN_00019d14、QWindow::geometry、QPlatformWindow::window，操作全局量 DAT_000304a8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00019fd8
 // 地址：0x19fd8
 // 组件：libqoffscreen.so

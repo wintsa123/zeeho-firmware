@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_freezing 的调用。
+// 功能：判断当前任务是否应被冻结的慢路径：检查 PF_NOFREEZE 等标志及 cgroup 冻结状态
 // 名称：freezing_slow_path
 // 地址：0xc0443174
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rend：处理相关业务逻辑；调用 std::__cxx11::wstring::rend，返回处理结果。
 // 名称：rend
 // 地址：0x28c9e4
 // 组件：libECSDK.so

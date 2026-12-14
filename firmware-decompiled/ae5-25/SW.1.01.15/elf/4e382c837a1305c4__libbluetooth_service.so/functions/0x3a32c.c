@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_acceptCall：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall、__android_log_print、abort、pstBtAddr、BTPhoneMgr_BTPhone_acceptCall，使用字符串 "[%s][%s][line is %d] AssertEqual is not succe…"，并访问全局量 LAB_0003a35c，根据条件分支处理。
 // 名称：btPhoneMgr_BTPhone_acceptCall
 // 地址：0x3a32c
 // 组件：libbluetooth_service.so

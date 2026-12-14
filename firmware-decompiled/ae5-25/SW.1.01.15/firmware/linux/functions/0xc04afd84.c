@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：标记 buffer_head 为脏：若 buffer 未 uptodate 则 warn_slowpath_null("fs/buffer.c",0x47f)；置 BH_Dirty(位 1)；当此前未脏时，清理页头、给对应页置 PG_dirty，若该页此前未脏且存在 page_mapping，则调用 __set_page_dirty(page,mapping,0) 并 __mark_inode_dirty(mapping->host, I_DIRTY_PAGES(4)) 通知 inode 脏。
 // 名称：mark_buffer_dirty
 // 地址：0xc04afd84
 // 组件：Linux

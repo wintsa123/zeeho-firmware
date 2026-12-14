@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_sync_mss 的调用。
+// 功能：获取当前连接的发送 MSS：考虑缓存、时间戳选项和路径 MTU，必要时调用 tcp_sync_mss 更新。
 // 名称：tcp_current_mss
 // 地址：0xc06673d0
 // 组件：Linux

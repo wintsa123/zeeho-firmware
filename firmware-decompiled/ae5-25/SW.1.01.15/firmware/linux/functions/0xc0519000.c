@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、snprintf 的调用。
+// 功能：注册 I/O 调度器类型：校验 elevator_type/icq 结构体尺寸，创建 %s_io_cq 缓存，检查重名并按全局链表注册，打印是否为默认调度器，重复注册失败时销毁已建缓存。
 // 名称：elv_register
 // 地址：0xc0519000
 // 组件：Linux

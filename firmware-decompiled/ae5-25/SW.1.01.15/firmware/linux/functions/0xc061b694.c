@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 skb 的数据区：先按 dataref 决定是否跳过共享数据，再遍历所有分片递减页引用并释放归零页，处理 ubuf_info 回调与 frag_list 中的 skb，最后释放 head 缓冲区。
 // 名称：skb_release_data
 // 地址：0xc061b694
 // 组件：Linux

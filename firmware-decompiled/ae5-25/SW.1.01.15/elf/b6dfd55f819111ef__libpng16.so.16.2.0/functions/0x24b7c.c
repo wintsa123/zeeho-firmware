@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_create_write_struct、png_create_info_struct 的调用。
+// 功能：实现 png_image_write_to_stdio：设置、写入或发送数据；调用 png_create_write_struct、png_create_info_struct、png_malloc_warn、png_destroy_info_struct、png_destroy_write_struct，使用字符串 "1.6.2"，并访问全局量 LAB_00024b8e，根据条件分支处理。
 // 名称：png_image_write_to_stdio
 // 地址：0x24b7c
 // 组件：libpng16.so.16.2.0

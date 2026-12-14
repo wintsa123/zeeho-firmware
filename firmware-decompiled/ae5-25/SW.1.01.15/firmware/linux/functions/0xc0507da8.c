@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_first 的调用。
+// 功能：以物理页散列表启动 blkcipher walk（设置物理页标志），设置块大小与 IV 长度后调用 blkcipher_walk_first。
 // 名称：blkcipher_walk_phys
 // 地址：0xc0507da8
 // 组件：Linux

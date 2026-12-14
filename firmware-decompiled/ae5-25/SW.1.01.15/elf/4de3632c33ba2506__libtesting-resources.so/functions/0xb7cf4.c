@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::AssertionSuccess、testing::AssertionFailure 的调用。
+// 功能：实现 wchar_t* 版本的 HasSubstr 匹配器及失败断言描述。
 // 名称：FUN_000b7cf4
 // 地址：0xb7cf4
 // 组件：libtesting-resources.so

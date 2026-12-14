@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_ip_getsockopt_constprop_0、__get_user_4 的调用。
+// 功能：IP getsockopt 入口：调用 do_ip_getsockopt 处理本地选项，未识别的选项转交 nf_getsockopt。
 // 名称：ip_getsockopt
 // 地址：0xc0657e6c
 // 组件：Linux

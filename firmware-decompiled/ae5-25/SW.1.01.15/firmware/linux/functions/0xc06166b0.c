@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：读取 sockprotoname 扩展属性值：计算协议名长度+1，若提供缓冲区且空间足够则用 mmiocpy 拷贝协议名字符串，返回所需长度。
 // 名称：sockfs_xattr_get
 // 地址：0xc06166b0
 // 组件：Linux

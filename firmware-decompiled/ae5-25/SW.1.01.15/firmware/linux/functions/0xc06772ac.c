@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_current_timestamp、skb_copy_bits 的调用。
+// 功能：处理 ICMP 时间戳请求：检查报文长度，读取请求数据并取 inet_current_timestamp 生成接收/发送时间戳，填写 12 字节网络序时间戳后调用 icmp_reply 发送应答。
 // 名称：icmp_timestamp
 // 地址：0xc06772ac
 // 组件：Linux

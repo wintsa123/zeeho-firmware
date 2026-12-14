@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_UpBy2ShortToInt 的调用。
+// 功能：实现 WebRtcSpl_Resample16khzTo22khz：处理相关业务逻辑；调用 WebRtcSpl_UpBy2ShortToInt、FUN_0002877e，操作全局量 DAT_00044c60、DAT_00044c72，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcSpl_Resample16khzTo22khz
 // 地址：0x28900
 // 组件：libwapm.so

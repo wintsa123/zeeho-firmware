@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrBtAvFreeFragments：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0016421c、LAB_001641da，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvFreeFragments
 // 地址：0x164164
 // 组件：libGbtsTask.so

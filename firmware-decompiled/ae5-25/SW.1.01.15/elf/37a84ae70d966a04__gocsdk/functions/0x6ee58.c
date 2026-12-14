@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、SUB168 的调用。
+// 功能：实现 WebRtcNsx_PrepareSpectrumNeon：处理相关业务逻辑；调用 undefined1、VectorMultiply、SUB168、VectorShiftNarrowRight、FloatVectorNeg，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcNsx_PrepareSpectrumNeon
 // 地址：0x6ee58
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、d_find_alias 的调用。
+// 功能：block_dump 调试：在标脏 inode 时打印其路径信息。若 inode 不是 bdev 设备 inode 或 inode->i_ino 非 0，则 d_find_alias 查找 dentry 别名：找到时取 dentry 名称与文件系统名 printk 并从 dput 释放；否则用占位名(? 常量)打印 inode 信息。
 // 名称：block_dump___mark_inode_dirty
 // 地址：0xc04aae7c
 // 组件：Linux

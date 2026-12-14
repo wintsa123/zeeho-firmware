@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ENGINE_init 的调用。
+// 功能：实现 EVP_CIPHER_CTX_copy：复制、移动或整理数据；调用 ERR_put_error、ENGINE_init、EVP_CIPHER_CTX_cleanup、memcpy、CRYPTO_malloc，使用字符串 "evp_enc.c"，并访问全局量 LAB_001d3032，根据条件分支处理。
 // 名称：EVP_CIPHER_CTX_copy
 // 地址：0x1d2ffc
 // 组件：libECSDK.so

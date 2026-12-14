@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BTRfcommCbkRecordRfcommStatus 的调用。
+// 功能：实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::ProfileConnectManager::BTRfcommCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BTRfcommCbkRecordRfcommStatus、BTRfcommCbkRecordProfileStatus、BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEvent…
 // 名称：BTRfcommCbk
 // 地址：0x45728
 // 组件：libbluetooth_service.so

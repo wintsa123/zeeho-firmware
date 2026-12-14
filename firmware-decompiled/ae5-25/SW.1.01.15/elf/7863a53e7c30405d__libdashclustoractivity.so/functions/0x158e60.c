@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::disconnectImpl、MCUCOMModule::GetInstance 的调用。
+// 功能：Wi-Fi 连接页信号断开：断开与 MCUCOMModule/WifiControl 的信号连接。
 // 名称：DisConnectSignal
 // 地址：0x158e60
 // 组件：libdashclustoractivity.so

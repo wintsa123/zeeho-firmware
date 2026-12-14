@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_handler_for_each_handle 的调用。
+// 功能：键盘重复速率配置：遍历所有键盘 input handle 调用 kbd_rate_helper 设置/读取 repeat 参数。
 // 名称：kbd_rate
 // 地址：0xc055d768
 // 组件：Linux

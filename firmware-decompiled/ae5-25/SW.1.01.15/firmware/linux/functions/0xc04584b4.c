@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_activate、cgroup_addrm_files 的调用。
+// 功能：应用/撤销 cgroup 文件类型：遍历 cgroup 层级中的每个 cgroup，按 param_2 选择 cgroup_addrm_files 添加或删除对应 cftype 文件，开启阶段随后激活 kernfs 目录。
 // 名称：cgroup_apply_cftypes
 // 地址：0xc04584b4
 // 组件：Linux

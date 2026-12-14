@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_dma_clean_range、coprocessor_movefromRt 的调用。
+// 功能：DMA map 时的 cache 操作：方向为 FROM_DEVICE 时使区间失效，否则只做清理
 // 名称：v7_dma_map_area
 // 地址：0xc0414a34
 // 组件：Linux

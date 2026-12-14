@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdev_read_only、SBORROW4 的调用。
+// 功能：块设备写：只读设备返回 -EROFS，越过设备末尾的写入返回 -EINVAL（超出部分截断到设备大小），在 blk plug 内调用 __generic_file_write_iter，若文件带 O_SYNC 则对写入区间做 vfs_fsync_range 刷盘，返回写入字节数或错误码
 // 名称：blkdev_write_iter
 // 地址：0xc04b3b80
 // 组件：Linux

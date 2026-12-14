@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的关闭路径（tty_port_close_start），调用 tty_hung_up_p、tty_port_close_start_part_0。
+// 功能：关闭 tty_port 的起始入口：若 tty 未挂断则调用 tty_port_close_start_part_0 并返回其结果，否则返回 0
 // 名称：tty_port_close_start
 // 地址：0xc0558c74
 // 组件：Linux

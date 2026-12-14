@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：通过 AT 命令 AT+HFPDIAL=<号码> 发起蓝牙 HFP 拨号并返回失败标志。
 // 名称：BTPhoneMgr_BTPhone_dial
 // 地址：0x36848
 // 组件：libbt-ipc.so

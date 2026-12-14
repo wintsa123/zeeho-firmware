@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：USB 大容量存储 Bulk-Only 传输：发送 31 字节 CBW、执行数据输入/输出、读取 CSW 并校验签名与状态，返回 USB_STOR_TRANSPORT 结果。
 // 名称：usb_stor_Bulk_transport
 // 地址：0xc05ccf34
 // 组件：Linux

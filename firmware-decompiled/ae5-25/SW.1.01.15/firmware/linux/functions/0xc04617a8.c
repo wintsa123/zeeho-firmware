@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、page_waitqueue 的调用。
+// 功能：解锁页：清除 page->flags 的 PG_locked 位并唤醒等待该页锁的位等待队列。
 // 名称：unlock_page
 // 地址：0xc04617a8
 // 组件：Linux

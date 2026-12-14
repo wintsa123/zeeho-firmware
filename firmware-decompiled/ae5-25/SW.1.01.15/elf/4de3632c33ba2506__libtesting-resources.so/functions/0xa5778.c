@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、allocator 的调用。
+// 功能：TestPartResult::ExtractSummary：截取失败消息中 "\nStack trace:\n" 之前的部分作为摘要，否则返回全文。
 // 名称：ExtractSummary[abi:cxx11]
 // 地址：0xa5778
 // 组件：libtesting-resources.so

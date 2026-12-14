@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Json::JsonValue::WithString、Aws::Utils::Json::JsonValue::WithInt64 的调用。
+// 功能：以固定字段名向 CSM JSON 写入 64 位整型值（时间戳类字段）
 // 名称：FUN_0033555c
 // 地址：0x33555c
 // 组件：libaws-cpp-sdk-core.so

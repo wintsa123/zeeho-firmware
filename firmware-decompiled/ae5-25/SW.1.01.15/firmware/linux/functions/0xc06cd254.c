@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_sched_yield 的调用。
+// 功能：主动让出 CPU：先将当前任务相关指针字段清零，再调用 sys_sched_yield() 进入调度器让出 CPU；函数不返回结果。
 // 名称：yield
 // 地址：0xc06cd254
 // 组件：Linux

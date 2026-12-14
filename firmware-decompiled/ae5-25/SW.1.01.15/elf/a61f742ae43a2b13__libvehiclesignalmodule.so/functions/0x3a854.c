@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::HasParts、S3::Model::HeadObjectRequest::HeadObjectRequest 的调用。
+// 功能：TransferManager::InitializePartsForDownload：无分片时先 HEAD 对象获取大小/类型/元数据并计算分片数、生成全部 PartState 入队；已有分片时把失败分片重新入队。
 // 名称：InitializePartsForDownload
 // 地址：0x3a854
 // 组件：libvehiclesignalmodule.so

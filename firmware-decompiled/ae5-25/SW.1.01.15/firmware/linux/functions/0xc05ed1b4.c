@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、i2c_check_addr_busy 的调用。
+// 功能：传统类探测：遍历驱动支持地址，跳过地址冲突与已占用项，用探测回调确认设备存在后创建 i2c_client，并打印类实例化弃用提示。
 // 名称：i2c_detect
 // 地址：0xc05ed1b4
 // 组件：Linux

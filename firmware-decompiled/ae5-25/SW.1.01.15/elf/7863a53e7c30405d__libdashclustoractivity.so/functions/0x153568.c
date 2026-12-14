@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙电话 ReInit 中可见请求重绘。
+// 功能：蓝牙电话页刷新：连接信号并获取已配对列表，调用 UpdateDeviceList 更新列表后重绘界面。
 // 名称：ReInit
 // 地址：0x153568
 // 组件：libdashclustoractivity.so

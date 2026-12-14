@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_hash_lookup 的调用。
+// 功能：实现 DirectResultString：处理相关业务逻辑；调用 direct_mutex_lock、direct_hash_lookup、direct_mutex_unlock，使用字符串 "OK"，并访问全局量 DAT_000356d8，根据条件分支处理。
 // 名称：DirectResultString
 // 地址：0x1a59c
 // 组件：libdirect-1.6.so.0.3.0

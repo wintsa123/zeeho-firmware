@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 dbus_message_demarshal_bytes_needed：输出日志或调试信息；调用 FUN_4202d4e4、FUN_4201ea58、FUN_4202d520，根据条件分支处理，返回处理结果。
 // 名称：dbus_message_demarshal_bytes_needed
 // 地址：0x420251f0
 // 组件：libdbus-1.so.3.8.12

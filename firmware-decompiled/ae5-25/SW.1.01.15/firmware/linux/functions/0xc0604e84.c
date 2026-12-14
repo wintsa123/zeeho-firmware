@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、__memzero 的调用。
+// 功能：释放报告描述：遍历 report_enum 中所有报告及字段，释放 field 的 usages/values 数组，清空 report 指针与计数。
 // 名称：hid_close_report
 // 地址：0xc0604e84
 // 组件：Linux

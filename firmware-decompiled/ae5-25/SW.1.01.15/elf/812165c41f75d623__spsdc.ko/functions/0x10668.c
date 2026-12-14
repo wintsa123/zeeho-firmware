@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、iounmap 的调用。
+// 功能：实现 spsdc_drv_remove：清理、释放相关资源或注销对象；调用 printk、iounmap、mmc_remove_host、free_irq、mmc_free_host，使用字符串 "SPSDC [INFO] %s "，并访问全局量 DAT_0001363c，根据条件分支处理。
 // 名称：spsdc_drv_remove
 // 地址：0x10668
 // 组件：spsdc.ko

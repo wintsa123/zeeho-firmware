@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_mq_map_swqueue），调用 mutex_lock、_set_bit、mutex_unlock。
+// 功能：重建 mq 软队列与硬件队列的映射：加锁按 CPU/queue_map 将 ctx 分配到 hctx，按需释放并重建请求映射以调整 sbitmap 深度，清理不在线 ctx。
 // 名称：blk_mq_map_swqueue
 // 地址：0xc0520e98
 // 组件：Linux

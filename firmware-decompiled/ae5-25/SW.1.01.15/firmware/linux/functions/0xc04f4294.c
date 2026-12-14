@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_file_cache），调用 yaffs_wr_data_obj。
+// 功能：刷写某个对象的 chunk 缓存：遍历 dev 的缓存数组，对属于该对象且已锁定的项在脏时调用 yaffs_wr_data_obj 写回并清脏标志，按参数决定是否释放缓存项。
 // 名称：yaffs_flush_file_cache
 // 地址：0xc04f4294
 // 组件：Linux

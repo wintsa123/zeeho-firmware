@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::IPCThreadState::self、android::IPCThreadState::getCallingPid 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::IPCThreadState::self、android::IPCThreadState::getCallingPid、android::Parcel::readStrongBinder、FUN_00019868、FUN_00019e1c，使用字符串 "[ServiceFramework][ServiceCarrier]"，并访问全局量 LAB_0001a2a4，按多分支选择处理路径。
 // 名称：FUN_0001a148
 // 地址：0x1a148
 // 组件：libservice_framework_2_0.so.1.0.4

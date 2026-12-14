@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_killable、HintPreloadData 的调用。
+// 功能：通过 cred_guard_mutex 与 ptrace_may_access 检查后获取目标任务的 mm 引用，失败返回相应错误码。
 // 名称：mm_access
 // 地址：0xc041d7e4
 // 组件：Linux

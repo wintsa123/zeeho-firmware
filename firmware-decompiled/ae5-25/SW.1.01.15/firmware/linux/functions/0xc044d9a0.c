@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、software_udf 的调用。
+// 功能：前推 alarm 到期时间：按指定周期和超时时间计算新的 expiry，处理超时跳过逻辑并调用 ktime_add_safe 更新 alarm 节点。
 // 名称：alarm_forward
 // 地址：0xc044d9a0
 // 组件：Linux

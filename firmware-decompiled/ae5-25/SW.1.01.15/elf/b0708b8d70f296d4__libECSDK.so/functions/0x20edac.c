@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_tag2str、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_tag2str、strlen、fwrite、i2d_ASN1_TYPE、CRYPTO_malloc，使用字符串 "a_strex.c"，并访问全局量 LAB_0020efd8，按多分支选择处理路径。
 // 名称：FUN_0020edac
 // 地址：0x20edac
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、IsTrue 的调用。
+// 功能：校验区间 [begin,end) 在 vector 大小内（否则 GTestLog 报错），再从尾到前用 Random::Generate 选下标与当前位置 swap，实现 Fisher-Yates 洗牌。
 // 名称：ShuffleRange<int>
 // 地址：0xc3440
 // 组件：libtesting-resources.so

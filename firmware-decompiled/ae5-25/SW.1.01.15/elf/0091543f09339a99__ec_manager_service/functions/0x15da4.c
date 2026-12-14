@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
+// 功能：递归释放 std::_Rb_tree<string,函数指针> 节点：先递归销毁右子树，再沿左子树销毁当前节点的字符串键并释放节点。
 // 名称：_M_erase
 // 地址：0x15da4
 // 组件：ec_manager_service

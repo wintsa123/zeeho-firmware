@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：页标脏入口：检查映射与回写接口，调用 address_space 的 set_page_dirty 回调，并更新 inode/页的脏状态。
 // 名称：set_page_dirty
 // 地址：0xc04690cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0xbab1e。
+// 功能：实现 curl_multi_fdset：处理相关业务逻辑；调用 FUN_00038c84，操作全局量 LAB_0003948e、LAB_0003949c，根据条件分支处理，包含循环遍历。
 // 名称：curl_multi_fdset
 // 地址：0x3941c
 // 组件：libcurl.so

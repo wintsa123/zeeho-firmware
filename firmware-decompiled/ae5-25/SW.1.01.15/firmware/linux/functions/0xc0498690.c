@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：恢复任务当前的 nameidata：从 task_struct->nameidata 弹出栈顶帧并指回上一层，同步其 saved 指针；若该帧的 saved 列表是外部堆栈则调用 kfree 释放。
 // 名称：restore_nameidata
 // 地址：0xc0498690
 // 组件：Linux

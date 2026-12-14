@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_mono_to_any 的调用。
+// 功能：处理被取消的系统时钟 alarm：调用 ktime_mono_to_any 将当前 monotonic 时间换算为目标时钟基准并保存到 ctx 的 moffs 字段（+0x60），返回 1 表示时钟已失效需要重设
 // 名称：timerfd_canceled.part.0
 // 地址：0xc04bbc14
 // 组件：Linux

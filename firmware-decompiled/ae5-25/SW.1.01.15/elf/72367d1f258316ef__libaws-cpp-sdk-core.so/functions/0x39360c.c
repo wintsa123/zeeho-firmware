@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、PooledThreadExecutor::HasTasks 的调用。
+// 功能：ThreadTask::MainTaskRunner：在线程入口循环取任务并执行，直到停止信号到达。
 // 名称：MainTaskRunner
 // 地址：0x39360c
 // 组件：libaws-cpp-sdk-core.so

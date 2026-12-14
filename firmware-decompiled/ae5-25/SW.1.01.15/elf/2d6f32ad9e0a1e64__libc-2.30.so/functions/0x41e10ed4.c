@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_dlopen_mode、__libc_dlsym 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __libc_dlopen_mode、__libc_dlsym，使用字符串 "libgcc_s.so.1"，并访问全局量 DAT_41e637d4，根据条件分支处理。
 // 名称：FUN_41e10ed4
 // 地址：0x41e10ed4
 // 组件：libc-2.30.so

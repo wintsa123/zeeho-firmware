@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：对 vector<Environment*> 区间执行 std::for_each，逐个调用给定回调。
 // 名称：ForEach<std::vector<testing::Environment*,std::allocator<testing::Environment*>>,void(*)(testing::Environment*)>
 // 地址：0xc2ee8
 // 组件：libtesting-resources.so

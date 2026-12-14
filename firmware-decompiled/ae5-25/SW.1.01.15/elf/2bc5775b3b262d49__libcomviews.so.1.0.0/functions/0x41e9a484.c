@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙配对超限框按钮处理：OK 发送 0x13 事件、取消发送 0x14 事件，未知按钮报错并清理对话框。
 // 名称：showbtpairedmax_btnClickedSlot
 // 地址：0x41e9a484
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swapPayload 的调用。
+// 功能：实现 swap：复制、移动或整理数据；调用 Json::Value::swap、swapPayload，读写参数对象字段，返回处理结果。
 // 名称：swap
 // 地址：0x1793ac
 // 组件：libECSDK.so

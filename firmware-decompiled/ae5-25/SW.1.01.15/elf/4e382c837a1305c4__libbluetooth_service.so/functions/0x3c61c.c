@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 btSrv_initBTService：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv_initBTService、__android_log_print、abort、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv_setAutoConnConfig，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：btSrv_initBTService
 // 地址：0x3c61c
 // 组件：libbluetooth_service.so

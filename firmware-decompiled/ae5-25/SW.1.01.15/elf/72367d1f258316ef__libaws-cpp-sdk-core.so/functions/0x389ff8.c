@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLDocument::ProcessEntities、XMLDocument::HasBOM 的调用。
+// 功能：打印文档节点头（XML 声明/BOM），返回 true 以继续访问根元素。
 // 名称：VisitEnter
 // 地址：0x389ff8
 // 组件：libaws-cpp-sdk-core.so

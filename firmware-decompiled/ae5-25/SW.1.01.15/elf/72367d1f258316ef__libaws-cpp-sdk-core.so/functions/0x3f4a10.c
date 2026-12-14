@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以右值 string_view 为参数在原始存储上构造 string_view 元素（复制指针与长度）。
 // 名称：_S_construct<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::basic_string_view<char,std::char_traits<char>>>
 // 地址：0x3f4a10
 // 组件：libaws-cpp-sdk-core.so

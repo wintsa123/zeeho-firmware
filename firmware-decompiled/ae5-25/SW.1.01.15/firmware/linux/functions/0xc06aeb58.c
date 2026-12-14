@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、__local_bh_enable_ip 的调用。
+// 功能：实现 RAWv6 socket 的 ioctl：处理 SIOCOUTQ 返回发送队列字节数，处理 FIONREAD/SIOCINQ 返回接收队列首包长度。
 // 名称：rawv6_ioctl
 // 地址：0xc06aeb58
 // 组件：Linux

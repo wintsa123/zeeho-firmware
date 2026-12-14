@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 empty、_M_check_equal_allocators 的调用。
+// 功能：实现 splice：处理相关业务逻辑；调用 empty、_M_check_equal_allocators、_M_const_cast、begin、end，根据条件分支处理。
 // 名称：splice
 // 地址：0x1e57d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

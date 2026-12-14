@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QVariant::toInt 的调用。
+// 功能：SmartPhoneListView::specialItemClicked：取特殊项的 0x106/0x107 角色整数并打印 onoff item 日志，调用手机管理器的虚方法处理开关点击，返回成功时调用 updateModel 刷新列表。
 // 名称：specialItemClicked
 // 地址：0xa3a10
 // 组件：libsetupviews.so.1.0.0

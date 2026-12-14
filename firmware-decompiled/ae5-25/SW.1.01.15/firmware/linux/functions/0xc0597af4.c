@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_iterate_devices、scsi_check_sense 的调用。
+// 功能：错误恢复主流程：遍历 host 设备，尝试 TUR/STU、设备/目标/总线/主机复位，仍不可用则将设备 offline，并整理已完成命令。
 // 名称：scsi_eh_ready_devs
 // 地址：0xc0597af4
 // 组件：Linux

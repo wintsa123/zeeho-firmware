@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：调用分配器申请一个红黑树节点原始内存
 // 名称：_M_get_node
 // 地址：0x314e70
 // 组件：libaws-cpp-sdk-core.so

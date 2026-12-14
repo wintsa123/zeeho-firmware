@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：判断当前任务是否为 inode 属主或具备权限：比较 current_fsuid 与 inode->i_uid，不匹配则检查在 inode 所属 user namespace 的 CAP_FOWNER（ns_capable）。
 // 名称：inode_owner_or_capable
 // 地址：0xc04a2d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、app_is_profile_enabled 的调用。
+// 功能：推进 HFP Sink 状态机：注册/注销服务、更新 profile 状态、启动连接器，并处理链路丢失重连、音频停止与 PBAP 联动。
 // 名称：hfp_sink_set_state
 // 地址：0x49cac
 // 组件：libbt-ipc.so

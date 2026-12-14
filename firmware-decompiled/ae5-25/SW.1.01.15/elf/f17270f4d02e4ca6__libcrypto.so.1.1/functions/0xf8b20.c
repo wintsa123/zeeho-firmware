@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS8_pkey_get0、d2i_ASN1_OCTET_STRING 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 PKCS8_pkey_get0、d2i_ASN1_OCTET_STRING、ASN1_STRING_get0_data、ASN1_STRING_length、CRYPTO_zalloc，使用字符串 "crypto/ec/ecx_meth.c"，并访问全局量 LAB_000f8c70，根据条件分支处理。
 // 名称：FUN_000f8b20
 // 地址：0xf8b20
 // 组件：libcrypto.so.1.1

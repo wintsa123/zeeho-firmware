@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b0c5ee、QString::QString、FUN_41b0c640、FUN_41b0bb76、FUN_41adba80，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b0c6de
 // 地址：0x41b0c6de
 // 组件：libQt5Gui.so.5.3.2

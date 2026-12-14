@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word、CRYPTO_malloc 的调用。
+// 功能：实现 BN_rand：处理相关业务逻辑；调用 BN_set_word、CRYPTO_malloc、ERR_put_error、time、RAND_add，使用字符串 "bn_rand.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_rand
 // 地址：0x1fcd20
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 deref：处理相关业务逻辑；调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：deref
 // 地址：0x16e68
 // 组件：libprettymediaplayer.so.1.0.0

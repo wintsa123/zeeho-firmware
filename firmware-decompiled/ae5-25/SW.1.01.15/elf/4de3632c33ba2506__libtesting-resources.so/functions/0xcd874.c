@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把包装 char* 的 __normal_iterator 前进 n 个字符并返回自身引用，用于 string 迭代器运算。
 // 名称：operator+=
 // 地址：0xcd874
 // 组件：libtesting-resources.so

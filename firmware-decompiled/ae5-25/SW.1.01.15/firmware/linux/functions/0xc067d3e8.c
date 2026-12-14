@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fib_lookup 的调用。
+// 功能：反向路径校验：对来包源地址查反向路由，检查源/目的路由、接收设备、accept_local与rp_filter，返回校验结果并输出itag。
 // 名称：fib_validate_source
 // 地址：0xc067d3e8
 // 组件：Linux

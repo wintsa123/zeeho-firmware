@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire 的调用。
+// 功能：创建 CredentialsProviderCallbackArgs：用 aws_mem_acquire 申请 0x18 字节，placement new 初始化各字段/回调对象后返回，申请失败返回空。
 // 名称：New<Aws::Crt::Auth::CredentialsProviderCallbackArgs>
 // 地址：0x3ee4d8
 // 组件：libaws-cpp-sdk-core.so

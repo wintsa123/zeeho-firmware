@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的设置路径（uart_set_ldisc），调用 mutex_lock、mutex_unlock。
+// 功能：设置串口线路规程：加锁取端口并调用驱动 set_ldisc 回调。
 // 名称：uart_set_ldisc
 // 地址：0xc05643c0
 // 组件：Linux

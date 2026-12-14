@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_suitable_fallback、move_freepages_block 的调用。
+// 功能：从 buddy 分配指定 order/migratetype 的页块：按迁移类型遍历 freelist，找到后摘链并拆分高阶块，必要时切 fallback 类型迁移页块。
 // 名称：__rmqueue
 // 地址：0xc0466484
 // 组件：Linux

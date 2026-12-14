@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait_exclusive、schedule_timeout 的调用。
+// 功能：等待 socket 接收更多数据包：在 sk_sleep 上挂 exclusive 等待项，循环检查接收队列、错误、shutdown 和信号状态，schedule_timeout 睡眠并按超时参数更新剩余时间；返回错误码或 -EAGAIN。
 // 名称：__skb_wait_for_more_packets
 // 地址：0xc0620090
 // 组件：Linux

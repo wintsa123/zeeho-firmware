@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback slots_MoveTimeout 中可见请求重绘。
+// 功能：问题反馈页滚动定时槽：根据滚动方向和边界增减 +0xf0 偏移量并触发 QWidget::update 重绘。
 // 名称：slots_MoveTimeout
 // 地址：0x1488f0
 // 组件：libdashclustoractivity.so

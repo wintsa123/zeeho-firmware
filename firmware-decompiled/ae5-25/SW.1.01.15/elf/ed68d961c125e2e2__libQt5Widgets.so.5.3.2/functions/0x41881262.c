@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x34 处的函数指针间接调用。
+// 功能：实现 _q_showIfNotHidden：处理相关业务逻辑；调用 QWidgetPrivate::_q_showIfNotHidden、FUN_4188ab80、FUN_418739be，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar2 + 0x34 处的函数指针间接调用。
 // 名称：_q_showIfNotHidden
 // 地址：0x41881262
 // 组件：libQt5Widgets.so.5.3.2

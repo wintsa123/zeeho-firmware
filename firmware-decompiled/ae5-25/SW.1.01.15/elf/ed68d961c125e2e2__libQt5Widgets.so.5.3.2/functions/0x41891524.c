@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplicationPrivate::setPalette_helper 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QApplicationPrivate::setPalette_helper，根据条件分支处理。
 // 名称：FUN_41891524
 // 地址：0x41891524
 // 组件：libQt5Widgets.so.5.3.2

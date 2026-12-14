@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cgroup release_agent 触发：分配路径/命令缓冲区并复制 release_agent 字符串，拼接 HOME=/ 与 PATH 环境，通过 call_usermodehelper 执行用户态代理程序，失败时清理缓冲。
 // 名称：cgroup_release_agent
 // 地址：0xc04580e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_get_insert_unique_pos：设置、写入或发送数据；调用 std::_Rb_tree_decrement，操作全局量 LAB_00011ac8，根据条件分支处理，包含循环遍历。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x11a9c
 // 组件：libaudio_converter.so.1.0.1

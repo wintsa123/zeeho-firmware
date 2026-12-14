@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_ts64、set_normalized_timespec64 的调用。
+// 功能：估算 select 的超时精度：按当前 HZ 与 timespec 取整/截断到 jiffies 精度，必要时修正 tv_sec/tv_nsec，返回剩余估计值。
 // 名称：select_estimate_accuracy
 // 地址：0xc049e890
 // 组件：Linux

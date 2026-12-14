@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_ext_by_NID、i2d_X509 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_get_ext_by_NID、i2d_X509、X509_dup、X509_delete_ext、X509_EXTENSION_free，操作全局量 LAB_000a4ae6、LAB_000a4b1e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a4ab8
 // 地址：0xa4ab8
 // 组件：libcrypto.so.1.1

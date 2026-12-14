@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、BIO_ctrl 的调用。
+// 功能：实现 OCSP_REQ_CTX_nbio：处理相关业务逻辑；调用 BIO_write、BIO_ctrl、BIO_test_flags、BIO_read、memchr，使用字符串 "crypto/ocsp/ocsp_ht.c"，并访问全局量 LAB_00123306，按多分支选择处理路径。
 // 名称：OCSP_REQ_CTX_nbio
 // 地址：0x123250
 // 组件：libcrypto.so.1.1

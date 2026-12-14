@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、__xstat64 的调用。
+// 功能：实现 blkid_send_uevent：设置、写入或发送数据；调用 getpid、fprintf、FUN_00018b78、__xstat64、snprintf，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_send_uevent
 // 地址：0x18e44
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_256_gcm、EVP_EncryptInit_ex 的调用。
+// 功能：AES-GCM AEAD 加解密：为 AES-256-GCM 设置加密密钥；主要调用 EVP_aes_256_gcm、EVP_EncryptInit_ex、EVP_CIPHER_CTX_ctrl；返回计算结果或状态码。
 // 名称：FUN_004ffd78
 // 地址：0x4ffd78
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x30 处的操作。
+// 功能：cap_task_fix_setuid 回调：setuid 系列系统调用改变真实/有效/保存/文件系统 uid 时修正进程能力集：按 uid 变化组合清空或保留 permitted/effective，并处理 inheritable/bounding 与 securebits 约束。
 // 名称：cap_task_fix_setuid
 // 地址：0xc05041b8
 // 组件：Linux

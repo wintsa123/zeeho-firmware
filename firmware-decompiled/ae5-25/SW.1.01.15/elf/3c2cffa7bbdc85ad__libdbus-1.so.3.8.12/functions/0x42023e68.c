@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_member、strcmp 的调用。
+// 功能：实现 dbus_message_has_member：输出日志或调试信息；调用 dbus_message_get_member、strcmp，根据条件分支处理，返回处理结果。
 // 名称：dbus_message_has_member
 // 地址：0x42023e68
 // 组件：libdbus-1.so.3.8.12

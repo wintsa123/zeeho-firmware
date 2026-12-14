@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gpiod_free 的调用。
+// 功能：释放 GPIO 芯片自带的描述符：desc 非空时调用 __gpiod_free 归还其占用，desc 为空直接返回。
 // 名称：gpiochip_free_own_desc
 // 地址：0xc0545d6c
 // 组件：Linux

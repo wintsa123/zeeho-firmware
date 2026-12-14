@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma 的调用。
+// 功能：pagemap_pte_hole：pagemap 读取时填充未映射空洞；按 4KB 步进用 find_vma 定位空洞，在输出缓冲每个地址写 8 字节全零条目，缓冲满或越界返回 1 由上层调度继续。
 // 名称：pagemap_pte_hole
 // 地址：0xc04c2928
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_mpage_readpage、mpage_bio_submit 的调用。
+// 功能：单页 mpage 读取：调用 do_mpage_readpage 为该页构造读 bio（页数 1），若返回 bio 则 mpage_bio_submit 提交，始终返回 0
 // 名称：mpage_readpage
 // 地址：0xc04b7c1c
 // 组件：Linux

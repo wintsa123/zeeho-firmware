@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：DocumentView::WriteCompact() const：m_json 为空时返回字符串 "null"；否则 cJSON_PrintUnformatted 生成紧凑 JSON，复制到 Aws::String 后 cJSON_free。
 // 名称：WriteCompact[abi:cxx11]
 // 地址：0x3477aa
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 rtw_p2p_check_frames：检查条件或比较数据并返回判断结果；调用 memset、printk、_rtw_memcmp、rtw_get_p2p_ie、rtw_get_p2p_attr_content，使用字符串 "%s%sRTW: RTW_%s:P2P_PRESENCE_REQUEST, dialogT…"，并访问全局量 LAB_0005cba8，按多分支选择处理路径。
 // 名称：rtw_p2p_check_frames
 // 地址：0x5ca72
 // 组件：8821cs.ko

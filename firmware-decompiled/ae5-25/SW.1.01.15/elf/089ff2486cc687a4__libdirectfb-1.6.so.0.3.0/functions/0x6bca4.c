@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IDataBuffer_Requestor::WaitForData 的调用。
+// 功能：实现 DataBuffer_WaitForData：执行同步、等待或加解锁操作；调用 DirectFB::IDataBuffer_Requestor::WaitForData，操作全局量 PTR_Flush_000bddf4。
 // 名称：DataBuffer_WaitForData
 // 地址：0x6bca4
 // 组件：libdirectfb-1.6.so.0.3.0

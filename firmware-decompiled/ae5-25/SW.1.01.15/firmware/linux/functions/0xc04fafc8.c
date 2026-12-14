@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kvfree 的调用。
+// 功能：释放 sysvipc proc 私有数据：按 seq_file private 大小选择 kvfree/kfree 释放 ipc 索引数组。
 // 名称：sysvipc_proc_release
 // 地址：0xc04fafc8
 // 组件：Linux

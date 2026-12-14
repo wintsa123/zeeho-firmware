@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancelAtResponseTimer、CsrBtHfSendHfServiceConnectInd 的调用。
+// 功能：实现 CsrBtHfOkHandler：处理相关业务逻辑；调用 cancelAtResponseTimer、CsrBtHfSendHfServiceConnectInd、CsrBtHfSendHfAudioInd、sendHfSupportedHfInd、CsrBtCmDisconnectReq_struct，使用字符串 "%s serviceState:%d"，并访问全局量 LAB_00175572，根据条件分支处理。
 // 名称：CsrBtHfOkHandler
 // 地址：0x17542c
 // 组件：libGbtsTask.so

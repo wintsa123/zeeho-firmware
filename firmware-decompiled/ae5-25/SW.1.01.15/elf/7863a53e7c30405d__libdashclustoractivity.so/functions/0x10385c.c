@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_instant_power_consum：瞬时电耗显示槽；将原始 param 直接经 vtable+0x1d4 转发给界面处理。
 // 名称：slots_instant_power_consum
 // 地址：0x10385c
 // 组件：libdashclustoractivity.so

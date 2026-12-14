@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QBlitterPaintEngine::drawPolygon。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b7defe、FUN_41b7f824、FUN_41b7f798、FUN_41b9c17c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b7f9d4
 // 地址：0x41b7f9d4
 // 组件：libQt5Gui.so.5.3.2

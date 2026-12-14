@@ -1,4 +1,4 @@
-// 功能：功能未能确认；存储卡的读取路径（mmc_ioctl_cdrom_read_data），调用 __memzero、arm_copy_from_user、__kmalloc。
+// 功能：处理 CDROMREADRAW/READMODE 类读取：拷贝用户请求、分配数据缓冲、读取 CD 数据并复制到用户态。
 // 名称：mmc_ioctl_cdrom_read_data
 // 地址：0xc05b7490
 // 组件：Linux

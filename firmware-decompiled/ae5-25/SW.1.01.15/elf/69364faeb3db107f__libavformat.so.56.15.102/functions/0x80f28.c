@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_000805c8、av_log、abort、FUN_000803a8、FUN_00080608，使用字符串 "Unable to create response packet "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00080f28
 // 地址：0x80f28
 // 组件：libavformat.so.56.15.102

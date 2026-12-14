@@ -1,4 +1,4 @@
-// 功能：功能未能确认。保存映像外查询的返回值，若为零且存在目标对象，则在临界区按另一对象的状态执行附加处理，返回原查询值。
+// 功能：实现 entry_00106ebc：处理相关业务逻辑；调用 func_0x000ade08、isCurrentModePrivileged、isIRQinterruptsEnabled、func_0x000d68b0、disableIRQinterrupts，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：entry_00106ebc
 // 地址：0x106ebc
 // 组件：fw_patch_u03.bin

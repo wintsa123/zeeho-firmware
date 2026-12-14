@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caCancelConnectAcceptReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtAvrcpUtilConnectAcceptCancel：初始化、分配或创建对象并建立所需关联；调用 CsrBtCml2caCancelConnectAcceptReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpUtilConnectAcceptCancel
 // 地址：0x16d834
 // 组件：libGbtsTask.so

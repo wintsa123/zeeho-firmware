@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_NcmTestForm::retranslateUi：设置 NCM 测试界面标题、Return、提示标签（Connect the accessory to an Apple device that client test）、4 个分组标题（USB Speed SW/NCM SW/Client/Server）、9 个 SpLockButton 文本（off、NCM On、UDP 100、TCP、Stop、UDP 50、UDP）以及底部日志 QTextEdit 的 HTML 初始内容。
 // 名称：retranslateUi
 // 地址：0x9d510
 // 组件：libsetupviews.so.1.0.0

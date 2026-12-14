@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理全局延迟 fput 链表：原子取走待释放 file 链表，逐个调用 __fput 释放
 // 名称：delayed_fput
 // 地址：0xc04939e8
 // 组件：Linux

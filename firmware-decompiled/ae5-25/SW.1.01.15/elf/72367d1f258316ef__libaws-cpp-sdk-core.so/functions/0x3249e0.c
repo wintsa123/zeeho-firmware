@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__cxx11::string::substr 的调用。
+// 功能：查找 ? 字符，把其后的子串设置为 URI 查询字符串
 // 名称：ExtractAndSetQueryString
 // 地址：0x3249e0
 // 组件：libaws-cpp-sdk-core.so

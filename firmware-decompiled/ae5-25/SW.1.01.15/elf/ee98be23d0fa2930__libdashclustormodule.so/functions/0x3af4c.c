@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::string 的调用。
+// 功能：处理 BT936 设备名称回调：把名称字符串保存到 this+0x20，并发出 m_signal_getbt960_name 信号，同时打印名称日志。
 // 名称：rec_device_bt960name
 // 地址：0x3af4c
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 keyReleaseEvent 中可见停止定时器，间接调用目标待核。
+// 功能：按键松开事件处理：清理长按计时与模式状态，按事件键码触发上/下抬起回调，并转发给 pre_button_click 与点击分发。
 // 名称：keyReleaseEvent
 // 地址：0x7a1d8
 // 组件：libcfeasyconnect.so

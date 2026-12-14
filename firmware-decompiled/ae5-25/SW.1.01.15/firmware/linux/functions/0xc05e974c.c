@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_set_ntp_time），调用 rtc_time64_to_tm、rtc_class_open、rtc_set_time。
+// 功能：将系统时间写入 NTP 同步的 RTC：对纳秒超过 499999999 的时间向上进位到秒，转为 rtc_time，打开 rtc0 设备检查 set_time/set_mmss 能力后调用 rtc_set_time，最后关闭设备。
 // 名称：rtc_set_ntp_time
 // 地址：0xc05e974c
 // 组件：Linux

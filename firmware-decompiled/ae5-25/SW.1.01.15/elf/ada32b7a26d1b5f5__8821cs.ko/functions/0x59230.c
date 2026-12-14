@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_free_xmitframe、xmitframe_enqueue_for_sleeping_sta 的调用。
+// 功能：实现 rtw_xmit_posthandle：处理相关业务逻辑；调用 FUN_00056040、rtw_free_xmitframe、xmitframe_enqueue_for_sleeping_sta、__local_bh_enable_ip、rtw_is_list_empty，使用字符串 "%s%sRTW: %s(%s): en-queue tx pkt for macid=%d…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_xmit_posthandle
 // 地址：0x59230
 // 组件：8821cs.ko

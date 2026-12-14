@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadPool::globalInstance、QThreadPool::releaseThread 的调用。
+// 功能：实现 waitForResume：执行同步、等待或加解锁操作；调用 QFutureInterfaceBase::waitForResume、FUN_414de02c、QThreadPool::globalInstance、QThreadPool::releaseThread、QWaitCondition::wait，根据条件分支处理，返回处理结果。
 // 名称：waitForResume
 // 地址：0x414dd2b4
 // 组件：libQt5Core.so.5.3.2

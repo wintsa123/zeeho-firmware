@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing 的调用。
+// 功能：实现 sm_confirm_good：处理相关业务逻辑；调用 sm_acl_from_pairing、__stack_chk_fail、FUN_0026be6c，根据条件分支处理，读写参数对象字段。
 // 名称：sm_confirm_good
 // 地址：0x2693bc
 // 组件：libGbtsTask.so

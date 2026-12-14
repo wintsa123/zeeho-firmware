@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowBSDLight：输出带时间戳的 "===|viewShowBSDLight" 调试日志（基类默认空实现，用于显示 BSD 盲区监测指示灯）。
 // 名称：viewShowBSDLight
 // 地址：0x5f038
 // 组件：libcfeasyconnect.so

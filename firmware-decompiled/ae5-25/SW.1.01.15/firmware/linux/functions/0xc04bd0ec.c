@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fput、eventfd_ctx_put 的调用。
+// 功能：释放 aiocb/kiocb：若 kiocb 持有文件（偏移 0 非空）则 fput 关闭引用；若 eventfd 上下文（param_1[0x10]）非空则 eventfd_ctx_put 释放；最后 kmem_cache_free(DAT_c0844990) 归还缓存
 // 名称：kiocb_free
 // 地址：0xc04bd0ec
 // 组件：Linux

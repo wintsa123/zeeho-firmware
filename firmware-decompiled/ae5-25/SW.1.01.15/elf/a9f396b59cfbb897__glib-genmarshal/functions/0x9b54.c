@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_strconcat、g_hash_table_lookup 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_strconcat、g_hash_table_lookup、g_hash_table_insert、g_free、g_fprintf，使用字符串 "g_cclosure_marshal"，并访问全局量 DAT_00016ed0，根据条件分支处理。
 // 名称：FUN_00009b54
 // 地址：0x9b54
 // 组件：glib-genmarshal

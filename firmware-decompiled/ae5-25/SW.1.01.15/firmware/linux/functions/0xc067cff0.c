@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_table_flush、rt_cache_flush 的调用。
+// 功能：刷新全部FIB表：遍历各fib表调用fib_table_flush清空，并rt_cache_flush刷新路由缓存。
 // 名称：fib_flush.constprop.0
 // 地址：0xc067cff0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、odm_cmn_info_init 的调用。
+// 功能：实现 rtw_odm_init_ic_type：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null、odm_cmn_info_init，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_odm.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_odm_init_ic_type
 // 地址：0x61014
 // 组件：8821cs.ko

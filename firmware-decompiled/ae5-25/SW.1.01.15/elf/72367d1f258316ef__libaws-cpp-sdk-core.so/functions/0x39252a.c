@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::pptr、std::fpos::operator_cast_to_long_long 的调用。
+// 功能：SimpleStreamBuf seekpos：设置绝对流位置，更新缓冲内部指针，越界时失败。
 // 名称：seekpos
 // 地址：0x39252a
 // 组件：libaws-cpp-sdk-core.so

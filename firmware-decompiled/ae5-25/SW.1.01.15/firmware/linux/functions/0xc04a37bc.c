@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_time 的调用。
+// 功能：判断是否需更新 atime：处理 noatime、nodiratime、relatime（mtime/ctime 早于 atime 才更新）规则，并结合 inode 的 atime 与当前时间比较，返回是否需要 touch。
 // 名称：__atime_needs_update
 // 地址：0xc04a37bc
 // 组件：Linux

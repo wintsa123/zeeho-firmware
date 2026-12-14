@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_BusyInd、timer_cancel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 L2CA_BusyInd、timer_cancel、FUN_002766f0、FUN_00276838、__stack_chk_fail，操作全局量 LAB_00276a60，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002769f8
 // 地址：0x2769f8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_write_word_data 的调用。
+// 功能：将 16 位值交换高低字节后通过 SMBus 写字接口写入，校验地址和值宽度。
 // 名称：regmap_smbus_word_write_swapped
 // 地址：0xc0590774
 // 组件：Linux

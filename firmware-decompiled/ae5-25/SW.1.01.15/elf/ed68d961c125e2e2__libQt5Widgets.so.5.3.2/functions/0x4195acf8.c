@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::activate、QGraphicsItem::hasFocus 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::activate、FUN_4195ac90、FUN_4195fdb8、FUN_4195f698、FUN_4195f6f8，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_4195acf8
 // 地址：0x4195acf8
 // 组件：libQt5Widgets.so.5.3.2

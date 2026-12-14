@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_dup、BN_copy 的调用。
+// 功能：实现 SSL_set_srp_server_param：设置、写入或发送数据；调用 BN_dup、BN_copy、BN_free、CRYPTO_free、CRYPTO_strdup，使用字符串 "ssl/tls_srp.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_set_srp_server_param
 // 地址：0x53760
 // 组件：libssl.so.1.1

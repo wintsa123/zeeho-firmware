@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xa80 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001afde8、FUN_001a4f58、FUN_001a9198、FUN_0019c060、FUN_001afe10，使用字符串 "ignoring failed cookie_init for %s "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001a5118
 // 地址：0x1a5118
 // 组件：libECSDK.so

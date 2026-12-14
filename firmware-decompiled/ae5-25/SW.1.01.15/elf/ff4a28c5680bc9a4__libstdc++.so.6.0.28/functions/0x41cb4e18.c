@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fd、writev 的调用。
+// 功能：实现 xsputn_2：处理相关业务逻辑；调用 fd、writev、__errno_location、FUN_41cb4c90，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xsputn_2
 // 地址：0x41cb4e18
 // 组件：libstdc++.so.6.0.28

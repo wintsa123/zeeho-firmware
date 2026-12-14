@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_00032c60、FUN_000208a8、Extract、FUN_00032dcc，使用字符串 "DPP: PRK = HKDF-Extract(<>, IKM=N.x)"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00033e04
 // 地址：0x33e04
 // 组件：wpa_supplicant

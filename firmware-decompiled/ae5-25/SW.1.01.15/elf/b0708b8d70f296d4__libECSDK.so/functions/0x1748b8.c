@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、decodeNumber 的调用。
+// 功能：实现 decodeNumber：解析输入并执行相应处理流程；调用 Json::Reader::decodeNumber、Value::Value、currentValue、Value::swapPayload、Value::setOffsetStart，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：decodeNumber
 // 地址：0x1748b8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、printk 的调用。
+// 功能：实现 phydm_la_buffer_print：输出日志或调试信息；调用 memset、sscanf、printk、phydm_gen_bitmask、phydm_cnvrt_2_sign_64，使用字符串 "%d"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_la_buffer_print
 // 地址：0xe105c
 // 组件：8821cs.ko

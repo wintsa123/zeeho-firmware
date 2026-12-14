@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、mmiocpy 的调用。
+// 功能：在skb中压入非分片类IPv6扩展头：逐个调用ipv6_push_exthdr写入逐跳、目的与路由选项并更新next header。
 // 名称：ipv6_push_nfrag_opts
 // 地址：0xc06b802c
 // 组件：Linux

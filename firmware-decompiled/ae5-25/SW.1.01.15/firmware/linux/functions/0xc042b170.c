@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_percpu 的调用。
+// 功能：RCU 回调释放 workqueue：释放 workqueue 的 percpu 数据并 kfree 队列结构，完成销毁后的延迟回收。
 // 名称：rcu_free_wq
 // 地址：0xc042b170
 // 组件：Linux

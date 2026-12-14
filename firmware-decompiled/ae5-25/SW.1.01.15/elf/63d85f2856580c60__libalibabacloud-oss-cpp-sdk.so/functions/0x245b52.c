@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::data 的调用。
+// 功能：实现 transform<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>：转换、编码或序列化数据；调用 __gnu_cxx::__normal_iterator<char*, std::__cxx11::string > >、std::use_facet<std::__cxx11::collate<char>>、allocator、__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>…
 // 名称：transform<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // 地址：0x245b52
 // 组件：libalibabacloud-oss-cpp-sdk.so

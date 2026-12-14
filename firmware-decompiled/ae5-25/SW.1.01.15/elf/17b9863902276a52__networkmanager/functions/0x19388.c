@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、system 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、FUN_00018cca、std::__cxx11::string::append、system、__android_log_print，使用字符串 "NetworkManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00019388
 // 地址：0x19388
 // 组件：networkmanager

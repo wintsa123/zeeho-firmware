@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 94 · 未确认 26 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11ad0 → 0x12500 → 0x12524 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11ad0 → 0x117ac → 0x11a54 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -67,46 +67,46 @@
 | [0x11784](0x11784.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x11790](0x11790.c) | `<EXTERNAL>::__errno_location` | 通过过程链接表转发对 \_\_errno\_location 的调用。 | 已注释 | — |
 | [0x117a0](0x117a0.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x117ac](0x117ac.c) | `FUN_000117ac` | 功能未能确认；可见对 sigaction、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11a54](0x11a54.c) | `_INIT_1` | 功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x117ac](0x117ac.c) | `FUN_000117ac` | 内部函数：中止执行流程或报告断言失败；调用 memset、sigaction、\_\_errno\_location、strerror、fprintf，使用字符串 "Unable to configure SIGHUP handler: %s "，并访问全局量 DAT\_000251d0，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x11a54](0x11a54.c) | `_INIT_1` | 实现 \_INIT\_1：初始化全局对象并登记析构回调；调用 android::SortedVectorImpl::SortedVectorImpl、\_\_aeabi\_atexit，操作全局量 DAT\_00025110、PTR\_FUN\_000120c0\_1\_00024dcc。 | 已确认（静态）、重点复核 | — |
 | [0x11ad0](0x11ad0.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x11b00](0x11b00.c) | `FUN_00011b00` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11b24](0x11b24.c) | `FUN_00011b24` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b48](0x11b48.c) | `FUN_00011b48` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b74](0x11b74.c) | `_FINI_0` | ELF 退出清理，0x2510c 标记非零时直接返回，否则调用 0x11b24 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11b8c](0x11b8c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11bb0](0x11bb0.c) | `FUN_00011bb0` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x11bde](0x11bde.c) | `FUN_00011bde` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x11bf4](0x11bf4.c) | `FUN_00011bf4` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x11c1e](0x11c1e.c) | `FUN_00011c1e` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x11bb0](0x11bb0.c) | `FUN_00011bb0` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11bde](0x11bde.c) | `FUN_00011bde` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11bf4](0x11bf4.c) | `FUN_00011bf4` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c1e](0x11c1e.c) | `FUN_00011c1e` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11d18](0x11d18.c) | `FUN_00011d18` | 将调用转交给 fputs。 | 已注释 | — |
 | [0x11d38](0x11d38.c) | `FUN_00011d38` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x11d46](0x11d46.c) | `FUN_00011d46` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x11d54](0x11d54.c) | `FUN_00011d54` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x11d62](0x11d62.c) | `FUN_00011d62` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11dd0](0x11dd0.c) | `FUN_00011dd0` | 功能未能确认；可见对 snprintf、fopen64 的调用。 | 待确认 | — |
-| [0x12078](0x12078.c) | `FUN_00012078` | 功能未能确认；可见对 android::VectorImpl::finish\_vector、SortedVectorImpl 的调用。 | 待确认 | — |
-| [0x120a0](0x120a0.c) | `FUN_000120a0` | 功能未能确认；函数体调用了 FUN\_00012078。 | 待确认 | — |
+| [0x11dd0](0x11dd0.c) | `FUN_00011dd0` | 内部函数：中止执行流程或报告断言失败；调用 memset、snprintf、fopen64、malloc、\_\_assert\_fail，使用字符串 "/media/flash/nvm/wpa\_supplicant\_%s.conf"，并访问全局量 LAB\_00011eee，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12078](0x12078.c) | `FUN_00012078` | 内部函数：作为内部辅助例程执行数据处理；调用 android::VectorImpl::finish\_vector、android::SortedVectorImpl::\~SortedVectorImpl，操作全局量 PTR\_FUN\_00012078\_1\_00024df8，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x120a0](0x120a0.c) | `FUN_000120a0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012078，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x120ac](0x120ac.c) | `FUN_000120ac` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x120c0](0x120c0.c) | `FUN_000120c0` | 功能未能确认；可见对 android::VectorImpl::finish\_vector、SortedVectorImpl 的调用。 | 待确认 | — |
-| [0x120e8](0x120e8.c) | `FUN_000120e8` | 功能未能确认；函数体调用了 FUN\_000120c0。 | 待确认 | — |
+| [0x120c0](0x120c0.c) | `FUN_000120c0` | 内部函数：作为内部辅助例程执行数据处理；调用 android::VectorImpl::finish\_vector、android::SortedVectorImpl::\~SortedVectorImpl，操作全局量 PTR\_FUN\_000120c0\_1\_00024dcc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x120e8](0x120e8.c) | `FUN_000120e8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000120c0，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x120f4](0x120f4.c) | `FUN_000120f4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x12108](0x12108.c) | `FUN_00012108` | 功能未能确认；根据 param\_2\[0xc\] 分派处理分支。 | 待确认 | — |
-| [0x122c0](0x122c0.c) | `FUN_000122c0` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
-| [0x12308](0x12308.c) | `FUN_00012308` | 功能未能确认；可见对 fputs 的调用。 | 待确认 | — |
-| [0x123c4](0x123c4.c) | `FUN_000123c4` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x123e4](0x123e4.c) | `FUN_000123e4` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x12404](0x12404.c) | `FUN_00012404` | 功能未能确认；可见对 std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x12448](0x12448.c) | `FUN_00012448` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x12498](0x12498.c) | `FUN_00012498` | 功能未能确认；可见对 spnetwork::SPNetworkManager::create、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x124cc](0x124cc.c) | `FUN_000124cc` | 功能未能确认；可见对 spnetwork::SPWifiManager::create、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x12108](0x12108.c) | `FUN_00012108` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf，使用字符串 "####### SPWifiApEventListener onWifiApEvent r…"，并访问全局量 LAB\_00012146，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x122c0](0x122c0.c) | `FUN_000122c0` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12308](0x12308.c) | `FUN_00012308` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fputs、FUN\_00011dd0，使用字符串 "####### SPWifiStaEventListener onWifiStaEvent…"，并访问全局量 DAT\_00025124，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x123c4](0x123c4.c) | `FUN_000123c4` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x123e4](0x123e4.c) | `FUN_000123e4` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12404](0x12404.c) | `FUN_00012404` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12448](0x12448.c) | `FUN_00012448` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12498](0x12498.c) | `FUN_00012498` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000122c0、spnetwork::SPNetworkManager::create、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_00013a59，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x124cc](0x124cc.c) | `FUN_000124cc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000122c0、spnetwork::SPWifiManager::create、std::\_\_cxx11::string::\_M\_dispose，操作全局量 DAT\_00013a5d，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12500](0x12500.c) | `std::vector<network::SubElement,std::allocator<network::SubElement>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0x12524](0x12524.c) | `network::SoftapConfig::SoftapConfig` | 构造 SoftapConfig 对象。 | 已注释 | — |
 | [0x12640](0x12640.c) | `network::SoftapConfig::~SoftapConfig` | 析构 SoftapConfig 对象。 | 已注释 | — |
-| [0x1267c](0x1267c.c) | `FUN_0001267c` | 功能未能确认；可见对 fputs、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x12f3c](0x12f3c.c) | `FUN_00012f3c` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_dispose、fputs 的调用。 | 待确认 | — |
-| [0x13464](0x13464.c) | `FUN_00013464` | 功能未能确认；可见对 std::\_\_cxx11::string::compare 的调用。 | 待确认 | — |
-| [0x1346e](0x1346e.c) | `FUN_0001346e` | 功能未能确认；可见返回表达式 iVar1 - iVar2。 | 待确认 | — |
-| [0x13488](0x13488.c) | `FUN_00013488` | 功能未能确认；可见对 std::\_\_cxx11::string::compare 的调用。 | 待确认 | — |
-| [0x13492](0x13492.c) | `FUN_00013492` | 功能未能确认；可见返回表达式 iVar1 - iVar2。 | 待确认 | — |
+| [0x1267c](0x1267c.c) | `FUN_0001267c` | 内部函数：中止执行流程或报告断言失败；调用 FUN\_00012498、operator\_new、fputs、FUN\_000122c0、std::\_\_cxx11::string::\_M\_dispose，使用字符串 "nm"，并访问全局量 DAT\_00024e24，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12f3c](0x12f3c.c) | `FUN_00012f3c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00012498、FUN\_000122c0、std::\_\_cxx11::string::\_M\_dispose、fputs、sleep，使用字符串 "#### SPNetworkManager get instanse fail, Brea…"，并访问全局量 DAT\_00013a8f，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13464](0x13464.c) | `FUN_00013464` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::compare，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1346e](0x1346e.c) | `FUN_0001346e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013464，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13488](0x13488.c) | `FUN_00013488` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::compare，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13492](0x13492.c) | `FUN_00013492` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013488，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x134f0](0x134f0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

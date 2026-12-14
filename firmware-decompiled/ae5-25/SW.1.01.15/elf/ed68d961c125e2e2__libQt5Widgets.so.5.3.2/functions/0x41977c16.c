@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsView::mapToScene、QGraphicsSceneDragDropEvent::setScenePos 的调用。
+// 功能：实现 populateSceneDragDropEvent：处理相关业务逻辑；调用 QGraphicsViewPrivate::populateSceneDragDropEvent、FUN_4187399e、QGraphicsView::mapToScene、QGraphicsSceneDragDropEvent::setScenePos、QWidget::mapToGlobal，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：populateSceneDragDropEvent
 // 地址：0x41977c16
 // 组件：libQt5Widgets.so.5.3.2

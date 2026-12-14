@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021b1a、FUN_00021b64。
+// 功能：实现 prefix：处理相关业务逻辑；调用 QXmlNamespaceSupport::prefix、FUN_00021b1a、FUN_00021b64、FUN_00029aa4、FUN_00021d28，操作全局量 DAT_0002b307，根据条件分支处理，包含循环遍历。
 // 名称：prefix
 // 地址：0x2372c
 // 组件：libQt5Xml.so.5.3.2

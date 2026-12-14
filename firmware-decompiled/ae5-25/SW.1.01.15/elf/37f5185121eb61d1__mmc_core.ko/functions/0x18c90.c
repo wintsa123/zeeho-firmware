@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_device 的调用。
+// 功能：实现 sdio_read_func_cis：查询、读取或获取所需数据；调用 FUN_00018958、get_device，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sdio_read_func_cis
 // 地址：0x18c90
 // 组件：mmc_core.ko

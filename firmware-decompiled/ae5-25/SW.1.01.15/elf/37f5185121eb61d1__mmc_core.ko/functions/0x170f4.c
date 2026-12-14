@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_claim_host、mmc_io_rw_direct 的调用。
+// 功能：实现 mmc_sdio_suspend：处理相关业务逻辑；调用 __mmc_claim_host、mmc_io_rw_direct、mmc_set_bus_width、mmc_power_off、mmc_release_host，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_sdio_suspend
 // 地址：0x170f4
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、init_ofld_feature_state_machine_87xx 的调用。
+// 功能：实现 rtw_download_fw：处理相关业务逻辑；调用 printk、FUN_00117156、FUN_00117702、FUN_001174ea、FUN_001175e4，使用字符串 "RTW: MAC %02x %02x"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_download_fw
 // 地址：0x118066
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex、QHashData::freeNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41929b80、FUN_419298ae、FUN_41873a42、FUN_4186e0e4、QPersistentModelIndex::~QPersistentModelIndex，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41929c76
 // 地址：0x41929c76
 // 组件：libQt5Widgets.so.5.3.2

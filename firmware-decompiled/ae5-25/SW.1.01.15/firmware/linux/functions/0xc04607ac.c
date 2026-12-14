@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、context_tracking_recursion_enter 的调用。
+// 功能：context tracking 退出中间层：关闭中断后做递归检查，通过则进入内部退出实现。
 // 名称：context_tracking_exit.part.0
 // 地址：0xc04607ac
 // 组件：Linux

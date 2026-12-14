@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_ctrl_get_fd、eloop_unregister_read_sock 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 wpa_ctrl_get_fd、eloop_unregister_read_sock、wpa_ctrl_detach、wpa_ctrl_close，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00015f00
 // 地址：0x15f00
 // 组件：libwpa_cli.so

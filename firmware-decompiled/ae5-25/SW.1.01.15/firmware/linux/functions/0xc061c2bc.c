@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__skb_to_sgvec 的调用。
+// 功能：将 skb 指定偏移和长度的数据映射到 scatter-gather 表，逐段填写线性区与各分片的页指针、偏移和长度。
 // 名称：__skb_to_sgvec
 // 地址：0xc061c2bc
 // 组件：Linux

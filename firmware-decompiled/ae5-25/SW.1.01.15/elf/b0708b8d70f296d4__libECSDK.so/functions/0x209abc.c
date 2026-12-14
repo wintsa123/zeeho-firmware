@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 DH_check：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_mod_word、BN_value_one，操作全局量 LAB_00209b64、LAB_00209b8e，根据条件分支处理，返回处理结果。
 // 名称：DH_check
 // 地址：0x209abc
 // 组件：libECSDK.so

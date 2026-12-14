@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：为固定 CID 注册 L2CAP 信道回调，将函数指针写入对应信道记录 +0xc。
 // 名称：l2cap_register_fixed_channel
 // 地址：0x61198
 // 组件：libbt-ipc.so

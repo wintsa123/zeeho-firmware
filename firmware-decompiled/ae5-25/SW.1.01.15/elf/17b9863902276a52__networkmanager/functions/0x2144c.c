@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::__cxx11::string::string、std::__cxx11::string::append、HierarchicalStateMachine::StateMachine::StateMachine、std::__cxx11::string::_M_dispose、android::SortedVectorImpl::SortedVectorImpl，使用字符串 "WifiStateMachine"，并访问全局量 PTR_FUN_0002133…
 // 名称：FUN_0002144c
 // 地址：0x2144c
 // 组件：networkmanager

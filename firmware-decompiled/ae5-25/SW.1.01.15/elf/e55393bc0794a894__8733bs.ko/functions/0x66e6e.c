@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcmp_encrypt、printk 的调用。
+// 功能：实现 _rtw_gcmp_encrypt：转换、编码或序列化数据；调用 gcmp_encrypt、printk、_rtw_memcpy、_rtw_mfree，使用字符串 "%s%sRTW: Failed to encrypt GCMP frame"，根据条件分支处理，返回处理结果。
 // 名称：_rtw_gcmp_encrypt
 // 地址：0x66e6e
 // 组件：8733bs.ko

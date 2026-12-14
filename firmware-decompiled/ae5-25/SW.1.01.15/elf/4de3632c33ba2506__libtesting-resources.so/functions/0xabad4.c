@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set_current_test_info 的调用。
+// 功能：将单条测试标记为跳过并记录跳过结果，同时通知监听器的测试开始与结束事件。
 // 名称：Skip
 // 地址：0xabad4
 // 组件：libtesting-resources.so

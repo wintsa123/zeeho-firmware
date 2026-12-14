@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getActivityByName、QtPrivate::RefCount::ref 的调用。
+// 功能：按名创建活动：查找到活动后调用虚表 +8 的创建函数，成功（返回 0）时调用 setCurActivityInfo 记录当前活动名与周期；未找到返回 -1。
 // 名称：activityOnCreat
 // 地址：0x41fa0ea0
 // 组件：libappframework.so.1.0.0

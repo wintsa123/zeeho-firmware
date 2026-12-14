@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_add_event_handler、att_dispatch_register_server 的调用。
+// 功能：初始化 LE GATT 服务端：注册 HCI 事件处理器和 ATT 服务端分发回调，保存服务表、MTU 与上层回调参数。
 // 名称：lib_le_server_init
 // 地址：0x71bcc
 // 组件：libbt-ipc.so

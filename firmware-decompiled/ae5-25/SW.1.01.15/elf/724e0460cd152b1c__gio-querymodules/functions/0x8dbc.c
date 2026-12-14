@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_module_supported、g_dir_open 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_module_supported、g_dir_open、g_printerr、g_error_free、g_string_new，使用字符串 "Unable to open directory %s: %s "，并访问全局量 DAT_000091dc，根据条件分支处理。
 // 名称：FUN_00008dbc
 // 地址：0x8dbc
 // 组件：gio-querymodules

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：计算 SBC 各子带的 bitneed：按 scale factor、频率/声道表生成位需求数组，累计总 bitneed 并更新最大 bitneed。
 // 名称：computeBitneed
 // 地址：0x7cdd0
 // 组件：libbt-ipc.so

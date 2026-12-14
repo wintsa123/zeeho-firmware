@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strrchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strncmp、strrchr、snprintf、strlen、FUN_000204c8，使用字符串 "p2p-dev-"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b7e8
 // 地址：0x4b7e8
 // 组件：wpa_supplicant

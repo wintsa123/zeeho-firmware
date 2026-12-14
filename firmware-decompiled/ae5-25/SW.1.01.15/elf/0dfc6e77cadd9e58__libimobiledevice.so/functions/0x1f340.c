@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_client_new、idevice_get_udid 的调用。
+// 功能：实现 lockdownd_client_new：初始化、分配或创建对象并建立所需关联；调用 property_list_service_client_new、malloc、idevice_get_udid、debug_info_real、strdup，使用字符串 "lockdownd_client_new"，并访问全局量 DAT_0003aaf8，根据条件分支处理。
 // 名称：lockdownd_client_new
 // 地址：0x1f340
 // 组件：libimobiledevice.so

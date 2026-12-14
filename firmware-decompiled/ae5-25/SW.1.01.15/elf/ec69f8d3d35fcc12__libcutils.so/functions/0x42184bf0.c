@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klog_init、vsnprintf 的调用。
+// 功能：实现 klog_vwrite：处理相关业务逻辑；调用 klog_init、vsnprintf、strlen、write，操作全局量 DAT_4219724c、DAT_42197248，根据条件分支处理。
 // 名称：klog_vwrite
 // 地址：0x42184bf0
 // 组件：libcutils.so

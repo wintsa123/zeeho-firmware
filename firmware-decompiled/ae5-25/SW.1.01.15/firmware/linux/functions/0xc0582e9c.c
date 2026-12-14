@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_init、__mutex_init 的调用。
+// 功能：初始化 struct device：初始化 kobject、父子/兄弟链表、mutex、电源管理运行时状态和离线标志。
 // 名称：device_initialize
 // 地址：0xc0582e9c
 // 组件：Linux

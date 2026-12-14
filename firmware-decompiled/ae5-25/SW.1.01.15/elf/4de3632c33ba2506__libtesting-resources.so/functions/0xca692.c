@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__alloc_on_swap<allocator<string>>：转调 __do_alloc_on_swap 处理交换时分配器交换。
 // 名称：__alloc_on_swap<std::allocator<std::__cxx11::string>>
 // 地址：0xca692
 // 组件：libtesting-resources.so

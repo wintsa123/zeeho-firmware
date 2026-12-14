@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 escapeIdentifier：处理相关业务逻辑；调用 QSqlDriver::escapeIdentifier、FUN_0001f3dc，返回处理结果。
 // 名称：escapeIdentifier
 // 地址：0x2223c
 // 组件：libQt5Sql.so.5.3.2

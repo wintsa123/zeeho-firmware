@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
+// 功能：实现 use_facet<std::moneypunct<char,false>>：处理相关业务逻辑；调用 std::use_facet<std::moneypunct<char, false> >、std::use_facet<std::moneypunct<char,false>>、locale::id::_M_id、__throw_bad_cast、__dynamic_cast，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：use_facet<std::moneypunct<char,false>>
 // 地址：0x41cf3a6c
 // 组件：libstdc++.so.6.0.28

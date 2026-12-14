@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neb::CJsonObject::CJsonObject、neb::CJsonObject::Add 的调用。
+// 功能：发送 OTA 校验消息应答：构造仅含 code 字段的 JSON，并通过 requestMsg 以消息类型 0x10000004 发出。
 // 名称：otaVerifyMessage
 // 地址：0x4dd94
 // 组件：libapis.so.1.0.0

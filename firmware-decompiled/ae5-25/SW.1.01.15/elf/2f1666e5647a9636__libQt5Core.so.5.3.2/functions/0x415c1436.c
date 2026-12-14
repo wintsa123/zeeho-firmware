@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415c87c4。
+// 功能：实现 toStandardState：处理相关业务逻辑；调用 QStateMachinePrivate::toStandardState、FUN_415c87c4，根据条件分支处理，返回处理结果。
 // 名称：toStandardState
 // 地址：0x415c1436
 // 组件：libQt5Core.so.5.3.2

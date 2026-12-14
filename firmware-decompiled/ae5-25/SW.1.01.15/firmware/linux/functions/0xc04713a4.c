@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_empty、drop_nlink 的调用。
+// 功能：删除 shmem 目录：确认目录为空后 drop_nlink 并调用 shmem_unlink。
 // 名称：shmem_rmdir
 // 地址：0xc04713a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ensureCursorVisible 的调用。
+// 功能：实现 inputMethodEvent：处理相关业务逻辑；调用 QPlainTextEdit::inputMethodEvent、FUN_41917798、ensureCursorVisible，读写参数对象字段，返回处理结果。
 // 名称：inputMethodEvent
 // 地址：0x419159fc
 // 组件：libQt5Widgets.so.5.3.2

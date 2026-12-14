@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_shortClick 的调用。
+// 功能：PasswordUL::clickBack：返回键处理；条件满足时调用 slot_shortClick(this,3)，始终返回 1。
 // 名称：clickBack
 // 地址：0xdc340
 // 组件：libdashclustoractivity.so

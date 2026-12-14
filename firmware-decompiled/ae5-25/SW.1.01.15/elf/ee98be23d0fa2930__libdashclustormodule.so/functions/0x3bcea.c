@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<LeakageInfo> 按位置扩容的写时复制辅助：调用 QListData::detach_grow，用 node_copy 搬移前后两段元素，并对旧数据引用计数减1（归零则释放）。
 // 名称：detach_helper_grow
 // 地址：0x3bcea
 // 组件：libdashclustormodule.so

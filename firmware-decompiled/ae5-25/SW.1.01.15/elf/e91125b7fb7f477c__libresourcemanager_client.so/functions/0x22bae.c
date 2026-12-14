@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：实现 __uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>：清理、释放相关资源或注销对象；调用 std::__cxx11::string::string，包含循环遍历，读写参数对象字段。
 // 名称：__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>
 // 地址：0x22bae
 // 组件：libresourcemanager_client.so

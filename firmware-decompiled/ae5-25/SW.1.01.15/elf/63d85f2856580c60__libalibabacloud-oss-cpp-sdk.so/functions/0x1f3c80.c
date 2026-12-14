@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_comp 的调用。
+// 功能：实现 key_comp：处理相关业务逻辑；返回处理结果。
 // 名称：key_comp
 // 地址：0x1f3c80
 // 组件：libalibabacloud-oss-cpp-sdk.so

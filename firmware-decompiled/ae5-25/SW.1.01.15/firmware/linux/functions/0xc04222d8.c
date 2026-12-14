@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __find_resource、__request_resource 的调用。
+// 功能：从资源树分配满足约束的区域：调用 __find_resource 查找并请求资源，必要时扩展或收缩，返回 0 或错误码。
 // 名称：allocate_resource
 // 地址：0xc04222d8
 // 组件：Linux

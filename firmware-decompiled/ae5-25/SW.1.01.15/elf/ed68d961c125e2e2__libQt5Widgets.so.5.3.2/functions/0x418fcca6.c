@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::blockFormat 的调用。
+// 功能：实现 alignment：处理相关业务逻辑；调用 QTextEdit::alignment、QWidgetTextControl::textCursor、QTextCursor::blockFormat、QTextFormat::intProperty、QTextFormat::~QTextFormat，根据条件分支处理，返回处理结果。
 // 名称：alignment
 // 地址：0x418fcca6
 // 组件：libQt5Widgets.so.5.3.2

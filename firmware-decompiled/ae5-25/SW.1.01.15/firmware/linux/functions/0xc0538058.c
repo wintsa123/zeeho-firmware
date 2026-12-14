@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sg_page_iter_next_part_0 的调用。
+// 功能：scatterlist 页迭代器前进的对外入口，调用内部实现
 // 名称：__sg_page_iter_next
 // 地址：0xc0538058
 // 组件：Linux

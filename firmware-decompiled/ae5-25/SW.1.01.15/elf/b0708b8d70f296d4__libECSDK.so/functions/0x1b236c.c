@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar4 偏移 0x560 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_0019bfc8、FUN_001b1ef4、FUN_0019c060、FUN_001aa294，使用字符串 "Content-Type: application/dns-message"，并访问全局量 LAB_001b23f6，根据条件分支处理。
 // 名称：FUN_001b236c
 // 地址：0x1b236c
 // 组件：libECSDK.so

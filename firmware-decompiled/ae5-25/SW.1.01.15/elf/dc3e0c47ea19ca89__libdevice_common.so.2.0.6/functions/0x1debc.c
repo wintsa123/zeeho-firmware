@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor 的调用。
+// 功能：实现 parents：处理相关业务逻辑；调用 device::BpDeviceManager::parents、android::Parcel::Parcel、IDeviceManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeString8，操作全局量 PTR__Vector_0003291c，包含循环遍历，读写参数对象字段。
 // 名称：parents
 // 地址：0x1debc
 // 组件：libdevice_common.so.2.0.6

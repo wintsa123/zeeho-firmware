@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、hal_load_pg_txpwr_info_path_2g 的调用。
+// 功能：实现 hal_load_pg_txpwr_info：查询、读取或获取所需数据；调用 _rtw_memset、hal_load_pg_txpwr_info_path_2g、hal_load_pg_txpwr_info_path_5g、FUN_0009b110、FUN_0009b1ce，使用字符串 "../sdk/wifi/drivers/rtl8821cs/hal/hal_com_phy…"，并访问全局量 DAT_0001041c，根据条件分支处理。
 // 名称：hal_load_pg_txpwr_info
 // 地址：0x9bf0c
 // 组件：8821cs.ko

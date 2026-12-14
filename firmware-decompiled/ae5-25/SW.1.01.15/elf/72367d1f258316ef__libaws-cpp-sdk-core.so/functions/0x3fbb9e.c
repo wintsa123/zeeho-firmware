@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、__type___ 的调用。
+// 功能：std::call_once 内部 lambda：把 future 状态对象的成员函数与 setter 绑定为可调用对象，供 call_once 执行。
 // 名称：operator()
 // 地址：0x3fbb9e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_copy 的调用。
+// 功能：实现 ec_GF2m_simple_point_set_affine_coordinates：设置、写入或发送数据；调用 ERR_put_error、BN_copy、BN_set_negative、BN_value_one，使用字符串 "ec2_smpl.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GF2m_simple_point_set_affine_coordinates
 // 地址：0x201180
 // 组件：libECSDK.so

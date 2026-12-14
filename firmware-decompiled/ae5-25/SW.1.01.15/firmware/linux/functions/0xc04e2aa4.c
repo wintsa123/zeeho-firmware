@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置属性路径（fuse_do_setattr），调用 setattr_prepare、warn_slowpath_null、truncate_pagecache。
+// 功能：执行 FUSE setattr：准备属性变更并冻结写回，按 valid 掩码填充 FUSE_SETATTR 请求（mode/uid/gid/size/时间），发送后更新 inode 属性、截断页缓存、失效 page cache 并修正 i_size。
 // 名称：fuse_do_setattr
 // 地址：0xc04e2aa4
 // 组件：Linux

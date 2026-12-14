@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 8 处的操作。
+// 功能：std::_List_node_header::_M_init：把头节点的 next/prev 指针都指向自身并把节点计数清 0，建立空链表哨兵。
 // 名称：_M_init
 // 地址：0x34a924
 // 组件：libaws-cpp-sdk-core.so

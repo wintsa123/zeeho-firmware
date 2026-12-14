@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveRows、takeAt 的调用。
+// 功能：删除蓝牙设备列表中的“删除设备”项：开始移除行并取出该行指针，结束移除行。
 // 名称：DeleteDeleteDeviceItem
 // 地址：0x15103c
 // 组件：libdashclustoractivity.so

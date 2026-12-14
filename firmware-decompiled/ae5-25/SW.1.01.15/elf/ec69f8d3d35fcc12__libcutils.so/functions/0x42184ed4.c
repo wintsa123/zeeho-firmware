@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、write 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、write、__errno_location、strerror、fprintf，使用字符串 "[config_utils][E] %s(%d) write error:%s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_42184ed4
 // 地址：0x42184ed4
 // 组件：libcutils.so

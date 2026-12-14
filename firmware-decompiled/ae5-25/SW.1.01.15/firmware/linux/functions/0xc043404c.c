@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sched_setscheduler 的调用。
+// 功能：设置每个 CPU 的 stop 调度任务：新任务非空时以 _sched_setscheduler 设为 SCHED_FIFO、优先级 99，并把其 sched_class 指向 stop_sched_class；旧的 stop 任务恢复为 idle 调度类指针，最后更新全局 stop 任务指针。
 // 名称：sched_set_stop_task
 // 地址：0xc043404c
 // 组件：Linux

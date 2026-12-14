@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、AlwaysTrue 的调用。
+// 功能：SplitString：按分隔符把字符串拆成子串向量，支持空分隔符/特殊分隔语义。
 // 名称：SplitString
 // 地址：0xa812c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *spbluetooth + 0x1e0 处的函数指针间接调用。
+// 功能：通过底层蓝牙管理对象查询 AVRCP 版本，返回非零表示调用成功。
 // 名称：BTAudioIMPL_getAvrcpVersion
 // 地址：0x36bb4
 // 组件：libbluetoothmodule.so

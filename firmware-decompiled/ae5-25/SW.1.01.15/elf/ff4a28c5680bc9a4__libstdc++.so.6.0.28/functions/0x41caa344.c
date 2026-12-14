@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_unhook：处理相关业务逻辑；调用 std::__cxx1998::_List_node_base::_M_unhook，读写参数对象字段，返回处理结果。
 // 名称：_M_unhook
 // 地址：0x41caa344
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QBlitterPaintEngine::drawImage。
+// 功能：内部函数：作为内部辅助例程执行数据处理；读写参数对象字段。
 // 名称：FUN_41b9a96e
 // 地址：0x41b9a96e
 // 组件：libQt5Gui.so.5.3.2

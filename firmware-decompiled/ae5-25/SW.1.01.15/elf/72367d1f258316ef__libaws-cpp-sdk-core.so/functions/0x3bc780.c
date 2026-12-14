@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：把长度14的字符数组错误键及 AWSError<CoreErrors> 值插入红黑树映射，新键通过 _M_insert_node 链接并标记插入成功。
 // 名称：_M_emplace_unique<char_const(&)[14],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bc780
 // 组件：libaws-cpp-sdk-core.so

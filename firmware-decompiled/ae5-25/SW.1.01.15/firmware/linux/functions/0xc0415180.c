@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、printk 的调用。
+// 功能：Cortex-A15 IBE 检查：若 ACTLR 的 IBE 位未置则打印易受 Spectre v2 影响的警告
 // 名称：cpu_v7_ca15_ibe
 // 地址：0xc0415180
 // 组件：Linux

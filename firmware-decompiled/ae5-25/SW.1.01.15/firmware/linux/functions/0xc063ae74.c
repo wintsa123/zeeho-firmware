@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备运行状态 operstate：未运行时输出 down；运行时按 operstate 枚举（小于 7）从名称表输出对应状态字符串，越界返回 -EINVAL。
 // 名称：operstate_show
 // 地址：0xc063ae74
 // 组件：Linux

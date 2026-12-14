@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f33de8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f33de8、p，使用字符串 "[CFCP] %s.L%d exit get_one_line_from_mot_file…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00f31e1c
 // 地址：0xf31e1c
 // 组件：U-Boot

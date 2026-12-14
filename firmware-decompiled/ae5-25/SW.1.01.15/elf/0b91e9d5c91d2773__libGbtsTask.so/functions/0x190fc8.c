@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdInfoCheckTag、__android_log_print 的调用。
+// 功能：实现 CsrBtSdSearchValidateImmResult：检查条件或比较数据并返回判断结果；调用 CsrBtSdInfoCheckTag、ap_is_log_enable、get_log_level、__android_log_print、FUN_00190ebc，使用字符串 "-eir not found name"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdSearchValidateImmResult
 // 地址：0x190fc8
 // 组件：libGbtsTask.so

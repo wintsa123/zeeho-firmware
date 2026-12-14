@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back、size 的调用。
+// 功能：将 TestInfo 追加到套件列表，并同步扩充 test_indices_ 顺序数组。
 // 名称：AddTestInfo
 // 地址：0xabeea
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、I_BDEV 的调用。
+// 功能：异步预读入口：检测页的 PG_readahead 标志与访问历史，满足条件时调用 ondemand_readahead 扩展预读。
 // 名称：page_cache_async_readahead
 // 地址：0xc046af44
 // 组件：Linux

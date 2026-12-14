@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_new、BitStream_append 的调用。
+// 功能：BitStream_appendBytes：把 param_3 起的 param_2 个字节逐位(MSB 优先)展开成临时位流并追加到目标位流。
 // 名称：BitStream_appendBytes
 // 地址：0x179586
 // 组件：libdashclustoractivity.so

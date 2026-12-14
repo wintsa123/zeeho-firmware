@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、get_user_pages_remote 的调用。
+// 功能：把用户缓冲区固定到物理页并构造 scatterlist：在 mmap_sem 读锁下用 get_user_pages_remote 锁定各页，校验页地址对齐后按页偏移和剩余长度填写每段，最后设置链尾标志并返回页数。
 // 名称：__get_userbuf
 // 地址：0xc051668c
 // 组件：Linux

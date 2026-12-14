@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fclose、sprintf 的调用。
+// 功能：实现 EC_DumpH264：输出日志或调试信息；调用 CarbitECSDK::EC_DumpH264、fclose、memset、sprintf、fopen，使用字符串 "/tmp/%d.264"，并访问全局量 DAT_0036efb8，根据条件分支处理。
 // 名称：EC_DumpH264
 // 地址：0x181c68
 // 组件：libECSDK.so

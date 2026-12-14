@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val 的调用。
+// 功能：实现 phydm_dynamic_switch_htstf_agc_8733b：处理相关业务逻辑；调用 phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val、phydm_release_bb_dbg_port、odm_set_bb_reg，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dynamic_switch_htstf_agc_8733b
 // 地址：0x1009b8
 // 组件：8733bs.ko

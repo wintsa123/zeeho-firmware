@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00053f1e、FUN_00054026、FUN_00054006、FUN_0005400e、FUN_00053f4e，使用字符串 "P2P: Own listen channel update failed: %d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004eae8
 // 地址：0x4eae8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isWritable、QVariant::QVariant 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 QMetaProperty::write、isWritable、QVariant::QVariant、isEnumType、FUN_4159c804，操作全局量 LAB_4159efa6、LAB_4159efc6，根据条件分支处理，返回处理结果。
 // 名称：write
 // 地址：0x4159ee30
 // 组件：libQt5Core.so.5.3.2

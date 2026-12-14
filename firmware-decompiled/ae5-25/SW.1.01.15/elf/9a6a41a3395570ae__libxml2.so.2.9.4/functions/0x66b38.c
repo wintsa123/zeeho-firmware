@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlXPathNextAncestor：处理相关业务逻辑；调用 xmlStrEqual，使用字符串 "fake node libxslt"，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlXPathNextAncestor
 // 地址：0x66b38
 // 组件：libxml2.so.2.9.4

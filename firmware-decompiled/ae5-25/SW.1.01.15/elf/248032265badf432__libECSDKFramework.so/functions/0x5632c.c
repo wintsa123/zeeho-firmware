@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：回调事件线程：等待并取出队列事件，按类型分派连接、状态、授权和应用信息处理器。
 // 名称：run
 // 地址：0x5632c
 // 组件：libECSDKFramework.so

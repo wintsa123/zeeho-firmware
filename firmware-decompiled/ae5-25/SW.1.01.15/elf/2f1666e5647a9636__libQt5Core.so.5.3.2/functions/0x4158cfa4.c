@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4158afa0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4158afa0、std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<int>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4158cfa4
 // 地址：0x4158cfa4
 // 组件：libQt5Core.so.5.3.2

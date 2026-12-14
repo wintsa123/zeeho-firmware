@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、SUB168 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、VectorMultiply、SUB168、VectorAdd、VectorSub，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000382ec
 // 地址：0x382ec
 // 组件：libturbojpeg.so.0.1.0

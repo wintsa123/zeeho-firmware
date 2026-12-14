@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：移除 CPU hotplug 状态：加锁检查是否有残留实例并告警，若有 teardown 回调则执行，然后清空状态表项。
 // 名称：__cpuhp_remove_state
 // 地址：0xc041f324
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：向 std::map<string,Aws::Client::AWSError<CoreErrors>> 底层红黑树插入长度17的常量字符数组键及其错误值，遇重复键走 _M_drop_node 分支。
 // 名称：_M_emplace_unique<char_const(&)[17],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bc58a
 // 组件：libaws-cpp-sdk-core.so

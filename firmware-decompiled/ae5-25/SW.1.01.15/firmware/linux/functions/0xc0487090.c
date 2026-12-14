@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：启用 swap 设备：在 swap 锁下设置 SWP_WRITEOK、更新 si->flags、把 swap_info 加入 swap_list 并累加 total_swap_pages，调用 frontswap 相关初始化/更新并唤醒等待者。
 // 名称：_enable_swap_info
 // 地址：0xc0487090
 // 组件：Linux

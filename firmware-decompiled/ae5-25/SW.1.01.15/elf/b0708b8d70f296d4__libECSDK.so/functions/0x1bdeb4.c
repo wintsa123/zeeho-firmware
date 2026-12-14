@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372700 是否为空。
+// 功能：实现 CRYPTO_get_new_dynlockid：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、CRYPTO_lock、sk_new_null、CRYPTO_malloc、CRYPTO_free，使用字符串 "cryptlib.c"，并访问全局量 DAT_00372700，根据条件分支处理。
 // 名称：CRYPTO_get_new_dynlockid
 // 地址：0x1bdeb4
 // 组件：libECSDK.so

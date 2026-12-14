@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x60 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e04764、FUN_ram_02d9a726、FUN_ram_02ddbee4、FUN_ram_02e6869e，使用字符串 "RV bounding check, REALVIDEO can\'t play!! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e02f52
 // 地址：0x2e02f52
 // 组件：eCos

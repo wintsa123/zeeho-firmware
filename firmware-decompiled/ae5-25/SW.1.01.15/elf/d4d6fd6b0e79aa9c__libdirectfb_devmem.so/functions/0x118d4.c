@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_get_part、dfb_gfxcard_calc_buffer_size 的调用。
+// 功能：实现 dfb_surfacemanager_displace：处理相关业务逻辑；调用 dfb_core_get_part、dfb_gfxcard_calc_buffer_size、SBORROW4、FUN_00011b98、fusion_ref_stat，操作全局量 LAB_000119e8、LAB_000119dc，根据条件分支处理，包含循环遍历。
 // 名称：dfb_surfacemanager_displace
 // 地址：0x118d4
 // 组件：libdirectfb_devmem.so

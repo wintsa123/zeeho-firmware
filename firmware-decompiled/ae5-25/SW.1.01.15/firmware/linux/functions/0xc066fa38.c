@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics、__local_bh_enable_ip 的调用。
+// 功能：写入 Fast Open 缓存：取得 metrics 条目后加 seqlock，更新 cookie、SYN 数据、成功/失败计数及限速标志。
 // 名称：tcp_fastopen_cache_set
 // 地址：0xc066fa38
 // 组件：Linux

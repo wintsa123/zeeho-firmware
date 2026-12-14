@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x454 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_0006348c、FUN_00063714、FUN_0005baf8、FUN_0005bae0，使用字符串 "DPP: No configurator specified"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005ef8a
 // 地址：0x5ef8a
 // 组件：hostapd

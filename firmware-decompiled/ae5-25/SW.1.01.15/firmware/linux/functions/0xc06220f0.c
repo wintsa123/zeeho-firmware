@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：填充 netns ID 的 netlink 消息：用 __nlmsg_put 建立消息头，再通过 nla_put 填充 NSID 相关属性（netns 名称/ID），消息空间不足时 skb_trim 回退并返回 -EMSGSIZE。
 // 名称：rtnl_net_fill.constprop.0
 // 地址：0xc06220f0
 // 组件：Linux

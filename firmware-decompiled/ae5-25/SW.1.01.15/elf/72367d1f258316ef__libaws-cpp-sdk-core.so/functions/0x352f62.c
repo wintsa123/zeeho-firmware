@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：std::char_traits<char>::copy：调用 memcpy 把源字符区间的 n 个字符复制到目标缓冲区并返回目标指针。
 // 名称：copy
 // 地址：0x352f62
 // 组件：libaws-cpp-sdk-core.so

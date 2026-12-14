@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__memzero 的调用。
+// 功能：shash final：检查输出缓冲对齐，未对齐时使用栈上临时缓冲调用底层 final 后再拷贝摘要结果。
 // 名称：crypto_shash_final
 // 地址：0xc05090e8
 // 组件：Linux

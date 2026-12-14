@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备描述符 bDeviceProtocol 字段（两位十六进制）。
 // 名称：bDeviceProtocol_show
 // 地址：0xc05c62f8
 // 组件：Linux

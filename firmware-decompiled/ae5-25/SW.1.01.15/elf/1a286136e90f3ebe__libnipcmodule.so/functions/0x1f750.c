@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：api_logic_setItem3：把10字节 setItem3 位域解包到 Api_VeData 的 this+0x139..0x14c。
 // 名称：api_logic_setItem3
 // 地址：0x1f750
 // 组件：libnipcmodule.so

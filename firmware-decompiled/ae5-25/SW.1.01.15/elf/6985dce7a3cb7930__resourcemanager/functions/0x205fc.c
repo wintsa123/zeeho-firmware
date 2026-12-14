@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000194b8、FUN_00020bbc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000194b8、FUN_00020bbc、FUN_00014974，使用字符串 "take resource fail,holder not found"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000205fc
 // 地址：0x205fc
 // 组件：resourcemanager

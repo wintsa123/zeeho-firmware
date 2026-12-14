@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：从接口 MLD 延迟删除记录链表中移除匹配的组播组记录，转移其源列表与计数后释放记录。
 // 名称：mld_del_delrec
 // 地址：0xc06b1588
 // 组件：Linux

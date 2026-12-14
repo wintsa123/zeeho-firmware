@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、std::__throw_length_error 的调用。
+// 功能：实现 AddPackage：设置、写入或发送数据；调用 google::protobuf::DescriptorBuilder::AddPackage、FUN_00061a5c、__aeabi_uidivmod、FUN_0005ee34、std::__throw_length_error，使用字符串 "basic_string::append"，并访问全局量 DAT_000c1360，按多分支选择处理路径。
 // 名称：AddPackage
 // 地址：0x636e8
 // 组件：libprotobuf.so.8.0.0

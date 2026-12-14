@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale、locale 的调用。
+// 功能：实现 _M_init：初始化、分配或创建对象并建立所需关联；调用 std::ios_base::_M_init、locale::locale、locale::~locale，读写参数对象字段，返回处理结果。
 // 名称：_M_init
 // 地址：0x41caa054
 // 组件：libstdc++.so.6.0.28

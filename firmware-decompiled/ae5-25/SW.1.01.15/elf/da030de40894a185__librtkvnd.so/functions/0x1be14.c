@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、open 的调用。
+// 功能：实现 upio_set_bluetooth_power：设置、写入或发送数据；调用 snprintf、open、__errno_location、strerror、bw_debug，使用字符串 "/sys/class/rfkill/rfkill%d/type"，并访问全局量 DAT_00040554，根据条件分支处理。
 // 名称：upio_set_bluetooth_power
 // 地址：0x1be14
 // 组件：librtkvnd.so

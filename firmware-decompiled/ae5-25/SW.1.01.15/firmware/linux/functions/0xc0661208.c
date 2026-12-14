@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：解析 TCP 选项中的 Fast Open cookie：检查 Kind/Length 并按模式拷贝 cookie 到结果或存储快照。
 // 名称：tcp_parse_fastopen_option
 // 地址：0xc0661208
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_urb），调用 warn_slowpath_null。
+// 功能：对 URB 引用计数原子加一并返回该 URB，供后续 usb_free_urb 配对释放，计数异常时触发内核告警。
 // 名称：usb_get_urb
 // 地址：0xc05c1764
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_destroy 的调用。
+// 功能：释放 HTTP 消息：引用计数归零时销毁请求方法/路径字符串、释放头集合与输入流并释放消息内存
 // 名称：aws_http_message_release
 // 地址：0x44edb6
 // 组件：libaws-cpp-sdk-core.so

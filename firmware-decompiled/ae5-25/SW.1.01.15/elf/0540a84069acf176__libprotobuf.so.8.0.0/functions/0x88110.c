@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::AppendToList、LZCOUNT 的调用。
+// 功能：实现 ListFields：处理相关业务逻辑；调用 google::protobuf::internal::GeneratedMessageReflection::ListFields、_M_realloc_insert<google::protobuf::FieldDescriptor_const*const&>、ExtensionSet::AppendToList、FUN_0008438c、LZCOUNT，操作全局量 LAB_00088194、LAB_00088286，根据条件分支处理，包含循环遍历。
 // 名称：ListFields
 // 地址：0x88110
 // 组件：libprotobuf.so.8.0.0

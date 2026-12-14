@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rpc_thread_createerr、strerror_r 的调用。
+// 功能：实现 clnt_spcreateerror：处理相关业务逻辑；调用 __rpc_thread_createerr、strerror_r、clnt_sperrno、asprintf、FUN_41e25938，使用字符串 "%s: %s%s%s "，根据条件分支处理，读写参数对象字段。
 // 名称：clnt_spcreateerror
 // 地址：0x41e24164
 // 组件：libc-2.30.so

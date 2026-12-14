@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：QMetaTypeId<std::vector<int>>::qt_metatype_id：拼接元类型名并注册为 Qt 元类型，缓存结果。
 // 名称：qt_metatype_id
 // 地址：0x18ed4
 // 组件：libnipcmodule.so

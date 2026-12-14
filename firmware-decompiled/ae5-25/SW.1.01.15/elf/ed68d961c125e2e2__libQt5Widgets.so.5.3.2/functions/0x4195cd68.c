@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 ensureSequentialSiblingIndex：处理相关业务逻辑；调用 QGraphicsItemPrivate::ensureSequentialSiblingIndex、FUN_419609e8、FUN_419609da、FUN_419616fc、LZCOUNT，操作全局量 LAB_4195f4e2_1，根据条件分支处理，包含循环遍历。
 // 名称：ensureSequentialSiblingIndex
 // 地址：0x4195cd68
 // 组件：libQt5Widgets.so.5.3.2

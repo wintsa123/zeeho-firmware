@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_420ff0c0。
+// 功能：实现 pthread_mutexattr_getprioceiling：处理相关业务逻辑；调用 FUN_420ff0c0，操作全局量 DAT_421122cc，根据条件分支处理，返回处理结果。
 // 名称：pthread_mutexattr_getprioceiling
 // 地址：0x420ff028
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 genl_ctrl_alloc_cache：初始化、分配或创建对象并建立所需关联；操作全局量 LAB_00011b2c，使用常量 0x241c8。
 // 名称：genl_ctrl_alloc_cache
 // 地址：0x11fd8
 // 组件：libnl-genl-3.so.200.26.0

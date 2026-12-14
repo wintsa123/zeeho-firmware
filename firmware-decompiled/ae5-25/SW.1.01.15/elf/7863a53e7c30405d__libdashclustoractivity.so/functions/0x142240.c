@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：单位设置页初始化：构造各项单位设置列表项并初始化列表视图，读取 ConfigWord 文案，注册 IPC 与菜单信号。
 // 名称：Init
 // 地址：0x142240
 // 组件：libdashclustoractivity.so

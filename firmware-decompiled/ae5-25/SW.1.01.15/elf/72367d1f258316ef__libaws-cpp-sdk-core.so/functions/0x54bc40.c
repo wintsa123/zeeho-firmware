@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_init_from_file 的调用。
+// 功能：从指定文件读取文本并解析为 profile 集合；入参 param_1、param_2、param_3，主要调用 aws_logger_get、FUN_00549c88、aws_byte_buf_init_from_file、FUN_0054ba78，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_collection_new_from_file
 // 地址：0x54bc40
 // 组件：libaws-cpp-sdk-core.so

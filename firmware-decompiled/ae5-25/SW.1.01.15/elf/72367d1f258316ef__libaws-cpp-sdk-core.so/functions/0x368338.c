@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：按事件流错误码返回错误名称字符串。
 // 名称：GetNameForError
 // 地址：0x368338
 // 组件：libaws-cpp-sdk-core.so

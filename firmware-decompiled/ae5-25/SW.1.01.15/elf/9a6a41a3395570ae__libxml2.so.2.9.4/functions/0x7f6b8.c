@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_self 的调用。
+// 功能：实现 xmlIsMainThread：检查条件或比较数据并返回判断结果；调用 block、pthread_once、pthread_self，操作全局量 DAT_000f6780、DAT_000f7b60，根据条件分支处理，返回处理结果。
 // 名称：xmlIsMainThread
 // 地址：0x7f6b8
 // 组件：libxml2.so.2.9.4

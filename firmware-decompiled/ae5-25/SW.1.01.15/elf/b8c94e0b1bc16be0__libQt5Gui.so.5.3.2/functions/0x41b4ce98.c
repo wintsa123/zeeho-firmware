@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41ad7834、QVariant::~QVariant、FUN_41b4ce04、FUN_41ad6ade、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：FUN_41b4ce98
 // 地址：0x41b4ce98
 // 组件：libQt5Gui.so.5.3.2

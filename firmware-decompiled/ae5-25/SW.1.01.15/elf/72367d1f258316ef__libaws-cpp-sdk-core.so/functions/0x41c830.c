@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_http_message_destroy 的调用。
+// 功能：释放 X.509 凭据查询请求上下文：通过连接协调器接口释放连接、清理响应缓冲、销毁 HTTP 消息、释放提供者引用并释放自身内存。
 // 名称：FUN_0041c830
 // 地址：0x41c830
 // 组件：libaws-cpp-sdk-core.so

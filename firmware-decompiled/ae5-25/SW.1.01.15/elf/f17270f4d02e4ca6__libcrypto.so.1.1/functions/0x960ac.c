@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_odd、BN_abs_is_word 的调用。
+// 功能：实现 BN_mod_sqrt：处理相关业务逻辑；调用 BN_is_odd、BN_abs_is_word、ERR_put_error、BN_is_bit_set、BN_set_word，使用字符串 "crypto/bn/bn_sqrt.c"，并访问全局量 LAB_0009622c，根据条件分支处理。
 // 名称：BN_mod_sqrt
 // 地址：0x960ac
 // 组件：libcrypto.so.1.1

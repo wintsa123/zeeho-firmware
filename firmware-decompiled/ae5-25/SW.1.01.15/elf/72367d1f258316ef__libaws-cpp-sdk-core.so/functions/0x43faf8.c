@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_write_be32 的调用。
+// 功能：创建 WINDOW_UPDATE 帧：校验流 ID 与窗口增量非负，分配 4 字节负载并写入 31 位窗口增量
 // 名称：aws_h2_frame_new_window_update
 // 地址：0x43faf8
 // 组件：libaws-cpp-sdk-core.so

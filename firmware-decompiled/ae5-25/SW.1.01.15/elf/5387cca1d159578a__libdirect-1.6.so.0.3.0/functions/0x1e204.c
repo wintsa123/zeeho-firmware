@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 direct_stream_dup：处理相关业务逻辑；读写参数对象字段。
 // 名称：direct_stream_dup
 // 地址：0x1e204
 // 组件：libdirect-1.6.so.0.3.0

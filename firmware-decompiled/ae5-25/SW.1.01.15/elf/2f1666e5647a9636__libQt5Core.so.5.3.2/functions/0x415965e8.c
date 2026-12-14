@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QMapDataBase::createNode 的调用。
+// 功能：实现 thunk_FUN_415973bc：处理相关业务逻辑；调用 QMutex::lock、FUN_41597334、FUN_4159500e、operator_new、FUN_415964ec，操作全局量 DAT_4178d808、LAB_41597416，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_415973bc
 // 地址：0x415965e8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的插入路径（blk_mq_insert_request），调用 blk_mq_hctx_mark_pending、blk_mq_run_hw_queue。
+// 功能：插入单个 mq 请求：把请求挂到所属 ctx 的派发链表，标记 hctx pending，并根据 run_queue 参数决定是否立即调用 blk_mq_run_hw_queue。
 // 名称：blk_mq_insert_request
 // 地址：0xc0522334
 // 组件：Linux

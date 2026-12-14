@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、avformat_new_stream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、avformat_new_stream、av_dict_set、av_init_packet，使用字符串 "APIC"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00048fe4
 // 地址：0x48fe4
 // 组件：libavformat.so.56.15.102

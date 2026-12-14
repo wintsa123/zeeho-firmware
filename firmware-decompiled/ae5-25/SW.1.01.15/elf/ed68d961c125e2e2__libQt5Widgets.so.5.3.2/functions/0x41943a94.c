@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontMetrics::elidedText 的调用。
+// 功能：实现 elidedText：处理相关业务逻辑；调用 QAbstractItemDelegate::elidedText、QFontMetrics::elidedText，返回处理结果。
 // 名称：elidedText
 // 地址：0x41943a94
 // 组件：libQt5Widgets.so.5.3.2

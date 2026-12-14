@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_rcw_warn_state：RCW 后碰撞预警状态槽；配置字 byte[0x12] 的 bit7 使能且 param_1==1 时置 this+0xd8=2，否则置 0，随后调用 checkWarnView。
 // 名称：slots_lamp_rcw_warn_state
 // 地址：0x108f24
 // 组件：libdashclustoractivity.so

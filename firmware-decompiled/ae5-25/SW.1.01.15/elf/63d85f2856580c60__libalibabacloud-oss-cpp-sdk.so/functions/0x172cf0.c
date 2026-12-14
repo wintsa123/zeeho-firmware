@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 AlibabaCloud::OSS::OssClient::GetObjectCallable。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0017f1d6、FUN_001737b4、FUN_001737ca、FUN_0017f1ee，返回处理结果。
 // 名称：FUN_00172cf0
 // 地址：0x172cf0
 // 组件：libalibabacloud-oss-cpp-sdk.so

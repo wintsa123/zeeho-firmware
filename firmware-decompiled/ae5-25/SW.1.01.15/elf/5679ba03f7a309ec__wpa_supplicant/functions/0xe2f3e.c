@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000de5dc、FUN_000dc8d2、FUN_000204c8、strerror、d，使用字符串 "nl80211: Leave IBSS request sent successfully"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000e2f3e
 // 地址：0xe2f3e
 // 组件：wpa_supplicant

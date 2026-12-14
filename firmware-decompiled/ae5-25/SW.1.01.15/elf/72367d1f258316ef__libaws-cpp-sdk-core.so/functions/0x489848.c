@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_set_server_max_early_data_size 的调用。
+// 功能：把连接的 server_max_early_data_size 字段设为零
 // 名称：FUN_00489848
 // 地址：0x489848
 // 组件：libaws-cpp-sdk-core.so

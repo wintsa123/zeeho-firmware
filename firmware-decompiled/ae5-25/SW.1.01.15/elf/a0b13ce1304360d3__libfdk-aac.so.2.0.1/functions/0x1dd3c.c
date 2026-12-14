@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aacDecoder_Close 的调用。
+// 功能：实现 aacDecoder_Open：初始化、分配或创建对象并建立所需关联；调用 FUN_0005ccec、FUN_0005cb54、FUN_00019054、FUN_0005cccc、FUN_000a8de0，操作全局量 LAB_0001c1c0_1、LAB_0001c1a4_1，根据条件分支处理，读写参数对象字段。
 // 名称：aacDecoder_Open
 // 地址：0x1dd3c
 // 组件：libfdk-aac.so.2.0.1

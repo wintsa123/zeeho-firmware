@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 rtw_halmac_set_bcn_interval：设置、写入或发送数据；按多分支选择处理路径，读写参数对象字段，使用常量 0xcdc、0x128、0x1e4，返回处理结果。
 // 名称：rtw_halmac_set_bcn_interval
 // 地址：0xb8268
 // 组件：8821cs.ko

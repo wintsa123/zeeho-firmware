@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x10 处的操作。
+// 功能：QRinput_append：调用 FUN_0017accc 创建数据段并把它追加到 QRinput 的段链表尾部（+8 头、+0xc 尾），失败返回 -1。
 // 名称：QRinput_append
 // 地址：0x17ad1e
 // 组件：libdashclustoractivity.so

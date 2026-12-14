@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 259 · 未确认 95 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 259 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/qt/plugins/platforminputcontexts/libibusplatforminputcontextplugin.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · sendEvent、qt\_plugin\_query\_metadata。以下功能依据静态注释推断。
+共享库 · qt\_plugin\_instance。以下功能依据静态注释推断。
 
-- [0x147e8](functions/0x147e8.c) QCoreApplication：发送 Event。
-- [0x1599c](functions/0x1599c.c) 返回表达式 &amp;DAT\_00018004 的值。
-- [0x1393c](functions/0x1393c.c) 直接返回，伪代码中未见其他操作。
+- [0x159f8](functions/0x159f8.c) 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_000292a4、DAT\_000292a8，根据条件分支处理，读写参数对象字段。
+- [0x139e0](functions/0x139e0.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::\~QVariant、operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x13a18](functions/0x13a18.c) 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::\~QVariant、operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x13290](functions/0x13290.c) → [0x13918](functions/0x13918.c) · [0x1399c](functions/0x1399c.c) → [0x1393c](functions/0x1393c.c) · [0x13a7e](functions/0x13a7e.c) → [0x14640](functions/0x14640.c) · [0x13a98](functions/0x13a98.c) → [0x147b4](functions/0x147b4.c) · [0x13af0](functions/0x13af0.c) → [0x13a98](functions/0x13a98.c)
+[0x159f8](functions/0x159f8.c) → [0x15b32](functions/0x15b32.c) · [0x13290](functions/0x13290.c) → [0x13918](functions/0x13918.c) · [0x1399c](functions/0x1399c.c) → [0x1393c](functions/0x1393c.c) · [0x13a7e](functions/0x13a7e.c) → [0x14640](functions/0x14640.c) · [0x13a98](functions/0x13a98.c) → [0x147b4](functions/0x147b4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 connectOptions：初始化、分配或创建对象并建立所需关联；调用 QSqlDatabase::connectOptions、FUN_0001f3dc，返回处理结果。
 // 名称：connectOptions
 // 地址：0x1fb70
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、abort，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_00014b38，根据条件分支处理。
 // 名称：FUN_00014af4
 // 地址：0x14af4
 // 组件：libswresample.so.1.1.100

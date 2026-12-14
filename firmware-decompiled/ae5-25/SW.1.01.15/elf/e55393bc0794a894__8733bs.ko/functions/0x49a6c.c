@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_os_pkt_copy、rtw_is_list_empty 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_os_pkt_copy、rtw_is_list_empty、rtw_end_of_queue_search、rtw_free_xmitframe、rtw_xmit_posthandle，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00049a6c
 // 地址：0x49a6c
 // 组件：8733bs.ko

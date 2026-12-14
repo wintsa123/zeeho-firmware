@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::toInt 的调用。
+// 功能：实现 invoke：解析输入并执行相应处理流程；调用 QFunnyPlayerControl::invoke、QMessageLogger::debug、s、QVariant::toInt、QVariant::QVariant，使用字符串 "qfunnyplayercontrol.cpp"，按多分支选择处理路径，返回处理结果。
 // 名称：invoke
 // 地址：0x17a64
 // 组件：libprettymediaplayer.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、Utils::Threading::ReaderLockGuard::UpgradeToWriterLock 的调用。
+// 功能：在共享锁下读取 profile 凭据，若为空或已过期则升级为写锁并重新加载凭据文件，返回刷新后的 AWSCredentials。
 // 名称：RefreshIfExpired
 // 地址：0x36bd28
 // 组件：libaws-cpp-sdk-core.so

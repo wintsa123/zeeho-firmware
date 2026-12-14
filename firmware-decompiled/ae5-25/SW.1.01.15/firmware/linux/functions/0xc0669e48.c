@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为 TCP 发送 skb 强制记账内存：当现有预分配额度不足时按页向上取整增加 sk_forward_alloc，并把新增页数计入协议内存的 forward_alloc。
 // 名称：sk_forced_mem_schedule
 // 地址：0xc0669e48
 // 组件：Linux

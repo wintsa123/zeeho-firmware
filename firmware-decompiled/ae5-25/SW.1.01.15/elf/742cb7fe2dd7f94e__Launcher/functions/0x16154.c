@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SystemStartup::d_func、SystemStartupPrivate::_stageReady 的调用。
+// 功能：处理 SystemStartup 的启动阶段事件：按事件码启动服务线程、标记服务执行结束或上报阶段就绪。
 // 名称：FUN_00016154
 // 地址：0x16154
 // 组件：Launcher

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、writev 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023844、FUN_00023978、strlen、writev、FUN_00024180，使用字符串 "Internal Error:"。
 // 名称：FUN_00023b80
 // 地址：0x23b80
 // 组件：libgfortran.so.5.0.0

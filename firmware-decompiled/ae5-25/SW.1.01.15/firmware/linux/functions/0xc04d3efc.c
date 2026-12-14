@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iget_locked、squashfs_read_inode 的调用。
+// 功能：按 inode 号获取 SquashFS inode：iget_locked 取缓存项，新建时调用 squashfs_read_inode 填充，失败 iget_failed。
 // 名称：squashfs_iget
 // 地址：0xc04d3efc
 // 组件：Linux

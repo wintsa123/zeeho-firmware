@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、shutdown 的调用。
+// 功能：实现 usbmuxd_events_unsubscribe：处理相关业务逻辑；调用 pthread_mutex_lock、FUN_0001564c、memcpy、free、FUN_000156ac，操作全局量 DAT_000271e0、DAT_000271bc，根据条件分支处理，包含循环遍历。
 // 名称：usbmuxd_events_unsubscribe
 // 地址：0x1337c
 // 组件：libusbmuxd-2.0.so.6.0.0

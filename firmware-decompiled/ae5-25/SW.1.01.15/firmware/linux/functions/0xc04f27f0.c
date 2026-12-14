@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_by_name），调用 yaffs_calc_name_sum_part_0、yaffs_check_obj_details_loaded、software_udf。
+// 功能：在目录中按名称查找子对象：计算名称校验和后遍历 children 链表，按校验和快速过滤并加载对象详情，再 strncmp 比较完整名称，命中返回对象。
 // 名称：yaffs_find_by_name
 // 地址：0xc04f27f0
 // 组件：Linux

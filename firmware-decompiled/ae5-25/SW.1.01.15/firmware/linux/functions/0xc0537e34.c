@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：初始化 scatterlist 链：标记结束项并清零其他项
 // 名称：sg_init_table
 // 地址：0xc0537e34
 // 组件：Linux

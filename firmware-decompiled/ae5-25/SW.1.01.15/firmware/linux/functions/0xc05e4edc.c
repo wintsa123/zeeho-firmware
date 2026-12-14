@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的关闭路径（input_close_device），调用 mutex_lock、__input_release_device、synchronize_sched。
+// 功能：关闭输入设备：锁保护下检查并清除 handle 的打开标记，调用 __input_release_device 并同步调度。
 // 名称：input_close_device
 // 地址：0xc05e4edc
 // 组件：Linux

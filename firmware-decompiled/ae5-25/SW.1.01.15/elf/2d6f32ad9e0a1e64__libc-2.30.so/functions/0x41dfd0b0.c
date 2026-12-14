@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt、coprocessor_movefromRt 的调用。
+// 功能：实现 chmod：处理相关业务逻辑；调用 software_interrupt、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：chmod
 // 地址：0x41dfd0b0
 // 组件：libc-2.30.so

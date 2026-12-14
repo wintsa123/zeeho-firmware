@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_4 写入 iVar9 偏移 0x14 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d114ec、FUN_ram_02d11884、FUN_ram_02e6636c、FUN_ram_02e1dbe2、FUN_ram_02d1aff2，使用字符串 "\t[TS] %s@%d: Encrypt SPPVR format but cannot…"，并访问全局量 LAB_ram_02e1e1e4，根据条件分支处理。
 // 名称：FUN_ram_02e1e192
 // 地址：0x2e1e192
 // 组件：eCos

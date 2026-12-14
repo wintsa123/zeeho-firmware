@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_net、netlink_kernel_release 的调用。
+// 功能：批量释放 nfnetlink 的 netns 套接字：先把每个 net 的 nfnetlink 套接字字段(net+0x684)置0，synchronize_net() 等待既有读者退出，再对之前保存的套接字指针(net+0x688 仍在)调用 netlink_kernel_release 真正释放，避免释放期间并发访问。
 // 名称：nfnetlink_net_exit_batch
 // 地址：0xc06cc430
 // 组件：Linux

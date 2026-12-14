@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、ERR_put_error、FUN_0002f744、CRYPTO_free，使用字符串 "ssl/ssl_ciph.c"，并访问全局量 LAB_0002f870，根据条件分支处理。
 // 名称：FUN_0002f818
 // 地址：0x2f818
 // 组件：libssl.so.1.1

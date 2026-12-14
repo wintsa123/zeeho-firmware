@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetReflection：查询、读取或获取所需数据；调用 google::protobuf::Message::GetReflection，返回处理结果。
 // 名称：GetReflection
 // 地址：0x6d364
 // 组件：libprotobuf.so.8.0.0

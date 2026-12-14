@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、PropertyDelegate::SetPERSIST_SYS_PROP_ELECT_CONSUME_VALID 的调用。
+// 功能：InstanceElecConsume 元调用分派（qt_static_metacall）：param_3==0 按瞬时电耗信号处理（同 0x182afc 的追加点/写文件/千点重建逻辑）；param_3==1 按平均电耗处理写入 persist.sys.pre_elect_consume；param_2!=0 直接返回。
 // 名称：FUN_00182d80
 // 地址：0x182d80
 // 组件：libdashclustoractivity.so

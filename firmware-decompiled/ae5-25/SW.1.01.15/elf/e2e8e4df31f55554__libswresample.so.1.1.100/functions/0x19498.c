@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_close、av_opt_set_int 的调用。
+// 功能：实现 swr_config_frame：处理相关业务逻辑；调用 swr_close、av_opt_set_int、av_log，使用字符串 "Failed to set option "，并访问全局量 DAT_0001a9f4，根据条件分支处理。
 // 名称：swr_config_frame
 // 地址：0x19498
 // 组件：libswresample.so.1.1.100

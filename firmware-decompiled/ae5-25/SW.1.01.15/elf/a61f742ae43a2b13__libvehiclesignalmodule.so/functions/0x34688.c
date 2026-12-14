@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::_M_assign 的调用。
+// 功能：线程安全地设置 TransferHandle 的 ContentType 字符串：锁定 +0x2a0 的 std::mutex，把 param_2 赋值到 +0xf8 的 std::string 后解锁。
 // 名称：SetContentType
 // 地址：0x34688
 // 组件：libvehiclesignalmodule.so

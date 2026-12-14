@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ThreadTask、Free 的调用。
+// 功能：销毁并释放非多态 ThreadTask 对象：析构后调用 Free。
 // 名称：Delete<Aws::Utils::Threading::ThreadTask>
 // 地址：0x3b5a7c
 // 组件：libaws-cpp-sdk-core.so

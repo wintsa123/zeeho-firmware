@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *puVar9 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41c9ffbc、FUN_41c9dc1c、FUN_41c9f628、FUN_41ca01d8、FUN_41c9dfb0，使用字符串 "string literal"，并访问全局量 LAB_41c9f372，按多分支选择处理路径。
 // 名称：FUN_41c9f2b0
 // 地址：0x41c9f2b0
 // 组件：libstdc++.so.6.0.28

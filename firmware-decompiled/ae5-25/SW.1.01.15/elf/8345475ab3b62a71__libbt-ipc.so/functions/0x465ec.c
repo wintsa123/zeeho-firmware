@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、a2dp_sink_get_state 的调用。
+// 功能：初始化 A2DP Sink 实例：按 profile 使能状态清零状态区并投递初始消息。
 // 名称：a2dp_sink_init
 // 地址：0x465ec
 // 组件：libbt-ipc.so

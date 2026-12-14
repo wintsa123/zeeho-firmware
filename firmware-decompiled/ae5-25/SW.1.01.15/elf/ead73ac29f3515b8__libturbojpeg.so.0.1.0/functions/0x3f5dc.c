@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：实现 TJBUFSIZE：处理相关业务逻辑；调用 builtin_strncpy，使用字符串 "TJBUFSIZE"，并访问全局量 DAT_000621d4，根据条件分支处理。
 // 名称：TJBUFSIZE
 // 地址：0x3f5dc
 // 组件：libturbojpeg.so.0.1.0

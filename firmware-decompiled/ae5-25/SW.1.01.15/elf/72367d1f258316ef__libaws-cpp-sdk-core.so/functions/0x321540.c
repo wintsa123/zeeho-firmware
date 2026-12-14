@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用传入 map 整体赋值替换请求指标表（this+0xcc）
 // 名称：SetRequestMetrics
 // 地址：0x321540
 // 组件：libaws-cpp-sdk-core.so

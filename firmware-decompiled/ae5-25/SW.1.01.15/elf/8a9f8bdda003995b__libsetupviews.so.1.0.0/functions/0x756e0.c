@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UsbControl::getInstance、UsbControl::setUsbBcMode 的调用。
+// 功能：SetupFactoryPage::exeBCMode：按 setupBCMode0..6 选择 USB BC1.2 模式，调用 UsbControl::setUsbBcMode 设置 USB0/USB1 的 SDP、DCP、CDP 或全部端口为 CDP 并打印对应日志。
 // 名称：exeBCMode
 // 地址：0x756e0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理 event stream headers 列表：先销毁元素持有的字符串/缓冲区，再释放 array_list 底层存储。
 // 名称：aws_event_stream_headers_list_cleanup
 // 地址：0x403ef0
 // 组件：libaws-cpp-sdk-core.so

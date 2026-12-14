@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 1 按位与的结果是否为零。
+// 功能：实现 _gfortran_pow_i8_i8：处理相关业务逻辑；操作全局量 LAB_0006a55c，根据条件分支处理，包含循环遍历，使用常量 0xffffffff。
 // 名称：_gfortran_pow_i8_i8
 // 地址：0x6a4d0
 // 组件：libgfortran.so.5.0.0

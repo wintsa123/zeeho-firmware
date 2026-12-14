@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextImageFormat::QTextImageFormat 的调用。
+// 功能：实现 toImageFormat：转换、编码或序列化数据；调用 QTextFormat::toImageFormat、QTextImageFormat::QTextImageFormat，返回处理结果。
 // 名称：toImageFormat
 // 地址：0x41b231de
 // 组件：libQt5Gui.so.5.3.2

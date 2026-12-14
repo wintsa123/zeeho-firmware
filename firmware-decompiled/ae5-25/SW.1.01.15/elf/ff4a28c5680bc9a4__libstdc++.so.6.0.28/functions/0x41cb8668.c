@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __gnu_debug::_Safe_unordered_container_base::_M_swap。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41cb861c，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41cb8668
 // 地址：0x41cb8668
 // 组件：libstdc++.so.6.0.28

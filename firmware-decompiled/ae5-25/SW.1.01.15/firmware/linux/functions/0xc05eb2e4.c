@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_time、rtc_tm_to_time64 的调用。
+// 功能：sysfs since_epoch 显示回调：读取 RTC 当前时间并调用 rtc_tm_to_time64 转成 Unix 时间戳，通过 sprintf 输出。
 // 名称：since_epoch_show
 // 地址：0xc05eb2e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_41e62b2c 的操作。
+// 功能：实现 _IO_list_resetlock：处理相关业务逻辑；操作全局量 DAT_41e62b2c、DAT_41e62b30。
 // 名称：_IO_list_resetlock
 // 地址：0x41dc277c
 // 组件：libc-2.30.so

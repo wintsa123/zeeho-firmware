@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、detach_if_pending 的调用。
+// 功能：尝试同步删除定时器：持锁摘链，若回调正在该 CPU 上执行则返回 -1 表示需等待
 // 名称：try_to_del_timer_sync
 // 地址：0xc0444010
 // 组件：Linux

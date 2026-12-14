@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、xdrmem_create 的调用。
+// 功能：实现 svcraw_create：初始化、分配或创建对象并建立所需关联；调用 FUN_41e25938、calloc、xdrmem_create，操作全局量 PTR_FUN_41e204ec_1_41e61030，根据条件分支处理，读写参数对象字段。
 // 名称：svcraw_create
 // 地址：0x41e20520
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiManager、android::RefBase::incStrong 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 network::WifiManager::self、operator_new、WifiManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x175cc
 // 组件：libwifi_client.so.1.12.4

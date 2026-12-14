@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、AlibabaCloud::OSS::AsymmetricCipher::AsymmetricCipher、std::__cxx11::string::~string，使用字符串 "openssl-impl"，并访问全局量 PTR_FUN_001a4a5c_1_00271d54。
 // 名称：FUN_001a49ea
 // 地址：0x1a49ea
 // 组件：libalibabacloud-oss-cpp-sdk.so

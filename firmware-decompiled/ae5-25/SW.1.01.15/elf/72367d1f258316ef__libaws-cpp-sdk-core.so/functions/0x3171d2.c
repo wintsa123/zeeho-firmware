@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：使用 allocator 构造接收日志级别与日志前缀的 DefaultLogSystem，并返回其共享指针
 // 名称：MakeShared<Aws::Utils::Logging::DefaultLogSystem,Aws::Utils::Logging::LogLevel_const&,char_const*const&>
 // 地址：0x3171d2
 // 组件：libaws-cpp-sdk-core.so

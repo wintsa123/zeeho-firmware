@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_byte_cursor_ptr、aws_hash_combine 的调用。
+// 功能：计算名称/值游标对的组合哈希：分别哈希两个游标后调用 aws_hash_combine 合并
 // 名称：FUN_00450dfe
 // 地址：0x450dfe
 // 组件：libaws-cpp-sdk-core.so

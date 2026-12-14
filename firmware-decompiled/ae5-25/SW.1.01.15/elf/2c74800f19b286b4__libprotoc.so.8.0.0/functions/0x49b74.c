@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、GenerateDescriptorDeclarations 的调用。
+// 功能：实现 GenerateDescriptorDeclarations：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateDescriptorDeclarations、google::protobuf::io::Printer::Print、ClassName_abi_cxx11_、operator_delete，使用字符串 "const ::google::protobuf::Descriptor* $name$_…"，…
 // 名称：GenerateDescriptorDeclarations
 // 地址：0x49b74
 // 组件：libprotoc.so.8.0.0

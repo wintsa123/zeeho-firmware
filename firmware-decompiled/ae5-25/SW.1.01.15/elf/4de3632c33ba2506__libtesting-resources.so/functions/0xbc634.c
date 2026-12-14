@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestSuite::Passed、FormatBool_abi_cxx11_ 的调用。
+// 功能：发送携带通过状态与套件耗时的 "event=TestCaseEnd&..." 行。
 // 名称：OnTestSuiteEnd
 // 地址：0xbc634
 // 组件：libtesting-resources.so

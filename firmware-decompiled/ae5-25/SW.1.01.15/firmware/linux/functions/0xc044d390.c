@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_posix_clock、up_read 的调用。
+// 功能：posix_clock 字符设备的 read 入口：取时钟对象并把打开上下文和数据指针交给驱动的 read 回调，未实现则返回 -EINVAL。
 // 名称：posix_clock_read
 // 地址：0xc044d390
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_deleter：处理相关业务逻辑；调用 Aws::Deleter<smithy::components::tracing::Histogram>>。
 // 名称：_M_deleter
 // 地址：0x2e0534
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置来电铃声播放模式。
 // 名称：BTPhoneIMPL_setPlayRingtoneMode
 // 地址：0x3eab0
 // 组件：libbluetoothmodule.so

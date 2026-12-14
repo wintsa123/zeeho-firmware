@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、lib_hid_device_request_can_send_now_event 的调用。
+// 功能：HID 发送报告接口：校验连接与长度，将数据写入 FIFO 槽0x17并触发 can-send-now 事件。
 // 名称：btAPI_HID_SendReport
 // 地址：0x5279c
 // 组件：libbt-ipc.so

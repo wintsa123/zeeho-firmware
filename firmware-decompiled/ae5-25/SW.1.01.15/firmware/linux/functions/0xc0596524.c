@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_block_when_processing_errors 的调用。
+// 功能：在发送 SCSI ioctl 前阻塞等待 host 错误处理结束，并检查设备状态。
 // 名称：scsi_ioctl_block_when_processing_errors
 // 地址：0xc0596524
 // 组件：Linux

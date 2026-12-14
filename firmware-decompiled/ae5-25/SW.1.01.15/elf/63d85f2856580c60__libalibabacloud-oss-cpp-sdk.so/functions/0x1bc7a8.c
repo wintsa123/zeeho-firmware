@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、operator_new__ 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_001bbf30、FUN_001bbe5c、operator_new、FUN_001c436c、__assert_fail，使用字符串 "false"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_001bc7a8
 // 地址：0x1bc7a8
 // 组件：libalibabacloud-oss-cpp-sdk.so

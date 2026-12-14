@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprintf 的调用。
+// 功能：实现 xmlMemShow：处理相关业务逻辑；调用 fprintf，使用字符串 "MEMORY ALLOCATED : %lu, MAX was %lu "，并访问全局量 DAT_000f70d4，根据条件分支处理。
 // 名称：xmlMemShow
 // 地址：0x52748
 // 组件：libxml2.so.2.9.4

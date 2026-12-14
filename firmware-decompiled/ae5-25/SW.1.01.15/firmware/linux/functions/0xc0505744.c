@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc0505725 写入 param_1 偏移 4 处的操作。
+// 功能：初始化 compress TFM 的操作函数表：设置 compress 操作槽（0xc0505735）并返回 0。
 // 名称：crypto_init_compress_ops
 // 地址：0xc0505744
 // 组件：Linux

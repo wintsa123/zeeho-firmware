@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread_group_cputime_adjusted、CARRY4 的调用。
+// 功能：实现 times 系统调用：汇总线程组用户态与内核态 cputime、已终止子进程时间，填充 tms 并返回自开机以来的时钟滴答数。
 // 名称：do_sys_times
 // 地址：0xc0428dd4
 // 组件：Linux

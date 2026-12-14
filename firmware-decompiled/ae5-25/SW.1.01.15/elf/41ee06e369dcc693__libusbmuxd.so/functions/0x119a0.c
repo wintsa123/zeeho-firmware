@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_uint，使用字符串 "org.libimobiledevice.usbmuxd"，返回处理结果。
 // 名称：FUN_000119a0
 // 地址：0x119a0
 // 组件：libusbmuxd.so

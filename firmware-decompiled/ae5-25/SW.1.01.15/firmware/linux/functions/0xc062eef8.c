@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：用 netlink 消息填充邻居信息：写入 ndmsg（family/ifindex/state/flags/type），并追加 NDA_DST、NDA_LLADDR、NDA_CACHEINFO、NDA_PROBES、NDA_USED 等属性。
 // 名称：neigh_fill_info
 // 地址：0xc062eef8
 // 组件：Linux

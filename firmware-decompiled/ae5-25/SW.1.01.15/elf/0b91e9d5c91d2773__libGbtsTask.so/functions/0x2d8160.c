@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattConnFsmConnectOk 的调用。
+// 功能：实现 CsrBtGattConnFsmBredrConnected：处理相关业务逻辑；调用 CsrBtGattConnFsmConnectOk、FUN_002d619c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmBredrConnected
 // 地址：0x2d8160
 // 组件：libGbtsTask.so

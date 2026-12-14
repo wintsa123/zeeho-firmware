@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 clearerr_unlocked：处理相关业务逻辑；使用常量 0xffffffcf。
 // 名称：clearerr_unlocked
 // 地址：0x41dbf504
 // 组件：libc-2.30.so

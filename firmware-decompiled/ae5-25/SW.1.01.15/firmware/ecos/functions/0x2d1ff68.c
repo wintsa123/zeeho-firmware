@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e39688、FUN_ram_02e38aec。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e39688、FUN_ram_02e38aec、FUN_ram_02e399d8、FUN_ram_02d10b6c、FUN_ram_02e38c42，使用字符串 "[drv_vin][%s:%d] ERROR OSD init window fail.(…"，并访问全局量 LAB_ram_02d1ffd4，根据条件分支处理。
 // 名称：FUN_ram_02d1ff68
 // 地址：0x2d1ff68
 // 组件：eCos

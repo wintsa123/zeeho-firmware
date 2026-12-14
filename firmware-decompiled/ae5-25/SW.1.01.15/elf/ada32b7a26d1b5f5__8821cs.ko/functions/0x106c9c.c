@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、DBG_BT_INFO 的调用。
+// 功能：实现 ex_halbtc8821c1ant_display_simple_coex_info：处理相关业务逻辑；调用 builtin_strncpy、DBG_BT_INFO、snprintf，使用字符串 "\r _____[BT Coexist info]____"，并访问全局量 DAT_001c9319，根据条件分支处理。
 // 名称：ex_halbtc8821c1ant_display_simple_coex_info
 // 地址：0x106c9c
 // 组件：8821cs.ko

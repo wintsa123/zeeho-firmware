@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate、QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00013786、FUN_0001375c、QArrayData::deallocate、QListData::dispose、qEnvironmentVariableIsSet，使用字符串 "enable_fonts"，并访问全局量 PTR_FUN_0001347c_1_00024d9c，根据条件分支处理。
 // 名称：FUN_00013524
 // 地址：0x13524
 // 组件：libqminimal.so

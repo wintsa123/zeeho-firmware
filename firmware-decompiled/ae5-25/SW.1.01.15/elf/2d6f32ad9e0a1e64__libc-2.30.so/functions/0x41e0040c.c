@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 opendir、coprocessor_movefromRt、FUN_41e0031c、closedir、readdir，操作全局量 LAB_41e0047a、LAB_41e00770，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e0040c
 // 地址：0x41e0040c
 // 组件：libc-2.30.so

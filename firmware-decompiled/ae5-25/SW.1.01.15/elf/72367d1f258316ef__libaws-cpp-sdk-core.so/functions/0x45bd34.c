@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按下标获取数组列表元素指针并写入输出参数
 // 名称：FUN_0045bd34
 // 地址：0x45bd34
 // 组件：libaws-cpp-sdk-core.so

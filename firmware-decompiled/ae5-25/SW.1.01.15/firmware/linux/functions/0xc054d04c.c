@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_get_hw、__clkdev_add 的调用。
+// 功能：注册预分配的 clk_lookup 表项：若表项 hw 字段（+0x14）为空则先用 __clk_get_hw(lookup->clk at +0x10) 解析并保存硬件时钟，再调用 __clkdev_add 把该项加入全局 clkdev 链表。
 // 名称：clkdev_add
 // 地址：0xc054d04c
 // 组件：Linux

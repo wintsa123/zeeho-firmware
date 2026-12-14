@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的注册路径（__platform_register_drivers），调用 driver_register、driver_unregister。
+// 功能：批量注册平台驱动数组：为每个 platform_driver 填充总线类型、probe/remove/shutdown 包装与 owner，再调用 driver_register；失败时回滚已注册项。
 // 名称：__platform_register_drivers
 // 地址：0xc05868a8
 // 组件：Linux

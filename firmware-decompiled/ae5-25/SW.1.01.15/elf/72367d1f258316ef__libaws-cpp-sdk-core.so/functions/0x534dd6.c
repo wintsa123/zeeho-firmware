@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nCRL 获取颁发者哈希；入参 param_1、param_2，主要调用 X509_CRL_get_issuer、X509_NAME_hash，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crl_get_issuer_hash
 // 地址：0x534dd6
 // 组件：libaws-cpp-sdk-core.so

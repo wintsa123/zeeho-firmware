@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testTokenAndEndsWith、next 的调用。
+// 功能：实现 parse：解析输入并执行相应处理流程；调用 QCss::Parser::parse、FUN_41ae827e、testTokenAndEndsWith、next、test，使用字符串 "charset"，并访问全局量 DAT_41bce3f0，根据条件分支处理。
 // 名称：parse
 // 地址：0x41b4988c
 // 组件：libQt5Gui.so.5.3.2

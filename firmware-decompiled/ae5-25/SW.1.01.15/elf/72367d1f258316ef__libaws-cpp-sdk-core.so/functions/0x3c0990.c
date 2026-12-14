@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：构造另一日志线程调用器：绑定 LogSynchronizationData*、shared_ptr<ofstream>、string const& 与 bool 参数，供日志同步输出到文件流。
 // 名称：__make_invoker<void(&)(Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ostream>,std::__cxx11::string_const&,bool),Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ofstream>,std::__cxx11::string_const&,bool>
 // 地址：0x3c0990
 // 组件：libaws-cpp-sdk-core.so

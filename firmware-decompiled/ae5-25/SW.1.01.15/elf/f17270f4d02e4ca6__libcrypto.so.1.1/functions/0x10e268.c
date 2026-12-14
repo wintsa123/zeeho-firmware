@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 EVP_PKEY_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、DataMemoryBarrier、CRYPTO_THREAD_lock_new、CRYPTO_free，使用字符串 "crypto/evp/p_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_new
 // 地址：0x10e268
 // 组件：libcrypto.so.1.1

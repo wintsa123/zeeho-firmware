@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：修改已 pending 定时器的到期时间：不重新激活已删除的定时器，处理桶迁移与出队
 // 名称：mod_timer_pending
 // 地址：0xc0444188
 // 组件：Linux

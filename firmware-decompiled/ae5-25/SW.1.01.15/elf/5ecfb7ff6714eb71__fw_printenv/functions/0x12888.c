@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000126bc、SBORROW4、printf、FUN_00012708，使用字符串 "## Error: too many parameters for setting "%s…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012888
 // 地址：0x12888
 // 组件：fw_printenv

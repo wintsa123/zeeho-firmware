@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按操作类型取处理器表，若尚未应用则调用释放回调，随后用 0x120 字节擦除并释放操作对象
 // 名称：s2n_async_pkey_op_free
 // 地址：0x4929a4
 // 组件：libaws-cpp-sdk-core.so

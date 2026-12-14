@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：锁定 std::mutex：调用 pthread_mutex_lock，失败时以错误码抛出 std::__throw_system_error。
 // 名称：lock
 // 地址：0x34304
 // 组件：libvehiclesignalmodule.so

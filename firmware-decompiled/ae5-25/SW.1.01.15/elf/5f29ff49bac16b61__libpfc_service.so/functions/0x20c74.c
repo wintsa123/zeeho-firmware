@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 nvm_Init_Section_DMem：初始化、分配或创建对象并建立所需关联；调用 spplfctrl::PlatformControl::nvm_Init_Section_DMem，操作全局量 LAB_0001c8f0，返回处理结果。
 // 名称：nvm_Init_Section_DMem
 // 地址：0x20c74
 // 组件：libpfc_service.so

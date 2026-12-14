@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiSendKey 的调用。
+// 功能：实现 ioctl_SendChallenge：设置、写入或发送数据；调用 atapiSendKey，读写参数对象字段。
 // 名称：ioctl_SendChallenge
 // 地址：0x112c0
 // 组件：libservo_atapi.so

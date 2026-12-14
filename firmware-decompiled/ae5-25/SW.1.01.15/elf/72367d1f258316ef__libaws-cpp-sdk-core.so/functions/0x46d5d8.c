@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_retry_token_release 的调用。
+// 功能：释放标准重试令牌：释放嵌套令牌、策略引用与令牌内存
 // 名称：FUN_0046d5d8
 // 地址：0x46d5d8
 // 组件：libaws-cpp-sdk-core.so

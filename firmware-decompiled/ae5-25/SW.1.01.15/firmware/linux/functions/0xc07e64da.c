@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：从指定节点优先分配高地址启动内存：slab 可用时 kmalloc，否则走节点无 panic 分配，失败打印 Out of memory 并 panic。
 // 名称：__alloc_bootmem_node_high
 // 地址：0xc07e64da
 // 组件：Linux

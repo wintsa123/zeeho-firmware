@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPointF::toPoint、moveAdjustBtn 的调用。
+// 功能：SetupFilterArea::mouseMoveEvent：鼠标移动时若处于拖动状态则调用 moveAdjustBtn 移动控制点；否则若允许编辑，按鼠标位置与曲线/区域的偏差计算斜率，超过 0.05 时更新 this+0x38 并重绘，同时置位拖动标志。
 // 名称：mouseMoveEvent
 // 地址：0x916dc
 // 组件：libsetupviews.so.1.0.0

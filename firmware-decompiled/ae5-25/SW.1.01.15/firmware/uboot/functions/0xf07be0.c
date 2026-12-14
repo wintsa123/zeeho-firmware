@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_8 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f59054、FUN_00f37924、FUN_00f19ce4、FUN_00f39d6c、FUN_00f377a0，使用字符串 "too many bad block since off=0x%x "，并访问全局量 DAT_ffffffea，根据条件分支处理。
 // 名称：FUN_00f07be0
 // 地址：0xf07be0
 // 组件：U-Boot

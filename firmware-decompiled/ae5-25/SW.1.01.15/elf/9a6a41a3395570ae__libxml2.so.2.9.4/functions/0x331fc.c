@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlParserPrintFileInfo：输出日志或调试信息；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "Entity: line %d:"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlParserPrintFileInfo
 // 地址：0x331fc
 // 组件：libxml2.so.2.9.4

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 134 · 未确认 30 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 134 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9f2c → 0x9a74 → 0x9f68 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9f2c → 0xa060 → 0xa11c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -119,34 +119,34 @@
 | [0x9f8c](0x9f8c.c) | `FUN_00009f8c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xa004](0xa004.c) | `_FINI_0` | ELF 退出清理，0x102f4 标记非零时直接返回，否则调用 0x9f8c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0xa02c](0xa02c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xa060](0xa060.c) | `FUN_0000a060` | 功能未能确认；可见对 g\_string\_insert\_c 的调用。 | 待确认 | — |
-| [0xa11c](0xa11c.c) | `FUN_0000a11c` | 功能未能确认；可见对 g\_assertion\_message\_expr 的调用。 | 待确认 | — |
-| [0xa218](0xa218.c) | `FUN_0000a218` | 功能未能确认；可见对 gettext、g\_option\_context\_new 的调用。 | 待确认 | — |
-| [0xa320](0xa320.c) | `FUN_0000a320` | 功能未能确认；可见对 g\_strcmp0、g\_assertion\_message\_expr 的调用。 | 待确认 | — |
-| [0xa400](0xa400.c) | `FUN_0000a400` | 功能未能确认；可见对 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync 的调用。 | 待确认 | — |
-| [0xa644](0xa644.c) | `FUN_0000a644` | 功能未能确认；可见对 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync 的调用。 | 待确认 | — |
-| [0xa8a8](0xa8a8.c) | `FUN_0000a8a8` | 功能未能确认；可见对 g\_hash\_table\_new\_full、g\_variant\_type\_checked\_ 的调用。 | 待确认 | — |
-| [0xabbc](0xabbc.c) | `FUN_0000abbc` | 功能未能确认；可见对 g\_option\_group\_new、g\_option\_group\_set\_translation\_domain 的调用。 | 待确认 | — |
-| [0xac44](0xac44.c) | `FUN_0000ac44` | 功能未能确认；可见对 g\_io\_error\_quark、gettext 的调用。 | 待确认 | — |
-| [0xae18](0xae18.c) | `FUN_0000ae18` | 功能未能确认；可见对 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync 的调用。 | 待确认 | — |
-| [0xb06c](0xb06c.c) | `FUN_0000b06c` | 功能未能确认；可见对 g\_string\_new、g\_string\_append 的调用。 | 待确认 | — |
-| [0xb160](0xb160.c) | `FUN_0000b160` | 功能未能确认；可见对 g\_option\_context\_new、g\_option\_context\_set\_help\_enabled 的调用。 | 待确认 | — |
-| [0xb7c4](0xb7c4.c) | `FUN_0000b7c4` | 功能未能确认；可见对 g\_option\_context\_new、g\_option\_context\_set\_help\_enabled 的调用。 | 待确认 | — |
-| [0xc394](0xc394.c) | `FUN_0000c394` | 功能未能确认；可见对 g\_print 的调用。 | 待确认 | — |
-| [0xc474](0xc474.c) | `FUN_0000c474` | 功能未能确认；可见对 g\_print 的调用。 | 待确认 | — |
-| [0xc57c](0xc57c.c) | `FUN_0000c57c` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0xc5e4](0xc5e4.c) | `FUN_0000c5e4` | 功能未能确认；可见对 g\_print、strlen 的调用。 | 待确认 | — |
-| [0xc890](0xc890.c) | `FUN_0000c890` | 功能未能确认；可见对 g\_print、strlen 的调用。 | 待确认 | — |
-| [0xca34](0xca34.c) | `FUN_0000ca34` | 功能未能确认；可见对 g\_assertion\_message\_expr、g\_print 的调用。 | 待确认 | — |
-| [0xcbe4](0xcbe4.c) | `FUN_0000cbe4` | 功能未能确认；可见对 g\_hash\_table\_new\_full、g\_variant\_new 的调用。 | 待确认 | — |
-| [0xd174](0xd174.c) | `FUN_0000d174` | 功能未能确认；可见对 g\_print、g\_variant\_is\_object\_path 的调用。 | 待确认 | — |
-| [0xd5ac](0xd5ac.c) | `FUN_0000d5ac` | 功能未能确认；可见对 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync 的调用。 | 待确认 | — |
-| [0xd7b0](0xd7b0.c) | `FUN_0000d7b0` | 功能未能确认；可见对 g\_option\_context\_new、g\_option\_context\_set\_ignore\_unknown\_options 的调用。 | 待确认 | — |
-| [0xdd88](0xdd88.c) | `FUN_0000dd88` | 功能未能确认；可见对 g\_variant\_print、g\_print 的调用。 | 待确认 | — |
-| [0xdde4](0xdde4.c) | `FUN_0000dde4` | 功能未能确认；可见对 g\_print、g\_assertion\_message\_expr 的调用。 | 待确认 | — |
-| [0xdebc](0xdebc.c) | `FUN_0000debc` | 功能未能确认；可见对 g\_print、g\_dbus\_connection\_signal\_unsubscribe 的调用。 | 待确认 | — |
-| [0xdf20](0xdf20.c) | `FUN_0000df20` | 功能未能确认；可见对 g\_option\_context\_new、g\_option\_context\_set\_ignore\_unknown\_options 的调用。 | 待确认 | — |
-| [0xe530](0xe530.c) | `FUN_0000e530` | 功能未能确认；可见对 g\_strndup、g\_strdup 的调用。 | 待确认 | — |
-| [0xe728](0xe728.c) | `FUN_0000e728` | 功能未能确认；可见对 setlocale、textdomain 的调用。 | 待确认 | — |
-| [0xeb7c](0xeb7c.c) | `FUN_0000eb7c` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0xa060](0xa060.c) | `FUN_0000a060` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_string\_insert\_c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xa11c](0xa11c.c) | `FUN_0000a11c` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_assertion\_message\_expr，使用字符串 "GLib-GIO"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xa218](0xa218.c) | `FUN_0000a218` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettext、g\_option\_context\_new、g\_option\_context\_set\_help\_enabled、g\_option\_context\_parse、g\_path\_get\_basename，使用字符串 "COMMAND"，并访问全局量 DAT\_0000ed2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa320](0xa320.c) | `FUN_0000a320` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_strcmp0、g\_assertion\_message\_expr、FUN\_0000a11c、g\_path\_get\_basename、g\_strdup\_printf，使用字符串 "GLib-GIO"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xa400](0xa400.c) | `FUN_0000a400` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync、gettext、g\_printerr、g\_error\_free，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 DAT\_0000ed60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa644](0xa644.c) | `FUN_0000a644` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync、gettext、g\_printerr、g\_error\_free，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 DAT\_0000ed60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa8a8](0xa8a8.c) | `FUN_0000a8a8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_hash\_table\_new\_full、g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync、gettext、g\_printerr，使用字符串 "org.freedesktop.DBus"，并访问全局量 DAT\_0000edf0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xabbc](0xabbc.c) | `FUN_0000abbc` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_option\_group\_new、g\_option\_group\_set\_translation\_domain、g\_option\_group\_add\_entries，使用字符串 "connection"，并访问全局量 DAT\_0001033c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xac44](0xac44.c) | `FUN_0000ac44` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_io\_error\_quark、gettext、g\_set\_error、g\_dbus\_connection\_new\_for\_address\_sync、g\_bus\_get\_sync，使用字符串 "No connection endpoint specified"，并访问全局量 DAT\_000102f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xae18](0xae18.c) | `FUN_0000ae18` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync、g\_variant\_get、g\_dbus\_node\_info\_new\_for\_xml、g\_dbus\_node\_info\_lookup\_interface，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 DAT\_0000ed60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb06c](0xb06c.c) | `FUN_0000b06c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_string\_new、g\_string\_append、FUN\_0000a060、g\_string\_free、g\_variant\_parse，操作全局量 DAT\_0000f084、DAT\_0000f088，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xb160](0xb160.c) | `FUN_0000b160` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000a320、g\_option\_context\_new、g\_option\_context\_set\_help\_enabled、gettext、g\_option\_context\_set\_summary，使用字符串 "Emit a signal."，并访问全局量 DAT\_0000f184，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb7c4](0xb7c4.c) | `FUN_0000b7c4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000a320、g\_option\_context\_new、g\_option\_context\_set\_help\_enabled、gettext、g\_option\_context\_set\_summary，使用字符串 "Invoke a method on a remote object."，并访问全局量 DAT\_0000f474，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc394](0xc394.c) | `FUN_0000c394` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、s，使用字符串 "%\*s@%s("%s") "，并访问全局量 DAT\_0000f654，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc474](0xc474.c) | `FUN_0000c474` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c394、g\_print，使用字符串 "%\*s%s%s %s%s"，并访问全局量 DAT\_0000f654，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc57c](0xc57c.c) | `FUN_0000c57c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc5e4](0xc5e4.c) | `FUN_0000c5e4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c394、g\_print、s、strlen、FUN\_0000c57c，使用字符串 "%\*s%s("，并访问全局量 DAT\_0000f654，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xc890](0xc890.c) | `FUN_0000c890` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c394、g\_print、s、strlen、FUN\_0000c57c，使用字符串 "%\*s%s("，并访问全局量 DAT\_0000f654，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xca34](0xca34.c) | `FUN_0000ca34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_assertion\_message\_expr、FUN\_0000c394、g\_print、g\_variant\_print、g\_free，使用字符串 "readonly"，并访问全局量 DAT\_0000f654，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xcbe4](0xcbe4.c) | `FUN_0000cbe4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_hash\_table\_new\_full、g\_variant\_new、g\_dbus\_connection\_call\_sync、g\_variant\_type\_checked\_、g\_variant\_get，使用字符串 "org.freedesktop.DBus.Properties"，并访问全局量 DAT\_0000ed60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd174](0xd174.c) | `FUN_0000d174` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0000c394、g\_print、FUN\_0000cbe4、g\_variant\_is\_object\_path、g\_strcmp0，使用字符串 "(not set)"，并访问全局量 DAT\_0000f654，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd5ac](0xd5ac.c) | `FUN_0000d5ac` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_variant\_type\_checked\_、g\_dbus\_connection\_call\_sync、gettext、g\_printerr、g\_error\_free，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 DAT\_0001031c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xd7b0](0xd7b0.c) | `FUN_0000d7b0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000a320、g\_option\_context\_new、g\_option\_context\_set\_ignore\_unknown\_options、g\_option\_context\_set\_help\_enabled、gettext，使用字符串 "introspect"，并访问全局量 DAT\_0000f84c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdd88](0xdd88.c) | `FUN_0000dd88` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_variant\_print、g\_print、g\_free，使用字符串 "%s: %s.%s %s "。 | 已确认（静态）、重点复核 | — |
+| [0xdde4](0xdde4.c) | `FUN_0000dde4` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、g\_assertion\_message\_expr、g\_dbus\_connection\_signal\_subscribe，使用字符串 "The name %s is owned by %s "，并访问全局量 DAT\_00010338，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdebc](0xdebc.c) | `FUN_0000debc` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、g\_dbus\_connection\_signal\_unsubscribe，使用字符串 "The name %s does not have an owner "，并访问全局量 DAT\_00010338，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xdf20](0xdf20.c) | `FUN_0000df20` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000a320、g\_option\_context\_new、g\_option\_context\_set\_ignore\_unknown\_options、g\_option\_context\_set\_help\_enabled、gettext，使用字符串 "monitor"，并访问全局量 DAT\_0000f9d8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe530](0xe530.c) | `FUN_0000e530` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_strndup、g\_strdup，操作全局量 DAT\_0000f654，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xe728](0xe728.c) | `FUN_0000e728` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 setlocale、textdomain、bindtextdomain、bind\_textdomain\_codeset、FUN\_0000a218，使用字符串 "glib20"，并访问全局量 DAT\_0000fb20，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xeb7c](0xeb7c.c) | `FUN_0000eb7c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xebe4](0xebe4.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

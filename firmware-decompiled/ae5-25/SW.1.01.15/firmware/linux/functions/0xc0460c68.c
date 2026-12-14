@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：sysctl 写告警辅助：置全局告警标记，并用当前进程名与 sysctl 名打印一次告警信息。
 // 名称：warn_sysctl_write.part.0
 // 地址：0xc0460c68
 // 组件：Linux

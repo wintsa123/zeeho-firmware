@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、dst_ifdown 的调用。
+// 功能：响应设备 NETDEV_DOWN/NETDEV_UNREGISTER 事件：加锁遍历全局 dst 链表，对绑定该设备的条目调用 dst_ifdown 进行失效或迁移，并更新 GC 状态。
 // 名称：dst_dev_event
 // 地址：0xc062ea3c
 // 组件：Linux

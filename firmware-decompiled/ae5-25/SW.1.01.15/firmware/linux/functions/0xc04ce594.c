@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：sysfs 普通文本属性 write 包装：从 kobj/attr 取得 store 回调，count==0 返回 0；否则通过函数指针调用 attr->store(kobj,attr,buf,count) 并返回其返回值。
 // 名称：sysfs_kf_write
 // 地址：0xc04ce594
 // 组件：Linux

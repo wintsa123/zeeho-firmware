@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取当前蓝牙扫描模式，并把非 1/2 的返回值归一为 0。
 // 名称：BTIMPL_GetScanMode
 // 地址：0x3ab2c
 // 组件：libbluetoothmodule.so

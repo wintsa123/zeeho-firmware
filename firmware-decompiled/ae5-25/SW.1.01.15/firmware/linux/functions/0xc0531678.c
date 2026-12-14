@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_next_chunk 的调用。
+// 功能：批量查找 radix 树中连续条目，最多返回 max_items 个
 // 名称：radix_tree_gang_lookup
 // 地址：0xc0531678
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、android::Mutex::lock、android::RefBase::incStrong、android::RefBase::decStrong、android::Mutex::Autolock::~Autolock，使用字符串 "NetworkServiceImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00017df4
 // 地址：0x17df4
 // 组件：networkmanager

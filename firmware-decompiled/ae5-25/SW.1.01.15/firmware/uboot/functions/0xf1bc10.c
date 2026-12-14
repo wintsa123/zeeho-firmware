@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00f97a2c 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00f075ec、FUN_00f19ce4，使用字符串 "%s %s %d Error: update position failed "，并访问全局量 DAT_00f97a2c，根据条件分支处理。
 // 名称：FUN_00f1bc10
 // 地址：0xf1bc10
 // 组件：U-Boot

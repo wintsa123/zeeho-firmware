@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_log_domain_vprintf 的调用。
+// 功能：实现 direct_debug_at_always：输出日志或调试信息；调用 direct_log_domain_vprintf，根据条件分支处理。
 // 名称：direct_debug_at_always
 // 地址：0x16fe4
 // 组件：libdirect-1.6.so.0.3.0

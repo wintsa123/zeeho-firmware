@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：清除注入的 argv 向量并释放其内存。
 // 名称：ClearInjectableArgvs
 // 地址：0xa4a54
 // 组件：libtesting-resources.so

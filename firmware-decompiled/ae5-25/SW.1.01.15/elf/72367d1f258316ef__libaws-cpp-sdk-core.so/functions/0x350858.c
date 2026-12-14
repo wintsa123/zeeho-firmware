@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::fpos::operator_cast_to_long_long 的调用。
+// 功能：SymmetricCryptoBufSrc::seekpos：把传入 fpos 转为流偏移后调用 seekoff(offset, beg, openmode) 完成绝对定位。
 // 名称：seekpos
 // 地址：0x350858
 // 组件：libaws-cpp-sdk-core.so

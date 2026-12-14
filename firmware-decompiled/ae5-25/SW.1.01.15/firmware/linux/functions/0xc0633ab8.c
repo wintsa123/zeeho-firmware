@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、linkinfo_to_kind_ops 的调用。
+// 功能：处理 RTM_GETLINK 转储：解析请求过滤条件（family、kind、group、master、ext mask），按条件遍历设备，调用 rtnl_fill_ifinfo 生成多条 RTM_NEWLINK 回复。
 // 名称：rtnl_dump_ifinfo
 // 地址：0xc0633ab8
 // 组件：Linux

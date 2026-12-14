@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_thread_join、direct_thread_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、direct_thread_join、direct_thread_destroy、ioctl，使用字符串 "DirectFB/Video4Linux: Could not stop capturin…"，并访问全局量 LAB_000115ac，根据条件分支处理。
 // 名称：FUN_00011540
 // 地址：0x11540
 // 组件：libidirectfbvideoprovider_v4l.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QBoxLayout::insertItem、FUN_41878350、operator_new、FUN_41878538，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insertItem
 // 地址：0x418775d6
 // 组件：libQt5Widgets.so.5.3.2

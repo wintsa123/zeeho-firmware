@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00016f94、coprocessor_movefromRt、FUN_00015508、FUN_00015658、FUN_00016740，使用字符串 "pr_undoLogCode not supported"，并访问全局量 LAB_00015ecc_1，根据条件分支处理。
 // 名称：FUN_00015c6c
 // 地址：0x15c6c
 // 组件：libitm.so.1.0.0

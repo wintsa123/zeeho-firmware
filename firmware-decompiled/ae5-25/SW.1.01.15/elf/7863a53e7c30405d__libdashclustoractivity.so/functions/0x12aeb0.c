@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::currentDateTime、QDateTime::date 的调用。
+// 功能：RideDataInfo::InitMounthMap：结合当前月份与骑行记录列表长度，在 this+0x8c 追加 "yyyy.MM" 月份字符串；索引为负时回推到上一年（月份 = 负索引+13），否则为当年月份（索引+1），循环覆盖所需月份数。
 // 名称：InitMounthMap
 // 地址：0x12aeb0
 // 组件：libdashclustoractivity.so

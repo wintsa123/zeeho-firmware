@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_put 的调用。
+// 功能：KEYCTL_GET_KEYRING_ID 实现：按传入的特殊 id/序列号查找（或创建）keyring，返回其 key 序列号并释放引用。
 // 名称：keyctl_get_keyring_ID
 // 地址：0xc05013c8
 // 组件：Linux

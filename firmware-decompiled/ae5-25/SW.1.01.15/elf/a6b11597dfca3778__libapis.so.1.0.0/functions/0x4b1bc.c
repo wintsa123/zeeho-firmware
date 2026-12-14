@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：解压 OTA 升级包：fork 子进程执行 /usr/bin/unzip 解压 /media/flash/userdata/update.zip 到 /media/flash/userdata/，父进程 waitpid 并记录 fork/wait 错误。
 // 名称：unZIPPackage
 // 地址：0x4b1bc
 // 组件：libapis.so.1.0.0

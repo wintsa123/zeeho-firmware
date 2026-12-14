@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、scsi_execute_req_flags 的调用。
+// 功能：发送 REPORT SUPPORTED OPERATION CODES 维护命令判断设备是否支持某 SCSI opcode。
 // 名称：scsi_report_opcode
 // 地址：0xc0595374
 // 组件：Linux

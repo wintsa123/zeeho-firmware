@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：分配 cpuset css：根 css 返回静态根 cpuset，其他情况从 kmem_cache 分配并初始化 online 位、掩码与计量字段，失败返回 -ENOMEM。
 // 名称：cpuset_css_alloc
 // 地址：0xc045cec4
 // 组件：Linux

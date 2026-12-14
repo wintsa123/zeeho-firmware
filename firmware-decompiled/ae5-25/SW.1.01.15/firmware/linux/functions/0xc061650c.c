@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 VLAN ioctl 处理钩子：在 VLAN 互斥锁下把回调保存到全局 _DAT_c084bd84。
 // 名称：vlan_ioctl_set
 // 地址：0xc061650c
 // 组件：Linux

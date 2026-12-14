@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、ctrl_fill_info 的调用。
+// 功能：构造单条 genetlink 控制族响应 skb：__alloc_skb(0xf40) 分配，调用 ctrl_fill_info 填充家族信息，失败时 kfree_skb 并返回错误码，成功返回 skb。
 // 名称：ctrl_build_family_msg
 // 地址：0xc0648b28
 // 组件：Linux

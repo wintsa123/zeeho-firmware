@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FastUInt32ToBufferLeft 的调用。
+// 功能：实现 SimpleItoa[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::SimpleItoa_abi_cxx11_、FastUInt32ToBufferLeft、std::__cxx11::string::_M_construct<char*>，返回处理结果。
 // 名称：SimpleItoa[abi:cxx11]
 // 地址：0x5e248
 // 组件：libprotobuf.so.8.0.0

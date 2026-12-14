@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、remove 的调用。
+// 功能：实现 logStorageDataSave：设置、写入或发送数据；调用 splog::LogService::logStorageDataSave、memset、access、remove、__errno_location，使用字符串 "[%s]remove error: %s "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：logStorageDataSave
 // 地址：0x17a60
 // 组件：libsplog.so

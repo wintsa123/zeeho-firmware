@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sr_read_tochdr、sr_read_tocentry 的调用。
+// 功能：查询光盘介质状态：读取 TOC 头与条目判断曲目组织是否存在，返回 CDS_DISC_OK 或介质无效状态。
 // 名称：sr_disk_status
 // 地址：0xc05a4648
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slots_lock_timeout 中可见停止定时器，间接调用目标待核。
+// 功能：BaseWidget::slots_lock_timeout：锁屏超时槽；this+0x248 大于等于 0 时停止 QTimer，经 vtable+0x474 处理，并读取 mcucom_get_vehicle_info2 后将状态字节经 vtable+0x198 传给界面。
 // 名称：slots_lock_timeout
 // 地址：0x1080f0
 // 组件：libdashclustoractivity.so

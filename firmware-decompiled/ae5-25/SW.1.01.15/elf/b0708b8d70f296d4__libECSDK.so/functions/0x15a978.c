@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSPlatformValidRecordForInterface、GetRRDisplayString_rdb 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNSPlatformValidRecordForInterface、GetRRDisplayString_rdb、InterfaceNameForID、LogMsgWithLevel、FUN_001598f4，使用字符串 "SendDelayedUnicastResponse: Not sending %s, o…"，并访问全局量 LAB_0015ac70，根据条件分支处理。
 // 名称：FUN_0015a978
 // 地址：0x15a978
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 unordered_set<string> 的桶指针数组是否等于内嵌的 _M_single_bucket，以决定是否可免释放。
 // 名称：_M_uses_single_bucket
 // 地址：0xcdeec
 // 组件：libtesting-resources.so

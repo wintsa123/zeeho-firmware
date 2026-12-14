@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 ImplAudioPlayerAdapter::stop，返回处理结果。
 // 名称：stop
 // 地址：0x1910c
 // 组件：libbt_extra.so

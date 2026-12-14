@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：CFmoto_Ride::get_sys_CFmoto_Ride：读取系统属性 persist.sys.CFmoto_Ride 初始化启用标志；值为 yes 时置 this[0x18]=0，否则（含 exist 默认值）置 1。
 // 名称：get_sys_CFmoto_Ride
 // 地址：0x10f5d0
 // 组件：libdashclustoractivity.so

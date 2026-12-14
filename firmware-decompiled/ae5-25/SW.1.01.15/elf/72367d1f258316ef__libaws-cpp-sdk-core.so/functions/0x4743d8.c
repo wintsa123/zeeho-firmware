@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_buf_write 的调用。
+// 功能：向字节缓冲写入 DER 的 tag+length 头部，并检查缓冲余量与长度范围
 // 名称：FUN_004743d8
 // 地址：0x4743d8
 // 组件：libaws-cpp-sdk-core.so

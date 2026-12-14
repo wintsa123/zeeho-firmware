@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar13 偏移 0x2fbf0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d9b9da、FUN_ram_02d7f38e、FUN_ram_02d7f3a0、FUN_ram_02da8a38、FUN_ram_02da3130，使用字符串 "[VC1]VC1# SERR... "，并访问全局量 LAB_ram_02da8e28，根据条件分支处理。
 // 名称：FUN_ram_02da8c64
 // 地址：0x2da8c64
 // 组件：eCos

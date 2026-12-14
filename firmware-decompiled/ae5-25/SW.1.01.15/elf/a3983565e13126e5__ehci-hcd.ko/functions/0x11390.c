@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、down 的调用。
+// 功能：实现 store_usb_role：设置、写入或发送数据；调用 kstrtouint、down、printk、up，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：store_usb_role
 // 地址：0x11390
 // 组件：ehci-hcd.ko

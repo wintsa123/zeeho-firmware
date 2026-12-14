@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、fputc 的调用。
+// 功能：实现 initialize：初始化、分配或创建对象并建立所需关联；调用 ECIntegration::initialize、get、fprintf、fputc，使用字符串 "failed to initialize ECSDK, rt=%d"，根据条件分支处理，返回处理结果。
 // 名称：initialize
 // 地址：0x4e6fa
 // 组件：libECSink.so

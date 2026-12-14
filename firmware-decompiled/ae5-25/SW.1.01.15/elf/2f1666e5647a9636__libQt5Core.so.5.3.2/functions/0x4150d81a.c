@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414fd518、FUN_414fdc1c。
+// 功能：实现 toIntegral_helper：处理相关业务逻辑；调用 QString::toIntegral_helper、FUN_414fd518、FUN_414fdc1c，返回处理结果。
 // 名称：toIntegral_helper
 // 地址：0x4150d81a
 // 组件：libQt5Core.so.5.3.2

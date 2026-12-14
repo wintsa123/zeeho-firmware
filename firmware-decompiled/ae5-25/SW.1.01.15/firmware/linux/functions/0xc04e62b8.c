@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __test_set_page_writeback、fuse_request_alloc_nofs 的调用。
+// 功能：锁定写单页：标记页写回，申请 nofs 请求与临时页并复制原始页内容，获取写文件引用后填入 FUSE_WRITE 字段并挂入 inode 写回队列等待发送。
 // 名称：fuse_writepage_locked
 // 地址：0xc04e62b8
 // 组件：Linux

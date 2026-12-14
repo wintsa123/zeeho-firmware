@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、is_free_buddy_page 的调用。
+// 功能：构造 /proc/kpageflags 的 64 位页标志：处理空页返回 KPF_NOPAGE 类占位值，识别复合页头/尾、PageSlab、PageMapped、PageSwapCache、PageHWPoison、PageReserved、伙伴空闲页等状态，并映射到 KPF_LOCKED/ERROR/REFERENCED/UPTODATE/DIRTY/LRU/ACTIVE/SLAB/WRITEBACK/HEAD/TAIL/HWPOISON/NOPAGE/THP 等位。
 // 名称：stable_page_flags
 // 地址：0xc04cbb40
 // 组件：Linux

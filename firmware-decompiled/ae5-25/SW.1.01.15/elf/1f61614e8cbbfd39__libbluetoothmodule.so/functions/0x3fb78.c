@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：播放指定媒体项：底层调用固定传入播放范围参数 1。
 // 名称：BTAudioIMPL_doPlayMedia
 // 地址：0x3fb78
 // 组件：libbluetoothmodule.so

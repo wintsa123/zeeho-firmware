@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、dashclutorModule_eConnect_init 的调用。
+// 功能：模块状态变化回调：仅当模块名为 easyconnect 且新状态为 2 时调用 dashclutorModule_eConnect_init。
 // 名称：moduleStateChanged
 // 地址：0x28440
 // 组件：libdashclustormodule.so

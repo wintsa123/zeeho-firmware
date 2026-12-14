@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memset 的调用。
+// 功能：实现 rtw_hostapd_acs_dump_survey：输出日志或调试信息；调用 printk、_rtw_memset、rtw_ch2freq、__ieee80211_get_channel、rtw_acs_get_clm_ratio_by_ch_idx，使用字符串 "%s%sRTW: %s: invial parameters. "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hostapd_acs_dump_survey
 // 地址：0x7c568
 // 组件：8821cs.ko

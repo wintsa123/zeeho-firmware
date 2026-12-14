@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、hci_can_send_sco_packet_now 的调用。
+// 功能：在有 SCO 连接且允许发送时广播 HCI SCO MORE_SPACE 事件。
 // 名称：FUN_00056838
 // 地址：0x56838
 // 组件：libbt-ipc.so

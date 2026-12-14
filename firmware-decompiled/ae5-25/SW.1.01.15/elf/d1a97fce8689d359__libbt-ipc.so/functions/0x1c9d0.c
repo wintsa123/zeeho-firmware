@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、cmd_write 的调用。
+// 功能：实现 BTHidMgr_sendHidData：设置、写入或发送数据；调用 malloc、memset、sprintf、cmd_write、free，使用字符串 "%02X"，根据条件分支处理，包含循环遍历。
 // 名称：BTHidMgr_sendHidData
 // 地址：0x1c9d0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_h2_encode_data_frame。
+// 功能：返回两个无符号整数中较小的一个
 // 名称：FUN_0043e210
 // 地址：0x43e210
 // 组件：libaws-cpp-sdk-core.so

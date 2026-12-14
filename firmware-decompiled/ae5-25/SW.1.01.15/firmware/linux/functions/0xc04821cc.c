@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、up_write 的调用。
+// 功能：复制 VMA 的 anon_vma 链：遍历源 VMA 的 anon_vma_chain，为相同 anon_vma 分配新 chain 并插入目标的 anon_vma 区间树、递增引用，失败时回滚并返回 -ENOMEM。
 // 名称：anon_vma_clone
 // 地址：0xc04821cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、__assert_fail 的调用。
+// 功能：实现 _gfortran_matmul_r4：中止执行流程或报告断言失败；调用 undefined1、_gfortran_runtime_error、array、__assert_fail、GFC_DESCRIPTOR_RANK，使用字符串 "Array bound mismatch for dimension 1 of array…"，并访问全局量 LAB_0005be34，根据条件分支处理。
 // 名称：_gfortran_matmul_r4
 // 地址：0x5b098
 // 组件：libgfortran.so.5.0.0

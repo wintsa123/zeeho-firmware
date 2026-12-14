@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、erase 的调用。
+// 功能：将分片标记为完成：从 pending/failed 集合移除并加入 completed 集合，保存 ETag、按标志添加元数据，然后按连续分片号累计已完成字节数并推进完成序号。
 // 名称：ChangePartToCompleted
 // 地址：0x3f450
 // 组件：libvehiclesignalmodule.so

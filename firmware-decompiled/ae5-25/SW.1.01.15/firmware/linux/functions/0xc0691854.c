@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_find_algo 的调用。
+// 功能：按名称取 AEAD 算法：在 aead 算法表查找并验证 crypto_has_alg 可用。
 // 名称：xfrm_aead_get_byname
 // 地址：0xc0691854
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、page_mapped 的调用。
+// 功能：使单个页失效：检查页映射、映射计数与引用后调用 try_to_release_page 和 remove_mapping。
 // 名称：invalidate_inode_page
 // 地址：0xc046d1dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_find_acq_byseq、__local_bh_enable_ip 的调用。
+// 功能：处理用户回送的 SADB_ACQUIRE：要求版本2、序号非0且消息类型非0，xfrm_find_acq_byseq 按序号查找 larval 状态，找到后把状态置为已获取(1→3)并递减引用，引用归零时 __xfrm_state_destroy 释放；未找到返回0，格式不符返回-EINVAL。
 // 名称：pfkey_acquire
 // 地址：0xc06c55ac
 // 组件：Linux

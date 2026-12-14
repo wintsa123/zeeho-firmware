@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_block_when_processing_errors 的调用。
+// 功能：打开光盘设备：调用 scsi_block_when_processing_errors 检查设备是否可访问并返回其结果。
 // 名称：sr_open
 // 地址：0xc05a389c
 // 组件：Linux

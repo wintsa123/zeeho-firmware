@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_fs_struct、free_fs_struct 的调用。
+// 功能：取消共享文件系统上下文(unshare_fs)：用 copy_fs_struct 复制当前任务 fs_struct，失败返回 -ENOMEM；成功后把任务 fs 指针替换为新副本，递减原 fs 引用计数并在归零时 free_fs_struct，返回 0。
 // 名称：unshare_fs_struct
 // 地址：0xc04ae950
 // 组件：Linux

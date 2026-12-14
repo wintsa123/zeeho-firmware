@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec 的调用。
+// 功能：实现 btSrv_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btSrv_isRemoteDeviceAclConnected、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec、BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost，使用字符串 "BluetoothCal…
 // 名称：btSrv_isRemoteDeviceAclConnected
 // 地址：0x47440
 // 组件：libbluetooth_service.so

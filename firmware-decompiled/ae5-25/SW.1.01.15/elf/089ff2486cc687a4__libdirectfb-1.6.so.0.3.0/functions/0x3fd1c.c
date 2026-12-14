@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_id、fusion_call_execute3 的调用。
+// 功能：实现 GetLayerDimension：查询、读取或获取所需数据；调用 DirectFB::IScreen_Requestor::GetLayerDimension、dfb_layer_id、fusion_call_execute3、direct_messages_derror、CoreScreen_Call，使用字符串 "%s: CoreScreen_Call( CoreScreen_GetLayerDimen…"，根据条件分支处理，读写参数对象字段。
 // 名称：GetLayerDimension
 // 地址：0x3fd1c
 // 组件：libdirectfb-1.6.so.0.3.0

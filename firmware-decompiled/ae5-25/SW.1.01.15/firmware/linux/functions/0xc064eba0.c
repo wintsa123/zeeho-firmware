@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、printk 的调用。
+// 功能：xt NFQUEUE target 的 checkentry：初始化全局随机盐 DAT_c0801e70（prandom_u32），校验队列号范围与 queue_total 不超过 0xffff，按 hook 处所存用的 fanout/balance 模式检查 flags 保留位，非法 printk 并返回 -EINVAL/-ENOTSUPP。
 // 名称：nfqueue_tg_check
 // 地址：0xc064eba0
 // 组件：Linux

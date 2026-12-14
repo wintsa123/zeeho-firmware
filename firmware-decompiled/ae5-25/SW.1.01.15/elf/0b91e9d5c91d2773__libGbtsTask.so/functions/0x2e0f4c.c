@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtGattMessagePut 的调用。
+// 功能：实现 CsrBtGattStdCfmSend：设置、写入或发送数据；调用 CsrPmemAlloc、__stack_chk_fail、CsrBtGattMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattStdCfmSend
 // 地址：0x2e0f4c
 // 组件：libGbtsTask.so

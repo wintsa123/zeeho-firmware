@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain 的调用。
+// 功能：迁移前本地准备：调用 lru_add_drain 排空当前 CPU 的 LRU 批缓存
 // 名称：migrate_prep_local
 // 地址：0xc048c4ac
 // 组件：Linux

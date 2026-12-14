@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindAttribute、XMLAttribute::QueryInt64Value 的调用。
+// 功能：按名称查找 XML 元素属性并解析为 int64；属性缺失时返回错误码 1。
 // 名称：QueryInt64Attribute
 // 地址：0x3ab87a
 // 组件：libaws-cpp-sdk-core.so

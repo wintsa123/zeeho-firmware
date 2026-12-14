@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 div64_u64_rem、LZCOUNT 的调用。
+// 功能：对 64 位计数值执行带溢出检查的乘法缩放：用 div64_u64_rem 拆分高位并用位宽比较判断结果是否超出 64 位，溢出返回 -EOVERFLOW。
 // 名称：scale64_check_overflow
 // 地址：0xc0448cc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、setsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000252ba、free、FUN_000252c2、FUN_000db6e4、FUN_000e3930，使用字符串 "nl80211: wifi status sockopt failed: %s"，并访问全局量 LAB_000e3cc6，根据条件分支处理。
 // 名称：FUN_000e3bf4
 // 地址：0xe3bf4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_mutexattr_init 的调用。
+// 功能：初始化互斥量：断言指针非空，依次 pthread_mutexattr_init、设置类型 0、pthread_mutex_init，失败通过 FUN_0056b8de 映射错误码，并销毁属性对象；按初始化结果设置 initialized 标志后返回错误码。
 // 名称：aws_mutex_init
 // 地址：0x56ba18
 // 组件：libaws-cpp-sdk-core.so

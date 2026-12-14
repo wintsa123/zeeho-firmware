@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_cursor_split_on_char 的调用。
+// 功能：解析 ALPN 协议字符串列表并填充输出数组
 // 名称：FUN_0046a298
 // 地址：0x46a298
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x424 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db2476、FUN_ram_02db24a0、FUN_ram_02d828d6、FUN_ram_02dbe9d8、FUN_ram_02d82f86，使用字符串 "[PE]AVD_BD_CloseMediaStream fail "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dbfb2a
 // 地址：0x2dbfb2a
 // 组件：eCos

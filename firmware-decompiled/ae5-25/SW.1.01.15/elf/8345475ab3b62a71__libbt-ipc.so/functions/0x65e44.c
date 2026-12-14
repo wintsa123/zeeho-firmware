@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：请求 AVBP 更改浏览路径：保存目标 UID 与方向标志并触发发送。
 // 名称：lib_avbp_ct_change_path
 // 地址：0x65e44
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：返回连接协商得到的 PSK 身份标识长度；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；返回计算结果或状态码。
 // 名称：s2n_connection_get_negotiated_psk_identity_length
 // 地址：0x4c4e0c
 // 组件：libaws-cpp-sdk-core.so

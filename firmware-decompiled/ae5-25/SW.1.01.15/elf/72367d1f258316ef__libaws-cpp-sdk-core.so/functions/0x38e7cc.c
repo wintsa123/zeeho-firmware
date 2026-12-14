@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::CheckKeyAndIVLength、EVP_aes_256_gcm 的调用。
+// 功能：AES-GCM InitCipher：按 12 字节 IV 创建 EVP_aes_*_gcm 上下文，设置密钥/IV，并在需要时把 AAD 送入 EVP_EncryptUpdate/DecryptUpdate。
 // 名称：InitCipher
 // 地址：0x38e7cc
 // 组件：libaws-cpp-sdk-core.so

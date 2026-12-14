@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnRegister_Sppsu_fops、printk 的调用。
+// 功能：注册函数的注销版本，按相同索引表调用 UnRegister_Sppsu_fops 取消对应 PSU 状态项注册，未知索引打印错误。
 // 名称：Set_UnRegister_Sppsu_fops
 // 地址：0xc041a340
 // 组件：Linux

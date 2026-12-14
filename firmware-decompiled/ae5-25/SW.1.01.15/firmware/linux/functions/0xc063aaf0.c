@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：flow cache 垃圾回收工作函数：把 netns 的过期链表取到本地，逐个调用 flow 对象的释放回调并用 slab 释放表项，同时递减在途计数。
 // 名称：flow_cache_gc_task
 // 地址：0xc063aaf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003b8bc、FUN_000391a8。
+// 功能：实现 curl_multi_socket_all：处理相关业务逻辑；调用 FUN_0003b8bc、FUN_000391a8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_multi_socket_all
 // 地址：0x3bb20
 // 组件：libcurl.so

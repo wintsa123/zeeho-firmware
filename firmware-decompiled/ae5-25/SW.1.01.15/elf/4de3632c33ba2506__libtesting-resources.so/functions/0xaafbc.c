@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、Message::GetString_abi_cxx11_ 的调用。
+// 功能：Test::RecordProperty(string,int)：把整数值通过 Message 转成字符串后登记为测试属性。
 // 名称：RecordProperty
 // 地址：0xaafbc
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、_M_replace 的调用。
+// 功能：替换 JSON 成员键字符串为给定字符区间：basic_string(char*, len) 的 assign 重载，按新长度决定复用缓冲或重新分配，再拷贝 len 个字符。
 // 名称：assign
 // 地址：0x3eaa26
 // 组件：libaws-cpp-sdk-core.so

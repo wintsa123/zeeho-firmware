@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020a34、strcmp，使用字符串 "No ongoing scan/p2p-scan found to abort"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000d7ca0
 // 地址：0xd7ca0
 // 组件：wpa_supplicant

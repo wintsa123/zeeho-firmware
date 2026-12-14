@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScoCancelReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtSppConnectedStateSppCancelAcceptAudioReqHandler：处理相关业务逻辑；调用 CsrBtCmScoCancelReq_struct、__stack_chk_fail、CsrBtCmPutMessageDownstream，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppConnectedStateSppCancelAcceptAudioReqHandler
 // 地址：0x1813c4
 // 组件：libGbtsTask.so

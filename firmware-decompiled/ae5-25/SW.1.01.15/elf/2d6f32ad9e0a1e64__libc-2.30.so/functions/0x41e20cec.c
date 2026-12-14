@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41e208ac、FUN_41e20a08。
+// 功能：实现 xdrrec_skiprecord：处理相关业务逻辑；调用 FUN_41e208ac、FUN_41e20a08，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：xdrrec_skiprecord
 // 地址：0x41e20cec
 // 组件：libc-2.30.so

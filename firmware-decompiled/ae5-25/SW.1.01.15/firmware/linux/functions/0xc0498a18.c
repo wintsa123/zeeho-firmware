@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_subdir 的调用。
+// 功能：判断 nameidata 当前路径是否仍与根路径连通：若当前 dentry 未标 DCACHE_DISCONNECTED 且其挂载与 nd->root 挂载相同则直接返回 1，否则用 is_subdir 判断是否位于 root 之下。
 // 名称：path_connected
 // 地址：0xc0498a18
 // 组件：Linux

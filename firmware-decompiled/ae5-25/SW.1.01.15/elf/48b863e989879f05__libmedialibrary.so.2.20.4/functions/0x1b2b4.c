@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、atoi 的调用。
+// 功能：实现 playlistSelectCallback：中止执行流程或报告断言失败；调用 media_library::playlistSelectCallback、__assert_fail、std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>、atoi、operator_new，使用字符串 "para"，根据条件分支处理，返回处理结果。
 // 名称：playlistSelectCallback
 // 地址：0x1b2b4
 // 组件：libmedialibrary.so.2.20.4

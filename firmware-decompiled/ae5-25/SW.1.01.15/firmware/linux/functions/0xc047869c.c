@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：anon_vma 区间树子树搜索：比较 [start,last] 与 anon_vma_chain 节点的 VMA 偏移区间，返回第一个重叠的 anon_vma_chain 指针或 NULL。
 // 名称：__anon_vma_interval_tree_subtree_search
 // 地址：0xc047869c
 // 组件：Linux

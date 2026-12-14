@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpTableList::itemClicked 的调用。
+// 功能：SpTableList 的 moc 静态元调用分发器：action 0 按索引以 5 参数或单参数重载发出 itemClicked 信号，action 10 映射两个信号索引。
 // 名称：FUN_41fed978
 // 地址：0x41fed978
 // 组件：libcomwidgets.so.1.0.0

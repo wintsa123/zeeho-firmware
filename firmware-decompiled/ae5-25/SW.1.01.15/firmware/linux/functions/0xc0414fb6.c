@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：v7 初始化续段：配置 CP15 控制/辅助寄存器，按需置 ACTLR 位，返回合并后的 CR 值
 // 名称：__v7_setup_cont
 // 地址：0xc0414fb6
 // 组件：Linux

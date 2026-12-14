@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：抛出指定 AWS 错误码并返回 -1，供 H1 编码器校验路径统一报错
 // 名称：FUN_0042f4e8
 // 地址：0x42f4e8
 // 组件：libaws-cpp-sdk-core.so

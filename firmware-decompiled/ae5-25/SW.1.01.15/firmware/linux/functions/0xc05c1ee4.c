@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_sg_init），调用 __kmalloc、sg_clean、usb_alloc_urb。
+// 功能：初始化 usb_sg_request 的 scatter-gather 批量传输：分配 URB 数组，为每个 URB 设置 sg 列表、完成回调 sg_complete，并计算首段缓冲区地址。
 // 名称：usb_sg_init
 // 地址：0xc05c1ee4
 // 组件：Linux

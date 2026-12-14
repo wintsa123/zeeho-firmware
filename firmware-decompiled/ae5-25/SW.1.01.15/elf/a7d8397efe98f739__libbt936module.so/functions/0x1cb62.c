@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：把 QObject 指针赋给弱指针：获取共享计数、递增强引用并替换旧控制块。
 // 名称：assign<QObject>
 // 地址：0x1cb62
 // 组件：libbt936module.so

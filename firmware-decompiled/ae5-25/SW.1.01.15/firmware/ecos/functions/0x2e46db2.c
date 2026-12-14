@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar7 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02d1adb8、FUN_ram_02e46b44、FUN_ram_02d1bb6e，使用字符串 "[UART ERROR] UART %d Rx Hw Buffer is NULL !! "，并访问全局量 DAT_ram_02eb5b5c，根据条件分支处理。
 // 名称：FUN_ram_02e46db2
 // 地址：0x2e46db2
 // 组件：eCos

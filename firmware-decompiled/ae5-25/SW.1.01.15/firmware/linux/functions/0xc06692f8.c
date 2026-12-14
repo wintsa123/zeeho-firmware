@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_write_xmit、sk_reset_timer 的调用。
+// 功能：推动发送队列：若连接允许发送则调用 tcp_write_xmit 发送数据并更新定时器。
 // 名称：__tcp_push_pending_frames
 // 地址：0xc06692f8
 // 组件：Linux

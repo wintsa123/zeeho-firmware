@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验链表节点 next 链接有效性：节点和 node->next 非空，且 node->next->prev 回指该节点时返回 1。
 // 名称：FUN_00568c66
 // 地址：0x568c66
 // 组件：libaws-cpp-sdk-core.so

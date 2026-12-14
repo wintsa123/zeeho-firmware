@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_security_bits：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffe、0x0010e1be，返回处理结果。
 // 名称：EVP_PKEY_security_bits
 // 地址：0x10e1b4
 // 组件：libcrypto.so.1.1

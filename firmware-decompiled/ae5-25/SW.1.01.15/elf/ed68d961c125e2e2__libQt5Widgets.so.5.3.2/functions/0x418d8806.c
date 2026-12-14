@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTabBar::count、QTabBar::tabData 的调用。
+// 功能：实现 thunk_FUN_418d87b8：处理相关业务逻辑；调用 QTabBar::count、QTabBar::tabData、FUN_418dc782、QVariant::~QVariant、QTabBar::setCurrentIndex，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：thunk_FUN_418d87b8
 // 地址：0x418d8806
 // 组件：libQt5Widgets.so.5.3.2

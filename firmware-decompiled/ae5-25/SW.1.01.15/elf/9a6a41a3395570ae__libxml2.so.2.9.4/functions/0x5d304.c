@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputShrink、xmlStrlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlParserInputShrink、FUN_0005c1d4、FUN_0005c250、xmlStrlen、xmlStrncasecmp，使用字符串 "Invalid char in CDATA 0x%X "，并访问全局量 LAB_0005d4cc，根据条件分支处理。
 // 名称：FUN_0005d304
 // 地址：0x5d304
 // 组件：libxml2.so.2.9.4

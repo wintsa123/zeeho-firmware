@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、Environment::GetEnv_abi_cxx11_ 的调用。
+// 功能：从环境变量/配置读取端点创建全局 EC2MetadataClient 单例，设置超时与重试等参数
 // 名称：InitEC2MetadataClient
 // 地址：0x32f7f0
 // 组件：libaws-cpp-sdk-core.so

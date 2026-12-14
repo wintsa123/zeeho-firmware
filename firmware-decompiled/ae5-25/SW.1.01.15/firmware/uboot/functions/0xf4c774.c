@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x14 写入 param_1 偏移 0xd78 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00f5305c、FUN_00f52f38、FUN_00f52ef0、FUN_00f52e74、FUN_00f19ce4，使用字符串 "yaffs: GC none: finder %d skip %d threshold %…"，并访问全局量 LAB_00f4c7c4，根据条件分支处理。
 // 名称：FUN_00f4c774
 // 地址：0xf4c774
 // 组件：U-Boot

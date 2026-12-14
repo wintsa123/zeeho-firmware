@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha512_finish_ret、mbedtls_sha512_free 的调用。
+// 功能：实现 mbedtls_entropy_func：处理相关业务逻辑；调用 FUN_00022d02、mbedtls_sha512_finish_ret、mbedtls_sha512_free、mbedtls_sha512_init、mbedtls_sha512_starts_ret，操作全局量 LAB_00022ec8，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_entropy_func
 // 地址：0x22e14
 // 组件：libaiot.so

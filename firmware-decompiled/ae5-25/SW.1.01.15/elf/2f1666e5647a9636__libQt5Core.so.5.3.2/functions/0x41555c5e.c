@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unsetError、QAbstractFileEngine::map 的调用。
+// 功能：实现 map：处理相关业务逻辑；调用 QFileDevice::map、unsetError、QAbstractFileEngine::map、QAbstractFileEngine::error、QAbstractFileEngine::errorString，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：map
 // 地址：0x41555c5e
 // 组件：libQt5Core.so.5.3.2

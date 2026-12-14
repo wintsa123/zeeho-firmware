@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_check_reno_reordering、warn_slowpath_null 的调用。
+// 功能：处理新到达的 ACK 时增加 Reno 模式的 SACK/重复 ACK 计数，并检查是否达到进入快速重传的阈值。
 // 名称：tcp_add_reno_sack
 // 地址：0xc0661e50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置是否省略会话令牌：把布尔值写入签名配置的 omit_session_token 字段。
 // 名称：SetOmitSessionToken
 // 地址：0x3f1b5a
 // 组件：libaws-cpp-sdk-core.so

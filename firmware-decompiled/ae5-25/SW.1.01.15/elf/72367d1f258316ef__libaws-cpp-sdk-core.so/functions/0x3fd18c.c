@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：非 const 版本 _Any_data::_M_access<_Setter<void,void>>：返回可修改的 setter 引用。
 // 名称：_M_access<std::__future_base::_State_baseV2::_Setter<void,void>>
 // 地址：0x3fd18c
 // 组件：libaws-cpp-sdk-core.so

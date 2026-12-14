@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__android_log_buf_write 的调用。
+// 功能：实现 __android_log_buf_print：输出日志或调试信息；调用 vsnprintf、__android_log_buf_write。
 // 名称：__android_log_buf_print
 // 地址：0x421a176a
 // 组件：liblog.so

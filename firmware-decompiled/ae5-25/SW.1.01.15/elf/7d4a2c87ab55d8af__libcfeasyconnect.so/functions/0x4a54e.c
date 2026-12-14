@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 QString：经 QTextStream 前后写双引号包裹字符串，并调用 maybeSpace 补分隔空格。
 // 名称：operator<<
 // 地址：0x4a54e
 // 组件：libcfeasyconnect.so

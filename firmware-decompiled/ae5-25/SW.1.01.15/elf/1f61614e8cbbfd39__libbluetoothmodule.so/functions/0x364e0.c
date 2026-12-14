@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：通话状态槽：首次触发时启动 1000ms 定时器；对事件 0x104/0x108 做状态记录或用 filterProgressMessage 过滤，其余记录事件；对状态事件将号码存入 this+0xc、构造 BtCallStatusConText 设置当前状态并调用其 handle(this)，最后发送 btCallUISignal。
 // 名称：btCallStatesSlot
 // 地址：0x364e0
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_isxdigit 的调用。
+// 功能：内部辅助逻辑：调用 aws_isxdigit，读取字段并返回状态；入参 param_1，返回单字节标志/状态。
 // 名称：FUN_00554ab2
 // 地址：0x554ab2
 // 组件：libaws-cpp-sdk-core.so

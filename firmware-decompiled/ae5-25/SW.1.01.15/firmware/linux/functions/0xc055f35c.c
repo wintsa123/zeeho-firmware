@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、do_update_region 的调用。
+// 功能：在当前光标位置插入字符：右移当前行剩余内容，写入新字符并调用 do_update_region 刷新该行。
 // 名称：insert_char
 // 地址：0xc055f35c
 // 组件：Linux

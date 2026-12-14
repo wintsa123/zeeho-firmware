@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置是否发送 OCSP status_request 扩展
 // 名称：s2n_config_set_status_request_type
 // 地址：0x496f6c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、fib6_prune_clones 的调用。
+// 功能：删除 FIB6 路由项：从节点摘除、修剪克隆、修复树结构、发送路由变更通知并释放路由。
 // 名称：fib6_del
 // 地址：0xc06a843c
 // 组件：Linux

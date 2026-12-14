@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从总线移除设备：通知接口 remove_dev，删除子系统与总线 sysfs 链接、属性，摘除链表并释放驱动后递减总线引用。
 // 名称：bus_remove_device
 // 地址：0xc05851d4
 // 组件：Linux

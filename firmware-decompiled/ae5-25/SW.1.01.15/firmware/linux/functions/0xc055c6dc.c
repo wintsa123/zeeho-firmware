@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、input_handler_for_each_handle 的调用。
+// 功能：键盘 LED 后台任务：根据当前 VC 键盘标志和 input 设备的 LED 位计算新 LED 状态，变化时通过 input_handler_for_each_handle 调用 kbd_update_leds_helper 同步设备并缓存。
 // 名称：kbd_bh
 // 地址：0xc055c6dc
 // 组件：Linux

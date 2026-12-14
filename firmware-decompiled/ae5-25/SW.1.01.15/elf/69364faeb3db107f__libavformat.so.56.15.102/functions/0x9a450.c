@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avformat_new_stream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl32、avformat_new_stream、avio_rl16、av_log、avio_r8，使用字符串 "invalid sample rate "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009a450
 // 地址：0x9a450
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages 的调用。
+// 功能：释放隔离出的空闲页链表：逐个 __free_pages 并更新计数。
 // 名称：release_freepages
 // 地址：0xc0476fd8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ReleaseRef 的调用。
+// 功能：InputStream C 回调 s_Release：减少输入流包装对象的引用计数，可能触发销毁。
 // 名称：s_Release
 // 地址：0x3ff59e
 // 组件：libaws-cpp-sdk-core.so

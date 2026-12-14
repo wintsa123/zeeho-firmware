@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00053cd6、FUN_00054846。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00053cd6、FUN_00054846、FUN_00020e90、FUN_0005a710、FUN_0005a760，使用字符串 "Could not find peer entry for GO and frequenc…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00060990
 // 地址：0x60990
 // 组件：wpa_supplicant

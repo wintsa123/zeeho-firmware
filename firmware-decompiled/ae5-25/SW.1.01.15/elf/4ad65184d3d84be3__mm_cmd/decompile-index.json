@@ -9,7 +9,7 @@
     "external": 14,
     "entries": 37,
     "functions": 23,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -196,9 +196,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10704.c",
-      "sha256": "6f5a329e697ff83574d7975b3c8ec9f02059b5879d4c2e913fccb9288c970db9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4ef820178e7a4a440515cb69bb73aa6476449a2ada55dfcc0b6e6c0cbb4b9ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64、printf、Open、lseek64、write；使用字符串 \"\\x1b[31m[MMT][%s:%d] Error!\\x1b[0m Open(%s) f…\"；并访问全局量 DAT_00010928"
     },
     {
       "address": "0x1079e",
@@ -206,9 +207,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1079e.c",
-      "sha256": "e49041f1c7fb12e92b4c6dc62750baafeef18527f483411cdb81af5dda1fb746",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18532955a3b45d1144072d3a7996b98766290d716df145dd6871cd9a4150277c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、delta、exit；使用字符串 \"Usage: \\t./mm_cmd 1      * Terminate mm_daemo…\""
     },
     {
       "address": "0x107b4",
@@ -216,9 +218,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107b4.c",
-      "sha256": "cb1081183f01e225bd9b60ffa5d96bcb894f8003839d020bfe53c3bb6f658ca0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94b3bdaf756c37081e14b3982f16885f08110786e1c0c6ad4e3ee657c42c8cc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001079e、atoi、FUN_00010704、printf、mm_daemon；使用字符串 \"/dev/mmdaemon0\"；根据条件分支处理"
     },
     {
       "address": "0x1089c",
@@ -226,9 +229,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1089c.c",
-      "sha256": "7de1c396036e37474326e2c5f147c7c6f1fef2e4e957549461c8ccbaa46a237b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29b5ddaba0acac292b1f2117fd623e8f059a11d84f10bc6c6f3142287a028f66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x108e0",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmDmScoRenegotiateCfmMsgSend：设置、写入或发送数据；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmScoRenegotiateCfmMsgSend
 // 地址：0x1b40cc
 // 组件：libGbtsTask.so

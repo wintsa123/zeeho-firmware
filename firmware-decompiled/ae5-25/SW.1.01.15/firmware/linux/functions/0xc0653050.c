@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_input_noref、pskb_expand_head 的调用。
+// 功能：接收路径的第二步：对未确定路由的 skb 调用 ip_route_input_noref 查入站路由，必要时编译 IP 选项并处理源路由，再调用 dst_input 继续投递。
 // 名称：ip_rcv_finish
 // 地址：0xc0653050
 // 组件：Linux

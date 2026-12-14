@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：调整 rt_mutex 优先级继承链：循环追溯 waiter->owner，重排 pi_waiters 树、调用 __rt_mutex_adjust_prio 更新优先级、必要时唤醒任务，直到链稳定。
 // 名称：rt_mutex_adjust_prio_chain
 // 地址：0xc043af88
 // 组件：Linux

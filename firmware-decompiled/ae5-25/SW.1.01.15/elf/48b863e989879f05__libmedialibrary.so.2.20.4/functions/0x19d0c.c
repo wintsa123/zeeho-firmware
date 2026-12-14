@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select 的调用。
+// 功能：实现 selectMediaItemByMediaType：查询、读取或获取所需数据；调用 media_library::MediaLibDBImpl::selectMediaItemByMediaType、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select、__android_log_print，使用字符串 "mediaLibraryDB"，根据条件分支处理，返回处理结果。
 // 名称：selectMediaItemByMediaType
 // 地址：0x19d0c
 // 组件：libmedialibrary.so.2.20.4

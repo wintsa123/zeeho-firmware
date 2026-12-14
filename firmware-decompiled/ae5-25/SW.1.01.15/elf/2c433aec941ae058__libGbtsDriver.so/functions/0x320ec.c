@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00145b98 的操作。
+// 功能：实现 CsrAbcspCancelTshyTimer：处理相关业务逻辑；操作全局量 DAT_00145b98，根据条件分支处理。
 // 名称：CsrAbcspCancelTshyTimer
 // 地址：0x320ec
 // 组件：libGbtsDriver.so

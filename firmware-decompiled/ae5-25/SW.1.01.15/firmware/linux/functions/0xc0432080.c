@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setup_sysctl_set、kmemdup 的调用。
+// 功能：为用户命名空间建立 sysctl 表：复制模板并初始化 sysctl_set，注册到命名空间 sysctl，失败时释放并返回错误。
 // 名称：setup_userns_sysctls
 // 地址：0xc0432080
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry、cn_queue_free_dev 的调用。
+// 功能：注销 Linux connector 子系统：移除 proc 节点、释放队列与 netlink 内核套接字。
 // 名称：cn_fini
 // 地址：0xc0582354
 // 组件：Linux

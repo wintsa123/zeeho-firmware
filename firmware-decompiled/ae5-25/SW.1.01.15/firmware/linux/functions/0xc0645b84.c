@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __module_get 的调用。
+// 功能：注册 netlink 监听 tap：校验 skb 设备类型为 ARPHRD_NETLINK（0x338），把 tap 的 list 节点加入全局 nl_tap 链表并 __module_get 增加模块引用。
 // 名称：netlink_add_tap
 // 地址：0xc0645b84
 // 组件：Linux

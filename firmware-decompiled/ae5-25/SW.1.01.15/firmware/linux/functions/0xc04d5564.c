@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、HintPreloadData 的调用。
+// 功能：LZO 解压：调用 lzo1x_decompress_safe 把输入解压到输出页，返回解压状态，失败记录调试信息。
 // 名称：lzo_uncompress
 // 地址：0xc04d5564
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的设置路径（nand_set_defaults），调用 __init_waitqueue_head。
+// 功能：为 NAND 芯片设置默认回调：根据总线宽度和选项补齐 waitfunc、select_chip、cmdfunc、read/write 等函数指针并初始化等待队列。
 // 名称：nand_set_defaults
 // 地址：0xc05adcbc
 // 组件：Linux

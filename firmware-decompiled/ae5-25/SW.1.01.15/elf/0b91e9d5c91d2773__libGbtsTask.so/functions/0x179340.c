@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 reOrderRecords：处理相关业务逻辑；调用 memcpy、__stack_chk_fail，操作全局量 LAB_001793dc，根据条件分支处理，包含循环遍历。
 // 名称：reOrderRecords
 // 地址：0x179340
 // 组件：libGbtsTask.so

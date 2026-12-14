@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、add_taint 的调用。
+// 功能：早期分页初始化钩子：若机器描述符偏移 0x40 处提供 init_meminfo 回调则调用，返回非零时打印错误并以 add_taint(2) 标记内核污染。
 // 名称：early_paging_init
 // 地址：0xc07e1190
 // 组件：Linux

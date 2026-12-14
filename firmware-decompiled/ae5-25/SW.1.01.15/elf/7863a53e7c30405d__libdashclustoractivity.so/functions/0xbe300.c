@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast<InfoModulePlugin, spappframework::Module>：对输入 Module 共享指针执行 __dynamic_cast 转成 InfoModulePlugin，并接管 QObject 共享引用；类型不符时返回空指针。
 // 名称：qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
 // 地址：0xbe300
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：空目录 readdir：仅按 ctx->pos 输出 "."（ino=当前 inode）与 ".."（ino=父 inode）两项，调用 dir_emit 写入；pos 0 输出点项后置 1，pos 1 输出点点项后置 2，其余位置直接返回。
 // 名称：empty_dir_readdir
 // 地址：0xc04aa994
 // 组件：Linux

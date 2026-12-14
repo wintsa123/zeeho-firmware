@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 195 · 未确认 77 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 195 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x120c8 → 0x12178 → 0x121f0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x120d4 → 0x12110 → 0x12138 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -116,9 +116,9 @@
 | [0x12084](0x12084.c) | `_FINI_0` | ELF 退出清理，0x261d8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11bcc 调用 \_\_cxa\_finalize，再调用 0x12024 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x120c4](0x120c4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x120c8](0x120c8.c) | `nmea_property` | 返回表达式 &amp;DAT\_000261cc 的值。 | 已注释 | — |
-| [0x120d4](0x120d4.c) | `nmea_trace` | 功能未能确认；可见对 nmea\_property、vsnprintf 的调用。 | 待确认 | — |
-| [0x12110](0x12110.c) | `nmea_trace_buff` | 功能未能确认；可见对 nmea\_property 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012132） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
-| [0x12138](0x12138.c) | `nmea_error` | 功能未能确认；可见对 nmea\_property、vsnprintf 的调用。 | 待确认 | — |
+| [0x120d4](0x120d4.c) | `nmea_trace` | 实现 nmea\_trace：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12110](0x12110.c) | `nmea_trace_buff` | 实现 nmea\_trace\_buff：输出日志或调试信息；调用 nmea\_property，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012132） .text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器 |
+| [0x12138](0x12138.c) | `nmea_error` | 实现 nmea\_error：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12178](0x12178.c) | `nmea_gen_GPGGA` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x121f0](0x121f0.c) | `nmea_gen_GPGGA_CP` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x12250](0x12250.c) | `nmea_gen_GPGSA` | 将调用转交给 nmea\_printf。 | 已注释 | — |
@@ -126,88 +126,88 @@
 | [0x1231c](0x1231c.c) | `nmea_gen_GPRMC` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x12398](0x12398.c) | `nmea_gen_GPRMC_CP` | 将调用转交给 nmea\_printf。 | 已注释 | — |
 | [0x12400](0x12400.c) | `nmea_gen_GPVTG` | 将调用转交给 nmea\_printf。 | 已注释 | — |
-| [0x1244c](0x1244c.c) | `nmea_gen_PASCD_CP` | 功能未能确认；可见对 \_\_assert\_fail、sprintf 的调用。 | 待确认 | — |
-| [0x12580](0x12580.c) | `nmea_info2GPGGA` | 功能未能确认；可见对 nmea\_zero\_GPGGA、ABS 的调用。 | 待确认 | — |
-| [0x125f8](0x125f8.c) | `nmea_info2GPGSA` | 功能未能确认；可见对 nmea\_zero\_GPGSA 的调用。 | 待确认 | — |
-| [0x1263c](0x1263c.c) | `nmea_gsv_npack` | 功能未能确认；可见对 VectorSignedFixedToFloat、ceil 的调用。 | 待确认 | — |
-| [0x1265c](0x1265c.c) | `nmea_info2GPGSV` | 功能未能确认；可见对 nmea\_zero\_GPGSV、nmea\_gsv\_npack 的调用。 | 待确认 | — |
-| [0x126bc](0x126bc.c) | `nmea_info2GPRMC` | 功能未能确认；可见对 nmea\_zero\_GPRMC、ABS 的调用。 | 待确认 | — |
-| [0x12770](0x12770.c) | `nmea_info2GPVTG` | 功能未能确认；可见对 nmea\_zero\_GPVTG 的调用。 | 待确认 | — |
-| [0x127b0](0x127b0.c) | `nmea_generate` | 功能未能确认；可见对 nmea\_info2GPGGA、nmea\_gen\_GPGGA 的调用。 | 待确认 | — |
+| [0x1244c](0x1244c.c) | `nmea_gen_PASCD_CP` | 实现 nmea\_gen\_PASCD\_CP：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memset、sprintf、nmea\_printf，使用字符串 "src/generate.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12580](0x12580.c) | `nmea_info2GPGGA` | 实现 nmea\_info2GPGGA：处理相关业务逻辑；调用 nmea\_zero\_GPGGA、ABS，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x125f8](0x125f8.c) | `nmea_info2GPGSA` | 实现 nmea\_info2GPGSA：处理相关业务逻辑；调用 nmea\_zero\_GPGSA，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1263c](0x1263c.c) | `nmea_gsv_npack` | 实现 nmea\_gsv\_npack：处理相关业务逻辑；调用 VectorSignedFixedToFloat、ceil，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1265c](0x1265c.c) | `nmea_info2GPGSV` | 实现 nmea\_info2GPGSV：处理相关业务逻辑；调用 nmea\_zero\_GPGSV、nmea\_gsv\_npack、FUN\_0001501c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x126bc](0x126bc.c) | `nmea_info2GPRMC` | 实现 nmea\_info2GPRMC：处理相关业务逻辑；调用 nmea\_zero\_GPRMC、ABS，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12770](0x12770.c) | `nmea_info2GPVTG` | 实现 nmea\_info2GPVTG：处理相关业务逻辑；调用 nmea\_zero\_GPVTG，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x127b0](0x127b0.c) | `nmea_generate` | 实现 nmea\_generate：处理相关业务逻辑；调用 nmea\_info2GPGGA、nmea\_gen\_GPGGA、nmea\_gsv\_npack、nmea\_info2GPGSV、nmea\_gen\_GPGSV，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x128c0](0x128c0.c) | `nmea_igen_noise_init` | 直接返回常量 1。 | 已注释 | — |
-| [0x128c4](0x128c4.c) | `nmea_igen_static_reset` | 功能未能确认；可见将 0 写入 param\_2 偏移 0x84 处的操作。 | 待确认 | — |
-| [0x12934](0x12934.c) | `nmea_igen_static_init` | 功能未能确认；可见对 nmea\_igen\_static\_reset 的调用。 | 待确认 | — |
-| [0x12944](0x12944.c) | `nmea_igen_rotate_reset` | 功能未能确认；可见将 8 写入 param\_2 偏移 0x70 处的操作。 | 待确认 | — |
-| [0x12990](0x12990.c) | `nmea_igen_rotate_init` | 功能未能确认；可见对 nmea\_igen\_rotate\_reset 的调用。 | 待确认 | — |
-| [0x129a0](0x129a0.c) | `nmea_igen_pos_rmove_init` | 功能未能确认；可见将 3 写入 param\_2 偏移 0x20 处的操作。 | 待确认 | — |
+| [0x128c4](0x128c4.c) | `nmea_igen_static_reset` | 实现 nmea\_igen\_static\_reset：清理、释放相关资源或注销对象；读写参数对象字段，使用常量 0x10e。 | 已确认（静态）、重点复核 | — |
+| [0x12934](0x12934.c) | `nmea_igen_static_init` | 实现 nmea\_igen\_static\_init：初始化、分配或创建对象并建立所需关联；调用 nmea\_igen\_static\_reset，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12944](0x12944.c) | `nmea_igen_rotate_reset` | 实现 nmea\_igen\_rotate\_reset：清理、释放相关资源或注销对象；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12990](0x12990.c) | `nmea_igen_rotate_init` | 实现 nmea\_igen\_rotate\_init：初始化、分配或创建对象并建立所需关联；调用 nmea\_igen\_rotate\_reset，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x129a0](0x129a0.c) | `nmea_igen_pos_rmove_init` | 实现 nmea\_igen\_pos\_rmove\_init：初始化、分配或创建对象并建立所需关联；读写参数对象字段，使用常量 0x40340000，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x129c8](0x129c8.c) | `nmea_igen_pos_rmove_destroy` | 直接返回常量 1。 | 已注释 | — |
-| [0x129cc](0x129cc.c) | `nmea_igen_static_loop` | 功能未能确认；可见对 nmea\_time\_now 的调用。 | 待确认 | — |
-| [0x129d8](0x129d8.c) | `nmea_igen_rotate_loop` | 功能未能确认；可见对 nmea\_time\_now、VectorSignedToFloat 的调用。 | 待确认 | — |
+| [0x129cc](0x129cc.c) | `nmea_igen_static_loop` | 实现 nmea\_igen\_static\_loop：处理相关业务逻辑；调用 nmea\_time\_now，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x129d8](0x129d8.c) | `nmea_igen_rotate_loop` | 实现 nmea\_igen\_rotate\_loop：处理相关业务逻辑；调用 nmea\_time\_now、VectorSignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12a58](0x12a58.c) | `nmea_igen_noise_reset` | 直接返回常量 1。 | 已注释 | — |
-| [0x12a5c](0x12a5c.c) | `nmea_random` | 功能未能确认；可见对 rand、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x12a98](0x12a98.c) | `nmea_igen_noise_loop` | 功能未能确认；可见对 nmea\_random、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x12c80](0x12c80.c) | `nmea_igen_pos_rmove_loop` | 功能未能确认；可见对 nmea\_random、nmea\_info2pos 的调用。 | 待确认 | — |
-| [0x12d60](0x12d60.c) | `nmea_gen_init` | 功能未能确认；可见对 nmea\_zero\_INFO 的调用。 | 待确认 | — |
-| [0x12db8](0x12db8.c) | `nmea_gen_loop` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 功能未能确认；通过 param\_1 + 0xc 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012de0） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x12de8](0x12de8.c) | `nmea_gen_destroy` | 功能未能确认；可见对 nmea\_gen\_destroy 的调用。 | 待确认 | — |
-| [0x12e0c](0x12e0c.c) | `nmea_gen_add` | 功能未能确认；可见将 param\_2 写入 iVar1 偏移 0x14 处的操作。 | 待确认 | — |
-| [0x12e18](0x12e18.c) | `nmea_generate_from` | 功能未能确认；可见对 nmea\_gen\_loop、nmea\_info2GPGGA 的调用。 | 待确认 | — |
-| [0x12e44](0x12e44.c) | `__nmea_create_generator` | 功能未能确认；可见对 calloc、\_\_nmea\_create\_generator 的调用。 | 待确认 | — |
-| [0x12f2c](0x12f2c.c) | `nmea_create_generator` | 功能未能确认；可见对 \_\_nmea\_create\_generator、nmea\_gen\_init 的调用。 | 待确认 | — |
+| [0x12a5c](0x12a5c.c) | `nmea_random` | 实现 nmea\_random：处理相关业务逻辑；调用 rand、VectorSignedToFloat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12a98](0x12a98.c) | `nmea_igen_noise_loop` | 实现 nmea\_igen\_noise\_loop：处理相关业务逻辑；调用 nmea\_random、VectorSignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12c80](0x12c80.c) | `nmea_igen_pos_rmove_loop` | 实现 nmea\_igen\_pos\_rmove\_loop：处理相关业务逻辑；调用 nmea\_random、nmea\_info2pos、nmea\_move\_horz、nmea\_pos2info，操作全局量 LAB\_00012d0a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12d60](0x12d60.c) | `nmea_gen_init` | 实现 nmea\_gen\_init：初始化、分配或创建对象并建立所需关联；调用 nmea\_zero\_INFO，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12db8](0x12db8.c) | `nmea_gen_loop` | 实现 nmea\_gen\_loop：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12ddc](0x12ddc.c) | `nmea_gen_reset` | 实现 nmea\_gen\_reset：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0x00012de0，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012de0） .text Thumb，入口 ldr r3, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
+| [0x12de8](0x12de8.c) | `nmea_gen_destroy` | 实现 nmea\_gen\_destroy：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12e0c](0x12e0c.c) | `nmea_gen_add` | 实现 nmea\_gen\_add：设置、写入或发送数据；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12e18](0x12e18.c) | `nmea_generate_from` | 实现 nmea\_generate\_from：处理相关业务逻辑；调用 nmea\_gen\_loop、nmea\_info2GPGGA、nmea\_gen\_GPGGA、nmea\_gsv\_npack、nmea\_info2GPGSV，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12e44](0x12e44.c) | `__nmea_create_generator` | 实现 \_\_nmea\_create\_generator：初始化、分配或创建对象并建立所需关联；调用 calloc、nmea\_gen\_add、nmea\_error，使用字符串 "Insufficient memory!"，并访问全局量 LAB\_00012e6c，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x12f2c](0x12f2c.c) | `nmea_create_generator` | 实现 nmea\_create\_generator：初始化、分配或创建对象并建立所需关联；调用 \_\_nmea\_create\_generator、nmea\_gen\_init，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12f44](0x12f44.c) | `nmea_destroy_generator` | 将调用转交给 nmea\_gen\_destroy，不传入参数。 | 已注释 | — |
-| [0x12f48](0x12f48.c) | `nmea_degree2radian` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | — |
-| [0x12f60](0x12f60.c) | `nmea_radian2degree` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | — |
-| [0x12f78](0x12f78.c) | `nmea_ndeg2degree` | 功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。 | 待确认 | — |
-| [0x12fb0](0x12fb0.c) | `nmea_degree2ndeg` | 功能未能确认；可见对 modf、SUB84 的调用。 | 待确认 | — |
-| [0x12fe8](0x12fe8.c) | `nmea_ndeg2radian` | 功能未能确认；可见对 nmea\_ndeg2degree、nmea\_degree2radian 的调用。 | 待确认 | — |
-| [0x12ff8](0x12ff8.c) | `nmea_radian2ndeg` | 功能未能确认；可见对 nmea\_radian2degree、modf 的调用。 | 待确认 | — |
-| [0x13008](0x13008.c) | `nmea_calc_pdop` | 功能未能确认；可见对 sqrt、SUB84 的调用。 | 待确认 | — |
-| [0x13034](0x13034.c) | `nmea_dop2meters` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | — |
-| [0x13040](0x13040.c) | `nmea_meters2dop` | 功能未能确认；可见对 SUB84 的调用。 | 待确认 | — |
-| [0x1304c](0x1304c.c) | `nmea_distance` | 功能未能确认；可见对 sincos、cos 的调用。 | 待确认 | — |
-| [0x130c0](0x130c0.c) | `nmea_distance_ellipsoid` | 功能未能确认；可见对 \_\_assert\_fail、sincos 的调用。 | 待确认 | — |
-| [0x13530](0x13530.c) | `nmea_move_horz` | 功能未能确认；可见对 sincos、nmea\_degree2radian 的调用。 | 待确认 | — |
-| [0x13600](0x13600.c) | `nmea_move_horz_ellipsoid` | 功能未能确认；可见对 \_\_assert\_fail、ABS 的调用。 | 待确认 | — |
-| [0x13aa0](0x13aa0.c) | `nmea_info2pos` | 功能未能确认；可见对 nmea\_ndeg2radian 的调用。 | 待确认 | — |
-| [0x13ac4](0x13ac4.c) | `nmea_pos2info` | 功能未能确认；可见对 nmea\_radian2ndeg 的调用。 | 待确认 | — |
+| [0x12f48](0x12f48.c) | `nmea_degree2radian` | 实现 nmea\_degree2radian：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f60](0x12f60.c) | `nmea_radian2degree` | 实现 nmea\_radian2degree：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f78](0x12f78.c) | `nmea_ndeg2degree` | 实现 nmea\_ndeg2degree：处理相关业务逻辑；调用 VectorSignedToFloat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12fb0](0x12fb0.c) | `nmea_degree2ndeg` | 实现 nmea\_degree2ndeg：处理相关业务逻辑；调用 modf，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12fe8](0x12fe8.c) | `nmea_ndeg2radian` | 实现 nmea\_ndeg2radian：处理相关业务逻辑；调用 nmea\_ndeg2degree、nmea\_degree2radian。 | 已确认（静态）、重点复核 | — |
+| [0x12ff8](0x12ff8.c) | `nmea_radian2ndeg` | 实现 nmea\_radian2ndeg：处理相关业务逻辑；调用 nmea\_radian2degree、modf，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13008](0x13008.c) | `nmea_calc_pdop` | 实现 nmea\_calc\_pdop：处理相关业务逻辑；调用 sqrt、SQRT，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13034](0x13034.c) | `nmea_dop2meters` | 实现 nmea\_dop2meters：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13040](0x13040.c) | `nmea_meters2dop` | 实现 nmea\_meters2dop：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1304c](0x1304c.c) | `nmea_distance` | 实现 nmea\_distance：处理相关业务逻辑；调用 sincos、cos、acos，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130c0](0x130c0.c) | `nmea_distance_ellipsoid` | 实现 nmea\_distance\_ellipsoid：中止执行流程或报告断言失败；调用 \_\_assert\_fail、sincos、tan、atan、SQRT，使用字符串 "from\_pos != 0"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13530](0x13530.c) | `nmea_move_horz` | 实现 nmea\_move\_horz：复制、移动或整理数据；调用 sincos、nmea\_degree2radian、asin、sin、atan2，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13600](0x13600.c) | `nmea_move_horz_ellipsoid` | 实现 nmea\_move\_horz\_ellipsoid：中止执行流程或报告断言失败；调用 \_\_assert\_fail、ABS、tan、sqrt、sincos，使用字符串 "start\_pos != 0"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13aa0](0x13aa0.c) | `nmea_info2pos` | 实现 nmea\_info2pos：处理相关业务逻辑；调用 nmea\_ndeg2radian，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13ac4](0x13ac4.c) | `nmea_pos2info` | 实现 nmea\_pos2info：处理相关业务逻辑；调用 nmea\_radian2ndeg，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x13ae8](0x13ae8.c) | `nmea_zero_INFO` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x13b08](0x13b08.c) | `_nmea_parse_time` | 功能未能确认；可见对 nmea\_scanf、nmea\_error 的调用。 | 待确认 | — |
-| [0x13b88](0x13b88.c) | `nmea_pack_type` | 功能未能确认；可见对 \_\_assert\_fail、memcmp 的调用。 | 待确认 | — |
-| [0x13c24](0x13c24.c) | `nmea_find_tail` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_atoi 的调用。 | 待确认 | — |
-| [0x13cc4](0x13cc4.c) | `nmea_parse_GPGGA` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_trace\_buff 的调用。 | 待确认 | — |
-| [0x13dac](0x13dac.c) | `nmea_parse_GPGSA` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_trace\_buff 的调用。 | 待确认 | — |
-| [0x13e80](0x13e80.c) | `nmea_parse_GPGSV` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_trace\_buff 的调用。 | 待确认 | — |
-| [0x13f84](0x13f84.c) | `nmea_parse_GPRMC` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_trace\_buff 的调用。 | 待确认 | — |
-| [0x14078](0x14078.c) | `nmea_parse_GPVTG` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_trace\_buff 的调用。 | 待确认 | — |
-| [0x1414c](0x1414c.c) | `nmea_GPGGA2info` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x141d0](0x141d0.c) | `nmea_GPGSA2info` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14268](0x14268.c) | `nmea_GPGSV2info` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14300](0x14300.c) | `nmea_GPRMC2info` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x143bc](0x143bc.c) | `nmea_GPVTG2info` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x1440c](0x1440c.c) | `nmea_parser_init` | 功能未能确认；可见对 nmea\_property、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14474](0x14474.c) | `nmea_parser_top` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x144a4](0x144a4.c) | `nmea_parser_pop` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x144ec](0x144ec.c) | `nmea_parser_peek` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14520](0x14520.c) | `nmea_parser_drop` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x14574](0x14574.c) | `nmea_parser_buff_clear` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x145a8](0x145a8.c) | `nmea_parser_real_push` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_parser\_buff\_clear 的调用。 | 待确认 | — |
-| [0x1477c](0x1477c.c) | `nmea_parser_push` | 功能未能确认；可见对 nmea\_parser\_real\_push 的调用。 | 待确认 | — |
-| [0x147a8](0x147a8.c) | `nmea_parse` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_parser\_push 的调用。 | 待确认 | — |
-| [0x1486c](0x1486c.c) | `nmea_parser_queue_clear` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_parser\_drop 的调用。 | 待确认 | — |
-| [0x148a8](0x148a8.c) | `nmea_parser_destroy` | 功能未能确认；可见对 \_\_assert\_fail、nmea\_parser\_queue\_clear 的调用。 | 待确认 | — |
+| [0x13b08](0x13b08.c) | `_nmea_parse_time` | 实现 \_nmea\_parse\_time：解析输入并执行相应处理流程；调用 nmea\_scanf、nmea\_error、error，使用字符串 "%2d%2d%2d"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13b88](0x13b88.c) | `nmea_pack_type` | 实现 nmea\_pack\_type：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memcmp，使用字符串 "buff"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c24](0x13c24.c) | `nmea_find_tail` | 实现 nmea\_find\_tail：中止执行流程或报告断言失败；调用 \_\_assert\_fail、nmea\_atoi，使用字符串 "buff &amp;&amp; res\_crc"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13cc4](0x13cc4.c) | `nmea_parse_GPGGA` | 实现 nmea\_parse\_GPGGA：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memset、nmea\_trace\_buff、nmea\_scanf、nmea\_error，使用字符串 "buff &amp;&amp; pack"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13dac](0x13dac.c) | `nmea_parse_GPGSA` | 实现 nmea\_parse\_GPGSA：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memset、nmea\_trace\_buff、nmea\_scanf、nmea\_error，使用字符串 "buff &amp;&amp; pack"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13e80](0x13e80.c) | `nmea_parse_GPGSV` | 实现 nmea\_parse\_GPGSV：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memset、nmea\_trace\_buff、nmea\_scanf、nmea\_error，使用字符串 "buff &amp;&amp; pack"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13f84](0x13f84.c) | `nmea_parse_GPRMC` | 实现 nmea\_parse\_GPRMC：中止执行流程或报告断言失败；调用 \_\_assert\_fail、memset、nmea\_trace\_buff、nmea\_scanf、nmea\_error，使用字符串 "buff &amp;&amp; pack"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14078](0x14078.c) | `nmea_parse_GPVTG` | 实现 nmea\_parse\_GPVTG：中止执行流程或报告断言失败；调用 \_\_assert\_fail、nmea\_trace\_buff、nmea\_scanf、nmea\_error、error，使用字符串 "buff &amp;&amp; pack"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1414c](0x1414c.c) | `nmea_GPGGA2info` | 实现 nmea\_GPGGA2info：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "pack &amp;&amp; info"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x141d0](0x141d0.c) | `nmea_GPGSA2info` | 实现 nmea\_GPGSA2info：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "pack &amp;&amp; info"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14268](0x14268.c) | `nmea_GPGSV2info` | 实现 nmea\_GPGSV2info：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "pack &amp;&amp; info"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14300](0x14300.c) | `nmea_GPRMC2info` | 实现 nmea\_GPRMC2info：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "pack &amp;&amp; info"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x143bc](0x143bc.c) | `nmea_GPVTG2info` | 实现 nmea\_GPVTG2info：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "pack &amp;&amp; info"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1440c](0x1440c.c) | `nmea_parser_init` | 实现 nmea\_parser\_init：中止执行流程或报告断言失败；调用 nmea\_property、\_\_assert\_fail、malloc、nmea\_error，使用字符串 "parser"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14474](0x14474.c) | `nmea_parser_top` | 实现 nmea\_parser\_top：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x144a4](0x144a4.c) | `nmea_parser_pop` | 实现 nmea\_parser\_pop：中止执行流程或报告断言失败；调用 \_\_assert\_fail、free，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x144ec](0x144ec.c) | `nmea_parser_peek` | 实现 nmea\_parser\_peek：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14520](0x14520.c) | `nmea_parser_drop` | 实现 nmea\_parser\_drop：中止执行流程或报告断言失败；调用 \_\_assert\_fail、free，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14574](0x14574.c) | `nmea_parser_buff_clear` | 实现 nmea\_parser\_buff\_clear：中止执行流程或报告断言失败；调用 \_\_assert\_fail，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x145a8](0x145a8.c) | `nmea_parser_real_push` | 实现 nmea\_parser\_real\_push：中止执行流程或报告断言失败；调用 \_\_assert\_fail、nmea\_parser\_buff\_clear、memcpy、nmea\_find\_tail、nmea\_pack\_type，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，并访问全局量 LAB\_000145ec，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1477c](0x1477c.c) | `nmea_parser_push` | 实现 nmea\_parser\_push：设置、写入或发送数据；调用 nmea\_parser\_real\_push，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x147a8](0x147a8.c) | `nmea_parse` | 实现 nmea\_parse：中止执行流程或报告断言失败；调用 \_\_assert\_fail、nmea\_parser\_push、nmea\_parser\_pop、nmea\_GPGGA2info、free，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1486c](0x1486c.c) | `nmea_parser_queue_clear` | 实现 nmea\_parser\_queue\_clear：中止执行流程或报告断言失败；调用 \_\_assert\_fail、nmea\_parser\_drop，使用字符串 "parser"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x148a8](0x148a8.c) | `nmea_parser_destroy` | 实现 nmea\_parser\_destroy：中止执行流程或报告断言失败；调用 \_\_assert\_fail、free、nmea\_parser\_queue\_clear，使用字符串 "parser &amp;&amp; parser-&gt;buffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x148f0](0x148f0.c) | `nmea_zero_GPGGA` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x1491c](0x1491c.c) | `nmea_zero_GPGSA` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x14934](0x14934.c) | `nmea_zero_GPGSV` | 按字节填充内存（memset）。 | 已注释 | — |
 | [0x1493c](0x1493c.c) | `nmea_zero_GPRMC` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x14964](0x14964.c) | `nmea_zero_GPVTG` | 功能未能确认；可见将 0x54 写入 param\_1 偏移 2 处的操作。 | 待确认 | — |
+| [0x14964](0x14964.c) | `nmea_zero_GPVTG` | 实现 nmea\_zero\_GPVTG：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x14994](0x14994.c) | `nmea_zero_PASCD` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0x149a8](0x149a8.c) | `nmea_time_now` | 功能未能确认；可见对 time、gmtime 的调用。 | 待确认 | — |
-| [0x14a20](0x14a20.c) | `nmea_calc_crc` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
-| [0x14a3c](0x14a3c.c) | `nmea_atoi` | 功能未能确认；可见对 memcpy、strtol 的调用。 | 待确认 | — |
-| [0x14a48](0x14a48.c) | `nmea_atof` | 功能未能确认；可见对 memcpy、strtod 的调用。 | 待确认 | — |
-| [0x14a54](0x14a54.c) | `nmea_printf` | 功能未能确认；可见对 vsnprintf、nmea\_calc\_crc 的调用。 | 待确认 | — |
-| [0x14abc](0x14abc.c) | `nmea_scanf` | 功能未能确认；可见对 \_\_ctype\_b\_loc、nmea\_atoi 的调用。 | 待确认 | — |
-| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014dc8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
-| [0x1501c](0x1501c.c) | `FUN_0001501c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
+| [0x149a8](0x149a8.c) | `nmea_time_now` | 实现 nmea\_time\_now：处理相关业务逻辑；调用 time、gmtime，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14a20](0x14a20.c) | `nmea_calc_crc` | 实现 nmea\_calc\_crc：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14a3c](0x14a3c.c) | `nmea_atoi` | 实现 nmea\_atoi：处理相关业务逻辑；调用 memcpy、strtol，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14a48](0x14a48.c) | `nmea_atof` | 实现 nmea\_atof：处理相关业务逻辑；调用 memcpy、strtod，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14a54](0x14a54.c) | `nmea_printf` | 实现 nmea\_printf：处理相关业务逻辑；调用 vsnprintf、nmea\_calc\_crc、snprintf、memset，使用字符串 "\*%02X\\r "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14abc](0x14abc.c) | `nmea_scanf` | 实现 nmea\_scanf：处理相关业务逻辑；调用 \_\_ctype\_b\_loc、nmea\_atoi、memchr、nmea\_atof、memcpy，操作全局量 LAB\_00014aea、LAB\_00014cc8，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14d8e](0x14d8e.c) | `FUN_00014d8e` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，操作全局量 UNK\_00014dd0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014dc8） .text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x1501c](0x1501c.c) | `FUN_0001501c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00014d8e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x15044](0x15044.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

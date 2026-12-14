@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的移除路径（platform_drv_remove），调用 dev_pm_domain_detach。
+// 功能：平台驱动的 remove 包装：调用 platform_driver->remove(pdev)，然后解除设备 PM 域。
 // 名称：platform_drv_remove
 // 地址：0xc0586804
 // 组件：Linux

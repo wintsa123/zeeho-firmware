@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_futex_wake 的调用。
+// 功能：实现 direct_fifo_wakeup：处理相关业务逻辑；调用 direct_futex_wake，读写参数对象字段。
 // 名称：direct_fifo_wakeup
 // 地址：0x176a0
 // 组件：libdirect-1.6.so.0.3.0

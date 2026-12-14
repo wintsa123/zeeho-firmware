@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_new_object、aws_byte_cursor_from_string 的调用。
+// 功能：构造 GetCredentialsForIdentity 请求体 JSON：写入 IdentityId，按需写入可选角色 ARN 字段与 Logins 映射，再序列化追加到输出缓冲。
 // 名称：s_create_get_credentials_for_identity_body_buffer
 // 地址：0x41405a
 // 组件：libaws-cpp-sdk-core.so

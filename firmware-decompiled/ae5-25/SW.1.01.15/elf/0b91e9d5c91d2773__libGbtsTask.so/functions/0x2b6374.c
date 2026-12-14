@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrCmnListSort：复制、移动或整理数据；调用 __stack_chk_fail，操作全局量 LAB_002b63d8，根据条件分支处理，包含循环遍历。
 // 名称：CsrCmnListSort
 // 地址：0x2b6374
 // 组件：libGbtsTask.so

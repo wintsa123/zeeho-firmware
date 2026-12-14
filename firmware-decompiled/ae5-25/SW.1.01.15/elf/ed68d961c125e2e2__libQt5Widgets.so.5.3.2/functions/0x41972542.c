@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapNodeBase::previousNode、QMapDataBase::freeNodeAndRebalance 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMapNodeBase::previousNode、FUN_419724f8、FUN_41970d10、FUN_41970600、QMapDataBase::freeNodeAndRebalance，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41972542
 // 地址：0x41972542
 // 组件：libQt5Widgets.so.5.3.2

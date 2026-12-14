@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_size、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00030ac0、FUN_0009f3a4、avio_size、avio_seek、avio_read，操作全局量 LAB_00030c18，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00030b28
 // 地址：0x30b28
 // 组件：libavformat.so.56.15.102

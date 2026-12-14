@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_BIT_STRING_new、ERR_put_error 的调用。
+// 功能：实现 v2i_ASN1_BIT_STRING：处理相关业务逻辑；调用 ASN1_BIT_STRING_new、ERR_put_error、OPENSSL_sk_num、OPENSSL_sk_value、ERR_add_error_data，使用字符串 "crypto/x509v3/v3_bitst.c"，并访问全局量 LAB_00169c86，根据条件分支处理。
 // 名称：v2i_ASN1_BIT_STRING
 // 地址：0x169c18
 // 组件：libcrypto.so.1.1

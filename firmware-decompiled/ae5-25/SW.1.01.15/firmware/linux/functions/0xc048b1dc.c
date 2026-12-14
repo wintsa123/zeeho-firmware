@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：排空 per-CPU 数组的总入口：数组非空时按是否持锁选择关中断调用 drain_array_locked，再销毁收集的 slab
 // 名称：drain_array.constprop.0
 // 地址：0xc048b1dc
 // 组件：Linux

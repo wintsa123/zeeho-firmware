@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、netdev_master_upper_dev_get 的调用。
+// 功能：处理 RTM_GETSTATS 单设备查询：按 ifindex 查找设备并校验请求的能力/过滤掩码，分配 skb 调用 rtnl_fill_statsinfo 填充，netlink_unicast 回复。
 // 名称：rtnl_stats_get
 // 地址：0xc0634f0c
 // 组件：Linux

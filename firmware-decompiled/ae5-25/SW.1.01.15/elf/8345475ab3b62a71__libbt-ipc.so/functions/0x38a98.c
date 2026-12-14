@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_evt_callback、a2dp_sink_evt_callback 的调用。
+// 功能：Blueware HCI 事件分发主回调：按事件类型分派 HFP/A2DP/AVRCP/SPP/IAP/AAP/HID/PBAP 回调，并处理 HCI 状态变化、地址更新、ACL 连接、配对/加密、查询结果、PIN 码和测试结果等子事件。
 // 名称：FUN_00038a98
 // 地址：0x38a98
 // 组件：libbt-ipc.so

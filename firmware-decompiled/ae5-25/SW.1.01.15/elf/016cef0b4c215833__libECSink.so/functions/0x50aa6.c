@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBas…：复制、移动或整理数据；调用 std::allocator<std::shared_ptr<OALServiceBase> > >、std::allocator<std::shared_ptr<OALServiceBase>>>、std::move_iterator<std::shared_ptr<OALSer…
 // 名称：__uninitialized_move_if_noexcept_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>
 // 地址：0x50aa6
 // 组件：libECSink.so

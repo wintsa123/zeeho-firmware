@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECVariant 中触摸事件数据类型的 type() 实现，返回该类型运行时信息。
 // 名称：type
 // 地址：0x6aabc
 // 组件：libECSDKFramework.so

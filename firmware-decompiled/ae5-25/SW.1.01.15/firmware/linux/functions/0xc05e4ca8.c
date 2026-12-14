@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 0xd8 处的操作。
+// 功能：为输入设备设置软件自动重复定时器，按设备 delay/period 配置重复上报。
 // 名称：input_enable_softrepeat
 // 地址：0xc05e4ca8
 // 组件：Linux

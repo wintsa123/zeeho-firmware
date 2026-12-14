@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_remove_pack、HintPreloadData 的调用。
+// 功能：从协议钩子注销packet socket：__dev_remove_pack后synchronize_net，并更新fanout与promisc计数。
 // 名称：__unregister_prot_hook
 // 地址：0xc06c19b8
 // 组件：Linux

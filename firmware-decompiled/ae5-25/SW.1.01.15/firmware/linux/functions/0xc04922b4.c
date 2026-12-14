@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_file_llseek_size 的调用。
+// 功能：固定大小设备的 llseek：仅允许 SEEK_SET/SEEK_CUR（whence<2），调用 generic_file_llseek_size 并传入固定文件大小
 // 名称：fixed_size_llseek
 // 地址：0xc04922b4
 // 组件：Linux

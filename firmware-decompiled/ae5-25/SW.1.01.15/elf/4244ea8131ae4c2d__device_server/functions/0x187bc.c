@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、service_utils::MessageQueue::start 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::Mutex::lock、service_utils::MessageQueue::start、FUN_0001a10c、__android_log_print、android::Mutex::Autolock::~Autolock，使用字符串 "DeviceManagerImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000187bc
 // 地址：0x187bc
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index 的调用。
+// 功能：比较fib_config与fib_nh是否匹配：核对下一跳设备索引、网关、源地址等字段，用于复用已有fib_info。
 // 名称：fib_nh_match
 // 地址：0xc067e15c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xf0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000d58fc、FUN_000d58ac、FUN_000caca2、FUN_000257a0、FUN_000ca8cc，使用字符串 "connect"，并访问全局量 LAB_000d21cc_1，读写参数对象字段。
 // 名称：FUN_000cdf82
 // 地址：0xcdf82
 // 组件：wpa_supplicant

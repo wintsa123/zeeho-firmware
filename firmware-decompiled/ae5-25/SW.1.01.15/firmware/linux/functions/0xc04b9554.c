@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：初始化 fsnotify mark：将 mark 结构清零 0x2c 字节，设置 free_mark 回调指针和初始引用计数 1
 // 名称：fsnotify_init_mark
 // 地址：0xc04b9554
 // 组件：Linux

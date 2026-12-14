@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、sp 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00017c9c、FUN_00017d80、FUN_00018c90、pthread_mutex_destroy、FUN_00019d0c，使用字符串 "NetworkManagerImpl"，并访问全局量 PTR_FUN_00019df8_1_0003e0c0，根据条件分支处理。
 // 名称：FUN_00019d28
 // 地址：0x19d28
 // 组件：networkmanager

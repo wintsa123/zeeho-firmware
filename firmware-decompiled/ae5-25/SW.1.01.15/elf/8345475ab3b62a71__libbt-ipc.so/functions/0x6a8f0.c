@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_add_event_handler、rfcomm_register_service 的调用。
+// 功能：初始化 HFP HF：保存配置与能力参数，注册 HCI 事件处理器、RFCOMM 服务通道及 SCO 数据处理回调。
 // 名称：lib_hfp_hf_init
 // 地址：0x6a8f0
 // 组件：libbt-ipc.so

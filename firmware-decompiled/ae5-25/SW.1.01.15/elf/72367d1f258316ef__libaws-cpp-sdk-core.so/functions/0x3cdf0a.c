@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets 的调用。
+// 功能：为 std::string→std::string 分配新的桶数组（数量 n 个 _Hashtable_node_base 指针），使用节点分配器的 rebind 版本；返回桶数组首地址。
 // 名称：_M_allocate_buckets
 // 地址：0x3cdf0a
 // 组件：libaws-cpp-sdk-core.so

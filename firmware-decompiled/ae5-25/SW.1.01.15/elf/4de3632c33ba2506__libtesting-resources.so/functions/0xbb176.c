@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 this + 0x3c 处的函数指针间接调用。
+// 功能：若套件定义了 TearDownTestSuite 钩子则调用它。
 // 名称：RunTearDownTestSuite
 // 地址：0xbb176
 // 组件：libtesting-resources.so

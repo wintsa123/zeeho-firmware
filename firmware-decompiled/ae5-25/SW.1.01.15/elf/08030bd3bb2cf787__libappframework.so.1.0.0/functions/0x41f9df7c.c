@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate 的调用。
+// 功能：QArrayData 释放：先按 8 字节步长析构 QVector 元素，再按 4 字节对齐释放数据块。
 // 名称：FUN_41f9df7c
 // 地址：0x41f9df7c
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __libc_scratch_buffer_grow：处理相关业务逻辑；调用 free、coprocessor_movefromRt、malloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__libc_scratch_buffer_grow
 // 地址：0x41dc93e0
 // 组件：libc-2.30.so

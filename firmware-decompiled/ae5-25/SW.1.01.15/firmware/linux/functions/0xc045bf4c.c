@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fmeter_update 的调用。
+// 功能：cpuset 的 read_u64 文件回调：按文件类型枚举（+0x40 的 switch）读取 cpuset 对应标志/字段并通过指针返回，非法类型走 UDF。
 // 名称：cpuset_read_u64
 // 地址：0xc045bf4c
 // 组件：Linux

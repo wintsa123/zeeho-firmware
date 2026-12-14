@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecdh_check 的调用。
+// 功能：实现 ECDH_compute_key：处理相关业务逻辑；调用 ecdh_check，根据条件分支处理，返回处理结果。
 // 名称：ECDH_compute_key
 // 地址：0x20bec8
 // 组件：libECSDK.so

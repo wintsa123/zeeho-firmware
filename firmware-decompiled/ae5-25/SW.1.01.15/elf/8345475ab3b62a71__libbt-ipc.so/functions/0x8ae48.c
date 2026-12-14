@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_FreeBinaryDelayEstimator 的调用。
+// 功能：释放延迟估计句柄及其近端谱历史缓冲。
 // 名称：WebRtc_FreeDelayEstimator
 // 地址：0x8ae48
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：匿名 pipe 缓冲区释放：若页引用计数为 1 且 pipe->tmp_page 为空，则把页缓存到 pipe->tmp_page 供复用；否则递减引用计数并在归零时通过 __put_page 释放。
 // 名称：anon_pipe_buf_release
 // 地址：0xc04975e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00343098、FUN_00342226。
+// 功能：通用 std::_Any_data 到 lambda 对象的取值辅助：调用 FUN_003431de/FUN_003431f6 从 Any_data 中取得保存的回调地址。
 // 名称：FUN_00342c88
 // 地址：0x342c88
 // 组件：libaws-cpp-sdk-core.so

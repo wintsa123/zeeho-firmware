@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::screens、QScreen::geometry 的调用。
+// 功能：实现 screenGeometry：处理相关业务逻辑；调用 QDesktopWidget::screenGeometry、QGuiApplication::screens、QScreen::geometry、FUN_418928f6，操作全局量 LAB_4189234c、LAB_41892366，根据条件分支处理，读写参数对象字段。
 // 名称：screenGeometry
 // 地址：0x41892324
 // 组件：libQt5Widgets.so.5.3.2

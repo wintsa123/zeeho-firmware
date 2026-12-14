@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、module_put 的调用。
+// 功能：减少 MTD 使用计数并释放设备：计数递减到负数触发内核 BUG/警告，调用驱动的 _put_device 回调并 module_put 释放模块引用。
 // 名称：__put_mtd_device
 // 地址：0xc05a8884
 // 组件：Linux

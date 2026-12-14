@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo RightOperator 中可见请求重绘。
+// 功能：RideDataInfo::RightOperator：打印 Key_Enter 日志；当 m_noBoundFlag、m_serviceExpireFlag 均为 0 时，若 this[0xd8]==0：配置字 0x19 bit1 置位则直接 requestData，否则在 this+0x68 非 0 时 requestData，并把 this+0x68 置 1、刷新界面；若 this[0xd8]!=0 则打印 m_loadingFlag 日志；标志非 0 时打印两标志日志后返回。
 // 名称：RightOperator
 // 地址：0x12d790
 // 组件：libdashclustoractivity.so

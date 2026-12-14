@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、pthread_getaffinity_np 的调用。
+// 功能：实现 omp_get_num_procs：查询、读取或获取所需数据；调用 pthread_self、pthread_getaffinity_np、__sched_cpucount、sysconf，操作全局量 DAT_00042498、DAT_0004243c，根据条件分支处理，返回处理结果。
 // 名称：omp_get_num_procs
 // 地址：0x25cb0
 // 组件：libgomp.so.1.0.0

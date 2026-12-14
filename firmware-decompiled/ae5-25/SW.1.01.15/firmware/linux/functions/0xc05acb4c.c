@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、add_wait_queue 的调用。
+// 功能：擦除并写入闪存块：初始化等待队列，构造 erase_info 调用 mtd_erase 等待完成，再调用 mtd_write 写入数据。
 // 名称：erase_write
 // 地址：0xc05acb4c
 // 组件：Linux

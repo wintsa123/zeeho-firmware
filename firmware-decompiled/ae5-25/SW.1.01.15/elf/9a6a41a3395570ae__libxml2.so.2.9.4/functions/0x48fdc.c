@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlEncodeAttributeEntities、xmlEncodeEntitiesReentrant 的调用。
+// 功能：实现 xmlNodeListGetString：查询、读取或获取所需数据；调用 xmlEncodeAttributeEntities、xmlEncodeEntitiesReentrant、xmlStrcat、xmlGetDocEntity、xmlStrncat，操作全局量 LAB_00049036、LAB_0004906e，根据条件分支处理，包含循环遍历。
 // 名称：xmlNodeListGetString
 // 地址：0x48fdc
 // 组件：libxml2.so.2.9.4

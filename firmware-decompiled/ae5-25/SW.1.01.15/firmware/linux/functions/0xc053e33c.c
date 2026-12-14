@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：从用户空间复制字符串并解析为 unsigned int，复制失败或解析失败返回对应错误码。
 // 名称：kstrtouint_from_user
 // 地址：0xc053e33c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：cryptodev 异步任务例程：加锁检查 todo 队列，取出待处理请求并调用 crypto_run 执行，打印错误/唤醒等待队列等待完成的调用者，最后解锁。
 // 名称：cryptask_routine
 // 地址：0xc05128a0
 // 组件：Linux

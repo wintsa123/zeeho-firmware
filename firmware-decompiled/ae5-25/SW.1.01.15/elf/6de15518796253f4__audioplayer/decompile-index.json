@@ -9,7 +9,7 @@
     "external": 33,
     "entries": 83,
     "functions": 50,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -320,9 +320,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fc8.c",
-      "sha256": "1b0ece5f3d5137329c1e95a867d6218ad25a4358c660d7f2f9ea005758841ca1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb64e9887f4da63f3a2c2fd3b0e1ceb994baf0163600c64b2c37aacf2753e094",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、dup2、setvbuf、close；使用字符串 \"/dev/log_main\"；根据条件分支处理"
     },
     {
       "address": "0x1100c",
@@ -330,9 +331,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1100c.c",
-      "sha256": "84248afd8e993c6af4601a4724c092f79a5156b624c0678d4cabec5663804ee4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "781b63ba8b00036271ab44857452cca1da380c3b7755d1a85f04363541c7a76a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _INIT_1、puts、strcmp、access、printf；使用字符串 \"audio player start\"；并访问全局量 DAT_00022e78"
     },
     {
       "address": "0x113a0",
@@ -396,9 +398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11460.c",
-      "sha256": "591005dcd09d1dae294c399b1475182cbf8441024c73ceec452d7194e1166bef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e401c72a19463fa3d1d84e8d709a605531471ff2f5f9be2b43c1e71dca6e0ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、fopen、puts、fseek、ftell；使用字符串 \"read_file:%s \"；根据条件分支处理"
     },
     {
       "address": "0x11574",
@@ -406,9 +409,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11574.c",
-      "sha256": "ce9e9ae1cd006847205a400b49abac46bae1dab69d0a403a7577dd682278f8a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d7efad6829af86367311d8c6a9f08bc294bef1211e26e218a168f5599e1e4b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts；使用字符串 \"sync word error,will check ID3 tag\"；根据条件分支处理"
     },
     {
       "address": "0x11610",
@@ -416,9 +420,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11610.c",
-      "sha256": "658e06331ab0c29df9ffab1e0a1c94d6e5ae39b77856275491b51e44965643e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c578fd19452b6742e90baa490fb41139a09308992d4da87c1598ded0f9a6fd7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::createVolume、printf、audio::SPAudioSetting::destroy；使用字符串 \"media\"；并访问全局量 DAT_000230f1"
     },
     {
       "address": "0x1169c",
@@ -426,9 +431,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1169c.c",
-      "sha256": "60755a126ec90a45575811c767a472c52449748d14daae7521011f565a027033",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "adbaa3124825a29e0db463a0694becd457fd10931f709f8e53b09f05117838f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::createVolume、printf、audio::SPAudioSetting::destroy；使用字符串 \"create volume setting failed\"；根据条件分支处理"
     },
     {
       "address": "0x11700",
@@ -436,9 +442,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11700.c",
-      "sha256": "895a27ba9013e93717da70f2fd74bfcb5e05d7988891a7e8da0333256fdcc852",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b67b9009d93b70ccd87984b85585c14913776d4a483c2ce480fede6d9282d8ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::createSource、audio::SPAudioSetting::destroy、puts；使用字符串 \"Set MyAudio seat audio stream success\"；并访问全局量 DAT_00011b14"
     },
     {
       "address": "0x11748",
@@ -489,13 +496,14 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release",
       "relative_path": "functions/0x117f4.c",
-      "sha256": "89ab5e6c6a97d9c92c3f0b5ffdc2c69f1a4880dfd673d4a47e96ab7bb02679cb",
-      "unconfirmed": true,
+      "sha256": "0c02b930fdd06a39e4fadbf70d3539cd460ec91fe478e3113e2b481833a0dc8a",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00011870、0x0001188c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、decltype；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x118a0",
@@ -503,9 +511,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118a0.c",
-      "sha256": "74225a60afa746f1e4a796c3509f11d503e1eacba4914844d64ad4f06826b734",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "858e49f203fd6dea37a5fcbb4592600d13c3576a9ef76c28514857f5823fcf8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x118e4",

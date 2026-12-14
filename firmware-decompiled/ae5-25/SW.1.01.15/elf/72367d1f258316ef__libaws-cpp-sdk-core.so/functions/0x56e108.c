@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcmp 的调用。
+// 功能：比较两个 aws_string：先校验非空参数对应的字符串有效，两指针相同返回0，任一为空按空值顺序返回-1或1；否则用 memcmp 比较两者公共长度部分，前缀相等时按长度决定大小（较短者在前），返回比较结果。
 // 名称：aws_string_compare
 // 地址：0x56e108
 // 组件：libaws-cpp-sdk-core.so

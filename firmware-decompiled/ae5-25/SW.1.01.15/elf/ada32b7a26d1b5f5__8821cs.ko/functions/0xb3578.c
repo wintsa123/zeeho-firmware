@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_macid_is_used、rtw_macid_is_bmc 的调用。
+// 功能：实现 rtl8821c_ra_info_dump：输出日志或调试信息；调用 rtw_macid_is_used、rtw_macid_is_bmc、dump_sta_info、printk、seq_printf，使用字符串 "rate_mask2:0x%08x, rate_mask1:0x%08x "，根据条件分支处理，包含循环遍历。
 // 名称：rtl8821c_ra_info_dump
 // 地址：0xb3578
 // 组件：8821cs.ko

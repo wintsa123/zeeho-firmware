@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::activeModalWidget、QApplication::activePopupWidget 的调用。
+// 功能：实现 tryModalHelper：处理相关业务逻辑；调用 QApplicationPrivate::tryModalHelper、QApplication::activeModalWidget、QApplication::activePopupWidget、QWidget::window、isBlockedByModal，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：tryModalHelper
 // 地址：0x41870260
 // 组件：libQt5Widgets.so.5.3.2

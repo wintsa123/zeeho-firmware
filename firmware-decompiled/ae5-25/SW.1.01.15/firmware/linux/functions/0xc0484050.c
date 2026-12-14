@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range、find_vm_area 的调用。
+// 功能：分配清零且可映射给用户的 vmalloc 内存：调用 __vmalloc_node_range，指定对齐/范围、GFP_KERNEL|__GFP_ZERO 与 PAGE_KERNEL，并设置 VM_USERMAP 标志。
 // 名称：vmalloc_user
 // 地址：0xc0484050
 // 组件：Linux

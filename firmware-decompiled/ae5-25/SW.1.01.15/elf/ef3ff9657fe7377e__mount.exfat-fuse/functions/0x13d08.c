@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00013c28、FUN_000135f4、FUN_0001304e、SBORROW4、FUN_000149c0，使用字符串 "attempted to shrink uncached directory"，并访问全局量 LAB_00013d24，根据条件分支处理。
 // 名称：FUN_00013d08
 // 地址：0x13d08
 // 组件：mount.exfat-fuse

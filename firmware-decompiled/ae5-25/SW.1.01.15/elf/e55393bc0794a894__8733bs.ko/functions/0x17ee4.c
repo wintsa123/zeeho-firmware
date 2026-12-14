@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_mi_status、printk 的调用。
+// 功能：实现 dump_adapters_status：输出日志或调试信息；调用 dump_mi_status、printk、rtw_hal_get_port、rtw_get_op_class_by_chbw、rtw_chk_miracast_mode，使用字符串 "%s%sRTW: [AP] p0 tsf sync port = %d "，并访问全局量 LAB_00018034，根据条件分支处理。
 // 名称：dump_adapters_status
 // 地址：0x17ee4
 // 组件：8733bs.ko

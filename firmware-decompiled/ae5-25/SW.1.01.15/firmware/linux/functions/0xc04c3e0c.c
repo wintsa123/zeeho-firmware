@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、kill_anon_super 的调用。
+// 功能：proc_kill_sb：卸载 proc 超级块；取 sb->s_fs_info 的 pid_namespace，若已建立 proc_self 与 proc_thread_self 的 dentry 则分别 dput 释放，最后 kill_anon_super 释放匿名超级块。
 // 名称：proc_kill_sb
 // 地址：0xc04c3e0c
 // 组件：Linux

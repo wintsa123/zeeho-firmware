@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrBtScAuthoriseExtIndSerFree：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScAuthoriseExtIndSerFree
 // 地址：0x249fd0
 // 组件：libGbtsTask.so

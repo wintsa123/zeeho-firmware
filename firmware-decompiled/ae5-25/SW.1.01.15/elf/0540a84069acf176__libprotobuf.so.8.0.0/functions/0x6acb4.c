@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::Mutex::AssertHeld、DescriptorBuilder::DescriptorBuilder 的调用。
+// 功能：实现 BuildFileFromDatabase：处理相关业务逻辑；调用 google::protobuf::DescriptorPool::BuildFileFromDatabase、internal::Mutex::AssertHeld、DescriptorBuilder::DescriptorBuilder、DescriptorBuilder::BuildFile、DescriptorBuilder::~DescriptorBuilder，返回处理结果。
 // 名称：BuildFileFromDatabase
 // 地址：0x6acb4
 // 组件：libprotobuf.so.8.0.0

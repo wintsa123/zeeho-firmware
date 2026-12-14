@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：H1 出站流任务主体：取下一个流并判断编码器是否在等 chunk，若可写则从通道消息池申请最大写消息，调用 aws_h1_encoder_process 编码头部/正文并发送到下游，编码完重新调度直到无流可发
 // 名称：FUN_0042b644
 // 地址：0x42b644
 // 组件：libaws-cpp-sdk-core.so

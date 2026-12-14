@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：JSON 代理结果转换：将 HTTP Outcome 移动为 AmazonWebServiceResult<JsonValue> 的 Outcome 返回。
 // 名称：FUN_0039c174
 // 地址：0x39c174
 // 组件：libaws-cpp-sdk-core.so

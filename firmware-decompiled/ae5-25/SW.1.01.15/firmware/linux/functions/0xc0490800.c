@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、notify_change 的调用。
+// 功能：修改文件属主/属组的通用实现：构造 iattr 的 uid/gid 与 ATTR_* 标志，上写锁 inode，notify_change 提交，处理 ACL 清理与 fsnotify 属性事件
 // 名称：chown_common
 // 地址：0xc0490800
 // 组件：Linux

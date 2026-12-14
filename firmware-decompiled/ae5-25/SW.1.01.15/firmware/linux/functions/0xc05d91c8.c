@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、DataSynchronizationBarrier 的调用。
+// 功能：端点 11 批量 OUT 处理：尝试获取端点锁，按 DMA 模式或 PIO 模式调用 sp_ep11_bulkout 搬运数据，并检查控制器状态位决定重试或置中断标志。
 // 名称：ep11_handle.part.0
 // 地址：0xc05d91c8
 // 组件：Linux

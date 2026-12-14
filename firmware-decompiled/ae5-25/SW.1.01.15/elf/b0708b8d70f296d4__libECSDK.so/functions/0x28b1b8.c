@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + LCHAR 处的函数指针间接调用。
+// 功能：实现 sgetn：处理相关业务逻辑；调用 std::wstreambuf::sgetn，读写参数对象字段，返回处理结果，反编译提示：通过 *param_1 + LCHAR 处的函数指针间接调用。
 // 名称：sgetn
 // 地址：0x28b1b8
 // 组件：libECSDK.so

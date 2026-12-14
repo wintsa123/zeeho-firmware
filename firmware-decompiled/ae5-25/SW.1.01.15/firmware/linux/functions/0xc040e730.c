@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：导出任务寄存器快照：从 task->thread.regs 附近复制 0x48 字节到输出缓冲并返回 1
 // 名称：dump_task_regs
 // 地址：0xc040e730
 // 组件：Linux

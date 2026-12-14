@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：向用户态发送 SA 事件通知：构造 netlink 事件 skb、填状态信息并多播/单播。
 // 名称：xfrm_send_state_notify
 // 地址：0xc069287c
 // 组件：Linux

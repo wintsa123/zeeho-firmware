@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、release_sock 的调用。
+// 功能：自动绑定本地端口：加锁后若尚未绑定端口则调用协议 get_port 分配，失败返回 -EADDRINUSE，成功后把端口按网络序写入套接字字段。
 // 名称：inet_autobind
 // 地址：0xc067a0f0
 // 组件：Linux

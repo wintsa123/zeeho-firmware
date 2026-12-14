@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、apply_workqueue_attrs_locked 的调用。
+// 功能：应用新的工作队列属性：获取 wq 锁后调用 apply_workqueue_attrs_locked，再解锁并返回错误码。
 // 名称：apply_workqueue_attrs
 // 地址：0xc042d194
 // 组件：Linux

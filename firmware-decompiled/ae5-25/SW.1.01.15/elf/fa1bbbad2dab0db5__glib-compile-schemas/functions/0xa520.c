@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_hash_table_new_full 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_hash_table_new_full、FUN_0000a608、FUN_0000a754，根据条件分支处理，返回处理结果。
 // 名称：FUN_0000a520
 // 地址：0xa520
 // 组件：glib-compile-schemas

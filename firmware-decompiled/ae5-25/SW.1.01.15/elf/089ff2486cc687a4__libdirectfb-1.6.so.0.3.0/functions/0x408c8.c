@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、fusion_object_catch 的调用。
+// 功能：实现 PreLockBuffer2：执行同步、等待或加解锁操作；调用 DirectFB::ISurface_Requestor::PreLockBuffer2、fusion_call_execute3、fusion_object_catch、direct_messages_derror、CoreSurface_Call，使用字符串 "%s: Catching allocation by ID %u failed! "，根据条件分支处理，读写参数对象字段。
 // 名称：PreLockBuffer2
 // 地址：0x408c8
 // 组件：libdirectfb-1.6.so.0.3.0

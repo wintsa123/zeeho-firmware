@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：为指定 MAC 设置按 profile 位图控制的连接拒绝规则，返回底层调用是否非零。
 // 名称：BTIMPL_SetDenyConnection
 // 地址：0x3b808
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_once 的调用。
+// 功能：实现 gcoOS_GetTLS：查询、读取或获取所需数据；调用 pthread_getspecific、pthread_mutex_lock、FUN_00037e14、pthread_once、FUN_00036e34，操作全局量 DAT_000757a0、DAT_000554d4，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_GetTLS
 // 地址：0x365a8
 // 组件：libGAL.so

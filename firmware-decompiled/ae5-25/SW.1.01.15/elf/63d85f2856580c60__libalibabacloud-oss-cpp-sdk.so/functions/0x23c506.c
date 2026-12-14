@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::move_iterator<unsigned_int*>,unsigned_int*>：清理、释放相关资源或注销对象；调用 __uninit_copy<std::move_iterator<unsigned int*>, unsigned int*>、copy<std::move_iterator<unsigned_int*>,unsigned_int*>。
 // 名称：__uninit_copy<std::move_iterator<unsigned_int*>,unsigned_int*>
 // 地址：0x23c506
 // 组件：libalibabacloud-oss-cpp-sdk.so

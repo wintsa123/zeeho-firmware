@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindowStateChangeEvent::QWindowStateChangeEvent、QCoreApplication::sendEvent 的调用。
+// 功能：实现 overrideWindowState：处理相关业务逻辑；调用 QWidget::overrideWindowState、QWindowStateChangeEvent::QWindowStateChangeEvent、QCoreApplication::sendEvent、QWindowStateChangeEvent::~QWindowStateChangeEvent，返回处理结果。
 // 名称：overrideWindowState
 // 地址：0x41886440
 // 组件：libQt5Widgets.so.5.3.2

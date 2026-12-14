@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_memcpy、nl_ticks2us 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004b928、nla_memcpy、nl_ticks2us、FUN_00050854、VectorSignedToFloat，操作全局量 DAT_000724ac，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00044e38
 // 地址：0x44e38
 // 组件：libnl-route-3.so.200.26.0

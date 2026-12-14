@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：初始化 HID 报告结构：按类型设置 report->type，填充 id 字段。
 // 名称：hid_get_report
 // 地址：0xc06054d4
 // 组件：Linux

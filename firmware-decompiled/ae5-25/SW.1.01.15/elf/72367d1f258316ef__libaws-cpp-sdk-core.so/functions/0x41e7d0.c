@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：对大端字节缓冲做常量时间加一：从末字节向前计算进位并写回，进位在整段内传播。
 // 名称：aws_be_bytes_add_one_constant_time
 // 地址：0x41e7d0
 // 组件：libaws-cpp-sdk-core.so

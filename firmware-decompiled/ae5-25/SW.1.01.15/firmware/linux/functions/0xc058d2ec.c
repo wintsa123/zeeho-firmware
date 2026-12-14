@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：devres 匹配函数：比较 regmap 的 dev 与请求设备，并按名称匹配。
 // 名称：dev_get_regmap_match
 // 地址：0xc058d2ec
 // 组件：Linux

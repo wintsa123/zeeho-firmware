@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_scan_abort、rtw_join_abort_timeout 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 rtw_scan_abort、rtw_join_abort_timeout、LeaveAllPowerSaveMode、rtw_disassoc_cmd、printk，使用字符串 "%s%sRTW: %s...call rtw_indicate_disconnect "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007c7dc
 // 地址：0x7c7dc
 // 组件：8821cs.ko

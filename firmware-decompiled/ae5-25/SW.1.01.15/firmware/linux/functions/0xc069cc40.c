@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：向 netlink 写入 IPv6 地址缓存生存期属性：把 preferred/valid 从秒换算为厘秒并 nla_put 16 字节。
 // 名称：put_cacheinfo
 // 地址：0xc069cc40
 // 组件：Linux

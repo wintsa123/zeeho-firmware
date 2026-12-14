@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_dup、OPENSSL_sk_num 的调用。
+// 功能：实现 SSL_set_ciphersuites：设置、写入或发送数据；调用 FUN_00030564、OPENSSL_sk_dup、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_delete，操作全局量 LAB_0003496c_1，根据条件分支处理，包含循环遍历。
 // 名称：SSL_set_ciphersuites
 // 地址：0x305d4
 // 组件：libssl.so.1.1

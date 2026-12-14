@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、String8 的调用。
+// 功能：实现 getPathDir：查询、读取或获取所需数据；调用 android::String8::getPathDir、strrchr、String8，根据条件分支处理，返回处理结果。
 // 名称：getPathDir
 // 地址：0x1c7e0
 // 组件：libutils.so

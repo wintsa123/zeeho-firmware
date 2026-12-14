@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_txpwr_tpc_settings：输出日志或调试信息；调用 printk、DISABLE、seq_printf、MANUAL、d，使用字符串 "%s%sRTW: mode:DISABLE(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_txpwr_tpc_settings
 // 地址：0xa3598
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_increment_read_window 的调用。
+// 功能：为槽位设置处理程序，替换旧处理程序并触发读窗口调整
 // 名称：aws_channel_slot_set_handler
 // 地址：0x45383a
 // 组件：libaws-cpp-sdk-core.so

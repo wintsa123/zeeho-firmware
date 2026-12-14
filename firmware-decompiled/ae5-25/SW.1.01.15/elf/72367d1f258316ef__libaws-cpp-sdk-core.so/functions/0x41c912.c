@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_destroy 的调用。
+// 功能：重置 X.509 请求上下文状态：清零错误码等字段并销毁已有的 HTTP 请求消息。
 // 名称：FUN_0041c912
 // 地址：0x41c912
 // 组件：libaws-cpp-sdk-core.so

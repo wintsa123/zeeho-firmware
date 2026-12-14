@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_is_uart_logcat 的调用。
+// 功能：实现 bt_vendor_tx_mct：处理相关业务逻辑；调用 driver_get_log_level、fprintf、driver_is_uart_logcat、print_time、snprintf，使用字符串 "[GOC-E] %s channel:%d error%s"，并访问全局量 DAT_0013135c，根据条件分支处理。
 // 名称：bt_vendor_tx_mct
 // 地址：0x29774
 // 组件：libGbtsDriver.so

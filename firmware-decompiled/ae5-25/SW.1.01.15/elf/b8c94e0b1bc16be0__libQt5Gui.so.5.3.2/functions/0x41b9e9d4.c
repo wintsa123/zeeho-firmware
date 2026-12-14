@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion、detach 的调用。
+// 功能：实现 united：处理相关业务逻辑；调用 QRegion::united、FUN_41b9ce14、FUN_41ba0018、FUN_41ba0182、FUN_41ba01d2，操作全局量 LAB_41b9e9ec、LAB_41b9ea5c，根据条件分支处理，返回处理结果。
 // 名称：united
 // 地址：0x41b9e9d4
 // 组件：libQt5Gui.so.5.3.2

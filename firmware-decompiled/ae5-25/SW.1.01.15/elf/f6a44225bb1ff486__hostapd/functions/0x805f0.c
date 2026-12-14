@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000338a0、FUN_0007fda8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000338a0、FUN_0007fda8，使用字符串 "DFS-PRE-CAC-EXPIRED freq=%d ht_enabled=%d cha…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000805f0
 // 地址：0x805f0
 // 组件：hostapd

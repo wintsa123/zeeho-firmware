@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 __relocate_a_1<AlibabaCloud::OSS::InventoryOptionalField,AlibabaCloud::OSS::InventoryOptionalField>：处理相关业务逻辑；调用 memmove，根据条件分支处理，读写参数对象字段。
 // 名称：__relocate_a_1<AlibabaCloud::OSS::InventoryOptionalField,AlibabaCloud::OSS::InventoryOptionalField>
 // 地址：0x1ea478
 // 组件：libalibabacloud-oss-cpp-sdk.so

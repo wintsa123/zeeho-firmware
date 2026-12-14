@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 remainingTime：处理相关业务逻辑；调用 QEventDispatcherUNIX::remainingTime，操作全局量 LAB_414d34cc，读写参数对象字段，返回处理结果。
 // 名称：remainingTime
 // 地址：0x415b8b78
 // 组件：libQt5Core.so.5.3.2

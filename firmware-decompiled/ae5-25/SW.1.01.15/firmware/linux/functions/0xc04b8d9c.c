@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：减少 fsnotify group 引用计数：计数归零时调用 group 的 free_group 回调（ops+4）并 kfree 释放 group 对象
 // 名称：fsnotify_put_group
 // 地址：0xc04b8d9c
 // 组件：Linux

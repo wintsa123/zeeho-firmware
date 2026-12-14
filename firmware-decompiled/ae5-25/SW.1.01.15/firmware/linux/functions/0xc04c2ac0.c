@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_partial_swap_usage 的调用。
+// 功能：smaps_pte_hole：smaps 对空洞区间做 shmem 换出统计；从 vma->vm_file 取 address_space 调用 shmem_partial_swap_usage 计算部分换出页数，并累加到 smaps 统计块的 0x24 字段。
 // 名称：smaps_pte_hole
 // 地址：0xc04c2ac0
 // 组件：Linux

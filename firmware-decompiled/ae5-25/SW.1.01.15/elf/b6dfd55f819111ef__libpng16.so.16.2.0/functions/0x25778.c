@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000256e0。
+// 功能：实现 png_write_chunk_start：初始化、分配或创建对象并建立所需关联；调用 FUN_000256e0。
 // 名称：png_write_chunk_start
 // 地址：0x25778
 // 组件：libpng16.so.16.2.0

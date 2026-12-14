@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_mem_buf、PEM_read_bio_PrivateKey 的调用。
+// 功能：实现 pair_record_generate_keys_and_certs：处理相关业务逻辑；调用 BIO_new_mem_buf、PEM_read_bio_PrivateKey、BIO_free、PEM_read_bio_RSAPublicKey、debug_info_real，使用字符串 "pair_record_generate_keys_and_certs"，并访问全局量 DAT_00024a26，根据条件分支处理。
 // 名称：pair_record_generate_keys_and_certs
 // 地址：0x18650
 // 组件：libimobiledevice.so

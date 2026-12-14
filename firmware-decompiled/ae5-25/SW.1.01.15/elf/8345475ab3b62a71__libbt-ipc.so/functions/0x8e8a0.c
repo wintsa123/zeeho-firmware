@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_MemSetW32 的调用。
+// 功能：清零 32 位数组并返回元素个数。
 // 名称：WebRtcSpl_ZerosArrayW32
 // 地址：0x8e8a0
 // 组件：libbt-ipc.so

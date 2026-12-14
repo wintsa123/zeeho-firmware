@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取本机蓝牙名称，输出缓冲区长度上限被限制为 30 字节。
 // 名称：BTIMPL_GetLocalName
 // 地址：0x3bdcc
 // 组件：libbluetoothmodule.so

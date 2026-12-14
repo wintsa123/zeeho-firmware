@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vrev、CAST_decrypt 的调用。
+// 功能：实现 CAST_ecb_encrypt：转换、编码或序列化数据；调用 vrev、CAST_decrypt、CAST_encrypt，根据条件分支处理。
 // 名称：CAST_ecb_encrypt
 // 地址：0x9868c
 // 组件：libcrypto.so.1.1

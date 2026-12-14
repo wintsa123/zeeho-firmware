@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_writepage_free.constprop.0），调用 __free_pages、fuse_file_put。
+// 功能：释放写页请求临时资源：逐页 __free_pages 释放为写请求复制的页数组，并在存在临时文件引用时调用 fuse_file_put 释放。
 // 名称：fuse_writepage_free.constprop.0
 // 地址：0xc04e4860
 // 组件：Linux

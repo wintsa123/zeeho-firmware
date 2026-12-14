@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_wait_for_cmd 的调用。
+// 功能：实现 mmc_set_relative_addr：设置、写入或发送数据；调用 memset、software_udf、mmc_wait_for_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_set_relative_addr
 // 地址：0x15558
 // 组件：mmc_core.ko

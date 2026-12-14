@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_set1_ias、cms_set1_keyid 的调用。
+// 功能：实现 cms_set1_SignerIdentifier：设置、写入或发送数据；调用 cms_set1_ias、cms_set1_keyid、ERR_put_error，使用字符串 "cms_sd.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cms_set1_SignerIdentifier
 // 地址：0x21893c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：QList<_BTAddr> 的写时复制入口：共享引用计数大于 1 时调用 detach_helper 复制数据。
 // 名称：detach
 // 地址：0x372e0
 // 组件：libbluetoothmodule.so

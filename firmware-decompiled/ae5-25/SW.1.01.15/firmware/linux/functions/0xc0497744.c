@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：对两个 pipe 的互斥锁按地址顺序加锁：同一管道只加一次，不同管道先小后大依次加锁，用于 splice/tee 等跨管道操作防止锁顺序反转死锁。
 // 名称：pipe_double_lock
 // 地址：0xc0497744
 // 组件：Linux

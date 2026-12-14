@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_ccx_hw_restart、phydm_nhm_init 的调用。
+// 功能：实现 phydm_env_monitor_init：初始化、分配或创建对象并建立所需关联；调用 phydm_ccx_hw_restart、phydm_nhm_init、phydm_clm_init、phydm_fahm_init、phydm_ifs_clm_restart，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_env_monitor_init
 // 地址：0xe86c8
 // 组件：8733bs.ko

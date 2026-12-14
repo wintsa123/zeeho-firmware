@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：替换 cJSON 对象中指定键名的子项：复制新键名、替换链表中节点并删除旧节点。
 // 名称：cJSON_ReplaceItemInObject
 // 地址：0x43a6c
 // 组件：libbt-ipc.so

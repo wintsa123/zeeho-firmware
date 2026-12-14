@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、FT_Stream_EnterFrame 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Stream_Seek、FT_Stream_EnterFrame、ft_highpow2、FT_Stream_ExitFrame，操作全局量 LAB_00033836、LAB_0003391c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00033824
 // 地址：0x33824
 // 组件：libfreetype.so.6.11.1

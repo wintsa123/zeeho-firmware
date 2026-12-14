@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *puVar2 与掩码 0xff 按位与的结果是否为零。
+// 功能：实现 rtw_regsty_load_excl_chs：查询、读取或获取所需数据；操作全局量 DAT_001c6f40，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_regsty_load_excl_chs
 // 地址：0x6a30c
 // 组件：8821cs.ko

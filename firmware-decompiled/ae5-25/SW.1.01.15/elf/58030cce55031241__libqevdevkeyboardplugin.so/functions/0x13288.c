@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::QString、FUN_00013232，读写参数对象字段，返回处理结果。
 // 名称：FUN_00013288
 // 地址：0x13288
 // 组件：libqevdevkeyboardplugin.so

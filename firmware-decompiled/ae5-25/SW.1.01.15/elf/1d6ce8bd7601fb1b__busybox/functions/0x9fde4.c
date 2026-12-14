@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、LZCOUNT、CARRY4、software_udf、param_2 << iVar6 | param_1 >>，操作全局量 LAB_0009fe88、LAB_000a008a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009fde4
 // 地址：0x9fde4
 // 组件：busybox

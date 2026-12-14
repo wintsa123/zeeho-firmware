@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、string 的调用。
+// 功能：解析单个 GoogleTest 长标志并更新对应全局 FLAGS_gtest_* 变量，无法识别时返回 false。
 // 名称：FUN_000b65f8
 // 地址：0xb65f8
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：计算二次哈希桶位置：从哈希代码基类的模运算器取出 _Mod_range_hashing 并作用在哈希值上。
 // 名称：_M_h2
 // 地址：0x3f4faa
 // 组件：libaws-cpp-sdk-core.so

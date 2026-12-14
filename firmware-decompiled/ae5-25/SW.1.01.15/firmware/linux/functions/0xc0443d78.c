@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对相对 jiffies 做整秒对齐，供节流定时器使用
 // 名称：round_jiffies_relative
 // 地址：0xc0443d78
 // 组件：Linux

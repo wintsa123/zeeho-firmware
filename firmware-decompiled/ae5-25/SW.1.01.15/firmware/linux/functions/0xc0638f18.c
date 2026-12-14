@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：设置 skb 隧道选项：要求 metadata 为特定外层类型且长度小于 256 并 4 字节对齐，把选项拷贝到 metadata 尾部并记录选项长度。
 // 名称：bpf_skb_set_tunnel_opt
 // 地址：0xc0638f18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_do_read_ops），调用 pfn_valid、nand_transfer_oob、nand_wait_ready。
+// 功能：NAND 读操作主循环：按页/列拆分读取请求，调用 chip 读页与 ECC 校正，处理坏块、擦除页与读取错误并累计读取长度。
 // 名称：nand_do_read_ops
 // 地址：0xc05af644
 // 组件：Linux

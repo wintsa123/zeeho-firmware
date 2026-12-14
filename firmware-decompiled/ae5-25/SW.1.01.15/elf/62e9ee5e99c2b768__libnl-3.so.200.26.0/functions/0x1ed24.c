@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：实现 __nl_read_num_str_file：查询、读取或获取所需数据；调用 fopen、__errno_location、nl_syserr2nlerr、fgets、strtol，使用字符串 "re"，并访问全局量 LAB_0001edce，根据条件分支处理。
 // 名称：__nl_read_num_str_file
 // 地址：0x1ed24
 // 组件：libnl-3.so.200.26.0

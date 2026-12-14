@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：校验 aws_string 合法性后返回其 +8 的数据指针
 // 名称：FUN_004710ca
 // 地址：0x4710ca
 // 组件：libaws-cpp-sdk-core.so

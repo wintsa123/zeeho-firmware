@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000402c0、av_log、avio_r8、avio_rb16、avio_rb32，使用字符串 "map packet not found "，并访问全局量 DAT_000b479c，按多分支选择处理路径。
 // 名称：FUN_000408c0
 // 地址：0x408c0
 // 组件：libavformat.so.56.15.102

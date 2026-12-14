@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、FUN_00032614，使用字符串 "uDNS_UpdateRecord: Resource Record %##s, stat…"，并访问全局量 DAT_0007ad18，按多分支选择处理路径。
 // 名称：FUN_0002e970
 // 地址：0x2e970
 // 组件：mdnsd

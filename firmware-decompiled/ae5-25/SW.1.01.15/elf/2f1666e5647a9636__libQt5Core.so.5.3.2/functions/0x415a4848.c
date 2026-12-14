@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDataStream::status、QDataStream::resetStatus 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDataStream::status、QDataStream::resetStatus、FUN_415a45dc、FUN_415a47f8、QHashData::willGrow，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_415a4848
 // 地址：0x415a4848
 // 组件：libQt5Core.so.5.3.2

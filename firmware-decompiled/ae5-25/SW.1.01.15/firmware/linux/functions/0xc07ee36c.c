@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、wext_proc_init 的调用。
+// 功能：为网络命名空间创建 /proc/net 下的 dev、softnet_stat、ptype 和 wireless 等网络设备统计文件，任一步失败则回滚已建节点。
 // 名称：dev_proc_net_init
 // 地址：0xc07ee36c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMarkup::GetDeclaredEncoding_abi_cxx11_、std::__cxx11::string::assign 的调用。
+// 功能：实现 FileFlush：复制、移动或整理数据；调用 ECSDK_MARKUP::FilePos::FileFlush、CMarkup::GetDeclaredEncoding_abi_cxx11_、operator_delete、std::__cxx11::string::assign、FileWriteText，使用字符串 "UTF-8"，根据条件分支处理，读写参数对象字段。
 // 名称：FileFlush
 // 地址：0x1915cc
 // 组件：libECSDK.so

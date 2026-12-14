@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配下一个 GOEP 连接 ID（循环计数器）。
 // 名称：goep_get_next_cid
 // 地址：0x6f3ac
 // 组件：libbt-ipc.so

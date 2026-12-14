@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cli_txt_list_get、cli_txt_list_free 的调用。
+// 功能：实现 cli_txt_list_del：处理相关业务逻辑；调用 cli_txt_list_get、cli_txt_list_free，根据条件分支处理。
 // 名称：cli_txt_list_del
 // 地址：0x1a6d6
 // 组件：libwpa_cli.so

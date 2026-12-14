@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 0x308 处的操作。
+// 功能：实现 sortItems：复制、移动或整理数据；调用 QListWidget::sortItems、FUN_4194af5c，读写参数对象字段，返回处理结果。
 // 名称：sortItems
 // 地址：0x41948d1c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSUrlPresigner::AWSUrlPresigner、shared_ptr 的调用。
+// 功能：基础 String 返回重载：临时构造 AWSUrlPresigner 后调用其预签名接口，返回生成的 URL。
 // 名称：GeneratePresignedUrl[abi:cxx11]
 // 地址：0x39ae22
 // 组件：libaws-cpp-sdk-core.so

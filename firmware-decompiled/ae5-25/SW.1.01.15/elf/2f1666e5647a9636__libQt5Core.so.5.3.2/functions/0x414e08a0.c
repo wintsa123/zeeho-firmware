@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition、QMutex 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWaitCondition::~QWaitCondition、FUN_414e0874、FUN_414e088a、FUN_414e0844、QMutex::~QMutex，操作全局量 PTR_FUN_414e08a0_1_41786b0c，读写参数对象字段，返回处理结果。
 // 名称：FUN_414e08a0
 // 地址：0x414e08a0
 // 组件：libQt5Core.so.5.3.2

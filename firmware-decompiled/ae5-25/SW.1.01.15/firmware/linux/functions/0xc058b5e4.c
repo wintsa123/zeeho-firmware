@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enable_irq 的调用。
+// 功能：按 wakeirq 标志按需使能中断：若尚未置位 ENABLED 标志则根据参数决定置位并调用 enable_irq。
 // 名称：dev_pm_enable_wake_irq_check
 // 地址：0xc058b5e4
 // 组件：Linux

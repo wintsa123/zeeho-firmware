@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<Rb_node<JsonEntry>>::deallocate：断言 allocator 有效后按 n 个节点调用 aws_mem_release 释放红黑树节点内存。
 // 名称：deallocate
 // 地址：0x3ec224
 // 组件：libaws-cpp-sdk-core.so

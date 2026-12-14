@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、CsrBtCmDmReturnRequestedMode 的调用。
+// 功能：实现 CsrBtCmModeChangeReqMsgSend：设置、写入或发送数据；调用 CsrBtCmDmReturnRequestedMode、CsrBtCmRfcFindRfcConnElementFromDeviceAddrStateRequestedMode、CsrBtCmRfcFindRfcConnElementFromDeviceAddrConnectedSRequestedMode、CsrBtBdAddrEq、CsrBtCmBnepModeChangeReq_struct，操作全局量 LAB_…
 // 名称：CsrBtCmModeChangeReqMsgSend
 // 地址：0x1add34
 // 组件：libGbtsTask.so

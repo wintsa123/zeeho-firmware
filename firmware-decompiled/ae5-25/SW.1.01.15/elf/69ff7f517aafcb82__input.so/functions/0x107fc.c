@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ioctl、fwrite、touchscreen，使用字符串 "tslib: Selected device is not a Linux input e…"，并访问全局量 LAB_000108da，根据条件分支处理。
 // 名称：FUN_000107fc
 // 地址：0x107fc
 // 组件：input.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadPool::globalInstance、QThreadPoolPrivate::stealRunnable 的调用。
+// 功能：实现 waitForFinished：执行同步、等待或加解锁操作；调用 QFutureWatcherBase::waitForFinished、FUN_414de02c、FUN_414dd1d8、QThreadPool::globalInstance、QThreadPoolPrivate::stealRunnable，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：waitForFinished
 // 地址：0x414de2ce
 // 组件：libQt5Core.so.5.3.2

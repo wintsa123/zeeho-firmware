@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_5 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、FUN_000e6d48、FUN_000ec7b0、FUN_000e6f10，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000ec844
 // 地址：0xec844
 // 组件：libasan.so.5.0.0

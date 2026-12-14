@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::indexOfProperty、QMetaObject::property 的调用。
+// 功能：实现 property：处理相关业务逻辑；调用 QObject::property、QMetaObject::indexOfProperty、QMetaObject::property、QMetaProperty::read、QByteArray::QByteArray，根据条件分支处理，返回处理结果。
 // 名称：property
 // 地址：0x415aa9fc
 // 组件：libQt5Core.so.5.3.2

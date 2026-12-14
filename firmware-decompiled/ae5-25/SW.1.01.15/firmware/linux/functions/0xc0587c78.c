@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_add、attribute_container_add_attrs 的调用。
+// 功能：注册容器 class device：先 device_add 加入设备模型，再调用 attribute_container_add_attrs 创建属性。
 // 名称：attribute_container_add_class_device
 // 地址：0xc0587c78
 // 组件：Linux

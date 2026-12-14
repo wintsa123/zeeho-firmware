@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：剥离 move_iterator 包装得到基础迭代器
 // 名称：__miter_base<void**>
 // 地址：0x32838e
 // 组件：libaws-cpp-sdk-core.so

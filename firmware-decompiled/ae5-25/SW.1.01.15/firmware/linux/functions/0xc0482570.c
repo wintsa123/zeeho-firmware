@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、page_mapped 的调用。
+// 功能：统计页被访问的引用次数：构造 page_referenced_arg 与 rmap_walk_control，以 page_referenced_one 为回调遍历所有映射，返回 referenced 计数，供页回收活跃度判定。
 // 名称：page_referenced
 // 地址：0xc0482570
 // 组件：Linux

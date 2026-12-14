@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、dfb_clip_blit_flipped_rotated 的调用。
+// 功能：实现 dfb_gfxcard_batchblit：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、FUN_00048ab8、dfb_clip_blit_flipped_rotated、FUN_000483bc，使用字符串 "dfb_gfxcard_batchblit"，并访问全局量 LAB_0004ce8a，根据条件分支处理。
 // 名称：dfb_gfxcard_batchblit
 // 地址：0x4c8f0
 // 组件：libdirectfb-1.6.so.0.3.0

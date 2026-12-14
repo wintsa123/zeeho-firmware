@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_udc_init），调用 __class_create。
+// 功能：创建 usb_udc 设备类并设置其释放回调，创建失败时打印错误信息。
 // 名称：usb_udc_init
 // 地址：0xc07ec9d4
 // 组件：Linux

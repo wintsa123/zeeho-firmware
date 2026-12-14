@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：pthread_once 回调桥接：从 TLS 取出一次性调用上下文中的函数指针和参数并执行，用于把 lambda/上下文传参适配到 pthread_once 无参回调。
 // 名称：FUN_0056d12a
 // 地址：0x56d12a
 // 组件：libaws-cpp-sdk-core.so

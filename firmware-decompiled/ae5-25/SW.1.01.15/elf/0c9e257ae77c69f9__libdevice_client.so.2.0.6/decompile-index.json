@@ -9,7 +9,7 @@
     "external": 40,
     "entries": 137,
     "functions": 97,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -460,9 +460,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127d8.c",
-      "sha256": "641a4ebaade4339be4dbeac445d3e30c47646537eff05a6370817f716dae63dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07d4dd989f9c466e0b4b19e44d3d04f81bb6a8397c4d9f45535661e290207d5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit、pthread_mutex_init；操作全局量 DAT_00024114、DAT_000240ec"
     },
     {
       "address": "0x12888",
@@ -566,9 +567,10 @@
       "mode": "Thumb",
       "qualified_name": "device::DeviceManager::query",
       "relative_path": "functions/0x12998.c",
-      "sha256": "411f5b9de3de3e418c8833b550b1f3a7c15780c6ff3a7c7711f8309852485e69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02a0578e8e799be6a56c785c7d1cfd14362d9574a3b76dc92b22750c669bb56c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 device::DeviceManager::query；操作全局量 DAT_00024114；返回处理结果"
     },
     {
       "address": "0x129b0",
@@ -587,9 +589,10 @@
       "mode": "Thumb",
       "qualified_name": "device::DeviceManager::parents",
       "relative_path": "functions/0x129c4.c",
-      "sha256": "a90021fc3c71605f11691ffd365ffecfe89555974921ba23cc8f6eb95925858d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c513c1542f6b02e369176e989e3f9063cd204865f6ad65c4f71503101dd96165",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 device::DeviceManager::parents；操作全局量 DAT_00024114；返回处理结果"
     },
     {
       "address": "0x129dc",
@@ -608,9 +611,10 @@
       "mode": "Thumb",
       "qualified_name": "device::DeviceManager::HWControllerPath",
       "relative_path": "functions/0x129f0.c",
-      "sha256": "bbf91a078cb6b153d5addf5e42208ae496c0c4f4e87a8310b677a59873d76759",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f948889d48ebcaa5034e31c3a44eb1d21d3ecf850212fd654dc12d852f34aec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 device::DeviceManager::HWControllerPath；操作全局量 DAT_00024114；返回处理结果"
     },
     {
       "address": "0x12a08",
@@ -689,9 +693,10 @@
       "mode": "Thumb",
       "qualified_name": "device::DeviceManagerDeathNotifier::binderDied",
       "relative_path": "functions/0x12ab0.c",
-      "sha256": "772d640b2c155e1a309fefc9d7c93676ac5e219506182b50403ef33f1fd31897",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77d9c9e13c425c1c72ca26fcfb30aaafab2b1b973042e982ae8fbb583fe53183",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 device::DeviceManagerDeathNotifier::binderDied、__android_log_print、exit；使用字符串 \"DeviceManager\"；返回处理结果"
     },
     {
       "address": "0x12ad0",
@@ -829,9 +834,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ca8.c",
-      "sha256": "a7decc7cb2bc28dc7c4812a714c2052a1d71c9c6f45b76de2efb099aca0a0b3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd09238115cc7bafc3c11f40eab8f43e6d819796cd30a08aa346d068e01a7641",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong；使用字符串 \"DeviceManager\"；并访问全局量 DAT_000240f4"
     },
     {
       "address": "0x12f34",

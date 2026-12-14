@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LeaveAllPowerSaveMode 的调用。
+// 功能：实现 rtw_pm_set_lps：设置、写入或发送数据；调用 LeaveAllPowerSaveMode，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_pm_set_lps
 // 地址：0x44a38
 // 组件：8733bs.ko

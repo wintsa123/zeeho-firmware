@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_acl、__posix_acl_chmod 的调用。
+// 功能：chmod 后更新 inode 的访问 ACL：若 inode 具备 POSIX ACL 支持标志（inode+0x1c→+0x34 的 0x10000 位）且 i_op->set_acl(+0x50) 存在，调用 get_acl(inode, ACL_TYPE_ACCESS=0x8000) 取 ACL；返回 -EOPNOTSUPP(0xffffffa1) 时返回 0；调用 __posix_acl_chmod 生成新 ACL，失败返回错误，成功则调用 i_op->set_acl(inode, 新ACL, 0x8000) 写回并释放旧 ACL 引用；返回 set_acl 结果或错误码；不支持 ACL 时在无 i_op 分支返回 -EOPNOTSUPP
 // 名称：posix_acl_chmod
 // 地址：0xc04c22b8
 // 组件：Linux

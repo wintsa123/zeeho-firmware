@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_SCT_LIST、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_SCT_LIST、OPENSSL_sk_num、OPENSSL_sk_value、SCT_set_source、SCT_LIST_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000a50cc
 // 地址：0xa50cc
 // 组件：libcrypto.so.1.1

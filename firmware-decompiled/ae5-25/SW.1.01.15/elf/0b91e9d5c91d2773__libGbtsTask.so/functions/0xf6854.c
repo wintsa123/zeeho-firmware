@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sleep 的调用。
+// 功能：实现 ap_has_map：检查条件或比较数据并返回判断结果；调用 ap_is_log_enable、get_log_level、__android_log_print、sleep、__stack_chk_fail，操作全局量 DAT_002fd634，根据条件分支处理。
 // 名称：ap_has_map
 // 地址：0xf6854
 // 组件：libGbtsTask.so

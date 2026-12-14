@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signable_get_property、aws_trim_padded_sigv4a_signature 的调用。
+// 功能：构造尾部请求头（trailing headers）签名串：上一签名 + 规范化尾部头 + 负载哈希。
 // 名称：FUN_0040f1e0
 // 地址：0x40f1e0
 // 组件：libaws-cpp-sdk-core.so

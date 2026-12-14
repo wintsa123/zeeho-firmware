@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetData、CARRY4 的调用。
+// 功能：实现 CpuUsageMultiCore：处理相关业务逻辑；调用 webrtc::CpuLinux::CpuUsageMultiCore、GetData、CARRY4、FUN_00043c58，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CpuUsageMultiCore
 // 地址：0x42c08
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_try_lock_events、libusb_unlock_events 的调用。
+// 功能：实现 libusb_handle_events_timeout_completed：执行同步、等待或加解锁操作；调用 FUN_00016ce4、libusb_try_lock_events、FUN_00013230、FUN_0001620c、libusb_unlock_events，使用字符串 "libusb_handle_events_timeout_completed"，并访问全局量 DAT_000301f8，根据条件分支处理。
 // 名称：libusb_handle_events_timeout_completed
 // 地址：0x16d40
 // 组件：libusb-1.0.so.0.1.0

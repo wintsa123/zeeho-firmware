@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见打开文件流、从文件流读取数据的操作。
+// 功能：实现 os_get_random：查询、读取或获取所需数据；调用 fopen、puts、fread、fclose，使用字符串 "/dev/urandom"，根据条件分支处理，返回处理结果。
 // 名称：os_get_random
 // 地址：0x1ab00
 // 组件：libwpa_cli.so

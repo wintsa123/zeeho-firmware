@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：DNS 异步解析回调：在互斥锁保护下遍历主机地址列表，按 IsAllowedIp 过滤并通知等待中的条件变量。
 // 名称：FUN_0036dd80
 // 地址：0x36dd80
 // 组件：libaws-cpp-sdk-core.so

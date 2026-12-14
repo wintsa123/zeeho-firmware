@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_base64_compute_encoded_len 的调用。
+// 功能：把字节游标内容进行 Base64 编码写入字节缓冲区：校验数据指针和输出缓冲区，计算编码长度并确认可用容量，按3字节分组用编码字母表拼接4字符、补 '=' 并写结尾 NUL，更新输出长度。
 // 名称：aws_base64_encode
 // 地址：0x5622f8
 // 组件：libaws-cpp-sdk-core.so

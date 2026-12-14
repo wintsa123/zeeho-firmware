@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_get_fusionee_pid、dfb_wm_dispatch 的调用。
+// 功能：实现 dfb_wm_dispatch_WindowAdd：解析输入并执行相应处理流程；调用 fusion_get_fusionee_pid、FUN_0005f454、dfb_wm_dispatch，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_wm_dispatch_WindowAdd
 // 地址：0x5fab8
 // 组件：libdirectfb-1.6.so.0.3.0

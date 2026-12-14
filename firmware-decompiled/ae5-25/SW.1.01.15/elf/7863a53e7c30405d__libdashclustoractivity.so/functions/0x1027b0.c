@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_power_batt_vol：蓄电池电压显示槽；0xffff 经 vtable+0x1b8 显示 "0"，否则把 param×0.1 格式化为一位小数后经 vtable+0x1b8 传出。
 // 名称：slots_power_batt_vol
 // 地址：0x1027b0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStaticTextItem::setFontEngine、QTextItem::font 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41b4f3bc、QStaticTextItem::setFontEngine、QTextItem::font、QFont::~QFont、QPaintEngineState::transform，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b4eb12
 // 地址：0x41b4eb12
 // 组件：libQt5Gui.so.5.3.2

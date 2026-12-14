@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complexmode_enter_part_0、seq_printf 的调用。
+// 功能：在 /proc/sysvipc/sem 中输出一个信号量集合：必要时进入复杂模式，扫描各 sem 求最大 sempid，再用 seq_printf 打印 semid、key、perms、nsems、uid/gid、otime/ctime。
 // 名称：sysvipc_sem_proc_show
 // 地址：0xc04fcc74
 // 组件：Linux

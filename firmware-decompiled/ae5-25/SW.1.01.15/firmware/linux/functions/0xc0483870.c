@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vm_area、vmalloc_to_page 的调用。
+// 功能：把 vmalloc 区域部分映射到用户 VMA：校验地址页对齐，find_vm_area 校验 VMALLOC 标志与范围，逐页 vmalloc_to_page 后 vm_insert_page，成功后设置 VMA 的 VM_DONTEXPAND/VM_DONTDUMP 等标志。
 // 名称：remap_vmalloc_range_partial
 // 地址：0xc0483870
 // 组件：Linux

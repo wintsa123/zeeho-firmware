@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_get_device_link_key、p256_key_required 的调用。
+// 功能：实现 dm_sm_current_link_key_acceptable：处理相关业务逻辑；调用 dm_sm_get_device_link_key、p256_key_required、dm_acl_find_by_tbdaddr_acl_type、auth_key_required、legacy_security_ok，操作全局量 LAB_0025e382，根据条件分支处理。
 // 名称：dm_sm_current_link_key_acceptable
 // 地址：0x25e348
 // 组件：libGbtsTask.so

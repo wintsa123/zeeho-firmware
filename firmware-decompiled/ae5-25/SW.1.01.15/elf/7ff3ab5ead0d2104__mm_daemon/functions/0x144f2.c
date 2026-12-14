@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001460e、printf、android::Mutex::Autolock::~Autolock，使用字符串 "PID : %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000144f2
 // 地址：0x144f2
 // 组件：mm_daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_count、static_key_slow_inc 的调用。
+// 功能：激活 UDP 封装接收路径：读取 UDP_ENCAP 静态键计数，仅在计数小于 1 时调用 static_key_slow_inc 打开对应静态分支。
 // 名称：udp_encap_enable
 // 地址：0xc0672f38
 // 组件：Linux

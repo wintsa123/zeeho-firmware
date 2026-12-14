@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGraphicsItemPrivate::setIsMemberOfGroup。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4196003a，返回处理结果。
 // 名称：FUN_419602ea
 // 地址：0x419602ea
 // 组件：libQt5Widgets.so.5.3.2

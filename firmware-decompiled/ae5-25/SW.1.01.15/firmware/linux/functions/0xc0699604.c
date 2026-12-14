@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_dst_check、dst_release 的调用。
+// 功能：检查套接字缓存的目的路由，失效则重新查找 flow 并返回 dst。
 // 名称：ip6_sk_dst_lookup_flow
 // 地址：0xc0699604
 // 组件：Linux

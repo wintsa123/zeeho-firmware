@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaFree、xmlSchemaFreeValue 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlSchemaFree、xmlSchemaFreeValue、FUN_00075b74、FUN_00076c48、FUN_00076ef4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000828f8
 // 地址：0x828f8
 // 组件：libxml2.so.2.7.8

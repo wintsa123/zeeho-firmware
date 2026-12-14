@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_alloc、skb_get_data 的调用。
+// 功能：实现 hci_h5_receive_msg：查询、读取或获取所需数据；调用 skb_alloc、skb_get_data、bw_debug、h5_snoop_capture、skb_free，使用字符串 "h5 hdr checksum error!!!"，并访问全局量 LAB_0001e592，按多分支选择处理路径。
 // 名称：hci_h5_receive_msg
 // 地址：0x1e558
 // 组件：librtkvnd.so

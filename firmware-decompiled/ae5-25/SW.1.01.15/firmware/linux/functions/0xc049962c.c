@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 page_get_link 取得的页：取 page 私有数据后调用 __put_page 归还页引用，用作 symlink get_link 回调。
 // 名称：page_put_link
 // 地址：0xc049962c
 // 组件：Linux

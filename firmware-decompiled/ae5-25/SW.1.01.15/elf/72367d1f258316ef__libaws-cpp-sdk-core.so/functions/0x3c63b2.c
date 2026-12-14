@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Any_data::_M_access 的调用。
+// 功能：从 _Any_data 存储区取出 SsoSession const 字符串读取成员函数指针槽位的引用。
 // 名称：(Aws::Config::Profile::SsoSession::**&std::_Any_data::_M_access<std::__cxx11::string_const&(Aws::Config::Profile::SsoSession::**)()const>())
 // 地址：0x3c63b2
 // 组件：libaws-cpp-sdk-core.so

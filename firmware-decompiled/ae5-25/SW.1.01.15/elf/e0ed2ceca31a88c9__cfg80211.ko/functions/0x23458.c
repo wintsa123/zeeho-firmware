@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cfg80211_validate_beacon_int 的调用。
+// 功能：实现 nl80211_join_ibss：处理相关业务逻辑；调用 __memzero、cfg80211_validate_beacon_int、FUN_0001e034、cfg80211_reg_can_beacon、ieee80211_get_ratemask，操作全局量 LAB_00023498，按多分支选择处理路径，包含循环遍历。
 // 名称：nl80211_join_ibss
 // 地址：0x23458
 // 组件：cfg80211.ko

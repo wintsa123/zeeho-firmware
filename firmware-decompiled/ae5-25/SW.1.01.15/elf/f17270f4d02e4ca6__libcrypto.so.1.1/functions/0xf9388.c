@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 entry、OPENSSL_init_crypto 的调用。
+// 功能：实现 ENGINE_load_builtin_engines：查询、读取或获取所需数据；调用 entry、OPENSSL_init_crypto。
 // 名称：ENGINE_load_builtin_engines
 // 地址：0xf9388
 // 组件：libcrypto.so.1.1

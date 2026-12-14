@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_internal_sha512_process 的调用。
+// 功能：实现 mbedtls_sha512_finish_ret：处理相关业务逻辑；调用 memset、mbedtls_internal_sha512_process，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_sha512_finish_ret
 // 地址：0x323f4
 // 组件：libaiot.so

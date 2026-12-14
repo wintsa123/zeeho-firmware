@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_fill_bit_buffer、jpeg_huff_decode 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 jpeg_fill_bit_buffer、jpeg_huff_decode、memset，操作全局量 LAB_0002a5aa、LAB_0002a5c8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002a578
 // 地址：0x2a578
 // 组件：libjpeg.so.62.2.0

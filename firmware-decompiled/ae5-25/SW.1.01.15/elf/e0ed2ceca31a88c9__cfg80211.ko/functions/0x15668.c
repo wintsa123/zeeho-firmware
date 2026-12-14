@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_channel_to_frequency、__local_bh_enable_ip 的调用。
+// 功能：实现 regulatory_hint_found_beacon：处理相关业务逻辑；调用 ieee80211_channel_to_frequency、__local_bh_enable_ip、__kmalloc、kmem_cache_alloc、queue_work_on，操作全局量 LAB_000156c0、DAT_00035360，根据条件分支处理，包含循环遍历。
 // 名称：regulatory_hint_found_beacon
 // 地址：0x15668
 // 组件：cfg80211.ko

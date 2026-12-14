@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0003ce3c 的操作。
+// 功能：实现 upio_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_0003ce3c、DAT_0003ce3e。
 // 名称：upio_init
 // 地址：0x18b74
 // 组件：libbt-vendor.so

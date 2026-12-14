@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_dump、nl_dump_line 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_dump、nl_dump_line、nl_cancel_down_bytes，使用字符串 "VF %llu Stats: "，并访问全局量 LAB_0003afdc，根据条件分支处理。
 // 名称：FUN_0003aef8
 // 地址：0x3aef8
 // 组件：libnl-route-3.so.200.26.0

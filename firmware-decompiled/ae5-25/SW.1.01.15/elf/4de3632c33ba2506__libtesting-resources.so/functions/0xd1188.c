@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以给定迭代器为基准，把裸指针偏移包装回 vector<TestEventListener*> 的 __normal_iterator。
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,testing::TestEventListener**>
 // 地址：0xd1188
 // 组件：libtesting-resources.so

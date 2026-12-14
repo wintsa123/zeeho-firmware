@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、software_udf 的调用。
+// 功能：带显式 pgprot 的 vm_insert_pfn：校验 VMA 类型与地址对齐后调用 insert_pfn 安装给定保护的 PTE，供驱动映射设备页。
 // 名称：vm_insert_pfn_prot
 // 地址：0xc047bc58
 // 组件：Linux

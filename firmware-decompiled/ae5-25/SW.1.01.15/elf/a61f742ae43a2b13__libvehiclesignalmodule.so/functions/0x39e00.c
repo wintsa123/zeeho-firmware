@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Transfer::PartState::PartState 的调用。
+// 功能：在 in-place 共享控制块中创建并返回一个 PartState 分片状态对象。
 // 名称：FUN_00039e00
 // 地址：0x39e00
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __seq_open_private、PDE_DATA 的调用。
+// 功能：打开 /proc/net/ip_tables_targets：调用 __seq_open_private 使用 xt_target_seq_ops 分配 0xc 字节私有区，并把 PDE_DATA 中的协议族号写入私有区偏移 9。
 // 名称：xt_target_open
 // 地址：0xc064dacc
 // 组件：Linux

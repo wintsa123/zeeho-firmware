@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data、length 的调用。
+// 功能：从 basic_string 构造 ByteCursor：取 data 与 length 调用 aws_byte_cursor_from_array，返回指向字符串内容的只读游标。
 // 名称：ByteCursorFromString
 // 地址：0x3ec5de
 // 组件：libaws-cpp-sdk-core.so

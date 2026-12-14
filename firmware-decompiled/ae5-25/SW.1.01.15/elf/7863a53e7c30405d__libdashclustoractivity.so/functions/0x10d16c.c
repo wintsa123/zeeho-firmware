@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BaseDialog::hideFaultClick、showMenu 的调用。
+// 功能：BaseWidget::button_click_en：确认键处理；CFmoto_Ride 对象隐藏时，非故障确认页（+0x126/+0x124 有 0）在 +0xdc 非 0 时隐藏故障点击弹窗并显示菜单，否则收起当前菜单/经 vtable+0xd4 检查后调用 showMenu；故障确认页按子页类型 3 调 hideMaintenanceDialog 否则 showDetails；CFmoto_Ride 可见时调用 Get_CFmoto_Ride(对象,1)。
 // 名称：button_click_en
 // 地址：0x10d16c
 // 组件：libdashclustoractivity.so

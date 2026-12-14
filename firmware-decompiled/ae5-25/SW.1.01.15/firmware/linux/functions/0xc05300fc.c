@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kobject_init 的调用。
+// 功能：分配并初始化一个动态 kobject，失败返回空
 // 名称：kobject_create
 // 地址：0xc05300fc
 // 组件：Linux

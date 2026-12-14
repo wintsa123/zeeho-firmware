@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_diag_find_one_icsk、__alloc_skb 的调用。
+// 功能：精确dump单个icsk：inet_diag_find_one_icsk查socket，sk_diag_fill构造消息并netlink_unicast回复。
 // 名称：inet_diag_dump_one_icsk
 // 地址：0xc0687f40
 // 组件：Linux

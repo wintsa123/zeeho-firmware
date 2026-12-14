@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：kernfs 文件内容变更通知：仅允许对 KERNFS_FILE 类型节点调用，否则 warn_slowpath_null；关中断后若节点尚未加入全局通知链表(node+0x38 为 0)，则 kernfs_get 固定节点、挂入 DAT_c0819e50 链表并 queue_work_on(1, 通知工作队列) 投递 kernfs_notify_workfn。
 // 名称：kernfs_notify
 // 地址：0xc04cd994
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_list_insert_tail 的调用。
+// 功能：实现 rtw_free_xmitframe：清理、释放相关资源或注销对象；调用 warn_slowpath_null、rtw_list_insert_tail、__local_bh_enable_ip、rtw_os_check_wakup_queue、printk，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_xmit.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_free_xmitframe
 // 地址：0x57cd0
 // 组件：8821cs.ko

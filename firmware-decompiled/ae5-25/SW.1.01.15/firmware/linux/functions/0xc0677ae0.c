@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kfree 的调用。
+// 功能：释放 in_dev 结构：检查 ifa_list 与引用计数并发出告警，释放地址列表，递减所在 net 的设备计数，然后 kfree 结构或按警告路径打印信息。
 // 名称：in_dev_finish_destroy
 // 地址：0xc0677ae0
 // 组件：Linux

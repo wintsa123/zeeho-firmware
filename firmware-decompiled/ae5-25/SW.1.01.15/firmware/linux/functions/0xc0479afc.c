@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、find_vma 的调用。
+// 功能：mlockall/mlock2 的预填充：按 [start,start+len) 找到首个 VMA，对其后每个可正常映射的 VMA 调用 populate_vma_page_range 预取页面，跳过特殊映射并汇总错误。
 // 名称：__mm_populate
 // 地址：0xc0479afc
 // 组件：Linux

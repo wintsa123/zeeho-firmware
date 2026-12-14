@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：进程上下文切换：保存被切换任务的 r4-r11/sp/lr，交换 VFP 状态寄存器，通知 notifier 链并调用新任务的 thread 回调
 // 名称：__switch_to
 // 地址：0xc04108f8
 // 组件：Linux

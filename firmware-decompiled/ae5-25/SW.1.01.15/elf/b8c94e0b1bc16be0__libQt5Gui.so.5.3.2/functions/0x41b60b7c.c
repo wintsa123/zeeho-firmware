@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、toRgb 的调用。
+// 功能：实现 blueF：处理相关业务逻辑；调用 QColor::blueF、VectorSignedToFloat、toRgb，根据条件分支处理，返回处理结果。
 // 名称：blueF
 // 地址：0x41b60b7c
 // 组件：libQt5Gui.so.5.3.2

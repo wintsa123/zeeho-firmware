@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、strchr 的调用。
+// 功能：对非法 offload 状态发出限速告警：拼接驱动名与设备名，打印 skb 长度、data_len、gso_size/type、ip_summed 等诊断字段并触发 warn_slowpath 堆栈。
 // 名称：skb_warn_bad_offload
 // 地址：0xc062507c
 // 组件：Linux

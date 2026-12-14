@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注册路径（input_register_device），调用 devres_alloc_node、__memzero、_find_first_bit_le。
+// 功能：注册输入设备：初始化设备/定时器/能力位图，调用 device_add 发布节点，遍历 handler 匹配挂接并广播事件。
 // 名称：input_register_device
 // 地址：0xc05e554c
 // 组件：Linux

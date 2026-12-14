@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on、cfg80211_mlme_unregister_socket 的调用。
+// 功能：实现 nl80211_netlink_notify：处理相关业务逻辑；调用 queue_work_on、cfg80211_mlme_unregister_socket、kfree、__local_bh_enable_ip、kmem_cache_alloc，操作全局量 LAB_000232a8，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_netlink_notify
 // 地址：0x231b0
 // 组件：cfg80211.ko

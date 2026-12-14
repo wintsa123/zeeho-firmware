@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 163 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 163 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/gst-launch-1.0`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0xa7d4](functions/0xa7d4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0xa19c](functions/0xa19c.c) 调用 FUN\_0000a810 并返回其结果。
-- [0xa810](functions/0xa810.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0xa988](functions/0xa988.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_version\_string、g\_get\_prgname、g\_print、g\_free、exit，使用字符串 "%s version %d.%d.%d "，并访问全局量 DAT\_00017958，根据条件分支处理。
+- [0xaa10](functions/0xaa10.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0000ab38、puts、fwrite、fprintf、FUN\_0000aab0，使用字符串 "Caught SIGQUIT"，并访问全局量 DAT\_00017964，根据条件分支处理。
 
 ## 调用线索
 
-[0xa19c](functions/0xa19c.c) → [0xa810](functions/0xa810.c) · [0xa8ac](functions/0xa8ac.c) → [0xa834](functions/0xa834.c) · [0xaa10](functions/0xaa10.c) → [0xab38](functions/0xab38.c) · [0xaa10](functions/0xaa10.c) → [0xaab0](functions/0xaab0.c) · [0xad58](functions/0xad58.c) → [0xa908](functions/0xa908.c)
+[0xaa10](functions/0xaa10.c) → [0xab38](functions/0xab38.c) · [0xaa10](functions/0xaa10.c) → [0xaab0](functions/0xaab0.c) · [0xa19c](functions/0xa19c.c) → [0xa810](functions/0xa810.c) · [0xa8ac](functions/0xa8ac.c) → [0xa834](functions/0xa834.c) · [0xad58](functions/0xad58.c) → [0xa908](functions/0xa908.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

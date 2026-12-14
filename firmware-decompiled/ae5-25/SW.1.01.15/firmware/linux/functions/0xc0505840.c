@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 TFM 是否在 crypto_queue 中：遍历队列链表，若某项的 tfm 指针字段（+0x10）等于 param_2 返回 1，遍历完返回 0。
 // 名称：crypto_tfm_in_queue
 // 地址：0xc0505840
 // 组件：Linux

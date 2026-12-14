@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、__skb_flow_get_ports 的调用。
+// 功能：解析报文的 flow_keys：识别 VLAN/MPLS/PPPoE/IPv4/IPv6/ARP 等 L2/L3 协议及 TCP/UDP/SCTP/ICMP 等 L4 协议，提取地址、端口、协议号、TOS/TTL 与隧道信息；支持多级封装与标志控制，无法解析返回 false。
 // 名称：__skb_flow_dissect
 // 地址：0xc0622930
 // 组件：Linux

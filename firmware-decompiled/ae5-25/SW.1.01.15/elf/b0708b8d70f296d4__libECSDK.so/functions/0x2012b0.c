@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_cmp 的调用。
+// 功能：实现 ec_GF2m_simple_cmp：处理相关业务逻辑；调用 EC_POINT_is_at_infinity、BN_cmp、BN_CTX_new、BN_CTX_start、BN_CTX_get，操作全局量 LAB_0020138a，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GF2m_simple_cmp
 // 地址：0x2012b0
 // 组件：libECSDK.so

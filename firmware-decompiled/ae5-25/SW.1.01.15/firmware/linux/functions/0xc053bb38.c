@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：把用户空间数据拷贝进 kfifo 环形缓冲区：按回绕分两段调用 arm_copy_from_user，失败时用 __memzero 清零剩余部分并返回未复制的字节数。
 // 名称：kfifo_copy_from_user
 // 地址：0xc053bb38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003096c、FUN_00024214、FUN_00030b60、FUN_000309b0、FUN_00032be4，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002e4cc
 // 地址：0x2e4cc
 // 组件：dbus-daemon

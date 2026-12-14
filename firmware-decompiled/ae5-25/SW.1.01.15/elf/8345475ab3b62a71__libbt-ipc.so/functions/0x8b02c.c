@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：返回最近延迟估计的质量评分（以 0x4000 为上限的归一化值）。
 // 名称：WebRtc_last_delay_quality
 // 地址：0x8b02c
 // 组件：libbt-ipc.so

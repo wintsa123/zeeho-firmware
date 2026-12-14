@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BT_GL_Malloc 的调用。
+// 功能：实现 dupbd_t：处理相关业务逻辑；调用 logsystem_get_level、puts、BT_GL_Malloc、printf，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]addr NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：dupbd_t
 // 地址：0x108d4
 // 组件：libbt_util.so

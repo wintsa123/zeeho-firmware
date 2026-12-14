@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向地址标签规则链表新增或替换规则：遍历同前缀条目，插入新规则并在需要时用 call_rcu_sched 延迟释放旧项。
 // 名称：__ip6addrlbl_add
 // 地址：0xc06a30d0
 // 组件：Linux

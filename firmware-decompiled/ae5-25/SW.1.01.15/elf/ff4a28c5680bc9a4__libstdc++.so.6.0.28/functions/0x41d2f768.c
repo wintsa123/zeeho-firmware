@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path::_List::_List、getenv 的调用。
+// 功能：实现 temp_directory_path：处理相关业务逻辑；调用 block、std::filesystem::temp_directory_path、path::_List::_List、getenv、strlen，使用字符串 "/tmp"，并访问全局量 DAT_41d69158，根据条件分支处理。
 // 名称：temp_directory_path
 // 地址：0x41d2f768
 // 组件：libstdc++.so.6.0.28

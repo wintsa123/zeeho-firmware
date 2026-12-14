@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000d7644 是否为空。
+// 功能：配置 cJSON 的内存分配钩子：为 NULL 时恢复 malloc/free，否则分别采用传入函数并回退默认值。
 // 名称：cJSON_InitHooks
 // 地址：0x42a7c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOMP_task_reduction_remap：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_0001ed58、FUN_00019fd8、FUN_0002fbec，使用字符串 "couldn\'t find matching task_reduction or red…"，并访问全局量 LAB_00023e16，根据条件分支处理。
 // 名称：GOMP_task_reduction_remap
 // 地址：0x23dbc
 // 组件：libgomp.so.1.0.0

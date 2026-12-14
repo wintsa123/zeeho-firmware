@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、QColor::QColor 的调用。
+// 功能：实现 fill：处理相关业务逻辑；调用 QImage::fill、detach、QColor::QColor、QColor::rgba、FUN_41af4df2，按多分支选择处理路径，包含循环遍历，返回处理结果。
 // 名称：fill
 // 地址：0x41af3080
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、open 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getpid、memset、open、FUN_000ad0bc、close，操作全局量 PTR_s__dev_urandom_000e2a44、PTR_s__var_run_egd_pool_000e2a50，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00070b20
 // 地址：0x70b20
 // 组件：adbd

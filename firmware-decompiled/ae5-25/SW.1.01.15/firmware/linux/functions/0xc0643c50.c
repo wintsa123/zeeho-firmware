@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、qdisc_get_rtab 的调用。
+// 功能：创建或修改 HTB 类：解析 TCA_HTB_OPT/PARMS/RTAB/CTAB，校验句柄与父类，分配类对象、解析速率表、设置 rate/ceil/quantum/prio 与速率估算器，并把类插入哈希、挂接 qdisc、更新父子层级与活跃树。
 // 名称：htb_change_class
 // 地址：0xc0643c50
 // 组件：Linux

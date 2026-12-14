@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 417 · 未确认 68 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
+正文 417 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 8 · 已解释 0 · 剩余疑点 8
 
 原件路径 `filesystems/spsdk/lib/libdevice_common.so.2.0.6`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · startup、shutdown、query。以下功能依据静态注释推断。
 
-- [0x1d420](functions/0x1d420.c) IDeviceManager：读取 InterfaceDescriptor。
-- [0x1d4bc](functions/0x1d4bc.c) BnInterface：处理 AsBinder 事件。
-- [0x1d4c0](functions/0x1d4c0.c) 将调用转交给 device::IDeviceManager::getInterfaceDescriptor，不传入参数。
+- [0x1d43c](functions/0x1d43c.c) 实现 startup：处理相关业务逻辑；调用 device::BnDeviceManager::startup，返回处理结果。
+- [0x1d44c](functions/0x1d44c.c) 实现 shutdown：清理、释放相关资源或注销对象；调用 device::BnDeviceManager::shutdown，返回处理结果。
+- [0x1d45c](functions/0x1d45c.c) 实现 query：查询、读取或获取所需数据；调用 device::BnDeviceManager::query，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

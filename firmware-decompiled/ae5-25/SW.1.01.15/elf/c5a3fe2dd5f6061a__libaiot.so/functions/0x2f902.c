@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_mpi_get_bit：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_mpi_get_bit
 // 地址：0x2f902
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x1b8 处的操作。
+// 功能：实现 av_frame_set_pkt_pos：设置、写入或发送数据；读写参数对象字段，使用常量 0x1b8、0x1bc。
 // 名称：av_frame_set_pkt_pos
 // 地址：0x205d4
 // 组件：libavutil.so.54.15.100

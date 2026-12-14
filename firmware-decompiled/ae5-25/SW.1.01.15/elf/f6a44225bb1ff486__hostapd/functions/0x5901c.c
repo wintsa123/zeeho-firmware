@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset、malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00070754、FUN_000337a0、memset、FUN_000337d8、FUN_00059ef0，使用字符串 "EXPORTER_EAP_TLS_Key_Material"，并访问全局量 DAT_000a705c，根据条件分支处理。
 // 名称：FUN_0005901c
 // 地址：0x5901c
 // 组件：hostapd

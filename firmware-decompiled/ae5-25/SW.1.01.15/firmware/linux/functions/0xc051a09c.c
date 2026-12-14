@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的获取路径（blk_get_queue），调用 kobject_get。
+// 功能：获取队列引用以便继续使用：队列已标死亡时返回失败，否则通过 kobject_get 增加队列对象引用并报告成功。
 // 名称：blk_get_queue
 // 地址：0xc051a09c
 // 组件：Linux

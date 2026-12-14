@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：向 tinyxml2 的 XMLNode* 动态数组追加一个指针：先 EnsureCapacity 扩容，再存到末尾并增加元素数目。
 // 名称：Push
 // 地址：0x3bf4c0
 // 组件：libaws-cpp-sdk-core.so

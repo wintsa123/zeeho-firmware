@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、pthread_mutex_unlock、__cxa_allocate_exception、__cxa_throw，操作全局量 DAT_41d691a4、DAT_41d691bc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41c9b4bc
 // 地址：0x41c9b4bc
 // 组件：libstdc++.so.6.0.28

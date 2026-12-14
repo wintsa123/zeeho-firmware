@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cpuhp_setup_state、warn_slowpath_null 的调用。
+// 功能：注册 SLAB CPU 缓存热插拔状态：以 mm/slab.c 的 SLAB online 名称登记启动/退出回调，异常时发出内核告警。
 // 名称：cpucache_init
 // 地址：0xc07e6c6a
 // 组件：Linux

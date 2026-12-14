@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_remove_file 的调用。
+// 功能：移除设备属性文件：遍历总线/类的 device_attrs 表，对每一项调用 device_remove_file。
 // 名称：device_remove_attrs.part.0
 // 地址：0xc0584f9c
 // 组件：Linux

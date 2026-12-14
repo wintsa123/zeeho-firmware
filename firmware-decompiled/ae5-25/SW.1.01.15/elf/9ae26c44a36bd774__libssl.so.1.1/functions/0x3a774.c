@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、OPENSSL_LH_get_down_load 的调用。
+// 功能：实现 SSL_CTX_flush_sessions：复制、移动或整理数据；调用 CRYPTO_THREAD_write_lock、OPENSSL_LH_get_down_load、OPENSSL_LH_set_down_load、OPENSSL_LH_doall_arg、CRYPTO_THREAD_unlock，操作全局量 LAB_00039df4_1，根据条件分支处理。
 // 名称：SSL_CTX_flush_sessions
 // 地址：0x3a774
 // 组件：libssl.so.1.1

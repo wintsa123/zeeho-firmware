@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cgroup_lock_and_drain_offline 的调用。
+// 功能：cgroup 层级 remount 实现：解析新挂载选项并与现有 root 配置比较，若需要重新绑定控制器则调用 rebind_subsystems，失败打印原因并释放解析结果。
 // 名称：cgroup_remount
 // 地址：0xc0459c18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取 files_struct 引用：对 files->count 做 atomic_inc_not_zero，成功返回 files，失败返回 NULL。
 // 名称：get_files_struct
 // 地址：0xc04a4644
 // 组件：Linux

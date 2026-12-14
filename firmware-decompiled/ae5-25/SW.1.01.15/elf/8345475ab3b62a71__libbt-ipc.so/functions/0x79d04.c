@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csr8x11_dsp_manager_start、libMessageSendLater 的调用。
+// 功能：DSP 管理器定时重试处理：若尚未启动则用暂存的参数调用 csr8x11_dsp_manager_start 并清空暂存，否则每 100ms 继续重试。
 // 名称：FUN_00079d04
 // 地址：0x79d04
 // 组件：libbt-ipc.so

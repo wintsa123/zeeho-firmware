@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free、__local_bh_enable_ip 的调用。
+// 功能：解除套接字与本地端口绑定桶的关联：若桶内计数减到零则释放该 inet_bind_bucket 节点。
 // 名称：inet_put_port
 // 地址：0xc0659b18
 // 组件：Linux

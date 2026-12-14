@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRectF::toAlignedRect、QWidget::update 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4191434a、FUN_4191774c、FUN_41914b38、FUN_41876aaa、QRectF::toAlignedRect，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41914b54
 // 地址：0x41914b54
 // 组件：libQt5Widgets.so.5.3.2

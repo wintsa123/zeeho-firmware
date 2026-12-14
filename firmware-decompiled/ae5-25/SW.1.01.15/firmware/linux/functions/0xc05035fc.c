@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：show 函数用于 /proc/key-users：按 uid、usage、nkeys/nikeys/qnkeys/maxkeys/qnbytes/maxbytes 格式打印 key_user 统计，root 与普通用户采用不同的配额上限值。
 // 名称：proc_key_users_show
 // 地址：0xc05035fc
 // 组件：Linux

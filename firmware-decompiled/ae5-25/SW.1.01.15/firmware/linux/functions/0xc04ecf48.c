@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_rename、strlen 的调用。
+// 功能：重命名 debugfs 节点：lock_rename 锁住源/目标父目录，校验目标不存在后 simple_rename 并 d_move 移动 dentry，发送 fsnotify 事件并解锁返回。
 // 名称：debugfs_rename
 // 地址：0xc04ecf48
 // 组件：Linux

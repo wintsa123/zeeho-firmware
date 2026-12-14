@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 os_desc 的 qw_sign 字段：从 gadget 结构偏移 0x2b6 复制 14 字节（qw_sign 及后续）到输出缓冲并返回 14。
 // 名称：os_desc_qw_sign_show
 // 地址：0xc05d0f6c
 // 组件：Linux

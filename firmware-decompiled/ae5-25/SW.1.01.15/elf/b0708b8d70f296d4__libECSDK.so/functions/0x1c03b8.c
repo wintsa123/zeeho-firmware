@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、OBJ_nid2ln 的调用。
+// 功能：实现 OBJ_obj2txt：处理相关业务逻辑；调用 OBJ_obj2nid、OBJ_nid2ln、OBJ_nid2sn、BUF_strlcpy、strlen，使用字符串 ".%lu"，并访问全局量 LAB_001c0406，根据条件分支处理。
 // 名称：OBJ_obj2txt
 // 地址：0x1c03b8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_setopt、curl_easy_reset 的调用。
+// 功能：对 curl 句柄清理私有选项并 curl_easy_reset，再设置默认选项后归还资源池
 // 名称：ReleaseCurlHandle
 // 地址：0x326e10
 // 组件：libaws-cpp-sdk-core.so

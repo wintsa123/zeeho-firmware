@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、__remove_assoc_queue 的调用。
+// 功能：同步 address_space 关联的脏缓冲区：摘取 param_1+0x38 上的关联队列，在 blk plug 内发起 write_dirty_buffer，然后逐个等待并回收缓冲区，返回首个错误
 // 名称：sync_mapping_buffers
 // 地址：0xc04b0e04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupUsbTest::modeChange：切换 USB 测试的读/写模式；参数 0 时按钮显示 Set Test Mode 并隐藏控件、模式标志置 0；非 0 时显示 Write、启用控件、置模式标志为 1 并触发 readBtnClicked，最后刷新模式显示。
 // 名称：modeChange
 // 地址：0x8c0ec
 // 组件：libsetupviews.so.1.0.0

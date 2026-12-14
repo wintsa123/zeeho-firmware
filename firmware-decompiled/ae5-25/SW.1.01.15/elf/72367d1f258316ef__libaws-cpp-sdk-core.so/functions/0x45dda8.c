@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error、aws_logger_get 的调用。
+// 功能：默认主机解析器解析主流程：查缓存、执行 DNS 解析并更新缓存
 // 名称：FUN_0045dda8
 // 地址：0x45dda8
 // 组件：libaws-cpp-sdk-core.so

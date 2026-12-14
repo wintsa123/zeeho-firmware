@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：按 const char* 键从 JsonView 读取字符串：在对象中查找键并调用 aws_json_value_get_string，成功则用返回的字节串构造 CrtString，否则返回空串。
 // 名称：GetString[abi:cxx11]
 // 地址：0x3e9602
 // 组件：libaws-cpp-sdk-core.so

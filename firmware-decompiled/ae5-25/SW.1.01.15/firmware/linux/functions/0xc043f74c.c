@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data、printk 的调用。
+// 功能：IRQ 线程退出时的清理钩子：由 task 取回 action/desc，清除 RUNTHREAD 标志并唤醒等待者、完成 oneshot 收尾
 // 名称：irq_thread_dtor
 // 地址：0xc043f74c
 // 组件：Linux

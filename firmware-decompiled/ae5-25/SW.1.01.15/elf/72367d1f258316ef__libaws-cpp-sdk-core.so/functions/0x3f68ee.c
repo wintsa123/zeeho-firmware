@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool 的调用。
+// 功能：HTTP 流收到响应体回调：若用户注册了 onIncomingBody，则把 aws_byte_cursor 转引用传给该 std::function。
 // 名称：s_onIncomingBody
 // 地址：0x3f68ee
 // 组件：libaws-cpp-sdk-core.so

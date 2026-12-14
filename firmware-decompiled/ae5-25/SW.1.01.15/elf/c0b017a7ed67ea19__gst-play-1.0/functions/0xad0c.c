@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_stream_volume_get_volume、round 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gst_stream_volume_get_volume、round、gst_stream_volume_set_volume、gettext、FUN_0000a738，使用字符串 "Volume: %.0f%%"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000ad0c
 // 地址：0xad0c
 // 组件：gst-play-1.0

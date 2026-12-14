@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_entries、pagevec_remove_exceptionals 的调用。
+// 功能：shmem 文件的 SEEK_HOLE/SEEK_DATA 实现：扫描 radix 树中的页与 swap 项，查找空洞或数据边界。
 // 名称：shmem_seek_hole_data
 // 地址：0xc047068c
 // 组件：Linux

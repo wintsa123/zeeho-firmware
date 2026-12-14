@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：std::_Hashtable<int,pair<int,int>>::_M_rehash，重建桶数组并重新分布节点。
 // 名称：_M_rehash
 // 地址：0x5d8b8
 // 组件：libECSDKFramework.so

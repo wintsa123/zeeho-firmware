@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_set、updateOptionalinformation2View 的调用。
+// 功能：可选信息2的下翻按钮：循环切换列表当前项，将原项属性置 no、新项置 yes 并刷新视图。
 // 名称：button_click_down
 // 地址：0x6ce64
 // 组件：libcfeasyconnect.so

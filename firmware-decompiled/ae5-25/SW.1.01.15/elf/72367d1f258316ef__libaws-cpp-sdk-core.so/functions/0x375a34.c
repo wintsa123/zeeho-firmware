@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpRequest::GetServiceSpecificParameters、shared_ptr 的调用。
+// 功能：AWSAuthV4Signer::SignRequestWithSigV4a：使用 SigV4A 算法对给定 HTTP 请求计算并写入签名头，处理多区域签名凭据与 x-amz 头。
 // 名称：SignRequestWithSigV4a
 // 地址：0x375a34
 // 组件：libaws-cpp-sdk-core.so

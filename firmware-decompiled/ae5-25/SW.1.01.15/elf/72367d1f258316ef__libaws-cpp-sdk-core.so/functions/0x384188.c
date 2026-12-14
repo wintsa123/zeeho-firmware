@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::GetName_abi_cxx11_ 的调用。
+// 功能：BuiltInParameters 设置辅助：遍历参数表比较名称以判断对应键是否已存在，返回匹配结果。
 // 名称：FUN_00384188
 // 地址：0x384188
 // 组件：libaws-cpp-sdk-core.so

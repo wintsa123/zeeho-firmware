@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_scan_done：解析输入并执行相应处理流程；调用 software_udf、warn_slowpath_null、func_0x00015ecc、queue_work_on，使用字符串 "net/wireless/scan.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_scan_done
 // 地址：0x15fb0
 // 组件：cfg80211.ko

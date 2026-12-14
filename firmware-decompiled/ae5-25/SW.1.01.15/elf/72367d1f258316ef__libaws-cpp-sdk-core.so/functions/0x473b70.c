@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：调用 C_Login 登录用户，已登录时直接返回成功
 // 名称：aws_pkcs11_lib_login_user
 // 地址：0x473b70
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_stor_huawei_e220_init），调用 usb_stor_control_msg。
+// 功能：华为 E220 调制解调器初始化：发送 bRequest=3、wValue=1、超时 100 的控制请求。
 // 名称：usb_stor_huawei_e220_init
 // 地址：0xc05ce508
 // 组件：Linux

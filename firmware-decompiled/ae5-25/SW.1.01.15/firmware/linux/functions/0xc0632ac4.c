@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_ops_get 的调用。
+// 功能：注册链路类型操作：若同名 kind 已存在返回 -EEXIST；若 ops 提供 setup 回调但未提供 dellink，则填入默认 dellink；把 ops 加入 rtnl_link_ops 链表。
 // 名称：__rtnl_link_register
 // 地址：0xc0632ac4
 // 组件：Linux

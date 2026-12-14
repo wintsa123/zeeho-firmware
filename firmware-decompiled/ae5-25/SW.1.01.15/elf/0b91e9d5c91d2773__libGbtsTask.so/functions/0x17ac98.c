@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfActivatedDialRequest：处理相关业务逻辑；调用 strlen、CsrPmemAlloc、CsrStrNCpyZero、memcpy、CsrStrDup，使用字符串 "AT+BLDN\r"，并访问全局量 DAT_00313b34，根据条件分支处理。
 // 名称：CsrBtHfActivatedDialRequest
 // 地址：0x17ac98
 // 组件：libGbtsTask.so

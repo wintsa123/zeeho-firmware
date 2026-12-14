@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：SetMessageBox 元调用跳板：调用类型 param_2==0 时转调 FUN_00186f5c(param_1,param_3,param_4)。
 // 名称：FUN_00187018
 // 地址：0x187018
 // 组件：libdashclustoractivity.so

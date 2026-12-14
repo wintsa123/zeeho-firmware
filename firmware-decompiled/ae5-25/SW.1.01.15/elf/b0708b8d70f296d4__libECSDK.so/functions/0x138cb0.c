@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、ecLog 的调用。
+// 功能：实现 searchFiles：查询、读取或获取所需数据；调用 CarbitECSDK::OTAManager::searchFiles、opendir、ecLog、readdir、snprintf，使用字符串 "ERROR"，根据条件分支处理，包含循环遍历。
 // 名称：searchFiles
 // 地址：0x138cb0
 // 组件：libECSDK.so

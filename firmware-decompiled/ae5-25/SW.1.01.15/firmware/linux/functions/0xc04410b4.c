@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：把唤醒使能配置转发给父级 irq_chip 的 irq_set_wake 回调
 // 名称：irq_chip_set_wake_parent
 // 地址：0xc04410b4
 // 组件：Linux

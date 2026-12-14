@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 51 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 51 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/as_record`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry。以下功能依据静态注释推断。
+用户态程序 · entry、read。以下功能依据静态注释推断。
 
 - [0x11020](functions/0x11020.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11050](functions/0x11050.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11074](functions/0x11074.c) 直接返回，伪代码中未见其他操作。
+- [0x118e0](functions/0x118e0.c) 实现 read：查询、读取或获取所需数据；调用 AudioRecord::read，读写参数对象字段，返回处理结果。
+- [0x10d88](functions/0x10d88.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 AudioLogInit、FUN\_000110e0、strtol、FUN\_0001112c、strcmp，使用字符串 "/media/sda1/RecordTest.log"，并访问全局量 DAT\_000230a8，根据条件分支处理。
 
 ## 调用线索
 
-[0x10bc4](functions/0x10bc4.c) → [0x11050](functions/0x11050.c) · [0x10d88](functions/0x10d88.c) → [0x110e0](functions/0x110e0.c) · [0x10d88](functions/0x10d88.c) → [0x1112c](functions/0x1112c.c) · [0x10d88](functions/0x10d88.c) → [0x11220](functions/0x11220.c) · [0x110c4](functions/0x110c4.c) → [0x11074](functions/0x11074.c)
+[0x10d88](functions/0x10d88.c) → [0x110e0](functions/0x110e0.c) · [0x10d88](functions/0x10d88.c) → [0x1112c](functions/0x1112c.c) · [0x10d88](functions/0x10d88.c) → [0x11220](functions/0x11220.c) · [0x10bc4](functions/0x10bc4.c) → [0x11050](functions/0x11050.c) · [0x110c4](functions/0x110c4.c) → [0x11074](functions/0x11074.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

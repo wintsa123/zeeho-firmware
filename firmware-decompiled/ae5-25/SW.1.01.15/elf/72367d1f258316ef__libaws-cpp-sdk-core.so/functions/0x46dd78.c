@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_write、aws_byte_cursor_advance 的调用。
+// 功能：输入流读取到字节缓冲并推进内部游标
 // 名称：FUN_0046dd78
 // 地址：0x46dd78
 // 组件：libaws-cpp-sdk-core.so

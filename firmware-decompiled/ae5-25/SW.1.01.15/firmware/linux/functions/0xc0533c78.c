@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rb_next 的调用。
+// 功能：从 timerqueue 删除定时器节点并调用回调重置下一到期时间
 // 名称：timerqueue_del
 // 地址：0xc0533c78
 // 组件：Linux

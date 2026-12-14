@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InterfaceNameForID、DNSTypeName 的调用。
+// 功能：实现 GetServerForQuestion：查询、读取或获取所需数据；调用 InterfaceNameForID、FUN_00159d10、DNSTypeName、LogMsgWithLevel、d，使用字符串 "GetServerForQuestion: %p DNS server %#a:%d (P…"，并访问全局量 LAB_0015bc12，根据条件分支处理。
 // 名称：GetServerForQuestion
 // 地址：0x15bbc8
 // 组件：libECSDK.so

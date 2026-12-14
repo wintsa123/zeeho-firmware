@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ERR_put_error 的调用。
+// 功能：实现 BN_to_ASN1_INTEGER：处理相关业务逻辑；调用 ASN1_STRING_type_new、ERR_put_error、BN_is_negative、BN_is_zero、BN_num_bits，使用字符串 "crypto/asn1/a_int.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_to_ASN1_INTEGER
 // 地址：0x67420
 // 组件：libcrypto.so.1.1

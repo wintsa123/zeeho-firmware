@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar3 分派处理分支。
+// 功能：实现 operator*=：处理相关业务逻辑；调用 QTransform::TEMPNAMEPLACEHOLDERVALUE、FUN_41b8ed76，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：operator*=
 // 地址：0x41ba401a
 // 组件：libQt5Gui.so.5.3.2

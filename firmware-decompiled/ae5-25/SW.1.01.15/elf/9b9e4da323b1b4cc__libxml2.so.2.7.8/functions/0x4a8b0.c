@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__xmlGenericError 的调用。
+// 功能：实现 xmlURIUnescapeString：处理相关业务逻辑；调用 strlen、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlURIUnescapeString: out of memory "，并访问全局量 LAB_0004a98c，根据条件分支处理。
 // 名称：xmlURIUnescapeString
 // 地址：0x4a8b0
 // 组件：libxml2.so.2.7.8

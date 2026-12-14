@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_hex2bn、BN_dec2bn 的调用。
+// 功能：实现 BN_asc2bn：处理相关业务逻辑；调用 BN_hex2bn、BN_dec2bn，根据条件分支处理，返回处理结果。
 // 名称：BN_asc2bn
 // 地址：0x94b98
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QTouchEvent::TouchPoint>::detach_helper：调用 QListData::detach 复制节点，用 node_copy 复制元素区间，再递减旧数据引用计数，归零时调 FUN_001770e6 析构并释放。
 // 名称：detach_helper
 // 地址：0x177638
 // 组件：libdashclustoractivity.so

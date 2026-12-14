@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、mutex_lock 的调用。
+// 功能：处理 CDROM 相关 sysctl 写入：通过 proc_dointvec 读取用户值并更新驱动器检测/检查设置。
 // 名称：cdrom_sysctl_handler
 // 地址：0xc05b6c64
 // 组件：Linux

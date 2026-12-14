@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chset_is_chbw_non_ocp、rtw_chset_get_ch_non_ocp_ms 的调用。
+// 功能：实现 rtw_get_ch_waiting_ms：查询、读取或获取所需数据；调用 rtw_chset_is_chbw_non_ocp、rtw_chset_get_ch_non_ocp_ms、rtw_chset_is_dfs_chbw、rtw_chbw_to_freq_range、printk，使用字符串 "%s%sRTW: ERROR input range ch:%u, bw:%u, offs…"，并访问全局量 LAB_0002ce82，根据条件分支处理。
 // 名称：rtw_get_ch_waiting_ms
 // 地址：0x2ce48
 // 组件：8733bs.ko

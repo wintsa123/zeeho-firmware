@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、xmlStrdup 的调用。
+// 功能：实现 xmlXPathCastNumberToString：处理相关业务逻辑；调用 ABS、xmlStrdup、NAN、FUN_00066954、VectorSignedToFloat，使用字符串 "Infinity"，并访问全局量 DAT_000cfdc0，根据条件分支处理。
 // 名称：xmlXPathCastNumberToString
 // 地址：0x6c12c
 // 组件：libxml2.so.2.9.4

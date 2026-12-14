@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存配置文件路径字符串到 +0x30 成员（SetFileName）。
 // 名称：SetFileName
 // 地址：0x3a4dae
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：为指定设备类型注册 SP HID 描述符，句柄输出到 this+0x90。
 // 名称：BTIMPL_RegSpHidDescriptor
 // 地址：0x3cf14
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：接受 ERTM 连接并应用协商参数：校验 MTU/窗口/帧数等合法性，初始化发送窗口并根据连接状态推进配置流程。
 // 名称：l2cap_accept_ertm_connection
 // 地址：0x5f788
 // 组件：libbt-ipc.so

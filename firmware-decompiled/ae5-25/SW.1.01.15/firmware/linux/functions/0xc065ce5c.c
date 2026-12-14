@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、tcp_get_info 的调用。
+// 功能：实现 TCP getsockopt 各选项：读取 TCP_INFO、拥塞算法名、最大段大小、发送/接收缓冲区、用户超时、快速打开等并拷贝回用户态。
 // 名称：do_tcp_getsockopt.constprop.0
 // 地址：0xc065ce5c
 // 组件：Linux

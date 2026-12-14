@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_multi_reg_write 的调用。
+// 功能：多寄存器写公开接口，调用 _regmap_multi_reg_write 批量写入寄存器序列。
 // 名称：regmap_multi_reg_write
 // 地址：0xc058e5fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool 的调用。
+// 功能：解析并写入布尔型设备属性：kstrtobool 把字符串转换为 bool 存入属性目标。
 // 名称：device_store_bool
 // 地址：0xc0582d04
 // 组件：Linux

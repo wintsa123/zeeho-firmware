@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__relocate_a 对 unique_ptr<MonitoringInterface>* 区间做元素搬迁，委托 __relocate_a_1 返回搬迁后的目标尾迭代器。
 // 名称：__relocate_a<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*,std::allocator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>>
 // 地址：0x33c0fa
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_persistent_clock64、disableIRQinterrupts 的调用。
+// 功能：系统挂起前保存计时：读取持久时钟、核算休眠偏移、前推当前时间并刷新 timekeeper，备份时钟状态后挂起 tick、clocksource 与 clockevents。
 // 名称：timekeeping_suspend
 // 地址：0xc044a33c
 // 组件：Linux

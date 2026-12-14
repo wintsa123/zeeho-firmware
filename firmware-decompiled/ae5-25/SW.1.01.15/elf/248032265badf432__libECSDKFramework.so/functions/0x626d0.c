@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKFrameworkImpl::unbindTransportDevice，按传输类型解除设备绑定并删除映射。
 // 名称：unbindTransportDevice
 // 地址：0x626d0
 // 组件：libECSDKFramework.so

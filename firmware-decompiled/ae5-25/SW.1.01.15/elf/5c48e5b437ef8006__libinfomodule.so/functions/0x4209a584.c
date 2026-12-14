@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：模块结束前处理：断开全部蓝牙设备 Profile。
 // 名称：moduleFinalBeginhandle
 // 地址：0x4209a584
 // 组件：libinfomodule.so

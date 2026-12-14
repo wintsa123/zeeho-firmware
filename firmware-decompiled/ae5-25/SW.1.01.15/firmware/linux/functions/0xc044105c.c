@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用父级 irq_chip 的 irq_enable 回调启用父中断
 // 名称：irq_chip_enable_parent
 // 地址：0xc044105c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_Music::setupUi：对象名为空时设置默认对象名，窗口尺寸设为 1024x600 并固定最小/最大宽度 1024，设置窗口标题并连接按名槽函数。
 // 名称：setupUi
 // 地址：0x11dfbc
 // 组件：libdashclustoractivity.so

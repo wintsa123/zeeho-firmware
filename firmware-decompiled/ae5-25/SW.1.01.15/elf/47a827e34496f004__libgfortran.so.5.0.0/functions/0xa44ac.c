@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 link、__errno_location 的调用。
+// 功能：实现 _gfortran_link_i4：处理相关业务逻辑；调用 FUN_00022ab8、link、free、__errno_location，根据条件分支处理，返回处理结果。
 // 名称：_gfortran_link_i4
 // 地址：0xa44ac
 // 组件：libgfortran.so.5.0.0

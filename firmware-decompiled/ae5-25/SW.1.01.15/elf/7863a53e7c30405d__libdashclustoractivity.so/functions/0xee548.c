@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：QVector<QPointF>::reallocData(int*,int,uint)：QVector<QPointF> 数据重分配；容量一致且引用计数<2 时原地复用（扩大时新元素清零、更新 size）；否则用 QArrayData::allocate(8,4,容量) 重新分配（失败 qBadAlloc），拷贝旧数据前 min(old,new) 个元素（共享时逐项拷贝，否则 memcpy），补齐零元素并继承标志字节，最后 deref 旧数据、归零则 QTypedArrayData<QPointF>::deallocate 并写入新指针。
 // 名称：reallocData
 // 地址：0xee548
 // 组件：libdashclustoractivity.so

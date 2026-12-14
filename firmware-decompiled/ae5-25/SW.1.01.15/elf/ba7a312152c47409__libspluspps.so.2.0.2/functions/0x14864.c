@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inotify_init、std::_Rb_tree_increment 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 splus_pps::SubscriberImpl::start、pthread_mutex_lock、inotify_init、std::_Rb_tree_increment、inotifyAdd，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：start
 // 地址：0x14864
 // 组件：libspluspps.so.2.0.2

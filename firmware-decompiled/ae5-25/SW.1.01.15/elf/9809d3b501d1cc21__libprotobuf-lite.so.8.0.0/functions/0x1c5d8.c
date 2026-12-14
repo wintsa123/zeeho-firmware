@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、operator_new__ 的调用。
+// 功能：实现 StringAppendV：设置、写入或发送数据；调用 google::protobuf::StringAppendV、vsnprintf、operator_new__、std::__cxx11::string::_M_append、operator_delete__，使用字符串 "basic_string::append"，并访问全局量 LAB_0001c674，根据条件分支处理。
 // 名称：StringAppendV
 // 地址：0x1c5d8
 // 组件：libprotobuf-lite.so.8.0.0

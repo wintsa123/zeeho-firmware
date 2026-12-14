@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 8 处的函数指针间接调用。
+// 功能：IPv6 ESP协议错误处理：经xfrm协议err回调更新ESP错误计数。
 // 名称：xfrm6_esp_err
 // 地址：0xc06bbc70
 // 组件：Linux

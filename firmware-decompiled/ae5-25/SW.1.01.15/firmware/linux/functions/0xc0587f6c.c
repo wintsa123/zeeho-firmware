@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cpu_device、sysfs_create_group 的调用。
+// 功能：初始化 CPU 拓扑 sysfs：取 CPU0 设备并创建 topology 属性组，供 sibling/core_id 等属性导出。
 // 名称：topology_sysfs_init
 // 地址：0xc0587f6c
 // 组件：Linux

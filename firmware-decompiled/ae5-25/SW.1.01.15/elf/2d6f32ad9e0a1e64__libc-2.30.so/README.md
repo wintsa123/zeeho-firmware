@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,698 · 未确认 2,403 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 75 · 已解释 1 · 剩余疑点 74
+正文 2,698 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 75 · 已解释 1 · 剩余疑点 74
 
 原件路径 `filesystems/rootfs/lib/libc-2.30.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、bsearch、strtol。以下功能依据静态注释推断。
+共享库 · entry、abort、gnu\_get\_libc\_release。以下功能依据静态注释推断。
 
-- [0x41d88c08](functions/0x41d88c08.c) 功能未能确认；可见对 write、\_Exit 的调用。
-- [0x41d97ee8](functions/0x41d97ee8.c) 在有序数组中按元素大小定位中点，调用比较回调缩小范围，返回匹配项指针或空指针。
-- [0x41d9a1ac](functions/0x41d9a1ac.c) 读取线程相关上下文，转交内部例程将字符串按指定进制转换为有符号长整数。
+- [0x41d88c08](functions/0x41d88c08.c) 实现 entry：处理相关业务逻辑；调用 write、Library、nCopyright、\_Exit、FUN\_41e02a7c，使用字符串 "GNU C Library (GNU Toolchain for the A-profil…"，根据条件分支处理。
+- [0x41d886fc](functions/0x41d886fc.c) 实现 abort：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_41dc3328，操作全局量 DAT\_41e62518、DAT\_41e62510，根据条件分支处理，包含循环遍历。
+- [0x41d88bf0](functions/0x41d88bf0.c) 实现 gnu\_get\_libc\_release：清理、释放相关资源或注销对象；使用字符串 "stable"，返回处理结果。
 
 ## 调用线索
 
-[0x41d88c08](functions/0x41d88c08.c) → [0x41dfd5a0](functions/0x41dfd5a0.c) · [0x41d88c08](functions/0x41d88c08.c) → [0x41de4e2c](functions/0x41de4e2c.c) · [0x41d88c08](functions/0x41d88c08.c) → [0x41e02a7c](functions/0x41e02a7c.c) · [0x41d88c08](functions/0x41d88c08.c) → [0x41e02acc](functions/0x41e02acc.c) · [0x41d88c08](functions/0x41d88c08.c) → [0x41dfcbc8](functions/0x41dfcbc8.c)
+[0x41d886fc](functions/0x41d886fc.c) → [0x41dc3328](functions/0x41dc3328.c) · [0x41d886fc](functions/0x41d886fc.c) → [0x41d975f0](functions/0x41d975f0.c) · [0x41d886fc](functions/0x41d886fc.c) → [0x41d88d10](functions/0x41d88d10.c) · [0x41d886fc](functions/0x41d886fc.c) → [0x41dcb320](functions/0x41dcb320.c) · [0x41d886fc](functions/0x41d886fc.c) → [0x41d975bc](functions/0x41d975bc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

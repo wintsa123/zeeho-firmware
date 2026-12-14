@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、udpsocket_send 的调用。
+// 功能：实现 rtk_notify_btoperation_to_wifi：处理相关业务逻辑；调用 FUN_0001b100、memcpy、udpsocket_send、btcoex_chr_send，使用字符串 "btoperation, opration is 0x%x, append_data_le…"，根据条件分支处理，包含循环遍历。
 // 名称：rtk_notify_btoperation_to_wifi
 // 地址：0x1cad4
 // 组件：libbt-vendor.so

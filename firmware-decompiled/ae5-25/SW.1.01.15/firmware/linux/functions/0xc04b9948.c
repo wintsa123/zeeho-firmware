@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath、fsnotify_get_mark 的调用。
+// 功能：在 inotify group 的 idr 中按 wd 查找 mark（调用者持锁）：利用 idr 的 radix 快速路径（高位一致时直接取槽位）或 idr_find_slowpath 找到 mark，找到后 fsnotify_get_mark 增加引用并断言引用计数不小于 2，返回 mark 指针，未找到返回 NULL
 // 名称：inotify_idr_find_locked
 // 地址：0xc04b9948
 // 组件：Linux

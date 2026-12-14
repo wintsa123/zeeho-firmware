@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_release、aws_credentials_provider_release 的调用。
+// 功能：STS 获取凭证请求上下文销毁：先调用完成回调上报结果与上下文，释放凭证、内部请求资源、上游提供者、retry token，最后释放上下文内存。
 // 名称：FUN_00418d72
 // 地址：0x418d72
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_common_sendmsg、__ipv6_addr_type 的调用。
+// 功能：ICMPv6 ping套接字发送：解析用户地址与控制消息，查路由、设置hop limit，锁socket后ip6_append_data构造报文并经icmpv6_push_pending_frames发出。
 // 名称：ping_v6_sendmsg
 // 地址：0xc06b7460
 // 组件：Linux

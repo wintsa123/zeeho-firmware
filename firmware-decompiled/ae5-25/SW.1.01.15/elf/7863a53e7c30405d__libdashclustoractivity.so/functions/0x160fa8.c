@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：下载文件 MD5 校验进度转换：进度截断到 100，按系数换算总进度后调用 upgradeProgress。
 // 名称：verifyDownloadMd5FileProgress
 // 地址：0x160fa8
 // 组件：libdashclustoractivity.so

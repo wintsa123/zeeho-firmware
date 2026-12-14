@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::asCString：仅接受 stringValue 类型并返回其字符指针（按是否带长度前缀偏移），其他类型抛出 LogicError "requires stringValue"。
 // 名称：asCString
 // 地址：0x73f84
 // 组件：libECSDKFramework.so

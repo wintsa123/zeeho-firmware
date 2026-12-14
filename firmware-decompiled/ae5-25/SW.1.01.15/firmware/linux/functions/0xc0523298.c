@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注销路径（blk_mq_unregister_hctx.part.0），调用 kobject_del。
+// 功能：注销 hctx 的 sysfs kobject：调用 kobject_del 删除对应目录。
 // 名称：blk_mq_unregister_hctx.part.0
 // 地址：0xc0523298
 // 组件：Linux

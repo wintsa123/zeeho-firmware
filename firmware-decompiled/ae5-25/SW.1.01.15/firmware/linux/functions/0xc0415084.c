@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、printk 的调用。
+// 功能：Spectre v2 初始化：按 CPU MIDR 选择 BPIALL 或 ICIALLU 作为加固方式并保存到全局回调，打印所选方法
 // 名称：cpu_v7_spectre_init.part.0
 // 地址：0xc0415084
 // 组件：Linux

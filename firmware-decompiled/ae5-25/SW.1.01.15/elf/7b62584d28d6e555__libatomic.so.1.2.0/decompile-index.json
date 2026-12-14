@@ -9,7 +9,7 @@
     "external": 8,
     "entries": 121,
     "functions": 113,
-    "unconfirmed": 78,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -289,9 +289,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1174c.c",
-      "sha256": "456e4a6263781bacffac07ffefaeb86c39e08e25ae4f1771a21bd5595c149494",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f920839a8978c3e7ca4187260331207d9fd5deb7f6812547758adee8be3268b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __atomic_load_1、__atomic_load_2、__atomic_load_4、__atomic_load_8、libat_lock_n；操作全局量 LAB_000117ec、LAB_00011790；按多分支选择处理路径"
     },
     {
       "address": "0x1180c",
@@ -299,9 +300,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1180c.c",
-      "sha256": "d3ec2eb0e7ff576e1e42a5a683d925e7cb8d21339db2615b5492cd3a489ff7db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7600e3b99686b4886bb1b01be79c2cf834bc121316a1cda2c112e4c0d3ad4650",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __atomic_store_1、__atomic_store_2、DataMemoryBarrier、memcpy、ExclusiveAccess；操作全局量 DAT_00026084、LAB_0001187c；按多分支选择处理路径"
     },
     {
       "address": "0x1198c",
@@ -309,9 +311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1198c.c",
-      "sha256": "df5dbca4cf0e5c97fe9e443313c31c22d5a979cb16dcd63defe1d732fa4caf41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74a1343104cbf6c651652b2a1cf26c713f694d44a38834a624c4734724b7eca4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __atomic_compare_exchange_1、__atomic_compare_exchange_2、DataMemoryBarrier、memcmp、memcpy；操作全局量 DAT_00026084、LAB_00011a72；按多分支选择处理路径"
     },
     {
       "address": "0x11bac",
@@ -319,9 +322,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11bac.c",
-      "sha256": "4a449781bdd06f549d71ca2107d9d0a37223af5f3da693bc2b7c058920ac13a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7cc121f1c85373e9754be61de683d645ffe0dcffd069b22c291cb71bc371fc3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11c50",
@@ -329,9 +333,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c50.c",
-      "sha256": "c91427b070af77b74aa1e688c58f02c0c2564b02b7cdd54c9346d9c86b08281e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efc34501849f0464d6f3a596ceb2a44be980a32c84ea5f61aa99bdc550778174",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __atomic_exchange_1、__atomic_exchange_2、DataMemoryBarrier、memcpy、ExclusiveAccess；操作全局量 DAT_00026084、LAB_00011ca6；按多分支选择处理路径"
     },
     {
       "address": "0x11e10",
@@ -339,9 +344,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11e10.c",
-      "sha256": "436d6415016e1b72d5e05dca093fcf53e23654623fe81240e6f7167e971b00eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0581b0c98569425dd24f79a837f4e597304640117c524f801aa26ffcd248be5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00011e5c；按多分支选择处理路径；读写参数对象字段"
     },
     {
       "address": "0x11ec0",
@@ -349,9 +355,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ec0.c",
-      "sha256": "17600b1d1b7cf641a22e7207a31de14f8a3fc375ce47a64034df9202f616fa1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "caed89092e5e66e31b481a0337c2965a945ab1e16b347259d6d9488830cc6c29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock；操作全局量 DAT_00025084；根据条件分支处理"
     },
     {
       "address": "0x11ef8",
@@ -359,9 +366,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ef8.c",
-      "sha256": "ff6d5bba2044c914b53edfbd76c48eeed9b7fd3ea59fa065e07caf6a46af413f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0bd479d79f1470d7179fb4487fb879d15ff40882c13aba11b518a08d2f95adb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_unlock；操作全局量 DAT_00025084；根据条件分支处理"
     },
     {
       "address": "0x11f30",
@@ -396,9 +404,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11fc8.c",
-      "sha256": "83d1c611a96c78a436eabce559581e7e1732f43efc1ff35edcd27fb38f6c5886",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a39d8ed35fdb7ea7adde5ced4c147680ab45b328d0dca23985e2be7ac9264e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11fe4",
@@ -406,9 +415,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11fe4.c",
-      "sha256": "cbc687f3c8153ce20780ffccbd06d2d065431b4e7e3223f2d0db4a25ecad2fd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be5c135184e98ef9a990d6eb46de3402808aeb5c15fff8bd8de4d59af86b9888",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12000",
@@ -434,9 +444,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12038.c",
-      "sha256": "d323383f950e91f24e6a3801cb301caf23494a382a5ea7ac1536f841df0894eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "077d2dd97aa4f04eb43e29d5d6c096ef265e65a83220a21a2b2537c1fd2a567a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012020_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1206c",
@@ -444,9 +455,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1206c.c",
-      "sha256": "6f50840faa27068becce1c6988772cbea58121a9d61cfe09d57352140301436a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42eca7a8dc1510c8f7c600a51b58fc5b755844d4e31a9c1e41b3e2052b99a010",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012058_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x120d0",
@@ -454,9 +466,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120d0.c",
-      "sha256": "a1092eb93b01f597f64ce5ecd8491871e84022bced26f0d3f50081d064eb196f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32a102ddc8485f0bfb0de70b6f5e4591f946323212e8556565dfdf8a313f835a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001208c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12128",
@@ -464,9 +477,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12128.c",
-      "sha256": "5c8525d16459cd5efbd4533ba975cd603f5c526e341cf580ab31fc84a6609728",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b3bd34ec0872846cf34f43134883efd76fc475848c9a5662dddbe8c48bb0200",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000120f0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x121ac",
@@ -474,9 +488,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x121ac.c",
-      "sha256": "0691225cf2b059fe1d6d41fa3766019bb56ddde5871a16e536de8d1956a9a705",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3425fcdda8c8978938835f0f50790de89f4950c6be257217ab046355760314f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012148_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x121cc",
@@ -484,9 +499,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x121cc.c",
-      "sha256": "f64db614c52c36b51cae848ab39329d484aad4eba0d9580e660088a387da20d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21893d8565b2a37e326774daacab65eed7ffc0b467d79cd0048be9a922be915b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001217c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12250",
@@ -494,9 +510,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12250.c",
-      "sha256": "f34c524928b5e5532dd66f72c2281c6e59d17a7314a7fa072c01a0b3a23cdf62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d606ed57eac3e6e3db2b88c5d597ae0aedc95407eacc85cee2b5cca5f9ffee08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000121ec_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12270",
@@ -504,9 +521,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12270.c",
-      "sha256": "f2c73fdb71c3e87fdc975d6e67b1728ee7e5da59d0fd859cff2ba3b6e584dde4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "899df5ac5a43a8ce739cd400ec11c3f91ec5040c68707c40f5d8e623b8ae0233",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012220_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x122f8",
@@ -514,9 +532,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x122f8.c",
-      "sha256": "628165c306382e956a53dd966f37df7f048064fa4300cccec0cb39cafe3b5fae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fe507885a45795dd366418cd8fc1376e930e3501fb4306c58f04f07e373169e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012290_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12318",
@@ -524,9 +543,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12318.c",
-      "sha256": "f87a363a374e42be54f7b03cfacdba4297fd276b055f8ae50e023c945c2c8f7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "267465f511a7069700d9dc0e6a2bb88aabe9667e73961a085478ce848a456eb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000122c8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x123a0",
@@ -534,9 +554,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x123a0.c",
-      "sha256": "e105ae6543660b9bf39961a2ade1d40e5b109d8630fd5d307f5ef7e0e48149a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed5fb7ce1fe6fb7b5c56733ab5b92a8a1e44c54fd0892179a4054fa3cd0e1173",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012338_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x123c0",
@@ -544,9 +565,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x123c0.c",
-      "sha256": "c665baae743649942a0ea075ab38e6f3dc4da927bf81f21f4b5e240698f2bce1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b47f842a450e7b6db0aff439daf076389857c0f26407cbe5f11677cc0a0babd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012370_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12448",
@@ -554,9 +576,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12448.c",
-      "sha256": "4278dae3d976c6f9bd82ec11b3d640dc71bdab8389a0a25c473ed7008b1046ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a653c19ba7eb21069019338cf8ede01424f049fe8a2e8b6f07ebd20c1687612",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000123e0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12468",
@@ -564,9 +587,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12468.c",
-      "sha256": "e99266cae85b5a52eead83432c4967dc8a60ecdcec8f2ecfd1c70c417d465f6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad82b0918651491769ca9b4084f0c56b51a5691c14a50040d8398b027dd89314",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012418_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x124f8",
@@ -574,9 +598,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x124f8.c",
-      "sha256": "c0439994ec886764ee23fa3860ecc3889282be42ecaf3e03051966ec87652774",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88c5cf0634b8506a95b6cf14cce85f176a88be509830d30352e816302b1d30fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012488_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12518",
@@ -584,9 +609,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12518.c",
-      "sha256": "d436fb98034f39f7d876040647017bc0d43cf23cfd0e3b152d1cb8ebc9495933",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3f7d3041e19b084983498c2180312f90554e9e03a17ad486de677489cfd1c2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000124c4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12568",
@@ -594,9 +620,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12568.c",
-      "sha256": "f3c2796a8f6e315d431815538a073ae03c9b8860d0c83cf5ea679d475b69432b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e56c1c616356605062b6d1d4d82902726a0759dabe903019c51f54840814bca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012538_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x125a0",
@@ -604,9 +631,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x125a0.c",
-      "sha256": "5142bc0aa0f6351b77607c5194ea672ab0868e64ccc851dea74e45d3e889d83a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0e8d86eadfd9a7cd830b5833b269984ee62f42cc10147980828f05e45e94124",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012588_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x125d4",
@@ -614,9 +642,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x125d4.c",
-      "sha256": "4ed1bc3d9005dd7cb334a86ca42c288ac7c608fa5ec66616d3b6dc1081ac8bc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "695e3f767c11acaed1591648f5e3b69dd99f31e8aeca493d6f6dcc31f217bfef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000125c0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12638",
@@ -624,9 +653,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12638.c",
-      "sha256": "4d0739b787331ca05f189d5efdd2bf4affde92d20e4adfd03d2b93e5e81575e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69372a48f24260b5e656f1cfc6722793574bc827df105e1fa0da723a36170f06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000125f4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12698",
@@ -634,9 +664,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12698.c",
-      "sha256": "fba4edc84ff21dbe97d8210d9636771e51f5fe3555c67160868515fcaa5e764e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12751038ee8a20f996bd2237cc4e9fbf6865a26f9d36b11d90e2aa64ed636828",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012658_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1271c",
@@ -644,9 +675,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1271c.c",
-      "sha256": "ccbea8d056cf9c8d0d6b37a84cea23934917b85c5abfb9de65dedc650a98a612",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36ca39ef0033b4e39827fc092d12f310cb37433030ea5201dd25d6b47d45fc4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000126b8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1273c",
@@ -654,9 +686,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1273c.c",
-      "sha256": "f1a00e0f8d15fa0a23efe65f357a3991c553ff9c1c921c0b56e6b9c82a0b00a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e812037b95b00f3f0993811c4c9d82a30f86bdff1444404773838ed5ced9d8ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000126ec_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x127c0",
@@ -664,9 +697,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127c0.c",
-      "sha256": "e260a87fe53678970ef636d84195830e230636b7b360b7984a55d08bfbf8109d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4423995262ac8fe237e9829a72117da9d4c796ff955036cefd145c09da6acdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001275c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x127e0",
@@ -674,9 +708,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x127e0.c",
-      "sha256": "7c47d2f6a71eaf7bda3daa5bf5f9ad01f910f4d40c266417bb6d5109da1f0a6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "963ce89e780be015fcfe78acf7975e213e2640487f05745b508b7cc6c5e9f334",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012790_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12868",
@@ -684,9 +719,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12868.c",
-      "sha256": "d48fdf6e23ebc5853b421a92f80bad846b6e37eb81d6852742aa7da1d76b2609",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "927f4fb8e4913268314c618bcfe9501cffc7e19f584aa9904de627bfe4a71548",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012800_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12888",
@@ -694,9 +730,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12888.c",
-      "sha256": "c01f7a2583c27b2ce1923c170e0747bc0c4fa1209f1cf0beaf305ea1b45ab24a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4780e608cad9f4f2991044980486d39608cc16c42f34d9cbd8f030860c2fe92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012838_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12910",
@@ -704,9 +741,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12910.c",
-      "sha256": "6a9c00caf8106403128169b107a918fbd6f94f2aabd388c688a092d9d9ca8e7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebb3192452fe5cd5a5aa48c625a90b6e01ab2ec26ea810659f334c87a752e528",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000128a8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12930",
@@ -714,9 +752,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12930.c",
-      "sha256": "9d9d43746512c31a980e7036468c43479b2a9db3855d9bb36352fcfe04784d02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe870d5148f56ddf5381f10cca0286066db0bb6b19d8192923c6623ec04c1cc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000128e0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x129b8",
@@ -724,9 +763,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x129b8.c",
-      "sha256": "c5793c9b479cdd9786c543f57287d8bd90394e374f182361edf2280a597e2482",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9cdfb6feeeec5f3134cdf951a8372c9292e15a3e7ffb435281a80fafd2a6c1c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012950_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x129d8",
@@ -734,9 +774,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x129d8.c",
-      "sha256": "af74ad46c44e771c1efe3edf5be15d9e7b3129ad899ddf75cdce01e2f1dceec0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "39f2a5264873bbf98dad73427ce9bdf79585260af0dca6a9f750f3f3e371c494",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012988_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12a68",
@@ -744,9 +785,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a68.c",
-      "sha256": "7f5c3484cb28c8ea67213bb95d301a0f1384371c582f4d8181ed23b7498c209a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abcca414d66746980196aee18b822343783c061b7e901a96ff94245b830b02c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000129f8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12a88",
@@ -754,9 +796,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12a88.c",
-      "sha256": "0527f7af84662c6d9637fd5249fa79d67b9da180d6d5b2eb8fb483eea07d69ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa1235ca938a7c93f9345a225c06c347e3ae2eb7bad60bb3746e5801d604d4ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012a34_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12ad8",
@@ -764,9 +807,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ad8.c",
-      "sha256": "e68146b1948b379a1a7a8b6990df0d63e7cb83f4308b5bda30156543a3b1dc45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b543eda773a7cfa836347acc46eedb8cf15257d362e8c4de4b76c81d37919e06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012aa8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12b0c",
@@ -774,9 +818,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b0c.c",
-      "sha256": "7626fa0de05786b912a6b65ca3317febf696f2f0b73e3aa043dfb8593d764865",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25074c3e6f0de403c592e127d1053e8cfc17bef7db53bce60e64e52e216b06b0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012af8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12b40",
@@ -784,9 +829,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b40.c",
-      "sha256": "63367205d47930bff9d91f0add47ba9a81b81beb114f6433826cec2336a1e7d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1146ec6b6ebd3e7381a6af7e8fe0d56d95a2f94916fd6d9c9840d9b27da65c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012b2c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12ba4",
@@ -794,9 +840,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ba4.c",
-      "sha256": "026647d463e8d72dac1c274e07419b0dd3ac9edff909cbff5125cb21317ba603",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd9f2756e6c75962e8969c9f406d02354aeab8cc57dee6599fccc0099ca518f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012b60_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12bec",
@@ -804,9 +851,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12bec.c",
-      "sha256": "430f76b144b398f61d0ef459f32223de8dc4fcf41acee08c9c6262adf41ce920",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fbf7e817cf6ac963e39d6b483ded3f0ea1980845314394b4f046c2c1ec03069",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012bc4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12c68",
@@ -814,9 +862,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c68.c",
-      "sha256": "ecb98a00ed7004cf8fce7079ea4e1d8e1f0b4d6635e47670e2a540cca46dff8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d23154529816f9ae089e5f5730bc389549cc8c285d07730db6c1829a097e395",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012c0c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12c88",
@@ -824,9 +873,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c88.c",
-      "sha256": "354bb1a083bf3ed76f9dbc03302e95dfaa1376e43ebff9f16ac19eb2bdb912da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "790ddbbeae755ea479e869ae1432207511536997e1689b5d5082769d1caa384e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012c3c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12d04",
@@ -834,9 +884,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12d04.c",
-      "sha256": "a62717327891baeb9cbee684952e6d8d4dd9741d5b74512436ffa1ff9c8a7bb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f09fe7025e7e436fef20b2c9d59705f285d71624b6148ae11de56e4fdbc98e00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012ca8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12d24",
@@ -844,9 +895,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12d24.c",
-      "sha256": "883075245b8bb31b6a3c86a2e8d1393edfc2548e3f6b772078d8275ea49f1abc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5540209ee5e86b6720f7290bfc01a6a6ca68a71f22d3295f49e60de76ad2821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012cd8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12da4",
@@ -854,9 +906,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12da4.c",
-      "sha256": "b5f7f8ca333514e1fc0ba44d54e20497320f834e2b82967ddc92edd854095b85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ccb18117442f09279af88d6d6436e66e4933e2e42333838b72970b159bcbd57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012d44_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12dc4",
@@ -864,9 +917,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12dc4.c",
-      "sha256": "915aae90d8eaff6adc487364033d4df2d242f6326e2865125ab50ed14a3c0518",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec1385feee8ced033010f266b7956da87666b645eadb7cee139917628c1ec079",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012d78_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12e44",
@@ -874,9 +928,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e44.c",
-      "sha256": "b837aebedeae5b42e00c8b9e81c6bde081d5ce12158f955e86082944910db052",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f58ecdcaf30f302ce7a363bffb60dc6d07e25353efb96bc8ffdf52739c9a5c05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012de4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12e64",
@@ -884,9 +939,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e64.c",
-      "sha256": "5f14ed9875d726fe28e4922f9e9cd5165d4d90ad99a73ed9b8f1d97d52f7ad7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6c53bc66bd2d8974f6aeb1bbc44fe662abdf70850a5a6b046a61036cec12de3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012e18_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12ee4",
@@ -894,9 +950,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ee4.c",
-      "sha256": "fd8a2f5e7d8049fea0178911ee7b97a4825c0f72ea6d301f4f2e4412d3333c5a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b443709d28cb01d05f8f3fcebd914a238a69e7f5491e5fe9a945e1ee7f8e2230",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012e84_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12f04",
@@ -904,9 +961,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f04.c",
-      "sha256": "ab7b52329aa482754d342efdec8bdff4c1193cccbac27b3662d8f9e7f8a7928a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "636fa16da4fad7fcd2ffefcd76e7162aad9624f3421b87d5793b45371ea4e2c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012eb8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12f8c",
@@ -914,9 +972,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f8c.c",
-      "sha256": "023b50f0db76cfd3b8ab6a7bdd8de7a5f889c4304f769cf099d0f00d25903fab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91e2841f227cbba685a97d2dad10d27bf97764fb45a51c8993e558b92f9c10b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012f24_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12fac",
@@ -924,9 +983,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12fac.c",
-      "sha256": "bd2ad6dc63e2b5c5a357ed89c6ae61f40af2dbe8c063f2cdab7f580f8bb9dde4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc20860390c681243838f07c3b34625efa92f9d30209bccc624326a813867aa5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012f5c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x12ffc",
@@ -934,9 +994,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12ffc.c",
-      "sha256": "daf65e95023253ed474ba5a9dfe4f956706d0e933e5a9d52138decb9234cbb3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4d065d0d31a1f91a524a1d39e831ade4750315dc7737fa5ebc2640646ece157",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00012fcc_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13030",
@@ -944,9 +1005,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13030.c",
-      "sha256": "89462d5c3d085fa5c4c93f17a94f785d7bb77d367e656d58e579fb03a85df324",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d30864ce013bdb65498c70cf78be92be36a93ba02f6b2da81f52b450321772ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000141c4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1309c",
@@ -954,9 +1016,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1309c.c",
-      "sha256": "93eecca3924681c07a1c387f42cfdf19988b69547d42cb2ccd9f83f231c3643e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "544626d38ee1a906dd7c975a5a863dbab545362c35bd2173d75505bf1aa0018b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000141d8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13128",
@@ -964,9 +1027,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13128.c",
-      "sha256": "ab7b61031a03bab79a3a55604e3aa67f1ff94397908ea6e194f69a34052b105f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7af525d11b21bcedf0b8cad464b354196c9b74abe56dde8332e30e9e0d0d85c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001420c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13194",
@@ -974,9 +1038,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13194.c",
-      "sha256": "0203580c64e8f762d701a322760c81baa6762bbfdf273b7fb8ba9908eae2f5b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f63901e1a0478f815bbc99e94adcb9f362e8376c00cef498c9c285e7acf9af6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014260_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13254",
@@ -984,9 +1049,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13254.c",
-      "sha256": "9765ed8a1a7def0b2eafcc9062d94666a91390b96d328cdbaf85adc507dcf49b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57da3f5c96600b1a48a4e5642aa877a4df3383d4df6b74c0a165e79d6af974fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014294_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1328c",
@@ -994,9 +1060,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1328c.c",
-      "sha256": "986a8a260113214a68661e92090d9fd4e309941bb24474fbd9e30ae7e852f11d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "488b67d835ccf7db9bfbe224d6aa730ba2aaa827b4938a0e356bea50b8e4390f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000142e0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13358",
@@ -1004,9 +1071,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13358.c",
-      "sha256": "d4f7c2f545088faa36bd7e3b1abefca6cebd424e80a138ddb2c9c12ff3376b31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb81009c3aeb79ee75ac54a1de62db288078949b1be38e1a873f6d54b35a130d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001431c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13390",
@@ -1014,9 +1082,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13390.c",
-      "sha256": "d6aee5080a7f421956037b719cd287ec5b977d4f4e50aef8f6c80452881326f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ee6521507986fad729962fb787733a3fe19460cd11c82aa56cc8165baca2290",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014370_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13450",
@@ -1024,9 +1093,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13450.c",
-      "sha256": "060d5d6fb7e73505772ec47504c4f7d0d2a9c868a1d46b0b8a474dd1371cd1eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5697dc86e9018bbc4eda21376ccf05f4918d6aa08a76bf73711e9c4a917623d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000143b0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13488",
@@ -1034,9 +1104,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13488.c",
-      "sha256": "cc612950260924033cfd9711c7af7b7d6502e5c5775e67b36d343c2aed3431a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cb527d27f80d97e2f773a59f5e572c1f5a614abb180388b2dde11ad0daa729e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000143fc_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13548",
@@ -1044,9 +1115,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13548.c",
-      "sha256": "d43c4f71ad42337d0bf5db98e444ae9f121599a2122388844b37fdeee065241d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7493894a2f164721b8484d59daab9f2df2e882d6d50987a03b644a4a4ae811c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014438_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13580",
@@ -1054,9 +1126,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13580.c",
-      "sha256": "e3988ac1963fbef24691372aaa92952a5a6bdcdc9c6b987c4e8d57e502814b9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c5ca74f51231e564097b89a73d8dd6f2d0f17d2fd6f1bc262829f3c72c52409",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014484_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13640",
@@ -1064,9 +1137,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13640.c",
-      "sha256": "46e323d5ecad5fe17288b70d39df534e13a125cf5f4f550c701a8102bcf01fd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ca8e44c0eb3d79e80d07ca51707617fd78225586917ea68d64f1b68d39f61e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000144c0_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13678",
@@ -1074,9 +1148,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13678.c",
-      "sha256": "7c8e3050f95901cec6af505821b5eacc3ba03a1af049484c2f898b4064383b61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a4284906fd2a52708b2cf7addd484238ccbdbb56cc471b30b44f52f190f9502",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_0001450c_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13750",
@@ -1084,9 +1159,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13750.c",
-      "sha256": "0722f5c59e837e40dd3d19f91f1605d2eb3eca70a572e99137d9675e05eb53c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f22e08eb3de87e08b283cfc3e3d04241bcb570b1f39d773e137bb081181e50f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_00014548_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13788",
@@ -1094,9 +1170,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13788.c",
-      "sha256": "1b8aca6d40ccb9f5ecf475353e255224bf6754f05ba6b189dc9b7c3779ed4fd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "877298cafce9b9850384c468e78beb567ccfdced90ff1c2045f1195ceaa8acd1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000145a4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x137f0",
@@ -1104,9 +1181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137f0.c",
-      "sha256": "4025721c8cdd2e1e33d7dc226307658fbdeb005b82dcfa2a2dc7a14ec16fd4df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0fd7af6b8642efa59a544a06c69392a5d188ddc91ac635de51ea7d5b74521b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00026084、LAB_000145e8_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14a6c",

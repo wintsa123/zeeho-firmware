@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：通过已连接 socket 写入字符串内容，写入长度不符时通过 GTestLog 报错。
 // 名称：Send
 // 地址：0xbc104
 // 组件：libtesting-resources.so

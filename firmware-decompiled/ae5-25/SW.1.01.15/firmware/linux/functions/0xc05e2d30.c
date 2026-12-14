@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_chrdev_region、printk 的调用。
+// 功能：初始化 IAP-EAN 字符设备：分配设备号并添加 cdev，创建 iapkthread 内核线程、初始化读队列与主队列，复位环形链表和状态计数。
 // 名称：iap_ean_probe
 // 地址：0xc05e2d30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_dentry_version_inc、ovl_dentry_update 的调用。
+// 功能：实例化 overlay dentry：递增父目录版本并设置 upper dentry；新 inode 路径下关联真实 inode、复制模式/时间属性后 d_instantiate；硬链接路径下递增 nlink、实例化并 d_drop。
 // 名称：ovl_instantiate
 // 地址：0xc04ea6e4
 // 组件：Linux

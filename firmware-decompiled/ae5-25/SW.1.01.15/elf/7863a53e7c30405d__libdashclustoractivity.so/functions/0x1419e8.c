@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：应用语言选择：把选中语言索引写回 IpcModule 的 setItem1，并通过 Menu::ChangeLanguage 切换界面语言。
 // 名称：VHAL_Languageset
 // 地址：0x1419e8
 // 组件：libdashclustoractivity.so

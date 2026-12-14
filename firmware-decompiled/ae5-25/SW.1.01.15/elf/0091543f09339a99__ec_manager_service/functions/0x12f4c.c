@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x174 处的操作。
+// 功能：将 param_2、param_3 及栈上传入的第 4 个值写入 ECManagerService 的 +0x174/+0x178/+0x17c 字段并返回 0。
 // 名称：FUN_00012f4c
 // 地址：0x12f4c
 // 组件：ec_manager_service

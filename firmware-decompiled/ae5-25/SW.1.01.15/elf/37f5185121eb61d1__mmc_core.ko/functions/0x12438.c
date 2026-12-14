@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_set_name、printk 的调用。
+// 功能：实现 mmc_add_card：设置、写入或发送数据；调用 dev_set_name、printk、mmc_add_card_debugfs、mmc_init_context_info、mmc_of_find_child_device，使用字符串 "%s:%04x"，并访问全局量 PTR_s_SDR12_0001a644，按多分支选择处理路径。
 // 名称：mmc_add_card
 // 地址：0x12438
 // 组件：mmc_core.ko

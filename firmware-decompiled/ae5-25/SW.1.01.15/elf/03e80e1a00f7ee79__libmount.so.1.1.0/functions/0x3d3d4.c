@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、getpid、fprintf、FUN_0003cd90、vasprintf，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058af8，根据条件分支处理。
 // 名称：FUN_0003d3d4
 // 地址：0x3d3d4
 // 组件：libmount.so.1.1.0

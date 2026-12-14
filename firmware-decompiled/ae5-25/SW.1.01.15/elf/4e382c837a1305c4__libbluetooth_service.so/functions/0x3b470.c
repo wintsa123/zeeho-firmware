@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、AutoConnectDroppedDevice::getInstance 的调用。
+// 功能：实现 btSrv_setDroppedDeviceStopProfileFlag：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag、__android_log_print、AutoConnectDroppedDevice::getInstance，使用字符串 "BlueToothImpl"，读写参数对象字段，返回处理结果。
 // 名称：btSrv_setDroppedDeviceStopProfileFlag
 // 地址：0x3b470
 // 组件：libbluetooth_service.so

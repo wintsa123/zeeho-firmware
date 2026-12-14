@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_LPBy2ShortToInt、WebRtcSpl_Resample48khzTo32khz 的调用。
+// 功能：实现 WebRtcSpl_Resample48khzTo16khz：处理相关业务逻辑；调用 WebRtcSpl_LPBy2ShortToInt、WebRtcSpl_Resample48khzTo32khz、WebRtcSpl_DownBy2IntToShort，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_Resample48khzTo16khz
 // 地址：0x28c64
 // 组件：libwapm.so

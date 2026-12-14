@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、Mutex::lock 的调用。
+// 功能：实现 deallocate：处理相关业务逻辑；调用 android::MemoryDealer::deallocate、allocator、Mutex::lock、SimpleBestFitAllocator::dealloc、Mutex::Autolock::~Autolock，根据条件分支处理，返回处理结果。
 // 名称：deallocate
 // 地址：0x2f36a
 // 组件：libbinder.so

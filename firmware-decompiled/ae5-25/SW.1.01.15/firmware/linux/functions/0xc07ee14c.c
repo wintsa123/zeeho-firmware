@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、panic 的调用。
+// 功能：初始化 rtnetlink：注册 pernet 子系统、网络设备通知链和 rtnetlink 消息处理器，失败时触发 panic。
 // 名称：rtnetlink_init
 // 地址：0xc07ee14c
 // 组件：Linux

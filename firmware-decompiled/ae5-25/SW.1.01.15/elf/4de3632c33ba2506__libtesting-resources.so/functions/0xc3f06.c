@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：std::for_each 对 TestSuite* const* 迭代器区间的实现：循环比较迭代器并逐个调用回调。
 // 名称：(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)>(__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)))
 // 地址：0xc3f06
 // 组件：libtesting-resources.so

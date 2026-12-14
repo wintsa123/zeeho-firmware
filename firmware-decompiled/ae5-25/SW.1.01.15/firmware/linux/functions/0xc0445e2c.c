@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、ns_to_timespec 的调用。
+// 功能：读取 CLOCK_BOOTTIME 并转换为 timespec 结构输出
 // 名称：posix_get_boottime
 // 地址：0xc0445e2c
 // 组件：Linux

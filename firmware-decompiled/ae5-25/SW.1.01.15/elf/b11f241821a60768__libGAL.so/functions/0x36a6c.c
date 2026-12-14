@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DeviceControl 的调用。
+// 功能：实现 gcoOS_AllocateContiguous：初始化、分配或创建对象并建立所需关联；调用 gcoOS_DeviceControl，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_AllocateContiguous
 // 地址：0x36a6c
 // 组件：libGAL.so

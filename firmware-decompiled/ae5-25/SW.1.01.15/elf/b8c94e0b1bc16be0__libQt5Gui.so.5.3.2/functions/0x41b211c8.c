@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::format、QTextFormat::QTextFormat 的调用。
+// 功能：实现 format：转换、编码或序列化数据；调用 QTextInlineObject::format、FUN_41b1dfc0、QTextEngine::format、QTextFormat::QTextFormat、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：format
 // 地址：0x41b211c8
 // 组件：libQt5Gui.so.5.3.2

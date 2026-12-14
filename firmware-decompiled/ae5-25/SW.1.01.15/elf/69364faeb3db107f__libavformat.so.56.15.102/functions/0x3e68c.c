@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_probe_input_format2 的调用。
+// 功能：实现 av_probe_input_format：转换、编码或序列化数据；调用 av_probe_input_format2。
 // 名称：av_probe_input_format
 // 地址：0x3e68c
 // 组件：libavformat.so.56.15.102

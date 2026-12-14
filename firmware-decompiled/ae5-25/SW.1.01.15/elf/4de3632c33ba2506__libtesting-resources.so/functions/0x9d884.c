@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 function 的调用。
+// 功能：单元素销毁：调用 std::function<unique_ptr<MonitoringFactory>()>::~function 释放监控工厂回调捕获。
 // 名称：_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>
 // 地址：0x9d884
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：Kyber KEM 运算：使用 EVP 接口执行 Kyber 密钥解封装；失败返回 -1。
 // 名称：FUN_00516de4
 // 地址：0x516de4
 // 组件：libaws-cpp-sdk-core.so

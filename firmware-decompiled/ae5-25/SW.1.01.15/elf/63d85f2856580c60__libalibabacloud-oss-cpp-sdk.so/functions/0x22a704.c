@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toupper 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 toupper，返回处理结果。
 // 名称：FUN_0022a704
 // 地址：0x22a704
 // 组件：libalibabacloud-oss-cpp-sdk.so

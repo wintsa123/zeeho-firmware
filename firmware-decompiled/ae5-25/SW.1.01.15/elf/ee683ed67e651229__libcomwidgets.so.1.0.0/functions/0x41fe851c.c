@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SpVerStrButton::normalColor() const：以值返回偏移 0x64 处保存的 QColor 颜色成员。
 // 名称：normalColor
 // 地址：0x41fe851c
 // 组件：libcomwidgets.so.1.0.0

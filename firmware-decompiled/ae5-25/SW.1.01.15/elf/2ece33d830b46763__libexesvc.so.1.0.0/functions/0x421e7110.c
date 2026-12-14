@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：ExeSvcControl::highPriorityStageRun：无高优先级活动(this+0x14==0)时记录错误返回；否则获取 ModuleManager/ActivityManager，置 ro.sdkstep0.start=1，遍历高优先级活动名列表，查 _DependModuleInfo 映射并 startDependService、通知模块管理器启动对应模块，最后把依赖信息交给 ActivityManager 并启动高优先级活动。
 // 名称：highPriorityStageRun
 // 地址：0x421e7110
 // 组件：libexesvc.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum_complete 的调用。
+// 功能：校验IGMP组播报文skb的校验和：按需要调用__skb_checksum_complete，返回校验和结果。
 // 名称：ip_mc_validate_checksum
 // 地址：0xc067b214
 // 组件：Linux

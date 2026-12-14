@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：红黑树拷贝：为每个节点调用 FUN_00034486 构造新节点，写入父指针并递归复制左右子树，返回新根。
 // 名称：_M_copy<std::_Rb_tree<unsigned_long_long,std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>,std::_Select1st<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>,std::less<unsigned_long_long>,std::allocator<std::pair<unsigned_long_long_const,DeviceListview_BluetoothInfo_t>>>::_Alloc_node>
 // 地址：0x34512
 // 组件：libbluetoothmodule.so

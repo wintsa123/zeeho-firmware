@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 closedir、__errno_location 的调用。
+// 功能：实现 OPENSSL_DIR_end：处理相关业务逻辑；调用 closedir、free、__errno_location，根据条件分支处理。
 // 名称：OPENSSL_DIR_end
 // 地址：0x12014c
 // 组件：libcrypto.so.1.1

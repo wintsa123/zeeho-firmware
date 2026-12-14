@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：VFS 消息输出：用 ___ratelimit 做限速后通过 printk 按 "%sVFS (%s): %pV" 格式打印消息，前缀取超级块 s_id（+0x228），并用 va_format 包装可变参数
 // 名称：__vfs_msg
 // 地址：0xc04b3fe4
 // 组件：Linux

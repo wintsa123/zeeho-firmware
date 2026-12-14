@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr 的调用。
+// 功能：SetupRearFilter::tr：调用 QMetaObject::tr 以 staticMetaObject 为上下文翻译字符串的类静态包装。
 // 名称：tr
 // 地址：0x8f7c8
 // 组件：libsetupviews.so.1.0.0

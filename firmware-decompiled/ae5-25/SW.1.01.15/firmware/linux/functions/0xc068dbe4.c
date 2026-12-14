@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、tasklet_hrtimer_init 的调用。
+// 功能：分配并初始化 xfrm_state：从 slab 取对象，初始化锁、引用、定时器/hrtimer、重放状态与统计。
 // 名称：xfrm_state_alloc
 // 地址：0xc068dbe4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：触发 USB Gadget 远程唤醒：调用 gadget->ops 的 wakeup 回调，未实现时返回 -ENOTSUPP。
 // 名称：usb_gadget_wakeup
 // 地址：0xc05d2700
 // 组件：Linux

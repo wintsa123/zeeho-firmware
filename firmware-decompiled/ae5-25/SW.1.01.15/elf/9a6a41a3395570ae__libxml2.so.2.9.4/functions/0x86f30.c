@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 xmlRegExecPushString2：设置、写入或发送数据；调用 FUN_0008526c、strlen、memcpy、FUN_000844cc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlRegExecPushString2
 // 地址：0x86f30
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectoryEntry::operator_cast_to_bool、push 的调用。
+// 功能：目录树深度优先递归实现：访问当前目录项并回调，遇到子目录则递归进入；按参数决定是否提前中止，返回遍历是否完整。
 // 名称：TraverseBreadthFirst
 // 地址：0x3424ac
 // 组件：libaws-cpp-sdk-core.so

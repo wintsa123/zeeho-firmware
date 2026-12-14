@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_AddMic 的调用。
+// 功能：实现 WebRtcAgc_VirtualMic：处理相关业务逻辑；调用 WebRtcAgc_AddMic，操作全局量 DAT_00045988、LAB_00030f4c，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAgc_VirtualMic
 // 地址：0x30e84
 // 组件：libwapm.so

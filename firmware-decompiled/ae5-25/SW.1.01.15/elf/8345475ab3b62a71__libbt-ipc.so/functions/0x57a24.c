@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 LE 连接参数允许范围（连接间隔/延迟/超时上下限），从 HCI 栈上下文 +0x60 起复制 12 字节。
 // 名称：gap_le_get_connection_parameter_range
 // 地址：0x57a24
 // 组件：libbt-ipc.so

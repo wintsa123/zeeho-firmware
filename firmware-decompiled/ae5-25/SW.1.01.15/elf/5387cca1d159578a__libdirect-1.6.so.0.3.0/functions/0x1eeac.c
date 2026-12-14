@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_malloc 的调用。
+// 功能：实现 direct_base64_encode：转换、编码或序列化数据；调用 direct_malloc，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，根据条件分支处理，包含循环遍历。
 // 名称：direct_base64_encode
 // 地址：0x1eeac
 // 组件：libdirect-1.6.so.0.3.0

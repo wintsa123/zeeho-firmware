@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：_Rb_tree 的 _M_put_node：取得节点分配器并把节点内存 deallocate 归还。
 // 名称：_M_put_node
 // 地址：0x344c9e
 // 组件：libaws-cpp-sdk-core.so

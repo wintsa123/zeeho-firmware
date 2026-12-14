@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、size 的调用。
+// 功能：RideDataInfo::GetInfoPoint：按信息类型列表[in_r2] 的类型 0–5 分别取 this+0x94/0x9c/0xa4/0xa0/0xa8/0x98 的显示值，用 this+0x74 中对应量程做 idiv(显示值×100/量程) 计算百分比；记录列表为空时打印 m_dataL is null!；最后调用 CalcInfoPoint(param_1,this) 并把 param_1 作为 QPoint 返回。
 // 名称：GetInfoPoint
 // 地址：0x12cd04
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 功能：OpenSSL HMAC 初始化包装：检查 EVP_MD 并调用 HMAC_Init_ex 绑定密钥；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547cf8
 // 地址：0x547cf8
 // 组件：libaws-cpp-sdk-core.so

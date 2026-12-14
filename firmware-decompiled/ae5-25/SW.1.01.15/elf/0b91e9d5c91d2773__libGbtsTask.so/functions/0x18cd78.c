@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSendRegisterServiceRecordCfm、CsrBtSdUtilGo2Idle 的调用。
+// 功能：实现 CsrBtSdRegisterServiceRecordReqIdleState：初始化、分配或创建对象并建立所需关联；调用 CsrBtSdSendRegisterServiceRecordCfm、CsrBtSdUtilGo2Idle、CsrMemDup、CsrBtCmSdsRegisterReqExtSend、ap_is_log_enable，使用字符串 "Changing mainInst->appState state from %d to …"，并访问全局量 DAT_002fd634，根据条件分…
 // 名称：CsrBtSdRegisterServiceRecordReqIdleState
 // 地址：0x18cd78
 // 组件：libGbtsTask.so

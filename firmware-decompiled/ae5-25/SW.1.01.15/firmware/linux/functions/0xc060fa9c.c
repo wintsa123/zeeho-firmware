@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree 的调用。
+// 功能：从目标线程的事务栈弹出并释放一个 binder_transaction：修正线程栈指针、清理目标/来源关联，置事务标志并计数。
 // 名称：binder_pop_transaction
 // 地址：0xc060fa9c
 // 组件：Linux

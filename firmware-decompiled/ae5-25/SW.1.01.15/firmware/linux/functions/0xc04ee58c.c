@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：文件系统 listxattr 入口：由 inode 取 yaffs_obj/dev，持全局锁调用 yaffs_list_xattrib 列出扩展属性名，解锁后返回长度或错误。
 // 名称：yaffs_listxattr
 // 地址：0xc04ee58c
 // 组件：Linux

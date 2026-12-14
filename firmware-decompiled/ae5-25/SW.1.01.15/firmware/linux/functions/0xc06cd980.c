@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ww_mutex(wound/wait 互斥锁)慢路径：若传入 ww_ctx 与锁当前 ctx 相同返回 -EALREADY(0xffffff8e)；先尝试原子取锁，成功则把 ctx 记入锁、ctx 获取计数+1、登记锁 ctx 并唤醒队列中其他等待者返回0；否则挂入等待队列，检测 wounded 时返回 -EDEADLK(0xffffffdd)，用 schedule_preempt_disabled 睡眠，按 ctx 顺序决定是否等待。
 // 名称：__ww_mutex_lock_slowpath
 // 地址：0xc06cd980
 // 组件：Linux

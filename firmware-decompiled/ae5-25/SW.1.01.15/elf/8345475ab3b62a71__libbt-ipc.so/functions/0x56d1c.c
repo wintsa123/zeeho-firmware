@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：保存查询时按设备类排除的过滤值，供查询过滤逻辑使用。
 // 名称：lib_gap_inquiry_set_cod_exclude_parameter
 // 地址：0x56d1c
 // 组件：libbt-ipc.so

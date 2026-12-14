@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001738d4、FUN_001775c6。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _Task_state_base<std::allocator<int>>、FUN_001738d4、FUN_001775c6，操作全局量 PTR_FUN_0017775a_1_0027244c，读写参数对象字段，返回处理结果。
 // 名称：FUN_00177390
 // 地址：0x177390
 // 组件：libalibabacloud-oss-cpp-sdk.so

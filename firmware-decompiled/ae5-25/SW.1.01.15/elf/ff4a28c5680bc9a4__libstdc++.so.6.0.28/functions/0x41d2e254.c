@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、equivalent 的调用。
+// 功能：实现 equivalent：构造异常对象并抛出异常；调用 std::filesystem::equivalent、_V2::system_category、__cxa_allocate_exception、std::string::string、filesystem_error::filesystem_error，使用字符串 "cannot check file equivalence"，根据条件分支处理，返回处理结果。
 // 名称：equivalent
 // 地址：0x41d2e254
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重置 TRB ring 的读写下标：将 next 与 last 指针都恢复到 ring 首地址。
 // 名称：trb_ring_reset
 // 地址：0xc05f48be
 // 组件：Linux

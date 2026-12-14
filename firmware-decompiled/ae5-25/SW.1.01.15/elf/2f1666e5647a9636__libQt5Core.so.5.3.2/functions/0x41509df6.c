@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：实现 lastIndexIn：处理相关业务逻辑；调用 QRegExp::lastIndexIn、FUN_41508e7c、memset、FUN_41509aa6，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：lastIndexIn
 // 地址：0x41509df6
 // 组件：libQt5Core.so.5.3.2

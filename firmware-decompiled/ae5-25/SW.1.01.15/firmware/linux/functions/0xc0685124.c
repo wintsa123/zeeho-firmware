@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、tcp_get_default_congestion_control 的调用。
+// 功能：默认TCP拥塞控制算法的sysctl读写：tcp_get/set_default_congestion_control。
 // 名称：proc_tcp_congestion_control
 // 地址：0xc0685124
 // 组件：Linux

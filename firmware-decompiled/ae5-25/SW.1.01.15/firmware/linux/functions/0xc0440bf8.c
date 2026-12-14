@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：启用指定 IRQ：清除 disabled 状态并调用芯片 irq_enable 或 irq_unmask 回调
 // 名称：irq_enable
 // 地址：0xc0440bf8
 // 组件：Linux

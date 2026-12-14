@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcNsx_DataAnalysis、WebRtcNsx_ComputeSpectralFlatness 的调用。
+// 功能：实现 WebRtcNsx_ProcessCore：中止执行流程或报告断言失败；调用 WebRtcNsx_DataAnalysis、WebRtcNsx_ComputeSpectralFlatness、FUN_00043730、WebRtcSpl_DivW32W16、WebRtcNsx_CalcParametricNoiseEstimate，使用字符串 "inst->overdrive > 0"，并访问全局量 LAB_00034222，根据条件分支处理。
 // 名称：WebRtcNsx_ProcessCore
 // 地址：0x33bd4
 // 组件：libwapm.so

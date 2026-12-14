@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rows、columns 的调用。
+// 功能：实现 resize：处理相关业务逻辑；调用 QTextTable::resize、FUN_41b436b0、rows、columns、FUN_41b2ff10，根据条件分支处理，返回处理结果。
 // 名称：resize
 // 地址：0x41b44c18
 // 组件：libQt5Gui.so.5.3.2

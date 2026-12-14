@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 2。
+// 功能：xfrm policy/state 匹配辅助：按 skb 的路由/dst 信息遍历 xfrm 状态，匹配 SPI、协议、目的地址、reqid 与 reqid 掩码等字段，全部条件命中返回 1 否则 0。
 // 名称：match_xfrm_state
 // 地址：0xc064f2d0
 // 组件：Linux

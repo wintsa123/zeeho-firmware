@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、pid_nr_ns 的调用。
+// 功能：/proc/net/ip6_flowlabel行输出：打印label、属主sock、pid、users、linger、过期时间、目的地址与选项长度。
 // 名称：ip6fl_seq_show
 // 地址：0xc06b9a84
 // 组件：Linux

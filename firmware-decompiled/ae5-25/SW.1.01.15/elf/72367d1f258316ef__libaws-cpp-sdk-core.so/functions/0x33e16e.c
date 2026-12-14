@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、Utils::CryptoBuffer::CryptoBuffer 的调用。
+// 功能：NewArray<CryptoBuffer>：count 为 0 返回空；否则分配数组头与 CryptoBuffer 存储并逐个调用 CryptoBuffer 构造函数初始化。
 // 名称：NewArray<Aws::Utils::CryptoBuffer>
 // 地址：0x33e16e
 // 组件：libaws-cpp-sdk-core.so

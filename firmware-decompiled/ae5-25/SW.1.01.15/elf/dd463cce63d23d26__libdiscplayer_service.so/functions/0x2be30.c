@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 VCD_GetCurPlayBackBitRateKbps：查询、读取或获取所需数据；调用 BpDiscPlayer::VCD_GetCurPlayBackBitRateKbps、android::Parcel::Parcel、__android_log_print、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "DiscPlayerServer"，根据条件分支处理…
 // 名称：VCD_GetCurPlayBackBitRateKbps
 // 地址：0x2be30
 // 组件：libdiscplayer_service.so

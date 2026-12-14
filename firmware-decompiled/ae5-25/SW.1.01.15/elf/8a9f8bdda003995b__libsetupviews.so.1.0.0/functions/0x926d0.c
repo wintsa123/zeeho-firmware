@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode 的调用。
+// 功能：QHash<int,float>::value：按键查找 QHash<int,float>，命中返回对应 float，未命中返回 0。
 // 名称：value
 // 地址：0x926d0
 // 组件：libsetupviews.so.1.0.0

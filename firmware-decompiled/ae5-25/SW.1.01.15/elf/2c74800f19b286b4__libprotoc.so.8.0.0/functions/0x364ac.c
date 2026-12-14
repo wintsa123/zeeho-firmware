@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::SplitStringUsing、std::__cxx11::string::find 的调用。
+// 功能：实现 ParseGeneratorParameter：解析输入并执行相应处理流程；调用 google::protobuf::compiler::ParseGeneratorParameter、google::protobuf::SplitStringUsing、std::__cxx11::string::find、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_replace，使用字符串 "%s: __pos (which is %zu) > …
 // 名称：ParseGeneratorParameter
 // 地址：0x364ac
 // 组件：libprotoc.so.8.0.0

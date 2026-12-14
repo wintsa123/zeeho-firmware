@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_alloc、__d_lookup_rcu 的调用。
+// 功能：并行查找入口：先在父目录用 __d_lookup_rcu/__d_lookup 查找；命中 DCACHE_PAR_LOOKUP 的正在查找 dentry 则挂到其 d_wait 队列等待；未命中则 d_alloc 分配并置 PAR_LOOKUP，返回新 dentry 供文件系统 lookup。
 // 名称：d_alloc_parallel
 // 地址：0xc04a19bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 delete[]：清理、释放相关资源或注销对象；调用 delete__、coprocessor_movefromRt、FUN_00016fac、FUN_00013f38，操作全局量 DAT_00030100、DAT_000300fc，根据条件分支处理，读写参数对象字段。
 // 名称：delete[]
 // 地址：0x14460
 // 组件：libitm.so.1.0.0

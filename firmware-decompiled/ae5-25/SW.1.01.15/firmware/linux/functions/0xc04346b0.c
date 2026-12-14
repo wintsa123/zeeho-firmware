@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：优先级继承下调整任务优先级：取 rt_mutex 的最高优先级 waiter（rt_mutex_get_top_task），更新任务 prio/static_prio，必要时从旧 rq 出队、切换调度类并重新入队，最后触发抢占。
 // 名称：rt_mutex_setprio
 // 地址：0xc04346b0
 // 组件：Linux

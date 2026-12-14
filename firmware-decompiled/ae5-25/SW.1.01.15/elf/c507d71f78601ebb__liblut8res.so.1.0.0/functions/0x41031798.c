@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：packNoPLTEImage：先以 QMessageLogger::debug 输出 “!!!!pic width  height” 及头中的宽高(源码 src/lut8proc.cpp:27)，再创建宽高为 param_1[0]/param_1[1]、像素数据为 param_2、格式 6(ARGB32_Premultiplied) 的 QImage。
 // 名称：packNoPLTEImage
 // 地址：0x41031798
 // 组件：liblut8res.so.1.0.0

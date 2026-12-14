@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 47 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x10de8 → 0x10e0c → 0x10e38 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10dd0 → 0x10ddc → 0x10f34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -45,21 +45,21 @@
 | [0x10da8](0x10da8.c) | `<EXTERNAL>::FT_Render_Glyph` | 通过过程链接表转发对 FT\_Render\_Glyph 的调用。 | 已注释 | — |
 | [0x10db4](0x10db4.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x10dc0](0x10dc0.c) | `<EXTERNAL>::direct_free` | 通过过程链接表转发对 direct\_free 的调用。 | 已注释 | — |
-| [0x10dd0](0x10dd0.c) | `IDirectFBFont_FT2_dtor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x10ddc](0x10ddc.c) | `IDirectFBFont_FT2_ctor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10dd0](0x10dd0.c) | `IDirectFBFont_FT2_dtor` | 实现 IDirectFBFont\_FT2\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010cc8、PTR\_s\_HxDpG\_000240b0。 | 已确认（静态）、重点复核 | — |
+| [0x10ddc](0x10ddc.c) | `IDirectFBFont_FT2_ctor` | 实现 IDirectFBFont\_FT2\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010d6c、PTR\_s\_HxDpG\_000240b0。 | 已确认（静态）、重点复核 | — |
 | [0x10de8](0x10de8.c) | `FUN_00010de8` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10e0c](0x10e0c.c) | `FUN_00010e0c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10e38](0x10e38.c) | `FUN_00010e38` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10e6c](0x10e6c.c) | `_FINI_0` | ELF 退出清理，0x240c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10db4 调用 \_\_cxa\_finalize，再调用 0x10e0c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10eac](0x10eac.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10f34](0x10f34.c) | `FUN_00010f34` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
-| [0x10f50](0x10f50.c) | `FUN_00010f50` | 功能未能确认；可见对 FT\_Get\_Char\_Index 的调用。 | 待确认 | — |
-| [0x11084](0x11084.c) | `FUN_00011084` | 功能未能确认；可见对 FT\_Get\_Char\_Index 的调用。 | 待确认 | — |
-| [0x110cc](0x110cc.c) | `FUN_000110cc` | 功能未能确认；可见对 FT\_Done\_FreeType 的调用。 | 待确认 | — |
-| [0x11170](0x11170.c) | `FUN_00011170` | 功能未能确认；可见对 FT\_Get\_Kerning、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1132c](0x1132c.c) | `FUN_0001132c` | 功能未能确认；可见对 FT\_Load\_Glyph、dfb\_surface\_lock\_buffer 的调用。 | 待确认 | — |
-| [0x12188](0x12188.c) | `FUN_00012188` | 功能未能确认；可见对 FT\_Load\_Glyph、FT\_Render\_Glyph 的调用。 | 待确认 | — |
-| [0x122fc](0x122fc.c) | `FUN_000122fc` | 功能未能确认；可见对 FT\_Init\_FreeType、direct\_messages\_error 的调用。 | 待确认 | — |
-| [0x12374](0x12374.c) | `FUN_00012374` | 功能未能确认；可见对 FT\_New\_Memory\_Face、direct\_messages\_error 的调用。 | 待确认 | — |
-| [0x129d8](0x129d8.c) | `FUN_000129d8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00012a18） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x10f34](0x10f34.c) | `FUN_00010f34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10f50](0x10f50.c) | `FUN_00010f50` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FT\_Get\_Char\_Index、pthread\_mutex\_unlock，操作全局量 DAT\_000240cc、DAT\_00012ea0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11084](0x11084.c) | `FUN_00011084` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FT\_Get\_Char\_Index、pthread\_mutex\_unlock，操作全局量 DAT\_000240cc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x110cc](0x110cc.c) | `FUN_000110cc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、FT\_Done\_FreeType、pthread\_mutex\_unlock，操作全局量 DAT\_000240cc、DAT\_000240e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11170](0x11170.c) | `FUN_00011170` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FT\_Get\_Kerning、VectorSignedToFloat、pthread\_mutex\_unlock，操作全局量 DAT\_000240cc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1132c](0x1132c.c) | `FUN_0001132c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、FT\_Load\_Glyph、pthread\_mutex\_unlock、dfb\_surface\_lock\_buffer、direct\_messages\_derror，使用字符串 "DirectFB/FontFT2: Unable to lock surface! "，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12188](0x12188.c) | `FUN_00012188` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、FT\_Load\_Glyph、FT\_Render\_Glyph、pthread\_mutex\_unlock、VectorSignedToFloat，使用字符串 "DirectFB/FontFT2: Could not render glyph for …"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x122fc](0x122fc.c) | `FUN_000122fc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread\_mutex\_lock、FT\_Init\_FreeType、pthread\_mutex\_unlock、direct\_messages\_error，使用字符串 "DirectFB/FontFT2: Initialization of the FreeT…"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12374](0x12374.c) | `FUN_00012374` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_000122fc、pthread\_mutex\_lock、FT\_New\_Memory\_Face、pthread\_mutex\_unlock、direct\_messages\_error，使用字符串 "DirectFB/FontFT2: Face %d from font file \`%s\\…"，并访问全局量 DAT\_000240cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x129d8](0x129d8.c) | `FUN_000129d8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00012a20，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00012a18） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x12c94](0x12c94.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

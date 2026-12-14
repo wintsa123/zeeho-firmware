@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_destroy_event 的调用。
+// 功能：清空并销毁通知队列中的所有事件：循环摘下首个事件、计数减一后调用 fsnotify_destroy_event 释放，直到队列为空
 // 名称：fsnotify_flush_notify
 // 地址：0xc04b8d40
 // 组件：Linux

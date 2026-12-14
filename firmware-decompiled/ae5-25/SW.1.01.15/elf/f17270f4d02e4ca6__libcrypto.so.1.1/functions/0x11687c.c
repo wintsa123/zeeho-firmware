@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_set_mem_functions：设置、写入或发送数据；操作全局量 DAT_001dc0b4、DAT_001dc0bc，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_set_mem_functions
 // 地址：0x11687c
 // 组件：libcrypto.so.1.1

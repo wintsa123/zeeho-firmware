@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting ModesubOperator 中可见请求重绘。
+// 功能：AmbientLightSetting::ModesubOperator：把当前亮度值 this+0xac 减 1，小于 1 时钳制为 1，并刷新控件。
 // 名称：ModesubOperator
 // 地址：0x13ae78
 // 组件：libdashclustoractivity.so

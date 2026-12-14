@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、BIO_printf 的调用。
+// 功能：实现 SSL_SESSION_print：输出日志或调试信息；调用 BIO_puts、FUN_00035578、BIO_printf、ld、BIO_dump_indent，使用字符串 "SSL-Session: "，并访问全局量 DAT_00056c88，根据条件分支处理。
 // 名称：SSL_SESSION_print
 // 地址：0x3b244
 // 组件：libssl.so.1.1

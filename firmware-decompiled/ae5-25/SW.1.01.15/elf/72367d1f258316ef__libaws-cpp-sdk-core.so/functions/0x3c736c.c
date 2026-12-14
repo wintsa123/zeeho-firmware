@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：为 Profile map 节点分配器获取副本容器的选择结果：调用 allocator::select_on_container_copy_construction 生成拷贝用分配器。
 // 名称：_S_select_on_copy
 // 地址：0x3c736c
 // 组件：libaws-cpp-sdk-core.so

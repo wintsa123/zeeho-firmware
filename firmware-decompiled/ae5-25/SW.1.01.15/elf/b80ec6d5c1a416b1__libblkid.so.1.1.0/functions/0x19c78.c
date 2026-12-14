@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、blkid_probe_reset_buffers 的调用。
+// 功能：实现 blkid_free_probe：清理、释放相关资源或注销对象；调用 free、close、blkid_probe_reset_buffers、FUN_00019580、getpid，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_free_probe
 // 地址：0x19c78
 // 组件：libblkid.so.1.1.0

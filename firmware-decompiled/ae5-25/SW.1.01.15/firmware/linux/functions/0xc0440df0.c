@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：屏蔽 IRQ：优先调用芯片 irq_disable，否则退化为 irq_mask，并标记描述符 disabled
 // 名称：irq_disable
 // 地址：0xc0440df0
 // 组件：Linux

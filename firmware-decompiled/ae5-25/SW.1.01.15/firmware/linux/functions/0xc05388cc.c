@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：清空 flex_array 指定下标的元素：越界返回 -ENOSPC，对应 part 未分配返回 -EINVAL，否则用 0x6c（POISON_FREE）填充该元素区域。
 // 名称：flex_array_clear
 // 地址：0xc05388cc
 // 组件：Linux

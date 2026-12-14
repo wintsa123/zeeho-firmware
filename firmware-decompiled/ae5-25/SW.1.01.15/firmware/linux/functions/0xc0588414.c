@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fwnode_property_present 的调用。
+// 功能：通用 fwnode 属性存在性查询：按 fwnode 类型分派，当前对 property set 调用 __fwnode_property_present。
 // 名称：fwnode_property_present
 // 地址：0xc0588414
 // 组件：Linux

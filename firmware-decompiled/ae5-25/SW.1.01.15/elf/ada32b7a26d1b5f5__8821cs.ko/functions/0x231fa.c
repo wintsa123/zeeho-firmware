@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MRateToHwRate 的调用。
+// 功能：实现 MGN_RATE_STR：处理相关业务逻辑；调用 MRateToHwRate，使用字符串 "MCS32"，根据条件分支处理，返回处理结果。
 // 名称：MGN_RATE_STR
 // 地址：0x231fa
 // 组件：8821cs.ko

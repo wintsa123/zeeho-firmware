@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 < _einittext。
+// 功能：判断地址是否位于内核核心文本：比较 _stext/_etext 及 init 文本边界，返回布尔结果。
 // 名称：core_kernel_text
 // 地址：0xc042e94c
 // 组件：Linux

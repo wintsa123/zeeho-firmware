@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_sm_remove_device 的调用。
+// 功能：实现 dm_sm_handle_remove_device_req：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、memset、dm_sm_remove_device、__stack_chk_fail、send_dm_sm_common，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_remove_device_req
 // 地址：0x25e10c
 // 组件：libGbtsTask.so

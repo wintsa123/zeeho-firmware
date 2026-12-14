@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::readInt32、UsbConfig::UsbConfig 的调用。
+// 功能：实现 deserializeUsbDevice：解析输入并执行相应处理流程；调用 usb::deserializeUsbDevice、android::Parcel::readInt32、operator_new、UsbConfig::UsbConfig、android::RefBase::incStrong，使用字符串 "interfaces add fail, ret=%zd"，并访问全局量 PTR__SortedVector_000456ac，根据条件分支处理。
 // 名称：deserializeUsbDevice
 // 地址：0x2d0e4
 // 组件：libusb_common.so.2.9.0

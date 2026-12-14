@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、de_get_len 的调用。
+// 功能：处理 SDP ServiceSearchAttributeRequest：结合服务搜索模式与属性 ID 列表生成匹配记录及其筛选属性响应。
 // 名称：sdp_handle_service_search_attribute_request
 // 地址：0x6224c
 // 组件：libbt-ipc.so

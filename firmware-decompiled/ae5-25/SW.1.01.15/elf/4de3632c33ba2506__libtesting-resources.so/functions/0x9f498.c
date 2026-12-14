@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、allocator 的调用。
+// 功能：读取 AWS 资源前缀全局字符串的副本。
 // 名称：GetAwsResourcePrefix[abi:cxx11]
 // 地址：0x9f498
 // 组件：libtesting-resources.so

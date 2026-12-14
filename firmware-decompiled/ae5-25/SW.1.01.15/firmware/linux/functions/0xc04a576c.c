@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write、synchronize_sched 的调用。
+// 功能：namespace_unlock：释放 namespace_sem 写锁并对本次待处理 mount 链表执行 synchronize_sched 与 group_pin_kill，随后逐个 mntput 释放引用。
 // 名称：namespace_unlock
 // 地址：0xc04a576c
 // 组件：Linux

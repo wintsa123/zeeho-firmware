@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_get_by_index 的调用。
+// 功能：AF_PACKET 发送入口：解析校验 sockaddr_ll 地址(至少20字节)并 dev_get_by_index 取设备，按 SOCK_RAW/SOCK_DGRAM 准备协议头与 skb（含 virtio-net 头解析、GSO、发送时间戳 cmsg），普通路径经 __dev_queue_xmit 发出，TX ring 路径用 packet_lookup_frame 找帧并设置状态、等待完成。
 // 名称：packet_sendmsg
 // 地址：0xc06c1f38
 // 组件：Linux

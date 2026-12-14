@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha256_update_ret、mbedtls_sha512_update_ret 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_sha256_update_ret、mbedtls_sha512_update_ret，读写参数对象字段。
 // 名称：FUN_000264ca
 // 地址：0x264ca
 // 组件：libaiot.so

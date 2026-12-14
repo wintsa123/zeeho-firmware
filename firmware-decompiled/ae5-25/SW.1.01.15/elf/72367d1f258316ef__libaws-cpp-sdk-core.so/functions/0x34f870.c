@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、__assert_fail 的调用。
+// 功能：IncrementCTRCounter：复制计数器缓冲区并断言长度≥12，读取末尾 4 字节按大端解析，加上增量 param_2 后以 bswap 结果写回末尾并返回新缓冲区。
 // 名称：IncrementCTRCounter
 // 地址：0x34f870
 // 组件：libaws-cpp-sdk-core.so

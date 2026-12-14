@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、ap_is_dut_mode 的调用。
+// 功能：实现 LYM_InterrogateController：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、ap_is_dut_mode、CsrPmemAlloc，使用字符串 "layer start"，并访问全局量 LAB_00261e5a，按多分支选择处理路径。
 // 名称：LYM_InterrogateController
 // 地址：0x261e3c
 // 组件：libGbtsTask.so

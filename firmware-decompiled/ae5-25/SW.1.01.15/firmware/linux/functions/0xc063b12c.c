@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_netdevice_notifiers_info 的调用。
+// 功能：修改设备 MTU：拒绝负值，设备运行时先发 NETDEV_PRECHANGEMTU(0x17) 通知，通过后调用 netdev_ops->ndo_change_mtu 或直接赋值，再发 NETDEV_CHANGEMTU(7) 通知，通知失败则回滚旧 MTU 并返回错误。
 // 名称：change_mtu
 // 地址：0xc063b12c
 // 组件：Linux

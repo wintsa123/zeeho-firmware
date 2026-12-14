@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Init 的调用。
+// 功能：创建并初始化 WebRTC VAD 实例。
 // 名称：WebRtcVad_Create
 // 地址：0x90cb4
 // 组件：libbt-ipc.so

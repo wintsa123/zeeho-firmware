@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 BT936Plugin 拷贝 BT936Module 的共享指针并增加引用计数。
 // 名称：getBT936Module
 // 地址：0x16978
 // 组件：libbt936module.so

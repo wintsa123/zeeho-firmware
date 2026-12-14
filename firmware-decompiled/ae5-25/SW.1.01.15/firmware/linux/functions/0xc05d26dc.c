@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：读取端点 FIFO 状态：调用端点驱动的 fifo_status 回调，未实现时返回 -ENOTSUPP（0xffffffa1）。
 // 名称：usb_ep_fifo_status
 // 地址：0xc05d26dc
 // 组件：Linux

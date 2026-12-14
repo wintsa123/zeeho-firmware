@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：实现 uninitTransport：清理、释放相关资源或注销对象；调用 block、CarbitECSDK::ECContext::uninitTransport、pthread_mutex_lock、std::__throw_system_error、DataMemoryBarrier，根据条件分支处理，返回处理结果。
 // 名称：uninitTransport
 // 地址：0x11b684
 // 组件：libECSDK.so

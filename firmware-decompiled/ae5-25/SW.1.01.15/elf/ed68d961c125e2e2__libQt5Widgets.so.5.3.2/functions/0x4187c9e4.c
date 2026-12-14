@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QHeaderView::initializeSections。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4187c924，根据条件分支处理。
 // 名称：FUN_4187c9e4
 // 地址：0x4187c9e4
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：汇总 mq 调度器统计数据：把每个发送队列叶子 qdisc 的 qlen、backlog 字节/包数以及 drops/requeues 等计数累加到 mq qdisc 的统计字段。
 // 名称：mq_dump
 // 地址：0xc063e34c
 // 组件：Linux

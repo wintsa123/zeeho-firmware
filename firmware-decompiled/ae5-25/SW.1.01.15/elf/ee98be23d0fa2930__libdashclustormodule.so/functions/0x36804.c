@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：get_btphone_stateCall，按 BtCallEvent 分发通话状态：处理来电、去电、接通/通话中和挂断，维护号码/联系人/时间字段并发送对应信号和 Api_BtDevice 回调。
 // 名称：get_btphone_stateCall
 // 地址：0x36804
 // 组件：libdashclustormodule.so

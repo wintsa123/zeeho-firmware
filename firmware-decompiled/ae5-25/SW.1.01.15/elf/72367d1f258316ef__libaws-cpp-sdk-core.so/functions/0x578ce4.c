@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验优先队列容器数组列表结构：检查 allocator、item_size、容量、长度及指针一致性，合法返回 1
 // 名称：FUN_00578ce4
 // 地址：0x578ce4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、software_udf 的调用。
+// 功能：为错误处理准备命令：保存原命令字段，替换 CDB/sense/请求信息，构造供内部 EH 命令使用的 scsi_cmnd。
 // 名称：scsi_eh_prep_cmnd
 // 地址：0xc0596db4
 // 组件：Linux

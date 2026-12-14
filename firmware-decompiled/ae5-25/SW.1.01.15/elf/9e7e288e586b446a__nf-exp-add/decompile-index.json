@@ -9,7 +9,7 @@
     "external": 27,
     "entries": 42,
     "functions": 15,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -146,9 +146,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11290.c",
-      "sha256": "bc53c2a45473b4e099fc96e136fe996517b90840c10cc401b70398f1187113c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "feb6344da852381b893cb1b059e1342d6b727437146e85df4bc692f11b3e444c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x112d4",

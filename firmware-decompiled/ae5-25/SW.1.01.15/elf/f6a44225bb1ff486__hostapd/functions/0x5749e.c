@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recvfrom、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 recvfrom、__errno_location、strerror、FUN_000337a0、FUN_00057474，使用字符串 "netlink: recvfrom failed: %s"，并访问全局量 LAB_0005751e，根据条件分支处理。
 // 名称：FUN_0005749e
 // 地址：0x5749e
 // 组件：hostapd

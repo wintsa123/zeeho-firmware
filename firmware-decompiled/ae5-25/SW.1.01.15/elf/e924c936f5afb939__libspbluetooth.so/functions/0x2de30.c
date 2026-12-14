@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_getHoldCall：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr_BTPhone_getHoldCall、__android_log_print，使用字符串 "SPBlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_BTPhone_getHoldCall
 // 地址：0x2de30
 // 组件：libspbluetooth.so

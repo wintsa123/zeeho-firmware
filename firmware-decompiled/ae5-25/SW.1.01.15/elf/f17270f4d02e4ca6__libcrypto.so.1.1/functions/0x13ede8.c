@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SEED_encrypt：转换、编码或序列化数据；操作全局量 DAT_001aa020，使用常量 0x300、0xffff、0x100。
 // 名称：SEED_encrypt
 // 地址：0x13ede8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_6 写入 param_1 偏移 0x18 处的操作。
+// 功能：实现 EC_KEY_METHOD_set_init：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：EC_KEY_METHOD_set_init
 // 地址：0xc9414
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remap_pfn_range 的调用。
+// 功能：galcore mmap：检查 fd 私有数据后设置 VMA 缓存标志并把已申请的显存区间映射给用户。
 // 名称：drv_mmap
 // 地址：0xc0570254
 // 组件：Linux

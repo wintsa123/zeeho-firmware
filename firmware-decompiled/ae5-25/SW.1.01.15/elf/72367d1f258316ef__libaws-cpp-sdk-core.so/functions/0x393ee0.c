@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WasParseSuccessful、External::tinyxml2::XMLDocument::ErrorName 的调用。
+// 功能：解析成功返回空串；失败时返回 tinyxml2::XMLDocument::ErrorName() 文本。
 // 名称：GetErrorMessage[abi:cxx11]
 // 地址：0x393ee0
 // 组件：libaws-cpp-sdk-core.so

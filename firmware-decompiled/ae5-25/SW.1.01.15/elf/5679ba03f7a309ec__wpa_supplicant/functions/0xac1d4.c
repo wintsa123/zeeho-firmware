@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000abe54、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000abe54、FUN_000204c8、ACK、FUN_00020f7a，使用字符串 "SSL: Building ACK (type=%d id=%d ver=%d)"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000ac1d4
 // 地址：0xac1d4
 // 组件：wpa_supplicant

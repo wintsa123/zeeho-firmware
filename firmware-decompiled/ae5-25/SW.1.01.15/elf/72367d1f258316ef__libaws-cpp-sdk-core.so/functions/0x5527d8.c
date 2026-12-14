@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_logger_get 的调用。
+// 功能：端点标准库函数 booleanEquals：比较两个布尔参数返回相等性；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_005527d8
 // 地址：0x5527d8
 // 组件：libaws-cpp-sdk-core.so

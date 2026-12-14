@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service、path 的调用。
+// 功能：实现 callWithCallback：处理相关业务逻辑；调用 QDBusAbstractInterface::callWithCallback、FUN_0002dc80、service、path、interface，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：callWithCallback
 // 地址：0x2df88
 // 组件：libQt5DBus.so.5.3.2

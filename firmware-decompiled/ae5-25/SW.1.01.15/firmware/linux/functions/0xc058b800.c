@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按连接 ID 移除设备 PM clock：关中断遍历比对 strcmp 后调用 __pm_clk_remove。
 // 名称：pm_clk_remove
 // 地址：0xc058b800
 // 组件：Linux

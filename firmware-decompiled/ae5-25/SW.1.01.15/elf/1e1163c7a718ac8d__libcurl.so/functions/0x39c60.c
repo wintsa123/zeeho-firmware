@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 0x8f4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00049440、FUN_00057c60、FUN_00038c60、FUN_000351b8、FUN_00049488，使用字符串 "Internal error removing splay node = %d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00039c60
 // 地址：0x39c60
 // 组件：libcurl.so

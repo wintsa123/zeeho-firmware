@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、blkid_new_probe_from_filename 的调用。
+// 功能：实现 mnt_get_fstype：查询、读取或获取所需数据；调用 getpid、fprintf、FUN_000194b0、blkid_new_probe_from_filename、blkid_probe_enable_superblocks，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_get_fstype
 // 地址：0x19df4
 // 组件：libmount.so.1.1.0

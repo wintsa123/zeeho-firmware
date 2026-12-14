@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_credentials_provider_get_credentials 的调用。
+// 功能：凭证链提供者回调：若本次未成功且仍有后续成员，则记录日志、取下一个成员并异步请求其凭证；否则结束链并回调用户结果，随后释放成员引用与上下文。
 // 名称：FUN_00412b60
 // 地址：0x412b60
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_hi_schedule 的调用。
+// 功能：hrtimer 到期回调：清除 tasklet 调度位后调用 __tasklet_hi_schedule 调度 tasklet 处理。
 // 名称：__hrtimer_tasklet_trampoline
 // 地址：0xc042174c
 // 组件：Linux

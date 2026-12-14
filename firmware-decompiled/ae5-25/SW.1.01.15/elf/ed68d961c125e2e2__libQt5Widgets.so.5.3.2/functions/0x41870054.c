@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::topLevelWidgets、QWidget::windowHandle 的调用。
+// 功能：实现 shouldQuit：检查条件或比较数据并返回判断结果；调用 QApplicationPrivate::shouldQuit、QApplication::topLevelWidgets、FUN_41873a28、FUN_41873a32、QWidget::windowHandle，操作全局量 LAB_418700c2，根据条件分支处理，包含循环遍历。
 // 名称：shouldQuit
 // 地址：0x41870054
 // 组件：libQt5Widgets.so.5.3.2

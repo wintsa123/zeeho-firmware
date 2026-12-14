@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alg_mod_lookup、crypto_create_tfm 的调用。
+// 功能：按名称分配 TFM：循环 crypto_alg_mod_lookup（或前端回调转换 type/mask）与 crypto_create_tfm，-EAGAIN 时在可接收信号条件下转 -EINTR，否则返回 tfm 或错误。
 // 名称：crypto_alloc_tfm
 // 地址：0xc05054d4
 // 组件：Linux

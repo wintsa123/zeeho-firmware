@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：复制返回 V4 签名器保存的服务名成员字符串。
 // 名称：GetServiceName[abi:cxx11]
 // 地址：0x3a65e0
 // 组件：libaws-cpp-sdk-core.so

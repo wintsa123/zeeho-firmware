@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配下一个来源索引：自增静态/全局来源索引计数器，供 ImplicitRuleManagerImpl 生成键时使用。
 // 名称：allocSourceIndex
 // 地址：0x41fa2e18
 // 组件：libappframework.so.1.0.0

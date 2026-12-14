@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios_base::flags 的调用。
+// 功能：将 char16_t 字符按转义规则输出到流。
 // 名称：FUN_000b8470
 // 地址：0xb8470
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_write_page_swecc），调用 mtd_ooblayout_set_eccbytes。
+// 功能：软件 ECC 写页：逐段计算 ECC 校验码并写入 OOB，再调用芯片 write_page 完成整页编程。
 // 名称：nand_write_page_swecc
 // 地址：0xc05afce0
 // 组件：Linux

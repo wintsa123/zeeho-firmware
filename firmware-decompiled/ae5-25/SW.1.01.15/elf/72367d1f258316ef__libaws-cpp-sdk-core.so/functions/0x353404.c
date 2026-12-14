@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_data、_M_local_data 的调用。
+// 功能：basic_string::_M_is_local：比较 _M_data() 与 _M_local_data() 返回的指针是否相等，判断字符串是否使用本地 SSO 缓冲区。
 // 名称：_M_is_local
 // 地址：0x353404
 // 组件：libaws-cpp-sdk-core.so

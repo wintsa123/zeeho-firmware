@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TextElement、allocate 的调用。
+// 功能：QVector<TextElement> 扩容/缩容：按新长度重新分配或复用空间，搬移并构造/析构 TextElement（默认文本、颜色）。
 // 名称：reallocData
 // 地址：0x7e320
 // 组件：libcfeasyconnect.so

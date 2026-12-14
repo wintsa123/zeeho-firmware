@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_prev_entity 的调用。
+// 功能：fair 类 put_prev_task 回调：从任务实体开始沿任务组链向上，对每级 cfs_rq 调用 put_prev_entity 保存被切下的任务实体。
 // 名称：put_prev_task_fair
 // 地址：0xc04379cc
 // 组件：Linux

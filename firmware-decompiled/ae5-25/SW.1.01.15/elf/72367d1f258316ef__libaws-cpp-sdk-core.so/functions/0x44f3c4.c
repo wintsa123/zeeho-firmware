@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http2_headers_set_response_status 的调用。
+// 功能：设置响应状态码：校验响应字段与 0–999 范围，HTTP/1.1 写入内部整数状态字段，HTTP/2 更新 :status 伪首部；范围非法报 0x807，协议未知报 0x25
 // 名称：aws_http_message_set_response_status
 // 地址：0x44f3c4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_write_1byte 的调用。
+// 功能：实现 _txgapk_one_shot_8821c：处理相关业务逻辑；调用 odm_read_4byte、odm_write_1byte、odm_set_bb_reg、odm_set_rf_reg、odm_write_4byte，使用字符串 "%s%sRTW: [RF] [TXGAPK] (3)txgapktimeout,delay…"，并访问全局量 LAB_000fe7d2，根据条件分支处理。
 // 名称：_txgapk_one_shot_8821c
 // 地址：0xfe6cc
 // 组件：8821cs.ko

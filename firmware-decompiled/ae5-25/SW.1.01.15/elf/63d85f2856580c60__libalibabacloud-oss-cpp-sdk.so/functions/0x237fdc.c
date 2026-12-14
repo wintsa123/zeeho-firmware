@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token 的调用。
+// 功能：实现 _M_bracket_expression：处理相关业务逻辑；调用 _M_match_token、_M_insert_bracket_matcher<false,false>、_M_insert_bracket_matcher<false,true>、_M_insert_bracket_matcher<true,false>、_M_insert_bracket_matcher<true,true>，根据条件分支处理，返回处理结果。
 // 名称：_M_bracket_expression
 // 地址：0x237fdc
 // 组件：libalibabacloud-oss-cpp-sdk.so

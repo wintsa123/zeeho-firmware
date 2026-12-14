@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::ParseInteger、io::Tokenizer::Next 的调用。
+// 功能：实现 ConsumeUnsignedInteger：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeUnsignedInteger、io::Tokenizer::ParseInteger、io::Tokenizer::Next、std::__cxx11::string::_M_create、ReportError，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ConsumeUnsignedInteger
 // 地址：0x8e5d4
 // 组件：libprotobuf.so.8.0.0

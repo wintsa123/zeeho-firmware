@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::BBinder::BBinder 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00021aac、android::BBinder::BBinder，读写参数对象字段，返回处理结果。
 // 名称：FUN_00021b1c
 // 地址：0x21b1c
 // 组件：resourcemanager

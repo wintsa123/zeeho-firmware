@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 store_service_record_handle、writePtrValue 的调用。
+// 功能：实现 sds_fn_unregister_service：清理、释放相关资源或注销对象；调用 store_service_record_handle、writePtrValue、CsrPmemFree、FUN_00257d88、fsm_16bit_run，操作全局量 LAB_002589ac，根据条件分支处理，包含循环遍历。
 // 名称：sds_fn_unregister_service
 // 地址：0x258934
 // 组件：libGbtsTask.so

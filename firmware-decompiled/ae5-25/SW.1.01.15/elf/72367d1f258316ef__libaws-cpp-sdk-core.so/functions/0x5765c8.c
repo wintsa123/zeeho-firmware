@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：创建 cJSON raw 节点：分配节点并复制原始 JSON 文本到 value，失败删除节点
 // 名称：cJSON_CreateRaw
 // 地址：0x5765c8
 // 组件：libaws-cpp-sdk-core.so

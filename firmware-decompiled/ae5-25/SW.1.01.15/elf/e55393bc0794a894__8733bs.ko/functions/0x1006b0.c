@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_config_rf_reg_8733b、printk 的调用。
+// 功能：实现 odm_config_rf_radio_a_8733b：处理相关业务逻辑；调用 odm_config_rf_reg_8733b、printk，使用字符串 "%s%sRTW: [PHYDM] ===> config_rf: [RadioA] %08…"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_rf_radio_a_8733b
 // 地址：0x1006b0
 // 组件：8733bs.ko

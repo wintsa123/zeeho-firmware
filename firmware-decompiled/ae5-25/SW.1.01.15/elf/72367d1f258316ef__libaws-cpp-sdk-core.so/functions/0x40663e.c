@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：把平台信息条目按实例类型加入加载器哈希表；若已存在则同步已有条目的评分/标志字段，并输出调试日志。
 // 名称：s_add_platform_info_to_table
 // 地址：0x40663e
 // 组件：libaws-cpp-sdk-core.so

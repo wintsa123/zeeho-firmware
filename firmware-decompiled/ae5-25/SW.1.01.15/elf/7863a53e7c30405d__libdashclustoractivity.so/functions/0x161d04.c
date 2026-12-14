@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级页部件初始化：记录日志，初始化进度显示与定时器并设置操作控件。
 // 名称：InitWidget
 // 地址：0x161d04
 // 组件：libdashclustoractivity.so

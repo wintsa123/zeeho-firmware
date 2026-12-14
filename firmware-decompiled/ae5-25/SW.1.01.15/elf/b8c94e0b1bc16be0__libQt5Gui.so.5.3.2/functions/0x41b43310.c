@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 format、QTextFormat 的调用。
+// 功能：实现 rowSpan：处理相关业务逻辑；调用 QTextTableCell::rowSpan、FUN_41b44cb8、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：rowSpan
 // 地址：0x41b43310
 // 组件：libQt5Gui.so.5.3.2

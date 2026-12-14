@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_ScreenInterface::setupUi：创建并布局屏幕界面控件——顶层 QWidget(800x480)、两列容器、多个 splab 标签、QLabel 文案与底部状态标签，逐个设置 objectName/geometry/字体/对齐，最后调用 retranslateUi 与 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x1760a8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 requestInterruption：处理相关业务逻辑；调用 QThread::requestInterruption、FUN_414de02c、QMessageLogger::warning、FUN_414df644，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：requestInterruption
 // 地址：0x414df9bc
 // 组件：libQt5Core.so.5.3.2

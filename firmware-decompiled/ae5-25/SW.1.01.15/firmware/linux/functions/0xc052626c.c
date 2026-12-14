@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：为分区 uevent 添加环境变量：添加 PARTN（分区号）与 PARTNAME（分区名）。
 // 名称：part_uevent
 // 地址：0xc052626c
 // 组件：Linux

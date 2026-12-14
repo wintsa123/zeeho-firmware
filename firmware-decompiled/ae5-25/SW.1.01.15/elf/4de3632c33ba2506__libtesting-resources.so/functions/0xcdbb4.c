@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：释放 std::set<string> 红黑树结点的存储空间。
 // 名称：_M_put_node
 // 地址：0xcdbb4
 // 组件：libtesting-resources.so

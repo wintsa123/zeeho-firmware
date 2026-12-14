@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、clogf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ABS、clogf、__hypotf_finite、logf32、__atan2f_finite，操作全局量 LAB_41f3a274、LAB_41f3a10c，根据条件分支处理，返回处理结果。
 // 名称：FUN_41f39fe0
 // 地址：0x41f39fe0
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00225248。
+// 功能：实现 ComputeCRC64：处理相关业务逻辑；调用 AlibabaCloud::OSS::ComputeCRC64、FUN_00225248，返回处理结果。
 // 名称：ComputeCRC64
 // 地址：0x16f208
 // 组件：libalibabacloud-oss-cpp-sdk.so

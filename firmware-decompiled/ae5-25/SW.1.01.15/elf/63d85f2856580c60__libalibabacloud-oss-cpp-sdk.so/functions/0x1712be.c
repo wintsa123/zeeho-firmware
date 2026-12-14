@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PutObjectByUrlRequest::PutObjectByUrlRequest、PutObjectByUrlRequest 的调用。
+// 功能：实现 PutObjectByUrl：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::PutObjectByUrl、FUN_0017cf3a、PutObjectByUrlRequest::PutObjectByUrlRequest、FUN_0018e9e4、PutObjectByUrlRequest::~PutObjectByUrlRequest，读写参数对象字段，返回处理结果。
 // 名称：PutObjectByUrl
 // 地址：0x1712be
 // 组件：libalibabacloud-oss-cpp-sdk.so

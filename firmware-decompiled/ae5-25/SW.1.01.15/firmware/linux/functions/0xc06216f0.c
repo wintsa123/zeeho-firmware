@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_64bit、__local_bh_enable_ip 的调用。
+// 功能：结束统计属性转储：回填嵌套属性长度；兼容模式下用 nla_put_64bit 写入旧式 tc_stats，否则写应用扩展统计；恢复 BH、kfree 临时缓冲，失败返回 -1。
 // 名称：gnet_stats_finish_copy
 // 地址：0xc06216f0
 // 组件：Linux

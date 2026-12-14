@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：获取入站响应状态码：未收到状态码时记录日志并报 0x80e，否则写出保存的整数状态码
 // 名称：aws_http_stream_get_incoming_response_status
 // 地址：0x450580
 // 组件：libaws-cpp-sdk-core.so

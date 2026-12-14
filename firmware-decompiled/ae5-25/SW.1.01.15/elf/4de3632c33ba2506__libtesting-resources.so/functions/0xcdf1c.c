@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：按桶数为 unordered_set<string> 释放桶指针数组，先转换节点分配器再 deallocate。
 // 名称：_M_deallocate_buckets
 // 地址：0xcdf1c
 // 组件：libtesting-resources.so

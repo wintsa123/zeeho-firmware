@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 do_get：查询、读取或获取所需数据；调用 _M_extract_int<unsigned_int>。
 // 名称：do_get
 // 地址：0x279468
 // 组件：libECSDK.so

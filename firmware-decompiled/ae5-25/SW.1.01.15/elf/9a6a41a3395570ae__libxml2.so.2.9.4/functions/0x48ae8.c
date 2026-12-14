@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlFreeNs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000472a4、xmlStrEqual、FUN_00048954、FUN_00047154、xmlFreeNs，操作全局量 LAB_00048bc0、LAB_00048c44，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00048ae8
 // 地址：0x48ae8
 // 组件：libxml2.so.2.9.4

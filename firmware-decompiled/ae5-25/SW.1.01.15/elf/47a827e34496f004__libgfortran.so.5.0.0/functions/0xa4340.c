@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 geteuid、getpwuid_r 的调用。
+// 功能：实现 _gfortran_getlog：处理相关业务逻辑；调用 memset、FUN_0002298c、geteuid、getpwuid_r、strlen，根据条件分支处理。
 // 名称：_gfortran_getlog
 // 地址：0xa4340
 // 组件：libgfortran.so.5.0.0

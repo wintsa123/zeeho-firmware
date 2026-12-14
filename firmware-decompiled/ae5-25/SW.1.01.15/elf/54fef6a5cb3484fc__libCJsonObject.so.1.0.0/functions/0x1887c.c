@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、_M_erase_aux 的调用。
+// 功能：实现 ReplaceWithNull：处理相关业务逻辑；调用 neb::CJsonObject::ReplaceWithNull、std::__cxx11::string::_M_replace、FUN_00014bb8、_M_erase_aux、FUN_00014b1c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ReplaceWithNull
 // 地址：0x1887c
 // 组件：libCJsonObject.so.1.0.0

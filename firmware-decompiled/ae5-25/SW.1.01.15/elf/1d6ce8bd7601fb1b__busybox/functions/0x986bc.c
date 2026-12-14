@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt，使用字符串 "Illegal byte sequence"，并访问全局量 DAT_000c5f32，根据条件分支处理。
 // 名称：FUN_000986bc
 // 地址：0x986bc
 // 组件：busybox

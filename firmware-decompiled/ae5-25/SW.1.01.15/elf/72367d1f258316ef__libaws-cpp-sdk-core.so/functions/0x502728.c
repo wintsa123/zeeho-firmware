@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_get0_pqg 的调用。
+// 功能：读取 DH 的生成元 g：调用 DH_get0_pqg(*param_1,0,0,&g) 并返回 g 指针。
 // 名称：FUN_00502728
 // 地址：0x502728
 // 组件：libaws-cpp-sdk-core.so

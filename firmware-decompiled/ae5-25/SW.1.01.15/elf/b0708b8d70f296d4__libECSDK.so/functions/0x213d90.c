@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_TABLE_get、ASN1_mbstring_copy 的调用。
+// 功能：实现 ASN1_STRING_set_by_NID：设置、写入或发送数据；调用 ASN1_STRING_TABLE_get、ASN1_mbstring_copy、ASN1_mbstring_ncopy，操作全局量 DAT_00362d84，根据条件分支处理，返回处理结果。
 // 名称：ASN1_STRING_set_by_NID
 // 地址：0x213d90
 // 组件：libECSDK.so

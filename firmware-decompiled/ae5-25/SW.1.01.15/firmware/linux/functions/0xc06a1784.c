@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_get_ifaddr、ipv6_count_addresses 的调用。
+// 功能：根据收到的 RA 前缀添加或更新地址：检查已有地址与地址数量上限、生成稳定地址、创建 inet6_ifaddr 并启动 DAD，同时管理临时地址。
 // 名称：addrconf_prefix_rcv_add_addr
 // 地址：0xc06a1784
 // 组件：Linux

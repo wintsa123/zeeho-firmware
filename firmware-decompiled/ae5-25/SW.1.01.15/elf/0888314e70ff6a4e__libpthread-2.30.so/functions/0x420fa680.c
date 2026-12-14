@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_rwlock_trywrlock：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、coprocessor_movefromRt，操作全局量 LAB_420fa6aa，根据条件分支处理，包含循环遍历。
 // 名称：pthread_rwlock_trywrlock
 // 地址：0x420fa680
 // 组件：libpthread-2.30.so

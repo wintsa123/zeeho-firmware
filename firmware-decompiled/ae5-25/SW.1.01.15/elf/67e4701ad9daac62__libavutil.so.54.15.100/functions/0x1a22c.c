@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 1。
+// 功能：实现 av_base64_encode：转换、编码或序列化数据；使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_0001a2e6，根据条件分支处理，包含循环遍历。
 // 名称：av_base64_encode
 // 地址：0x1a22c
 // 组件：libavutil.so.54.15.100

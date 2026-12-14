@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、register_app_le_callback 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、FUN_000233b0、register_app_le_callback，使用字符串 "goc_app"，并访问全局量 PTR_FUN_00026ee8_1_000b0994，根据条件分支处理。
 // 名称：FUN_0002ad7c
 // 地址：0x2ad7c
 // 组件：gocsdk

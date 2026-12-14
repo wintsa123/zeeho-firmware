@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cn_queue_add_callback 的调用。
+// 功能：注册 connector 回调入口：未初始化时返回 -0xb，否则转交 cn_queue_add_callback。
 // 名称：cn_add_callback
 // 地址：0xc0582298
 // 组件：Linux

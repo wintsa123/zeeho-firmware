@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、MessageCancel 的调用。
+// 功能：断开 PBAP 连接：取消定时器并调用 lib_pbap_client_disconnect，异常状态记录日志。
 // 名称：btAPI_PBAPC_Disconnect
 // 地址：0x4f2d0
 // 组件：libbt-ipc.so

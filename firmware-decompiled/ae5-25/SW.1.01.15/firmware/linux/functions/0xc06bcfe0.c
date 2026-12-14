@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：解析SIT隧道netlink参数：读取local、remote、ttl、tos、encaplimit与link等属性写入ip_tunnel_parm。
 // 名称：ipip6_netlink_parms
 // 地址：0xc06bcfe0
 // 组件：Linux

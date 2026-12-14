@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（fuse_get_link），调用 kmem_cache_alloc、fuse_simple_request。
+// 功能：实现 FUSE 符号链接 readlink：构造 FUSE_READLINK 请求（父 inode 与名字），发送给守护进程并读取返回的链接目标。
 // 名称：fuse_get_link
 // 地址：0xc04e10d8
 // 组件：Linux

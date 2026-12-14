@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_new_stream、avio_skip、avio_rl32、avpriv_set_pts_info、avio_seek，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00092f18
 // 地址：0x92f18
 // 组件：libavformat.so.56.15.102

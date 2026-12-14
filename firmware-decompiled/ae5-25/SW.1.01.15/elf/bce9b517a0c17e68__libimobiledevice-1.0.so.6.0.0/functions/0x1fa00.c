@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 restored_goodbye、property_list_service_client_free 的调用。
+// 功能：实现 restored_client_free：清理、释放相关资源或注销对象；调用 restored_goodbye、property_list_service_client_free、free、plist_free，操作全局量 DAT_00025b14、LAB_0001fa1e，根据条件分支处理，返回处理结果。
 // 名称：restored_client_free
 // 地址：0x1fa00
 // 组件：libimobiledevice-1.0.so.6.0.0

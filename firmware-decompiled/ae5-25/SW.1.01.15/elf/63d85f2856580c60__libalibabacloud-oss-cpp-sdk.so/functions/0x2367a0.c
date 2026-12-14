@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_sol_pos、__normal_iterator 的调用。
+// 功能：实现 _M_handle_accept：解析输入并执行相应处理流程；调用 _M_get_sol_pos、__normal_iterator、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>，操作全局量 LAB_002368a6，根据条件分支处理，读写参数对象字段。
 // 名称：_M_handle_accept
 // 地址：0x2367a0
 // 组件：libalibabacloud-oss-cpp-sdk.so

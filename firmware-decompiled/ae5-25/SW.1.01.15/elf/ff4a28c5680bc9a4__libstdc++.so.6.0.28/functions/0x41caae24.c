@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_runtime_error 的调用。
+// 功能：实现 _M_replace_facet：处理相关业务逻辑；调用 std::locale::_Impl::_M_replace_facet、locale::id::_M_id、__throw_runtime_error、_M_install_facet，使用字符串 "locale::_Impl::_M_replace_facet"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_replace_facet
 // 地址：0x41caae24
 // 组件：libstdc++.so.6.0.28

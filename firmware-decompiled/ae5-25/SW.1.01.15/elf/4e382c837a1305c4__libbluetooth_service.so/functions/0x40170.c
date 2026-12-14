@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Parcel::Parcel 的调用。
+// 功能：实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTRfcommCbk、__android_log_print、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "[%s:%d] BTRfcommEventType:%d "，并访问全局量 DAT_000516ba，按多分支选…
 // 名称：BTRfcommCbk
 // 地址：0x40170
 // 组件：libbluetooth_service.so

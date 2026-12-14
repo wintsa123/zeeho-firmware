@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_filp_open 的调用。
+// 功能：按文件名打开文件：校验 open flags 并构造 open_flags，调用 do_filp_open 返回 file 或错误指针
 // 名称：file_open_name
 // 地址：0xc0491630
 // 组件：Linux

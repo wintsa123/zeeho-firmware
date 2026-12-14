@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::scenePos、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGraphicsItem::scenePos、QVariant::QVariant、QVariant::~QVariant、FUN_41960ef4、QGraphicsItem::isAncestorOf，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41960f38
 // 地址：0x41960f38
 // 组件：libQt5Widgets.so.5.3.2

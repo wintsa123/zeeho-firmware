@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、igrab 的调用。
+// 功能：按 i_pos 查找已缓存的 FAT inode：加锁遍历 inode 哈希桶，命中后 igrab 返回。
 // 名称：fat_iget
 // 地址：0xc04db5f8
 // 组件：Linux

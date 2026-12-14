@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：实现 proc_set_ht_enable：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null、CARRY4、arm_copy_from_user、sscanf、printk，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_debug.…"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_ht_enable
 // 地址：0x1d79e
 // 组件：8821cs.ko

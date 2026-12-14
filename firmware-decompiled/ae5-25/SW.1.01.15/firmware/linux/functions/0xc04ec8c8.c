@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_inode_nonrcu 的调用。
+// 功能：debugfs inode 销毁回调：若 inode 为符号链接则先释放 i_link 字符串，再调用 free_inode_nonrcu 归还 inode。
 // 名称：debugfs_i_callback
 // 地址：0xc04ec8c8
 // 组件：Linux

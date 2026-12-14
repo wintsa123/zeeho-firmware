@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __internal_setnetgrent：处理相关业务逻辑；调用 FUN_41e1709c、coprocessor_movefromRt、FUN_41e17140，读写参数对象字段。
 // 名称：__internal_setnetgrent
 // 地址：0x41e17244
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTAudioMgr_SendCmd_doAddMediaToNowPlayingList：设置、写入或发送数据；调用 spbt::SPBlueToothImpl::BTAudioMgr_SendCmd_doAddMediaToNowPlayingList、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTAudioMgr_SendCmd_doAddMed…
 // 名称：BTAudioMgr_SendCmd_doAddMediaToNowPlayingList
 // 地址：0x35274
 // 组件：libspbluetooth.so

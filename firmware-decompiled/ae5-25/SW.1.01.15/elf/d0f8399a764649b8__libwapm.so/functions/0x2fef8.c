@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16 的调用。
+// 功能：实现 WebRtcAecm_UpdateChannel：设置、写入或发送数据；调用 FUN_0002f6b4、FUN_0002f2ec、WebRtcSpl_DivW32W16，操作全局量 LAB_000300ae、LAB_000300b0，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAecm_UpdateChannel
 // 地址：0x2fef8
 // 组件：libwapm.so

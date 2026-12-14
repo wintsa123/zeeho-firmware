@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdget_disk、mutex_lock 的调用。
+// 功能：重新验证磁盘：若磁盘 fops 提供 revalidate_disk 回调则先调用；随后 bdget_disk 取得对应 bdev，持 bdev mutex 调用 check_disk_size_change 同步容量变化、清除需要重验标志，解锁并 iput，返回回调结果
 // 名称：revalidate_disk
 // 地址：0xc04b3ad0
 // 组件：Linux

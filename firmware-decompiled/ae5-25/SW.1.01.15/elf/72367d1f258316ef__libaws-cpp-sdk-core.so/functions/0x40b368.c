@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_copy、aws_byte_buf_append_null_terminator 的调用。
+// 功能：IMDS 实例信息响应回调：从响应体解析 EC2 实例元数据 JSON 并填充实例信息结构，最后回调并清理临时资源。
 // 名称：FUN_0040b368
 // 地址：0x40b368
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备 MTU：注册状态检查通过后以 %d 输出 netdev->mtu（param_1-0x178），否则返回 -EINVAL。
 // 名称：mtu_show
 // 地址：0xc063ae00
 // 组件：Linux

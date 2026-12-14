@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_get_codesize、__aeabi_uidiv 的调用。
+// 功能：实现 sbc_decode：解析输入并执行相应处理流程；调用 memset、sbc_get_codesize、__aeabi_uidiv、__stack_chk_fail，操作全局量 LAB_002eef04、DAT_0043b948，根据条件分支处理，包含循环遍历。
 // 名称：sbc_decode
 // 地址：0x2eed3c
 // 组件：libGbtsTask.so

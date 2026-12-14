@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dequeue_entity、update_cfs_shares 的调用。
+// 功能：fair 任务出队：沿任务组链逐级调用 dequeue_entity，若队列空则解除限流并更新 shares，最后 hrtick_update 重新评估高精度 tick。
 // 名称：dequeue_task_fair
 // 地址：0xc04372e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_reserve_relative 的调用。
+// 功能：Huffman 解码：从输入游标逐位走查找树生成符号并写入输出缓冲，校验非法码和容量；入参 param_1、param_2、param_3，主要调用 FUN_00544e30、FUN_00544940、aws_byte_buf_reserve_relative、aws_byte_buf_write_u8，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_huffman_decode
 // 地址：0x544ed8
 // 组件：libaws-cpp-sdk-core.so

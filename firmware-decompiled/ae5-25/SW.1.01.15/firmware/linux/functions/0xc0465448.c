@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调整 zone 的 managed 页计数：将 param_2 加到全局 totalram_pages 与对应 zone 的 managed_pages 字段。
 // 名称：adjust_managed_page_count
 // 地址：0xc0465448
 // 组件：Linux

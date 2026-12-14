@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strcmp 的调用。
+// 功能：在设备日志前附加 SUBSYSTEM= 与 DEVICE= 标识后交给 vprintk_emit 输出，并防止名称超长。
 // 名称：dev_vprintk_emit
 // 地址：0xc058363c
 // 组件：Linux

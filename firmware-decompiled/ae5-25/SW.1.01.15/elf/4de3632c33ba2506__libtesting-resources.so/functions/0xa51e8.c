@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b71f4、FUN_000a50de。
+// 功能：char 类型值的转义打印：先经 FUN_000b71f4 转换再调用字符转义输出。
 // 名称：FUN_000a51e8
 // 地址：0xa51e8
 // 组件：libtesting-resources.so

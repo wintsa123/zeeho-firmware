@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、strlen 的调用。
+// 功能：实现 btSrv_setLocalBtName：设置、写入或发送数据；调用 spbt::BpBlueToothImpl::btSrv_setLocalBtName、android::Parcel::Parcel、strlen、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "[%s:%d] Invalid input parameter to be NULL/em…"，并访问全局量 LAB_0003fc…
 // 名称：btSrv_setLocalBtName
 // 地址：0x3fc10
 // 组件：libspbluetooth.so

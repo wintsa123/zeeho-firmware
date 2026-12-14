@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、OPENSSL_gmtime 的调用。
+// 功能：实现 ASN1_TIME_diff：处理相关业务逻辑；调用 time、OPENSSL_gmtime、asn1_utctime_to_tm、asn1_generalizedtime_to_tm、OPENSSL_gmtime_diff，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ASN1_TIME_diff
 // 地址：0x20dbcc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNamedNodeMap::QDomNamedNodeMap 的调用。
+// 功能：实现 entities：处理相关业务逻辑；调用 QDomDocumentType::entities、QDomNamedNodeMap::QDomNamedNodeMap，根据条件分支处理，返回处理结果。
 // 名称：entities
 // 地址：0x1d9ce
 // 组件：libQt5Xml.so.5.3.2

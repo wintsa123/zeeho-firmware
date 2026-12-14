@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、dev_load 的调用。
+// 功能：无线扩展 ioctl 入口：先按命令位(需写权限的命令)检查 capable(CAP_NET_ADMIN)，调 dev_load 按需加载驱动；rtnl_lock 下用 __dev_get_by_name 取 netdev，对 SIOCGIWNAME 或命令落在设备 iw_handler 表范围时用 ioctl_standard_call 分派，否则走私有 handler(dev->netdev_ops->ndo_do_ioctl)，未找到设备返回-ENODEV；成功且需回写时用 arm_copy_to_user 拷回 0x20 字节 ifreq，返回处理结果。
 // 名称：wext_handle_ioctl
 // 地址：0xc06c870c
 // 组件：Linux

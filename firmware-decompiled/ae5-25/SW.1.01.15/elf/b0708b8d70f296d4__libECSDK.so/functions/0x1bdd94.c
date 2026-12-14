@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 CRYPTO_get_lock_name：执行同步、等待或加解锁操作；调用 sk_num、sk_value，使用字符串 "dynamic"，并访问全局量 PTR_s_，根据条件分支处理。
 // 名称：CRYPTO_get_lock_name
 // 地址：0x1bdd94
 // 组件：libECSDK.so

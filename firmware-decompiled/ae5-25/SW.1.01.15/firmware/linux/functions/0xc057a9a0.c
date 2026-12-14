@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_AtomDecrement 的调用。
+// 功能：释放驱动文件私有数据：递减引用计数，归零时释放整块显存对象、信号量与互斥锁并释放外壳。
 // 名称：_ReleaseFdPrivate
 // 地址：0xc057a9a0
 // 组件：Linux

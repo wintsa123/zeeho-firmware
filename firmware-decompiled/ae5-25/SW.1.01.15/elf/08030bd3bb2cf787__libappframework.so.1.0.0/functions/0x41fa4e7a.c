@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QSharedPointer<Notify> 自定义删除器：对象指针非空时经虚表 +0x10 调用 deleting destructor。
 // 名称：deleter
 // 地址：0x41fa4e7a
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000b12a8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000b12a8、FUN_00075350、FUN_00075370，使用字符串 "WPS: Last message not available for building …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00075618
 // 地址：0x75618
 // 组件：wpa_supplicant

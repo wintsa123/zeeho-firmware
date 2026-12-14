@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、btMalloc 的调用。
+// 功能：发起专用绑定流程：若地址已有连接返回 0x55，否则分配并初始化 HCI 连接记录加入链表、删除旧 link key，按参数设置绑定状态并触发状态机。
 // 名称：lib_gap_dedicated_bonding
 // 地址：0x59660
 // 组件：libbt-ipc.so

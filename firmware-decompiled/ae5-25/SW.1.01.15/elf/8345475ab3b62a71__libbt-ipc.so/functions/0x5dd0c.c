@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、linked_list_iterator_init 的调用。
+// 功能：请求读取远端 RSSI：地址非空时定位连接并置位 0x80 待处理位；地址为空时对链表中所有已连接 BR/EDR 记录置位该标志并运行状态机。
 // 名称：lib_gap_retrieve_remote_rssi
 // 地址：0x5dd0c
 // 组件：libbt-ipc.so

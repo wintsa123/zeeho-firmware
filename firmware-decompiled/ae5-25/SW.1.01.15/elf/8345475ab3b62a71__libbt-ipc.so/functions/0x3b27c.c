@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str2hex、app_start_connector 的调用。
+// 功能：解析十六进制蓝牙地址并调用 app_start_connector(addr,1,500) 发起连接。
 // 名称：FUN_0003b27c
 // 地址：0x3b27c
 // 组件：libbt-ipc.so

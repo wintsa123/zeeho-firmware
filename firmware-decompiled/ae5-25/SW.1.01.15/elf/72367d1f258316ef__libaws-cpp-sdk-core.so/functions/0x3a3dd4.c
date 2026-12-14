@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr 的调用。
+// 功能：创建并返回空的 Noop UpDownCounter 对象（无实际操作）。
 // 名称：CreateUpDownCounter
 // 地址：0x3a3dd4
 // 组件：libaws-cpp-sdk-core.so

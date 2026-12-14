@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics、tcp_disable_fack 的调用。
+// 功能：初始化新连接的度量：从 tcp_metrics 读取 rtt/rttvar、cwnd、ssthresh、reordering 等，缺省时采用初始 RTT 与窗口值，并初始化拥塞窗口。
 // 名称：tcp_init_metrics
 // 地址：0xc066f738
 // 组件：Linux

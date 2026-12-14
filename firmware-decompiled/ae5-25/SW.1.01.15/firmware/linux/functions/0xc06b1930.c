@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减IPv6组播组成员引用计数并在归零时释放：对成员计数做原子递减，归零后释放其持有的inet6_dev引用，并在设备引用也归零时调用in6_dev_finish_destroy与kfree。
 // 名称：ma_put
 // 地址：0xc06b1930
 // 组件：Linux

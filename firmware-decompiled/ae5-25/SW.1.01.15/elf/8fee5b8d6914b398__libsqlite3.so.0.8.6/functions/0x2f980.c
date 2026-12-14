@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002e9c0、FUN_0001d784。
+// 功能：实现 sqlite3_vsnprintf：处理相关业务逻辑；调用 FUN_0002e9c0、FUN_0001d784，根据条件分支处理，返回处理结果。
 // 名称：sqlite3_vsnprintf
 // 地址：0x2f980
 // 组件：libsqlite3.so.0.8.6

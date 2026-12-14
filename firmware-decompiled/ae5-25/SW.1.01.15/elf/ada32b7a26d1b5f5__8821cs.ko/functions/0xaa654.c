@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、DBG_BT_INFO 的调用。
+// 功能：实现 halbtcoutsrc_DisplayCoexStatistics：处理相关业务逻辑；调用 snprintf、DBG_BT_INFO、rtw_btcoex_IsBtDisabled、rtw_btcoex_IsBtControlLps，使用字符串 "\r %-35s"，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_DisplayCoexStatistics
 // 地址：0xaa654
 // 组件：8821cs.ko

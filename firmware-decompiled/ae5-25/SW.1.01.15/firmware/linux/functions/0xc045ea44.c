@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__vmalloc 的调用。
+// 功能：扩容复制 BPF 程序映像：按新大小页对齐用 __vmalloc 分配，mmiocpy 复制旧映像，更新 aux->prog 指向并释放旧内存；新大小不足旧页数时触发 BUG。
 // 名称：bpf_prog_realloc
 // 地址：0xc045ea44
 // 组件：Linux

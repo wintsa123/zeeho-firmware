@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的解锁路径（fuse_unlock_inode），调用 mutex_unlock。
+// 功能：释放 fuse_inode 互斥锁：仅当 fuse_lock_inode 返回非零（确实持锁）时 mutex_unlock。
 // 名称：fuse_unlock_inode
 // 地址：0xc04e80d8
 // 组件：Linux

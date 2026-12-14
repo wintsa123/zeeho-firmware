@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__deque_buf_size、__aeabi_uidiv 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__deque_buf_size、__aeabi_uidiv、std::max<unsigned_int>、FUN_001cbdfc、FUN_001cbe36，读写参数对象字段。
 // 名称：FUN_001ca51a
 // 地址：0x1ca51a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 configMessageEvent：输出日志或调试信息；调用 usb::BnUsbManager::configMessageEvent，读写参数对象字段，返回处理结果。
 // 名称：configMessageEvent
 // 地址：0x28b2c
 // 组件：libusb_common.so.2.9.0

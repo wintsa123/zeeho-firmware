@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x80 写入 param_1 偏移 0xcc 处的操作。
+// 功能：设置网络命名空间的默认监听队列上限：将 net 结构偏移 0xcc 的 sysctl_somaxconn 类字段初始化为 0x80，返回 0。
 // 名称：net_defaults_init_net
 // 地址：0xc07edc60
 // 组件：Linux

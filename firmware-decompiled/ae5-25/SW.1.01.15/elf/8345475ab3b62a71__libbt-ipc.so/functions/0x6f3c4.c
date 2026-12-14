@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、rfcomm_create_channel 的调用。
+// 功能：GOEP 客户端连接创建内部公共函数：分配 0x2d0 字节连接上下文，注册事件回调，按参数建立 L2CAP ERTM（PSM）或 RFCOMM 信道并加入连接链表。
 // 名称：FUN_0006f3c4
 // 地址：0x6f3c4
 // 组件：libbt-ipc.so

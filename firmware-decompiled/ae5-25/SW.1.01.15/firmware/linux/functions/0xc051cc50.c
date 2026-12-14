@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取非旋转介质标志：对 QUEUE_FLAG_ROTATIONAL 取反，输出设备是否为非旋转介质的 0/1 文本。
 // 名称：queue_show_nonrot
 // 地址：0xc051cc50
 // 组件：Linux

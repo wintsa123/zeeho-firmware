@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 h5_snoop_capture、bw_debug 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 h5_snoop_capture、bw_debug、skb_alloc、FUN_0001c3a0、skb_put，使用字符串 "Unknown packet type"，并访问全局量 DAT_00048e0c，按多分支选择处理路径。
 // 名称：FUN_0001c5cc
 // 地址：0x1c5cc
 // 组件：librtkvnd.so

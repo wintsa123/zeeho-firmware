@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_recv_error、sk_busy_loop 的调用。
+// 功能：TCP recvmsg 主实现：加锁后从接收队列读取数据到用户 iovec，处理 MSG_PEEK/OOB/WAITALL/DONTWAIT、窗口和紧急数据，循环等待并最终清理 rbuf。
 // 名称：tcp_recvmsg
 // 地址：0xc065da14
 // 组件：Linux

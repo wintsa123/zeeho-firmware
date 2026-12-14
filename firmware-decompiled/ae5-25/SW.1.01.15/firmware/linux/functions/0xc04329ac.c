@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、print_modules 的调用。
+// 功能：报告调度器非法状态：打印 scheduling while atomic 及模块信息，dump_stack 回溯并标记 taint，严重时 panic。
 // 名称：__schedule_bug
 // 地址：0xc04329ac
 // 组件：Linux

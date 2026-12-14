@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、qt_metatype_id 的调用。
+// 功能：QMetaTypeId<QSequentialIterableImpl>::qt_metatype_id：首次调用时用 normalizedType 注册该类型（大小 0x38、标志 0x103）并缓存返回的元类型 id。
 // 名称：qt_metatype_id
 // 地址：0x41fee794
 // 组件：libcomwidgets.so.1.0.0

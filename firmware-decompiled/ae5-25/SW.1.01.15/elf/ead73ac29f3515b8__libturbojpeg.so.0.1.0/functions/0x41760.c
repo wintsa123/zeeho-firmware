@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、memcpy 的调用。
+// 功能：实现 tjDecodeYUVPlanes：解析输入并执行相应处理流程；调用 builtin_strncpy、memcpy、_setjmp、putenv、FUN_0001ef1c，使用字符串 "Invalid h"，并访问全局量 DAT_000621d4，根据条件分支处理。
 // 名称：tjDecodeYUVPlanes
 // 地址：0x41760
 // 组件：libturbojpeg.so.0.1.0

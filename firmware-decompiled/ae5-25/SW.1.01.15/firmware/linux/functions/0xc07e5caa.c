@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/slabinfo 表项，输出 slab 缓存使用统计。
 // 名称：slab_proc_init
 // 地址：0xc07e5caa
 // 组件：Linux

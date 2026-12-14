@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、recvfrom_flags 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、recvfrom_flags、FUN_00147018、mDNSAddrIsDNSMulticast、strcmp，使用字符串 "m != NULL"，并访问全局量 LAB_0014714e，根据条件分支处理。
 // 名称：FUN_00147050
 // 地址：0x147050
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。
+// 功能：实现 keyToValue：处理相关业务逻辑；调用 QMetaEnum::keyToValue、FUN_414e5162、FUN_4159c804、strcmp、FUN_414d7bbc，操作全局量 LAB_4159d94a、LAB_4159d922，根据条件分支处理，包含循环遍历。
 // 名称：keyToValue
 // 地址：0x4159d8ac
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、_clear_bit 的调用。
+// 功能：CPU 下线处理：写锁保护下检查 policy 所属 CPU 与 governor，调用 governor 的 limits/exit 回调，清 CPU 位图中该位并在必要时重设 policy CPU。
 // 名称：cpufreq_offline
 // 地址：0xc05f1998
 // 组件：Linux

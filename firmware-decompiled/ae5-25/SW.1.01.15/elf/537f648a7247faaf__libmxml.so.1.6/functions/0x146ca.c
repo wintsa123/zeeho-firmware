@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] != 0。
+// 功能：实现 mxmlIndexDelete：清理、释放相关资源或注销对象；调用 free，根据条件分支处理。
 // 名称：mxmlIndexDelete
 // 地址：0x146ca
 // 组件：libmxml.so.1.6

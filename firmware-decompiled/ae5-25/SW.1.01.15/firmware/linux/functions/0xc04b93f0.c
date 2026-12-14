@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：查找指定 group 的 mark：遍历对象的 fsnotify mark 链表，匹配 mark->group 后把引用计数加一并返回该 mark，未找到返回 NULL
 // 名称：fsnotify_find_mark
 // 地址：0xc04b93f0
 // 组件：Linux

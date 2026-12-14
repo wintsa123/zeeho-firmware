@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：默认 L2 上层邻居构造：遍历设备的 lower 邻接项，调用每个 lower 设备的 ndo_neigh_construct 回调；若某个回调失败，则对已成功项反向调用 ndo_neigh_destroy 回滚并返回错误码。
 // 名称：netdev_default_l2upper_neigh_construct
 // 地址：0xc0623ba4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 Set_CVBS_Channel_Switch：设置、写入或发送数据；调用 BpDispControl::Set_CVBS_Channel_Switch、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：Set_CVBS_Channel_Switch
 // 地址：0x1b8a8
 // 组件：libdisp_service.so

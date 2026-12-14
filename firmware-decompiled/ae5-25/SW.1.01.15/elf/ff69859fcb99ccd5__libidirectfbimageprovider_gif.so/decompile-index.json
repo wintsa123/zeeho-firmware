@@ -9,7 +9,7 @@
     "external": 25,
     "entries": 62,
     "functions": 37,
-    "unconfirmed": 11,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -210,9 +210,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109c8.c",
-      "sha256": "e4d8b1bd11e8cc787b7c8de3a33e3e62af9ac92c16838059903efe81750adcef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86d850b64a7ece776a9ef55293d5b7326f0ac687b1b4bf74e25d970620674f0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010918、PTR_s_HxDpG_0002307c"
     },
     {
       "address": "0x109d4",
@@ -220,9 +221,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109d4.c",
-      "sha256": "bee4a8358d959fc1d4a6b31d13318fa9c8341a6624fdbf073282ecddc4979c4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6e86a1ef574b904848f4fcb5505dbd4a44c8367b4301834a7f338f7d9802bd1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001097c、PTR_s_HxDpG_0002307c"
     },
     {
       "address": "0x109e0",
@@ -286,9 +288,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b0c.c",
-      "sha256": "328fc8bdbd72c895b235822c1a16af12e6e9a0d646bbd78193d89fb24196b5b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fe356794358559ab4b5edf0bd21c43c8115324f107316fec9a68d604ba3d451",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10b60",
@@ -296,9 +299,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b60.c",
-      "sha256": "ed356c4639659914f1c91d62f35caf20ba5d6a758a29949095e68cb725736153",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af9688928c446d2d3a39348043bae37b93a649b7944fe3850570296ebcb88a55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dfb_surface_lock_buffer、dfb_scale_linear_32、dfb_surface_unlock_buffer；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10ccc",
@@ -306,9 +310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ccc.c",
-      "sha256": "44c8d22a52cfd7b339674927879f7c2d6fe249452f0b6626ad0eec6e12b982f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e61fd1704035b4b7037e3d8e71085d40ae5bc9c5755bf4f718b14cbe310f1518",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DirectFBError；使用字符串 \"(DirectFB/ImageProvider_GIF) WaitForData fail…\"；根据条件分支处理"
     },
     {
       "address": "0x10d14",
@@ -316,9 +321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d14.c",
-      "sha256": "d27690c9c8cb975125afc45bf1cefed882a01020b5940041611333f863b89bf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f22742815be2c5fdffc1d95f7f9016eaa6a12c6615a33dd07db6aaa9f0d6edd3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010ccc、fwrite、fputc；使用字符串 \"(GIFLOADER) error in getting DataBlock size\"；并访问全局量 DAT_00023095"
     },
     {
       "address": "0x10d98",
@@ -326,9 +332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d98.c",
-      "sha256": "32b38a8db8eacfb7d72872d528b6e789357a9b758c04881b671e847a005399b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78b9c465c395295b393e883db8312f95f145b28d5c683680115853cd94dee62f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fwrite、fputc、FUN_00010d14；使用字符串 \"(GIFLOADER) ran off the end of my bits\"；根据条件分支处理"
     },
     {
       "address": "0x10e80",
@@ -336,9 +343,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e80.c",
-      "sha256": "c1957fe32488df5a80732dc63f7728d43f8779730be36d88eca393efda9987f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59f853f8ac16636faadc76e33fe291fcaa70eb631f3c47785222c476d30af9e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010d98、FUN_00010d14、fwrite、stream、fputc；使用字符串 \"dfb_surface_unlock_buffer\"；并访问全局量 LAB_00011030"
     },
     {
       "address": "0x110e0",
@@ -346,9 +354,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110e0.c",
-      "sha256": "d9e0e86c011e434cee233180409a5f24bb039ebcd2e932f6ec47e3a9578be4ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16cafd9c52d5cb8b39b11393a14348186076069136c03e01845a9da6fe36df05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010ccc、fwrite、fputc；使用字符串 \"(GIFLOADER) bad colormap\"；根据条件分支处理"
     },
     {
       "address": "0x11158",
@@ -356,9 +365,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11158.c",
-      "sha256": "d548d421a794b40196c64d1fab694b9432c51ce427ff42d3e7cbe2f607b2e1c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e4c3eab59145f1efd65e2e261b9e45edde1925855a3ea9e1dd5b9c526842134",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 qsort；操作全局量 LAB_00011214、LAB_0001122c；根据条件分支处理"
     },
     {
       "address": "0x11280",
@@ -366,9 +376,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11280.c",
-      "sha256": "c4d4b06b7e3e7259078d9b677e34c16f17fb5d296e503f2fb082a6504b75bb16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4af0c311457bd506118f2fb1a287783b410c6113db264400293801a4e57b321",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、FUN_00010ccc、fwrite、fputc、direct_snputs；使用字符串 \"(GIFLOADER) error reading magic number\"；并访问全局量 LAB_00011380"
     },
     {
       "address": "0x11a88",

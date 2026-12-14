@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy、printk 的调用。
+// 功能：校验 TLS 记录尾部填充：读取最后一个字节作为填充长度，检查记录长度足以容纳该长度加一字节，再逐字节确认填充内容全部等于长度值，成功返回应去掉的字节数。
 // 名称：verify_tls_record_pad.constprop.0
 // 地址：0xc0515294
 // 组件：Linux

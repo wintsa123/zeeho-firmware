@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sync_find_by_handle 的调用。
+// 功能：实现 dm_sync_hci_connection_changed：执行同步、等待或加解锁操作；调用 dm_sync_find_by_handle、FUN_00259e34、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sync_hci_connection_changed
 // 地址：0x25a2a0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tasklet_kill、rtw_os_recvbuf_resource_free 的调用。
+// 功能：实现 rtl8821cs_free_recv_priv：清理、释放相关资源或注销对象；调用 tasklet_kill、rtw_os_recvbuf_resource_free、sdio_freerecvbuf、dbg_rtw_mfree，使用字符串 "rtl8821cs_free_recv_priv"，根据条件分支处理，包含循环遍历。
 // 名称：rtl8821cs_free_recv_priv
 // 地址：0xb6124
 // 组件：8821cs.ko

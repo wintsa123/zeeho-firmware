@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 270 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 270 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/lib/libmedialibrary.so.2.20.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~MediaItemImpl、getMask、getId。以下功能依据静态注释推断。
+共享库 · db\_close、db\_get\_version、db\_set\_version。以下功能依据静态注释推断。
 
-- [0x18d74](functions/0x18d74.c) 析构 MediaItemImpl 对象。
-- [0x18d76](functions/0x18d76.c) MediaItemImpl：读取 Mask。
-- [0x18d7a](functions/0x18d7a.c) MediaItemImpl：读取 Id。
+- [0x16e6c](functions/0x16e6c.c) 实现 db\_close：中止执行流程或报告断言失败；调用 \_\_assert\_fail、sqlite3\_close，使用字符串 "db"，根据条件分支处理。
+- [0x16e98](functions/0x16e98.c) 实现 db\_get\_version：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、strcat，使用字符串 "db"，根据条件分支处理，返回处理结果。
+- [0x16f60](functions/0x16f60.c) 实现 db\_set\_version：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB\_00016f76，根据条件分支处理。
 
 ## 调用线索
 

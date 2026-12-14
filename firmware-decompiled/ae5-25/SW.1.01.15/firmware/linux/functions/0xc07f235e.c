@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_register 的调用。
+// 功能：注册 IPv6 地址标签相关的 rtnetlink 消息处理器（NEW/DEL/GETADDRLABEL）。
 // 名称：ipv6_addr_label_rtnl_register
 // 地址：0xc07f235e
 // 组件：Linux

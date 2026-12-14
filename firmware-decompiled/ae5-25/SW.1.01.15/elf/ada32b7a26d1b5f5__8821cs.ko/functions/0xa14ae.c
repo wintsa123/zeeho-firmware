@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_is_band_support、printk 的调用。
+// 功能：实现 dump_target_tx_power：输出日志或调试信息；调用 hal_is_band_support、printk、seq_printf、phy_get_target_txpwr、__aeabi_uidivmod，使用字符串 "(dup)"，并访问全局量 LAB_000a174e，根据条件分支处理。
 // 名称：dump_target_tx_power
 // 地址：0xa14ae
 // 组件：8821cs.ko

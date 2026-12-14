@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_interruptible、gckKERNEL_Notify 的调用。
+// 功能：galcore 2D 工作线程：等待 2D 事件信号量并调用 gckKERNEL_Notify，退出阶段延时并检查 kthread_should_stop。
 // 名称：threadRoutine2D
 // 地址：0xc0569fd0
 // 组件：Linux

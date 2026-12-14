@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new、sk_push 的调用。
+// 功能：实现 X509_CRL_add0_revoked：设置、写入或发送数据；调用 sk_new、sk_push、ERR_put_error，使用字符串 "x_crl.c"，并访问全局量 LAB_001d8f24_1，根据条件分支处理。
 // 名称：X509_CRL_add0_revoked
 // 地址：0x1d9488
 // 组件：libECSDK.so

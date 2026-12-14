@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 contextMenuEvent：处理相关业务逻辑；调用 QGraphicsItem::contextMenuEvent，返回处理结果。
 // 名称：contextMenuEvent
 // 地址：0x41953df2
 // 组件：libQt5Widgets.so.5.3.2

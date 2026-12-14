@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QPointF> 数据释放：自 end 向 begin 遍历元素指针，对非空项 operator_delete(ptr,8) 释放 QPointF，再 QListData::dispose。
 // 名称：FUN_41feb12e
 // 地址：0x41feb12e
 // 组件：libcomwidgets.so.1.0.0

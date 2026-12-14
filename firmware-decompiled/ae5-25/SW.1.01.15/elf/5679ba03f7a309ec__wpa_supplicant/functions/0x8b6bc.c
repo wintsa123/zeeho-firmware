@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020d64、FUN_000257a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020d64、FUN_000257a0、FUN_000256e6，使用字符串 "setting session timeout to %d seconds"，读写参数对象字段。
 // 名称：FUN_0008b6bc
 // 地址：0x8b6bc
 // 组件：wpa_supplicant

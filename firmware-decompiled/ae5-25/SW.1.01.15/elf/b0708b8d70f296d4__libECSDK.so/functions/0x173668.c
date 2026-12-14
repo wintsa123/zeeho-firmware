@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getFormattedErrorMessages_abi_cxx11_ 的调用。
+// 功能：实现 getFormatedErrorMessages[abi:cxx11]：输出日志或调试信息；调用 Json::Reader::getFormatedErrorMessages_abi_cxx11_、getFormattedErrorMessages_abi_cxx11_，返回处理结果。
 // 名称：getFormatedErrorMessages[abi:cxx11]
 // 地址：0x173668
 // 组件：libECSDK.so

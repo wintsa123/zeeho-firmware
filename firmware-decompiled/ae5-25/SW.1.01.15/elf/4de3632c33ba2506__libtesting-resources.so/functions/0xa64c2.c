@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、testing::internal::CodeLocation::CodeLocation 的调用。
+// 功能：拷贝构造套件记录对象（复制名称字符串与 CodeLocation）。
 // 名称：FUN_000a64c2
 // 地址：0xa64c2
 // 组件：libtesting-resources.so

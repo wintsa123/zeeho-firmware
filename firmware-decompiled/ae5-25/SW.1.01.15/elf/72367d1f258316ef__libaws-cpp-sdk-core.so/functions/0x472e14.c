@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：创建 PKCS#11 库描述符：初始化锁、加载共享库、解析并初始化 PKCS#11 符号表
 // 名称：aws_pkcs11_lib_new
 // 地址：0x472e14
 // 组件：libaws-cpp-sdk-core.so

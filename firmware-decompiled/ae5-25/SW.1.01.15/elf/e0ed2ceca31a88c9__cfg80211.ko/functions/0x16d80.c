@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 ___cfg80211_scan_done：解析输入并执行相应处理流程；调用 rtnl_is_locked、printk、dump_stack、nl80211_send_scan_result、cfg80211_sme_scan_done，使用字符串 "net/wireless/scan.c"，并访问全局量 LAB_00016de0，根据条件分支处理。
 // 名称：___cfg80211_scan_done
 // 地址：0x16d80
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_task_sighand、__send_signal_constprop_0 的调用。
+// 功能：向指定任务发送信号：先锁定 sighand，成功则调用 __send_signal_constprop_0，失败返回 -ESRCH。
 // 名称：do_send_sig_info
 // 地址：0xc0426194
 // 组件：Linux

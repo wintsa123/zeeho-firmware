@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_003473ec、FUN_00347478、memset、FUN_003476dc、av_log，使用字符串 "MB MV Type plane encoding: Imode: %i, Invert:…"，并访问全局量 LAB_00349358，根据条件分支处理。
 // 名称：FUN_00349280
 // 地址：0x349280
 // 组件：libavcodec.so.56.13.100

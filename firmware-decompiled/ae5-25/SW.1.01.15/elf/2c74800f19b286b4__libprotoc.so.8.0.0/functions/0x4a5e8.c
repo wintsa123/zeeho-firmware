@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateCopyFrom：复制、移动或整理数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateCopyFrom、google::protobuf::io::Printer::Print、$classname$::CopyFrom、google::protobuf::io::Printer::Indent、google::protobuf::io::Printer::Outdent，使用字符串 "void $classn…
 // 名称：GenerateCopyFrom
 // 地址：0x4a5e8
 // 组件：libprotoc.so.8.0.0

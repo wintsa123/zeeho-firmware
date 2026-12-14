@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_inject_event 的调用。
+// 功能：向键盘输入设备注入 EV_REP 重复速率事件设置重复延迟/周期，并回读设备当前 repeat 参数。
 // 名称：kbd_rate_helper
 // 地址：0xc055c78c
 // 组件：Linux

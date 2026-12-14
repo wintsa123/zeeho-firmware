@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_4 写入 iVar1 偏移 0xf1 处的操作。
+// 功能：实现 rtw_mi_update_union_chan_inf：设置、写入或发送数据；根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mi_update_union_chan_inf
 // 地址：0x3c4be
 // 组件：8733bs.ko

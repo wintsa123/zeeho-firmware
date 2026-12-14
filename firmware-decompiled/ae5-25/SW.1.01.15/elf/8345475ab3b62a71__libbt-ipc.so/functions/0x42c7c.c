@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、VectorSignedToFloat 的调用。
+// 功能：解析 JSON 值：识别 null/true/false、字符串、数字（含指数与小数）、数组和对象，并递归构建 cJSON 节点。
 // 名称：FUN_00042c7c
 // 地址：0x42c7c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐字符比较两个 char const* 反向迭代器区间内容是否相等：同时推进直到不相等或区间结束。
 // 名称：equal<std::reverse_iterator<char_const*>,std::reverse_iterator<char_const*>>
 // 地址：0x3c75c0
 // 组件：libaws-cpp-sdk-core.so

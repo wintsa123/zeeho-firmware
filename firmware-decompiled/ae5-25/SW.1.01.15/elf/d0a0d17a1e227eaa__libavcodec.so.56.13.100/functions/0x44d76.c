@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_float_dsp_alloc、av_mallocz 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avpriv_float_dsp_alloc、FUN_000447a8、av_mallocz、swr_alloc、av_opt_set_int，使用字符串 "in_sample_fmt"，并访问全局量 LAB_00044f30，根据条件分支处理。
 // 名称：FUN_00044d76
 // 地址：0x44d76
 // 组件：libavcodec.so.56.13.100

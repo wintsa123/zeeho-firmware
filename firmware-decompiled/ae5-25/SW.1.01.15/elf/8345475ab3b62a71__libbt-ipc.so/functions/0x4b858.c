@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 le_server_uuid_for_handle、bw_debug 的调用。
+// 功能：GATT 外设读回调：按16位 UUID 返回设备名称、固件版本、序列号、厂商名或客户端配置值。
 // 名称：FUN_0004b858
 // 地址：0x4b858
 // 组件：libbt-ipc.so

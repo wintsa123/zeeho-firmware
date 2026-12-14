@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strlcpy 的调用。
+// 功能：从 IFLA_LINKINFO 属性解析链路类型：nla_parse 嵌套属性，取 IFLA_INFO_KIND 字符串并调用 rtnl_link_ops_get 找到对应 ops；解析失败返回 NULL。
 // 名称：linkinfo_to_kind_ops
 // 地址：0xc0633a7c
 // 组件：Linux

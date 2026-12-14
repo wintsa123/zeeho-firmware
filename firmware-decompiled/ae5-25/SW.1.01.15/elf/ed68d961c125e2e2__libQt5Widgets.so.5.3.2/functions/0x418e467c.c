@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setIconSize、QCursor::shape 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QMainWindow::event、FUN_418dac98、setIconSize、QCursor::shape、QWidget::cursor，操作全局量 LAB_418e47e8、LAB_418e4866，按多分支选择处理路径，读写参数对象字段。
 // 名称：event
 // 地址：0x418e467c
 // 组件：libQt5Widgets.so.5.3.2

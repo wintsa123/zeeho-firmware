@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、shared_ptr 的调用。
+// 功能：实现 performTransitions：解析输入并执行相应处理流程；调用 HierarchicalStateMachine::SmHandler::performTransitions、AutoTrace::AutoTrace、shared_ptr、promote、putRef，使用字符串 "SmHandler"，根据条件分支处理，包含循环遍历。
 // 名称：performTransitions
 // 地址：0x1b0cc
 // 组件：libHStateMachine.so.2.0.3

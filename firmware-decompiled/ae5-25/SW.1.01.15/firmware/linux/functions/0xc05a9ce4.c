@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：判断 MTD 是否为分区：持全局锁比较设备的 _erase 回调与 part_erase，返回布尔结果后解锁。
 // 名称：mtd_is_partition
 // 地址：0xc05a9ce4
 // 组件：Linux

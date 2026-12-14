@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QThreadPoolPrivate::reset、FUN_414de02c、FUN_414e088a、FUN_414dfdc0、ExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：reset
 // 地址：0x414e022e
 // 组件：libQt5Core.so.5.3.2

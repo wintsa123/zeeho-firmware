@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmDmHciReadRemoteFeaturesCompleteHandler：查询、读取或获取所需数据；调用 CsrBtBdAddrEq、CsrPmemAlloc、CsrSchedMessagePut、CsrBtCmPropgateEvent、CsrBtCmDmLocalQueueHandler，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmHciReadRemoteFeaturesCompleteHandler
 // 地址：0x19b450
 // 组件：libGbtsTask.so

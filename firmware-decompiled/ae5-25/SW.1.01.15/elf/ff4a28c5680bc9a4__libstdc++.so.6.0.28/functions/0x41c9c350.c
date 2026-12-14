@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __exception_ptr::exception_ptr::_M_get、DataMemoryBarrier 的调用。
+// 功能：实现 rethrow_exception：处理相关业务逻辑；调用 std::rethrow_exception、__exception_ptr::exception_ptr::_M_get、__cxa_allocate_dependent_exception、DataMemoryBarrier、ExclusiveAccess，操作全局量 DAT_41c9c16d，包含循环遍历，读写参数对象字段。
 // 名称：rethrow_exception
 // 地址：0x41c9c350
 // 组件：libstdc++.so.6.0.28

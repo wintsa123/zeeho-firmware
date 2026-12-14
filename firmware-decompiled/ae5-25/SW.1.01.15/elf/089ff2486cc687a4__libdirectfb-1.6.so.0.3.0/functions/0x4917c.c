@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 dfb_gfxcard_flush：复制、移动或整理数据；调用 fusion_skirmish_prevail、fusion_skirmish_dismiss，根据条件分支处理，返回处理结果。
 // 名称：dfb_gfxcard_flush
 // 地址：0x4917c
 // 组件：libdirectfb-1.6.so.0.3.0

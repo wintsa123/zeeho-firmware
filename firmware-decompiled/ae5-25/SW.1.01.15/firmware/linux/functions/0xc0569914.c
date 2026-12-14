@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、try_module_get 的调用。
+// 功能：打开 misc 设备：按次设备号查表，必要时请求 char-major-10-N 模块自动加载，获得模块引用后调用驱动 open 回调。
 // 名称：misc_open
 // 地址：0xc0569914
 // 组件：Linux

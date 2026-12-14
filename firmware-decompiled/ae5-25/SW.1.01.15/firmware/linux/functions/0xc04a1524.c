@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_doulongvec_minmax 的调用。
+// 功能：proc_nr_dentry：通过 proc_doulongvec_minmax 读写 /proc/sys/fs/dentry-state 的统计数组（总数、未使用数、淘汰阈值等）。
 // 名称：proc_nr_dentry
 // 地址：0xc04a1524
 // 组件：Linux

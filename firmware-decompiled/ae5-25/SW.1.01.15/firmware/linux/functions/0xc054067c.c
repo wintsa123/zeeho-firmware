@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_const、kfree 的调用。
+// 功能：销毁通用分配池：遍历 chunk 链表释放名称、位图、chunk 节点，处理相关位图数组，最后 vfree/kfree 结构并触发 software_udf 异常检查。
 // 名称：gen_pool_destroy
 // 地址：0xc054067c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为CRT HTTP 请求完成回调构造 std::function 捕获对象：收集并保存捕获 shared_ptr<Crt::Http::HttpRequest> 与整数参数，经初始化辅助 0x39fb2c 写入 _Any_data，并安装调用器 0x39fb50 与管理器 0x39fb88。
 // 名称：FUN_0039ebe6
 // 地址：0x39ebe6
 // 组件：libaws-cpp-sdk-core.so

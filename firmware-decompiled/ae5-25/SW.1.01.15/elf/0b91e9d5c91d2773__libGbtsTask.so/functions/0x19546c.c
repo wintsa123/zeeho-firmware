@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0xffff。
+// 功能：实现 CsrBtSdGattDbAddSubscriber：设置、写入或发送数据；调用 __stack_chk_fail，操作全局量 LAB_001954b8、LAB_001954c6，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdGattDbAddSubscriber
 // 地址：0x19546c
 // 组件：libGbtsTask.so

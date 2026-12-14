@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_mc_down、mld_clear_delrec 的调用。
+// 功能：销毁设备IPv6组播状态：ipv6_mc_down停用报告，mld_clear_delrec清延迟记录，逐个__ipv6_dev_mc_dec释放组条目并ma_put。
 // 名称：ipv6_mc_destroy_dev
 // 地址：0xc06b44cc
 // 组件：Linux

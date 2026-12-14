@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：为 dst 的度量数据做写时复制：分配新的 metrics 缓冲并复制旧数据，初始化引用计数后用 cmpxchg 替换 dst->metrics，若并发被替换则释放新副本重试。
 // 名称：dst_cow_metrics_generic
 // 地址：0xc062e51c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fib_new_table 的调用。
+// 功能：添加或删除接口相关的“魔术”前缀/主机路由：根据传入类型构造fib_config并调用fib_new_table、fib_table_insert或fib_table_delete。
 // 名称：fib_magic
 // 地址：0xc067cb64
 // 组件：Linux

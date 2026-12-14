@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：把 AWSError<S3Errors> 格式化输出到 std::ostream：HTTP 状态码、远端 IP、Request ID、异常名、错误信息及全部响应头。
 // 名称：operator<<
 // 地址：0x34a38
 // 组件：libvehiclesignalmodule.so

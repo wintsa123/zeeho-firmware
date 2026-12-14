@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 47 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libbt_transport.so`
 
@@ -16,13 +16,13 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x10b78](functions/0x10b78.c) 调用 read 并返回其结果。
-- [0x10b7c](functions/0x10b7c.c) 调用 write 并返回其结果。
-- [0x10b80](functions/0x10b80.c) 调用 close 并返回其结果。
+- [0x10a58](functions/0x10a58.c) 实现 BtUart\_setBaudRate：设置、写入或发送数据；调用 FUN\_00010990、tcgetattr、logsystem\_get\_level、puts、tcflush，使用字符串 "\[Bt\_Stack\]\[bt\_uart\]can not get standard input…"，并访问全局量 LAB\_00010aac，根据条件分支处理。
+- [0x10b84](functions/0x10b84.c) 实现 BtUart\_devInit：初始化、分配或创建对象并建立所需关联；调用 FUN\_00010990、sprintf、logsystem\_get\_level、printf、open64，使用字符串 "/dev/ttyS%d"，并访问全局量 LAB\_00010c38，按多分支选择处理路径。
+- [0x10dbc](functions/0x10dbc.c) 实现 BtTransport\_Q\_printAllNode：输出日志或调试信息；操作全局量 DAT\_00022084，包含循环遍历。
 
 ## 调用线索
 
-[0x10784](functions/0x10784.c) → [0x108c8](functions/0x108c8.c) · [0x1094c](functions/0x1094c.c) → [0x108ec](functions/0x108ec.c) · [0x10a58](functions/0x10a58.c) → [0x10990](functions/0x10990.c) · [0x10b84](functions/0x10b84.c) → [0x10990](functions/0x10990.c) · [0x10ee8](functions/0x10ee8.c) → [0x10d68](functions/0x10d68.c)
+[0x10a58](functions/0x10a58.c) → [0x10990](functions/0x10990.c) · [0x10b84](functions/0x10b84.c) → [0x10990](functions/0x10990.c) · [0x10784](functions/0x10784.c) → [0x108c8](functions/0x108c8.c) · [0x1094c](functions/0x1094c.c) → [0x108ec](functions/0x108ec.c) · [0x10ee8](functions/0x10ee8.c) → [0x10d68](functions/0x10d68.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

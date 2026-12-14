@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __packet_rcv_has_room、__local_bh_enable_ip 的调用。
+// 功能：包接收空间检查封装：local_bh_disable 后调用 __packet_rcv_has_room，并把结果与套接字压力标志(偏移0x300)同步翻转（结果非2与标志不一致时改写），最后 __local_bh_enable_ip 恢复并返回检查结果。
 // 名称：packet_rcv_has_room
 // 地址：0xc06c42a8
 // 组件：Linux

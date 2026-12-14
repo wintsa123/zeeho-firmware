@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：共享内存文件 split 回调：从 file->f_path 取 shmem inode 的 address_space，若 a_ops->split 存在则转发，否则返回 0。
 // 名称：shm_split
 // 地址：0xc04fe114
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes 的调用。
+// 功能：用随机数初始化 IPv4 路由 generation id，用于路由缓存失效判断。
 // 名称：rt_genid_init
 // 地址：0xc07eef14
 // 组件：Linux

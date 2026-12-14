@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString 的调用。
+// 功能：QDebug 输出 C 字符串：先 QString::fromUtf8(-1) 转为 QString，写入 QTextStream 后析构并补空格。
 // 名称：operator<<
 // 地址：0x2bb88
 // 组件：libbluetoothmodule.so

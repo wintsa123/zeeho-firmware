@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_state_size、de_state_init 的调用。
+// 功能：向 SDP 流式解析器喂入新数据块：推进元素状态、定位完整属性并调用属性处理，剩余不完整数据保留。
 // 名称：sdp_parser_handle_chunk
 // 地址：0x62e9c
 // 组件：libbt-ipc.so

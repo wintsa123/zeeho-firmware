@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bpf_prog_release_part_0 的调用。
+// 功能：bpf_prog 销毁回调：直接调用 __bpf_prog_release_part_0 释放 bpf_prog。
 // 名称：bpf_prog_destroy
 // 地址：0xc0637dd0
 // 组件：Linux

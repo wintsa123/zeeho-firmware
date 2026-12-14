@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、clearPasswordStationMap 的调用。
+// 功能：从 wpa_supplicant_<ifname>.conf 重新加载已保存的 STA 网络：清空密码表后解析每个 network={} 块的 ssid/psk/key_mgmt/frequency，构造 WifiStaInfo 并插入/更新 this+0x54 映射中对应 ifname 的列表头部，最后把列表交给 staUpateNetworks 通知更新。
 // 名称：upatedStationNetwork
 // 地址：0x5461c
 // 组件：libapis.so.1.0.0

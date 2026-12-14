@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 pids css：对 css 对象执行 kmem_cache 的 per-cpu 缓存释放（___cache_free）归还分配内存。
 // 名称：pids_css_free
 // 地址：0xc045ba70
 // 组件：Linux

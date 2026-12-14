@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_ns_capable、nla_parse 的调用。
+// 功能：处理 RTM_NEWTCLASS/DELTCLASS/GETTCLASS：权限检查（非 GET 需 CAP_NET_ADMIN）、解析属性、按 ifindex 找设备并解析父 qdisc/类操作集；存在类时执行 change/delete/get 类回调并通过 tclass_notify 通知，不存在时在 NEW 且带 CREATE 标志下调用 class_ops->change 创建；最后调用 put 释放类引用。
 // 名称：tc_ctl_tclass
 // 地址：0xc063faf0
 // 组件：Linux

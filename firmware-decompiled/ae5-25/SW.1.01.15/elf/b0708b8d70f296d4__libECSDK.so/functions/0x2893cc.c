@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_logic_error、_Rep::_S_create 的调用。
+// 功能：实现 _S_construct<char*>：处理相关业务逻辑；调用 std::string::_S_construct<char*>、__throw_logic_error、_Rep::_S_create、memcpy，使用字符串 "basic_string::_S_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：_S_construct<char*>
 // 地址：0x2893cc
 // 组件：libECSDK.so

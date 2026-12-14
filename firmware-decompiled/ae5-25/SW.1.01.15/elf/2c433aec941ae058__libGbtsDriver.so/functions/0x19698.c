@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、get_enc_pwdtype 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 driver_get_module、get_enc_pwdtype，使用字符串 "pwdserverqz.goodocom.com"，并访问全局量 DAT_00131244，根据条件分支处理。
 // 名称：FUN_00019698
 // 地址：0x19698
 // 组件：libGbtsDriver.so

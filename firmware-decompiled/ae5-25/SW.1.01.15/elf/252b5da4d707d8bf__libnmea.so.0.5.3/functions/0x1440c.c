@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_property、__assert_fail 的调用。
+// 功能：实现 nmea_parser_init：中止执行流程或报告断言失败；调用 nmea_property、__assert_fail、malloc、nmea_error，使用字符串 "parser"，根据条件分支处理，读写参数对象字段。
 // 名称：nmea_parser_init
 // 地址：0x1440c
 // 组件：libnmea.so.0.5.3

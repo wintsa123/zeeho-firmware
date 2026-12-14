@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：可中断等待的准备：设置任务状态并把 wait 节点加入队列，然后检查 signal_pending，有信号时返回 -ERESTARTSYS。
 // 名称：prepare_to_wait_event
 // 地址：0xc043a138
 // 组件：Linux

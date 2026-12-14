@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fortify_fail、openat 的调用。
+// 功能：实现 __openat_2：处理相关业务逻辑；调用 __fortify_fail、openat，使用字符串 "invalid openat call: O_CREAT or O_TMPFILE wit…"，根据条件分支处理。
 // 名称：__openat_2
 // 地址：0x41dfd41c
 // 组件：libc-2.30.so

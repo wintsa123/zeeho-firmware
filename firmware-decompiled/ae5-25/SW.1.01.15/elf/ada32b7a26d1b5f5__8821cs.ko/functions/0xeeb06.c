@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configure_txpower_track、printk 的调用。
+// 功能：实现 odm_pwrtrk_method：处理相关业务逻辑；调用 memset、configure_txpower_track、printk、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] ***Enter PwrTrk BBSWING_MODE***…"，根据条件分支处理，包含循环遍历。
 // 名称：odm_pwrtrk_method
 // 地址：0xeeb06
 // 组件：8821cs.ko

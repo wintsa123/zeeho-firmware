@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、queue_delayed_work_on 的调用。
+// 功能：向 SRCU 提交到期回调：将 callback 加入目标 batch 链表并按需排队 delayed work
 // 名称：call_srcu
 // 地址：0xc0442e28
 // 组件：Linux

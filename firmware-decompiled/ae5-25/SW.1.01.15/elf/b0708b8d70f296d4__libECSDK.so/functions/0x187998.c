@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::wait 的调用。
+// 功能：实现 wait：执行同步、等待或加解锁操作；调用 CarbitECSDK::SignalEvent::wait、pthread_mutex_lock、std::__throw_system_error、std::condition_variable::wait、pthread_mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：wait
 // 地址：0x187998
 // 组件：libECSDK.so

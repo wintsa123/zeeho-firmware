@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x2c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003cd9c、FUN_0001584c、FUN_00033476、s、FUN_000174d6，使用字符串 "CheckCacheExpiration ERROR! Cache already loc…"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_0001de9c
 // 地址：0x1de9c
 // 组件：mdnsd

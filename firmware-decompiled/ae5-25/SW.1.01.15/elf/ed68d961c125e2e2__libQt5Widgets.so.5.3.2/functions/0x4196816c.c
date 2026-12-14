@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItemPrivate::discardUpdateRequest、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGraphicsItemPrivate::discardUpdateRequest、FUN_4195f6d2、FUN_419702c0、QMetaObject::method、QMetaMethod::invoke，操作全局量 LAB_41968334、LAB_419683c4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4196816c
 // 地址：0x4196816c
 // 组件：libQt5Widgets.so.5.3.2

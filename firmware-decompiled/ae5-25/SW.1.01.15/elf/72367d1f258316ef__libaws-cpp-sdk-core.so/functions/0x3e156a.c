@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：对 unsigned_char 数组区间按值填充（__fill_a 的 std::fill 家族实现），逐元素写入给定字节/值。
 // 名称：__fill_a<unsigned_char>
 // 地址：0x3e156a
 // 组件：libaws-cpp-sdk-core.so

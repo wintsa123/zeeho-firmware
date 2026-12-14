@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：释放堆内存：*param_1 非空时调用 CRYPTO_free 释放，不置空槽位，返回 0。
 // 名称：FUN_005026ac
 // 地址：0x5026ac
 // 组件：libaws-cpp-sdk-core.so

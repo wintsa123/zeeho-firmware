@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dm_acl_find_by_tbdaddr_acl_type、__stack_chk_fail，按多分支选择处理路径。
 // 名称：FUN_00264ce8
 // 地址：0x264ce8
 // 组件：libGbtsTask.so

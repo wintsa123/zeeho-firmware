@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8821cs_halmac_init_adapter、rtl8821c_set_hal_ops 的调用。
+// 功能：实现 rtl8821cs_set_hal_ops：设置、写入或发送数据；调用 rtl8821cs_halmac_init_adapter、rtl8821c_set_hal_ops、printk，使用字符串 "%s%sRTW: %s: [ERROR]HALMAC initialize FAIL! "，并访问全局量 DAT_000045ac，根据条件分支处理。
 // 名称：rtl8821cs_set_hal_ops
 // 地址：0xb64f4
 // 组件：8821cs.ko

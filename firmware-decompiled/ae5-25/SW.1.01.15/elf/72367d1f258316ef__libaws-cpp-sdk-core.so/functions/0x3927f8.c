@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::streambuf::pptr、std::streambuf::epptr 的调用。
+// 功能：xsputn：批量写入 n 字节，必要时扩容并在写入后更新 put 指针，返回实际写入字节数。
 // 名称：xsputn
 // 地址：0x3927f8
 // 组件：libaws-cpp-sdk-core.so

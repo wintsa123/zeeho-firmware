@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 4。
+// 功能：实现 mbedtls_ssl_set_calc_verify_md：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，使用常量 0xffff9a00、0x260b9、0x263a9，返回处理结果。
 // 名称：mbedtls_ssl_set_calc_verify_md
 // 地址：0x2b3f0
 // 组件：libaiot.so

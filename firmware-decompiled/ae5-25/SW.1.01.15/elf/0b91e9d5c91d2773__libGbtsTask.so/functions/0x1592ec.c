@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 md5_init、md5_append 的调用。
+// 功能：实现 CsrBtGetDigest：查询、读取或获取所需数据；调用 md5_init、md5_append、md5_finish、__stack_chk_fail，操作全局量 DAT_00309600，根据条件分支处理。
 // 名称：CsrBtGetDigest
 // 地址：0x1592ec
 // 组件：libGbtsTask.so

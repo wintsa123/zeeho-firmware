@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrMblkDestroy 的调用。
+// 功能：实现 CsrBtCmL2caDataReadIndHandler：查询、读取或获取所需数据；调用 CsrCmnListSearch、CsrMblkDestroy、CsrMblkJoinChain、L2CA_DataReadRsp、L2CA_BusyReq，操作全局量 LAB_001ab8be、LAB_001ab988，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caDataReadIndHandler
 // 地址：0x1ab850
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::hasAcceptableInput 的调用。
+// 功能：实现 hasAcceptableInput：检查条件或比较数据并返回判断结果；调用 QLineEdit::hasAcceptableInput、QWidgetLineControl::hasAcceptableInput，返回处理结果。
 // 名称：hasAcceptableInput
 // 地址：0x418e1fa0
 // 组件：libQt5Widgets.so.5.3.2

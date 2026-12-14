@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b2c666、FUN_41b4698e。
+// 功能：实现 lexem：处理相关业务逻辑；调用 QCss::Symbol::lexem、FUN_41b2c666、FUN_41b4698e、FUN_41b172be，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：lexem
 // 地址：0x41b473ec
 // 组件：libQt5Gui.so.5.3.2

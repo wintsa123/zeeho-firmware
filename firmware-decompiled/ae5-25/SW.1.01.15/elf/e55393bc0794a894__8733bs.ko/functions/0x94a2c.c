@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：实现 rtw_hal_set_tx_aclt_conf：设置、写入或发送数据；调用 __aeabi_uidiv，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_set_tx_aclt_conf
 // 地址：0x94a2c
 // 组件：8733bs.ko

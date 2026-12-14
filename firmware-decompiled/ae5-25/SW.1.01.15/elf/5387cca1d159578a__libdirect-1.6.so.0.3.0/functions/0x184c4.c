@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 direct_hash_iterate：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xfffffffd。
 // 名称：direct_hash_iterate
 // 地址：0x184c4
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sd_pr_command 的调用。
+// 功能：持久预留注册/清除封装：根据参数 7 为 0 或 1 选择 REGISTER 或 REGISTER_IGNORE_EXISTING 服务动作，调用 sd_pr_command 下发。
 // 名称：sd_pr_register
 // 地址：0xc05a06d0
 // 组件：Linux

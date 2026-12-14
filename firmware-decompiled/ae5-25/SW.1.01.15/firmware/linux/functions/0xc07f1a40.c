@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、xfrm_input_init 的调用。
+// 功能：初始化 xfrm 核心：注册 xfrm pernet 子系统并初始化 secpath 缓存及输入处理。
 // 名称：xfrm_init
 // 地址：0xc07f1a40
 // 组件：Linux

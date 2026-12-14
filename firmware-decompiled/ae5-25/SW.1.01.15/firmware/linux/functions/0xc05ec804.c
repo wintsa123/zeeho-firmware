@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的探测路径（i2c_probe_func_quick_read），调用 i2c_smbus_xfer。
+// 功能：作为 I2C 探测回调执行一次 SMBus quick read，若从机应答返回 1，否则返回 0。
 // 名称：i2c_probe_func_quick_read
 // 地址：0xc05ec804
 // 组件：Linux

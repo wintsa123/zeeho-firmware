@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_snprintf、fputs 的调用。
+// 功能：实现 BIO_debug_callback：输出日志或调试信息；调用 BIO_snprintf、type、read、write、puts，使用字符串 "BIO[%p]:"，并访问全局量 LAB_0007cb4c，按多分支选择处理路径。
 // 名称：BIO_debug_callback
 // 地址：0x7cad4
 // 组件：libcrypto.so.1.1

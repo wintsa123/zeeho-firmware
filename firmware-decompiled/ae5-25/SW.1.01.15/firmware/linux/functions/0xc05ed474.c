@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、memdup_user 的调用。
+// 功能：实现 I2C_RDWR ioctl：从用户态复制 i2c_rdwr_ioctl_data 与消息数组，逐条为读写消息分配或复制缓冲，调用 i2c_transfer 后把读回数据拷回用户态并释放资源。
 // 名称：i2cdev_ioctl_rdwr
 // 地址：0xc05ed474
 // 组件：Linux

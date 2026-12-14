@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按值复制并返回凭据对象的 16 字节过期时间 DateTime。
 // 名称：GetExpiration
 // 地址：0x3a4176
 // 组件：libaws-cpp-sdk-core.so

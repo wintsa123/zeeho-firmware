@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_file_open、kmem_cache_alloc 的调用。
+// 功能：打开 ashmem：分配 ashmem_area，初始化空区间链表和默认名称 "dev/ashmem"，设置默认保护位并挂到 file 私有数据。
 // 名称：ashmem_open
 // 地址：0xc060d04c
 // 组件：Linux

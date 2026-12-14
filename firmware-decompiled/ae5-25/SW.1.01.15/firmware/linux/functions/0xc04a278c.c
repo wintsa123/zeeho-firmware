@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_write 的调用。
+// 功能：解锁 lock_two_nondirectories 获取的两个 inode：按与加锁相反顺序对非目录 inode 调用 up_write。
 // 名称：unlock_two_nondirectories
 // 地址：0xc04a278c
 // 组件：Linux

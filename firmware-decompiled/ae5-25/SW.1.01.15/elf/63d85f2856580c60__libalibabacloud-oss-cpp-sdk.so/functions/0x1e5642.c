@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splice 的调用。
+// 功能：实现 splice：处理相关业务逻辑；调用 std::__cxx11::list<std::__cxx11::string,std::allocator<std::__cxx11::string>>&>。
 // 名称：splice
 // 地址：0x1e5642
 // 组件：libalibabacloud-oss-cpp-sdk.so

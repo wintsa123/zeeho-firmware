@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_4 偏移 0xc 处的操作。
+// 功能：实现 fusion_reactor_attach_global：处理相关业务逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_reactor_attach_global
 // 地址：0x155a4
 // 组件：libfusion-1.6.so.0.3.0

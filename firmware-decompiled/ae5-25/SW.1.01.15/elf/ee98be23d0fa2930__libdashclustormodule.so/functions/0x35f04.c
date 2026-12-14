@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、begin 的调用。
+// 功能：SortAThread::run，排序线程入口：以 comparePhoneBookData 对 Api_BtPhone 的 this+0x4c8 电话簿列表 qSort 排序，置完成标志 this[0x44]=1 并发出 m_signal_btphone_append_book 信号。
 // 名称：run
 // 地址：0x35f04
 // 组件：libdashclustormodule.so

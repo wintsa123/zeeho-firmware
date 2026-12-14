@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、strlen 的调用。
+// 功能：实现 SSL_CONF_cmd：处理相关业务逻辑；调用 ERR_put_error、strlen、strncmp、strncasecmp、FUN_00031aa8，使用字符串 "ssl/ssl_conf.c"，并访问全局量 DAT_00057228，根据条件分支处理。
 // 名称：SSL_CONF_cmd
 // 地址：0x32344
 // 组件：libssl.so.1.1

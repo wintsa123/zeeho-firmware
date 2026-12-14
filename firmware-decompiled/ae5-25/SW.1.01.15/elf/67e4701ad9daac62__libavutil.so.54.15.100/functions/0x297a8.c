@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、av_reduce 的调用。
+// 功能：实现 av_parse_ratio：解析输入并执行相应处理流程；调用 __isoc99_sscanf、av_reduce、av_expr_parse_and_eval、av_d2q，使用字符串 "%d:%d%c"，根据条件分支处理，读写参数对象字段。
 // 名称：av_parse_ratio
 // 地址：0x297a8
 // 组件：libavutil.so.54.15.100

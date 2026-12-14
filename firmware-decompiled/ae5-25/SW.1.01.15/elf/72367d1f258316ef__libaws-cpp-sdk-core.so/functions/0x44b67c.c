@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建 HTTP 代理基本认证策略：校验认证选项和分配器，分配 0x24 字节对象，把用户名/密码游标复制为字符串，初始化引用计数与虚表并保存认证类型（1 或 2）
 // 名称：aws_http_proxy_strategy_new_basic_auth
 // 地址：0x44b67c
 // 组件：libaws-cpp-sdk-core.so

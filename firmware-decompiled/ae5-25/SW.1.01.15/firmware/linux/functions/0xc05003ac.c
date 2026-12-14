@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mmiocpy 的调用。
+// 功能：计算密钥类型名与描述串的组合哈希：按段混合 type->name 与 key->description 的字节，输出用于 assoc_array 索引的哈希值。
 // 名称：hash_key_type_and_desc
 // 地址：0xc05003ac
 // 组件：Linux

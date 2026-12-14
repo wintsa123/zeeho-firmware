@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32_state 的调用。
+// 功能：用 prandom 状态生成指定长度的随机字节序列
 // 名称：prandom_bytes_state
 // 地址：0xc0536d84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_from_u32array、_find_first_bit_le 的调用。
+// 功能：按队列读取中断合并参数：从用户命令的队列位图找出置位队列，逐个调用驱动 per-queue get_coalesce 并把结果写入用户数组。
 // 名称：ethtool_get_per_queue_coalesce
 // 地址：0xc062b3cc
 // 组件：Linux

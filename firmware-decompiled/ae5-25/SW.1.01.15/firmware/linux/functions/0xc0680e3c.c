@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_trie_table、leaf_walk_rcu 的调用。
+// 功能：拆分共享trie：为当前netns新建fib_trie表，遍历旧trie叶子把alias复制插入新表，释放旧路径引用并替换，实现表unmerge。
 // 名称：fib_trie_unmerge
 // 地址：0xc0680e3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gcoSURF_ComputeColorMask：处理相关业务逻辑；操作全局量 DAT_00055528，根据条件分支处理，读写参数对象字段，使用常量 0x1194。
 // 名称：gcoSURF_ComputeColorMask
 // 地址：0x1f344
 // 组件：libGAL.so

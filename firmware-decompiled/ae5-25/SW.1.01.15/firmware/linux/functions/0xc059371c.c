@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_read 的调用。
+// 功能：输出 zram 当前实际占用总内存，通过 zsmalloc 总页数换算。
 // 名称：mem_used_total_show
 // 地址：0xc059371c
 // 组件：Linux

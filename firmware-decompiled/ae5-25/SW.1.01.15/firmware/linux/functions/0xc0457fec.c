@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：cgroup pid 列表 seq_file 的 next 回调：把位置推进到下一个 pid 项，按当前 pid namespace 将结构体中的 pid 转换成数值；越界则返回空。
 // 名称：cgroup_pidlist_next
 // 地址：0xc0457fec
 // 组件：Linux

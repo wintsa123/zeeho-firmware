@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：std::string 拷贝构造辅助：由源构造临时字符串供 39fda6 查找使用（调用 3843a6 侧构造）。
 // 名称：FUN_0039edb0
 // 地址：0x39edb0
 // 组件：libaws-cpp-sdk-core.so

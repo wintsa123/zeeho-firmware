@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_bb_hw_dbg_info_ac：处理相关业务逻辑；调用 snprintf、odm_get_bb_reg、Power、Gain、LSIG，使用字符串 "\r %-35s "，并访问全局量 LAB_000c734e，根据条件分支处理。
 // 名称：phydm_bb_hw_dbg_info_ac
 // 地址：0xc69c0
 // 组件：8733bs.ko

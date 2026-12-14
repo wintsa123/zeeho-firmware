@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mountpoint、count_mounts 的调用。
+// 功能：递归挂载整棵树到挂载点：获取 mountpoint 并检查挂载数限额，若新挂载为共享则分配组号并 propagate_mnt 复制到对等挂载组，失败回滚临时表；随后 mnt_set_mountpoint 加 commit_tree 或替换旧挂载点，最后 put_mountpoint 释放
 // 名称：attach_recursive_mnt
 // 地址：0xc04a6a44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：等待被置换的迁移项完成：校验迁移项编码、锁 ptl 取到迁移页后等待 PG_locked/迁移完成，重复检查并 put_page
 // 名称：__migration_entry_wait
 // 地址：0xc048c8c0
 // 组件：Linux

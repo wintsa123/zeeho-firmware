@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 275 · 未确认 121 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 275 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libcutils.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、android\_compiler\_barrier、android\_memory\_barrier。以下功能依据静态注释推断。
+共享库 · entry、android\_reboot、android\_atomic\_acquire\_load。以下功能依据静态注释推断。
 
 - [0x42183490](functions/0x42183490.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x42183688](functions/0x42183688.c) 直接返回，伪代码中未见其他操作。
-- [0x4218368a](functions/0x4218368a.c) 将调用转交给 android\_compiler\_barrier，不传入参数。
+- [0x4218360c](functions/0x4218360c.c) 实现 android\_reboot：处理相关业务逻辑；调用 sync、open64、write、close、FUN\_42183558，使用字符串 "/proc/sysrq-trigger"，并访问全局量 DAT\_42186222，根据条件分支处理。
+- [0x4218368e](functions/0x4218368e.c) 实现 android\_atomic\_acquire\_load：查询、读取或获取所需数据；调用 android\_memory\_barrier，返回处理结果。
 
 ## 调用线索
 
-[0x42182e2c](functions/0x42182e2c.c) → [0x42183490](functions/0x42183490.c) · [0x42183514](functions/0x42183514.c) → [0x421834b4](functions/0x421834b4.c) · [0x4218360c](functions/0x4218360c.c) → [0x42183558](functions/0x42183558.c) · [0x42183b94](functions/0x42183b94.c) → [0x42183aba](functions/0x42183aba.c) · [0x42183b94](functions/0x42183b94.c) → [0x42183a5a](functions/0x42183a5a.c)
+[0x4218360c](functions/0x4218360c.c) → [0x42183558](functions/0x42183558.c) · [0x42182e2c](functions/0x42182e2c.c) → [0x42183490](functions/0x42183490.c) · [0x42183514](functions/0x42183514.c) → [0x421834b4](functions/0x421834b4.c) · [0x42183b94](functions/0x42183b94.c) → [0x42183aba](functions/0x42183aba.c) · [0x42183b94](functions/0x42183b94.c) → [0x42183a5a](functions/0x42183a5a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

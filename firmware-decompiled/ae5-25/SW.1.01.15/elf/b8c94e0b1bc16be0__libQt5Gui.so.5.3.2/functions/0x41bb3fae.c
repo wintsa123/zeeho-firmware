@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 invalidate、QGridLayoutItem::transpose 的调用。
+// 功能：实现 transpose：处理相关业务逻辑；调用 QGridLayoutEngine::transpose、invalidate、FUN_41bb5142、FUN_41bb514c、QGridLayoutItem::transpose，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：transpose
 // 地址：0x41bb3fae
 // 组件：libQt5Gui.so.5.3.2

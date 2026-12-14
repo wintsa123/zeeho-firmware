@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::ServiceDescriptor::CopyTo、google::protobuf::MessageLite::SerializeToString 的调用。
+// 功能：实现 PrintSerializedPbInterval<google::protobuf::ServiceDescriptor,google::protobuf::ServiceDescriptor…：输出日志或调试信息；调用 block、google::protobuf::ServiceDescriptor::CopyTo、google::protobuf::MessageLite::SerializeToString、std::__cxx11::string::find、google::protobuf…
 // 名称：PrintSerializedPbInterval<google::protobuf::ServiceDescriptor,google::protobuf::ServiceDescriptorProto>
 // 地址：0x6ec60
 // 组件：libprotoc.so.8.0.0

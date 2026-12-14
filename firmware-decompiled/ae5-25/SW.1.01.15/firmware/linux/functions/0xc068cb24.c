@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_selector_match、HintPreloadData 的调用。
+// 功能：按类型查找策略：根据 family/dir 计算哈希键，遍历桶匹配 selector 及策略字段，返回命中项或 NULL。
 // 名称：xfrm_policy_lookup_bytype.constprop.0
 // 地址：0xc068cb24
 // 组件：Linux

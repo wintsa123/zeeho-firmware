@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：JsonView::GetObject：按 key 读取嵌套 JSON 对象并返回 JsonView 子视图。
 // 名称：GetObject
 // 地址：0x3695e4
 // 组件：libaws-cpp-sdk-core.so

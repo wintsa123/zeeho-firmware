@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 GetObject：查询、读取或获取所需数据；调用 Aws::S3::S3Client::GetObject、Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "Unexpected n…
 // 名称：GetObject
 // 地址：0x2551b0
 // 组件：libaws-cpp-sdk-s3.so

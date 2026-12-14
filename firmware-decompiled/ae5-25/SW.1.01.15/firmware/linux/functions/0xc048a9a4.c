@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：补充 SLUB per-CPU 缓存数组：从 node partial 链表取 slab、激活新 slab 并把 freelist 批量搬到 CPU 缓存，必要时分配新页建 slab，并做一致性诊断
 // 名称：cache_alloc_refill
 // 地址：0xc048a9a4
 // 组件：Linux

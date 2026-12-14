@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、Utils::Logging::GetLogSystem 的调用。
+// 功能：访问 EC2 实例元数据服务获取 IAM 角色名与临时凭据，解析 AccessKeyId/SecretAccessKey/Token 后返回
 // 名称：GetDefaultCredentials[abi:cxx11]
 // 地址：0x32e390
 // 组件：libaws-cpp-sdk-core.so

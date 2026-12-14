@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tryCloseAllWidgetWindows、QGuiApplicationPrivate::tryCloseRemainingWindows 的调用。
+// 功能：实现 tryCloseAllWindows：清理、释放相关资源或注销对象；调用 QApplicationPrivate::tryCloseAllWindows、tryCloseAllWidgetWindows、FUN_41873b02、QGuiApplicationPrivate::tryCloseRemainingWindows、FUN_41873da8，根据条件分支处理，返回处理结果。
 // 名称：tryCloseAllWindows
 // 地址：0x418701b6
 // 组件：libQt5Widgets.so.5.3.2

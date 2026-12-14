@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的释放路径（rtc_dev_release），调用 rtc_dev_ioctl、rtc_update_irq_enable、rtc_irq_set_state。
+// 功能：释放 RTC 字符设备：调用 rtc_dev_ioctl 关闭更新中断、禁用 UIE 与周期中断，调用驱动 release 回调，关中断清除文件的 busy/open 标志。
 // 名称：rtc_dev_release
 // 地址：0xc05eac68
 // 组件：Linux

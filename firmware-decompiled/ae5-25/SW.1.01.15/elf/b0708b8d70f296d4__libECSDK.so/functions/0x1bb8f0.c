@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2obj 的调用。
+// 功能：实现 PKCS7_set0_type_other：设置、写入或发送数据；调用 OBJ_nid2obj，返回处理结果。
 // 名称：PKCS7_set0_type_other
 // 地址：0x1bb8f0
 // 组件：libECSDK.so

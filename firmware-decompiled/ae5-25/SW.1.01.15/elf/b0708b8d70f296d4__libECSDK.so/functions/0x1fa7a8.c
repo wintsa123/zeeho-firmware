@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_cleanup、OPENSSL_cleanse 的调用。
+// 功能：实现 HMAC_CTX_cleanup：清理、释放相关资源或注销对象；调用 EVP_MD_CTX_cleanup、OPENSSL_cleanse。
 // 名称：HMAC_CTX_cleanup
 // 地址：0x1fa7a8
 // 组件：libECSDK.so

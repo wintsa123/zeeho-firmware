@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、coprocessor_moveto、coproc_moveto_Invalidate_Entire_Data_by_Index、coproc_moveto_Data_Synchronization，操作全局量 LAB_00f05620，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00f0555c
 // 地址：0xf0555c
 // 组件：U-Boot

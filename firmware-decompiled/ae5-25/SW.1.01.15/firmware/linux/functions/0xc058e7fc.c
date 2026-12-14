@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、_regmap_raw_write 的调用。
+// 功能：将 rbtree 缓存块中的脏寄存器打包成 raw 写回硬件并清除 dirty 位，失败报错。
 // 名称：regcache_sync_block_raw_flush
 // 地址：0xc058e7fc
 // 组件：Linux

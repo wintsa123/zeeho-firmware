@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、pthread_condattr_init 的调用。
+// 功能：内部函数：设置、写入或发送数据；调用 pthread_mutex_init、pthread_condattr_init、pthread_condattr_setpshared、pthread_condattr_setclock、pthread_cond_init，操作全局量 DAT_00057e88，读写参数对象字段，返回处理结果。
 // 名称：FUN_0003add0
 // 地址：0x3add0
 // 组件：as_server

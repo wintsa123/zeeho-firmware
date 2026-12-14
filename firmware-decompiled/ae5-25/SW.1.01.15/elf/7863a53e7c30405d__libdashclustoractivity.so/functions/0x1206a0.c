@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：Music::PlayPrevSig：Api_BtPhone 实例存在时打印蓝牙地址 HEX 并调用 playPrevSig 下发上一曲控制。
 // 名称：PlayPrevSig
 // 地址：0x1206a0
 // 组件：libdashclustoractivity.so

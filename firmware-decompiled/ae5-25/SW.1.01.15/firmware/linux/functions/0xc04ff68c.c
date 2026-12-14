@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、current_kernel_time64 的调用。
+// 功能：设置密钥过期时间：加写锁按当前时间+timeout 计算 expiry（0 表示清除过期），然后调用 key_schedule_gc 安排回收。
 // 名称：key_set_timeout
 // 地址：0xc04ff68c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create、kobject_add 的调用。
+// 功能：创建并注册动态 kobject，失败时释放并告警
 // 名称：kobject_create_and_add
 // 地址：0xc0530128
 // 组件：Linux

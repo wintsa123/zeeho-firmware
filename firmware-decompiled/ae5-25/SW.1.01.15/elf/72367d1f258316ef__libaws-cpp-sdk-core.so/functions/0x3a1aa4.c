@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：在 shared 包装对象内构造 tuple<std::function<void()>> 捕获体（调用 39f124 复制）。
 // 名称：FUN_003a1aa4
 // 地址：0x3a1aa4
 // 组件：libaws-cpp-sdk-core.so

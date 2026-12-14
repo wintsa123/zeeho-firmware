@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 classname_abi_cxx11_ 的调用。
+// 功能：实现 name[abi:cxx11]：处理相关业务逻辑；调用 RunningStatusChangeECReport::name_abi_cxx11_、classname_abi_cxx11_，返回处理结果。
 // 名称：name[abi:cxx11]
 // 地址：0x4f738
 // 组件：libECSink.so

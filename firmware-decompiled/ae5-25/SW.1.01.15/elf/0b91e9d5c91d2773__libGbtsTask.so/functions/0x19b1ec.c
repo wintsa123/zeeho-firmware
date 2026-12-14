@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrBtCmPropgateEvent 的调用。
+// 功能：实现 CsrBtCmEirUpdateName：设置、写入或发送数据；调用 CsrPmemFree、CsrBtCmPropgateEvent、__stack_chk_fail、FUN_0019a9a8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmEirUpdateName
 // 地址：0x19b1ec
 // 组件：libGbtsTask.so

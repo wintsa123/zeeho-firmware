@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_alloc_report_buf、hid_output_report 的调用。
+// 功能：执行 HID 控制请求：分配报告缓冲并序列化 report，调用底层 ll_driver 的 request；若为 GET_REPORT 则把返回数据经 hid_input_report 上报，返回报告长度。
 // 名称：__hid_request
 // 地址：0xc060651c
 // 组件：Linux

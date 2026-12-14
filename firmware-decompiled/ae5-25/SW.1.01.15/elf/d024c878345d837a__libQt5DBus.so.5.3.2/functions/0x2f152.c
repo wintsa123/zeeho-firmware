@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnection::isConnected、QDBusError::isValid 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002dac4、QDBusConnection::isConnected、FUN_0002a5c0、QDBusError::isValid、QString::fromLatin1_helper，使用字符串 "Unknown error"，并访问全局量 DAT_000579e4，根据条件分支处理。
 // 名称：FUN_0002f152
 // 地址：0x2f152
 // 组件：libQt5DBus.so.5.3.2

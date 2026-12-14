@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：断开 serio 驱动：持 drv_mutex 锁，若端口已绑定驱动则调用其 disconnect 回调，随后释放锁。
 // 名称：serio_disconnect_driver
 // 地址：0xc05e34c8
 // 组件：Linux

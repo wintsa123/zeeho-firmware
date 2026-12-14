@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[6] == 0xb。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a50e、FUN_0002c192，使用字符串 "GUpdateStationKeys was already set when marki…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002c91c
 // 地址：0x2c91c
 // 组件：hostapd

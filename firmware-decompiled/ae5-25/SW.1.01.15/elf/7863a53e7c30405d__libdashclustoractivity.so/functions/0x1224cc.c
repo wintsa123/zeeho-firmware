@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<bool>::detach_helper_grow：写时复制插入空位，按插入偏移用 memcpy 搬移前后两段节点，旧共享块引用归零时释放，返回新数据中插入位置的指针。
 // 名称：detach_helper_grow
 // 地址：0x1224cc
 // 组件：libdashclustoractivity.so

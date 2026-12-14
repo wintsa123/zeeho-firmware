@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、__class_create 的调用。
+// 功能：初始化 misc 设备子系统：创建 /proc/misc，注册主设备号 10 的 misc 字符设备区与 misc 类并设置节点回调，失败时销毁类并移除 proc 项。
 // 名称：misc_init
 // 地址：0xc07eaf94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、hci_get_btchipset_csr_instance 的调用。
+// 功能：初始化 HCI 栈：清零全局栈结构 0x750 字节，根据 NVM 中的芯片类型/接口类型选择 CSR、QCA、RTL 或通用芯片实例及 H5/H4 传输实例，并保存配置和初始化参数。
 // 名称：hci_init
 // 地址：0x5a9d8
 // 组件：libbt-ipc.so

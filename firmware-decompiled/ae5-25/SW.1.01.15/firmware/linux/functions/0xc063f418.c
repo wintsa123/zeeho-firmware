@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、tc_fill_tclass 的调用。
+// 功能：构造并发送 tc 类变更通知：分配 0xf40 字节 skb，调用 tc_fill_tclass 填充指定类消息，通过 rtnetlink_send 广播；分配失败返回 -ENOBUFS(-105)，填充失败返回 -EINVAL。
 // 名称：tclass_notify.constprop.0
 // 地址：0xc063f418
 // 组件：Linux

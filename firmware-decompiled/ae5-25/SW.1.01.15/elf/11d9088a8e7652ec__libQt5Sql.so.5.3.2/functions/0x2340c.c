@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 lastQuery：查询、读取或获取所需数据；调用 QSqlResult::lastQuery、FUN_0001f3dc，返回处理结果。
 // 名称：lastQuery
 // 地址：0x2340c
 // 组件：libQt5Sql.so.5.3.2

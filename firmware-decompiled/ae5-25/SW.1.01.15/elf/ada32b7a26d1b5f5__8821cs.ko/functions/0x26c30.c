@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_list_insert_tail、__local_bh_enable_ip 的调用。
+// 功能：实现 _rtw_enqueue_network：设置、写入或发送数据；调用 rtw_list_insert_tail、__local_bh_enable_ip，根据条件分支处理。
 // 名称：_rtw_enqueue_network
 // 地址：0x26c30
 // 组件：8821cs.ko

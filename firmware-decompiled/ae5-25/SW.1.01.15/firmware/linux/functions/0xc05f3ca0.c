@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：格式化一条 TRB 描述符到文本缓冲：依次输出指针、c/cc/tc/ioc 标志、type、size、sptr/dptr/shadow/status/iptr/kptr/priv/seq 等字段。
 // 名称：print_trb
 // 地址：0xc05f3ca0
 // 组件：Linux

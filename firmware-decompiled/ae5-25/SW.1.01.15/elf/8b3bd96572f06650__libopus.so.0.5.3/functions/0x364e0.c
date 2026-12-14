@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorGetElement、VectorMultiplyAccumulate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、VectorGetElement、VectorMultiplyAccumulate、VectorShiftRightInsert，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_000364e0
 // 地址：0x364e0
 // 组件：libopus.so.0.5.3

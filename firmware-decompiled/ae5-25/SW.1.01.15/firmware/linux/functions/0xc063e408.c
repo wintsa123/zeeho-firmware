@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_graft_qdisc、qdisc_destroy 的调用。
+// 功能：挂载 mq 各队列的叶子 qdisc：遍历队列把 mq 私有 qdisc 数组中的 qdisc 通过 dev_graft_qdisc 安装到对应发送队列，销毁被替换的旧 qdisc，必要时加入 qdisc 散列表，最后释放临时数组。
 // 名称：mq_attach
 // 地址：0xc063e408
 // 组件：Linux

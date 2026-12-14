@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsTool::StatisticsTool、StatisticsTool::getInfo_abi_cxx11_ 的调用。
+// 功能：实现 resumeMirror：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::resumeMirror、FUN_000ec05c、StatisticsTool::StatisticsTool、operator_delete、StatisticsTool::getInfo_abi_cxx11_，使用字符串 "resumeMirror"，根据条件分支处理，读写参数对象字段。
 // 名称：resumeMirror
 // 地址：0xef824
 // 组件：libECSDK.so

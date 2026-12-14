@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_ble、dm_acl_client_deinit_sm 的调用。
+// 功能：实现 dm_acl_deinit：清理、释放相关资源或注销对象；调用 dm_acl_is_ble、dm_acl_client_deinit_sm、dm_acl_client_deinit_l2cap、dm_acl_client_deinit_sync、dm_acl_policy_reset，操作全局量 DAT_0047f39c，根据条件分支处理，包含循环遍历。
 // 名称：dm_acl_deinit
 // 地址：0x2647a4
 // 组件：libGbtsTask.so

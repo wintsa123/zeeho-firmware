@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00037b04、FUN_00049254、CRYPTO_malloc、FUN_00042048、CRYPTO_free，使用字符串 "ssl/record/ssl3_buffer.c"，并访问全局量 LAB_000273a2，根据条件分支处理。
 // 名称：FUN_00027330
 // 地址：0x27330
 // 组件：libssl.so.1.1

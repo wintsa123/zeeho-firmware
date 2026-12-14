@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、detach 的调用。
+// 功能：清理无效配对记录：遍历 +0xb8 的 QList<_BTAddr> 已知地址，逐个与 +0xb4 扫描设备列表的 6 字节地址 memcmp，找不到匹配时从 +0xb8 删除该地址。
 // 名称：RemoveUnPairedFailed
 // 地址：0x1677d8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0。
+// 功能：实现 translate_dbm_to_percentage：转换、编码或序列化数据；根据条件分支处理，读写参数对象字段，使用常量 0xffff，返回处理结果。
 // 名称：translate_dbm_to_percentage
 // 地址：0x9ae78
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QPixmap::QPixmap 的调用。
+// 功能：SpMultipleButton::normalImage5() const：取偏移 0x28 的 QList<QPixmap> 第 5 个元素并拷贝构造返回常态图片。
 // 名称：normalImage5
 // 地址：0x41fe9fd6
 // 组件：libcomwidgets.so.1.0.0

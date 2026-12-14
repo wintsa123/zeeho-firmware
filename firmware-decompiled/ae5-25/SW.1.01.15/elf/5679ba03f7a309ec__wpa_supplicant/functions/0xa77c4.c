@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000a6fe8，使用字符串 "WPA: Start group state machine to set initial…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a77c4
 // 地址：0xa77c4
 // 组件：wpa_supplicant

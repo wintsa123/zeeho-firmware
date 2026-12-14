@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_lps_rfon_ctrl：处理相关业务逻辑；调用 printk、s、_rtw_get_current_time、rtw_register_task_alive、_rtw_get_passing_time_ms，使用字符串 "%s%sRTW: %s(%s): RFON can\'t work due to ps s…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_lps_rfon_ctrl
 // 地址：0x43fbe
 // 组件：8733bs.ko

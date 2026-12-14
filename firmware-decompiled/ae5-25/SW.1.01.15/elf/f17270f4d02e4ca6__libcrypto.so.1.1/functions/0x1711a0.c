@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：实现 X509V3_NAME_from_section：处理相关业务逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_value、X509_NAME_add_entry_by_txt，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509V3_NAME_from_section
 // 地址：0x1711a0
 // 组件：libcrypto.so.1.1

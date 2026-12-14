@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_eq_ignore_case 的调用。
+// 功能：比较两个 HTTP 头名称是否相等：调用 aws_byte_cursor_eq_ignore_case 做大小写不敏感比较
 // 名称：aws_http_header_name_eq
 // 地址：0x44dc84
 // 组件：libaws-cpp-sdk-core.so

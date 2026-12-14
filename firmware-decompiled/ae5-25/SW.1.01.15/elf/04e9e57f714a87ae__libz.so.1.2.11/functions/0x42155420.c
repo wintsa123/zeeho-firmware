@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflateEnd、deflateReset 的调用。
+// 功能：实现 deflateInit2_：初始化、分配或创建对象并建立所需关联；调用 deflateEnd、deflateReset，使用字符串 "insufficient memory"，并访问全局量 LAB_4215b6f0_1，根据条件分支处理。
 // 名称：deflateInit2_
 // 地址：0x42155420
 // 组件：libz.so.1.2.11

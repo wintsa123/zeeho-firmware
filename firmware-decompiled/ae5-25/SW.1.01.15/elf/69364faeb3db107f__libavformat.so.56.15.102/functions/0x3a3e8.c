@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、ffio_set_buf_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、ffio_set_buf_size、avio_rb16、av_log、avio_feof，使用字符串 "resyncing "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003a3e8
 // 地址：0x3a3e8
 // 组件：libavformat.so.56.15.102

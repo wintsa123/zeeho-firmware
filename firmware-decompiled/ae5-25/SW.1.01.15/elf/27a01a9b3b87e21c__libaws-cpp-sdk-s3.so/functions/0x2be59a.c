@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：实现 emplace<char_const(&)[26],std::__cxx11::string>：处理相关业务逻辑；调用 char_const。
 // 名称：emplace<char_const(&)[26],std::__cxx11::string>
 // 地址：0x2be59a
 // 组件：libaws-cpp-sdk-s3.so

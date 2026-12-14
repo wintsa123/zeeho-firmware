@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrFileOpen、CsrFileSeek 的调用。
+// 功能：实现 CsrBtScDbReadFirst：查询、读取或获取所需数据；调用 FUN_00292740、pthread_mutex_lock、CsrFileOpen、CsrFileSeek、pthread_mutex_unlock，使用字符串 "sc_db.db"，并访问全局量 DAT_00483400，根据条件分支处理。
 // 名称：CsrBtScDbReadFirst
 // 地址：0x293000
 // 组件：libGbtsTask.so

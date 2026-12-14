@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、vsnprintf 的调用。
+// 功能：ECSDKFrameWork::ecSDKFrameworkLog，框架通用变参日志输出。
 // 名称：ecSDKFrameworkLog
 // 地址：0x62d6c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Config::GetCachedConfigProfile、std::__cxx11::string::empty 的调用。
+// 功能：读取 profile 的 sso_account_id、sso_role_name 与 SSO access token，调用 SSO GetRoleCredentials 请求临时凭据并写入缓存，同时处理过期令牌和请求异常。
 // 名称：Reload
 // 地址：0x36f3e0
 // 组件：libaws-cpp-sdk-core.so

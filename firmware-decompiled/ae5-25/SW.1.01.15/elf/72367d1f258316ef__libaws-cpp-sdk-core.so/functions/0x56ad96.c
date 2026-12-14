@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、abort 的调用。
+// 功能：一次性初始化设备随机数文件描述符：以 O_CLOEXEC 打开 /dev/urandom，失败则无标志重试，仍失败则 abort；随后用 fcntl 设置 FD_CLOEXEC，设置失败同样终止。
 // 名称：FUN_0056ad96
 // 地址：0x56ad96
 // 组件：libaws-cpp-sdk-core.so

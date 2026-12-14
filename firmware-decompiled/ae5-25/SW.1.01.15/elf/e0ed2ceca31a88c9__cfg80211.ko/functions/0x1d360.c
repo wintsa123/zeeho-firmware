@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__alloc_skb 的调用。
+// 功能：实现 cfg80211_report_obss_beacon：处理相关业务逻辑；调用 software_udf、__alloc_skb、__local_bh_enable_ip、genlmsg_put、warn_slowpath_null，使用字符串 "include/net/netlink.h"，并访问全局量 LAB_0001d460，根据条件分支处理。
 // 名称：cfg80211_report_obss_beacon
 // 地址：0x1d360
 // 组件：cfg80211.ko

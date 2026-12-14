@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetContinueRequestHandler：设置、写入或发送数据；调用 Aws::AmazonWebServiceRequest::SetContinueRequestHandler，返回处理结果。
 // 名称：SetContinueRequestHandler
 // 地址：0x2b0cf0
 // 组件：libaws-cpp-sdk-s3.so

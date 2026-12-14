@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAecm_CreateCore、WebRtc_CreateBuffer 的调用。
+// 功能：实现 WebRtcAecm_Create：初始化、分配或创建对象并建立所需关联；调用 malloc、WebRtcAecm_CreateCore、WebRtc_CreateBuffer、WebRtcAecm_Free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：WebRtcAecm_Create
 // 地址：0x2ebde
 // 组件：libwapm.so

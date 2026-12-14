@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 link_obj、configfs_is_root 的调用。
+// 功能：把 config_group 挂到 config_item 的默认组：link_obj 登记子项，设置父指针（根项特殊处理），并递归 link_group 所有子组。
 // 名称：link_group
 // 地址：0xc04d037c
 // 组件：Linux

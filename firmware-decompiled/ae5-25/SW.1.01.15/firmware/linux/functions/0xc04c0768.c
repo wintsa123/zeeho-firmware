@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：处理 64 位 F_GETLK64/F_OFD_GETLK64：校验并 arm_copy_from_user 读取 32 字节 flock64，校验 l_type<=1；flock64_to_posix_lock 转换；cmd==F_OFD_GETLK(0x24) 时要求 l_pid 为 0 并置 0x400 标志和 fl_file；vfs_test_lock；无冲突则直接回写，有冲突把 fl_pid 及 64 位起止偏移（l_len=0 或 end=LLONG_MAX 时保持 0）转换回 flock64；arm_copy_to_user 写回 32 字节；locks_release_private 清理；返回 0 或错误码
 // 名称：fcntl_getlk64
 // 地址：0xc04c0768
 // 组件：Linux

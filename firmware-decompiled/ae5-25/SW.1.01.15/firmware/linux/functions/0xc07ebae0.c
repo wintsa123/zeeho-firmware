@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 subsys_system_register、printk 的调用。
+// 功能：注册容器设备子系统 container_subsys，失败时打印注册错误。
 // 名称：container_dev_init
 // 地址：0xc07ebae0
 // 组件：Linux

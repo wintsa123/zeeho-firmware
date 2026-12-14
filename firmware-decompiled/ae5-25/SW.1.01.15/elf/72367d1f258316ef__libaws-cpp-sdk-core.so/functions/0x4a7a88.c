@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验 early_data_state 编号小于 6 且旧状态等于状态转移表规定的唯一前驱，合法时写入连接 +0xc7c
 // 名称：FUN_004a7a88
 // 地址：0x4a7a88
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_encrypt_init 的调用。
+// 功能：实现 CMS_RecipientInfo_encrypt：转换、编码或序列化数据；调用 EVP_PKEY_CTX_new、EVP_PKEY_encrypt_init、EVP_PKEY_CTX_free、cms_env_asn1_ctrl、EVP_PKEY_CTX_ctrl，使用字符串 "cms_env.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：CMS_RecipientInfo_encrypt
 // 地址：0x21a2cc
 // 组件：libECSDK.so

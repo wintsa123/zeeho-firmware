@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_rcv_state_process、HintPreloadData 的调用。
+// 功能：处理已建链子套接字的入包：调用 tcp_rcv_state_process 推进状态，若子套接字被占用则加入 backlog 延迟处理，否则直接返回并在需要时通知监听 socket。
 // 名称：tcp_child_process
 // 地址：0xc066de7c
 // 组件：Linux

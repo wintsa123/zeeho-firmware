@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cryptodev_hash_update、cryptodev_cipher_encrypt 的调用。
+// 功能：组合调用分组密码与散列算法：加密方向先更新摘要再原地调用 cipher_encrypt，解密方向先 cipher_decrypt 再用解密后的数据更新摘要，两侧任一环节失败即返回其错误码。
 // 名称：hash_n_crypt
 // 地址：0xc0513c54
 // 组件：Linux

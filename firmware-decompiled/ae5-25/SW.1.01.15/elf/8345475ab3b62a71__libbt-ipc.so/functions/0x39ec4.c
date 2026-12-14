@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、UPRINT 的调用。
+// 功能：查询或设置本机蓝牙名称命令：按标志位选择经典名（database+0x24）或 LE 名（database+0x43），校验长度（25/30 字节）后写入数据库并刷新 GAP 名称或 LE 广播/扫描响应数据、发送通知消息。
 // 名称：cmdLocalNameSetting
 // 地址：0x39ec4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableWidgetItem::QTableWidgetItem 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、QTableWidgetItem::QTableWidgetItem，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_4194c6c0
 // 地址：0x4194c6c0
 // 组件：libQt5Widgets.so.5.3.2

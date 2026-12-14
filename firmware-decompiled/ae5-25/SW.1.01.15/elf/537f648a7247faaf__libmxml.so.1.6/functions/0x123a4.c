@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、pthread_key_delete 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 pthread_getspecific、free、pthread_key_delete，操作全局量 DAT_00027108，根据条件分支处理。
 // 名称：entry
 // 地址：0x123a4
 // 组件：libmxml.so.1.6

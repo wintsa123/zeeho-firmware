@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_erase_callback 的调用。
+// 功能：MTD 擦除封装：校验 addr/len 不越界与可写标志、检查 _erase 回调，清除 fail_addr 并设置所属 mtd 后调用底层擦除，返回 -EINTR 时调用 mtd_erase_callback 完成同步处理。
 // 名称：mtd_erase
 // 地址：0xc05a852c
 // 组件：Linux

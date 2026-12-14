@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem1 的调用。
+// 功能：系统设置页刷新：读取 IpcModule 的 setItem1/setItem4 数据，刷新自动亮度开关与背光等级条目并更新选中行。
 // 名称：ReInit
 // 地址：0x13f3b0
 // 组件：libdashclustoractivity.so

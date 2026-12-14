@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_datagram_iter 的调用。
+// 功能：流套接字读回调：把 skb 数据拷贝到用户迭代器并返回拷贝长度/错误。
 // 名称：unix_stream_read_actor
 // 地址：0xc0694b74
 // 组件：Linux

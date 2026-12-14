@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_id_part_0 的调用。
+// 功能：对给定接口在驱动的 id_table 中查找匹配项，表为空时返回 NULL。
 // 名称：usb_match_id
 // 地址：0xc05c4104
 // 组件：Linux

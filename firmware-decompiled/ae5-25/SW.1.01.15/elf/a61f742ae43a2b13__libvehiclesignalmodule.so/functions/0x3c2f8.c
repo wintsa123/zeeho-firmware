@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、DoMultiPartUpload 的调用。
+// 功能：以传输句柄 +0xe0 处的本地文件路径和二进制只读模式构造 std::fstream 共享对象，再转调流版多分片上传。
 // 名称：DoMultiPartUpload
 // 地址：0x3c2f8
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_rf_reg 的调用。
+// 功能：实现 _txgapk_power_gap_search_8733b：查询、读取或获取所需数据；调用 printk、odm_set_rf_reg、ODM_delay_ms、odm_get_rf_reg、odm_write_1byte，使用字符串 "%s%sRTW: [RF] [TXGAPK] ======>/****** PA GAPK…"，根据条件分支处理，包含循环遍历。
 // 名称：_txgapk_power_gap_search_8733b
 // 地址：0x10c57c
 // 组件：8733bs.ko

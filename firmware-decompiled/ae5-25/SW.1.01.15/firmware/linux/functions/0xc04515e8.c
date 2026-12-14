@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、handle_futex_death_part_0 的调用。
+// 功能：处理退出任务的 robust futex 链表：从用户态读取链表头，逐节点校验并调用 handle_futex_death 清理，循环次数受限且可调度。
 // 名称：exit_robust_list
 // 地址：0xc04515e8
 // 组件：Linux

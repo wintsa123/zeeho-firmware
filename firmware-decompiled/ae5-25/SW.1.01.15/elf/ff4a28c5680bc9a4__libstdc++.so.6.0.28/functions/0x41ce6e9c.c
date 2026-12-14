@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_open、_M_terminate_output 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 std::filebuf::close、is_open、_M_terminate_output、_M_destroy_internal_buffer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：close
 // 地址：0x41ce6e9c
 // 组件：libstdc++.so.6.0.28

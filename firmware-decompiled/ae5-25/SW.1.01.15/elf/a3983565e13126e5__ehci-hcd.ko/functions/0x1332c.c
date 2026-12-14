@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_pool_free 的调用。
+// 功能：实现 end_free_itds：清理、释放相关资源或注销对象；调用 dma_pool_free、FUN_0001330c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：end_free_itds
 // 地址：0x1332c
 // 组件：ehci-hcd.ko

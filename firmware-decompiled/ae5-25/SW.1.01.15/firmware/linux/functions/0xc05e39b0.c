@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 端口协议类型，输出两位十六进制 proto 字段。
 // 名称：proto_show
 // 地址：0xc05e39b0
 // 组件：Linux

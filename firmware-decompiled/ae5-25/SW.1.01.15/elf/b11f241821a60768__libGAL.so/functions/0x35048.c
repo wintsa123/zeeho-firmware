@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print、gcoOS_PrintStrVSafe 的调用。
+// 功能：实现 gcoOS_DebugTraceZone：输出日志或调试信息；调用 FUN_00034d78、gcoOS_Print、s、memset、gcoOS_PrintStrVSafe，使用字符串 "[%d] %s(%d)"，并访问全局量 DAT_00055690，根据条件分支处理。
 // 名称：gcoOS_DebugTraceZone
 // 地址：0x35048
 // 组件：libGAL.so

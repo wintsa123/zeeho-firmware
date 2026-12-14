@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_list_insert_tail 的调用。
+// 功能：实现 _rtw_enqueue_recvframe：设置、写入或发送数据；调用 rtw_list_insert_tail，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_rtw_enqueue_recvframe
 // 地址：0x49df4
 // 组件：8821cs.ko

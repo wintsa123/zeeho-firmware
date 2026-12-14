@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、logf32 的调用。
+// 功能：实现 __lgammaf_r_finite：处理相关业务逻辑；调用 ABS、logf32、floorf、VectorSignedToFloat、FUN_41f36ea8，操作全局量 DAT_41f5ea78、DAT_41f5ea7c，按多分支选择处理路径，包含循环遍历。
 // 名称：__lgammaf_r_finite
 // 地址：0x41f347c8
 // 组件：libm-2.30.so

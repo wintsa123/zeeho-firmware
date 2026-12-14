@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：检查完成 bio 的页是否可安全标脏：逐页判定页状态，脏页/保留页即时 put_page 并清空 bvec，干净页计数；若有干净页则把 bio 挂入全局待处理链表并调度 bio_dirty_fn，否则直接 bio_put。
 // 名称：bio_check_pages_dirty
 // 地址：0xc05187f0
 // 组件：Linux

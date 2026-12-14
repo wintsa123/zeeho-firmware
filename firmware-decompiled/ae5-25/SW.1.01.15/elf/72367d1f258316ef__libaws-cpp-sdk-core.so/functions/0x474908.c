@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调用 C_Sign 执行私钥签名，按返回长度分配并填写输出签名
 // 名称：aws_pkcs11_lib_sign
 // 地址：0x474908
 // 组件：libaws-cpp-sdk-core.so

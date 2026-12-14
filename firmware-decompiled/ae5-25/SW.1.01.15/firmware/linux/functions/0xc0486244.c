@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、swap_slot_free_notify 的调用。
+// 功能：swap 读 bio 完成回调：无 I/O 错误时置 PageUptodate 并调用 swap_slot_free_notify；出错时置 PageError、清 uptodate 并打印 swap 读错误日志，然后 unlock_page 与 bio_put。
 // 名称：end_swap_bio_read
 // 地址：0xc0486244
 // 组件：Linux

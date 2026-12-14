@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、__tls_get_addr 的调用。
+// 功能：fork 检测共享页映射：用 sysconf 取页大小并 mmap 分配可共享映射；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053dca0
 // 地址：0x53dca0
 // 组件：libaws-cpp-sdk-core.so

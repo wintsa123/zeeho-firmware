@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（__blk_queue_init_tags），调用 kmem_cache_alloc、init_tag_map。
+// 功能：分配并初始化标签表：分配 tag_map 结构、请求指针数组和 tag 位图，设置深度与起始 tag，失败返回 -ENOMEM。
 // 名称：__blk_queue_init_tags
 // 地址：0xc051c7d0
 // 组件：Linux

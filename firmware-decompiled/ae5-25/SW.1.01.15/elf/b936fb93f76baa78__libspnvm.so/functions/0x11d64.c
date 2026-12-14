@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、__android_log_print 的调用。
+// 功能：实现 SP_NVM_Remove_Section：清理、释放相关资源或注销对象；调用 memset、GL_SemaphoreTake、__android_log_print、FUN_00010c14、sprintf，使用字符串 "PFC_NVM"，并访问全局量 LAB_00011e34，根据条件分支处理。
 // 名称：SP_NVM_Remove_Section
 // 地址：0x11d64
 // 组件：libspnvm.so

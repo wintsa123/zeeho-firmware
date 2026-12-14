@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::clear、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::clear、FUN_001c1784、FUN_001c0ea0、FUN_001c18c0、std::__cxx11::string::string，使用字符串 " "，读写参数对象字段，返回处理结果。
 // 名称：FUN_001c0e38
 // 地址：0x1c0e38
 // 组件：libalibabacloud-oss-cpp-sdk.so

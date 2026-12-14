@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_public_bd_addr、att_conn_find 的调用。
+// 功能：实现 att_l2cap_handler：处理相关业务逻辑；调用 tbdaddr_copy_from_public_bd_addr、att_conn_find、att_conn_add、L2CA_DisconnectReq、tbdaddr_copy，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_00279052，按多分支选择处理路径。
 // 名称：att_l2cap_handler
 // 地址：0x278dbc
 // 组件：libGbtsTask.so

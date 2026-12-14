@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 60000 写入 param_1 偏移 0x4d4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f8e0、FUN_000338a0、FUN_00033fae，使用字符串 "DFS-CAC-START freq=%d chan=%d chan_offset=%d …"，读写参数对象字段。
 // 名称：FUN_00080b16
 // 地址：0x80b16
 // 组件：hostapd

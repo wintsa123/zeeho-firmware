@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、std::__cxx11::string::string 的调用。
+// 功能：拷贝构造目录上传任务闭包：复制 TransferManager 共享指针、bucket/key 两个字符串、元数据 map 与 TransferHandle 共享指针。
 // 名称：FUN_0003767c
 // 地址：0x3767c
 // 组件：libvehiclesignalmodule.so

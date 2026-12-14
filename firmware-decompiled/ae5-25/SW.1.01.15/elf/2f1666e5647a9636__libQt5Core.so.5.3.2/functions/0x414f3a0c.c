@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414f34f0。
+// 功能：实现 offsetFromUtc：处理相关业务逻辑；调用 QDateTime::offsetFromUtc、FUN_414f34f0，返回处理结果。
 // 名称：offsetFromUtc
 // 地址：0x414f3a0c
 // 组件：libQt5Core.so.5.3.2

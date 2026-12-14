@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录开始设置壁纸的调试日志并打印参数值，无其他业务动作。
 // 名称：slots_startWallpaper
 // 地址：0x184e0
 // 组件：libotamodule.so

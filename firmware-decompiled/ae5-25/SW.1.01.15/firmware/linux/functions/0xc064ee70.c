@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：iprange 匹配器（IPv6/通用）：解析 skb 网络头层的源/目的地址，与配置的 [src_min,src_max]/[dst_min,dst_max] 地址区间及取反标志比较，返回是否匹配。
 // 名称：iprange_mt6
 // 地址：0xc064ee70
 // 组件：Linux

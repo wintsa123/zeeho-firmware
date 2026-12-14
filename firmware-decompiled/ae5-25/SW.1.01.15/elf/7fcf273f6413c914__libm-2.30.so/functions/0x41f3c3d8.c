@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、coprocessor_movefromRt 的调用。
+// 功能：实现 fdimf32：处理相关业务逻辑；调用 ABS、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：fdimf32
 // 地址：0x41f3c3d8
 // 组件：libm-2.30.so

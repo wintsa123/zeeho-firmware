@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：runtime PM barrier 入口：递增 usage_count，必要时 rpm_resume 恢复设备，再调用 __pm_runtime_barrier 等待进行中操作，最后递减计数并返回状态标志。
 // 名称：pm_runtime_barrier
 // 地址：0xc058adb8
 // 组件：Linux

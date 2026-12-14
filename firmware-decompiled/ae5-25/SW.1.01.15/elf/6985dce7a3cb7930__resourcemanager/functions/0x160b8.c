@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_000160b0、android::RefBase::incStrong、android::RefBase::decStrong，操作全局量 DAT_000404cc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000160b8
 // 地址：0x160b8
 // 组件：resourcemanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_Reuse_or_alloc_node::operator 的调用。
+// 功能：克隆单个红黑树节点及其值对象，返回新节点指针
 // 名称：_M_clone_node<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,long_long>,std::_Select1st<std::pair<std::__cxx11::string_const,long_long>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,long_long>>>::_Reuse_or_alloc_node>
 // 地址：0x3221bc
 // 组件：libaws-cpp-sdk-core.so

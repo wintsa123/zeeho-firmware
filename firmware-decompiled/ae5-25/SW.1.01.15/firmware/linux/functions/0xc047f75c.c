@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 anon_vma_prepare、down_write 的调用。
+// 功能：栈扩展入口：获取 mmap_sem 后根据 VMA 增长方向调用 expand_downwards（或向上扩展），必要时 anon_vma_prepare，失败返回 NULL，成功返回 VMA。
 // 名称：expand_stack
 // 地址：0xc047f75c
 // 组件：Linux

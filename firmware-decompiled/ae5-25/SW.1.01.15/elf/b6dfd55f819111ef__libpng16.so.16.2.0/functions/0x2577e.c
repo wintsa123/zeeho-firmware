@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000235b4、FUN_00014c6c。
+// 功能：实现 png_write_chunk_data：设置、写入或发送数据；调用 FUN_000235b4、FUN_00014c6c，根据条件分支处理。
 // 名称：png_write_chunk_data
 // 地址：0x2577e
 // 组件：libpng16.so.16.2.0

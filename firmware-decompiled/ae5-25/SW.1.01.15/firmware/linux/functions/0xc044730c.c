@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_cpu_timer_create 的调用。
+// 功能：进程级 CPU timer 的创建封装，绑定到进程而非单线程
 // 名称：process_cpu_timer_create
 // 地址：0xc044730c
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 6,
     "entries": 15,
     "functions": 9,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -69,9 +69,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10638.c",
-      "sha256": "5d7b4e87f131ce84e512461684203383ea86557355900979b288c722c4125dec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04b42e85f1f9410a4cdd07131b5f8878ea4921260af2e256ddd88e43f1c67505",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001870c；根据条件分支处理"
     },
     {
       "address": "0x10680",
@@ -79,9 +80,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10680.c",
-      "sha256": "0ce9eebdfbc164aaf60dd8a3ebbb45c9d24507aea49a5038e224140e4e170d4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe5a0fac9f8c0d05e7fa5be50724970d683cf6186d80576953efebe6c79297c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x10690",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose 的调用。
+// 功能：实现 ts_load_module：查询、读取或获取所需数据；调用 block、FUN_00010e84、FUN_00010b5c、dlclose，根据条件分支处理，返回处理结果。
 // 名称：ts_load_module
 // 地址：0x10f60
 // 组件：libts.so.0.7.1

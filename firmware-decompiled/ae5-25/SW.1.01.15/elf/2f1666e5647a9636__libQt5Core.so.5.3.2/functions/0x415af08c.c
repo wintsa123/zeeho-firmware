@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::remove、QObject::disconnect 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QObjectCleanupHandler::remove、FUN_415aeaf2、QListData::remove、QObject::disconnect，使用字符串 "2destroyed(QObject*)"，根据条件分支处理，包含循环遍历。
 // 名称：remove
 // 地址：0x415af08c
 // 组件：libQt5Core.so.5.3.2

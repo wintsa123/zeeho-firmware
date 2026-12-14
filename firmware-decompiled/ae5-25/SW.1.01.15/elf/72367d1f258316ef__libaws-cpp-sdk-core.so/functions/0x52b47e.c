@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_client_hello_get_raw_message。
+// 功能：读取客户端证书相关长度/编号：从连接字段取值并返回，供证书接收路径使用；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0052b47e
 // 地址：0x52b47e
 // 组件：libaws-cpp-sdk-core.so

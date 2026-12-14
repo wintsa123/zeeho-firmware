@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01::clickLongEnter：取蓝牙电话状态，状态为 7 时播放/暂停媒体，状态为 2 时恢复播放。
 // 名称：clickLongEnter
 // 地址：0x4abdc
 // 组件：libcfeasyconnect.so

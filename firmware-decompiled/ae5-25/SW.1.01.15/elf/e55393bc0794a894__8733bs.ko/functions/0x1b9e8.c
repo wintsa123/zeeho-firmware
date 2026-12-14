@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_os_queue 的调用。
+// 功能：实现 proc_get_trx_info：查询、读取或获取所需数据；调用 printk、dump_os_queue、rtw_hal_get_hwreg、seq_printf，使用字符串 "%s%sRTW: wmm_edca_vo, aifs = %u us, cw_min = …"，并访问全局量 LAB_0001bae8，根据条件分支处理。
 // 名称：proc_get_trx_info
 // 地址：0x1b9e8
 // 组件：8733bs.ko

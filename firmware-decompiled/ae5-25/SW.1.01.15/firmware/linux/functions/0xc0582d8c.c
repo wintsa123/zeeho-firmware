@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_ns 的调用。
+// 功能：删除设备的 sysfs 属性文件，空设备指针直接忽略。
 // 名称：device_remove_file
 // 地址：0xc0582d8c
 // 组件：Linux

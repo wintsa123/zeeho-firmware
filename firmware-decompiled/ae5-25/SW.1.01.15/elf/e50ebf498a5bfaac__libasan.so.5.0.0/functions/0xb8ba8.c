@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned 的调用。
+// 功能：实现 __sanitizer_syscall_pre_impl_sigaction：处理相关业务逻辑；调用 __asan_region_is_poisoned、FUN_000e833c、FUN_000d7bcc、FUN_000dbd74、FUN_000e88fc，操作全局量 LAB_000b8bd0、LAB_000b8c80，根据条件分支处理，读写参数对象字段。
 // 名称：__sanitizer_syscall_pre_impl_sigaction
 // 地址：0xb8ba8
 // 组件：libasan.so.5.0.0

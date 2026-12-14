@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：runtime PM 工作队列回调：根据 power.request 类型调用 rpm_idle、rpm_suspend 或 rpm_resume 处理延迟请求。
 // 名称：pm_runtime_work
 // 地址：0xc058b1ac
 // 组件：Linux

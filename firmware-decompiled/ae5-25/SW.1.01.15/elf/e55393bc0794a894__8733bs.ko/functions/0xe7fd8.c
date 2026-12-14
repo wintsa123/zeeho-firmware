@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、printk 的调用。
+// 功能：实现 phydm_edcca_clm_get_result：查询、读取或获取所需数据；调用 odm_get_bb_reg、printk、phydm_edcca_clm_racing_release，使用字符串 "%s%sRTW: [PHYDM] Get EDCCA_CLM report Fail "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_edcca_clm_get_result
 // 地址：0xe7fd8
 // 组件：8733bs.ko

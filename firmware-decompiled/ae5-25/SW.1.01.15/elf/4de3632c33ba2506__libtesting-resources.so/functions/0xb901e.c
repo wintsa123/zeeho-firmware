@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestFactoryBase 的调用。
+// 功能：析构另一测试工厂派生类：释放 string 与 CodeLocation 成员并调用基类析构。
 // 名称：FUN_000b901e
 // 地址：0xb901e
 // 组件：libtesting-resources.so

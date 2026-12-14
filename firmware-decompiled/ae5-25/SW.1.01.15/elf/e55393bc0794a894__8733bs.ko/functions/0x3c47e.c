@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tx_beacon_hdl 的调用。
+// 功能：实现 _rtw_mi_tx_beacon_hdl：处理相关业务逻辑；调用 tx_beacon_hdl，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_mi_tx_beacon_hdl
 // 地址：0x3c47e
 // 组件：8733bs.ko

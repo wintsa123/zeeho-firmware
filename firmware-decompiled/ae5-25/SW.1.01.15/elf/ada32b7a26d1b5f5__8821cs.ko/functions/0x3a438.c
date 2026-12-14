@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_camid_alloc、rtw_iface_bcmc_id_get 的调用。
+// 功能：实现 setkey_hdl：处理相关业务逻辑；调用 rtw_camid_alloc、rtw_iface_bcmc_id_get、rtw_camid_is_gk、security_type_str、printk，使用字符串 "%s%sRTW: set group key camid:%d, addr:%02x:%0…"，并访问全局量 LAB_0003a5b2，根据条件分支处理。
 // 名称：setkey_hdl
 // 地址：0x3a438
 // 组件：8821cs.ko

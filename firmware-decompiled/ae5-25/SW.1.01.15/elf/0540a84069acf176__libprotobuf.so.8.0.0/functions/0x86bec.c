@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RepeatedPtrFieldBase::Reserve、ExtensionSet::MaybeNewExtension 的调用。
+// 功能：实现 AddMessage：输出日志或调试信息；调用 google::protobuf::internal::GeneratedMessageReflection::AddMessage、FUN_00083f14、FUN_00084040、RepeatedPtrFieldBase::Reserve、ExtensionSet::MaybeNewExtension，使用字符串 "AddMessage"，并访问全局量 LAB_00086c3e，根据条件分支处理。
 // 名称：AddMessage
 // 地址：0x86bec
 // 组件：libprotobuf.so.8.0.0

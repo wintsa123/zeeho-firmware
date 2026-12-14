@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __schedule、software_udf 的调用。
+// 功能：任务终止路径：把当前任务状态置为 TASK_DEAD 并调用 __schedule 调度出去，之后不再返回（异常路径 software_udf 表示不可达）。
 // 名称：do_task_dead
 // 地址：0xc0434684
 // 组件：Linux

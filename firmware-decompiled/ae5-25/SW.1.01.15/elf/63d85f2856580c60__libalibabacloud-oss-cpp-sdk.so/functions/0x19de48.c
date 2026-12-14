@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Bucket_abi_cxx11_、Key_abi_cxx11_ 的调用。
+// 功能：实现 validate：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::OssResumableBaseRequest::validate、Bucket_abi_cxx11_、FUN_0022a95c、Key_abi_cxx11_、FUN_0022a994，操作全局量 LAB_0019df3a，根据条件分支处理，读写参数对象字段。
 // 名称：validate
 // 地址：0x19de48
 // 组件：libalibabacloud-oss-cpp-sdk.so

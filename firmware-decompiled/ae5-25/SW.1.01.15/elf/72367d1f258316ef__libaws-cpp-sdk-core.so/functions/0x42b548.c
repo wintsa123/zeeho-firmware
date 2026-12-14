@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：消息写完成后的继续发送包装：仅当无错误时断言线程与状态后调用 FUN_0042b644(连接,0) 继续驱动出站流编码发送
 // 名称：FUN_0042b548
 // 地址：0x42b548
 // 组件：libaws-cpp-sdk-core.so

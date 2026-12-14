@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、isArray 的调用。
+// 功能：Json::Value::empty：null 返回 true，数组/对象在 size 为 0 时返回 true，其余类型返回 false。
 // 名称：empty
 // 地址：0x74e6c
 // 组件：libECSDKFramework.so

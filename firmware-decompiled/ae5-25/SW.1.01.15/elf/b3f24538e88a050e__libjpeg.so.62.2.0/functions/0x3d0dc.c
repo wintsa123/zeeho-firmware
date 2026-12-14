@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x800000038 写入 puVar4 偏移 5 处的操作。
+// 功能：实现 jinit_2pass_quantizer：处理相关业务逻辑；调用 FUN_0003baf8，操作全局量 LAB_0003bc64_1，根据条件分支处理，包含循环遍历。
 // 名称：jinit_2pass_quantizer
 // 地址：0x3d0dc
 // 组件：libjpeg.so.62.2.0

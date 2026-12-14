@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_set_default_ciphers、ENGINE_set_default_digests 的调用。
+// 功能：实现 ENGINE_set_default：设置、写入或发送数据；调用 ENGINE_set_default_ciphers、ENGINE_set_default_digests、ENGINE_set_default_RSA、ENGINE_set_default_DSA、ENGINE_set_default_DH，根据条件分支处理，返回处理结果。
 // 名称：ENGINE_set_default
 // 地址：0xfd4c8
 // 组件：libcrypto.so.1.1

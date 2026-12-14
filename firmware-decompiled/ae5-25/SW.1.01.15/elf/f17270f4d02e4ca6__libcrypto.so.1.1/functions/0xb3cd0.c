@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、VectorAdd、CARRY4、VectorSub，读写参数对象字段。
 // 名称：FUN_000b3cd0
 // 地址：0xb3cd0
 // 组件：libcrypto.so.1.1

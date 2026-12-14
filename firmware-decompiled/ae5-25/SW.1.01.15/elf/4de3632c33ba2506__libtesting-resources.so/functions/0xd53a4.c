@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：通过 __normal_iterator<const double*>::base 取出 vector<double> 的 const_iterator 底层裸指针。
 // 名称：__niter_base<double_const*,std::vector<double,std::allocator<double>>>
 // 地址：0xd53a4
 // 组件：libtesting-resources.so

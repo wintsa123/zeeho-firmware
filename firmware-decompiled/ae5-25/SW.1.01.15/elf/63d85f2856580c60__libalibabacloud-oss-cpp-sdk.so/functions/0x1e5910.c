@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_S_do_it 的调用。
+// 功能：实现 _M_check_equal_allocators：中止执行流程或报告断言失败；调用 _M_get_Node_allocator、_S_do_it、abort，根据条件分支处理。
 // 名称：_M_check_equal_allocators
 // 地址：0x1e5910
 // 组件：libalibabacloud-oss-cpp-sdk.so

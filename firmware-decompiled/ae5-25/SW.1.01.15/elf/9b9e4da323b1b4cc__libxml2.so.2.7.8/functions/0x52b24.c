@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htmlEntityValueLookup、snprintf 的调用。
+// 功能：实现 UTF8ToHtml：处理相关业务逻辑；调用 htmlEntityValueLookup、snprintf、strlen、memcpy，使用字符串 "#%u"，并访问全局量 LAB_00052b88，根据条件分支处理。
 // 名称：UTF8ToHtml
 // 地址：0x52b24
 // 组件：libxml2.so.2.7.8

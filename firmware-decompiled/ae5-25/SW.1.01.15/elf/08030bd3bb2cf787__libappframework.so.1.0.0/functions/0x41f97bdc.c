@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、pthread_attr_setschedparam 的调用。
+// 功能：启动线程：初始化 pthread 属性，按需设置调度优先级与 SCHED_FIFO(1) 策略，以 callback 为入口创建线程并记录成功标志。
 // 名称：start
 // 地址：0x41f97bdc
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、VectorShiftLeft 的调用。
+// 功能：实现 av_add_index_entry：设置、写入或发送数据；调用 SBORROW4、VectorShiftLeft、FUN_0009e6c8，根据条件分支处理，读写参数对象字段。
 // 名称：av_add_index_entry
 // 地址：0x9e818
 // 组件：libavformat.so.56.15.102

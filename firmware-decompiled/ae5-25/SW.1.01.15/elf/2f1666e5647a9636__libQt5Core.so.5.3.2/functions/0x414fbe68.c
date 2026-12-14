@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qMallocAligned、qBadAlloc 的调用。
+// 功能：实现 allocateNode：初始化、分配或创建对象并建立所需关联；调用 QHashData::allocateNode、qMallocAligned、malloc、qBadAlloc，根据条件分支处理，返回处理结果。
 // 名称：allocateNode
 // 地址：0x414fbe68
 // 组件：libQt5Core.so.5.3.2

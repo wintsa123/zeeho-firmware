@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 std::_Sp_counted_ptr_inplace<DefaultAES_CTRFactory> 分配未初始化的控制块+对象存储并返回分配结果，供 allocate_shared 就地构造使用。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<DefaultAES_CTRFactory,std::allocator<DefaultAES_CTRFactory>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x35d634
 // 组件：libaws-cpp-sdk-core.so

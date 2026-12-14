@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、snprintf 的调用。
+// 功能：实现 _nss_db_getntohost_r：处理相关业务逻辑；调用 FUN_0001393c、coprocessor_movefromRt、snprintf、FUN_00013ab4、FUN_00013d44，使用字符串 "/var/db/ethers.db"，并访问全局量 LAB_00012b6c，根据条件分支处理。
 // 名称：_nss_db_getntohost_r
 // 地址：0x12a08
 // 组件：libnss_db-2.30.so

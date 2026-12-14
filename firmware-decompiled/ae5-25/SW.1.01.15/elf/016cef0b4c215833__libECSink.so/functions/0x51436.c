@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServic…：复制、移动或整理数据；调用 std::shared_ptr<OALServiceBase>*>, std::shared_ptr<OALServiceBase>*>、std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>。
 // 名称：uninitialized_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>
 // 地址：0x51436
 // 组件：libECSink.so

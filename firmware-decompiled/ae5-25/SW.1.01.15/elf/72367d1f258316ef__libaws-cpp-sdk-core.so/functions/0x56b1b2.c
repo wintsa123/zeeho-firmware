@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、__errno_location 的调用。
+// 功能：安全打开文件：校验路径和模式字符串后调用 fopen64，失败时读取 errno 翻译为 AWS IO 错误（缺省 0x39），并在启用日志且级别足够时记录路径、模式、errno 与 aws 错误名，返回 FILE 指针或空。
 // 名称：aws_fopen_safe
 // 地址：0x56b1b2
 // 组件：libaws-cpp-sdk-core.so

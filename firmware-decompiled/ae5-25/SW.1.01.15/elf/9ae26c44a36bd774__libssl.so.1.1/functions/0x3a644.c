@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_SESSION_get0_peer：查询、读取或获取所需数据；返回处理结果。
 // 名称：SSL_SESSION_get0_peer
 // 地址：0x3a644
 // 组件：libssl.so.1.1

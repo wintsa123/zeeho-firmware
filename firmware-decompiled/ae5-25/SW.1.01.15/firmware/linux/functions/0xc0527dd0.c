@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_dev_sector、HintPreloadData 的调用。
+// 功能：解析 MBR 及扩展分区表：读取扇区处理 AIX/EZD 等格式，枚举主分区并递归解析扩展分区，输出分区名与类型。
 // 名称：msdos_partition
 // 地址：0xc0527dd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_regmap_select_page 的调用。
+// 功能：格式化写路径：校验 bus write 回调后选择分页并调用 write 回调写入寄存器值。
 // 名称：_regmap_bus_formatted_write
 // 地址：0xc058d770
 // 组件：Linux

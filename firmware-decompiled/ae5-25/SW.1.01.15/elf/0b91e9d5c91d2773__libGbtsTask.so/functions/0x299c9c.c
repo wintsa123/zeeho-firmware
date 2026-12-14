@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmFindEndPointBySinkId 的调用。
+// 功能：实现 CsrAmSinkDeallocCfm：清理、释放相关资源或注销对象；调用 CsrAmGetBcValue、CsrAmFindEndPointBySinkId、CsrPmemFree、CsrAmIssueBccmdCloseSink、CsrCmnListElementRemove，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrAmSinkDeallocCfm
 // 地址：0x299c9c
 // 组件：libGbtsTask.so

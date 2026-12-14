@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Next、io::Tokenizer::ParseInteger 的调用。
+// 功能：实现 ConsumeFieldValue：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeFieldValue、io::Tokenizer::Next、operator_delete、io::Tokenizer::ParseInteger、std::__cxx11::string::_M_create，使用字符串 "Invalid value for boolean field ""，并访问全局量 LAB_0008f5a…
 // 名称：ConsumeFieldValue
 // 地址：0x8f224
 // 组件：libprotobuf.so.8.0.0

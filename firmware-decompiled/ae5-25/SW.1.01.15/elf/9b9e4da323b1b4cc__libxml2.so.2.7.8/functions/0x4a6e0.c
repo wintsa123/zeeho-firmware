@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSaveUri、fputs 的调用。
+// 功能：实现 xmlPrintURI：输出日志或调试信息；调用 xmlSaveUri、fputs，根据条件分支处理。
 // 名称：xmlPrintURI
 // 地址：0x4a6e0
 // 组件：libxml2.so.2.7.8

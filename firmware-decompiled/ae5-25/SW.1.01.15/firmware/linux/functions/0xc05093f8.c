@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_hash_walk_first、crypto_shash_final 的调用。
+// 功能：shash 实现 ahash 的 finup：用 hash walk 分段 update，完成后调用 crypto_shash_finup 或 final 输出摘要。
 // 名称：shash_ahash_finup
 // 地址：0xc05093f8
 // 组件：Linux

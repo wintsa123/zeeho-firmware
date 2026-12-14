@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cfcp_report_key 的调用。
+// 功能：上报 CFCP 按键值：打印键码/状态后调用 cfcp_report_key 交给输入子系统。
 // 名称：cfcp_key_value_report
 // 地址：0xc0616224
 // 组件：Linux

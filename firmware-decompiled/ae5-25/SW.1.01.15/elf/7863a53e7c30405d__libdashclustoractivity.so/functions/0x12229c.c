@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：QList<QString>::indexOf：从 from 起（负值回绕到末尾方向并钳到 0）逐个用 QString::operator== 比较查找目标，返回匹配下标或 -1。
 // 名称：indexOf
 // 地址：0x12229c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、kobject_get_path 的调用。
+// 功能：把 kobject 迁移到新的父对象下并更新 sysfs 目录
 // 名称：kobject_move
 // 地址：0xc052fe98
 // 组件：Linux

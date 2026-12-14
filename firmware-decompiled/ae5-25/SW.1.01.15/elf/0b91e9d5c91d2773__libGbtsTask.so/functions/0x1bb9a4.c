@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut，操作全局量 DAT_0047f2b0、LAB_001bb9d0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001bb9a4
 // 地址：0x1bb9a4
 // 组件：libGbtsTask.so

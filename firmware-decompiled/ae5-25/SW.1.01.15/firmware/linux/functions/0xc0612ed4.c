@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：binder ioctl 分发：处理 BINDER_WRITE_READ、SET_MAX_THREADS、SET_CONTEXT_MGR、THREAD_EXIT、VERSION 等命令，读写用户结构并维护线程/进程状态。
 // 名称：binder_ioctl
 // 地址：0xc0612ed4
 // 组件：Linux

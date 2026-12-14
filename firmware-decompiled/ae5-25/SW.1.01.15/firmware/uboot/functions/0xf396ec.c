@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f57fa0、CARRY4、FUN_00f58e68、FUN_00f57c04、FUN_00f1a278，使用字符串 "Size of erase exceeds limit "，并访问全局量 LAB_00f398c0，根据条件分支处理。
 // 名称：FUN_00f396ec
 // 地址：0xf396ec
 // 组件：U-Boot

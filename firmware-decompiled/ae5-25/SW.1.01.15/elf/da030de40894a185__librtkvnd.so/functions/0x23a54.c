@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、write 的调用。
+// 功能：实现 rtk_btservice_internal_event_intercept：处理相关业务逻辑；调用 bw_debug、write、memcpy、userial_recv_rawdata_hook，使用字符串 "rtk_btservice_internal_event_intercept event_…"，并访问全局量 DAT_00049314，根据条件分支处理。
 // 名称：rtk_btservice_internal_event_intercept
 // 地址：0x23a54
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8codepoint、utf8lwrcodepoint 的调用。
+// 功能：实现 utf8lwr：处理相关业务逻辑；调用 utf8codepoint、utf8lwrcodepoint、utf8codepointsize、utf8catcodepoint，根据条件分支处理，包含循环遍历。
 // 名称：utf8lwr
 // 地址：0x1432c0
 // 组件：libECSDK.so

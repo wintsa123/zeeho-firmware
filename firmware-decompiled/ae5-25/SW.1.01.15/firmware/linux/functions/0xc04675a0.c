@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 puVar1[1] 与掩码 0x100 按位与的结果是否为零。
+// 功能：判断 GFP 标志与当前内存分配上下文是否允许使用 pfmemalloc 紧急内存池页。
 // 名称：gfp_pfmemalloc_allowed
 // 地址：0xc04675a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_normalize_category、_Impl::_Impl 的调用。
+// 功能：实现 _M_coalesce：处理相关业务逻辑；调用 std::locale::_M_coalesce、_S_normalize_category、operator_new、_Impl::_Impl、_Impl::_M_replace_categories，返回处理结果。
 // 名称：_M_coalesce
 // 地址：0x41cacd74
 // 组件：libstdc++.so.6.0.28

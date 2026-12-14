@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、ConvertUTF32ToUTF8 的调用。
+// 功能：XMLUtil 的 GetCharacterRef 实现：解析 XML 字符引用（&#nnn; / &#xhhhp;）并转换为 UTF-8 写入输出，返回消耗的输入字符数。
 // 名称：GetCharacterRef
 // 地址：0x386808
 // 组件：libaws-cpp-sdk-core.so

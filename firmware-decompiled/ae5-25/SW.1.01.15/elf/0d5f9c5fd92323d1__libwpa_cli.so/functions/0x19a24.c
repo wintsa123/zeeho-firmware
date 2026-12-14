@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp 的调用。
+// 功能：实现 str_to_debug_level：输出日志或调试信息；调用 strcasecmp，使用字符串 "EXCESSIVE"，根据条件分支处理，返回处理结果。
 // 名称：str_to_debug_level
 // 地址：0x19a24
 // 组件：libwpa_cli.so

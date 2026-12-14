@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_benign_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42054988、png_benign_error，使用字符串 "inconsistent chromaticities"，并访问全局量 DAT_4206baf4，根据条件分支处理。
 // 名称：FUN_42054a58
 // 地址：0x42054a58
 // 组件：libpng16.so.16.37.0

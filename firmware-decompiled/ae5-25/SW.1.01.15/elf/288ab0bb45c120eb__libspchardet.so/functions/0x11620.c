@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cs_malloc 的调用。
+// 功能：实现 filter_with_english_letters：处理相关业务逻辑；调用 cs_malloc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：filter_with_english_letters
 // 地址：0x11620
 // 组件：libspchardet.so

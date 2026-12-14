@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uints、CsrMemDup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 read_uints、CsrMemDup、L2CA_GetInfoCfm、FUN_00273d50、CH_Close，操作全局量 LAB_00273e92，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00273e48
 // 地址：0x273e48
 // 组件：libGbtsTask.so

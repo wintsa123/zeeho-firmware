@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：FUSE 块映射：检查 inode 块设备/字符设备条件与连接能力后发送 FUSE_BMAP 请求（block、blocksize），把守护进程返回的物理块号写回结果。
 // 名称：fuse_bmap
 // 地址：0xc04e2fec
 // 组件：Linux

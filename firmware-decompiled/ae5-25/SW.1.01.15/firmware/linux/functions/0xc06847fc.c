@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_tunnel_add、ip_tunnel_bind_dev 的调用。
+// 功能：更新隧道参数：修改local/remote/tos/ttl/link等，调整哈希表位置，重新绑定设备并netdev_state_change通知。
 // 名称：ip_tunnel_update
 // 地址：0xc06847fc
 // 组件：Linux

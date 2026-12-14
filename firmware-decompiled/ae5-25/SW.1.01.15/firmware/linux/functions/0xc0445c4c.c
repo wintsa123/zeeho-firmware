@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_setitimer 的调用。
+// 功能：alarm() 系统调用实现：把秒数转换为 ITIMER_REAL 并调用 do_setitimer
 // 名称：alarm_setitimer
 // 地址：0xc0445c4c
 // 组件：Linux

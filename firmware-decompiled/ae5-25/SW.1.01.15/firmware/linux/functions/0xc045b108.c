@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：任务退出时的 cgroup 处理：若任务仍在 css_set 链表中则以中断保护摘除（css_set_move_task），随后按掩码逐子系统调用 exit 回调。
 // 名称：cgroup_exit
 // 地址：0xc045b108
 // 组件：Linux

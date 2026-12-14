@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_tags_marshall_read 的调用。
+// 功能：查询 YAFFS2 块状态：检查块是否坏，读取块首 chunk 标签，若标签为空则块为空(3)并返回，否则返回块为数据块及序列号。
 // 名称：yaffs_tags_marshall_query_block
 // 地址：0xc04f6c20
 // 组件：Linux

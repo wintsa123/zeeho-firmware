@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的设置路径（blk_rq_set_mixed_merge），调用 warn_slowpath_null。
+// 功能：标记请求为混合方向合并：请求尚未标记时，把请求内各 bio 的操作标志统一为请求方向，并置 RQF_MIXED_MERGE，防止后续错误计算。
 // 名称：blk_rq_set_mixed_merge
 // 地址：0xc051f6ac
 // 组件：Linux

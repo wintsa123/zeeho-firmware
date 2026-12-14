@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：启动 netlink dump 会话：查找并锁定目标 socket，初始化 cb 的 dump/start/done/args 与长度字段，调用 cb->start 生成首批数据并触发 netlink_dump，失败时清理并返回错误码。
 // 名称：__netlink_dump_start
 // 地址：0xc0647218
 // 组件：Linux

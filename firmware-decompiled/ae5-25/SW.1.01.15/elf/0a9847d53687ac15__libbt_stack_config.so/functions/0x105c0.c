@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、PropertyOpen 的调用。
+// 功能：实现 bt_loadconfig：处理相关业务逻辑；调用 memset、logsystem_get_level、puts、printf、PropertyOpen，使用字符串 "[Bt_Stack][BT_STACK_CONFIG]type not exist."，并访问全局量 LAB_000105f6，根据条件分支处理。
 // 名称：bt_loadconfig
 // 地址：0x105c0
 // 组件：libbt_stack_config.so

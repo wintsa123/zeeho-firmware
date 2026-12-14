@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0。
+// 功能：实现 __sanitizer_syscall_post_impl_mount：初始化、分配或创建对象并建立所需关联；调用 FUN_000e2c34，根据条件分支处理。
 // 名称：__sanitizer_syscall_post_impl_mount
 // 地址：0xabe30
 // 组件：libasan.so.5.0.0

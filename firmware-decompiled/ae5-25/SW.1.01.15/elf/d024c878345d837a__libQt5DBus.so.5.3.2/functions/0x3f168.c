@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusUtil::isValidObjectPath、QMessageLogger::warning 的调用。
+// 功能：实现 doCheck：检查条件或比较数据并返回判断结果；调用 QDBusObjectPath::doCheck、QDBusUtil::isValidObjectPath、FUN_00022ea8、FUN_0002a94e、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。
 // 名称：doCheck
 // 地址：0x3f168
 // 组件：libQt5DBus.so.5.3.2

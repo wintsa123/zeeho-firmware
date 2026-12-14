@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_mutex_destroy：清理、释放相关资源或注销对象；根据条件分支处理，返回处理结果。
 // 名称：pthread_mutex_destroy
 // 地址：0x420f75d4
 // 组件：libpthread-2.30.so

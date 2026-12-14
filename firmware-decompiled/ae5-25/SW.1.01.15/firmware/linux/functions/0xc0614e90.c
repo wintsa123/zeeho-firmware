@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、driver_unregister 的调用。
+// 功能：注销 USB 设备驱动并打印 usbcore 日志。
 // 名称：usb_deregister_device_driver
 // 地址：0xc0614e90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLS 发送消息；入参 param_1、param_2、param_3、param_4、param_5、param_6，主要调用 FUN_0053abd0、FUN_004fbab4、__errno_location、FUN_004f4dc0，返回处理结果。
 // 名称：FUN_0053b544
 // 地址：0x53b544
 // 组件：libaws-cpp-sdk-core.so

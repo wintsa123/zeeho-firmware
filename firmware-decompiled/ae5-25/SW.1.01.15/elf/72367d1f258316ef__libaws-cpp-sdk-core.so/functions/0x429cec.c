@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：在 H1 连接上记录关闭原因并停机：校验关闭标志，按调用线程设置本地/远程关闭位，写入错误码 0x80a，必要时打日志并调用 aws_channel_shutdown
 // 名称：FUN_00429cec
 // 地址：0x429cec
 // 组件：libaws-cpp-sdk-core.so

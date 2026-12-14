@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：xt mac match（MAC 头匹配）：仅对 Ethernet 头（hard_header_len==1? dev->type==ARPHRD_ETHER）生效，检查 skb 头长度足够后比较源 MAC 与掩码，按 invert 返回结果。
 // 名称：mac_mt
 // 地址：0xc064f20c
 // 组件：Linux

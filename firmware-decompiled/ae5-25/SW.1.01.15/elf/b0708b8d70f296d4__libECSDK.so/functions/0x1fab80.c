@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_ucmp 的调用。
+// 功能：实现 BN_div：处理相关业务逻辑；调用 ERR_put_error、BN_ucmp、BN_copy、BN_set_word、BN_CTX_start，使用字符串 "bn_div.c"，并访问全局量 LAB_001fac38，根据条件分支处理。
 // 名称：BN_div
 // 地址：0x1fab80
 // 组件：libECSDK.so

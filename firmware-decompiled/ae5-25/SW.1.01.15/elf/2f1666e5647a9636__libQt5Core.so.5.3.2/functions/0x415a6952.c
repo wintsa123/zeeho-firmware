@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415a7e7e、FUN_415a89e4。
+// 功能：实现 indexOfEnumerator：处理相关业务逻辑；调用 QMetaObjectBuilder::indexOfEnumerator、FUN_415a7e7e、FUN_415a89e4、FUN_414d7b48，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：indexOfEnumerator
 // 地址：0x415a6952
 // 组件：libQt5Core.so.5.3.2

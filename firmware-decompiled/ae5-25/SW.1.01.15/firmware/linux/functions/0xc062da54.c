@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_create_ex、memcmp 的调用。
+// 功能：向硬件地址列表添加地址：按地址类型与内容查重，重复项按 global/exclusive 规则更新标志或返回 -EEXIST，不重复时调用 __hw_addr_create_ex 新建；地址长度超过 32 返回 -EINVAL。
 // 名称：__hw_addr_add_ex
 // 地址：0xc062da54
 // 组件：Linux

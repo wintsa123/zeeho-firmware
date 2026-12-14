@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_find_ns 的调用。
+// 功能：在 kernfs 树中按名字/命名空间查找节点并取得引用：持 kernfs_mutex 调用 kernfs_find_ns，命中后 kernfs_get 增加引用计数，解锁后返回节点指针（未找到为 NULL）。
 // 名称：kernfs_find_and_get_ns
 // 地址：0xc04ccfb4
 // 组件：Linux

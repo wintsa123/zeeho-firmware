@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prctl、bw_debug 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、prctl、bw_debug、poll、__errno_location，使用字符串 "userial_recv_uart_thread"，并访问全局量 DAT_00046f80，根据条件分支处理。
 // 名称：FUN_0001af48
 // 地址：0x1af48
 // 组件：librtkvnd.so

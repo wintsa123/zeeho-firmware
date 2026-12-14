@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rb_del、elv_rb_add 的调用。
+// 功能：deadline 请求合并后更新排序树：先 elv_rb_del 删除旧节点，再 elv_rb_add 以新的扇区位置重新插入。
 // 名称：deadline_merged_request
 // 地址：0xc052b7e4
 // 组件：Linux

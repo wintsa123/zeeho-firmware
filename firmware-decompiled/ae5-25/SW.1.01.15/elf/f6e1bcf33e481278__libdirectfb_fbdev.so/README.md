@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 178 · 未确认 53 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 178 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_fbdev.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · dfb\_vt\_leave。以下功能依据静态注释推断。
+共享库 · directfb\_fbdev、dfb\_agp\_initialize、dfb\_agp\_join。以下功能依据静态注释推断。
 
-- [0x175e8](functions/0x175e8.c) 直接返回常量 0。
-- [0x125c8](functions/0x125c8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x125ec](functions/0x125ec.c) 直接返回，伪代码中未见其他操作。
+- [0x12598](functions/0x12598.c) 实现 directfb\_fbdev：处理相关业务逻辑；使用字符串 "fbdev"，并访问全局量 LAB\_000121d4。
+- [0x1286c](functions/0x1286c.c) 实现 dfb\_agp\_initialize：初始化、分配或创建对象并建立所需关联；调用 snprintf、open、pread、close、direct\_calloc，使用字符串 "/proc/bus/pci/%02x/%02x.%01x"，并访问全局量 DAT\_0002a32c，根据条件分支处理。
+- [0x12dfc](functions/0x12dfc.c) 实现 dfb\_agp\_join：处理相关业务逻辑；调用 direct\_calloc、direct\_messages\_warn、direct\_try\_open、\_\_errno\_location、errno2result，使用字符串 "dfb\_agp\_join"，并访问全局量 DAT\_0002a32c，根据条件分支处理。
 
 ## 调用线索
 
-[0x11fa0](functions/0x11fa0.c) → [0x125c8](functions/0x125c8.c) · [0x1264c](functions/0x1264c.c) → [0x125ec](functions/0x125ec.c) · [0x1286c](functions/0x1286c.c) → [0x126a0](functions/0x126a0.c) · [0x1286c](functions/0x1286c.c) → [0x126f4](functions/0x126f4.c) · [0x1286c](functions/0x1286c.c) → [0x17728](functions/0x17728.c)
+[0x1286c](functions/0x1286c.c) → [0x126a0](functions/0x126a0.c) · [0x1286c](functions/0x1286c.c) → [0x126f4](functions/0x126f4.c) · [0x1286c](functions/0x1286c.c) → [0x17728](functions/0x17728.c) · [0x1286c](functions/0x1286c.c) → [0x17c34](functions/0x17c34.c) · [0x1286c](functions/0x1286c.c) → [0x17984](functions/0x17984.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_dir_pos 的调用。
+// 功能：kernfs 目录 readdir 实现：先通过 dir_emit 输出 '.' 和 '..'；持 kernfs_mutex 用 kernfs_dir_pos 在子节点红黑树中迭代，逐个 dir_emit 名称、ino、d_type 和节点类型，保存游标到 file->private_data 并临时解锁以回调用户；emit 返回非零或遍历完时结束，最终把 pos 置为 0x7fffffff。
 // 名称：kernfs_fop_readdir
 // 地址：0xc04ccab8
 // 组件：Linux

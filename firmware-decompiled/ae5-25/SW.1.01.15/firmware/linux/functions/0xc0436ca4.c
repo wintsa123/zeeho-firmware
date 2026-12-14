@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_preempt_curr、resched_curr 的调用。
+// 功能：fair 调度类 nice 变化回调：若任务仍在运行队列上，不是当前任务时 check_preempt_curr 检查抢占，是当前任务且新优先级更优时 resched_curr。
 // 名称：prio_changed_fair
 // 地址：0xc0436ca4
 // 组件：Linux

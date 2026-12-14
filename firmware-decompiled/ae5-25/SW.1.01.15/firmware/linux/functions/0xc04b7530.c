@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、disableIRQinterrupts 的调用。
+// 功能：mpage 读页核心：页已 uptodate 直接返回；按 inode 块大小计算页内各块号并通过 get_block 回调查询磁盘映射，连续块合并进已分配的 bio（mpage_alloc/bio_add_page）或新 bio，提交 mpage_bio_submit；映射不连续或失败时回退 block_read_full_page 建立缓冲区读取
 // 名称：do_mpage_readpage
 // 地址：0xc04b7530
 // 组件：Linux

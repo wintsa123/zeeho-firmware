@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QXmlNamespaceSupport::QXmlNamespaceSupport。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00021b1a、FUN_00021b64、FUN_0002a1d0、FUN_00021dbe，操作全局量 DAT_0002b722、DAT_0002bc84，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002a258
 // 地址：0x2a258
 // 组件：libQt5Xml.so.5.3.2

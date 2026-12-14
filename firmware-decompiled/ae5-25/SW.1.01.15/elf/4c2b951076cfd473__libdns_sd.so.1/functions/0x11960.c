@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 syslog、free，使用字符串 "dnssd_clientstub attempt to dispose invalid D…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011960
 // 地址：0x11960
 // 组件：libdns_sd.so.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：发起异步连接获取：分配 0x60 字节请求对象保存 manager/回调/用户数据，持锁断言管理器状态为 READY 后入队 pending、递增 vended 计数，解锁并执行工作循环。
 // 名称：aws_http_connection_manager_acquire_connection
 // 地址：0x4271a8
 // 组件：libaws-cpp-sdk-core.so

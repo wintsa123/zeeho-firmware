@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_os_ndevs_unregister、ATOMIC_READ 的调用。
+// 功能：实现 rtw_dev_remove：清理、释放相关资源或注销对象；调用 rtw_os_ndevs_unregister、ATOMIC_READ、sdio_claim_host、sdio_readb、sdio_release_host，使用字符串 "%s%sRTW: %s: device had been removed! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dev_remove
 // 地址：0x6be96
 // 组件：8733bs.ko

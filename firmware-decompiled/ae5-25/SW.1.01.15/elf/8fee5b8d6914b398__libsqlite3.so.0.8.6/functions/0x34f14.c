@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN_0001e6b4、FUN_00034e6c、FUN_000219c0、FUN_00031f9c，使用字符串 "unable to delete/modify user-function due to …"，并访问全局量 LAB_00035016，根据条件分支处理。
 // 名称：FUN_00034f14
 // 地址：0x34f14
 // 组件：libsqlite3.so.0.8.6

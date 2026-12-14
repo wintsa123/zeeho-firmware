@@ -1,4 +1,4 @@
-// 功能：功能未能确认；工作队列的设置路径（workqueue_set_unbound_cpumask），调用 mutex_lock、apply_wqattrs_prepare、apply_wqattrs_commit。
+// 功能：设置全局 unbound 工作队列 CPU 掩码：比较新旧掩码后持 wq 锁为所有 unbound 队列 prepare/commit 新属性，并清理旧对象。
 // 名称：workqueue_set_unbound_cpumask
 // 地址：0xc042db0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node、_M_get_Node_allocator 的调用。
+// 功能：为 list<pair<char,const char*>> 分配结点并在结点值区构造 pair<char,const char*>。
 // 名称：_M_create_node<std::pair<char,char_const*>>
 // 地址：0xcb52e
 // 组件：libtesting-resources.so

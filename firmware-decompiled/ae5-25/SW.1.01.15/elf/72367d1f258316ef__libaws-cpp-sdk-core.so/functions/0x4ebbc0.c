@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004ebafe。
+// 功能：对指针槽中的对象调用内部清理函数 FUN_004ebafe：仅当参数及其指向对象非空时执行，用于释放 OpenSSL 辅助结构。
 // 名称：FUN_004ebbc0
 // 地址：0x4ebbc0
 // 组件：libaws-cpp-sdk-core.so

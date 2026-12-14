@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00048f84、FUN_00072600。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048f84、src_channels、src_frames、FUN_00072600、FUN_00072144，使用字符串 "src_size == src_channels() * src_frames()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00074e6c
 // 地址：0x74e6c
 // 组件：gocsdk

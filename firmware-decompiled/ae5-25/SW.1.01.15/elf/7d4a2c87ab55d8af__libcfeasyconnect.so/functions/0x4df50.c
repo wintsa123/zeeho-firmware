@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewAbsLight：若 ABS 指示灯图形项存在则将其加入场景。
 // 名称：NewAbsLight
 // 地址：0x4df50
 // 组件：libcfeasyconnect.so

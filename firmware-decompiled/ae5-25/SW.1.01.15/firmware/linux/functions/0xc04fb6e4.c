@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：把内核 SysV 消息复制到用户态：若目标在用户空间走 arm_copy_to_user，否则 memcpy，返回拷贝字节数。
 // 名称：store_msg
 // 地址：0xc04fb6e4
 // 组件：Linux

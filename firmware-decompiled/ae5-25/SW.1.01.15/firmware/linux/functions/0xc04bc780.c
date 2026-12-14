@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、eventfd_ctx_put 的调用。
+// 功能：关闭 eventfd 文件：调用 __wake_up 唤醒 ctx->wqh 上的全部等待者（key 0x10），随后 eventfd_ctx_put 递减引用计数，返回 0
 // 名称：eventfd_release
 // 地址：0xc04bc780
 // 组件：Linux

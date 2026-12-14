@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status 的调用。
+// 功能：实现 rtw_cfg80211_set_is_roch：设置、写入或发送数据；调用 rtw_mi_update_iface_status，读写参数对象字段。
 // 名称：rtw_cfg80211_set_is_roch
 // 地址：0x81a5c
 // 组件：8733bs.ko

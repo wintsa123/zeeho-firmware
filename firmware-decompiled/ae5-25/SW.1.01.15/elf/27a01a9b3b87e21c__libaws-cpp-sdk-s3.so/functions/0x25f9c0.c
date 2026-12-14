@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 HeadObject：处理相关业务逻辑；调用 Aws::S3::S3Client::HeadObject、Aws::Utils::Outcome<Aws::S3::Model::HeadObjectResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "Unexpected nu…
 // 名称：HeadObject
 // 地址：0x25f9c0
 // 组件：libaws-cpp-sdk-s3.so

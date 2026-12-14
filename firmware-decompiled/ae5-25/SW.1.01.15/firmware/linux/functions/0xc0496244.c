@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：内核读文件 kernel_read：保存/清零 addr_limit 后调用 vfs_read 读取指定 offset，再恢复 addr_limit
 // 名称：kernel_read
 // 地址：0xc0496244
 // 组件：Linux

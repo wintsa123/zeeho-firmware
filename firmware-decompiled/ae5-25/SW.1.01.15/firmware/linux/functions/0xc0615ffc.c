@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、gether_cleanup 的调用。
+// 功能：解绑 NCM 配置：调用 gether_cleanup 和 iap_unbind，取消并释放 IAP 请求队列中的所有 request 及数据缓冲，最后调用 iap_exit。
 // 名称：ncm_function_unbind_config
 // 地址：0xc0615ffc
 // 组件：Linux

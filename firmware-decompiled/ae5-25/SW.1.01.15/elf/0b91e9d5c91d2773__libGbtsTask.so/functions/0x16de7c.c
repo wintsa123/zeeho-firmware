@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caDataReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtAvrcpUtilPendingDataSend：设置、写入或发送数据；调用 CsrBtCml2caDataReq_struct、CsrBtCmPutMessageDownstream、CsrCmnListElementRemove、__stack_chk_fail，操作全局量 LAB_0016dee6，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpUtilPendingDataSend
 // 地址：0x16de7c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：Json::Reader::decodeDouble，把 token 文本解析为 double 并写入 Value。
 // 名称：decodeDouble
 // 地址：0x6cfec
 // 组件：libECSDKFramework.so

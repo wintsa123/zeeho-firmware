@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QPoint> 私有节点析构函数：逆序遍历节点数组，对每个非空 QPoint 指针执行 operator_delete(ptr,8)，随后 QListData::dispose 释放数据块。
 // 名称：FUN_000ba26e
 // 地址：0xba26e
 // 组件：libdashclustoractivity.so

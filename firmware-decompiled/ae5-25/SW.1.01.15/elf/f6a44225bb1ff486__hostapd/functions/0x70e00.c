@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_ex_data、SSL_alert_type_string_long 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000337a0、read、SSL_get_ex_data、write、SSL_alert_type_string_long，使用字符串 "SSL: (where=0x%x ret=0x%x)"，根据条件分支处理。
 // 名称：FUN_00070e00
 // 地址：0x70e00
 // 组件：hostapd

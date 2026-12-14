@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：在 dump_lock 保护下推进一次 PF_KEY dump：调用当前 dump 回调，若返回-ENOBUFS则结束；若存在挂起消息且套接字内存压力低于阈值，把返回码写入消息类型字节并清尾部字节后广播该消息；最后 pfkey_terminate_dump 结束遍历并返回回调结果。
 // 名称：pfkey_do_dump
 // 地址：0xc06c4edc
 // 组件：Linux

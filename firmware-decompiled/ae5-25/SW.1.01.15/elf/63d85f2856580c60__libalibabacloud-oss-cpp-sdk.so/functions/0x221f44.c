@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::UploadObjectRequest::FilePath_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Bucket_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Key_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::ObjectMti…
 // 名称：FUN_00221f44
 // 地址：0x221f44
 // 组件：libalibabacloud-oss-cpp-sdk.so

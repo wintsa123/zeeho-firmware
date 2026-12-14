@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::resize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b2c666、FUN_41b172fc、FUN_41adba80、QString::resize，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b2c73e
 // 地址：0x41b2c73e
 // 组件：libQt5Gui.so.5.3.2

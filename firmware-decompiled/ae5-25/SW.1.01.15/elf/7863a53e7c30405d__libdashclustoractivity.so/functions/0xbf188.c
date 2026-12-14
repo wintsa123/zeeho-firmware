@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01 ConnectEcModule 中可见建立信号连接，间接调用目标待核。
+// 功能：DashTheme01::ConnectEcModule：向 ModuleManager 查询 easyconnect 模块，取得接口后连接二维码 URL 获取、EC 激活状态变化等信号与槽，并主动发出 sig_GetQRCodeUrl 请求二维码。
 // 名称：ConnectEcModule
 // 地址：0xbf188
 // 组件：libdashclustoractivity.so

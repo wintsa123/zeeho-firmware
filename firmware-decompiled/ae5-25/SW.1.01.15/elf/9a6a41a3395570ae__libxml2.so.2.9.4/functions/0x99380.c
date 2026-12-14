@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、fputs 的调用。
+// 功能：实现 xmlSchemaDump：输出日志或调试信息；调用 fwrite、fprintf、fputs、fputc、FUN_0008c368，使用字符串 "Schemas: NULL "，并访问全局量 DAT_0008c721，根据条件分支处理。
 // 名称：xmlSchemaDump
 // 地址：0x99380
 // 组件：libxml2.so.2.9.4

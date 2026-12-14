@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_type_info::__do_upcast 的调用。
+// 功能：实现 __do_upcast：处理相关业务逻辑；调用 __cxxabiv1::__vmi_class_type_info::__do_upcast、__class_type_info::__do_upcast，操作全局量 DAT_00000008，根据条件分支处理，包含循环遍历。
 // 名称：__do_upcast
 // 地址：0x2363d0
 // 组件：libECSDK.so

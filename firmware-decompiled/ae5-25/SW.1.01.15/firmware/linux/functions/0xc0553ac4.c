@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、tty_ldisc_init 的调用。
+// 功能：分配并初始化 tty_struct：slab 分配，设 magic 0x5401 与引用计数，初始化 ldisc、legacy_mutex、throttle_mutex、termios_rwsem、ldisc_sem、winsize_mutex 与等待队列等
 // 名称：alloc_tty_struct
 // 地址：0xc0553ac4
 // 组件：Linux

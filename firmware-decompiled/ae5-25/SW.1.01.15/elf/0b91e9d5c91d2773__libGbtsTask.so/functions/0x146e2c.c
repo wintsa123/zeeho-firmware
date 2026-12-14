@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、__android_log_print 的调用。
+// 功能：实现 CsrBtOppcAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、ap_is_log_enable、get_log_level、__android_log_print、CsrBtOpcFreeUpstreamMessageContents，使用字符串 "Unhandled event in default handler: 0x%04X "，并访问全局量 PTR_FUN_00146a04_1_00465404，根据条件分支处理。
 // 名称：CsrBtOppcAppHandler
 // 地址：0x146e2c
 // 组件：libGbtsTask.so

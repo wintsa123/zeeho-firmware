@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、ERR_put_error 的调用。
+// 功能：实现 SSL_set_cipher_list：设置、写入或发送数据；调用 FUN_000305fc、OPENSSL_sk_num、ERR_put_error，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：SSL_set_cipher_list
 // 地址：0x34adc
 // 组件：libssl.so.1.1

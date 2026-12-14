@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AES 块加密：载入 16 字节输入，先做初始轮密钥加，随后执行多轮 SubBytes/ShiftRows/MixColumns/AddRoundKey，最后一轮省略列混合，输出 16 字节密文。
 // 名称：aes_encrypt
 // 地址：0xc050df40
 // 组件：Linux

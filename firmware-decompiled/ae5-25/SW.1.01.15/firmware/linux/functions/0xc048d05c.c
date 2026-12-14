@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 DAT_c0800984 + 4 处的函数指针间接调用。
+// 功能：为共享文件系统初始化 cleancache 池：调用 ops->init_shared_fs(sb->s_id, PAGE_SIZE) 获取 pool id，写入 sb+0x280；无后端置 -1
 // 名称：__cleancache_init_shared_fs
 // 地址：0xc048d05c
 // 组件：Linux

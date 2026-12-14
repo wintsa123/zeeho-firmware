@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::URLEncode_abi_cxx11_ 的调用。
+// 功能：编码 URL 路径段：启用 RFC3986 时调用 StringUtils::URLEncode，否则逐字符执行 AWS 兼容的百分号编码
 // 名称：urlEncodeSegment
 // 地址：0x3230e8
 // 组件：libaws-cpp-sdk-core.so

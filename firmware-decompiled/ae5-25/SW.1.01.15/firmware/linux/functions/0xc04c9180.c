@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、chrdev_show 的调用。
+// 功能：显示 /proc/devices 内容：位置 0 时先打印 "Character devices:" 再调用 chrdev_show 列出字符设备，索引 0xff 时打印 "Block devices:" 标题并调用 blkdev_show(0)，其余索引转换为 blkdev_show(index-0xff) 列出块设备；返回 0。
 // 名称：devinfo_show
 // 地址：0xc04c9180
 // 组件：Linux

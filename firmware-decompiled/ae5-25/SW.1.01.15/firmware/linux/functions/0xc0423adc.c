@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：PTRACE_PEEKSIGINFO 实现：从用户读取请求参数，按信号队列遍历并复制匹配的 siginfo 到用户缓冲，处理偏移、掩码与条件重调度。
 // 名称：ptrace_peek_siginfo
 // 地址：0xc0423adc
 // 组件：Linux

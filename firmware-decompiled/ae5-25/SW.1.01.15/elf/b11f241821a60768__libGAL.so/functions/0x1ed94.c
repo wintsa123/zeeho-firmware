@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：实现 gco2D_Set2DEngine：设置、写入或发送数据；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、FUN_0002700c、gcoOS_DebugStatus2Name，操作全局量 DAT_00055520、DAT_0005549c，根据条件分支处理，包含循环遍历。
 // 名称：gco2D_Set2DEngine
 // 地址：0x1ed94
 // 组件：libGAL.so

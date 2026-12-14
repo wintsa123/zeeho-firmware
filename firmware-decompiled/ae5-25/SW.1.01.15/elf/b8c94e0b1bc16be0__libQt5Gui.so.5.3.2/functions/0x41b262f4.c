@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::QTextFormat、QTextFormatCollection::format 的调用。
+// 功能：实现 blockFormat：转换、编码或序列化数据；调用 QTextBlock::blockFormat、QTextFormat::QTextFormat、QTextFormatCollection::format、QTextFormat::toBlockFormat、QTextFormat::~QTextFormat，根据条件分支处理，返回处理结果。
 // 名称：blockFormat
 // 地址：0x41b262f4
 // 组件：libQt5Gui.so.5.3.2

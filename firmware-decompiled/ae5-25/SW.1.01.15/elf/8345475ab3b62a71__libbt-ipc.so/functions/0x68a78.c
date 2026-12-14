@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfcomm_can_send_packet_now、sprintf 的调用。
+// 功能：HFP HF 服务级连接状态机：在 RFCOMM 可发送时按状态发送 AT+BRSF/BAC/CIND/CMER/BIND 及后续能力查询、通话控制命令，并推进 SLC 或断开流程。
 // 名称：FUN_00068a78
 // 地址：0x68a78
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_key_type_and_desc、LZCOUNT 的调用。
+// 功能：比较两个 key 在 assoc_array 中的对象差异：调用 hash_key_type_and_desc 计算各自哈希并返回首个不同位的位置，用于节点分裂。
 // 名称：keyring_diff_objects
 // 地址：0xc0500548
 // 组件：Linux

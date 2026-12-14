@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IImageProvider_Real::Dispose 的调用。
+// 功能：实现 ImageProviderDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::ImageProviderDispatch__Dispatch、Core_PushIdentity、IImageProvider_Real::Dispose、IImageProvider_Real::GetSurfaceDescription、Core_PopIdentity，使用字符串 "%s: Looking up destination by ID %u failed! "，并访问…
 // 名称：ImageProviderDispatch__Dispatch
 // 地址：0x6c360
 // 组件：libdirectfb-1.6.so.0.3.0

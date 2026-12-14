@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__local_bh_enable_ip 的调用。
+// 功能：注册 inet 协议开关：按协议号找到 inet_protosw 链表，检查非永久重复项并插入链表头，协议号越界或冲突时打印告警。
 // 名称：inet_register_protosw
 // 地址：0xc067a604
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 gadget 设备分配下一个字符串 ID，范围 1..0xfe，超限返回 -EBUSY。
 // 名称：usb_string_id
 // 地址：0xc05cecb0
 // 组件：Linux

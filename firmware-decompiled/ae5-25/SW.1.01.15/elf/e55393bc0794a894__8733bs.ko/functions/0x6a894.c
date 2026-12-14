@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_hal_set_hwreg 的调用。
+// 功能：实现 rtw_ips_dev_unload：清理、释放相关资源或注销对象；调用 printk、rtw_hal_set_hwreg、rtw_intf_stop、ATOMIC_READ、rtw_hal_deinit，使用字符串 "%s%sRTW: ====> %s... "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ips_dev_unload
 // 地址：0x6a894
 // 组件：8733bs.ko

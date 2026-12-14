@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_shutdown 的调用。
+// 功能：TLS 超时任务回调，超时且连接 TLS 状态仍为 1 时调用 aws_channel_shutdown(...,0x42b)
 // 名称：FUN_0046f3f8
 // 地址：0x46f3f8
 // 组件：libaws-cpp-sdk-core.so

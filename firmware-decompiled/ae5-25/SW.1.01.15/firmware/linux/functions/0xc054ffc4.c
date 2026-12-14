@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_multiplier_set_rate），调用 __udivsi3。
+// 功能：设置倍频器倍率：根据目标与父速率计算倍率（按 flags 取整/钳位），读改写寄存器位域写入
 // 名称：clk_multiplier_set_rate
 // 地址：0xc054ffc4
 // 组件：Linux

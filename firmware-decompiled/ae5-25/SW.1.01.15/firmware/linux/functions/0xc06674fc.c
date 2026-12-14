@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usecs_to_jiffies、warn_slowpath_null 的调用。
+// 功能：安排 Tail Loss Probe 定时：根据 RTT、TLP 类型与剩余重传时间计算超时并修改重传定时器。
 // 名称：tcp_schedule_loss_probe
 // 地址：0xc06674fc
 // 组件：Linux

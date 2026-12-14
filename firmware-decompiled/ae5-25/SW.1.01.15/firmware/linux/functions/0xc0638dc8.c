@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__memzero 的调用。
+// 功能：设置 skb 隧道键：校验 key 长度与 flags（允许 8/22/24/28 字节及若干标志位），释放旧 dst，分配并初始化新的 metadata_dst（外层 IP、端口、VNI 等）。
 // 名称：bpf_skb_set_tunnel_key
 // 地址：0xc0638dc8
 // 组件：Linux

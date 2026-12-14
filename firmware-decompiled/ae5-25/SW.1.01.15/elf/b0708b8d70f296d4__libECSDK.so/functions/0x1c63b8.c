@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_expand2、HintPreloadData 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 bn_expand2、HintPreloadData、bn_mul_add_words、bn_sub_words，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001c63b8
 // 地址：0x1c63b8
 // 组件：libECSDK.so

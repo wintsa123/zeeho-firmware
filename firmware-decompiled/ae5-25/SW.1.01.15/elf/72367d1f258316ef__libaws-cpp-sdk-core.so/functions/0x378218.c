@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、std::ios::clear 的调用。
+// 功能：AWSAuthV4Signer 的 ComputePayloadHash 实现：计算请求负载的 SHA256 十六进制摘要，处理空载荷和流式/未签名载荷标志。
 // 名称：ComputePayloadHash[abi:cxx11]
 // 地址：0x378218
 // 组件：libaws-cpp-sdk-core.so

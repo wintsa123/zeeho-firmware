@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 PEM_SignUpdate：设置、写入或发送数据；使用常量 0x00103c5a，返回处理结果。
 // 名称：PEM_SignUpdate
 // 地址：0x1284b8
 // 组件：libcrypto.so.1.1

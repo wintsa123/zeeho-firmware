@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、printk 的调用。
+// 功能：fbdss ioctl 处理：仅响应 FBIO_WAITFORVSYNC，向显示协处理器发送同步请求。
 // 名称：fbdss_ioctl
 // 地址：0xc0580e64
 // 组件：Linux

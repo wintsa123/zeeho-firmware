@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_GetFreePos、strlen 的调用。
+// 功能：实现 x_AddElem：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::x_AddElem、x_GetFreePos、strlen、std::__cxx11::string::reserve、std::__cxx11::string::push_back，使用字符串 "basic_string::append"，并访问全局量 LAB_0018d3b8，根据条件分支处理。
 // 名称：x_AddElem
 // 地址：0x18d220
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 freeBytes：清理、释放相关资源或注销对象；调用 RingBuffer::freeBytes，根据条件分支处理，返回处理结果。
 // 名称：freeBytes
 // 地址：0x1a0c8
 // 组件：libqtaudio_magicsound.so.1.0.0

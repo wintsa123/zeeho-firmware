@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、rtw_chset_search_ch 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、rtw_chset_search_ch，操作全局量 DAT_001184ec，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002d5ee
 // 地址：0x2d5ee
 // 组件：8821cs.ko

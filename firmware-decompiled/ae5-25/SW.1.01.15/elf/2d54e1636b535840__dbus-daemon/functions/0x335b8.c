@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、readdir_r 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 opendir、readdir_r、__errno_location、strtol、dirfd，使用字符串 "/proc/self/fd"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000335b8
 // 地址：0x335b8
 // 组件：dbus-daemon

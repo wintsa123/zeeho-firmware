@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeOnce、audioPrint 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 ClientSink::write、writeOnce、audioPrint，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，包含循环遍历。
 // 名称：write
 // 地址：0x249ec
 // 组件：libasclient.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QPointF>::detach_helper：QListData::detach 写时复制后 node_copy 复制全部节点，旧数据引用归零时 FUN_41feb12e 释放元素并 QListData::dispose。
 // 名称：detach_helper
 // 地址：0x41feb6a8
 // 组件：libcomwidgets.so.1.0.0

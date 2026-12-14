@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_roaming、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_roaming：处理相关业务逻辑；调用 _rtw_roaming、__local_bh_enable_ip。
 // 名称：rtw_roaming
 // 地址：0x2a850
 // 组件：8821cs.ko

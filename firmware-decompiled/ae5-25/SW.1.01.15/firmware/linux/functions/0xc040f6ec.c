@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_signal、disableIRQinterrupts 的调用。
+// 功能：ARM 信号投递主流程：检查可重启系统调用，为 rt_sigframe 计算并校验用户栈位置，调用 setup_sigframe/setup_return，最后 signal_setup_done
 // 名称：do_signal
 // 地址：0xc040f6ec
 // 组件：Linux

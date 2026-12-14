@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：在检测到重复 ACK 或乱序时调整重排序度量：按 FACK/DSACK 结果更新 reordering 值与时延估计。
 // 名称：tcp_update_reordering
 // 地址：0xc065f5b8
 // 组件：Linux

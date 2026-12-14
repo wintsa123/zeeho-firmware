@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_register_globals 的调用。
+// 功能：实现 __asan_register_elf_globals：初始化、分配或创建对象并建立所需关联；调用 FUN_000ed6e4、__asan_register_globals，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_register_elf_globals
 // 地址：0x40e20
 // 组件：libasan.so.5.0.0

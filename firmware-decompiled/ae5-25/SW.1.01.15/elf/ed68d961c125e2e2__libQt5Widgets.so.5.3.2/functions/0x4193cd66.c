@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：实现 columnMoved：处理相关业务逻辑；调用 QTreeView::columnMoved、QWidget::update，返回处理结果。
 // 名称：columnMoved
 // 地址：0x4193cd66
 // 组件：libQt5Widgets.so.5.3.2

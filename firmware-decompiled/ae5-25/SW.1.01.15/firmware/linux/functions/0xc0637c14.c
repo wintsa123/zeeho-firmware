@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_ensure_writable、pskb_expand_head 的调用。
+// 功能：BPF 辅助函数 bpf_skb_change_tail：调整 skb 数据长度：确保线性可写，扩容时分配/扩展头部，缩容时 trim，必要时清零新增尾部，更新 len/data_len 并返回 0 或错误。
 // 名称：bpf_skb_change_tail
 // 地址：0xc0637c14
 // 组件：Linux

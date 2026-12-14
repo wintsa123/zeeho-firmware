@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_clear_port_feature、set_port_feature 的调用。
+// 功能：给 hub 端口供电：清除端口复位位后等待端口电源稳定，必要时输出日志。
 // 名称：hub_power_on
 // 地址：0xc05ba39c
 // 组件：Linux

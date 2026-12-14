@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_percpu_devid_partition），调用 kmem_cache_alloc、irq_modify_status。
+// 功能：为 per-CPU 设备中断分配并挂接 dev_id/分区掩码，成功后设置 IRQ_PER_CPU_DEVID 系列状态位
 // 名称：irq_set_percpu_devid_partition
 // 地址：0xc043ea10
 // 组件：Linux

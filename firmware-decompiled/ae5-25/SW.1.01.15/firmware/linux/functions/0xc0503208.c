@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：request_key_auth 类型的 destroy 回调：释放 payload 中保存的调用者 cred、目标 key 与目标 keyring 引用，kfree callout info 字符串及 request_key_auth 结构本身。
 // 名称：request_key_auth_destroy
 // 地址：0xc0503208
 // 组件：Linux

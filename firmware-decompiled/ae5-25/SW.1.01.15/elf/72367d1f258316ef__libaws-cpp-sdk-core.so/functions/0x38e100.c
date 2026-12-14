@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::CheckKeyAndIVLength、EVP_aes_256_cbc 的调用。
+// 功能：AES-CBC InitCipher：创建 EVP_aes_*_cbc 上下文，安装密钥与 IV 并启用 PKCS 填充。
 // 名称：InitCipher
 // 地址：0x38e100
 // 组件：libaws-cpp-sdk-core.so

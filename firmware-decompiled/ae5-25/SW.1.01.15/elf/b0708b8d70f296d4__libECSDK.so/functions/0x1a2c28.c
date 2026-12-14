@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_ldivmod、CARRY4、FUN_00195738，使用字符串 "%2lld:%02lld:%02lld"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001a2c28
 // 地址：0x1a2c28
 // 组件：libECSDK.so

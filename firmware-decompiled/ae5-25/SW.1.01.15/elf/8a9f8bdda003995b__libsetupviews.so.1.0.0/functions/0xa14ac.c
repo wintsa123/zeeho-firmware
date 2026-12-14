@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QVariant 的调用。
+// 功能：SPStyleDelegate::paint：自绘手机列表项，按 DisplayRole 文本映射图标（06_airplay、06_icon_android、06_icon_apple、06_icon_wifi、06_icon_usb），设置调色板/画刷与绘制区域，在项内居中绘制图标图片，并用画笔绘制分隔线；处理选中/背景与样式。
 // 名称：paint
 // 地址：0xa14ac
 // 组件：libsetupviews.so.1.0.0

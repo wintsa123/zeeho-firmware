@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNodeGetBase、fwrite 的调用。
+// 功能：实现 xmlShellBase：处理相关业务逻辑；调用 FUN_00063254、xmlNodeGetBase、fwrite、fprintf，使用字符串 "No base found !!! "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlShellBase
 // 地址：0x64690
 // 组件：libxml2.so.2.9.4

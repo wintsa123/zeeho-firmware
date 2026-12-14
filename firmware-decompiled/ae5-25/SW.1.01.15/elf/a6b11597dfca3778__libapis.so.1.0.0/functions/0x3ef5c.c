@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：swap::scaleDown10ToUp()：把整数按 10 向上取整后缩放，即返回 ceil(param_1/10)（非整十时加 10 再除以 10）。
 // 名称：scaleDown10ToUp
 // 地址：0x3ef5c
 // 组件：libapis.so.1.0.0

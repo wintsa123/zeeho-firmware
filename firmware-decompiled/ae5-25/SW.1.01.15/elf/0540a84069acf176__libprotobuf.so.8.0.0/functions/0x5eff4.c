@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、__aeabi_uidivmod 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator_new、memset、std::__throw_bad_alloc、__aeabi_uidivmod、FUN_0005eeb4，操作全局量 LAB_0005f110，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005eff4
 // 地址：0x5eff4
 // 组件：libprotobuf.so.8.0.0

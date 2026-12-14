@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCryptographicHash、addData 的调用。
+// 功能：实现 hash：处理相关业务逻辑；调用 QCryptographicHash::hash、QCryptographicHash、addData、result，返回处理结果。
 // 名称：hash
 // 地址：0x414f111c
 // 组件：libQt5Core.so.5.3.2

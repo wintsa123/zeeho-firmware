@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00077038。
+// 功能：实现 dfb_back_to_front_copy_stereo：复制、移动或整理数据；调用 FUN_00077038，根据条件分支处理。
 // 名称：dfb_back_to_front_copy_stereo
 // 地址：0x77750
 // 组件：libdirectfb-1.6.so.0.3.0

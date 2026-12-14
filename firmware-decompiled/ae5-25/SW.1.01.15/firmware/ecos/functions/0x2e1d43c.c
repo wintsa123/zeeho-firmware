@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x30 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02e6869e，使用字符串 "<Data Request Reach End>uReadSize=%d file pos…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e1d43c
 // 地址：0x2e1d43c
 // 组件：eCos

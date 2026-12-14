@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 __asan_backtrace_alloc：初始化、分配或创建对象并建立所需关联；调用 FUN_000fe55c、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、getpagesize，操作全局量 DAT_00104a70，根据条件分支处理，包含循环遍历。
 // 名称：__asan_backtrace_alloc
 // 地址：0xfe61c
 // 组件：libasan.so.5.0.0

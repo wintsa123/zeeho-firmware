@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：实现 toQueryParameters[abi:cxx11]：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::Tagging::toQueryParameters_abi_cxx11_、std::__cxx11::string::string、std::__cxx11::stringstream::stringstream、begin、end，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：toQueryParameters[abi:cxx11]
 // 地址：0x211208
 // 组件：libalibabacloud-oss-cpp-sdk.so

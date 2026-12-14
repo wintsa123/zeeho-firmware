@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fflush、close、waitpid、__errno_location、dcgettext，使用字符串 "waitpid failed (%s)"，并访问全局量 DAT_00058810，根据条件分支处理。
 // 名称：FUN_00034d34
 // 地址：0x34d34
 // 组件：libmount.so.1.1.0

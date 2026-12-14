@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 3。
+// 功能：实现 interface_cast：处理相关业务逻辑；调用 QAccessibleWidget::interface_cast，根据条件分支处理，返回处理结果。
 // 名称：interface_cast
 // 地址：0x41922912
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_find_chunk_in_file、yaffs_rd_chunk_tags_nand 的调用。
+// 功能：读取对象数据 chunk：先定位 chunk，找到则 yaffs_rd_chunk_tags_nand 读取；未找到时若 chunk 大小非零则清零缓冲并返回 0。
 // 名称：yaffs_rd_data_obj
 // 地址：0xc04f1774
 // 组件：Linux

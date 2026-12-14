@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_and_copy_to_iter、warn_slowpath_null 的调用。
+// 功能：带校验和核算的数据报拷贝：用 csum_and_copy_to_iter 把 skb 数据拷贝到迭代器的同时累加校验和到 *chk，失败时 iov_iter_revert 回退并返回 -EFAULT。
 // 名称：skb_copy_and_csum_datagram
 // 地址：0xc062082c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 bitPlaneCount：检查条件或比较数据并返回判断结果；调用 QImage::bitPlaneCount，操作全局量 DAT_41bc8d23，按多分支选择处理路径，返回处理结果。
 // 名称：bitPlaneCount
 // 地址：0x41af1bec
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；高精度定时器的取消路径（hrtimer_cancel），调用 hrtimer_try_to_cancel。
+// 功能：取消 hrtimer 并等待其回调结束，若回调正在执行则循环重试
 // 名称：hrtimer_cancel
 // 地址：0xc0444f58
 // 组件：Linux

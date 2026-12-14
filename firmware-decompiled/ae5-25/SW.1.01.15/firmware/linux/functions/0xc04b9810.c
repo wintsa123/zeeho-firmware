@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 inotify 事件对象：过滤空指针与 ZERO_SIZE_PTR（小于 0x11）后，根据事件地址定位所属 slab 缓存并调用 ___cache_free 回收内存
 // 名称：inotify_free_event
 // 地址：0xc04b9810
 // 组件：Linux

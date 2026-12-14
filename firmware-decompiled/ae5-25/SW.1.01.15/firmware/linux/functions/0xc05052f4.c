@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_exit_cipher_ops、software_udf 的调用。
+// 功能：退出加密 TFM 的算法操作包装：若算法提供自定义 exit 回调（+0xa8 非空）则调用它；否则按算法类型（cipher/compress）调用 crypto_exit_cipher_ops 或 crypto_exit_compress_ops。
 // 名称：crypto_exit_ops
 // 地址：0xc05052f4
 // 组件：Linux

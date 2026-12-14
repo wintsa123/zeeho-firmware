@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__skb_flow_dissect 的调用。
+// 功能：获取以太网帧的 L2 头长：帧长不足 14 直接返回长度；调用 __skb_flow_dissect 解析流键，未识别时返回不小于 14 的基本头偏移，否则用 __skb_get_poff 计算数据偏移并限制在帧长内。
 // 名称：eth_get_headlen
 // 地址：0xc063d0b4
 // 组件：Linux

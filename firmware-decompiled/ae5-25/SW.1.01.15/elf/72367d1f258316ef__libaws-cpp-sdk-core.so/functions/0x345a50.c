@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：deque<DirectoryEntry>::_S_max_size：取 min(allocator_traits::max_size, PTRDIFF_MAX/sizeof(DirectoryEntry)) 作为最大元素数。
 // 名称：_S_max_size
 // 地址：0x345a50
 // 组件：libaws-cpp-sdk-core.so

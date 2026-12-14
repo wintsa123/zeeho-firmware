@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 59 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 59 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x41031338 → 0x4103142a → 0x41031444 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41031338 → 0x41031400 → 0x410314ac 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -60,18 +60,18 @@
 | [0x41031388](0x41031388.c) | `FUN_41031388` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x410313bc](0x410313bc.c) | `_FINI_0` | ELF 退出清理，0x4145dd50 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x41031320 调用 \_\_cxa\_finalize，再调用 0x4103135c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x410313fc](0x410313fc.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x41031400](0x41031400.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x41031400](0x41031400.c) | `QtPrivate::RefCount::deref` | Qt 共享数据引用计数递减：计数为 0 直接返回 false，为 -1(永久共享)直接返回 true；否则自旋等待独占访问后减 1，返回递减后计数是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x4103142a](0x4103142a.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
 | [0x41031444](0x41031444.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
 | [0x4103145e](0x4103145e.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
-| [0x410314ac](0x410314ac.c) | `QTypedArrayData<unsigned_int>::allocate` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x410314ac](0x410314ac.c) | `QTypedArrayData<unsigned_int>::allocate` | QTypedArrayData&lt;unsigned int&gt;::allocate：以元素大小 4、对齐 4 和给定元素个数/分配选项调用 0x410312c0 的数组数据分配函数，为 QVector&lt;uint&gt; 分配头与连续存储。 | 已确认（静态）、重点复核 | — |
 | [0x410314b8](0x410314b8.c) | `QVector<unsigned_int>::QVector` | 构造 QVector 对象。 | 已注释 | — |
 | [0x4103152e](0x4103152e.c) | `QTypedArrayData<unsigned_int>::deallocate` | 将调用转交给 QArrayData::deallocate。 | 已注释 | — |
 | [0x41031536](0x41031536.c) | `QVector<unsigned_int>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
-| [0x4103154c](0x4103154c.c) | `QVector<unsigned_int>::reallocData` | 功能未能确认；可见对 allocate、qBadAlloc 的调用。 | 待确认 | — |
-| [0x4103162c](0x4103162c.c) | `packImage` | 功能未能确认；可见对 QImage::QImage、allocate 的调用。 | 待确认 | — |
-| [0x41031710](0x41031710.c) | `packPixmap` | 功能未能确认；可见对 packImage、QPixmap::fromImage 的调用。 | 待确认 | — |
+| [0x4103154c](0x4103154c.c) | `QVector<unsigned_int>::reallocData` | QVector&lt;unsigned int&gt;::reallocData：容量为 0 时改用 shared\_null；共享计数小于 2 且容量相同则仅调整 size 并对新增元素清零；否则重新分配数据块、复制 min(旧size,新size) 个元素、把新增尾部清零并保留共享标记，最后递减并释放旧数据块。 | 已确认（静态）、重点复核 | — |
+| [0x4103162c](0x4103162c.c) | `packImage` | packImage：根据资源头创建 QImage，宽高取 param\_1\[0\]/param\_1\[1\]、像素数据为 param\_2、格式 3(Indexed8)，并按 param\_1\[4\] 的条目数从 param\_1+5 拷贝调色板构造 QVector&lt;uint&gt; 后 setColorTable，返回堆分配的 QImage 指针。 | 已确认（静态）、重点复核 | — |
+| [0x41031710](0x41031710.c) | `packPixmap` | packPixmap：把资源头与像素数据经 packImage 生成的 QImage 用 QPixmap::fromImage 转成 QPixmap 并写入调用方提供的返回对象。 | 已确认（静态）、重点复核 | — |
 | [0x4103172a](0x4103172a.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x41031798](0x41031798.c) | `packNoPLTEImage` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41031834](0x41031834.c) | `packNoPLTEPixmap` | 功能未能确认；可见对 packNoPLTEImage、QPixmap::fromImage 的调用。 | 待确认 | — |
+| [0x41031798](0x41031798.c) | `packNoPLTEImage` | packNoPLTEImage：先以 QMessageLogger::debug 输出 “!!!!pic width  height” 及头中的宽高(源码 src/lut8proc.cpp:27)，再创建宽高为 param\_1\[0\]/param\_1\[1\]、像素数据为 param\_2、格式 6(ARGB32\_Premultiplied) 的 QImage。 | 已确认（静态）、重点复核 | — |
+| [0x41031834](0x41031834.c) | `packNoPLTEPixmap` | packNoPLTEPixmap：调用 packNoPLTEImage 生成无调色板 QImage，再经 QPixmap::fromImage 转换为 QPixmap 返回给调用方。 | 已确认（静态）、重点复核 | — |
 | [0x41031850](0x41031850.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡重定位的 JsonView 区间执行整体搬移：调用 _S_relocate 将元素从旧存储复制到新存储并返回新末端，旧对象保持可析构状态。
 // 名称：_S_do_relocate
 // 地址：0x3ebb46
 // 组件：libaws-cpp-sdk-core.so

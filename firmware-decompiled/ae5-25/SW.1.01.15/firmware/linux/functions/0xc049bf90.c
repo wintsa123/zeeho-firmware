@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、filename_lookup 的调用。
+// 功能：内核路径查找：getname_kernel 把内核字符串包装成 filename，filename_lookup 解析为 struct path；flags 透传，未找到返回负错误码。
 // 名称：kern_path
 // 地址：0xc049bf90
 // 组件：Linux

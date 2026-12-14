@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setCurlTimeout 的调用。
+// 功能：实现 continueTimeout：执行同步、等待或加解锁操作；调用 CarbitECSDK::NetworkOTA::continueTimeout、setCurlTimeout，返回处理结果。
 // 名称：continueTimeout
 // 地址：0x133da8
 // 组件：libECSDK.so

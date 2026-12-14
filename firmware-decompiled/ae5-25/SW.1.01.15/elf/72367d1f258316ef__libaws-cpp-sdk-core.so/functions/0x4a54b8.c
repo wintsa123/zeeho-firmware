@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：将内部签名方案枚举映射为 TLS 16 位 IANA SignatureScheme 值
 // 名称：FUN_004a54b8
 // 地址：0x4a54b8
 // 组件：libaws-cpp-sdk-core.so

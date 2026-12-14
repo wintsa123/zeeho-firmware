@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2d、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __aeabi_l2d、FUN_001bbd7c、std::__cxx11::ostringstream::ostringstream、__assert_fail、str，使用字符串 "Value is not convertible to double."，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001bd988
 // 地址：0x1bd988
 // 组件：libalibabacloud-oss-cpp-sdk.so

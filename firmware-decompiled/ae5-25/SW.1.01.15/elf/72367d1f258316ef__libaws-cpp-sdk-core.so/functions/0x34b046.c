@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook、_M_inc_size 的调用。
+// 功能：list<Array<uchar>>::_M_insert(pos, const Array&)：用 _List_node_base::_M_hook 把新节点挂到 pos 之前，并递增链表大小。
 // 名称：_M_insert<Aws::Utils::Array<unsigned_char>const&>
 // 地址：0x34b046
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_nr_ns、lock_get_status 的调用。
+// 功能：/proc/locks 的单条锁 show 回调：取当前锁条目，若其 fl_nspid 为空或 pid 在命名空间可见，则调用 lock_get_status 打印主锁（使用 seq private 的计数 +8/+0xc 和标签 DAT_c07556d8），再遍历该锁的阻塞链（+0x14），以标签 DAT_c0756b44 逐个打印等待中的锁，返回 0
 // 名称：locks_show
 // 地址：0xc04bed2c
 // 组件：Linux

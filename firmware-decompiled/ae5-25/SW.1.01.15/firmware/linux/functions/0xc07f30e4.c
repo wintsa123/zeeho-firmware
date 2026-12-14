@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、register_pernet_device 的调用。
+// 功能：初始化 SIT IPv6-in-IPv4 隧道驱动：打印信息、注册 pernet 子系统、登记 IPv4 隧道协议类型 10 和 2、注册 rtnl_link 操作，失败时回滚。
 // 名称：sit_init
 // 地址：0xc07f30e4
 // 组件：Linux

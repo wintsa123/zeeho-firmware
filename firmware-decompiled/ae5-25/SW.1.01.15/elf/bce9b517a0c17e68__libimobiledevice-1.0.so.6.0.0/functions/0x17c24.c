@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_get_device、strdup 的调用。
+// 功能：实现 idevice_new_with_options：初始化、分配或创建对象并建立所需关联；调用 usbmuxd_get_device、malloc、strdup、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：idevice_new_with_options
 // 地址：0x17c24
 // 组件：libimobiledevice-1.0.so.6.0.0

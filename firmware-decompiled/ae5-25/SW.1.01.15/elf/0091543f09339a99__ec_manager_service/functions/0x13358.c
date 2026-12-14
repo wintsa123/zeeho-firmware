@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：ECManagerStateMachine 析构函数：析构状态机构建的状态记录树与循环链表（逐个释放节点内字符串并删除节点）、释放五个状态句柄，并释放基类 StateMachine 的成员句柄。
 // 名称：FUN_00013358
 // 地址：0x13358
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 3。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e3813e、FUN_ram_02e38198、FUN_ram_02e3857c，使用字符串 "[Disp][%s:%d] DMIX%d, Layer %d, LayerMode %d,…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e37834
 // 地址：0x2e37834
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、__local_bh_enable_ip 的调用。
+// 功能：实现 xmit_delivery_enabled_frames：处理相关业务逻辑；调用 rtw_end_of_queue_search、__local_bh_enable_ip、rtw_hal_xmitframe_enqueue、rtw_tim_map_clear、_update_beacon，使用字符串 "xmit_delivery_enabled_frames"，并访问全局量 LAB_00059b5a，根据条件分支处理。
 // 名称：xmit_delivery_enabled_frames
 // 地址：0x59b1c
 // 组件：8821cs.ko

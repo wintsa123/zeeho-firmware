@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cgroup 离线回调：关中断遍历该 blkcg 的 blkg 链表并逐个 blkg_destroy。
 // 名称：blkcg_css_offline
 // 地址：0xc052a518
 // 组件：Linux

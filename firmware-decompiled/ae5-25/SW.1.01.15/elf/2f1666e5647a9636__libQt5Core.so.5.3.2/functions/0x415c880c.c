@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QStateMachinePrivate::enterStates。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_414cbacc，读写参数对象字段。
 // 名称：FUN_415c880c
 // 地址：0x415c880c
 // 组件：libQt5Core.so.5.3.2

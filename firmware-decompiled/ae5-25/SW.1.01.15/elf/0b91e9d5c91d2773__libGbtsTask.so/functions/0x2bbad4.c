@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spp_get_channel_by_connect、__android_log_print 的调用。
+// 功能：实现 socket_on_spp_data：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、spp_get_channel_by_connect、__android_log_print、write，使用字符串 "sppdataind spp_id:%d,channel:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：socket_on_spp_data
 // 地址：0x2bbad4
 // 组件：libGbtsTask.so

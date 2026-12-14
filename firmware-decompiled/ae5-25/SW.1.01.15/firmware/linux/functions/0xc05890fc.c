@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的释放路径（dma_release_from_contiguous），调用 cma_release。
+// 功能：归还此前从 CMA 区域分配的连续内存页面。
 // 名称：dma_release_from_contiguous
 // 地址：0xc05890fc
 // 组件：Linux

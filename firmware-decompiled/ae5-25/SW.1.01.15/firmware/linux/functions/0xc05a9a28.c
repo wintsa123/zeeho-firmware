@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：分区获取未映射区域：调用主设备 mtd_get_unmapped_area 并调整返回地址偏移。
 // 名称：part_get_unmapped_area
 // 地址：0xc05a9a28
 // 组件：Linux

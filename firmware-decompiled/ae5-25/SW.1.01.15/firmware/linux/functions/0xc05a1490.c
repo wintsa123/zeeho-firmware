@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk 的调用。
+// 功能：打印 sd 命令结果：在设备名前缀后输出命令名、hostbyte 与 driverbyte。
 // 名称：sd_print_result
 // 地址：0xc05a1490
 // 组件：Linux

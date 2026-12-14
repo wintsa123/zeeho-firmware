@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_version、X509_get_signature_nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0002f074、SSL_version、X509_get_signature_nid、OPENSSL_sk_num、OPENSSL_sk_value，操作全局量 LAB_00051922、LAB_00051918，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00051608
 // 地址：0x51608
 // 组件：libssl.so.1.1

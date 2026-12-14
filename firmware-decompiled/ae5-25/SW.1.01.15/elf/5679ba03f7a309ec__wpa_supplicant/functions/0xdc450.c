@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调整已分配内存的大小、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000204c8、d、FUN_000d9f20、realloc、memcpy，使用字符串 "nl80211: Add own interface ifindex %d (ifidx_…"，并访问全局量 LAB_000da744，根据条件分支处理。
 // 名称：FUN_000dc450
 // 地址：0xdc450
 // 组件：wpa_supplicant

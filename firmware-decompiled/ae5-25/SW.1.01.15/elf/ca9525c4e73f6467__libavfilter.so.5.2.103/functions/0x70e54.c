@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_copy_props、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007a260、av_frame_copy_props、CARRY4、memcpy、memset，操作全局量 DAT_0008e1b0、DAT_0008e1b4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00070e54
 // 地址：0x70e54
 // 组件：libavfilter.so.5.2.103

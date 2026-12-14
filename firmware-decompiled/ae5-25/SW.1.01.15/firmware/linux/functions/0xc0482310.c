@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 anon_vma_clone、kmem_cache_alloc 的调用。
+// 功能：fork 时为子 VMA 构建独立 anon_vma：若父 VMA 有 anon_vma，先 anon_vma_clone 复制链，再创建子 anon_vma 并把父 anon_vma 挂到其 child 链，设置子 VMA 的 anon_vma；失败回滚。
 // 名称：anon_vma_fork
 // 地址：0xc0482310
 // 组件：Linux

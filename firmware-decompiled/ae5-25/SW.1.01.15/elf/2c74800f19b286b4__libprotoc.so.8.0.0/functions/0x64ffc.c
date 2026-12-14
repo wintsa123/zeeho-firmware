@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnderscoresToCamelCase_abi_cxx11_、memcpy 的调用。
+// 功能：实现 GenerateMethodSignature：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateMethodSignature、std::tuple<std::__cxx11::string&&>,std::tuple<>>、UnderscoresToCamelCase_abi_cxx11_、memcpy、operator_delete，使用字符串 "abstract"，并访问全局量 DAT_000880e8…
 // 名称：GenerateMethodSignature
 // 地址：0x64ffc
 // 组件：libprotoc.so.8.0.0

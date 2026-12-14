@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、skb_copy_bits 的调用。
+// 功能：ESP输入第二阶段：校验ICV结果，验证并剥离填充/ESP尾与认证数据，更新xfrm状态统计并返回错误码。
 // 名称：esp_input_done2
 // 地址：0xc0685cec
 // 组件：Linux

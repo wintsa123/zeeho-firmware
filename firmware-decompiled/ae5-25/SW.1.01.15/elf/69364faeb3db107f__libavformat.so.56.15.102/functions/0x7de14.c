@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avformat_new_stream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl32、avformat_new_stream、FUN_0007d9e4、FUN_0007d200、avio_rb32，使用字符串 "Nr. of packets in packet index for stream ind…"，并访问全局量 LAB_0007dea4，根据条件分支处理。
 // 名称：FUN_0007de14
 // 地址：0x7de14
 // 组件：libavformat.so.56.15.102

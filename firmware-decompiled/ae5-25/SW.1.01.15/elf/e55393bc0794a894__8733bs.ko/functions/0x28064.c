@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_hal_macid_drop 的调用。
+// 功能：实现 rtw_sta_mstatus_disc_rpt：处理相关业务逻辑；调用 printk、s、rtw_hal_macid_drop、rtw_hal_set_FwMediaStatusRpt_single_cmd、rtw_hal_macid_wakeup，使用字符串 "shared"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sta_mstatus_disc_rpt
 // 地址：0x28064
 // 组件：8733bs.ko

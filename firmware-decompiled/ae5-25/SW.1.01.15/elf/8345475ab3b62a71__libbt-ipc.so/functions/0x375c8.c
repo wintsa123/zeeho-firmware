@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、a2dp_sink_get_samplerate 的调用。
+// 功能：获取 A2DP 采样率编码：44100Hz 返回 2、48000Hz 返回 3、其他返回 0xff。
 // 名称：BTAudioMgr_getA2dpSampleRate
 // 地址：0x375c8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLAttribute::Name、XMLUtil::StringEqual 的调用。
+// 功能：沿元素属性链表用 XMLUtil::StringEqual 比较属性名，返回命中的 XMLAttribute，链表结束则返回空指针。
 // 名称：FindAttribute
 // 地址：0x3880fe
 // 组件：libaws-cpp-sdk-core.so

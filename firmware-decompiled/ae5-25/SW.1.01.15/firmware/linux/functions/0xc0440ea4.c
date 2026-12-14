@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 0x28 处的函数指针间接调用。
+// 功能：线程化 IRQ 完成时按需解除屏蔽：若未被强制屏蔽且描述符处于 masked 状态则执行 unmask_irq
 // 名称：unmask_threaded_irq
 // 地址：0xc0440ea4
 // 组件：Linux

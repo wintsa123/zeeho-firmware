@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00077a84、FUN_000204c8、Methods、FUN_00077bbc，使用字符串 "WPS: * Selected Registrar Config Methods (%x…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00077f2c
 // 地址：0x77f2c
 // 组件：wpa_supplicant

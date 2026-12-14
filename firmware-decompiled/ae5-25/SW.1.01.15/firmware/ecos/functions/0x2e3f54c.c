@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar2 偏移 2 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02e3afc4、FUN_ram_02e3b234，使用字符串 "[Disp][%s:%d] Invalid VPP ID = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e3f54c
 // 地址：0x2e3f54c
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_wps_ie、rtw_get_p2p_ie 的调用。
+// 功能：实现 rtw_cfg80211_set_mgnt_wpsp2pie：设置、写入或发送数据；调用 rtw_get_wps_ie、rtw_get_p2p_ie、printk、_rtw_mfree、_rtw_malloc，使用字符串 "%s%sRTW: %s, ielen=%d "，并访问全局量 LAB_00080cd2，根据条件分支处理。
 // 名称：rtw_cfg80211_set_mgnt_wpsp2pie
 // 地址：0x80ad0
 // 组件：8733bs.ko

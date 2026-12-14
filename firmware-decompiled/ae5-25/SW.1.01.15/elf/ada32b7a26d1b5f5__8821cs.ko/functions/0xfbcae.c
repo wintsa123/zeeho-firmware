@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、printk 的调用。
+// 功能：实现 _iqk_iqk_fail_report_8821c：处理相关业务逻辑；调用 odm_read_4byte、printk，使用字符串 "%s%sRTW: [RF] [IQK] please check S%d RXIQK "，并访问全局量 LAB_000fbcda，根据条件分支处理。
 // 名称：_iqk_iqk_fail_report_8821c
 // 地址：0xfbcae
 // 组件：8821cs.ko

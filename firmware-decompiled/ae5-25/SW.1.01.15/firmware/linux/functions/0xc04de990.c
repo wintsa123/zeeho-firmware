@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_request 的调用。
+// 功能：背景请求队列限流：比较背景请求数与 max_background 上限，逐个取出 bg_queue 节点，置 FR_PENDING/FR_SENT 状态、递增请求序号并调用 queue_request 下发。
 // 名称：flush_bg_queue
 // 地址：0xc04de990
 // 组件：Linux

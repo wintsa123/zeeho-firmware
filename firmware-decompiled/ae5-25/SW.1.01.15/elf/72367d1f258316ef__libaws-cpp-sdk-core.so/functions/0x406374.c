@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回 array_list 的当前元素个数，同时校验零初始化或结构有效。
 // 名称：FUN_00406374
 // 地址：0x406374
 // 组件：libaws-cpp-sdk-core.so

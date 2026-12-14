@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：处理 MSG_ZEROCOPY 发送失败：若 skb 带 SKBTX_DEV_ZEROCOPY 标志，调用 ubuf_info 回调通知 zerocopy 完成并清除标志。
 // 名称：skb_tx_error
 // 地址：0xc061cc18
 // 组件：Linux

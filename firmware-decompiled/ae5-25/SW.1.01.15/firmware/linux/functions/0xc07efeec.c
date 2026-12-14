@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、register_netdevice_notifier 的调用。
+// 功能：初始化 IGMP 多播子系统：注册 pernet 子系统和网络设备通知器，失败时注销已注册项。
 // 名称：igmp_mc_init
 // 地址：0xc07efeec
 // 组件：Linux

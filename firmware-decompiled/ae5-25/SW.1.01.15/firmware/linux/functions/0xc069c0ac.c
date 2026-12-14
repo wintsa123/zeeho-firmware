@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、kfree_skb 的调用。
+// 功能：IPv6 输入处理：校验路由/策略、提取上层头、分发 raw/icmp/tcp/udp 或本地交付。
 // 名称：ip6_input_finish
 // 地址：0xc069c0ac
 // 组件：Linux

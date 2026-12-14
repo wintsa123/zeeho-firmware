@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：清空各 CPU 的 backlog 输入队列：在关中断下遍历 input_pkt_queue 残留 skb 并逐个 kfree_skb，复位 queued 计数与队列头，用于 CPU 下线或设备注销清理。
 // 名称：flush_backlog
 // 地址：0xc0624adc
 // 组件：Linux

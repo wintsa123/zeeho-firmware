@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__alloc_skb 的调用。
+// 功能：实现 cfg80211_tdls_oper_request：处理相关业务逻辑；调用 software_udf、__alloc_skb、genlmsg_put、nla_put、netlink_broadcast，使用字符串 "include/net/genetlink.h"，并访问全局量 LAB_0001ca00，根据条件分支处理。
 // 名称：cfg80211_tdls_oper_request
 // 地址：0x1c944
 // 组件：cfg80211.ko

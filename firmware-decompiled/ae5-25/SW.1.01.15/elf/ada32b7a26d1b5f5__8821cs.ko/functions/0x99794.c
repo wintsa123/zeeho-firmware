@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_macid_is_used、_rtw_memcmp 的调用。
+// 功能：实现 rtw_set_rts_bw：设置、写入或发送数据；调用 rtw_macid_is_used、_rtw_memcmp、printk、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: %s connect_to_8812=%d,enable=%u "，并访问全局量 LAB_00099820，根据条件分支处理。
 // 名称：rtw_set_rts_bw
 // 地址：0x99794
 // 组件：8821cs.ko

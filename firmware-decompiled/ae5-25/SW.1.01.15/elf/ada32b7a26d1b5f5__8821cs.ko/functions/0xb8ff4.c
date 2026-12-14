@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtw_halmac_write_logical_efuse_map：设置、写入或发送数据；读写参数对象字段，使用常量 0xcdc、0x128。
 // 名称：rtw_halmac_write_logical_efuse_map
 // 地址：0xb8ff4
 // 组件：8821cs.ko

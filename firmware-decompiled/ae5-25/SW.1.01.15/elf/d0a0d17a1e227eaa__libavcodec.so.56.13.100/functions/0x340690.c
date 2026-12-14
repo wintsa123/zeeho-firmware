@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_set_pkt_pos、av_frame_set_pkt_duration 的调用。
+// 功能：实现 thunk_FUN_00340468：处理相关业务逻辑；调用 av_frame_set_pkt_pos、av_frame_set_pkt_duration、av_frame_set_pkt_size、av_packet_get_side_data、av_frame_new_side_data，使用字符串 "Too many channels: %d. "，并访问全局量 UNK_0056a438，根据条件分支处理。
 // 名称：thunk_FUN_00340468
 // 地址：0x340690
 // 组件：libavcodec.so.56.13.100

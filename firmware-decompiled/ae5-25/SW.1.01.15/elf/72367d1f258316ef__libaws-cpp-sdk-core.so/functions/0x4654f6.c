@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_thread_is_callers_thread 的调用。
+// 功能：停止 socket 接受连接并等待接受循环退出
 // 名称：aws_socket_stop_accept
 // 地址：0x4654f6
 // 组件：libaws-cpp-sdk-core.so

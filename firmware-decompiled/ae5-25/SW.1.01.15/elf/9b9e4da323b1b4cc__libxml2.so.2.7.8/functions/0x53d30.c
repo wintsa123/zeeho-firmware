@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、htmlTagLookup 的调用。
+// 功能：实现 htmlParseElement：解析输入并执行相应处理流程；调用 FUN_00050c10、FUN_00053344、xmlNextChar、htmlTagLookup、xmlStrEqual，使用字符串 "htmlParseElement: context error "，并访问全局量 LAB_00053ed8，根据条件分支处理。
 // 名称：htmlParseElement
 // 地址：0x53d30
 // 组件：libxml2.so.2.7.8

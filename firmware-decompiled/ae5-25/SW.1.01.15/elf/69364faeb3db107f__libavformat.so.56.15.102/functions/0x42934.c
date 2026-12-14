@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、ffurl_close 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 SBORROW4、FUN_0002d894、ffurl_close、av_log、av_gettime_relative，使用字符串 "No longer receiving playlist %d "，并访问全局量 LAB_00042a26，根据条件分支处理。
 // 名称：FUN_00042934
 // 地址：0x42934
 // 组件：libavformat.so.56.15.102

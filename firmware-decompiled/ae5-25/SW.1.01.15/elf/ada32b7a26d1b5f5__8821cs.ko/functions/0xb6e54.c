@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：实现 _halmac_mutex_unlock：执行同步、等待或加解锁操作；调用 mutex_unlock，返回处理结果。
 // 名称：_halmac_mutex_unlock
 // 地址：0xb6e54
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回 std::thread::id→std::thread 哈希表的桶映射仿函数 ModRangeHash 引用，用于把哈希值映射到桶索引。
 // 名称：_M_h2
 // 地址：0x3d4d60
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_map_create 的调用。
+// 功能：实现 __D_conf_init：初始化、分配或创建对象并建立所需关联；调用 direct_map_create，操作全局量 LAB_000163d0_1、LAB_000163b4_1，读写参数对象字段。
 // 名称：__D_conf_init
 // 地址：0x16470
 // 组件：libdirect-1.6.so.0.3.0

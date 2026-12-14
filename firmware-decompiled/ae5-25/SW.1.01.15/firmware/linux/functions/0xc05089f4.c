@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ahash_restore_req 的调用。
+// 功能：默认 ahash finup 第二阶段完成回调：异步返回后恢复请求并调用用户保存的完成回调。
 // 名称：ahash_def_finup_done2
 // 地址：0xc05089f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::event、QFutureInterfaceBase::isPaused 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QFutureWatcherBase::event、QObject::event、QFutureInterfaceBase::isPaused、FUN_414de764、QListData::append，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：event
 // 地址：0x414de670
 // 组件：libQt5Core.so.5.3.2

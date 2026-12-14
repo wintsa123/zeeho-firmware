@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、tick_setup_oneshot 的调用。
+// 功能：初始化该 CPU 的 tick_device：首次启动时设置基准时钟与周期，后续替换时按当前模式选择 oneshot 或 periodic 配置。
 // 名称：tick_setup_device.constprop.0
 // 地址：0xc044eb94
 // 组件：Linux

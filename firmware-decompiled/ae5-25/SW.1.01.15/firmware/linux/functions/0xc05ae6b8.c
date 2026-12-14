@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_write_subpage_hwecc），调用 __udivsi3、mtd_ooblayout_set_eccbytes。
+// 功能：硬件 ECC 子页写：按请求偏移和长度再次计算 ECC 并写入 OOB，修正 ECC 位置后调用芯片 write_page 写子页。
 // 名称：nand_write_subpage_hwecc
 // 地址：0xc05ae6b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_init_registrypriv_dev_network、rtw_update_registrypriv_dev_network 的调用。
+// 功能：实现 rtw_init_default_value：初始化、分配或创建对象并建立所需关联；调用 rtw_init_registrypriv_dev_network、rtw_update_registrypriv_dev_network、rtw_hal_def_value_init、ATOMIC_READ、ATOMIC_SET，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_init_default_value
 // 地址：0x6b238
 // 组件：8821cs.ko

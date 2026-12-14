@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar4 + 0xc 处的函数指针间接调用。
+// 功能：实现 _M_release_buffers：清理、释放相关资源或注销对象；调用 std::pmr::monotonic_buffer_resource::_M_release_buffers，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_release_buffers
 // 地址：0x41d28df4
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00094850、_gfortran_generate_error、FUN_0009cb70、FUN_0009cb3c、CARRY4，使用字符串 "Comma in formatted numeric read."，并访问全局量 LAB_00094922，根据条件分支处理。
 // 名称：FUN_000948bc
 // 地址：0x948bc
 // 组件：libgfortran.so.5.0.0

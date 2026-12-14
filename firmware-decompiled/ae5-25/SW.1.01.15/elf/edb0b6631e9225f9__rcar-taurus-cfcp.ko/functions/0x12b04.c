@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head 的调用。
+// 功能：实现 cfcp_device_uart_init：初始化、分配或创建对象并建立所需关联；调用 __init_waitqueue_head，使用字符串 "&hd_dev->tx_wait_q"，读写参数对象字段。
 // 名称：cfcp_device_uart_init
 // 地址：0x12b04
 // 组件：rcar-taurus-cfcp.ko

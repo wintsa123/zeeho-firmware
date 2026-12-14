@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00013114、FUN_000144c0、FUN_000132b0、FUN_00017bd0、puts，使用字符串 "\rConnection to wpa_supplicant re-established"，并访问全局量 DAT_00032208，根据条件分支处理。
 // 名称：FUN_0001454c
 // 地址：0x1454c
 // 组件：wpa_cli

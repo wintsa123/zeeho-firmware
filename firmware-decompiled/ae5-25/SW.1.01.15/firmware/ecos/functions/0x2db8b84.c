@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x224 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dc9352、FUN_ram_02e6869e、SOBJ_CloseSource、s、FUN_ram_02d10b6c，使用字符串 "[PE FILE ERR] Call SOBJ_CloseSource() Fail at…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db8b84
 // 地址：0x2db8b84
 // 组件：eCos

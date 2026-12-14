@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::type、QVariant::userType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::type、QVariant::userType、QVariant::constData、QVariant::convert、FUN_414dabe4，使用字符串 "@Rect("，并访问全局量 LAB_4156bf1e，按多分支选择处理路径。
 // 名称：FUN_4156bc2a
 // 地址：0x4156bc2a
 // 组件：libQt5Core.so.5.3.2

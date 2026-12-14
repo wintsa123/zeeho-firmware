@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pop_front 的调用。
+// 功能：std::queue<DirectoryEntry>::pop：调用底层 deque::pop_front 弹出队首元素。
 // 名称：pop
 // 地址：0x343abe
 // 组件：libaws-cpp-sdk-core.so

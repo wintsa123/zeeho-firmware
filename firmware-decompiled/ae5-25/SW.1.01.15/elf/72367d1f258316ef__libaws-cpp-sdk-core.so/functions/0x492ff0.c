@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：先按私钥长度分配输出缓冲，再对输入摘要调用 s2n_pkey_sign 完成签名，必要时先建立 EVP 摘要上下文
 // 名称：FUN_00492ff0
 // 地址：0x492ff0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、setattr_copy 的调用。
+// 功能：处理 proc 条目的 chmod/chown 等属性修改：setattr_prepare 校验权限，成功后 setattr_copy 把新属性复制到 inode，__mark_inode_dirty(inode,7) 标记脏，并把 mode/uid/gid 回写到 proc_dir_entry 的 +4/+0xc/+0x10 字段；返回 setattr_prepare 的结果。
 // 名称：proc_notify_change
 // 地址：0xc04c6bf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_ref_count_release 的调用。
+// 功能：释放连接管理器工作对象：断言待释放连接链表与完成链表均为空、manager 非空，然后释放一次 manager 引用计数。
 // 名称：FUN_00425f40
 // 地址：0x425f40
 // 组件：libaws-cpp-sdk-core.so

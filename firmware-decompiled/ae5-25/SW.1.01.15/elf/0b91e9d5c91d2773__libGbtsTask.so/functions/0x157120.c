@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObexUtilPutRequestEx、CsrPmemFree 的调用。
+// 功能：实现 CsrBtOpcPutHeaderReqHandler：设置、写入或发送数据；调用 ObexUtilPutRequestEx、CsrPmemFree、__stack_chk_fail，操作全局量 DAT_00156cf5、DAT_00156ca5，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtOpcPutHeaderReqHandler
 // 地址：0x157120
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_from_iter、csum_and_copy_from_iter 的调用。
+// 功能：IP getfrag 回调：从用户 iovec 迭代器读取一段数据写入 skb 片，按有无校验和分别调用普通拷贝或校验和拷贝。
 // 名称：ip_generic_getfrag
 // 地址：0xc065632c
 // 组件：Linux

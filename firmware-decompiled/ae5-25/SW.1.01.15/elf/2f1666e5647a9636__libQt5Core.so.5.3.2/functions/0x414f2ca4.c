@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale::system、QLocale::toTime 的调用。
+// 功能：实现 fromString：处理相关业务逻辑；调用 QTime::fromString、QLocale::system、QLocale::toTime、QLocale::QLocale、FUN_414f2878，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：fromString
 // 地址：0x414f2ca4
 // 组件：libQt5Core.so.5.3.2

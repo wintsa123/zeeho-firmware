@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x36 写入 param_5 偏移 0x10d 处的操作。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_00f57fa0、FUN_00f083a8、FUN_00f33de8、FUN_00f32ae8、FUN_00f57ed8，使用字符串 "[CFCP] %s.L%d protocol_send_pack_data_again "，并访问全局量 DAT_00f5f7e8，根据条件分支处理。
 // 名称：FUN_00f32ef0
 // 地址：0xf32ef0
 // 组件：U-Boot

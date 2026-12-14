@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_samples_get_buffer_size 的调用。
+// 功能：实现 av_samples_fill_arrays：处理相关业务逻辑；调用 av_sample_fmt_is_planar、av_samples_get_buffer_size、SBORROW4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_samples_fill_arrays
 // 地址：0x2e804
 // 组件：libavutil.so.54.15.100

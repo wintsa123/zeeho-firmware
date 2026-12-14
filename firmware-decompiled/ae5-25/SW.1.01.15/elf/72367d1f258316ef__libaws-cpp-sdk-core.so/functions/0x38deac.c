@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset 的调用。
+// 功能：释放 EVP_CIPHER_CTX 等 OpenSSL 资源并清零指针，完成析构清理。
 // 名称：Cleanup
 // 地址：0x38deac
 // 组件：libaws-cpp-sdk-core.so

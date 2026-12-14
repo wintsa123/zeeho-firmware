@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List_iterator 的调用。
+// 功能：将 list 的 const_iterator 通过其结点指针转换为普通迭代器。
 // 名称：_M_const_cast
 // 地址：0xcb64e
 // 组件：libtesting-resources.so

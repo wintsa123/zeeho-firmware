@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ns_get_path 的调用。
+// 功能：ns_get_path 带重试封装：循环调用 ns_ops->get(param_2) 取命名空间引用(返回 0 则 -ENOENT)，再调用 __ns_get_path 生成 nsfs path；若返回 -EAGAIN(-0xb) 就重新取引用并重试，其他结果直接返回。
 // 名称：ns_get_path
 // 地址：0xc04af14c
 // 组件：Linux

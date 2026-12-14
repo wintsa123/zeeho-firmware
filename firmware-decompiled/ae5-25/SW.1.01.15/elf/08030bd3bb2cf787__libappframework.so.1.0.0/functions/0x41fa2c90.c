@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __system_properties_init、QMessageLogger::debug 的调用。
+// 功能：初始化 Android 系统属性接口：调用 __system_properties_init，失败时以 [ServiceManager] 标签输出错误日志。
 // 名称：initial
 // 地址：0x41fa2c90
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：XML 结果转换函数：将 HTTP Outcome 移动成 AmazonWebServiceResult<XmlDocument> 的 Outcome。
 // 名称：FUN_0039d720
 // 地址：0x39d720
 // 组件：libaws-cpp-sdk-core.so

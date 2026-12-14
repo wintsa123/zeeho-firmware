@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::SkipWhiteSpace、Name 的调用。
+// 功能：循环跳过空白并解析起始标签中的属性名值对，通过 Attribute::ParseDeep 读取并链入属性链表；遇到 '>' 或 '/>' 返回后续位置，重复属性或非法字符则 SetError 并返回空。
 // 名称：ParseAttributes
 // 地址：0x38890a
 // 组件：libaws-cpp-sdk-core.so

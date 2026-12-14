@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::function::operator_cast_to_bool 的调用。
+// 功能：HTTP 头块结束回调：若用户注册了 onIncomingHeaderBlockDone，则以 HttpStream 与 header_block 参数调用。
 // 名称：s_onIncomingHeaderBlockDone
 // 地址：0x3f6894
 // 组件：libaws-cpp-sdk-core.so

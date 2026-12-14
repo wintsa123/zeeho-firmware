@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：为设备创建对应的 attribute container class device：分配对象、初始化 device、命名并加入 klist，可走自定义回调。
 // 名称：attribute_container_add_device
 // 地址：0xc0587c90
 // 组件：Linux

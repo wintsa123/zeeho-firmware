@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：mem_lseek：/proc/pid/mem 的 llseek 实现；SEEK_SET 直接写入 64 位位置，SEEK_CUR 在现有位置基础上累加偏移并处理进位，其他 whence 返回 -EINVAL。
 // 名称：mem_lseek
 // 地址：0xc04c3fd0
 // 组件：Linux

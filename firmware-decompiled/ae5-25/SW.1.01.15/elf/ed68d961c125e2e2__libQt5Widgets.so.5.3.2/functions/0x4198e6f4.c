@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEventTransitionPrivate::QEventTransitionPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QEventTransitionPrivate::QEventTransitionPrivate，操作全局量 PTR_FUN_4198e868_1_41a2fbe0，返回处理结果。
 // 名称：FUN_4198e6f4
 // 地址：0x4198e6f4
 // 组件：libQt5Widgets.so.5.3.2

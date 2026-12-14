@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、sysfs_remove_link 的调用。
+// 功能：删除设备邻接关系的 sysfs 链接：按方向拼接 upper_%s 或 lower_%s 名称，调用 sysfs_remove_link 移除对应链接。
 // 名称：netdev_adjacent_sysfs_del
 // 地址：0xc0625dfc
 // 组件：Linux

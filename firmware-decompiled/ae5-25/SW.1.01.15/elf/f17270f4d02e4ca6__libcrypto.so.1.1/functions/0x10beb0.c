@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_key_length、EVP_CIPHER_iv_length 的调用。
+// 功能：实现 EVP_BytesToKey：处理相关业务逻辑；调用 EVP_CIPHER_key_length、EVP_CIPHER_iv_length、OPENSSL_die、EVP_MD_CTX_new、EVP_DigestInit_ex，使用字符串 "assertion failed: nkey <= EVP_MAX_KEY_LENGTH"，并访问全局量 LAB_0010bf6e，根据条件分支处理。
 // 名称：EVP_BytesToKey
 // 地址：0x10beb0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::resize、PrintUnknownFields 的调用。
+// 功能：实现 PrintUnknownFields：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::PrintUnknownFields、std::__cxx11::string::resize、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：PrintUnknownFields
 // 地址：0x8bfbc
 // 组件：libprotobuf.so.8.0.0

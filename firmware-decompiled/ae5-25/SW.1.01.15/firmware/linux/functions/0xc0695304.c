@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、init_peercred 的调用。
+// 功能：unix 监听：校验流套接字已绑定，设置 backlog 和 TCP_LISTEN 状态，backlog 增大时唤醒等待者。
 // 名称：unix_listen
 // 地址：0xc0695304
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、__xmlErrEncoding 的调用。
+// 功能：实现 xmlStringCurrentChar：处理相关业务逻辑；调用 FUN_00034040、snprintf、__xmlErrEncoding，使用字符串 "Char 0x%X out of allowed range "，并访问全局量 LAB_000349c2，根据条件分支处理。
 // 名称：xmlStringCurrentChar
 // 地址：0x34900
 // 组件：libxml2.so.2.9.4

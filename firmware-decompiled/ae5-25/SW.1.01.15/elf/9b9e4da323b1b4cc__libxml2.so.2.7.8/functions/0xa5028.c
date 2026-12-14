@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathCompiledEval、xmlXPathIsNaN 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlXPathCompiledEval、xmlXPathIsNaN、xmlXPathFreeObject、FUN_000a4d6c，操作全局量 LAB_000a5042、LAB_000a5082，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000a5028
 // 地址：0xa5028
 // 组件：libxml2.so.2.7.8

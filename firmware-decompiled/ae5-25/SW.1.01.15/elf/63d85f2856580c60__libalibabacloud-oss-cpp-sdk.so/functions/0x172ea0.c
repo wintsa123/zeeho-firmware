@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 AlibabaCloud::OSS::OssClient::UploadPartCopyCallable。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0017f40a、FUN_00173b14、FUN_00173b2a、FUN_0017f422，返回处理结果。
 // 名称：FUN_00172ea0
 // 地址：0x172ea0
 // 组件：libalibabacloud-oss-cpp-sdk.so

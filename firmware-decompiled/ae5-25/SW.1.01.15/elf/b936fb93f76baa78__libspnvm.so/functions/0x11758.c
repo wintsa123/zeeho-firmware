@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 SP_NVM_Init_Section_DMem：初始化、分配或创建对象并建立所需关联；调用 GL_SemaphoreTake、FUN_00010bf0、FUN_00010e8c、GL_SemaphoreGive、__android_log_print，使用字符串 "PFC_NVM"，根据条件分支处理，读写参数对象字段。
 // 名称：SP_NVM_Init_Section_DMem
 // 地址：0x11758
 // 组件：libspnvm.so

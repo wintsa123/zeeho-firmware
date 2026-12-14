@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_max_le_mtu、l2cap_reserve_packet_buffer 的调用。
+// 功能：构造并发送 GATT Prepare Write(0x16) 请求：写入目标句柄、偏移和分片值，按 L2CAP LE MTU 限制数据长度。
 // 名称：FUN_00071c08
 // 地址：0x71c08
 // 组件：libbt-ipc.so

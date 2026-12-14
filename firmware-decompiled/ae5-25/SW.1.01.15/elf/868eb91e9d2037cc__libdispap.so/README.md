@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 133 · 未确认 93 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 88 · 已解释 0 · 剩余疑点 88
+正文 133 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 88 · 已解释 0 · 剩余疑点 88
 
 原件路径 `filesystems/spsdk/lib/libdispap.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~sp。以下功能依据静态注释推断。
+共享库 · DispSrv\_SetUartPort、DispSrv\_SetUartServiceStop、DispSrv\_SetUartServiceStart。以下功能依据静态注释推断。
 
-- [0x15054](functions/0x15054.c) 析构 sp 对象。
-- [0x1506e](functions/0x1506e.c) 析构 sp 对象。
-- [0x15088](functions/0x15088.c) 析构 sp 对象。
+- [0x13774](functions/0x13774.c) 实现 DispSrv\_SetUartPort：设置、写入或发送数据；调用 dispctrl::SPDispControlImpl::DispSrv\_SetUartPort、\_\_android\_log\_print，使用字符串 "\[%s:%d\] Display service is not initialized! "，根据条件分支处理，读写参数对象字段。
+- [0x137c8](functions/0x137c8.c) 实现 DispSrv\_SetUartServiceStop：清理、释放相关资源或注销对象；调用 dispctrl::SPDispControlImpl::DispSrv\_SetUartServiceStop、\_\_android\_log\_print，使用字符串 "\[%s:%d\] Display service is not initialized! "，根据条件分支处理，读写参数对象字段。
+- [0x1381c](functions/0x1381c.c) 实现 DispSrv\_SetUartServiceStart：初始化、分配或创建对象并建立所需关联；调用 dispctrl::SPDispControlImpl::DispSrv\_SetUartServiceStart、\_\_android\_log\_print，使用字符串 "\[%s:%d\] Display service is not initialized! "，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

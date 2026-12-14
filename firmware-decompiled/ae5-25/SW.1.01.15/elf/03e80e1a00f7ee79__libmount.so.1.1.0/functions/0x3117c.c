@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、getpid 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、getpid、fprintf、FUN_00030894、inotify_init1，使用字符串 "me->path"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_0003117c
 // 地址：0x3117c
 // 组件：libmount.so.1.1.0

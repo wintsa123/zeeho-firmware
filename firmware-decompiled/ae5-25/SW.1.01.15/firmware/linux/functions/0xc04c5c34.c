@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mem_open 的调用。
+// 功能：auxv_open：打开 /proc/pid/auxv；proc_mem_open 以模式 9 获取目标 mm 并存入 file->private_data(+0x78)，成功返回 0，失败返回错误码。
 // 名称：auxv_open
 // 地址：0xc04c5c34
 // 组件：Linux

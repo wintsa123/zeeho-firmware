@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme04,void>> 分离：QListData::detach 后深拷贝节点，旧数据引用归零时调 0x169e4e 释放。
 // 名称：detach_helper
 // 地址：0x16a51c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：实现 s2n_sendv_with_offset：用连接偏移 +0xc74 的重入标志保护，调用 FUN_004d84a0 发送 iovec、FUN_00536ee0 记录结果，成功后调用 FUN_004a60e4 收尾；重入或失败返回 -1。
 // 名称：s2n_sendv_with_offset
 // 地址：0x4d89ec
 // 组件：libaws-cpp-sdk-core.so

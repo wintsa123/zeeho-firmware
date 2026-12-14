@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::handle、QPen::brush 的调用。
+// 功能：实现 begin：处理相关业务逻辑；调用 QRasterPaintEngine::begin、QPixmap::handle、FUN_41b7defe、FUN_41b85198、FUN_41b9a97c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：begin
 // 地址：0x41b83224
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pde_subdir_find、HintPreloadData 的调用。
+// 功能：在 proc 父目录中查找并实例化 inode：用 pde_subdir_find 按 dentry 名查找 pde，以原子循环递增 pde+0x40 引用，调用 proc_get_inode 取得 inode，d_set_d_op 设置 proc dentry 操作（DAT_c06d31c0）并 d_add 挂接；pde 不存在返回 -ENOENT，inode 获取失败返回 -ENOMEM。
 // 名称：proc_lookup_de
 // 地址：0xc04c7088
 // 组件：Linux

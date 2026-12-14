@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 mmc_sdio_pre_suspend：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x1dc、0x2dc、0x2f8。
 // 名称：mmc_sdio_pre_suspend
 // 地址：0x17070
 // 组件：mmc_core.ko

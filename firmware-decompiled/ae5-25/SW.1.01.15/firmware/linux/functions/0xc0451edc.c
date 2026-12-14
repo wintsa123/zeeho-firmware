@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：单 CPU 的 smp_call_function_single 实现：目标 CPU 非 0 时发出警告，关闭中断后直接执行回调并返回 0。
 // 名称：smp_call_function_single
 // 地址：0xc0451edc
 // 组件：Linux

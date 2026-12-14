@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、lookup_processor_type 的调用。
+// 功能：ARM 内核启动架构初始化主流程(setup_arch)：读 CP15 主 ID 并 lookup_processor_type 查找处理器描述(找不到 printk 后死循环)，保存处理器回调；根据架构设置 cache 类型与内存策略；初始化 early fixmap/ioremap、early_paging、解析早期启动参数；设置 DMA zone、校验 memblock、建立页表映射、初始化内存管理与页表；分配并填充 meminfo 结构、请求 RAM 资源、初始化 CPU(cpu_init)；最后调用处理器描述中的 init 回调(间接跳转)。
 // 名称：setup_arch
 // 地址：0xc07df540
 // 组件：Linux

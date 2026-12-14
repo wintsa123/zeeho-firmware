@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00013a94。
+// 功能：析构 vtable 0x2a88c 对应的 0x10 字节对象：重设虚表指针，并在 +4 成员非空时调用 operator_delete 释放。
 // 名称：FUN_00015d44
 // 地址：0x15d44
 // 组件：ec_manager_service

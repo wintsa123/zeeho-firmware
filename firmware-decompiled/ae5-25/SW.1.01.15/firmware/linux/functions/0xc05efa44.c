@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、mod_delayed_work_on 的调用。
+// 功能：执行喂狗：计算超时与下一次喂狗间隔，必要时调用 ops->ping 或回退到 start 回调触发硬件，并重新调度 delayed work 或安排停止。
 // 名称：__watchdog_ping
 // 地址：0xc05efa44
 // 组件：Linux

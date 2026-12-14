@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造执行外部进程获取凭据的提供器共享对象，返回其 shared_ptr。
 // 名称：MakeShared<Aws::Auth::ProcessCredentialsProvider>
 // 地址：0x3af082
 // 组件：libaws-cpp-sdk-core.so

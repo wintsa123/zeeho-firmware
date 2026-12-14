@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、uuid_to_str 的调用。
+// 功能：实现 CsrBtRsccAppHandleRsccPrim：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、memset、uuid_to_str，使用字符串 "BT_GATT_REGISTER_CFM gattId:0x%x resultcode:%…"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtRsccAppHandleRsccPrim
 // 地址：0x2cd838
 // 组件：libGbtsTask.so

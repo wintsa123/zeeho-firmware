@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把负/正 dentry 加入 dcache 哈希并关联 inode：调用 __d_lookup_done 结束并行查找、d_flags_for_inode 设类型，然后 __d_instantiate（若 inode 非空）；供文件系统 lookup 返回。
 // 名称：d_add
 // 地址：0xc04a03a0
 // 组件：Linux

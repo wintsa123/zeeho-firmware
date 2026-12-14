@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000170d6、operator_new、std::__detail::_List_node_base::_M_hook、FUN_000170e6，读写参数对象字段。
 // 名称：FUN_0001a02c
 // 地址：0x1a02c
 // 组件：libservice_framework_2_0.so.1.0.4

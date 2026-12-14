@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、update_rq_clock_part_0 的调用。
+// 功能：尝试唤醒处于指定状态掩码的任务：关中断后校验任务状态，若已在运行队列直接检查抢占，否则 update_rq_clock 后 activate_task 入队、置 on_rq，工作队列任务调用 wq_worker_waking_up，最后 check_preempt_curr 判断抢占。
 // 名称：try_to_wake_up
 // 地址：0xc043416c
 // 组件：Linux

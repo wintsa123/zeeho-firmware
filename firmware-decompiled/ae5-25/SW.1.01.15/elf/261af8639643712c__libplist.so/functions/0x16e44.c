@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_create、node_first_child 的调用。
+// 功能：实现 node_copy_deep：复制、移动或整理数据；调用 node_create、node_first_child、node_next_sibling、node_attach，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：node_copy_deep
 // 地址：0x16e44
 // 组件：libplist.so

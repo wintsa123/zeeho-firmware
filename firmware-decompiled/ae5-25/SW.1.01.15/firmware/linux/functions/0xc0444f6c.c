@@ -1,4 +1,4 @@
-// 功能：功能未能确认；高精度定时器的启动路径（hrtimer_start_range_ns），调用 __remove_hrtimer、timerqueue_add、warn_slowpath_null。
+// 功能：在指定可放宽范围下启动 hrtimer：选择 clock base、计算到期并插入 timerqueue，随后重编程时钟事件
 // 名称：hrtimer_start_range_ns
 // 地址：0xc0444f6c
 // 组件：Linux

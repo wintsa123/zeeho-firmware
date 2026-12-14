@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pool_resource::_M_alloc_pools、_M_find_pool 的调用。
+// 功能：实现 do_allocate：初始化、分配或创建对象并建立所需关联；调用 std::pmr::unsynchronized_pool_resource::do_allocate、__pool_resource::_M_alloc_pools、_M_find_pool、__ctzdi2、LZCOUNT，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：do_allocate
 // 地址：0x41d2a4b8
 // 组件：libstdc++.so.6.0.28

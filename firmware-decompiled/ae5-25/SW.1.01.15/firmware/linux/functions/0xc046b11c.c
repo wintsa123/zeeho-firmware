@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：把 pagevec 中暂存的页加入 LRU：按匿名/文件、活动/非活动及 unevictable 标志选择链表并更新统计。
 // 名称：__pagevec_lru_add_fn
 // 地址：0xc046b11c
 // 组件：Linux

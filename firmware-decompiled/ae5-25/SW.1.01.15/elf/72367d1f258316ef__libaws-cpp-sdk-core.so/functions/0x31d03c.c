@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 iVar1 偏移 0xc 处的操作。
+// 功能：分配并初始化 type=0x20 的空数组节点
 // 名称：cJSON_AS4CPP_CreateArray
 // 地址：0x31d03c
 // 组件：libaws-cpp-sdk-core.so

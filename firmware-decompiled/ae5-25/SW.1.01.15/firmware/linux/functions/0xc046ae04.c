@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、page_cache_prev_hole 的调用。
+// 功能：按访问模式计算预读大小：处理顺序/随机访问、起始与窗口大小，经 page_cache_next_hole 后调用 __do_page_cache_readahead。
 // 名称：ondemand_readahead
 // 地址：0xc046ae04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_VRS_Get、_Unwind_VRS_Set 的调用。
+// 功能：实现 __gxx_personality_v0：中止执行流程或报告断言失败；调用 _Unwind_VRS_Get、_Unwind_VRS_Set、FUN_002357cc、FUN_00235794、abort，操作全局量 LAB_002359c4、LAB_00235a32，按多分支选择处理路径，包含循环遍历。
 // 名称：__gxx_personality_v0
 // 地址：0x235854
 // 组件：libECSDK.so

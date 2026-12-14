@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_openat、restore_nameidata 的调用。
+// 功能：打开内核路径的主入口 do_filp_open：先用 open_flags 设置 f_mode/flags 并启动 path_openat，处理 LOOKUP_RCU 重试，返回 struct file 或错误指针。
 // 名称：do_filp_open
 // 地址：0xc049c568
 // 组件：Linux

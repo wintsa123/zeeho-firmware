@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：处理 ignore_loglevel 启动参数：置位 ignore_loglevel 开关并打印启用提示。
 // 名称：ignore_loglevel_setup
 // 地址：0xc07e34c6
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node、const 的调用。
+// 功能：实现 _M_create_node<char_const(&)[11],std::__cxx11::string_const&>：初始化、分配或创建对象并建立所需关联；调用 char_const、_M_get_node。
 // 名称：_M_create_node<char_const(&)[11],std::__cxx11::string_const&>
 // 地址：0x2ed620
 // 组件：libaws-cpp-sdk-s3.so

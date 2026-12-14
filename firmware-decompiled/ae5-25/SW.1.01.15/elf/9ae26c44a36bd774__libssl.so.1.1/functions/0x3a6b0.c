@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_CTX_set_timeout：执行同步、等待或加解锁操作；根据条件分支处理，返回处理结果。
 // 名称：SSL_CTX_set_timeout
 // 地址：0x3a6b0
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字节是否为 UTF-8 后续字节（0x80–0xBF）。
 // 名称：FUN_000a546a
 // 地址：0xa546a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、if_nametoindex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001b33b0、strtoul、__errno_location、strerror、FUN_001a9198，使用字符串 "Invalid zoneid: %s; %s "，并访问全局量 DAT_003624e0，根据条件分支处理。
 // 名称：FUN_001a9acc
 // 地址：0x1a9acc
 // 组件：libECSDK.so

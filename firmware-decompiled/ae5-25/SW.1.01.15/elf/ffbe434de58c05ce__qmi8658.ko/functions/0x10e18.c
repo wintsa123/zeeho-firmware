@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sensors_classdev_unregister 的调用。
+// 功能：实现 qmi8658_i2c_remove：清理、释放相关资源或注销对象；调用 printk、sensors_classdev_unregister、sysfs_remove_group、FUN_00010bbc、kfree，使用字符串 "qmi8658%s "，并访问全局量 DAT_00013394，根据条件分支处理。
 // 名称：qmi8658_i2c_remove
 // 地址：0x10e18
 // 组件：qmi8658.ko

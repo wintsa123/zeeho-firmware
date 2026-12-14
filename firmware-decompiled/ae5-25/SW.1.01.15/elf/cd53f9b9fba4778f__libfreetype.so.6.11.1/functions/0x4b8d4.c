@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 FTC_Manager_Reset：清理、释放相关资源或注销对象；调用 FUN_0004aaac、FUN_0004adc8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FTC_Manager_Reset
 // 地址：0x4b8d4
 // 组件：libfreetype.so.6.11.1

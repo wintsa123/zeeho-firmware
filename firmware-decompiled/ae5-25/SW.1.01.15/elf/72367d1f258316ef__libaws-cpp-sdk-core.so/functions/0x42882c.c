@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验 HTTP 连接监控选项：选项非空、第三字段(p[2])非零且第一、第二字段不同时为零时返回 1，否则返回 0。
 // 名称：aws_http_connection_monitoring_options_is_valid
 // 地址：0x42882c
 // 组件：libaws-cpp-sdk-core.so

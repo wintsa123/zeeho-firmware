@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[1] != 0。
+// 功能：__allocated_ptr 析构：若保存的指针非空则调用 FUN_003f71aa 归还分配。
 // 名称：FUN_003f7066
 // 地址：0x3f7066
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、Message::Message 的调用。
+// 功能：解析 32 位十进制整数：strtol 后检查整串消耗及 int32 溢出，失败时向 stdout 打印 WARNING 并返回 0。
 // 名称：ParseInt32
 // 地址：0xa4b5c
 // 组件：libtesting-resources.so

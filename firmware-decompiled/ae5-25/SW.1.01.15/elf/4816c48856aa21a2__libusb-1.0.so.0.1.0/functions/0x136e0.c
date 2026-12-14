@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、libusb_ref_device 的调用。
+// 功能：实现 libusb_open：初始化、分配或创建对象并建立所需关联；调用 FUN_00013230、malloc、pthread_mutex_init、libusb_ref_device、memset，使用字符串 "libusb_open"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_open
 // 地址：0x136e0
 // 组件：libusb-1.0.so.0.1.0

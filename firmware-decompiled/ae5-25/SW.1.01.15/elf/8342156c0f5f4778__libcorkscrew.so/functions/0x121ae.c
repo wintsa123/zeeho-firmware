@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000120f8。
+// 功能：实现 rewind_pc_arch：处理相关业务逻辑；调用 FUN_000120f8，根据条件分支处理，返回处理结果。
 // 名称：rewind_pc_arch
 // 地址：0x121ae
 // 组件：libcorkscrew.so

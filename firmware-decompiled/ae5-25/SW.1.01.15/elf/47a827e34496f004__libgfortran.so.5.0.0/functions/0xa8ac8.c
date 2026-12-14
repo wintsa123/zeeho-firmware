@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_Backtrace 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ab274、FUN_000ab200、_Unwind_Backtrace，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a8ac8
 // 地址：0xa8ac8
 // 组件：libgfortran.so.5.0.0

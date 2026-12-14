@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的释放路径（tty_buffer_free），调用 warn_slowpath_null、llist_add_batch。
+// 功能：释放 tty_buffer 节点：原子减少已用空间，大 buffer（>256）或节点直接 kfree，小缓冲区归还到 llist 空闲池
 // 名称：tty_buffer_free
 // 地址：0xc0558080
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__detail::_List_node_base::_M_unhook、sem_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003ac84、FUN_0003ae74、FUN_0003a7c0、operator_delete、free，使用字符串 "<2>[%s %s %s %d] WRN:"，并访问全局量 PTR_FUN_0001dfe0_1_00057128，根据条件分支处理。
 // 名称：FUN_0001dfe0
 // 地址：0x1dfe0
 // 组件：as_server

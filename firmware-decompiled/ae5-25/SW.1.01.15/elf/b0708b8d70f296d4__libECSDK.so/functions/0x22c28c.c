@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_7 == 0。
+// 功能：实现 CRYPTO_cfb128_encrypt：转换、编码或序列化数据；操作全局量 LAB_0022c88a、LAB_0022c836，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CRYPTO_cfb128_encrypt
 // 地址：0x22c28c
 // 组件：libECSDK.so

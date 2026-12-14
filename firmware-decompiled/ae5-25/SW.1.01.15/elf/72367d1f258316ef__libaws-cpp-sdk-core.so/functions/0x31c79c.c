@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateNumber、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中创建数值节点（double/int 赋值）并以给定名称插入
 // 名称：cJSON_AS4CPP_AddNumberToObject
 // 地址：0x31c79c
 // 组件：libaws-cpp-sdk-core.so

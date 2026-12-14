@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_gpiod_get_index），调用 devres_alloc_node、gpiod_get_index、devres_add。
+// 功能：设备资源管理版 GPIO 获取：分配 devres 记录（失败返回 -ENOMEM），调用 gpiod_get_index 按索引与标志获取 GPIO 描述符，成功则保存描述符并 devres_add 交由设备托管，失败则释放记录并返回错误码。
 // 名称：devm_gpiod_get_index
 // 地址：0xc05457a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSCredentials::GetExpiration、Utils::DateTime::Now 的调用。
+// 功能：读取 STS 凭据的 Expiration 并与当前时间加提前刷新窗口比较，判断 Web Identity 临时凭据是否即将过期。
 // 名称：ExpiresSoon
 // 地址：0x370b54
 // 组件：libaws-cpp-sdk-core.so

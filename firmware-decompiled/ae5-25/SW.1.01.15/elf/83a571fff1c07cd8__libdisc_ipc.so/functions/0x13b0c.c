@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall_timeout 的调用。
+// 功能：实现 DVD_IF_Initialize：初始化、分配或创建对象并建立所需关联；调用 IPC_FunctionCall_timeout，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DVD_IF_Initialize
 // 地址：0x13b0c
 // 组件：libdisc_ipc.so

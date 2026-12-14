@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_next_irq、irq_to_desc 的调用。
+// 功能：CPU 上线时遍历该 CPU 的 IRQ 描述符并恢复 per-CPU 中断的使能状态
 // 名称：irq_cpu_online
 // 地址：0xc0440fac
 // 组件：Linux

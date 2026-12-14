@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、i2c_smbus_read_byte_data 的调用。
+// 功能：实现 qmi8658_read_reg：查询、读取或获取所需数据；调用 mutex_lock、i2c_smbus_read_byte_data、mutex_unlock、i2c_smbus_read_i2c_block_data，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：qmi8658_read_reg
 // 地址：0x10024
 // 组件：qmi8658.ko

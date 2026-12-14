@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_next_start_code、MPEG2_Show_Bits 的调用。
+// 功能：实现 MPEG2_Decode_Picture：解析输入并执行相应处理流程；调用 puts、MPEG2_next_start_code、MPEG2_Show_Bits、MPEG2_Flush_Buffer32、MPEG2_slice_header，使用字符串 "odd number of field pictures"，并访问全局量 LAB_000130e0，根据条件分支处理。
 // 名称：MPEG2_Decode_Picture
 // 地址：0x13074
 // 组件：libidirectfbimageprovider_mpeg2.so

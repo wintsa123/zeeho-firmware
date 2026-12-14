@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、builtin_strncpy 的调用。
+// 功能：sysfs protection_mode 读回调：若 protection_type 为 1..3 且主机支持该 DIF 类型则输出 difN，否则输出 none。
 // 名称：protection_mode_show
 // 地址：0xc05a0ab0
 // 组件：Linux

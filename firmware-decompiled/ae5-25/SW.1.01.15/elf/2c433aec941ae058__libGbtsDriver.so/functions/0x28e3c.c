@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_001386b0 是否为空。
+// 功能：实现 driver_onHciEvtBtVendor：处理相关业务逻辑；调用 driver_is_patch_done、FUN_00028b14、FUN_00028d00，操作全局量 DAT_001386b0，根据条件分支处理。
 // 名称：driver_onHciEvtBtVendor
 // 地址：0x28e3c
 // 组件：libGbtsDriver.so

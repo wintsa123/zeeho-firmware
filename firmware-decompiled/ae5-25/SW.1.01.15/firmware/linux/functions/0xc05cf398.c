@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、__kmalloc 的调用。
+// 功能：将模块参数（idVendor、idProduct、bcdDevice、字符串等）覆盖写入复合设备与设备描述符，缺省时用 snprintf 拼出 Linux 4.9.217 with … 默认字符串并 kmalloc 分配。
 // 名称：usb_composite_overwrite_options
 // 地址：0xc05cf398
 // 组件：Linux

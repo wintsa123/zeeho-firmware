@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_mutex_unlock 的调用。
+// 功能：读取托管线程计数：加全局互斥锁，读取 DAT_00692b00 到局部变量，解锁后返回该计数。
 // 名称：aws_thread_get_managed_thread_count
 // 地址：0x57044c
 // 组件：libaws-cpp-sdk-core.so

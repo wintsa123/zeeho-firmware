@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、squashfs_page_actor_init_special 的调用。
+// 功能：读取并解压 SquashFS 数据块到页：分配页数组 actor，读取压缩块元数据并解压，将结果填入请求页/缓存，处理校验失败和短读。
 // 名称：squashfs_readpage_block
 // 地址：0xc04d4abc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、coprocessor_movefromRt 的调用。
+// 功能：使 L1 D-cache 失效：读取 CLIDR/CCSIDR 计算 ways 与 sets，按 set/way 循环写 DCISW 并执行 DSB/ISB
 // 名称：v7_invalidate_l1
 // 地址：0xc04147cc
 // 组件：Linux

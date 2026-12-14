@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：在调用方提供的内存中构造 string header：断言 name<=127、value<=32767，清零 0x98 字节并填 name_len/name、type=7、value 长度与内容。
 // 名称：aws_event_stream_create_string_header
 // 地址：0x4040e4
 // 组件：libaws-cpp-sdk-core.so

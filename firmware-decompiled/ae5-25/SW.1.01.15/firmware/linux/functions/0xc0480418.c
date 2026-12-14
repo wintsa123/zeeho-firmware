@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：统计 VMA 页数到 mm 计数：total_vm 累加 pages，并按 vm_flags 的共享/可执行/栈等位更新 shared_vm/exec_vm/stack_vm。
 // 名称：vm_stat_account
 // 地址：0xc0480418
 // 组件：Linux

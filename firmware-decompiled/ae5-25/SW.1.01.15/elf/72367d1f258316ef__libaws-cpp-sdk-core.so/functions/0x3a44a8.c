@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：检查 HTTP 请求是否包含 authorization 头（调用 HasHeader("authorization")）。
 // 名称：HasAwsAuthorization
 // 地址：0x3a44a8
 // 组件：libaws-cpp-sdk-core.so

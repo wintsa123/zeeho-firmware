@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CreateCRC32CImplementation：调用 FUN_00353fc4 取 CRC32C 工厂，经虚表偏移 8 创建对应的哈希实现输出 shared_ptr。
 // 名称：CreateCRC32CImplementation
 // 地址：0x354f48
 // 组件：libaws-cpp-sdk-core.so

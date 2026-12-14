@@ -9,7 +9,7 @@
     "external": 214,
     "entries": 734,
     "functions": 520,
-    "unconfirmed": 266,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1260,9 +1260,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x23818.c",
-      "sha256": "54fd6826794284cbdcb7cb2866c060ddcc90ded1b6e458851ab5042a8b21ddb5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c93676d752abcec22e5eec152f1d1a51b91da959a590509c9c598053d9d6085c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IFilePlayerCallback\"；并访问全局量 DAT_00045434"
     },
     {
       "address": "0x23858",
@@ -1270,9 +1271,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x23858.c",
-      "sha256": "32b81324e32a57999f57e20ad1e26391809392950a868c7e048b2083b1bc82a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a23bbef3c937e64e721a5eadd28baec1eded3fc5ecb511295db3cbe8c0ebc7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IFilePlayer\"；并访问全局量 DAT_00045434"
     },
     {
       "address": "0x23898",
@@ -1280,9 +1282,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x23898.c",
-      "sha256": "86ca9f963f5b44248b649f7f03fde61d2d45990c7047cf673d33de37a7352acb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0552ec08fd28de8df0ffbcba12f1181002d73a006d2ff47a85921ddeeb2b4d44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit；操作全局量 DAT_000454ac、DAT_00045434"
     },
     {
       "address": "0x238ec",
@@ -1388,9 +1391,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::UTFunctionNameCbk",
       "relative_path": "functions/0x239e4.c",
-      "sha256": "b18f79370d61c12771469846959bceaade519018ee019bd9f4b0d524c1f80917",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74198e398cfec7cf68d2b1c6724634ecaaf1b34d985ab461410eaff3409d793f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::UTFunctionNameCbk、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x23acc",
@@ -1399,9 +1403,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::FPSubtitleCbk",
       "relative_path": "functions/0x23acc.c",
-      "sha256": "5b8b9f243bb7a4017fd466a009b9f9b7b4299348b146cfec8ad746891988fd5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b62268bad476842b7d8658322f9a9e1345a42e92340c6f77031ced973123b5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::FPSubtitleCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"[%s:%d] Invalid input str to be NULL || strin…\"；并访问全局量 LAB_00023b10"
     },
     {
       "address": "0x23bb0",
@@ -1410,9 +1415,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::FPProgQueueCbk",
       "relative_path": "functions/0x23bb0.c",
-      "sha256": "8278062d990bd6f0f4fc0f666c39502ed6ccb3f20782997a88fafe7ea3085709",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc04baedae0a9b5863c58d2b69598e8b0407b21c133170ebbd8ba766906dd233",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::FPProgQueueCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"[%s:%d] Invalid input message to be NULL \"；并访问全局量 LAB_00023c34"
     },
     {
       "address": "0x23c70",
@@ -1421,9 +1427,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::FPNavQueueCbk",
       "relative_path": "functions/0x23c70.c",
-      "sha256": "5d01b7c830e363dc0f69a85bfb5d41117b747319bc8cecf67dae06fa81664666",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28f72d53e9fe700b790c4a276218e0f12175bf7c23a77351f955ad6a6c76dd79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::FPNavQueueCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x23d28",
@@ -1432,9 +1439,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::FPRmTranCtlFlgCbk",
       "relative_path": "functions/0x23d28.c",
-      "sha256": "1d20c57ccc72f8efd39fadd34be237415e12890464f734c274a7eddfd001f6d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f81c3d230c2937b4db886990f8f74553cb77c781b43a1403699cbdb9a52dbfec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::FPRmTranCtlFlgCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x23dbc",
@@ -1443,9 +1451,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayerCallback::FPAddTranCtlFlgCbk",
       "relative_path": "functions/0x23dbc.c",
-      "sha256": "5aed3e0a7bd52f6e93fef9004c076c44b7dca1b5cd4fea797145da1eca470bcf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "618039317eea804ea98b67058508c4b56df483c8aa317d53b0c61b451f3ccb42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayerCallback::FPAddTranCtlFlgCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x23e50",
@@ -1684,9 +1693,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::IFilePlayerCallback::asInterface",
       "relative_path": "functions/0x24348.c",
-      "sha256": "ef30f1d82e60c9e303799dc05942562622b78f9cf6a62933b6a2e31e42fec368",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64a25d52314bfe169e9caa1d42d6555da14c6ff21894ab59588889b3ae65fc40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::IFilePlayerCallback::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x24478",
@@ -1815,9 +1825,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetUnitTestFlowOnOff",
       "relative_path": "functions/0x244f8.c",
-      "sha256": "e81ac7bc4a8eaa41243dc7b852469f3e1bd8065bf20159593aa0de016e9940ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47a856368ce87b95e2fc104a200d952bc2d5b84207a1bd925416c9f5575cda7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetUnitTestFlowOnOff、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24594",
@@ -1826,9 +1837,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetServerMsg",
       "relative_path": "functions/0x24594.c",
-      "sha256": "f6d946b9f80303abe38c61054666bfe3f8abcd1692333896fa345e041db9623a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbc694d8c76d9af3ae7972550add7fb8c17504ad41f8e392364c280dc0c5c865",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetServerMsg、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2465c",
@@ -1837,9 +1849,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::TriggerCallbackFunction",
       "relative_path": "functions/0x2465c.c",
-      "sha256": "3f98cb3da4526e3ce7ea333b47b843133065a211dc765f50fc1a4aa1e075f9c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74112533d9fab292690de657f9e4493c04cca98297071173b62600cb3b0f5707",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::TriggerCallbackFunction、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x246f8",
@@ -1848,9 +1861,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetSubTOSD_CodePage",
       "relative_path": "functions/0x246f8.c",
-      "sha256": "2709ab4ffe96d2ff03e33094d0e9d06cb4976086538bbbc2f88f99ae486f4452",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d24051b48c31253e8eb15a4c7cc2c84aab12aebb39762b4c92759e144af2f877",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetSubTOSD_CodePage、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x247d0",
@@ -1859,9 +1873,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Set_Playback_Mode",
       "relative_path": "functions/0x247d0.c",
-      "sha256": "76a250a55f14928218038e4249434fc8a90f78dd70e6a3c4fb1b94ffc3446b3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3c35891b41f01e4040ae322518e86b356a3583795274056aacc490a4efb864f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Set_Playback_Mode、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24878",
@@ -1870,9 +1885,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::RepeatAB",
       "relative_path": "functions/0x24878.c",
-      "sha256": "e9e347445283dc60c366ef6bd9429e172a8679bfcdd4005fa0f3522e6964345d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49e1ece0516dc9797c97a8c65184d54048768054567811ca7a7e83be0db9857b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::RepeatAB、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2494c",
@@ -1881,9 +1897,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Goto",
       "relative_path": "functions/0x2494c.c",
-      "sha256": "dafb909c389a98778ecd99423d7f379a460e75af091bcc92dd0a0bbb8a6a8284",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "640895b206ce97fac133676bbb94af6a09d91c1d43c42fdb7a44564643403a7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Goto、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x249f4",
@@ -1892,9 +1909,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ProgramZap",
       "relative_path": "functions/0x249f4.c",
-      "sha256": "16193c9776416323049f661e5ada7c34c7c26b44bbb7b1485eafbeff180883fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "467f7cebac0dbf6d50b91faf6e170fdf4ce22d1590d7b4256d023b550cd259c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ProgramZap、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24a9c",
@@ -1903,9 +1921,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ADSwitchOnOff",
       "relative_path": "functions/0x24a9c.c",
-      "sha256": "ab00db86f38678f58bb55666beca184dcb0cceb74b34e068e5b072277f5a73d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8fe8fd0a75f1987bbb003b7c253afb6f8678a4ddc5222bc888e1a136bc81090",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ADSwitchOnOff、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24b44",
@@ -1914,9 +1933,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetFilter",
       "relative_path": "functions/0x24b44.c",
-      "sha256": "a7da0428b6b3be57600b4476659efe89dfb1588c388b8e847f3039a336b655d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1557d80bfe7095ac7fc2e33c210b88719646636c3d5439391f67f90c1af54af5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetFilter、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24c00",
@@ -1925,9 +1945,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetLoadingProgress",
       "relative_path": "functions/0x24c00.c",
-      "sha256": "844ea68a9fd2d610edb912688253cfdc685de701d1392ece3838be48378fc157",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82d62da0fbfac54331316c48ff9f86242192e02c6aa632cde4f1710ab1cf99a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetLoadingProgress、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24cd4",
@@ -1936,9 +1957,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetStrmBufUsage",
       "relative_path": "functions/0x24cd4.c",
-      "sha256": "5aa687e3de3773f50ff8700418ae0f72589de15bd3e641b3f19d21ccac04b06c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b55be8524b08b55cd9e5740222f5054c9c6c4b84dc16ed564a57783eb913563",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetStrmBufUsage、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24da8",
@@ -1947,9 +1969,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_FreePreloadBuffer",
       "relative_path": "functions/0x24da8.c",
-      "sha256": "5cbdae8e8d5f9a341a7672da99a1354bfff79fd5684e43eebf0a6ab75811c4f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "605a68757bfd653c6acc7c3d19faa43fd10445c48a0f9d05045e13049c2e94aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_FreePreloadBuffer、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24e44",
@@ -1958,9 +1981,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetPlaybackMode",
       "relative_path": "functions/0x24e44.c",
-      "sha256": "9cd878e0536dce46e226bfde11dc63e057a154a43968d804122b0817d8229830",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "143b50aaebd9b3e779faffa7e01c626532548dc26f7ac30cbaec68f87014fb48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetPlaybackMode、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24eec",
@@ -1969,9 +1993,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetAudioChangeRet",
       "relative_path": "functions/0x24eec.c",
-      "sha256": "6ad338abc3491679bbc8b39748fb7f0526d201a8c3d1b0599ad076fb3a047ebd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a50444f0a7c7d6d1a479327510ded6b07b6ff0c13bee9ae0607a7905e65001a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetAudioChangeRet、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x24fc0",
@@ -1980,9 +2005,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseTtxChan",
       "relative_path": "functions/0x24fc0.c",
-      "sha256": "7ec522ddb3965e9db5527016ee0fde89c3a9e353da2b6834950ea6842ab3af4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81bab28c2735d7a90e2361f07e80243df4081f6e0cfa16dfd6f75c7ceecacd42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseTtxChan、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25068",
@@ -1991,9 +2017,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenTtxChan",
       "relative_path": "functions/0x25068.c",
-      "sha256": "71d03a3a73f15556a903d544402b8527adfa0a5cd407e66794ab8e9807951c99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d383d1130a8b056be8b9f8baeb7550c0ab325d3367befd6a59942f63eff1c4a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenTtxChan、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25104",
@@ -2002,9 +2029,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ClosePSIMonitor",
       "relative_path": "functions/0x25104.c",
-      "sha256": "cf1beddf31fed152587dbe7ebf07f89aad4fe38f87dc761168a713d3d6a81ef0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66be5a47a2c15e2468cf34a84cc8eb06be22c604b8f8f910460aa341f38caa02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ClosePSIMonitor、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x251a0",
@@ -2013,9 +2041,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenPSIMonitor",
       "relative_path": "functions/0x251a0.c",
-      "sha256": "8ab29cbd57c839d597113caa55cab7a0206a5ff2c1bfc77fe7318c75b33c05ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac9da37809a9c638eebb2fc5cafd7ec6506a032e24f2e8ed244ffce894ce465a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenPSIMonitor、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25278",
@@ -2024,9 +2053,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ReleaseSection",
       "relative_path": "functions/0x25278.c",
-      "sha256": "30565bfce6a62a213909b2b5f3a393f11d5dd00fecdcc0a66bb81d1fbce6ace9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73e61b338c476bbfa3e39b64e48d0c034114420dd9bfde3e833448b55216aed3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ReleaseSection、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25320",
@@ -2035,9 +2065,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseSubChan",
       "relative_path": "functions/0x25320.c",
-      "sha256": "eebeaeaabb3800f70c8354e1426ea439a0e77a81f4b7164d8eece0565d7d16b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03d6d69b71f98c51a95d81a866ab9e22f6b88ca271d4c801052ed82ac980dcce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseSubChan、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x253c8",
@@ -2046,9 +2077,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenSubChan",
       "relative_path": "functions/0x253c8.c",
-      "sha256": "b346ea687fa43b593b3bf91f1d23a412700fa3bde86d8f972b48b259764b37fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ab54479da7da1acea9e1a7ab65befca5b36bab8fa70a86b6c4d6911873e3897",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenSubChan、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25464",
@@ -2057,9 +2089,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetTSID",
       "relative_path": "functions/0x25464.c",
-      "sha256": "c20a6840ab95d6f1b56f5eb836817415952b9cddfc29793c427ef155e99a08b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb581e93760c1e3a1824a485eea26e6f5d04ae80f5cd0f207923ae0c6399ab21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetTSID、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2553c",
@@ -2068,9 +2101,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetTSProgamNumber",
       "relative_path": "functions/0x2553c.c",
-      "sha256": "37ce6b5855688d54cbbf79b7d08a7546f247e2a136b93663c6dcee130bf4432f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40d6f5661dd69bf5cd8108c277b4725520568bf0b8f6e3200b1c9805964eb8d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetTSProgamNumber、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25614",
@@ -2079,9 +2113,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_DeliverCIInfo",
       "relative_path": "functions/0x25614.c",
-      "sha256": "3027939c74d2539d18934a5a7b77934aca9ef5db14ead08534fd33530f06c1fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a79f307a3c38eb1dd1130892e291f255f2b22ea69f8fb0d3aacb6ce2723a3e98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_DeliverCIInfo、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x256b0",
@@ -2090,9 +2125,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_DeliverPsiTable",
       "relative_path": "functions/0x256b0.c",
-      "sha256": "8922bdebeda1f69a9ac5f458c6c62ee66533062a329e58f67d969e88bc0cab81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce709949f4934beb9a3fd22cb36d49a21bb3f384909d9d4dc890cd3b82623bce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_DeliverPsiTable、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2574c",
@@ -2101,9 +2137,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SwitchTSPL2Offline",
       "relative_path": "functions/0x2574c.c",
-      "sha256": "550f5b84622ce2b7eaaa0fd6b44ee2b67b9b974b4241aa609b6d0c3a6153b249",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31e0fac3567b1896286d4aaa416817767efc5fc7377524cd9fa0e91edec7493b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SwitchTSPL2Offline、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x257e8",
@@ -2112,9 +2149,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ReachTSPLEOF",
       "relative_path": "functions/0x257e8.c",
-      "sha256": "296f945656e37d779ef95ddcb8e3334686ee90fb25fb579b362a5478bc245554",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "558b1e2bf41750257803d2c1a4134bd2ae9c608ecf464369df6f214f5daaf454",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ReachTSPLEOF、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25884",
@@ -2123,9 +2161,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetTSPLFileType",
       "relative_path": "functions/0x25884.c",
-      "sha256": "c52de414f13004dd870e950ea26191520e39c21d0f0caef56c7a81291fd83a96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65d187186332a5f7fe22bdd0104a6824be628aca548d3008c88ba97bba154383",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetTSPLFileType、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2592c",
@@ -2134,9 +2173,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_Debug",
       "relative_path": "functions/0x2592c.c",
-      "sha256": "f8782eeb086db901dcb545f677fcc5f1ac7754074d8a44dbe9ca3841aed51ba8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68da2721fd55924572615dcc44c1e404b9df7cdcc16eabb460908d0ce8c8c2eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_Debug、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x259d4",
@@ -2145,9 +2185,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSDCharSpacing",
       "relative_path": "functions/0x259d4.c",
-      "sha256": "33f7ba15f2f2e4295d015eb4cf8c286e41905248e65917968df136180ab4a073",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76e89e433d7cdf56087c3eef561aa7397d8723ab511b4bc39c5ac0e4eee6a9ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSDCharSpacing、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25a7c",
@@ -2156,9 +2197,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSDLineSpacing",
       "relative_path": "functions/0x25a7c.c",
-      "sha256": "1e030004bb82c987a278fca76e563bbea72b5de2f38b53c9ff98134b9fdd3659",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4aaabbcb0faf593b366345e754519c868ab45be8d1254f42b1339d6a1b176cf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSDLineSpacing、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25b24",
@@ -2167,9 +2209,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubPreference",
       "relative_path": "functions/0x25b24.c",
-      "sha256": "21707fd4ecc1c823384b5aa0bc93906ed770449f81c372d02c644fcb7b114577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ca3e2231fed87c65e6ba8300a25cd14359d23b442811727313842a0f3c16ba8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubPreference、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25bcc",
@@ -2178,9 +2221,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTTimeShift",
       "relative_path": "functions/0x25bcc.c",
-      "sha256": "a558fb5a703e6b65275202503cc8527e6d99f27a13634aa3fd376e1892df7cb1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c98a0055f608561cd7d15f1641477e1bfc04d1f792a08781aa2a2999468ec4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTTimeShift、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25c74",
@@ -2189,9 +2233,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSD_CodePage",
       "relative_path": "functions/0x25c74.c",
-      "sha256": "563f892147b6d7ace5a8d5b7372ae269bf4405b502b05093d0a7f9642c972754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9abc110ebf2befb585629040e752e3b0e391b49194d265f470b80cffd9aecd6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSD_CodePage、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25d1c",
@@ -2200,9 +2245,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSD_PosY",
       "relative_path": "functions/0x25d1c.c",
-      "sha256": "2f1911e1d15da8e1ae383eb6bccc3f3f25c219bc1f2dd2e6928dd757c287da31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71495b65475e8e356d29508c7f55215a527b5ffa7bdcd1c329a4ca1fe586468e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSD_PosY、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25dc4",
@@ -2211,9 +2257,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSD_FontColor",
       "relative_path": "functions/0x25dc4.c",
-      "sha256": "397965e707b504809a3261139bc9ecd27c40d11c49dce6ba9ab4345defe8139b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "415800e7859055852db01c70f05eb66f8e3dab96e72e38ef3b1bd911d71a541b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSD_FontColor、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25e6c",
@@ -2222,9 +2269,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubTOSD_FontSize",
       "relative_path": "functions/0x25e6c.c",
-      "sha256": "36553766f5e8a671340f5842f56fb1384cf92b140403a2cefdad7a0f79f1d6e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7698d70992976757c84eb90d3a1133bcd895bb62bf438a7fa1281d1d3af9c590",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubTOSD_FontSize、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25f14",
@@ -2233,9 +2281,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseSubPathFile",
       "relative_path": "functions/0x25f14.c",
-      "sha256": "3273083060d8a83715cfc8932dd97887ad3a1e006b1da968691f94dfca3b3353",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "424d7ddb65577158dd53dd6b8b823f71d0e5c9366744e2cb7f961d0558f87fcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseSubPathFile、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x25fb0",
@@ -2244,9 +2293,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetResumeSaveAnchor",
       "relative_path": "functions/0x25fb0.c",
-      "sha256": "1588a9e6ba4a9a990eb974e7d66303964afc142c55ae7bf070ab9a24878d25a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70cbc8af27d204403bd252a0e00dcbe0f2f575b72f809daa20808995e080f2fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetResumeSaveAnchor、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26098",
@@ -2255,9 +2305,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseMetaDataFile",
       "relative_path": "functions/0x26098.c",
-      "sha256": "66652b383aeda41838bd354426d5aa179eb57459e8a06c91eac0de2b9b8e28ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c70a8a7dc19b97327bb855a94ee4cef73e44d6de8e63e89103dc0fd1f9c7058a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseMetaDataFile、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26134",
@@ -2266,9 +2317,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetSupic_OnOff",
       "relative_path": "functions/0x26134.c",
-      "sha256": "97bb8e5931776b988b99643192f9f670f783037dbee9d383e7e725513d7c59d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4371b3aa9d172ccc38dd881797f88b2eca754f8b2412bc72a606e8a3cbb6d14d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetSupic_OnOff、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26208",
@@ -2277,9 +2329,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSupic_OnOff",
       "relative_path": "functions/0x26208.c",
-      "sha256": "c2f5736a994c798df38cd986123b58b8825a23a14781adb731184850176fb490",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9e6a1b6fe8b3f0792b4694c7176d689ab72a52614cb77083ca94dc00a34d63a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSupic_OnOff、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x262b0",
@@ -2288,9 +2341,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileTypeID",
       "relative_path": "functions/0x262b0.c",
-      "sha256": "760e428260280c69cf838acd54a0bc9e1e66cf2b63be7a5ce86700f9618ca81e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23559f7312941bef0fa563394072e5b330e8048ac997ccf8eb99c9939820a72d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileTypeID、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26384",
@@ -2299,9 +2353,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetCurrentSupicNum",
       "relative_path": "functions/0x26384.c",
-      "sha256": "ee4ad35ca4a50716c38a8d065a32e519cfcd212c9a104b33a8b4bd5678490829",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21bbde775edc973d8cf1073f443dc46ff849cd91425ebef4f9f8d1d880b2aaa6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetCurrentSupicNum、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26458",
@@ -2310,9 +2365,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetTotalSupicNum",
       "relative_path": "functions/0x26458.c",
-      "sha256": "12b0eb2fa4cf84d31b7839629f2652177649c84e3ddbf7b7559061c1bfc1f9a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b73ef0199bba04977b9069e3f4f0d40c03570fc0ad0f2f5d637cf1e23dce4782",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetTotalSupicNum、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2652c",
@@ -2321,9 +2377,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetCurrentAudioNum",
       "relative_path": "functions/0x2652c.c",
-      "sha256": "3c63e47143f76f1f05f83fe3219709c2c429450107fcc6c4a4ce2120d6650d73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87e143fc6a5bc16a69ef7def2244f467d057b4f219efb6cdc448435a3ee41de3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetCurrentAudioNum、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26600",
@@ -2332,9 +2389,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetTotalAudioNum",
       "relative_path": "functions/0x26600.c",
-      "sha256": "aacc8f07cbd906f1907d679f91f00ab86bf7bb1b9e6a40e8d520d2e51887b5e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9c196d44eb6cdd0c6a7c275338fcdf009e80226f2f2710b66309b3db6de5a58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetTotalAudioNum、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x266d4",
@@ -2343,9 +2401,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ResetRepeatABState",
       "relative_path": "functions/0x266d4.c",
-      "sha256": "29d26376d36b19522b95ff288303102e8697bbe438ccfa47a61a0b2cbc27f1b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67258a7ce47fdbfeba2a5c6939a7bab749791416e422c0f757cc253f7d41c387",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ResetRepeatABState、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26770",
@@ -2354,9 +2413,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetRepeatABState",
       "relative_path": "functions/0x26770.c",
-      "sha256": "bf0541fd8a7cba6a70429e3efe6272a8e7c8ec8c43bd682d70f7bdc2cf490140",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12316f331671f42754ce88a7ac89540b73c0760a92764ce4e0ad43920a5ba3d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetRepeatABState、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26844",
@@ -2365,9 +2425,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SupportPreStop",
       "relative_path": "functions/0x26844.c",
-      "sha256": "7e48a70ee6467900fbec42dbcf8a720d66583312f1954528f69d4aeefe45d37a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44100540c6b5972cf78a5490d201dc4845f6ca1caf88a0783d2b8ea28e68724b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SupportPreStop、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26918",
@@ -2376,9 +2437,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ChangeSupicStream",
       "relative_path": "functions/0x26918.c",
-      "sha256": "e8e3b7e8e6d046d8dd9d8408512b25c8d599de14b9764911110f86726d054fa4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cb43572880e3da63925b9e049019a9b6ce4a7dca1001ec1bda81e67f3378985",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ChangeSupicStream、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x269c0",
@@ -2387,9 +2449,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_ChangeAudioStream",
       "relative_path": "functions/0x269c0.c",
-      "sha256": "dae046f211e318511d9ee34cd57055a47d19fd90403d92ea2c56c9734fb3b2a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd9256c36bbfc0f6644f2f6dc29a038fbca8ceb44665636e7e98258f9682e09f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_ChangeAudioStream、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26a68",
@@ -2398,9 +2461,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseRomImage",
       "relative_path": "functions/0x26a68.c",
-      "sha256": "58423b51f07e619ff8f4932f0ed208db31cf3d7b62024e2a7d14653bdf3086bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7bd268aca47f7c6eda96f5be9a69f44fd1456fb732a41af7139d93379cfd1e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseRomImage、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26b04",
@@ -2409,9 +2473,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_CloseFile",
       "relative_path": "functions/0x26b04.c",
-      "sha256": "a62648190cc15920943f55ada921e6802bb308b606b43442dd6fd5fdae64b622",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a58e814cdc0b40df54919ab8f9a524885809d3ab7206f217e2188718c0b718e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_CloseFile、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26ba0",
@@ -2420,9 +2485,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileTotalTime",
       "relative_path": "functions/0x26ba0.c",
-      "sha256": "af6b5bbe8344b71753fcb98de384825d646dea3045e120d63f53e25d44160efc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fdbf02aee78c7cb22c6d86cfa189df5f1b7af6ceab929d7f93220149cb21f803",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileTotalTime、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26c74",
@@ -2431,9 +2497,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_Set2xFastMute",
       "relative_path": "functions/0x26c74.c",
-      "sha256": "4040f290a9f391f5d927e1f339ccc47f66c815535c1390628966afc6f58d91cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e692f4e8c1787831bf890c3017637a2a22cccf79a5ffbd6c88f28d238b0fc47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_Set2xFastMute、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26d1c",
@@ -2442,9 +2509,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetTrickPlayFlag",
       "relative_path": "functions/0x26d1c.c",
-      "sha256": "59506b9a78da6a6eb565c3d514091059ecfd9ffe45611bfca6ae982a5664201b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67e35e16b900bddc79a8d0f8f5c6b9dd394108f4899a44b04ae56c8ab6ffb350",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetTrickPlayFlag、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26df4",
@@ -2453,9 +2521,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetVideoSrcToDisplay",
       "relative_path": "functions/0x26df4.c",
-      "sha256": "9277410df5fbf7be07675c4f880363c5d63e374f8770894a28f62966db08c1f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fda9dbe9fbc084754fa7a75747123e42bbeebca20d60df25e482ed155ab70c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetVideoSrcToDisplay、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26e9c",
@@ -2464,9 +2533,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_PlayBackBitrate",
       "relative_path": "functions/0x26e9c.c",
-      "sha256": "9c9c499a2a90f6f9070bd44a5ce5a5a93d2241fb0c3986d1dbdcacba48815614",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2443a1ecb361497fd24c1c2c9a4ebd36136ef9f63d1a46c84bcbbb3f42b6f4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_PlayBackBitrate、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x26f70",
@@ -2475,9 +2545,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Set_SecondarySTCPE",
       "relative_path": "functions/0x26f70.c",
-      "sha256": "de3918501fd9098e16f1a2cc7aebbff303d5db37fcb6a582be054289548fa9e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5216de9ccb49cf1cd6342a5ff997f968235c94133189822f6e64cb83e32f9657",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Set_SecondarySTCPE、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2700c",
@@ -2486,9 +2557,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Set_PrimarySTCPE",
       "relative_path": "functions/0x2700c.c",
-      "sha256": "73adbe0676143761fecdd92825264b4e0bd883718b1833e532143d38824c0efe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65dee249b4c583ec2d1785c0b2f3afcf2defa5bbe408c27e865c0f6543654b12",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Set_PrimarySTCPE、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x270a8",
@@ -2497,9 +2569,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetAudioChannel",
       "relative_path": "functions/0x270a8.c",
-      "sha256": "e62546bb771504198cdd64914a02a545740189f13a910c396d2dc83365494d12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de96bccb7d7014c6fa7370bfb5fe041517ae026554fa1472ff62608204895ae6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetAudioChannel、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27150",
@@ -2508,9 +2581,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetCurAudioChannel",
       "relative_path": "functions/0x27150.c",
-      "sha256": "b857062600deb1d63bec38b6d04200a4e46448af9ed16ec6d15a5e45083ed9f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07a998047ec063081c8b2fcc0901e565f895f06d90ed4e323a76cecdb05344f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetCurAudioChannel、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27228",
@@ -2519,9 +2593,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetTotalAudioChannel",
       "relative_path": "functions/0x27228.c",
-      "sha256": "3c72282cbdc35fbd5467a32a01b4ca8c66d9ce8146fc07e790ae9326f95f4ffb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72d0ba7e5a037a1625459f86ad26602178982677618fbd5bf5bf5f160179d824",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetTotalAudioChannel、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27300",
@@ -2530,9 +2605,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::ClearFrameBuffer",
       "relative_path": "functions/0x27300.c",
-      "sha256": "ef323481434e07a7c47486c2082b8be9300f741d2fb92c9039001a6b157eb57b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3bde5cba6adfa03bc1eec62b51514019cf31001b417efe27f999556357ce2067",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::ClearFrameBuffer、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x273a8",
@@ -2541,9 +2617,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_PlaybackTime",
       "relative_path": "functions/0x273a8.c",
-      "sha256": "72d72279043ac93005fbc091486ad1429bbcb61d1ab694c4c1a3fe773c9e0a8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d584edf076be5a60820784778b17dbb17ec8f51082a066feb40f23cc0a0669b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_PlaybackTime、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27480",
@@ -2552,9 +2629,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetTrickModeFactor",
       "relative_path": "functions/0x27480.c",
-      "sha256": "c5df5981cd581b7313760cb838a2786f315e6691fa1acd008720c7751d15339e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5cabe5989a5b458f4bb8f490a360ef1018440d0f421e7e5e4e67c2d7db97864",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetTrickModeFactor、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27554",
@@ -2563,9 +2641,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetState",
       "relative_path": "functions/0x27554.c",
-      "sha256": "06d73a86bf560e2817c6b6186d3bb9366a75cc704c83c8dc0fecd3f107455e38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf8c20f93722da8a738d6180ec29043776f8854b5146a49da97466c6b8eb8da9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetState、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2762c",
@@ -2574,9 +2653,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::NonSeamlessPlaybackObject",
       "relative_path": "functions/0x2762c.c",
-      "sha256": "9cdc9b43b04e7693c934f9412d5ba0ec65ee284571b22a8fd56070faca095224",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e703ba32aa9239179fcf8de40757fdc4a3224e8db3ef611f45f7a456f40966db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::NonSeamlessPlaybackObject、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x276c8",
@@ -2585,9 +2665,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::NoMorePlaybackObject",
       "relative_path": "functions/0x276c8.c",
-      "sha256": "7640a02cda892a68e0fe36133ce273774467a11a4361fdd0f5511e89ec5ed491",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33c7d450ddb575fc676c22335f6f0448573e902a2f709cd57772d4f20da213c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::NoMorePlaybackObject、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27764",
@@ -2596,9 +2677,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetIsSounDataExist",
       "relative_path": "functions/0x27764.c",
-      "sha256": "8fca401dff7544ee2a1f9d3aea61f202882c97bf5ae93c4bc405aeb933eec1b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "402ad6c373068a83d84ba306586b21fadb6e4f94a587a6524382dca3a9607662",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetIsSounDataExist、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27800",
@@ -2607,9 +2689,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetOutputMode",
       "relative_path": "functions/0x27800.c",
-      "sha256": "3902028f5d8e4eae32337b8e0d2e85e9c490b1503c3975fdedadae3769f58e54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51ec526d66c506fb2ad8af9f38b81890bab0f53b10a47d9d4ad42dc281300080",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetOutputMode、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2789c",
@@ -2618,9 +2701,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Enable1stVideo",
       "relative_path": "functions/0x2789c.c",
-      "sha256": "a2fa2c9a50f27568deefa2ef3244201dbae031f1cd0fb8f3e479e23c6f78b8c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9e252958bda4e5ade085a5d61b151e6945ab563f2c1e0329be20cf7f625a0ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Enable1stVideo、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27944",
@@ -2629,9 +2713,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::AudEnableWaitI",
       "relative_path": "functions/0x27944.c",
-      "sha256": "ab051241881810f9bc27d4c6e20f5e532c7eb68470b1b8c9746185d923a69acf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4b69a0d9686a5d88911ee51d726aa09fd40a821e56d6b670b84ee6e71090dc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::AudEnableWaitI、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x279ec",
@@ -2640,9 +2725,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Set1SegMediaMode",
       "relative_path": "functions/0x279ec.c",
-      "sha256": "806c9ea228284e66db7054f57159db8ccc8737ef3082226010173aeb9c9cedda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba6a871ace076922052d79e0c061650f9d18643035e6d40734b74304fedd78e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Set1SegMediaMode、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27a94",
@@ -2651,9 +2737,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SetMpgAudioOnly",
       "relative_path": "functions/0x27a94.c",
-      "sha256": "f6af9ac2a30ceee4e0ab6ca39239fd1f2b1b3b69d32ac1edeee525d906aecfc6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32cfa7ec446b84d7a3ec4eba5e7d8225da02d51a47b0be4080cbe603a2e0584f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SetMpgAudioOnly、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27b3c",
@@ -2662,9 +2749,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::WaitAVDReady",
       "relative_path": "functions/0x27b3c.c",
-      "sha256": "8063268bfc738afd588d557e214c4d63a5d276cb67612e5b9069d22191a49bbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "460f94021f4b28eb5d991537cbcbd6151f0e1b68d04722055e531fb21e7b0cfc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::WaitAVDReady、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27be4",
@@ -2673,9 +2761,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::PreparePEOpenReady",
       "relative_path": "functions/0x27be4.c",
-      "sha256": "dcdc416af43e94b1d2c28dbca7ae61d06e8350a489f2adac43ab4aa758d987bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e6735a5969350c22267ed03e3ab0188ebddfde2be8a9a25a4167aa5d39115c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::PreparePEOpenReady、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27c8c",
@@ -2684,9 +2773,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::WaitPEIdleStop",
       "relative_path": "functions/0x27c8c.c",
-      "sha256": "b3fb64312204beda18368849c561360e6ac0956681532b124e5a20184e84e3a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f64dbfad9049300cde88e0863d5318b94876e0ef0f35fe16bd95158a8f98ce53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::WaitPEIdleStop、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27d34",
@@ -2695,9 +2785,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::WaitPEAVDIdle",
       "relative_path": "functions/0x27d34.c",
-      "sha256": "44b6a5aeaf74cd750218c99f5543d7caacfa057ca915d4bbc5772c095b486e7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c582e8dbd04210834d20d5244dad8ed36528a66a4c5e5b3b4adfd89f1d47d30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::WaitPEAVDIdle、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27ddc",
@@ -2706,9 +2797,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Close",
       "relative_path": "functions/0x27ddc.c",
-      "sha256": "8063736c251ce2ec13ad587527578c6f88fa8b8ea1b3b4c04baafe7e3f0bd7f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "979c013120b73939f96367182b7b707a2b957723097e0dbb30a950156164030d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Close、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27e78",
@@ -2717,9 +2809,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SlowBackward",
       "relative_path": "functions/0x27e78.c",
-      "sha256": "fc77753fc065d6cf781db3e47677fc02185f1bb61b35d7dc63c81239189f226f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c661d33834b9b0cec043feea43397e60584045e5aa693c34ea8a1929c0d35f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SlowBackward、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27f20",
@@ -2728,9 +2821,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SlowForward",
       "relative_path": "functions/0x27f20.c",
-      "sha256": "8e943a57e63e60d450eb82042b9544dd5a7c8a9cdc98e8a38f1270b9fcbca27e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb90ffb4861a8e241d6c99d131009aaa6588a28bbac71fdd4b897e45e57cb56d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SlowForward、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x27fc8",
@@ -2739,9 +2833,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FastBackward",
       "relative_path": "functions/0x27fc8.c",
-      "sha256": "59b34d7331398ca6749d335059591e066a2694dd2e456000eaf953f502777644",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ba2f2e68e706e00d3810f394d34e5b39e74a0223a2e6e917ed78a744f471942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FastBackward、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28070",
@@ -2750,9 +2845,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FastForward",
       "relative_path": "functions/0x28070.c",
-      "sha256": "11a78eb585c6813599c699a9afb17ae45ee95350dcb9a174dccda65aaa13c03e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c3071b5c9d2aead080d68c5ebad6041f8545b0f74e9d3d348240c5e51fdc4f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FastForward、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28118",
@@ -2761,9 +2857,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Pause",
       "relative_path": "functions/0x28118.c",
-      "sha256": "009b387f729d5df0ced55c0841b3565dce9c00427c7a4585927c34a8883be3b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b274e6547db9783dc6b1996076f5fb1fa224e439ad3354c788cc1ae8c51262b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Pause、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x281b0",
@@ -2772,9 +2869,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Stop",
       "relative_path": "functions/0x281b0.c",
-      "sha256": "38ebe6c214007c9a3ad39b0868293bbe01139a0cbf7fd1213388f5c8d1c8e972",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa78a013bffb3671a83ace909938c9648d26a51cb0dcbb1995f76bdfb6d6f2d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Stop、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28248",
@@ -2783,9 +2881,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Play",
       "relative_path": "functions/0x28248.c",
-      "sha256": "968c4582e9bb19da810b625e627e5c6534b4355f29f252c340082f47a78fa7b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9197cd83cd74da30485c9f908f8e9bd811e7bc91e486fa83ec8e4806cd77a29b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Play、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002effd"
     },
     {
       "address": "0x282e0",
@@ -2794,9 +2893,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Open",
       "relative_path": "functions/0x282e0.c",
-      "sha256": "eb2eea1f1e0f18f3e625ad79563878b9649fb91223d675a9e9093f8305fc3433",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8c746a7582d4c5c49dc41250d7f0d0b0337975ef080724fff387532a8b8af76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Open、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f002"
     },
     {
       "address": "0x283b4",
@@ -2825,9 +2925,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetResumeSaveInfo",
       "relative_path": "functions/0x2850c.c",
-      "sha256": "fdbb49203f7803e27416eb0e9d9a62c5220886b68dfac1fa61c55c21b13da5a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d07208cdf0d4187c79bb87113666f244f5873076d7a19ab4a65cd6e2e7969748",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetResumeSaveInfo、__android_log_print、open64、ioctl、close；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28628",
@@ -2836,9 +2937,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::ResumeGoto",
       "relative_path": "functions/0x28628.c",
-      "sha256": "6bc44ab039a7e703ab6cab723fffbf0978e930b50f7ff03b50117f815444e0d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57c15c00027ef873eb001589380a8ca599bf44cb4cb80ec35476631eff76338a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::ResumeGoto、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x286e0",
@@ -2847,9 +2949,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetTSPLDRVInfo",
       "relative_path": "functions/0x286e0.c",
-      "sha256": "09b57d2a6eafa058d3b8f23a553cb3be875e6dc12bb0234934c76ff455e3db7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61a6ae03ac267f9688b26562e7d79dc2a6d071ecfcb7c7a66c83e1362a42f085",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetTSPLDRVInfo、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x287c0",
@@ -2858,9 +2961,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_PlaybackStc",
       "relative_path": "functions/0x287c0.c",
-      "sha256": "d69b6aacc427b94b7a71d1be5955f85e11eef35440cff8f3ae67b6519c4cfcbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eddb7fcf92330c44ba69671c53b522b859176390598795b0172dad22aec6a089",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_PlaybackStc、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28898",
@@ -2869,9 +2973,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_Playback_Size_Info",
       "relative_path": "functions/0x28898.c",
-      "sha256": "9950f016a7706c38a90745f25a3aa2f276bd54895b370edf0c94fdbd460a5e28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f557c044a2f312a8984015b86afbb17cda91f10f151717c6ea3f8ee77336535",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_Playback_Size_Info、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；并访问全局量 LAB_00028942"
     },
     {
       "address": "0x289a0",
@@ -2880,9 +2985,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileSize",
       "relative_path": "functions/0x289a0.c",
-      "sha256": "a2039641224ca799d65cada396984a3391c1ac02f7fd3bbab2aec725d1a7142a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ba7b59d80cafc505fd609d8eccae988773a64f83c8581b7ffbdfc066d30c908",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileSize、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28a78",
@@ -2891,9 +2997,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetCurOffset",
       "relative_path": "functions/0x28a78.c",
-      "sha256": "0462f745695460a411e656f673b435fcd477211521decaa25744a4c788c6fd9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66d46e4913ea1d76b803e59f15ba9d9409d82c06c5fc0bc3c496ee92b65c09aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetCurOffset、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28b50",
@@ -2902,9 +3009,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_CurPrimaryPESTCNonBlock",
       "relative_path": "functions/0x28b50.c",
-      "sha256": "36f94156798f0cbc0a4d34da79b2392da28bba27f1abf4d3fd68996850c7fed1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1de3867c487f49299aa97c5821c238437317ebe9291fa178c28ef8cd8b9b0666",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_CurPrimaryPESTCNonBlock、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28c1c",
@@ -2913,9 +3021,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::Get_CurPrimaryPESTC",
       "relative_path": "functions/0x28c1c.c",
-      "sha256": "bb2444deefdd586870cc1136b6342d3dddeb5ee1ee286c21050f723b8751eee2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca6eaf2ba5ea4ce1b95031fa7937b591b477e80dd45094058e7e04e0ebb0c9ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::Get_CurPrimaryPESTC、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28ce8",
@@ -2924,9 +3033,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetHighPrecisionElapsedTime",
       "relative_path": "functions/0x28ce8.c",
-      "sha256": "32703cc5a8fa9b4a3b4db0638db4e27f4ed3ef2046aac1d55457ef8377ad7276",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9151a57a6352d1c2a60681e0a0624b925cc7b3a94d9f55719ed4f9c05084bcfa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetHighPrecisionElapsedTime、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28dc0",
@@ -2935,9 +3045,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetTypeFilterList",
       "relative_path": "functions/0x28dc0.c",
-      "sha256": "1cc9ff7773eb339958b32648062dc7e840917605b67d3f0a7a6bb3c7ee158e37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f07b0d107d2f43921fbef1e96c60cca7b1f2838efd3ec8791cf2cb2abb2ff03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetTypeFilterList、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28eb4",
@@ -2946,9 +3057,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetPreloadBuffer",
       "relative_path": "functions/0x28eb4.c",
-      "sha256": "29d2de47c767e00b875dec1ea7a0c1e3d4d11649b4e3a3687d9a0a456dd950e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "935967176d0cea987a9c2724f208d9774944ccef56b2353d9f3e5fc089991917",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetPreloadBuffer、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x28fa0",
@@ -2957,9 +3069,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetTsDescCtrl",
       "relative_path": "functions/0x28fa0.c",
-      "sha256": "729ab37b505a566f7d5e6c702f546fcc33f1c1aee187a1969fb47249e3129a50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "628dbcd33c855fc5be5c02cae5bec73b5e69c99ab8415853a87e37565264d131",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetTsDescCtrl、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29138",
@@ -2968,9 +3081,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenFileStream",
       "relative_path": "functions/0x29138.c",
-      "sha256": "912ebb6ac499e815034cce747d3b1ecdc5463956b77446ed613f1f90c04f2dee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b380498aff36a5121bb1e989bdf440496a0893df0aca38302eb53eefc34ab6d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenFileStream、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29210",
@@ -2979,9 +3093,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenRomImage",
       "relative_path": "functions/0x29210.c",
-      "sha256": "11cfc98f9efffd5f0d57b5731e901546d4274aee2cf78b9d5b20c6adfca3cebf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15f512c2471f9df23d81b6c49327ba1337d4e827c0e70689e1b72d7f66ea2dfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenRomImage、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x292fc",
@@ -2990,9 +3105,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetTSPLPlaybackInfo",
       "relative_path": "functions/0x292fc.c",
-      "sha256": "f9c1298b29566a1b24cc093425610f9227ba14d60f285b6bf6a2ad98980a3232",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7495e1b7e071819b9c37e926073b05e986c2e9bb65869a34a9e23ccece0a96ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetTSPLPlaybackInfo、android::Parcel::Parcel、__android_log_print、strlen、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29404",
@@ -3001,9 +3117,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_SetSubtitleData",
       "relative_path": "functions/0x29404.c",
-      "sha256": "6790f31067084e2392de653c9b0f74676e87820d64c283001b74a369ce3e6615",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d63701db49b743d0efd54ab4658d7e13a375c8975cb85b326fa0504108ee7cd7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_SetSubtitleData、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29584",
@@ -3012,9 +3129,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenSubPathFile",
       "relative_path": "functions/0x29584.c",
-      "sha256": "03b1edc7a5c5ff543b125e5d18d76887bdc3ab26cfa97d1dda9ec84b84296589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05d508661b31e8c1ec202b84e1db716b44e11b5490090987e7a3c734b5bfc198",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenSubPathFile、android::Parcel::Parcel、__android_log_print、strlen、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29670",
@@ -3023,9 +3141,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenMetaDataFile",
       "relative_path": "functions/0x29670.c",
-      "sha256": "18531870f633b180e293027bb5eefc4fc07d3f7fd08534e5729010c4cd9b5584",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7729a527025333f9563cc03778e5a7ff757d541fe236901879282a318204f5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenMetaDataFile、android::Parcel::Parcel、__android_log_print、strlen、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2975c",
@@ -3034,9 +3153,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_OpenFile",
       "relative_path": "functions/0x2975c.c",
-      "sha256": "405ecc57832add6c96be82ef1bd8cd2565de61270f8f3e5b962ecf61df55e6ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97aced33a8de3ee1868232545c3b4b9251382b832b0c72dd596d4cc9f74cd6a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_OpenFile、android::Parcel::Parcel、__android_log_print、strlen、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29848",
@@ -3045,9 +3165,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileAVCodecID",
       "relative_path": "functions/0x29848.c",
-      "sha256": "02c75cc9a403523c01678f1fc61b51d3e0ca5992504ad9117107261e41c70a57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e62b09d654c5547591a89be16653fefd7d5722c32775653e316c134dae3aa7e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileAVCodecID、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29930",
@@ -3056,9 +3177,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileAudioAttribute",
       "relative_path": "functions/0x29930.c",
-      "sha256": "61e91dc264bc365f2120acb0b6a69375dad9e3b4c96027f8332d71a9ed91d026",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3aff74c597f9c993e13986624e1f333b526d59245ee1e3c8fa4343551494e8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileAudioAttribute、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29a2c",
@@ -3067,9 +3189,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileSubtitleAttribute",
       "relative_path": "functions/0x29a2c.c",
-      "sha256": "949a7a81f3eaecfe80345383a42cb61f2ecab938afcb605d8340d82ec2bd38b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f2c8092647d114f07fd23a02386ad80917fb051c5c24e37e02780ca3c5a01c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileSubtitleAttribute、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29b20",
@@ -3078,9 +3201,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_MP3_GetLyricInfo",
       "relative_path": "functions/0x29b20.c",
-      "sha256": "953eaf338cdc36680aa41bf180f92c549e3fb1300d8e40c63e6bcae007d81f7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c02500a5d2f3b4418f498290225b8d90d137e83c609deeb6bacdc2b4e016767",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_MP3_GetLyricInfo、android::Parcel::Parcel、memset、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29c1c",
@@ -3089,9 +3213,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_MP3_GetID3Info_EXT",
       "relative_path": "functions/0x29c1c.c",
-      "sha256": "26222d02c0f7273bf4c4e8541acce8d186b29524ac3ce9ef7fa804a5fa91b683",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "941788655ca22c0a1deb32de9f390d6a6061b5bb2199d82c71dd66ddc0cfa62c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_MP3_GetID3Info_EXT、android::Parcel::Parcel、memset、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29d14",
@@ -3100,9 +3225,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_MP3_GetID3Info",
       "relative_path": "functions/0x29d14.c",
-      "sha256": "dc032ea1119ae227672a1f452a1df879745102d977de7ea253564082b48f6d08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3961c958e1dca19c0036659e78408490021e8f936507591befcc8c9f0f0d18b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_MP3_GetID3Info、android::Parcel::Parcel、memset、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f394"
     },
     {
       "address": "0x29e70",
@@ -3111,9 +3237,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_GetFileVideoAttribute",
       "relative_path": "functions/0x29e70.c",
-      "sha256": "6cc494511b370cda2d5937334f472122a1b17ba43e3c74f30612ee5c6a6126a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "356cab7b7e39152c54a93da5b21b95a392e9a071cacd3b189c3b88b40f8bc273",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_GetFileVideoAttribute、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x29f60",
@@ -3122,9 +3249,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetCurTimeInfo",
       "relative_path": "functions/0x29f60.c",
-      "sha256": "d728c2c4adfb34596f9457e486320b100f5560d2134615f367cfde194eba6659",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34394884a8618fec6aa5435bf684a1d64f5bcd640dfc6c4fe260e1ad62e90e5c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetCurTimeInfo、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2a038",
@@ -3173,9 +3301,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::SegmentallyGetID3Pic",
       "relative_path": "functions/0x2a1d8.c",
-      "sha256": "0978a80fa8d8312e2a9391488437a2ffb07c337229b589fbaea54f317f9c707e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd1f5fdcff2bc55ad0163190bf5d19bb71ea58873d8ee71b835f4e776c01ab6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::SegmentallyGetID3Pic、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"[%s:%d] Null input buffer! \"；并访问全局量 LAB_0002a27c"
     },
     {
       "address": "0x2a2b8",
@@ -3184,9 +3313,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::GetID3PicDone",
       "relative_path": "functions/0x2a2b8.c",
-      "sha256": "4f9958cd8ed85fca412b140dea7f38eb5e21809fedd4c3ff2ccd0fbbfcaaea5a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c9aa81a046199f6e947215687e4bfe57098504e4837dd0e8ffc4bbf957ce62e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::GetID3PicDone、__android_log_print、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2a368",
@@ -3195,9 +3325,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::FILE_MP3_GetID3Pic",
       "relative_path": "functions/0x2a368.c",
-      "sha256": "3e1075b218f37e2975ca05f88cabcb5188e16efc28686b77d98755c183fc2047",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "822ec5bd133aaa7e22b106668d3ece46f624cd7180cec18b27357fe64086e13e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::FILE_MP3_GetID3Pic、android::Parcel::Parcel、__android_log_print、malloc、spfileplayer::IFilePlayer::getInterfaceDescriptor；使用字符串 \"FilePlayerServer\"；并访问全局量 LAB_0002a45c"
     },
     {
       "address": "0x2a520",
@@ -3466,9 +3597,10 @@
       "mode": "Thumb",
       "qualified_name": "BpFilePlayer::establishCallback",
       "relative_path": "functions/0x2a95c.c",
-      "sha256": "ecb6d7909b4fb68375c808789eb94c26654f444dd3f5b841ec13c18c0de6cea3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d34362feab5052dec4314a4351f382187ad04e17ab37b4073c8aa36c124e3d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpFilePlayer::establishCallback、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::IInterface::asBinder；使用字符串 \"FilePlayerServer\"；根据条件分支处理"
     },
     {
       "address": "0x2aa14",
@@ -3477,9 +3609,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::IFilePlayer::asInterface",
       "relative_path": "functions/0x2aa14.c",
-      "sha256": "f6bc9043c95be086c8c4a87acf19f93cd9931006c236ceaca5043dd893c0a7bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28a2a9bf57c714b6989fbacaa35d789a95f0fa747236828afe06c8d9c29945fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::IFilePlayer::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2aadc",
@@ -3508,9 +3641,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__cxx11::_List_base<char*,std::allocator<char*>>::_M_clear",
       "relative_path": "functions/0x2ab14.c",
-      "sha256": "7536d3fd34e44931b1efd65ad4543224993256d24c4f0aad6a2db75bd2dfeb8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44b70a51275af220e342006adafe49da9d6829dffad3eb073676e33c8e19fc33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x2ab2c",
@@ -3549,9 +3683,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetServerMsg",
       "relative_path": "functions/0x2cf7c.c",
-      "sha256": "f0da39fe387f1b17ed40c592697cdc7b64cab52f9f1adf0709950a3caf8ed281",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bdbcfb135b8f6c006de464d5890c9ed8ae5dc90bc7d2cf7077302c755f609ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetServerMsg；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2cf94",
@@ -3560,9 +3695,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_construct",
       "relative_path": "functions/0x2cf94.c",
-      "sha256": "91a71399f7bdd14f8b464deedc3c83eafcb22128545333ebf6164129082483e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1110a10cd9eff3895bd7caf5d42714318b0811e2d02767541d9699b76ca2af6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2cfa4",
@@ -3571,9 +3707,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_MP3_GetID3Info_EXT",
       "relative_path": "functions/0x2cfa4.c",
-      "sha256": "f8a4c228e0072a96f0a794a3437ddc878b140c30da29c5904c2465a65de267c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cdef179be0d7a4b5a0b0a103ba296b87f03c80cdbf269be37ee34b66383ea32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_MP3_GetID3Info_EXT、__android_log_print；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f679"
     },
     {
       "address": "0x2cfd4",
@@ -3582,9 +3719,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_Debug",
       "relative_path": "functions/0x2cfd4.c",
-      "sha256": "7fc826b1210e98a359a29cc1f856d93b035ee4d8f99b8475a4e8700dc8dbf3c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb2709c2cb85592a967814abf8aab2249ba9f9919a118ea504f7c43aa1cc9af3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_Debug、__android_log_print；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f679"
     },
     {
       "address": "0x2d004",
@@ -3593,9 +3731,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetLoadingProgress",
       "relative_path": "functions/0x2d004.c",
-      "sha256": "fa9d60c2c662ec6a98cb8631a7942be49530b7e7b5ba557352dea4e071658e93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6165b674c51d90430faa7f30ca3bea147f3341608844d44bbf91fef09e4d1ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetLoadingProgress、__android_log_print；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f679"
     },
     {
       "address": "0x2d034",
@@ -3604,9 +3743,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ADSwitchOnOff",
       "relative_path": "functions/0x2d034.c",
-      "sha256": "84a8bab0742e85b7bbfc39339dd09914050e8554579fe85b1f2ac26fadd4e0df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5420e67d81923cea0ea701acd9f02a50010f2f6b1a3d8f7a79e71d081368625f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ADSwitchOnOff、__android_log_print；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f679"
     },
     {
       "address": "0x2d064",
@@ -3625,9 +3765,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Play",
       "relative_path": "functions/0x2d07e.c",
-      "sha256": "ed62367444c94cf0f31e6b68ba1fc4b0400c798bd13abbce7aca991f9f2fc12a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72c243f7372ceeaa727b2e524bd746bf480ee4275dc95b0a02fd29dbd566d25b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Play；操作全局量 LAB_00023784；返回处理结果"
     },
     {
       "address": "0x2d084",
@@ -3636,9 +3777,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Stop",
       "relative_path": "functions/0x2d084.c",
-      "sha256": "df539138b1500a6b68055a9dec6552833d5b7f217504c1ad26ea73227613297c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb67e8fff91b7fe65e42bfce241852cc0a5b6efe2054a5b0b3e86b909e0b6659",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Stop；操作全局量 LAB_00022f44；返回处理结果"
     },
     {
       "address": "0x2d08a",
@@ -3647,9 +3789,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Pause",
       "relative_path": "functions/0x2d08a.c",
-      "sha256": "c5fccbd6e0acd701618c0b8d8195fecc5845feb75b158afe887b49382f41e753",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84ad65fe80d9bb84b55708f9da0d667df9149ff1914cbd97c1f9f71731051293",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Pause；操作全局量 LAB_000234a4；返回处理结果"
     },
     {
       "address": "0x2d090",
@@ -3658,9 +3801,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FastForward",
       "relative_path": "functions/0x2d090.c",
-      "sha256": "3035f5d36d09e2578fda789cf74b8b7a579519eb871f2a6a39466ae8d5935b4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15f3dd453152dd851a985f8522527750b308934839ba259ea633262c2479f763",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FastForward；操作全局量 LAB_00023428；返回处理结果"
     },
     {
       "address": "0x2d098",
@@ -3669,9 +3813,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FastBackward",
       "relative_path": "functions/0x2d098.c",
-      "sha256": "6ccee937a8e3e95dc4477b73b517fce5efad0d10c494c09858e157fc10955e50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b38c42f53dc4a4da7eb2ff53521add6b2c4bd37fbb65ed2daaec19aff369348",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FastBackward；操作全局量 LAB_000235a4；返回处理结果"
     },
     {
       "address": "0x2d0a0",
@@ -3680,9 +3825,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SlowForward",
       "relative_path": "functions/0x2d0a0.c",
-      "sha256": "1c911f25ffe0d5a7e1e3998f4ac28c43615a6256914dd1778e64b914431395b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10f63671ddc65e3c6448ce053791b8d17c79ed911eacfc6935ae57ca57f915f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SlowForward；操作全局量 LAB_00023690；返回处理结果"
     },
     {
       "address": "0x2d0a8",
@@ -3691,9 +3837,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SlowBackward",
       "relative_path": "functions/0x2d0a8.c",
-      "sha256": "359d231891ad764e2fe493c848f7ef7e78e551bf07be414118818d86bf056a35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8fd089aabd1eb6f1be90b93cd2833b49e5dec66ca7e59bcc20776524ccd5ac3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SlowBackward；操作全局量 LAB_0002375c；返回处理结果"
     },
     {
       "address": "0x2d0b0",
@@ -3702,9 +3849,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::WaitPEAVDIdle",
       "relative_path": "functions/0x2d0b0.c",
-      "sha256": "b2818e1e86d83d3d25d8cf2da759efc4fb6a98abd857abec045fcebd3a5a69aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "869becea63d75ba2346bb5bb86030c683b2b8e239def3391528e415fb9767e32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::WaitPEAVDIdle；操作全局量 LAB_00023714；返回处理结果"
     },
     {
       "address": "0x2d0b8",
@@ -3713,9 +3861,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::WaitPEIdleStop",
       "relative_path": "functions/0x2d0b8.c",
-      "sha256": "892b998595466ad0bcfa96f9e595d369154e8fe399ab1147021300547a030780",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a6b3b7639dc56f96df0bebcd77642c464a24c649477918ce30a05f2116412f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::WaitPEIdleStop；操作全局量 LAB_00022ea0；返回处理结果"
     },
     {
       "address": "0x2d0c0",
@@ -3724,9 +3873,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::PreparePEOpenReady",
       "relative_path": "functions/0x2d0c0.c",
-      "sha256": "c9110d0ddbebf734f1c7cb87a3f235cb67d9788af2e202c6d370f7d3c3b66fd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbeeaade53c9af6e8824f6b326065c85c90f9537e54fd107395390db399728cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::PreparePEOpenReady；操作全局量 LAB_00022c38；返回处理结果"
     },
     {
       "address": "0x2d0c8",
@@ -3735,9 +3885,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::WaitAVDReady",
       "relative_path": "functions/0x2d0c8.c",
-      "sha256": "fdda1f7bbfd41c74ab6d301b097b24556ef80096ea1d222e97b853c67a72f557",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aa4c32ff643b72e3b6ad7bb005c3da719b07922b6df907299febbc491d62e86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::WaitAVDReady；操作全局量 LAB_00022cd4；返回处理结果"
     },
     {
       "address": "0x2d0d0",
@@ -3746,9 +3897,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetMpgAudioOnly",
       "relative_path": "functions/0x2d0d0.c",
-      "sha256": "3c22e698caa4b960c542847293c57b93cd5b9b8e4076d3277a51d9099b53c7ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35150c43c0e6486573143fa21640c29dbe3504cebdfa4b9a1499c93bdcf9af43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetMpgAudioOnly；操作全局量 LAB_00022df0；返回处理结果"
     },
     {
       "address": "0x2d0d8",
@@ -3757,9 +3909,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Set1SegMediaMode",
       "relative_path": "functions/0x2d0d8.c",
-      "sha256": "e1ec666076e6441e1181d13ecf951875b1247818ac805159ecc305b52938641d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cfd17c17963743951bd72774c53b6b2692f4a4b38dfb679b5e05f28622d636e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Set1SegMediaMode；操作全局量 LAB_000236a0；返回处理结果"
     },
     {
       "address": "0x2d0e0",
@@ -3768,9 +3921,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::AudEnableWaitI",
       "relative_path": "functions/0x2d0e0.c",
-      "sha256": "ad31e3c3b2b770807a57286adeda15c853be02dc06bb3d714a3b61ca545138d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7652bb2f43da266b588c022cefab48279732266becf82d9d3f92f05a8315388a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::AudEnableWaitI；操作全局量 LAB_00022d54；返回处理结果"
     },
     {
       "address": "0x2d0e8",
@@ -3779,9 +3933,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Enable1stVideo",
       "relative_path": "functions/0x2d0e8.c",
-      "sha256": "7d67290564f9d07acddfa146806ada229aa7be61d4a246d16a85dc67d587da5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b22ba4c99703e0e5fdcbebc7bf234def0e3dca77f6d3aeb6272a0a5da80d4ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Enable1stVideo；操作全局量 LAB_000235f0；返回处理结果"
     },
     {
       "address": "0x2d0f0",
@@ -3790,9 +3945,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetOutputMode",
       "relative_path": "functions/0x2d0f0.c",
-      "sha256": "76e82c443a57260d26eeead8667bd3b382203f5ea8d6642f76abdd59f983904a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce0a550c0f7ff96b4593bc9ae8aeb65465755daa5ff65299f5cc34c56deb988e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetOutputMode；操作全局量 LAB_00023398；返回处理结果"
     },
     {
       "address": "0x2d0f6",
@@ -3801,9 +3957,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetIsSounDataExist",
       "relative_path": "functions/0x2d0f6.c",
-      "sha256": "3524f232bbc5cf5e0f7ba52af037beb110c1fdc2f8c35f1b99c32cb9eb35c301",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "375dc7d26ee03ee34a3bcbd58b7fcfceca74f3d6db7faa742821e3aa83bae5b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetIsSounDataExist；操作全局量 LAB_00023734；返回处理结果"
     },
     {
       "address": "0x2d0fc",
@@ -3812,9 +3969,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::NoMorePlaybackObject",
       "relative_path": "functions/0x2d0fc.c",
-      "sha256": "5839dacf9b4bd360389bc74513e11ace30ff27edb70c8a011620006edc9da668",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f838335cd640a35eef117d06a6bb30f386f7bf24dc03b98e9aff073833ad63a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::NoMorePlaybackObject；操作全局量 LAB_00023198；返回处理结果"
     },
     {
       "address": "0x2d102",
@@ -3823,9 +3981,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::NonSeamlessPlaybackObject",
       "relative_path": "functions/0x2d102.c",
-      "sha256": "fd2036ce02f2c92b5e7d82267c129962df4b6cb2fa3c8920f0fbf81361cc04ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fb9bf0e91add74ea59106a18cd374ce577a2aea38f86019e23062f4e7a0b126",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::NonSeamlessPlaybackObject；操作全局量 LAB_00022f8c；返回处理结果"
     },
     {
       "address": "0x2d108",
@@ -3834,9 +3993,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetState",
       "relative_path": "functions/0x2d108.c",
-      "sha256": "feb626a2e66f1be6582cb1c021fd13a6d6f81453d1e1b79ecaafc801ff7f8926",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81ab9625317fcbfa1e42ee7465dc36bd322a0859e0acfd48a10add9e8a6efb13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetState；操作全局量 LAB_00022ca8；返回处理结果"
     },
     {
       "address": "0x2d110",
@@ -3845,9 +4005,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetTrickModeFactor",
       "relative_path": "functions/0x2d110.c",
-      "sha256": "d154c020792fd09c5a3e62b7ebe78c59ad33cc5228a3ef18619b53d7b8fb4191",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67c585a94da3539348963c33a3c2479b4c8d07f93dd32e8af75fc4ef46ffc0e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetTrickModeFactor；操作全局量 LAB_00022e38；返回处理结果"
     },
     {
       "address": "0x2d118",
@@ -3856,9 +4017,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_PlaybackTime",
       "relative_path": "functions/0x2d118.c",
-      "sha256": "b677059758849150ba5acaab2c3dd04f683fa882742ac0bc31980a890b43cc0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e97aff8d6859763b6c03a382c8fc76fc193ccc670647f3a1555a2a25b7fe3cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_PlaybackTime；操作全局量 LAB_00022db8；返回处理结果"
     },
     {
       "address": "0x2d120",
@@ -3867,9 +4029,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetHighPrecisionElapsedTime",
       "relative_path": "functions/0x2d120.c",
-      "sha256": "b1238559aa5760f166355630ec342d8c320b8bbc8a3cf30afe9048fa05f06d32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "772c590b30a0a8db34cfa789f68a66b11dd58b7202a1b791d23e004998f482ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetHighPrecisionElapsedTime；操作全局量 LAB_000230a8；返回处理结果"
     },
     {
       "address": "0x2d128",
@@ -3878,9 +4041,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::ClearFrameBuffer",
       "relative_path": "functions/0x2d128.c",
-      "sha256": "61fc381a8e907b4739fc7d0f61a3380b17cc231316794bf6aded1a51fff83187",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea674cb6688ac1cd8c9a3322306a58c725d83eb127fe64484b3c2971e47eb550",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::ClearFrameBuffer；操作全局量 LAB_00023510；返回处理结果"
     },
     {
       "address": "0x2d130",
@@ -3889,9 +4053,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetTotalAudioChannel",
       "relative_path": "functions/0x2d130.c",
-      "sha256": "f24dca75ddb20b1c0ca0aa37a7d0abc6928fd779c70ff1e4c73ebd23b3b279cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5cbf3c11c0c73238d494c6a20ee4967551807cb80bdb2eadf6786eea285395a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetTotalAudioChannel；操作全局量 LAB_00022d98；返回处理结果"
     },
     {
       "address": "0x2d138",
@@ -3900,9 +4065,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetCurAudioChannel",
       "relative_path": "functions/0x2d138.c",
-      "sha256": "706069d328dcc0f533a5bd72c9ea3e6d02f89bef4d7aa65ee6363d5d29ff54cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37cd5db4d580551cab8184590a94e483514dd5d99e3c4dd6ab33e3c3b78ab737",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetCurAudioChannel；操作全局量 LAB_000237f0；返回处理结果"
     },
     {
       "address": "0x2d140",
@@ -3911,9 +4077,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetAudioChannel",
       "relative_path": "functions/0x2d140.c",
-      "sha256": "687273035bdd7bef1a22bd801e413bf1f113be37fe0c0b398ae3dce7dd0a22f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "daf40ebd437d8949c69fd1b608dd28cc9ccb687c6e424563777683880e817292",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetAudioChannel；操作全局量 LAB_00022ce4；返回处理结果"
     },
     {
       "address": "0x2d148",
@@ -3922,9 +4089,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Set_PrimarySTCPE",
       "relative_path": "functions/0x2d148.c",
-      "sha256": "faab4081961f9711d673a316bcdf72096f998c158f5bed61e3822d3228e36413",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c697f6e1ceab2bf3df20ed607a82d3d8200c777c0f3534d6bdb13eaa280204a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Set_PrimarySTCPE；操作全局量 LAB_00023610；返回处理结果"
     },
     {
       "address": "0x2d14e",
@@ -3933,9 +4101,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Set_SecondarySTCPE",
       "relative_path": "functions/0x2d14e.c",
-      "sha256": "afca1193fe9f6eb32d0a154330c51b71b4ea3cae91d5fafc9c0946400c6451a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a27dd2dd169c3b7531e0633d357aa3a728061f134458fb67eec37f769b3ef131",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Set_SecondarySTCPE；操作全局量 LAB_000234f4；返回处理结果"
     },
     {
       "address": "0x2d154",
@@ -3944,9 +4113,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_CurPrimaryPESTC",
       "relative_path": "functions/0x2d154.c",
-      "sha256": "cfa7b135d5b61fb45d35f278b8b905fd5752b74e4b806dd54f0e61b78ed2489b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68a06a361f7ced10a524d55411cb8296e52b461ce2a55bc6f0f95dd230337ace",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_CurPrimaryPESTC；操作全局量 LAB_00023600；返回处理结果"
     },
     {
       "address": "0x2d15a",
@@ -3955,9 +4125,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_CurPrimaryPESTCNonBlock",
       "relative_path": "functions/0x2d15a.c",
-      "sha256": "5531ce0f699f7779309cf24b449153b8ef4898e6831761b051f6ec772cebce50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aaa78794a2231aa2d21da5469b7a1b64244b0881f04956e6672c7edb40043a0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_CurPrimaryPESTCNonBlock；操作全局量 LAB_0002314c；返回处理结果"
     },
     {
       "address": "0x2d160",
@@ -3966,9 +4137,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_PlayBackBitrate",
       "relative_path": "functions/0x2d160.c",
-      "sha256": "cd5766142aa27502cf319872af3828db561df3e69d22af8383325be1f6c3dbc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ccd9f2156e15f1420f9f9697dd1bde9d51cc2243a8dfb9b3a5432d785b56e45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_PlayBackBitrate；操作全局量 LAB_000232f0；返回处理结果"
     },
     {
       "address": "0x2d168",
@@ -3977,9 +4149,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::GetCurTimeInfo",
       "relative_path": "functions/0x2d168.c",
-      "sha256": "5b8d4c1edd2836e702fe5dcebbfb5f95e65a29b833c87451fdc33876469065fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4133ca7ee45e3a9be3c10e11ea877113cb9e3737a4faabf1b6a038258a190fd6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::GetCurTimeInfo；操作全局量 LAB_000237ac；返回处理结果"
     },
     {
       "address": "0x2d170",
@@ -3988,9 +4161,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetVideoSrcToDisplay",
       "relative_path": "functions/0x2d170.c",
-      "sha256": "c0552c7711ac65184f3346ce1ec673b07b58c027ff1a8c877596eed2d3189d51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd385b076eeefa456b24e97050e5092cd56db83f18cc5d74cf9940deeb664141",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetVideoSrcToDisplay；操作全局量 LAB_000230e8；返回处理结果"
     },
     {
       "address": "0x2d178",
@@ -3999,9 +4173,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetTrickPlayFlag",
       "relative_path": "functions/0x2d178.c",
-      "sha256": "807eafcacd928e5b92a1d52eacb8d089fdc1b044ecfca788b9d46d9dca9f1328",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "782e8135cbf57874930c77e69c29c80e5487243068a557fc013063c97b75b92b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetTrickPlayFlag；操作全局量 LAB_00022e58；返回处理结果"
     },
     {
       "address": "0x2d180",
@@ -4010,9 +4185,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_Set2xFastMute",
       "relative_path": "functions/0x2d180.c",
-      "sha256": "29b24954e4a7f758d4a605e8f07083aa1da43265c736dfdbc36594000e1f5d75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bf55fefe8be6d5b4e40ab46501962e88c0863b12ab53d967679116aa32b9798",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_Set2xFastMute；操作全局量 LAB_00022bb4；返回处理结果"
     },
     {
       "address": "0x2d188",
@@ -4021,9 +4197,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileTotalTime",
       "relative_path": "functions/0x2d188.c",
-      "sha256": "2dd099e7c554ce83bb084c8519d3f87161d535661a5fe50dbedd6f0de20350ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a09ae3392d2390bd27f01d38f0ee9bb120d62c14ef10bbb34d42b69e388a1c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileTotalTime；操作全局量 LAB_00022f18；返回处理结果"
     },
     {
       "address": "0x2d190",
@@ -4032,9 +4209,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileVideoAttribute",
       "relative_path": "functions/0x2d190.c",
-      "sha256": "774abeb0e0dda92348f5ae88716201fd7b7d941d8e8b23857f99c07f838e99a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2f9c795af4dd34d202af593057c3bae77a5ceecc56bc9220f4b656e7ee9ff33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileVideoAttribute；操作全局量 LAB_00023268；返回处理结果"
     },
     {
       "address": "0x2d198",
@@ -4043,9 +4221,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenFile",
       "relative_path": "functions/0x2d198.c",
-      "sha256": "892368a9df37fc8f2447745acc0cb85020bf7a21e4e0f0a7dfe10d479c5aa6f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc5ef9ff469cd5d2c5e9d59d922da71f664dde255a60aa650e55960c5e9affe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenFile；操作全局量 LAB_00022fe0；返回处理结果"
     },
     {
       "address": "0x2d1a0",
@@ -4054,9 +4233,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseFile",
       "relative_path": "functions/0x2d1a0.c",
-      "sha256": "3cd9852254766dcaa1597710f5a9edc081b951ecdade8e352cce58534379abb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e86057f336606573b316796e76e824ac04e062b4dc016b2096f1372e7da71a10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseFile；操作全局量 LAB_0002305c；返回处理结果"
     },
     {
       "address": "0x2d1a6",
@@ -4065,9 +4245,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenRomImage",
       "relative_path": "functions/0x2d1a6.c",
-      "sha256": "05f99f70704e65fe943f8d21eba67435eec5ce13abf84023bf0ec16d4e2d6b97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da33ceefac927e6af70ae77ef449d21cd533db18f96688c23b47333f980cd493",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenRomImage；操作全局量 LAB_00023108；返回处理结果"
     },
     {
       "address": "0x2d1b2",
@@ -4076,9 +4257,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseRomImage",
       "relative_path": "functions/0x2d1b2.c",
-      "sha256": "3eceb8f5da0d3ab0f166724cfabba7228626c9442cdc8c6c01ca65c15d2ad762",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "437b82f83f3a91bbb25988a070c6ded2d39f49cdd1ddb73fe372400b30d44312",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseRomImage；操作全局量 LAB_00022c08；返回处理结果"
     },
     {
       "address": "0x2d1b8",
@@ -4087,9 +4269,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenFileStream",
       "relative_path": "functions/0x2d1b8.c",
-      "sha256": "2d1cb98f0c9985fcf13df5e0365a7860fa825a2274aa64707368b644d923ea8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c8e099fc206b955f964263fa831349e01aa054fcfdffac986b834e06340ad4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenFileStream；操作全局量 LAB_000236ec；返回处理结果"
     },
     {
       "address": "0x2d1c0",
@@ -4098,9 +4281,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_MP3_GetID3Info",
       "relative_path": "functions/0x2d1c0.c",
-      "sha256": "5b98f2dbe70f2de031afa14e172790b22fb70298641259a7776ecd07d921e091",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66ffc9638a5dc7d06c057daf2136cc83a1b3f0c8a8b89d33b5f9c57407d91c29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_MP3_GetID3Info；操作全局量 LAB_000232b0；返回处理结果"
     },
     {
       "address": "0x2d1c8",
@@ -4109,9 +4293,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_MP3_GetID3Pic",
       "relative_path": "functions/0x2d1c8.c",
-      "sha256": "36f3fd86a02cfe60695cdf1f4291714fd9d035d5e95b71278cc86400c26cc913",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42772a6b801cf83a9aad375d39e68a64a6c33fbc9ad5346e0fd5c8385e5b0a64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_MP3_GetID3Pic；操作全局量 LAB_0002335c；返回处理结果"
     },
     {
       "address": "0x2d1d2",
@@ -4120,9 +4305,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_MP3_GetLyricInfo",
       "relative_path": "functions/0x2d1d2.c",
-      "sha256": "b4fd04b4c0bea7dbd43a8679c4b1167cd2aeb8d490cbd3f1d55d82733f49d7a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38fca95fc143b78fbabea29ca92eef738fd3737b0128df0bab2365ce605c3eea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_MP3_GetLyricInfo；操作全局量 LAB_0002380c；返回处理结果"
     },
     {
       "address": "0x2d1da",
@@ -4131,9 +4317,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ChangeAudioStream",
       "relative_path": "functions/0x2d1da.c",
-      "sha256": "6c37e3b0f71ef29b75810f031f6d232ed3f5cae973173ec511fc6593ea974c73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26c2930b81e371f413c4adbe8dc6a713e2840aa2ef6a8ed23fb215dcf71ee65b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ChangeAudioStream；操作全局量 LAB_00022f08；返回处理结果"
     },
     {
       "address": "0x2d1e2",
@@ -4142,9 +4329,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ChangeSupicStream",
       "relative_path": "functions/0x2d1e2.c",
-      "sha256": "aaf81dda5a78041f45238bd6c32864bc2ef9bb1b56b715ff5a1841e568554aa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "baf8b91394900ffdcc736659394efc8521a4d7e16679b05bd2beae0a1b645f11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ChangeSupicStream；操作全局量 LAB_000233fc；返回处理结果"
     },
     {
       "address": "0x2d1ea",
@@ -4153,9 +4341,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SupportPreStop",
       "relative_path": "functions/0x2d1ea.c",
-      "sha256": "d521acf082a28f35214cf90a45837a71be02459c180b3f59b328a19751d39286",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "290e79e576bf7e0d0ebd7fa7fad59aaee934469924423d37c2489cef34ab5175",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SupportPreStop；操作全局量 LAB_00022e10；返回处理结果"
     },
     {
       "address": "0x2d1f2",
@@ -4164,9 +4353,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetRepeatABState",
       "relative_path": "functions/0x2d1f2.c",
-      "sha256": "1a593ae1a7418d0112ab85852da6fd2dfc3b4ade304a45cb77e5b875575ab0b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "605d92c4aa92a0c021dcee1aa97a16cb512ed41bcf7025645f6bae3daff5ba7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetRepeatABState；操作全局量 LAB_00022e68；返回处理结果"
     },
     {
       "address": "0x2d1fa",
@@ -4175,9 +4365,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ResetRepeatABState",
       "relative_path": "functions/0x2d1fa.c",
-      "sha256": "8f7adba3fe38bc286c1d81337e2e5e3c4e87d0f10bb43da705a09ac83658cf69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab883b13412848dd5059b6638887219cd1d9a3785e4090ed0be4789610bd55ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ResetRepeatABState；操作全局量 LAB_0002301c；返回处理结果"
     },
     {
       "address": "0x2d200",
@@ -4186,9 +4377,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetTotalAudioNum",
       "relative_path": "functions/0x2d200.c",
-      "sha256": "4a67307ae38eba274567af568155291aa9a2f490afa7d59310126595ac1e60fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e73affc01484faf2fa8d588ab52d7d17ed2e58eb93fc6ee627f0a1da9b622a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetTotalAudioNum；操作全局量 LAB_0002363c；返回处理结果"
     },
     {
       "address": "0x2d208",
@@ -4197,9 +4389,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetCurrentAudioNum",
       "relative_path": "functions/0x2d208.c",
-      "sha256": "39a6cb93faf844e51c9a8d87194e37e4a29bc2d342b5cb0923aed8631e5e27eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "038761bbee233cbb459ab07b110f51bfe70e47e263abb044ab5f436c2dfee46a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetCurrentAudioNum；操作全局量 LAB_0002346c；返回处理结果"
     },
     {
       "address": "0x2d210",
@@ -4208,9 +4401,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetTotalSupicNum",
       "relative_path": "functions/0x2d210.c",
-      "sha256": "a606ffaf423348daa6fff38cf1d1316dc2d8113e3eb1158c35d050159d8441a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26ec0a6de183ae7c058b21322a239b8ceed70c94af6a8ba0534ec070e4bd68ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetTotalSupicNum；操作全局量 LAB_00022ebc；返回处理结果"
     },
     {
       "address": "0x2d218",
@@ -4219,9 +4413,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetCurrentSupicNum",
       "relative_path": "functions/0x2d218.c",
-      "sha256": "df633f768cea1c250ce2a788a529dc5e0177d808af1c4c9d2160b93602de9b9d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f81dc34012ff921af8de572e5e1dea8f33fec665b347ee763fce71556f4a93a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetCurrentSupicNum；操作全局量 LAB_00022bec；返回处理结果"
     },
     {
       "address": "0x2d220",
@@ -4230,9 +4425,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileSubtitleAttribute",
       "relative_path": "functions/0x2d220.c",
-      "sha256": "31b3043e650e43b656319aafc2a2bd586f52970e6cac784758ee696674aef261",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5deff41cb3db6964bc7252f564e9430bd66d15f5a7c6b41cd91ba2938a1e8a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileSubtitleAttribute；操作全局量 LAB_000233a8；返回处理结果"
     },
     {
       "address": "0x2d22a",
@@ -4241,9 +4437,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileAudioAttribute",
       "relative_path": "functions/0x2d22a.c",
-      "sha256": "81e5573770d7607fd33fdacc3c19a072f3c90c93dbc4f7472656b71801f59dd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "704c576a6373a59df2fa9417807d26c07b8e099562b6b3aaf8b0e7ce5275607c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileAudioAttribute；操作全局量 LAB_000233e0；返回处理结果"
     },
     {
       "address": "0x2d234",
@@ -4252,9 +4449,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileAVCodecID",
       "relative_path": "functions/0x2d234.c",
-      "sha256": "769b4585a86a0cd131eaa5327236fcc8ee16cfe03132da011390a231630e83ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c2eaebce4a26a4a6416d1904118142b79610a6514308bc4400938c40d6e9fbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileAVCodecID；操作全局量 LAB_00022d88；返回处理结果"
     },
     {
       "address": "0x2d23c",
@@ -4263,9 +4461,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileTypeID",
       "relative_path": "functions/0x2d23c.c",
-      "sha256": "faab25540a95b3560d030a6ceeca17669f7956a29936f6c5faf464e1bc49a5d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cfa9b37d364bb967f9e15f0d0176d30aef1f7bef83f635b1ab983b1c6bd233e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileTypeID；操作全局量 LAB_00022c28；返回处理结果"
     },
     {
       "address": "0x2d244",
@@ -4274,9 +4473,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSupic_OnOff",
       "relative_path": "functions/0x2d244.c",
-      "sha256": "3cb37e3e15359aff2e75271eb786eb5a953c450559d5f4b0287452ea46362fd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "725f857908ff7786effd50d13dc9fb23ca6b3e4cee91f8436b2014bbb7d55e01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSupic_OnOff；操作全局量 LAB_00023318；返回处理结果"
     },
     {
       "address": "0x2d24c",
@@ -4285,9 +4485,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetSupic_OnOff",
       "relative_path": "functions/0x2d24c.c",
-      "sha256": "0fd32fd57f9d16aebe28d7e27811bb772894d32c6b37185171fb7f5d3f2b3fb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e5ec16a18e6bcf50fe2015130cbdf66cbaf5a59be49002ccf9292ce42c9e134",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetSupic_OnOff；操作全局量 LAB_0002357c；返回处理结果"
     },
     {
       "address": "0x2d254",
@@ -4296,9 +4497,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenMetaDataFile",
       "relative_path": "functions/0x2d254.c",
-      "sha256": "1852afc931f371f73c35d6a552746bad3207e15593a004cba2a767fef87b9d1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cb251e3186066ecc58f44751fa907de0e12ef92f3d98622cb0bbfbd3736d6e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenMetaDataFile；操作全局量 LAB_00023224；返回处理结果"
     },
     {
       "address": "0x2d25c",
@@ -4307,9 +4509,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseMetaDataFile",
       "relative_path": "functions/0x2d25c.c",
-      "sha256": "0d13147d531d626e217f7fb2aa37ac520b55f11eec78f4fd9797ac68bda04fdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c0b54a27b0052353b131654ad389accb93a4740cb8922ddabd19cff67489d4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseMetaDataFile；操作全局量 LAB_00022f54；返回处理结果"
     },
     {
       "address": "0x2d262",
@@ -4318,9 +4521,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetResumeSaveAnchor",
       "relative_path": "functions/0x2d262.c",
-      "sha256": "e5d4cfba739ee5b36c9e894cc3dc53cd803fd752ee9ffca8f19a24cb859c91f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d96d38d0ff12ec5da2c6679c640c6fb7b860253d836283a32f328ec3006ea21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetResumeSaveAnchor；操作全局量 LAB_0002324c；返回处理结果"
     },
     {
       "address": "0x2d26c",
@@ -4329,9 +4533,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenSubPathFile",
       "relative_path": "functions/0x2d26c.c",
-      "sha256": "787f1f12d74e4783a8d7755d9fb672e8e4e7b5ce425f1612c5441bf0eac80154",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc53f0405e471bd30b4bebff7f2f0c1bf5b3537631b85f7cde79c67a27257bea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenSubPathFile；操作全局量 LAB_0002307c；返回处理结果"
     },
     {
       "address": "0x2d274",
@@ -4340,9 +4545,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseSubPathFile",
       "relative_path": "functions/0x2d274.c",
-      "sha256": "bd0ba3cf7aad059b7406b2e987d7594f3f41ef1911b3e671f6d577b099338fdc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "209a63c1ca1f9d9f5fbecce3f26e43561e861b87c2f844b2bb9a5b631e9efd09",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseSubPathFile；操作全局量 LAB_00023278；返回处理结果"
     },
     {
       "address": "0x2d27a",
@@ -4351,9 +4557,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubtitleData",
       "relative_path": "functions/0x2d27a.c",
-      "sha256": "7161a4984f5b9121e1a0e68326ae43245b94af83832040e92e93830c387c852c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d63dae18d79ef6e49799ad3764aab960d0f18338a1ef7a3fb52df76f878f0a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubtitleData；操作全局量 LAB_00022b88；返回处理结果"
     },
     {
       "address": "0x2d282",
@@ -4362,9 +4569,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSD_FontSize",
       "relative_path": "functions/0x2d282.c",
-      "sha256": "f03e27eaa5a0e0becb45aa48275a150a205ed9fd4bae920240538c2a6286c77e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "484c44fe9d3b7f84ae8453cbb3eabb262f0956d89cee3abcdf3a9c5cc754ef11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSD_FontSize；操作全局量 LAB_00022d0c；返回处理结果"
     },
     {
       "address": "0x2d28a",
@@ -4373,9 +4581,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSD_FontColor",
       "relative_path": "functions/0x2d28a.c",
-      "sha256": "919458c7628db3271ff8e0e7dfb4494fd9941f82a600c43d6969135c9c6ca7b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dcd36cc2cec50b3d2bcc02805fd0f10ab1778a11566572cc2388f93e435fd9a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSD_FontColor；操作全局量 LAB_00022c18；返回处理结果"
     },
     {
       "address": "0x2d292",
@@ -4384,9 +4593,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSD_PosY",
       "relative_path": "functions/0x2d292.c",
-      "sha256": "4493ad9581b56a197fd12f216a5f42cb783da76dfd5c3bb0d34e687b4765c774",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6deebb191ded7c5e9367ef957aee1eedc3536a5434b3bf5624026e98dab3e13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSD_PosY；操作全局量 LAB_00023494；返回处理结果"
     },
     {
       "address": "0x2d29a",
@@ -4395,9 +4605,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSD_CodePage",
       "relative_path": "functions/0x2d29a.c",
-      "sha256": "fe7edef57f421e3d824428562d442a9c70bb7f8cd4c517ef31bc9d9652ce162b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3b4d0061ac2c6081c5b233c84ef688a32f6d8b1f56bcff694a70d6c4706a556",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSD_CodePage；操作全局量 LAB_00023674；返回处理结果"
     },
     {
       "address": "0x2d2a2",
@@ -4406,9 +4617,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTTimeShift",
       "relative_path": "functions/0x2d2a2.c",
-      "sha256": "6ff6c51fef2f16c6bd88c6d6a87cd64f69d49ff353b3d70f4087c44c84364256",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56e218255bd68ed6bcce79ff34dbd13cf3395da4e61c06bc3d8cb18c4cc11844",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTTimeShift；操作全局量 LAB_00022fd0；返回处理结果"
     },
     {
       "address": "0x2d2aa",
@@ -4417,9 +4629,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubPreference",
       "relative_path": "functions/0x2d2aa.c",
-      "sha256": "4950d7684ab42644bcab427fd93a6fb0d1e792e4200e5d32ae550a2b3b19b5b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a80b6e3b67047bd454a881753001272b8639bbeca433083b76c103273c8f36e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubPreference；操作全局量 LAB_00022f70；返回处理结果"
     },
     {
       "address": "0x2d2b2",
@@ -4428,9 +4641,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSDLineSpacing",
       "relative_path": "functions/0x2d2b2.c",
-      "sha256": "3ee17bad7e4815e42b941c78d2f1aefe1e50ab038d2fdd5cf67a77908108b0f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d5e4cf6fc775c398c744e486b6fbec243ee90da6a750097235742881ff06ffa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSDLineSpacing；操作全局量 LAB_00023438；返回处理结果"
     },
     {
       "address": "0x2d2ba",
@@ -4439,9 +4653,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetSubTOSDCharSpacing",
       "relative_path": "functions/0x2d2ba.c",
-      "sha256": "9892bb750bfb44b6fc533cedcea2bcd6a0fa79aae5787c74140dcab543416e87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8476d356878a990050039e7c0b364ba2284e29db9bdf12ba814d83dbfcab782f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetSubTOSDCharSpacing；操作全局量 LAB_00022ff0；返回处理结果"
     },
     {
       "address": "0x2d2c2",
@@ -4450,9 +4665,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetTSPLPlaybackInfo",
       "relative_path": "functions/0x2d2c2.c",
-      "sha256": "d1516d99e2a6832aed05813f167c5a311a94a921cd8d7c2c39f7d0cacb0b9d34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dedbf328697cc1bd9b5308fac7d16072c4571c8cabe12e37c6d0a725a98a3b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetTSPLPlaybackInfo；操作全局量 LAB_000230f8；返回处理结果"
     },
     {
       "address": "0x2d2d8",
@@ -4461,9 +4677,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetTSPLDRVInfo",
       "relative_path": "functions/0x2d2d8.c",
-      "sha256": "7d34d49dacbc9dd4c6a932caffb83e578187adae1856c4851ebcfb7a4fec2d25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad3addc93cf2c151faa6e9ffd09a0aadd6a936fbb816c1252d557c299405845e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetTSPLDRVInfo；操作全局量 LAB_00022f28；返回处理结果"
     },
     {
       "address": "0x2d2de",
@@ -4472,9 +4689,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetTSPLFileType",
       "relative_path": "functions/0x2d2de.c",
-      "sha256": "75155d3d6d67d3d514780cd46f8077eebd0fa8677a2b6469c3834cda52aa2cda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2f26f5e6777024a48580cc4466075c7505282daee70cc9517033aaad7b98f68",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetTSPLFileType；操作全局量 LAB_0002336c；返回处理结果"
     },
     {
       "address": "0x2d2e6",
@@ -4483,9 +4701,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ReachTSPLEOF",
       "relative_path": "functions/0x2d2e6.c",
-      "sha256": "4ba8d78ebcbb305e70d5724f9716401ce1a6ec3639bd966f5392cf5550b30c9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe61872a31d8d669c79f64651559e67ef7f5480a7bd0f8624cb1fbdc4ce32345",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ReachTSPLEOF；操作全局量 LAB_00022e00；返回处理结果"
     },
     {
       "address": "0x2d2ec",
@@ -4494,9 +4713,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SwitchTSPL2Offline",
       "relative_path": "functions/0x2d2ec.c",
-      "sha256": "ff3ab41be6dd5571b695c6010552007ae4cc22d9a1efbecb575d573b90428de5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f2d14d956ef37a5807d80fb91ecd42bd00985a70f2b31523123e7e49ec4020f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SwitchTSPL2Offline；操作全局量 LAB_000234e4；返回处理结果"
     },
     {
       "address": "0x2d2f2",
@@ -4505,9 +4725,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_DeliverPsiTable",
       "relative_path": "functions/0x2d2f2.c",
-      "sha256": "9715db934ed8e24d123aa8daf2fe139476eb0def70d83eeeaaf8f1bd2f100837",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c5e0a944d6fe3afc9897841e4f20ff6ea8b671becbb478c2b42f62c9bc65b66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_DeliverPsiTable；操作全局量 LAB_000231e4；返回处理结果"
     },
     {
       "address": "0x2d2f8",
@@ -4516,9 +4737,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetTsDescCtrl",
       "relative_path": "functions/0x2d2f8.c",
-      "sha256": "fba7a2a901d30a0e408b66145c55202e5580dea4c18c4c9f0ef3e9e219c89f1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24e81a1d2ac1e4bce8217f2ff2f01c1fed7d78d314fe53e4cbc00301b361eccf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetTsDescCtrl；操作全局量 LAB_00022e48；返回处理结果"
     },
     {
       "address": "0x2d300",
@@ -4527,9 +4749,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_DeliverCIInfo",
       "relative_path": "functions/0x2d300.c",
-      "sha256": "274a12f30805529a5497eed60e3316e9128c4eaedd0b4489f98570c50affee47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "587eaa591b72221fef2c288d508652ed00cb735da2c2e73f06dc016faadef654",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_DeliverCIInfo；操作全局量 LAB_000234b4；返回处理结果"
     },
     {
       "address": "0x2d306",
@@ -4538,9 +4761,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetTSProgamNumber",
       "relative_path": "functions/0x2d306.c",
-      "sha256": "b6759a7fa88f4c813e76db44e38c66de09fa629f25ae933e25e87258382aacd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ab82aa3522cfe8ebb76517826dfde2ac159b331cf3047da8660ffcd1204fcc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetTSProgamNumber；操作全局量 LAB_000235c4；返回处理结果"
     },
     {
       "address": "0x2d30e",
@@ -4549,9 +4773,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetTSID",
       "relative_path": "functions/0x2d30e.c",
-      "sha256": "21c5dea9c6ef053c292a8ae5081f4e8a3359f17988733f1a61cdd96577c674b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "456c64491c362ffa56ffd3032cfd4d3098afbcd1285195fbcc72fb925931d60b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetTSID；操作全局量 LAB_000237c8；返回处理结果"
     },
     {
       "address": "0x2d316",
@@ -4560,9 +4785,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenSubChan",
       "relative_path": "functions/0x2d316.c",
-      "sha256": "3e1b7c456dc9d47881766e4861ee53113a0704edf9ad0fb2cb3740cff6e94575",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d45c5fb270d17f4aa3a6fcbe0d61aeb35d57d3e33fe394eb745a5416a6ec50e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenSubChan；操作全局量 LAB_000232a0；返回处理结果"
     },
     {
       "address": "0x2d322",
@@ -4571,9 +4797,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseSubChan",
       "relative_path": "functions/0x2d322.c",
-      "sha256": "7bf87f2e0edf299bcf440e01c2c72d9605d69ab8053c20c29630dfc67551f54c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "654efe6a682aaac3520ef07821c1693f2a05d1d2afdaa734240f32841b784af3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseSubChan；操作全局量 LAB_00022d2c；返回处理结果"
     },
     {
       "address": "0x2d32a",
@@ -4582,9 +4809,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ReleaseSection",
       "relative_path": "functions/0x2d32a.c",
-      "sha256": "42f50c306f4caa25afb03db02eac68c0c76b9ef5c0a361adace850400d7992b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10716818433488522de340c5b53bb70c0793a2757002592e9e7744b48648237d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ReleaseSection；操作全局量 LAB_0002306c；返回处理结果"
     },
     {
       "address": "0x2d332",
@@ -4593,9 +4821,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenPSIMonitor",
       "relative_path": "functions/0x2d332.c",
-      "sha256": "85d6b23b3ba5f8d04239c7c8a41d7e32792439b8cf8554355f03356aa559836b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41a3495680704d8c4238f827ad38055029a28caf1a048ab68e537d7d6109462b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenPSIMonitor；操作全局量 LAB_000234d4；返回处理结果"
     },
     {
       "address": "0x2d33a",
@@ -4604,9 +4833,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ClosePSIMonitor",
       "relative_path": "functions/0x2d33a.c",
-      "sha256": "83bce02bcdc9c434298a5b435f8b50d82eb8d5bb684c1430fc9def1ee585c3e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb1e84af394ea6f926196f0a952afac3e7937e979a191ec35fa32a0fdda66e92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ClosePSIMonitor；操作全局量 LAB_0002356c；返回处理结果"
     },
     {
       "address": "0x2d340",
@@ -4615,9 +4845,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_OpenTtxChan",
       "relative_path": "functions/0x2d340.c",
-      "sha256": "1aada5ec2bee3fd713d8306746efb667038d31caf890e73fe727296ea9cdea47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cb36493bf30f970bc758b5f07d0c13d38f1a00f8b36557747593cce7e340b8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_OpenTtxChan；操作全局量 LAB_0002352c；返回处理结果"
     },
     {
       "address": "0x2d34c",
@@ -4626,9 +4857,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_CloseTtxChan",
       "relative_path": "functions/0x2d34c.c",
-      "sha256": "ba9975e74c9abdb4e7d6f4b20e4db015e392e05aa231c843d94fd027998dd51d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1496026c1891b0ecf3f63728bacac740ebe8f03cb17da8b9228297466c641d62",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_CloseTtxChan；操作全局量 LAB_00022d1c；返回处理结果"
     },
     {
       "address": "0x2d354",
@@ -4637,9 +4869,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetAudioChangeRet",
       "relative_path": "functions/0x2d354.c",
-      "sha256": "ce81211527b9396f0a2dd8c757f3e206e18ae3630f9fd814999054cfa61a9b96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3d1a486c508fc2e3f7b1c9ea29bdd62a3ef64558f0ab0da038732ad2c35f75e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetAudioChangeRet；操作全局量 LAB_00022cb8；返回处理结果"
     },
     {
       "address": "0x2d35c",
@@ -4648,9 +4881,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetPlaybackMode",
       "relative_path": "functions/0x2d35c.c",
-      "sha256": "a046c81e3cc2c82a7b789a3e030f687c2e3ee13ed6cba69d49817e2d6e8f1e5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0f8210c0f36aa65de00898c47bcd1e50b0c4b6037f7559f8658611361efa33f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetPlaybackMode；操作全局量 LAB_00023418；返回处理结果"
     },
     {
       "address": "0x2d364",
@@ -4659,9 +4893,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetPreloadBuffer",
       "relative_path": "functions/0x2d364.c",
-      "sha256": "68ccda620f7b8ed1b30298fce61b2dbd5f77f857f6fa8ae77b42baef3252d9c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ceab20b86add09ff29a70157d22ceab7d7381fe59a20def421430680d6273da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetPreloadBuffer；操作全局量 LAB_00022e84；返回处理结果"
     },
     {
       "address": "0x2d36e",
@@ -4670,9 +4905,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_FreePreloadBuffer",
       "relative_path": "functions/0x2d36e.c",
-      "sha256": "dbde74e32181c50f16c055bb53a8f432a1c4f2b7116e7edeaf8460d8b82eaef7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b40c11413eb63c331d3e81b92ab4e5b8e52120543622e0829e8d196fc89e02e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_FreePreloadBuffer；操作全局量 LAB_00023118；返回处理结果"
     },
     {
       "address": "0x2d374",
@@ -4681,9 +4917,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetCurOffset",
       "relative_path": "functions/0x2d374.c",
-      "sha256": "25cf75caf45bdd4ea34a877dbe1ee8e61664b74e71eee56fe22302061465a3b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e18d356042313badc139f552a54c75115e544ac67c84263514d2a89a6527a4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetCurOffset；操作全局量 LAB_00023340；返回处理结果"
     },
     {
       "address": "0x2d37c",
@@ -4692,9 +4929,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetFileSize",
       "relative_path": "functions/0x2d37c.c",
-      "sha256": "8ef4ec4136427484f9031ad375b6753d74ec8f50b047ef82070e3dfdcb8b068d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c070dda83e21c8db29954b687d3a4c10f79dcf1c24a6dfad75ef47478ea0221",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetFileSize；操作全局量 LAB_0002362c；返回处理结果"
     },
     {
       "address": "0x2d384",
@@ -4703,9 +4941,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetStrmBufUsage",
       "relative_path": "functions/0x2d384.c",
-      "sha256": "8ae6a0a4f8b2af6cc579ba431a43decef1f61b5d726d45041d39df2893181cb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7078bf161b36f034af40409cc6e3bb36393cfba8c794e57a5e164338d49d3ba2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetStrmBufUsage；操作全局量 LAB_000234c4；返回处理结果"
     },
     {
       "address": "0x2d38c",
@@ -4714,9 +4953,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetFilter",
       "relative_path": "functions/0x2d38c.c",
-      "sha256": "4d269bb52155591bdd7e3d2dff4ad05da1516f311ee60b1f9a9ceea9e4c11733",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd3ef3366bd4a67196f3af82cf7181639c6c1e70f1e0ded7557eb6803cf34fdd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetFilter；操作全局量 LAB_00022b98；返回处理结果"
     },
     {
       "address": "0x2d398",
@@ -4725,9 +4965,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_ProgramZap",
       "relative_path": "functions/0x2d398.c",
-      "sha256": "0b7d9f8ea44a5b1cdd6510f2c87617122ac4f7dec5a9b7636ee57ed2ebf88244",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89e56f2a0834197a402934915eab931721b3c775a0dcd45b025bb89b3d9fd079",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_ProgramZap；操作全局量 LAB_00022da8；返回处理结果"
     },
     {
       "address": "0x2d3a0",
@@ -4736,9 +4977,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_SetTypeFilterList",
       "relative_path": "functions/0x2d3a0.c",
-      "sha256": "ffea22a45cf29910a74de67e4b8794d8acafb3613ad1913fcc3432e7f2512833",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56fa4522079609f2b4f717458480fd15b6b2d87a1f15946033729ccebc142b20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_SetTypeFilterList；操作全局量 LAB_00023724；返回处理结果"
     },
     {
       "address": "0x2d3ac",
@@ -4747,9 +4989,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_Playback_Size_Info",
       "relative_path": "functions/0x2d3ac.c",
-      "sha256": "3402dc92bdb7f2f7341900d0512f128ff318a8238b459df1128e53bb2ceb89eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f686080590398f324f87ae932182d332b65bfc37e1a5b590d97e63970e94182",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_Playback_Size_Info；操作全局量 LAB_000236b0；返回处理结果"
     },
     {
       "address": "0x2d3b6",
@@ -4758,9 +5001,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Get_PlaybackStc",
       "relative_path": "functions/0x2d3b6.c",
-      "sha256": "f89a133072c42a652dce33845c6bbb6884f82e691c4ced7a0bd10041e534e9ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e24dc3a317faf24b31fa3f09fd8261f0ac5ce85884001edf20524ff31bab02d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Get_PlaybackStc；操作全局量 LAB_000235b4；返回处理结果"
     },
     {
       "address": "0x2d3be",
@@ -4769,9 +5013,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Goto",
       "relative_path": "functions/0x2d3be.c",
-      "sha256": "386c64aa2be62c323466a7382e38dc56fbc165d01246029fc46e07da2f9a8593",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7f3d04c71eb05dd738a86a218d58d5881fa864a03cc27f89f6963f453da14b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Goto；操作全局量 LAB_00022bdc；返回处理结果"
     },
     {
       "address": "0x2d3c6",
@@ -4780,9 +5025,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::RepeatAB",
       "relative_path": "functions/0x2d3c6.c",
-      "sha256": "5fb088293b40c0132da18388232f0c4facff2671dcf58a0e823465b6c644e6f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41d80c04925c8486224b276a4e5b145a6f71c5b9600d24016ef2b5e34670af4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::RepeatAB；操作全局量 LAB_000233b8；返回处理结果"
     },
     {
       "address": "0x2d3ce",
@@ -4791,9 +5037,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::ResumeGoto",
       "relative_path": "functions/0x2d3ce.c",
-      "sha256": "ab6ce8a23575ae75aed3a9c7d1f8eadcdd6a852361ae280d7b4edeb1672b9405",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2d8399ff1844645b13be5ab5b541378d88c1a38c6eab912e42d4a67a4be9983",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::ResumeGoto；操作全局量 LAB_000235d4；返回处理结果"
     },
     {
       "address": "0x2d3d4",
@@ -4802,9 +5049,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Set_Playback_Mode",
       "relative_path": "functions/0x2d3d4.c",
-      "sha256": "23895c02aeb042f6ee35f96930168aed3f0848c1513c52da56675e64558b5b7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc5facd852e1ea1375939320b7d7266ed8c35d669581b1595a6c0b31df7a1b4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Set_Playback_Mode；操作全局量 LAB_00022b60；返回处理结果"
     },
     {
       "address": "0x2d3dc",
@@ -4813,9 +5061,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::FILE_GetSubTOSD_CodePage",
       "relative_path": "functions/0x2d3dc.c",
-      "sha256": "0fe7ebf9c46b4e783e3e03d082fde07cdcfa1665050afce142e06b7199346daa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a61e8e9c895fe42cd0fc6f3e49e559abcdfd5fad1108e0268cc33688848e0399",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::FILE_GetSubTOSD_CodePage；操作全局量 LAB_0002337c；返回处理结果"
     },
     {
       "address": "0x2d3e4",
@@ -4824,9 +5073,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::TriggerCallbackFunction",
       "relative_path": "functions/0x2d3e4.c",
-      "sha256": "ea515c20658c54137de576468da6c31d52f4b54c1716a8929b52f6eafa857554",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7380951984b4de3ce2cbd69952c835976b85cbf890c9c0f52241c45e51b5d09b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::TriggerCallbackFunction；操作全局量 LAB_000236cc；返回处理结果"
     },
     {
       "address": "0x2d3ea",
@@ -4835,9 +5085,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::SetUnitTestFlowOnOff",
       "relative_path": "functions/0x2d3ea.c",
-      "sha256": "af2c59b74970177b38b31982579a540e946883bb143ee1d5fdb8bdd7609c9c73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e8c0c80d63abdccec25fd1f1791b543f3a7bf354e74fe3273e9ec953e4dfcf7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::SetUnitTestFlowOnOff；操作全局量 LAB_00022fa8；返回处理结果"
     },
     {
       "address": "0x2d3f0",
@@ -4865,9 +5116,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d42c.c",
-      "sha256": "22750db2fbb4e57d6341ef5f18835bba859af0a6dc1b0c11d71b2022c963185e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e51b8175005ba7c299735d2d0f11a7ebfbccb382123288368f7704854331aa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2d45c",
@@ -4876,9 +5128,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::establishCallback",
       "relative_path": "functions/0x2d45c.c",
-      "sha256": "90b5bc4bd1bbb37c2df6059b7c0c7a9cd08f0ac957a9bbc459ffc3011a78fa36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05ca639dab5f4021d14298c0f14d12f8b7ac9ce9eca8db10769c76127d4ba1bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::establishCallback、android::RefBase::incStrong、android::RefBase::decStrong；操作全局量 DAT_000454ac、DAT_000454b0；根据条件分支处理"
     },
     {
       "address": "0x2d4d4",
@@ -4887,9 +5140,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_compare",
       "relative_path": "functions/0x2d4d4.c",
-      "sha256": "ddd259ae61ef361630118f1a8cd323939037aecd2454a2dae7bd6c4b3d5a4a8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "baa4d42e96809c1b1f0d9c89b069b4b3c325db1518701177cd45190979795d6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x2d4ec",
@@ -4918,9 +5172,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Open",
       "relative_path": "functions/0x2d504.c",
-      "sha256": "93ea34df1c5dc6d5c79000dd40c2aef983a064d447de2313027f40b73ba13d68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54e0e0cd4ca1c4e266356a88d8f98aaeaf3c173d3acae15371026595a4d24013",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Open、PE_Open、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f002"
     },
     {
       "address": "0x2d574",
@@ -4929,9 +5184,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FilePlayer::Close",
       "relative_path": "functions/0x2d574.c",
-      "sha256": "19ff0ee9e8507a222d1ddffa0b0135f20132b484cf484b51222d62f7a47f80b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16037758f25bdd5908f7c98c08924ed90928df446161f7d71aa9bbbcb695fc96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FilePlayer::Close、PE_Close、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock；使用字符串 \"FilePlayerServer\"；并访问全局量 LAB_0002d5c4"
     },
     {
       "address": "0x2d664",
@@ -5159,9 +5415,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d8e0.c",
-      "sha256": "7b91242a6ba3735d9276da1f41fd12d713f4b40966ccf8622efc440bc367df42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c9c51fd3636d635ceecb4aa92d9a4cc7f4ed54d5d72d0980f09a6dc8d98d19b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::indexOf、sp、__android_log_assert、valueFor、__cxa_end_cleanup；使用字符串 \"FilePlayerServer\"；并访问全局量 DAT_0002f7ee"
     },
     {
       "address": "0x2d938",
@@ -5169,9 +5426,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d938.c",
-      "sha256": "e929add52fb84de6596f88d484e08a85334a803b4ffa8bea88a3de8d7f4864b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a5c29a6c15ce0c4871f4b51c9b26912f5037a8ee5b0681115d964ac08f607e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::remove、sp；返回处理结果"
     },
     {
       "address": "0x2d962",
@@ -5180,9 +5438,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_destroy",
       "relative_path": "functions/0x2d962.c",
-      "sha256": "373c89c24aa35a825d92f25645634cd3ade4953972ee4a0ced9592795a32e718",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f659dc31efc39a03b46a44510afffee93ed20c47fbb394e10ee7c924854623a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2d978",
@@ -5201,9 +5460,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_move_forward",
       "relative_path": "functions/0x2d994.c",
-      "sha256": "52e5837f45d3bc4aa3d580df4a563a9cf8346751be5f65f330674b20ca551fe1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "984864e115b8b8f9e7f32a8c6bc4ffeec71bcaa4b79299415d88425e99e6b871",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2d9c4",
@@ -5212,9 +5472,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_splat",
       "relative_path": "functions/0x2d9c4.c",
-      "sha256": "13ddf46d7a19ae903d030410b69b0bfe4223fd3f2e50ea8c408498a1f55314f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f5a236b23c56512046db255a4cf00979553f591c0c3e07faec0b9ce9baf38c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2d9ec",
@@ -5223,9 +5484,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_copy",
       "relative_path": "functions/0x2d9ec.c",
-      "sha256": "3b408286e05a9ddcee0b3f6a5909c330d5fb571e4c6978e52895c3844f051813",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1dd8552cad8126ca90499a03a42d16b0d5c65da217588f1624ba3134c7dcc84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2da16",
@@ -5234,9 +5496,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<spfileplayer::FileplayerNotifierDeathRecipient>>>::do_move_backward",
       "relative_path": "functions/0x2da16.c",
-      "sha256": "e5156108e4e8bb1a51b247ff93fc8256dcf72a7372dce4aa4bdc6a7552d4234b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "538e3148a4e529d897201f93a21fa7bdafa9d3018f1bf209cb94e53ce2966c78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2da4a",
@@ -5295,9 +5558,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_erase",
       "relative_path": "functions/0x2dc74.c",
-      "sha256": "4c01833187962aacabeccba322668a50d2775b7751de0ada0ca583443c2065f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65bb2c636d314636de4541f2fde149fedc4fca82ea3c3154062773a822c9197d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2dc92",
@@ -5326,9 +5590,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<spfileplayer::FPCallbackType,std::pair<spfileplayer::FPCallbackType_const,int>,std::_Select1st<std::pair<spfileplayer::FPCallbackType_const,int>>,std::less<spfileplayer::FPCallbackType>,std::allocator<std::pair<spfileplayer::FPCallbackType_const,int>>>::_M_emplace_unique<std::pair<spfileplayer::FPCallbackType,int>>",
       "relative_path": "functions/0x2dff8.c",
-      "sha256": "c2bceda7117cd6a259fcb24535d4d23814145e7311e82e507daa23d1dd996c1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a203a9a48061d789078d772256caf9b5399bc135ea4638941e3cdf157350113",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<spfileplayer::FPCallbackType, int> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_0002e046、LAB_0002e05a；根据条件分支处理"
     },
     {
       "address": "0x2e090",
@@ -5387,9 +5652,10 @@
       "mode": "Thumb",
       "qualified_name": "spfileplayer::FileplayerNotifierDeathRecipient::binderDied",
       "relative_path": "functions/0x2e46c.c",
-      "sha256": "a70b48fc12c433d586e56c75e6646e81193cc6cc193cd1f53fe7d79c60e40e80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4509c84f067ef372df5a023979e3a1298a312814df2be39d955bc2073c5559e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spfileplayer::FileplayerNotifierDeathRecipient::binderDied、__android_log_print、FilePlayer::onClientDied；使用字符串 \"FilePlayerServer\"；读写参数对象字段"
     },
     {
       "address": "0x2e554",

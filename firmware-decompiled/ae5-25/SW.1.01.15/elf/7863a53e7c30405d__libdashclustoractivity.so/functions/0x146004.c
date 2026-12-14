@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toStdString_abi_cxx11_、property_get 的调用。
+// 功能：读取版本属性：把参数转为 std::string 属性名，property_get 读入缓冲区并构造 QString 返回。
 // 名称：PROread_VERSION
 // 地址：0x146004
 // 组件：libdashclustoractivity.so

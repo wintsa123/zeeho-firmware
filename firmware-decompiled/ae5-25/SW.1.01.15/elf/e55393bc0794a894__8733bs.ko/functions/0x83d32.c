@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 proc_next_tx_power_idx：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffff，返回处理结果。
 // 名称：proc_next_tx_power_idx
 // 地址：0x83d32
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、_V2::system_category 的调用。
+// 功能：实现 hard_link_count：检查条件或比较数据并返回判断结果；调用 std::filesystem::hard_link_count、__xstat、_V2::system_category、__errno_location、_V2::generic_category，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：hard_link_count
 // 地址：0x41d1c8dc
 // 组件：libstdc++.so.6.0.28

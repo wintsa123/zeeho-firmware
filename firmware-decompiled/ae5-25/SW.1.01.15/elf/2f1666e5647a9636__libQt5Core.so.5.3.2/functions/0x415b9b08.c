@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateCurrentTime、repairTimersIfNeeded 的调用。
+// 功能：实现 timerRemainingTime：处理相关业务逻辑；调用 QTimerInfoList::timerRemainingTime、updateCurrentTime、repairTimersIfNeeded、FUN_415ba036、FUN_415ba058，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：timerRemainingTime
 // 地址：0x415b9b08
 // 组件：libQt5Core.so.5.3.2

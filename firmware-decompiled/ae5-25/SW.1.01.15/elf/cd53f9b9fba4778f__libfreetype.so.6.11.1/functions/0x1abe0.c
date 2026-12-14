@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_free、FT_GlyphLoader_Rewind 的调用。
+// 功能：实现 FT_GlyphLoader_Reset：清理、释放相关资源或注销对象；调用 ft_mem_free、FT_GlyphLoader_Rewind。
 // 名称：FT_GlyphLoader_Reset
 // 地址：0x1abe0
 // 组件：libfreetype.so.6.11.1

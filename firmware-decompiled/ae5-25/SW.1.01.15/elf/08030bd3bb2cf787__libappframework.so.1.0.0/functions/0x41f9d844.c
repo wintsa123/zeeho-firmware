@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 spappframework::ModuleProperty::getDependName。
+// 功能：QSharedPointer<QStringList> 引用计数双递增辅助。
 // 名称：FUN_41f9d844
 // 地址：0x41f9d844
 // 组件：libappframework.so.1.0.0

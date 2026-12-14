@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_fd、HintPreloadData 的调用。
+// 功能：f_dupfd：为给定 file 复制新 fd 号：从 start 起用 __alloc_fd 找空闲编号，__fd_install 安装同一 file 并增加 file 引用计数，返回新 fd。
 // 名称：f_dupfd
 // 地址：0xc04a4c5c
 // 组件：Linux

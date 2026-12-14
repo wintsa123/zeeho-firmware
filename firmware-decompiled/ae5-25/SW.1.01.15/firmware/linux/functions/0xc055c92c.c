@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_insert_flip_char、tty_schedule_flip 的调用。
+// 功能：向 tty 插入单个字符到 flip 缓冲区并调度翻转。
 // 名称：put_queue
 // 地址：0xc055c92c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_type、sqlite3_result_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_value_type、sqlite3_result_value、sqlite3_value_double、sqlite3_snprintf、FUN_00016e70，使用字符串 "%!.15g"，并访问全局量 DAT_00085894，按多分支选择处理路径。
 // 名称：FUN_00031d64
 // 地址：0x31d64
 // 组件：libsqlite3.so.0.8.6

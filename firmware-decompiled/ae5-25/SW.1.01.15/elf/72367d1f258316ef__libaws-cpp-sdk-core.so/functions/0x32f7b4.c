@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 EC2 元数据服务端点字符串保存到成员 this+0x48
 // 名称：SetEndpoint
 // 地址：0x32f7b4
 // 组件：libaws-cpp-sdk-core.so

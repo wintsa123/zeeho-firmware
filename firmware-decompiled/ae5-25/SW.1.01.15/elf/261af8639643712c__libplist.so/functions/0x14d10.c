@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_data、plist_new_plist_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 plist_get_data、plist_new_plist_data、plist_get_node_type、strdup、hash_table_new，操作全局量 LAB_0001494e_1、LAB_00014990_1，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00014d10
 // 地址：0x14d10
 // 组件：libplist.so

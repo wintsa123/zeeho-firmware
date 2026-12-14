@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：实现 currencySymbol：处理相关业务逻辑；调用 QLocale::currencySymbol、FUN_414ff458、FUN_414fd468、QVariant::QVariant、QVariant::~QVariant，操作全局量 DAT_415e7210、UNK_415e9fc0，根据条件分支处理，读写参数对象字段。
 // 名称：currencySymbol
 // 地址：0x41500970
 // 组件：libQt5Core.so.5.3.2

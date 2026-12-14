@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 switch_efuse_bank_87xx、write_hw_efuse_87xx 的调用。
+// 功能：实现 pg_efuse_by_map_87xx：处理相关业务逻辑；调用 event、idle、FUN_000be664、write_hw_efuse_87xx、efuse，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000bf584，按多分支选择处理路径。
 // 名称：pg_efuse_by_map_87xx
 // 地址：0xbef80
 // 组件：8733bs.ko

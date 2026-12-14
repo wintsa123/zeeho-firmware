@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 pbap_set_vcard_decode_type：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "%s type:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：pbap_set_vcard_decode_type
 // 地址：0x137634
 // 组件：libGbtsTask.so

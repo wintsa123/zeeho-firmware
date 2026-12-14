@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、localtime_r 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00012c3c、FUN_0001252c、FUN_000126bc、localtime_r，使用字符串 "local_tm != NULL"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000131b4
 // 地址：0x131b4
 // 组件：libplist-2.0.so.3.3.0

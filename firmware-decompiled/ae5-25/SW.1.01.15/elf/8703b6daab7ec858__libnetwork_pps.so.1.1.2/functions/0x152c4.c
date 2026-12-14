@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、std::__cxx11::string::append 的调用。
+// 功能：实现 publishNetlinkEvent：设置、写入或发送数据；调用 network_pps::NetEventPublisher::publishNetlinkEvent、android::String8::String8、std::__cxx11::string::append、splus_pps::Publisher::self、FUN_0001472c，使用字符串 "NetEventPublisher"，根据条件分支处理，返回处理结果。
 // 名称：publishNetlinkEvent
 // 地址：0x152c4
 // 组件：libnetwork_pps.so.1.1.2

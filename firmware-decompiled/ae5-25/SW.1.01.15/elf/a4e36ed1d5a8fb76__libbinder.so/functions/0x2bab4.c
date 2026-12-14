@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeInt32、writeInplace 的调用。
+// 功能：实现 write：构造异常对象并抛出异常；调用 android::Parcel::write、writeInt32、writeInplace、operator_new__、__cxa_throw_bad_array_new_length，操作全局量 LAB_0002bb0c、LAB_0002bb28，根据条件分支处理，包含循环遍历。
 // 名称：write
 // 地址：0x2bab4
 // 组件：libbinder.so

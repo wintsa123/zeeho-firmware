@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：计算指定连接可用的 ACL 空闲槽位数：根据全局配额减去各连接的待发包数。
 // 名称：hci_number_free_acl_slots_for_handle
 // 地址：0x565a0
 // 组件：libbt-ipc.so

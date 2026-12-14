@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化 aws_array_list 视图：校验 list/raw_array/item_count/item_size 非空，按 item_count*item_size 估算容量，填充长度、容量、元素大小、数据指针并检查描述符有效性；入参 param_1、param_2、param_3、param_4，返回无返回值。
 // 名称：FUN_00556722
 // 地址：0x556722
 // 组件：libaws-cpp-sdk-core.so

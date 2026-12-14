@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_get_coalesce：查询、读取或获取所需数据；调用 __alloc_skb、genlmsg_put、kfree_skb、nla_put、netlink_unicast，操作全局量 LAB_000196aa，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_get_coalesce
 // 地址：0x194a4
 // 组件：cfg80211.ko

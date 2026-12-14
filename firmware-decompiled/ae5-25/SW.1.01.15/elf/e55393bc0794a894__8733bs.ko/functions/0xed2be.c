@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg 的调用。
+// 功能：实现 phydm_nbi_reset_jgr3：清理、释放相关资源或注销对象；调用 odm_set_bb_reg。
 // 名称：phydm_nbi_reset_jgr3
 // 地址：0xed2be
 // 组件：8733bs.ko

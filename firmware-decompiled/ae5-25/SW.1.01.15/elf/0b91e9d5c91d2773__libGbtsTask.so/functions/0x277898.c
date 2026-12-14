@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_GetCidcb、CsrMblkDuplicateRegion 的调用。
+// 功能：实现 FLOW_DataPresend：处理相关业务逻辑；调用 CIDME_GetCidcb、CsrMblkDuplicateRegion、CsrPmemAlloc、CsrMblkDestroy、CsrMblkIncRefcount，操作全局量 LAB_002778e6、LAB_00277be8，按多分支选择处理路径，包含循环遍历。
 // 名称：FLOW_DataPresend
 // 地址：0x277898
 // 组件：libGbtsTask.so

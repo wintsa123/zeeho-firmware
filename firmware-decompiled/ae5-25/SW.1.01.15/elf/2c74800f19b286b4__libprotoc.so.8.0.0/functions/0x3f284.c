@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 google::protobuf::GoogleOnceInitImpl、google::protobuf::internal::FunctionClosure0::~FunctionClosure0、google::protobuf::compiler::CodeGeneratorRequest::default_instance、google::protobuf::MessageFactory::InternalRegisterGenerat…
 // 名称：FUN_0003f284
 // 地址：0x3f284
 // 组件：libprotoc.so.8.0.0

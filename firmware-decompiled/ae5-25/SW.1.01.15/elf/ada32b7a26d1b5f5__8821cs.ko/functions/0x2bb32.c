@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、warn_slowpath_null 的调用。
+// 功能：实现 survey_timer_hdl：处理相关业务逻辑；调用 dbg_rtw_zmalloc、warn_slowpath_null、dbg_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "survey_timer_hdl"，根据条件分支处理，读写参数对象字段。
 // 名称：survey_timer_hdl
 // 地址：0x2bb32
 // 组件：8821cs.ko

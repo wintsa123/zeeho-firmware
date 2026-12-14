@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_1 + 0x40c) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000e8f74、FUN_000e6ef0、FUN_000e6f10、malloc_usable_size、FUN_00039a18，使用字符串 "ERROR: AddressSanitizer: attempting to call m…"，并访问全局量 DAT_00115a58，按多分支选择处理路径。
 // 名称：FUN_0003a38c
 // 地址：0x3a38c
 // 组件：libasan.so.5.0.0

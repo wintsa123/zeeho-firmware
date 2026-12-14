@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：强制关闭连接套接字前的清理：确保套接字脱离 ehash 与绑定桶，必要时直接释放 sk 结构。
 // 名称：inet_csk_prepare_forced_close
 // 地址：0xc065aae8
 // 组件：Linux

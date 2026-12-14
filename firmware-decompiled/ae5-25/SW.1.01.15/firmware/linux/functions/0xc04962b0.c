@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：__get_task_comm：把 task->comm 复制到调用者缓冲区并返回
 // 名称：__get_task_comm
 // 地址：0xc04962b0
 // 组件：Linux

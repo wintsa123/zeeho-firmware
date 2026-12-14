@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、ipv6_ext_hdr 的调用。
+// 功能：把 ICMPv6 通知报文交给上层协议处理：跳过扩展头后调用 raw6_icmp_error。
 // 名称：icmpv6_notify
 // 地址：0xc06b07f8
 // 组件：Linux

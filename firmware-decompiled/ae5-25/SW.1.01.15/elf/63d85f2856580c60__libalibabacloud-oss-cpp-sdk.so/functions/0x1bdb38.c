@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::__cxx11::ostringstream::ostringstream、__assert_fail、str、c_str、AlibabaCloud::OSS::Json::Value::asBool，使用字符串 "Value is not convertible to bool."，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001bdb38
 // 地址：0x1bdb38
 // 组件：libalibabacloud-oss-cpp-sdk.so

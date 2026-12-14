@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_element_get_uint16、btMalloc 的调用。
+// 功能：解析一条完整 SDP 属性并上报结果事件：读取属性 ID/值，遍历列表中的 UUID/数值子元素，构造搜索完成或属性指示。
 // 名称：sdp_parser_handle_attribute
 // 地址：0x62968
 // 组件：libbt-ipc.so

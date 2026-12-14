@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_normalized_uuid、sdp_record_contains_UUID128 的调用。
+// 功能：在 SDP UUID 数据元素或序列中匹配目标 UUID，供服务搜索模式匹配使用。
 // 名称：sdp_traversal_match_pattern
 // 地址：0x61d80
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、tbdaddr_copy 的调用。
+// 功能：实现 att_write_req：设置、写入或发送数据；调用 FUN_0027c92c、att_conn_find、tbdaddr_copy、dm_acl_find_physical_transport_by_flags、dm_acl_find_by_tbdaddr_acl_type，操作全局量 LAB_0027ce64、LAB_0027ce08，根据条件分支处理，读写参数对象字段。
 // 名称：att_write_req
 // 地址：0x27cdd0
 // 组件：libGbtsTask.so

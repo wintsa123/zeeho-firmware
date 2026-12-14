@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004537ea、FUN_00452df0。
+// 功能：从槽位链移除当前槽位，释放其处理程序并重新连接相邻槽位
 // 名称：aws_channel_slot_remove
 // 地址：0x45387c
 // 组件：libaws-cpp-sdk-core.so

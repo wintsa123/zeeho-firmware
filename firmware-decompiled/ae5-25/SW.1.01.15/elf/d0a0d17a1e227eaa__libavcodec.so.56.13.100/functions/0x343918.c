@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_005c9214 是否为空。
+// 功能：实现 avpriv_lock_avformat：执行同步、等待或加解锁操作；操作全局量 DAT_005c9214、DAT_00a29e20，根据条件分支处理。
 // 名称：avpriv_lock_avformat
 // 地址：0x343918
 // 组件：libavcodec.so.56.13.100

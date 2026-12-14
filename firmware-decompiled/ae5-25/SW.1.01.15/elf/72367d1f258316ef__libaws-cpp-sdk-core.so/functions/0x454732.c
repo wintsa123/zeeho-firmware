@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：设置通道统计处理器，取消旧统计任务并按周期调度新统计任务
 // 名称：aws_channel_set_statistics_handler
 // 地址：0x454732
 // 组件：libaws-cpp-sdk-core.so

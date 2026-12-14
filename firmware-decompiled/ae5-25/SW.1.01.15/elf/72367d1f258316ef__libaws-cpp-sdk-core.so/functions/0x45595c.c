@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_socket_get_event_loop 的调用。
+// 功能：客户端 socket 连接完成回调：处理成功或失败并推进 TLS 设置
 // 名称：FUN_0045595c
 // 地址：0x45595c
 // 组件：libaws-cpp-sdk-core.so

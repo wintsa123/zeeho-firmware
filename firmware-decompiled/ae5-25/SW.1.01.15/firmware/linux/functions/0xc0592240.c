@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_advance、zero_fill_bio 的调用。
+// 功能：异步读写完成回调：错误转为 -EIO，短读时推进 bio 并补零，然后完成块请求。
 // 名称：lo_rw_aio_complete
 // 地址：0xc0592240
 // 组件：Linux

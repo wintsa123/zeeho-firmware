@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：读取光盘 TOC 指定条目：按曲目号构造 READ TOC 命令，调用 sr_do_ioctl 后将返回的地址/控制信息解析并返回，失败返回错误码。
 // 名称：sr_read_tocentry
 // 地址：0xc05a43b0
 // 组件：Linux

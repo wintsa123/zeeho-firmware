@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlErrMemory、xmlStringCurrentChar 的调用。
+// 功能：实现 xmlStringLenDecodeEntities：解析输入并执行相应处理流程；调用 FUN_00035ac8、xmlErrMemory、xmlStringCurrentChar、__xmlParserDebugEntities、__xmlGenericError，使用字符串 "String decoding PE Reference: %.30s "，并访问全局量 LAB_00038fa2，根据条件分支处理。
 // 名称：xmlStringLenDecodeEntities
 // 地址：0x38df0
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x280 处的函数指针间接调用。
+// 功能：完成 UDP GRO 聚合：回填聚合后的 UDP 长度并置校验标志，调用传入的查流回调取得协议，再调用协议的 gro_complete 钩子，必要时设置 CHECKSUM 标志，失败返回 -ENOENT。
 // 名称：udp_gro_complete
 // 地址：0xc067563c
 // 组件：Linux

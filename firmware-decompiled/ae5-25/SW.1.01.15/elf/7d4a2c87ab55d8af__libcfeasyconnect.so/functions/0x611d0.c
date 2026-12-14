@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowPairingReqDialog：记录带参数的日志，按需惰性创建 this+0x1b8 的 GeneralDialog，再调用 showBluetoothPairingDialog 显示蓝牙配对请求对话框。
 // 名称：viewShowPairingReqDialog
 // 地址：0x611d0
 // 组件：libcfeasyconnect.so

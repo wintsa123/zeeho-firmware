@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、mutex_lock 的调用。
+// 功能：cpuset 任务迁移回调：遍历 taskset 更新任务 mems_allowed 与 spread 标志，调整 cpuset attach 计数；若 mm 节点变化则调用 cpuset_migrate_mm 并在完成后唤醒等待。
 // 名称：cpuset_attach
 // 地址：0xc045c430
 // 组件：Linux

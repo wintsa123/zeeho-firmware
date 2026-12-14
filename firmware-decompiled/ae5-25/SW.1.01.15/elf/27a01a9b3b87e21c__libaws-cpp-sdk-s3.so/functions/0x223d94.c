@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::tellg、Aws::Utils::Xml::XmlDocument::CreateFromXmlStream 的调用。
+// 功能：实现 HasEmbeddedError：输出日志或调试信息；调用 Aws::S3::Model::UploadPartCopyRequest::HasEmbeddedError、std::istream::tellg、Aws::Utils::Xml::XmlDocument::CreateFromXmlStream、Aws::Utils::Xml::XmlDocument::WasParseSuccessful、std::istream::seekg，使用字符串 "Error"，并访问全局量 LAB_0022…
 // 名称：HasEmbeddedError
 // 地址：0x223d94
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::partition 对 string 迭代器区间按给定谓词重排分区的包装。
 // 名称：partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>
 // 地址：0xc03e0
 // 组件：libtesting-resources.so

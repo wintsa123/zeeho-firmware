@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_sdio_card_info、printk 的调用。
+// 功能：实现 proc_get_sdio_dbg：查询、读取或获取所需数据；调用 dump_sdio_card_info、printk、seq_printf，使用字符串 "%s%sRTW: CMD52 error cnt: %d "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_sdio_dbg
 // 地址：0x88524
 // 组件：8733bs.ko

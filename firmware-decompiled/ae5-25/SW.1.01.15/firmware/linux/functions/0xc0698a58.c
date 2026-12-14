@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：套接字离开任播组：按设备索引查找并调用 __ipv6_dev_ac_dec，释放记录的 sock 引用。
 // 名称：ipv6_sock_ac_drop
 // 地址：0xc0698a58
 // 组件：Linux

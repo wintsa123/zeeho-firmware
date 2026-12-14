@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_h1_chunk_new。
+// 功能：计算序列化 chunk 头所需空间：固定基数 0x13 加上每个扩展的 name_len + value_len + 2，供一次性分配缓冲
 // 名称：FUN_00430c34
 // 地址：0x430c34
 // 组件：libaws-cpp-sdk-core.so

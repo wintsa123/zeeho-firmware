@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_freezable、freezing_slow_path 的调用。
+// 功能：kswapd 主循环：等待唤醒、判断是否可睡眠、对各 zone 调用 shrink_node 回收并处理冻结/停止请求。
 // 名称：kswapd
 // 地址：0xc046fe4c
 // 组件：Linux

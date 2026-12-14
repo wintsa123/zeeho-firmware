@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_invalidate 的调用。
+// 功能：删除目录后的 dcache 收尾：d_invalidate 使目录 dentry 失效，并把其 fuse_dentry 的缓存超时清零。
 // 名称：fuse_rmdir.part.0
 // 地址：0xc04e12b8
 // 组件：Linux

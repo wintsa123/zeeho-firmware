@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：按 UUID 0x110c 查询远端 AVRCP SDP 记录。
 // 名称：lib_avctp_controller_query_remote_sdp
 // 地址：0x654e0
 // 组件：libbt-ipc.so

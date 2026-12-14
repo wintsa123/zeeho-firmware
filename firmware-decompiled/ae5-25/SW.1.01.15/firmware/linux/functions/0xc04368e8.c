@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把任务挂接到目标 cfs_rq：根据当前 cfs_rq 层级与任务状态重设 se->depth，若任务可运行且归属已变则把新 cfs_rq 的时间基准补入 se->vruntime。
 // 名称：attach_task_cfs_rq
 // 地址：0xc04368e8
 // 组件：Linux

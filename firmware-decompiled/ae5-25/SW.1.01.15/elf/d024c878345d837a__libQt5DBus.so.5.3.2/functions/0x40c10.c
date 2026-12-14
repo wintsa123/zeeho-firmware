@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar2 偏移 4 处的操作。
+// 功能：实现 giveFileDescriptor：处理相关业务逻辑；调用 QDBusUnixFileDescriptor::giveFileDescriptor、operator_new、FUN_00022e8e、FUN_00022eda、FUN_00040b92，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：giveFileDescriptor
 // 地址：0x40c10
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CallInfo::slot_btphone_append_history：仅输出调试日志，打印 this+0xc0 通话历史列表当前条目数，无其它逻辑。
 // 名称：slot_btphone_append_history
 // 地址：0x124b48
 // 组件：libdashclustoractivity.so

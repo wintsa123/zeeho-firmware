@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：将 LogLevel 枚举转换为字符串名称（Off/Fatal/Error/Warn/Info/Debug/Trace）。
 // 名称：GetLogLevelName[abi:cxx11]
 // 地址：0x3906cc
 // 组件：libaws-cpp-sdk-core.so

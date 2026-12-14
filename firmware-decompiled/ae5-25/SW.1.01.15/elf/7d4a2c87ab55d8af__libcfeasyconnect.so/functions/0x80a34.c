@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DashTheme01DoubleClickDelegate slot_oneClick 中可见停止定时器，间接调用目标待核。
+// 功能：双击委托单键超时槽：清标志并停止定时器，随后通过保存的成员函数指针调用目标对象的方法。
 // 名称：slot_oneClick
 // 地址：0x80a34
 // 组件：libcfeasyconnect.so

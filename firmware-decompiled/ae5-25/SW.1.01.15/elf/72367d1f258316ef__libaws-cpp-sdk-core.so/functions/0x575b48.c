@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_AddItemToArray。
+// 功能：向 cJSON 数组追加节点：拒绝空指针或自引用，空数组直接设 child，否则挂到尾部并维护 next/prev 循环链接
 // 名称：FUN_00575b48
 // 地址：0x575b48
 // 组件：libaws-cpp-sdk-core.so

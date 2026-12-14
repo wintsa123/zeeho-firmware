@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示端点类型名称：Control/Isoc/Bulk/Interrupt。
 // 名称：type_show
 // 地址：0xc05c6ff4
 // 组件：Linux

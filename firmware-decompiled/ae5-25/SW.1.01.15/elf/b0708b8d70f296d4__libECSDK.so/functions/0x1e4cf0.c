@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、sk_new_null 的调用。
+// 功能：实现 X509_verify_cert：检查条件或比较数据并返回判断结果；调用 ERR_put_error、sk_new_null、sk_push、X509_get_pubkey_parameters、CRYPTO_add_lock，使用字符串 "x509_vfy.c"，并访问全局量 LAB_001e519a，根据条件分支处理。
 // 名称：X509_verify_cert
 // 地址：0x1e4cf0
 // 组件：libECSDK.so

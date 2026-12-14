@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：报告缓冲 I/O 错误：若 buffer_head 的 b_state 带静默/错误位(bit13)则直接返回；否则经 ___ratelimit(&DAT_c0819a78,"buffer_io_error") 限速后用 printk 输出缓冲块号、块大小、缓冲区地址与传入的附加说明字符串，用于读写失败诊断。
 // 名称：buffer_io_error
 // 地址：0xc04afb38
 // 组件：Linux

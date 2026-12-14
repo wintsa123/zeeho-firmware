@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_fifo_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_fifo_size、FUN_000fc52c、FUN_000fc3cc、FUN_000fc82c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000fc8bc
 // 地址：0xfc8bc
 // 组件：libavcodec.so.56.13.100

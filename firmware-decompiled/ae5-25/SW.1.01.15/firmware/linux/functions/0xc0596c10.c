@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：标记指定 SCSI 设备发生了设备复位，记录到 sdev 状态。
 // 名称：__scsi_report_device_reset
 // 地址：0xc0596c10
 // 组件：Linux

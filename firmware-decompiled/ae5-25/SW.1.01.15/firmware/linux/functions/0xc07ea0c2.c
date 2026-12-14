@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_file 的调用。
+// 功能：在 debugfs 创建 gpio 文件，导出 GPIO 状态与调试操作接口。
 // 名称：gpiolib_debugfs_init
 // 地址：0xc07ea0c2
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket_check_fd、recv 的调用。
+// 功能：实现 socket_receive_timeout：查询、读取或获取所需数据；调用 socket_check_fd、recv、fprintf、__errno_location，使用字符串 "%s: fd=%d recv returned 0 "，并访问全局量 DAT_0003ab04，根据条件分支处理。
 // 名称：socket_receive_timeout
 // 地址：0x17ec8
 // 组件：libimobiledevice.so

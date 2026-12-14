@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、input_event 的调用。
+// 功能：CFCP 按键上报函数：根据 state 区分按下（1）、释放（0xff）和忽略（3），调试开关开启时打印按键信息，最终发送 EV_KEY 按键事件和 EV_SYN 同步事件。
 // 名称：cfcp_report_key
 // 地址：0xc05e8fcc
 // 组件：Linux

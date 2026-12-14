@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：ECVariant::Content<ECVehicleLocation>::clone 克隆函数，分配并复制车辆位置对象。
 // 名称：clone
 // 地址：0x5a6ac
 // 组件：libECSDKFramework.so

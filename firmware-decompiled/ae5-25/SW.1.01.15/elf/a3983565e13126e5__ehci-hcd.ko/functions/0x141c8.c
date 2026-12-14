@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、hrtimer_init 的调用。
+// 功能：实现 ehci_setup：处理相关业务逻辑；调用 block、DataSynchronizationBarrier、hrtimer_init、dma_pool_create、FUN_00010d04，使用字符串 "ehci_qtd"，并访问全局量 DAT_00000200，根据条件分支处理。
 // 名称：ehci_setup
 // 地址：0x141c8
 // 组件：ehci-hcd.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::GetInstance、UnitTest::listeners 的调用。
+// 功能：执行单条测试：设置当前 TestInfo、通知监听器开始/结束事件、创建夹具并运行测试体后清理。
 // 名称：Run
 // 地址：0xab954
 // 组件：libtesting-resources.so

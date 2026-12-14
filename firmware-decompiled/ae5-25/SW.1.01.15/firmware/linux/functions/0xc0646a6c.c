@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_deliver_tap、skb_queue_tail 的调用。
+// 功能：把 skb 投递给目标 netlink socket：若存在 tap 先调用 __netlink_deliver_tap，随后 skb_queue_tail 入接收队列并调用 sk_data_ready 唤醒，返回报文长度。
 // 名称：__netlink_sendskb
 // 地址：0xc0646a6c
 // 组件：Linux

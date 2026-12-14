@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、remap_pfn_range 的调用。
+// 功能：在 VMA 内映射物理 IO 内存：校验 start/len 有效且与 VMA 长度匹配，计算 pfn 与页偏移后调用 remap_pfn_range(vma, vm_start, pfn, vm_len, vm_page_prot)。
 // 名称：vm_iomap_memory
 // 地址：0xc047a81c
 // 组件：Linux

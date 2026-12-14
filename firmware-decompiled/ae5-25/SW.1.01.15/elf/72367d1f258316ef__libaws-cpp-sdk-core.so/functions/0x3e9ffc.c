@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_get_number、__aeabi_d2lz 的调用。
+// 功能：判断 JSON 数字是否为浮点类型：取数值后与截断为 long long 再还原的 double 比较，不等则说明带小数部分。
 // 名称：IsFloatingPointType
 // 地址：0x3e9ffc
 // 组件：libaws-cpp-sdk-core.so

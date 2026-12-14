@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sigqueue_free_part_0 的调用。
+// 功能：清理线程组的 POSIX timer 信号：遍历 sigqueue 链，摘除 timer 信号节点并按需释放，重新计算 pending 位图。
 // 名称：__flush_itimer_signals
 // 地址：0xc0424c6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 CoreErrors 错误映射红黑树中执行 lower_bound：从根按字符串键比较，返回首个键不小于给定错误名的 const_iterator。
 // 名称：_M_lower_bound
 // 地址：0x3c5dbc
 // 组件：libaws-cpp-sdk-core.so

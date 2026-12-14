@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转发到 __uninitialized_fill_n<false>::__uninit_fill_n，用给定 vector<EditType> 值在未初始化区间构造 n 个元素。
 // 名称：uninitialized_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>
 // 地址：0xce61a
 // 组件：libtesting-resources.so

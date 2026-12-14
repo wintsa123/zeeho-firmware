@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToElementWithName 的调用。
+// 功能：XMLNode 的 LastChildElement 实现：返回当前节点最后一个元素型子节点，可附加名称过滤。
 // 名称：LastChildElement
 // 地址：0x3872a2
 // 组件：libaws-cpp-sdk-core.so

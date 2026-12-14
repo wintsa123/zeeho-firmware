@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_LnaConstrainLvl、halbtcoutsrc_AggregationCheck 的调用。
+// 功能：实现 halbtcoutsrc_Set：设置、写入或发送数据；调用 FUN_000a651c、halbtcoutsrc_LnaConstrainLvl、halbtcoutsrc_AggregationCheck、rtw_btcoex_LPS_Leave、halbtcoutsrc_EnterLps，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：halbtcoutsrc_Set
 // 地址：0xa7988
 // 组件：8733bs.ko

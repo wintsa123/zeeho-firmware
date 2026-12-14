@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、BIO_s_file 的调用。
+// 功能：实现 SRP_VBASE_init：初始化、分配或创建对象并建立所需关联；调用 OPENSSL_sk_new_null、BIO_s_file、BIO_new、BIO_ctrl、TXT_DB_read，使用字符串 "crypto/srp/srp_vfy.c"，并访问全局量 DAT_00000004，根据条件分支处理。
 // 名称：SRP_VBASE_init
 // 地址：0x14dc94
 // 组件：libcrypto.so.1.1

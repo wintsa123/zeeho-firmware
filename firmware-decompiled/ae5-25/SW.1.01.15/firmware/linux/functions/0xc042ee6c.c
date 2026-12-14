@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：解锁模块参数：调用 mutex_unlock 释放模块 param_lock。
 // 名称：kernel_param_unlock
 // 地址：0xc042ee6c
 // 组件：Linux

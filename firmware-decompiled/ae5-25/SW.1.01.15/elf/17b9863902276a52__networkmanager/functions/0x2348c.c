@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、open64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、std::__cxx11::string::append、open64、__errno_location、strerror，使用字符串 "DhcpController"，并访问全局量 LAB_000235d8，根据条件分支处理。
 // 名称：FUN_0002348c
 // 地址：0x2348c
 // 组件：networkmanager

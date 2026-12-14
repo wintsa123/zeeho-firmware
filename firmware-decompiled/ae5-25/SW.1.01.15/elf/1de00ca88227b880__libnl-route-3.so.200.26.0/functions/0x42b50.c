@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 rtnl_netconf_get_forwarding：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffffff9、0xfffffff2，返回处理结果。
 // 名称：rtnl_netconf_get_forwarding
 // 地址：0x42b50
 // 组件：libnl-route-3.so.200.26.0

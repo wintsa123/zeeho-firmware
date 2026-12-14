@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、disableIRQinterrupts 的调用。
+// 功能：解除 tty 输入流控：持写锁清 TTY_THROTTLED 标志，若之前已置位则调用 driver->unthrottle 回调并清 flow_change
 // 名称：tty_unthrottle
 // 地址：0xc0556c18
 // 组件：Linux

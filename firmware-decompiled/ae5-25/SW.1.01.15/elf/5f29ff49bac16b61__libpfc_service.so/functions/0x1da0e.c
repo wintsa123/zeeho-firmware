@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 vendor_data_finalize：清理、释放相关资源或注销对象；调用 BpPlatformControl::vendor_data_finalize、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：vendor_data_finalize
 // 地址：0x1da0e
 // 组件：libpfc_service.so

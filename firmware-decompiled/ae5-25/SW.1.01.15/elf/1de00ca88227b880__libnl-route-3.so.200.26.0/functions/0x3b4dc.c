@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x40 按位与的结果是否为零。
+// 功能：实现 rtnl_link_vf_get_rate：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffffff4、0xfffffff3，返回处理结果。
 // 名称：rtnl_link_vf_get_rate
 // 地址：0x3b4dc
 // 组件：libnl-route-3.so.200.26.0

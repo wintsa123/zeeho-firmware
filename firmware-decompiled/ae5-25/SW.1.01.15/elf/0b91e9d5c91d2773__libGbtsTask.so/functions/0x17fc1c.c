@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdcRfcDeinit、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtSppDeinit：清理、释放相关资源或注销对象；调用 CsrBtUtilSdcRfcDeinit、CsrMessageQueuePop、releaseMessage、CsrPmemFree、CsrSchedMessageGet，操作全局量 LAB_0017fc7a，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSppDeinit
 // 地址：0x17fc1c
 // 组件：libGbtsTask.so

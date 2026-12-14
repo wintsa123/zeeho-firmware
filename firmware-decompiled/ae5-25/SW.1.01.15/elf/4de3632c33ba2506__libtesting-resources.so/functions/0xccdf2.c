@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_iterator 的调用。
+// 功能：在 vector<TestSuite*> 上从后向前用 reverse_iterator 按 TestSuiteNameIs 谓词查找首个匹配测试套件，返回该反向迭代器。
 // 名称：__find_if<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>>
 // 地址：0xccdf2
 // 组件：libtesting-resources.so

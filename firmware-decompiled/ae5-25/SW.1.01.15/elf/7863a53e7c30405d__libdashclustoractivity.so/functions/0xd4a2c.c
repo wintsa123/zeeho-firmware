@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DASHobj_showInit、QAbstractAnimation::start 的调用。
+// 功能：platformtheme::Animation_Mstart_init：音乐/媒体入场动画启动入口，置 this+0x574=1，调用 DASHobj_showInit(this,true) 显示界面，并启动 this+0x4e8 的动画，输出日志。
 // 名称：Animation_Mstart_init
 // 地址：0xd4a2c
 // 组件：libdashclustoractivity.so

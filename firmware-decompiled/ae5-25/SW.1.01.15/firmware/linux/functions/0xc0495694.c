@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 inode 占用字节数：把 64 位字节数拆为 i_bytes 低 9 位与 i_blocks 高位移
 // 名称：inode_set_bytes
 // 地址：0xc0495694
 // 组件：Linux

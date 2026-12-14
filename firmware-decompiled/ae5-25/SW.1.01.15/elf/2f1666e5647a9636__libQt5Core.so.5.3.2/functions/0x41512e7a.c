@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::replace 的调用。
+// 功能：实现 QStringList_replaceInStrings：处理相关业务逻辑；调用 QtPrivate::QStringList_replaceInStrings、FUN_41513156、FUN_415131ae、QString::replace，包含循环遍历，返回处理结果。
 // 名称：QStringList_replaceInStrings
 // 地址：0x41512e7a
 // 组件：libQt5Core.so.5.3.2

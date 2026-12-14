@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 cfg80211_mlme_mgmt_tx：处理相关业务逻辑；调用 mutex_lock、mutex_unlock，操作全局量 LAB_0002861a、LAB_00028590，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_mlme_mgmt_tx
 // 地址：0x284b4
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 account_idle_time 的调用。
+// 功能：把 idle 的 tick 数换算为 cputime 后调用 account_idle_time 记账，用于 idle CPU 的批量补记。
 // 名称：account_idle_ticks
 // 地址：0xc0436340
 // 组件：Linux

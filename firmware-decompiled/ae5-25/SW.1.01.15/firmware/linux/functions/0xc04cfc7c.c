@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x30 处的操作。
+// 功能：初始化 configfs 二进制属性 inode：把 64 位 i_size 置 0，并安装 configfs 二进制文件操作表 i_fop。
 // 名称：configfs_init_bin_file
 // 地址：0xc04cfc7c
 // 组件：Linux

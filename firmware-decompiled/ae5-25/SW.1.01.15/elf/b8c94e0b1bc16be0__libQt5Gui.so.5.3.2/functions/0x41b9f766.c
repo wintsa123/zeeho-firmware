@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion、detach 的调用。
+// 功能：实现 intersected：处理相关业务逻辑；调用 QRegion::intersected、FUN_41b9ce14、FUN_41b9ff50、FUN_41ba0042、FUN_41ba0018，根据条件分支处理，返回处理结果。
 // 名称：intersected
 // 地址：0x41b9f766
 // 组件：libQt5Gui.so.5.3.2

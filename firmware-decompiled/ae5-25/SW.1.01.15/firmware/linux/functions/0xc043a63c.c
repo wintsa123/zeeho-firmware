@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：写 cpuacct.cpuusage：解析用户输入并重置该 cgroup 的 cpuusage 累计值，关中断下清零 percpu 计数。
 // 名称：cpuusage_write
 // 地址：0xc043a63c
 // 组件：Linux

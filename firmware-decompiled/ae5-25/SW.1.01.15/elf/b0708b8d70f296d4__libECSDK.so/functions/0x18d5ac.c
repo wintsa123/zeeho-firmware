@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMarkup::x_InitMarkup、CMarkup::SetDoc 的调用。
+// 功能：实现 x_AddResult：设置、写入或发送数据；调用 ECSDK_MARKUP::x_AddResult、CMarkup::x_InitMarkup、CMarkup::SetDoc、CMarkup::FindElem、CMarkup::x_AddElem，使用字符串 "tagname"，根据条件分支处理，读写参数对象字段。
 // 名称：x_AddResult
 // 地址：0x18d5ac
 // 组件：libECSDK.so

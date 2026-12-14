@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：断开 RFCOMM 服务的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTRfcommMgr_disconnectService
 // 地址：0x37408
 // 组件：libbt-ipc.so

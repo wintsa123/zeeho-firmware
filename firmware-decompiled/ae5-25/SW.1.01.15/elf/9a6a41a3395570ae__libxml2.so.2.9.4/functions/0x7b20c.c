@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNanoFTPGetConnection、builtin_strncpy 的调用。
+// 功能：实现 xmlNanoFTPGetSocket：查询、读取或获取所需数据；调用 xmlNanoFTPGetConnection、builtin_strncpy、send、__xmlIOErr、FUN_0007987c，使用字符串 "TYPE I\r "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNanoFTPGetSocket
 // 地址：0x7b20c
 // 组件：libxml2.so.2.9.4

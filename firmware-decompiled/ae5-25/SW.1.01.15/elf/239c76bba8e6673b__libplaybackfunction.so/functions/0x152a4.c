@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeThumbnail、LogPrint 的调用。
+// 功能：实现 prasePacket：处理相关业务逻辑；调用 playback::FFmpegMetaData::prasePacket、decodeThumbnail、LogPrint、width、height，使用字符串 "<3>[ playback ][%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：prasePacket
 // 地址：0x152a4
 // 组件：libplaybackfunction.so

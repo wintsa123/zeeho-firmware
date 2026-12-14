@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_parse_options、get_seconds 的调用。
+// 功能：校验 TCP 握手请求：解析选项，处理 SYN 重传、限速丢弃与 SYN-ACK 重发；处理 Fast Open 数据后，校验通过则完成 hashdance 建子连接，失败时发送 reset。
 // 名称：tcp_check_req
 // 地址：0xc066db20
 // 组件：Linux

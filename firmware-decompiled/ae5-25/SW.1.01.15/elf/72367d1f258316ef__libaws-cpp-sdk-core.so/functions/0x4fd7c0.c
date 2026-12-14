@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：套接字封装：记录套接字读取前的阻塞/阻塞状态快照；先检查 param_1 是否为空；主要调用 getsockopt；返回计算结果或状态码。
 // 名称：FUN_004fd7c0
 // 地址：0x4fd7c0
 // 组件：libaws-cpp-sdk-core.so

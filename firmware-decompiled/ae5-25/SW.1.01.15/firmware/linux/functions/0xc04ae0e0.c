@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、vfs_fsync_range 的调用。
+// 功能：fsync/fdatasync 系统调用实现：通过 __fdget 由 fd 取 struct file，失败返回 -EBADF；以 start=0、end=0x7fffffff 和 datasync 参数调用 vfs_fsync_range，若取到的引用是唯一引用则 fput 释放，返回同步结果。
 // 名称：do_fsync
 // 地址：0xc04ae0e0
 // 组件：Linux

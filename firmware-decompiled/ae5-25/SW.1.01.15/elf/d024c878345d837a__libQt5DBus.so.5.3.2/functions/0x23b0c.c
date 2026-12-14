@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QDBusAbstractInterface::internalConstCall 的调用。
+// 功能：实现 servicePid：处理相关业务逻辑；调用 QDBusConnectionInterface::servicePid、FUN_0002421c、FUN_00024232、QVariant::QVariant、FUN_000244e2，使用字符串 "GetConnectionUnixProcessID"，返回处理结果。
 // 名称：servicePid
 // 地址：0x23b0c
 // 组件：libQt5DBus.so.5.3.2

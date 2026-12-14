@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__throw_bad_alloc 的调用。
+// 功能：OurReader 版 deque<ErrorInfo>::_M_new_elements_at_back：为 OurReader 错误队列尾部新增元素分配并搬迁节点块，越界时抛 "deque::_M_new_elements_at_back" 长度错误。
 // 名称：_M_new_elements_at_back
 // 地址：0x732a4
 // 组件：libECSDKFramework.so

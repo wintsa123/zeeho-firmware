@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：在 sysfs 中展示设备的 dev_t，格式为 major:minor。
 // 名称：dev_show
 // 地址：0xc0582f24
 // 组件：Linux

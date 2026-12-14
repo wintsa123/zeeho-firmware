@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、BIO_printf 的调用。
+// 功能：实现 X509V3_extensions_print：输出日志或调试信息；调用 sk_num、BIO_printf、sk_value、X509_EXTENSION_get_object、i2a_ASN1_OBJECT，使用字符串 "%*s%s: "，根据条件分支处理，包含循环遍历。
 // 名称：X509V3_extensions_print
 // 地址：0x215604
 // 组件：libECSDK.so

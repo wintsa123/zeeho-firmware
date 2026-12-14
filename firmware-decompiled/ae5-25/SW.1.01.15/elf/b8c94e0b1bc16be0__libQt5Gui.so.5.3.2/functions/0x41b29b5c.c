@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFragment::charFormat、QTextFormat::boolProperty 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextFragment::charFormat、QTextFormat::boolProperty、QTextCharFormat::anchorName、FUN_41ae827e、FUN_41b2c654，使用字符串 "<a name=""，并访问全局量 DAT_41bccc6f，根据条件分支处理。
 // 名称：FUN_41b29b5c
 // 地址：0x41b29b5c
 // 组件：libQt5Gui.so.5.3.2

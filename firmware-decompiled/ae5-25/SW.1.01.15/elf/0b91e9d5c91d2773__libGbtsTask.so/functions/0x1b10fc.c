@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmRfcFindRfcConnElementFromServerState、__android_log_print 的调用。
+// 功能：实现 CsrBtCmRfcConnectAcceptTimeoutHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmRfcFindRfcConnElementFromServerState、ap_is_log_enable、get_log_level、__android_log_print、BtCmServiceManagerLocalQueueHandler，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 DAT…
 // 名称：CsrBtCmRfcConnectAcceptTimeoutHandler
 // 地址：0x1b10fc
 // 组件：libGbtsTask.so

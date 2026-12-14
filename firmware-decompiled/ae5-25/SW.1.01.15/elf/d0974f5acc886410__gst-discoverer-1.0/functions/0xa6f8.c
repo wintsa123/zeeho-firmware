@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_tag_list_copy_value、g_type_check_value_holds 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gst_tag_list_copy_value、g_type_check_value_holds、g_value_get_boxed、gst_sample_get_buffer、gst_sample_get_caps，使用字符串 "NULL buffer"，并访问全局量 DAT_0000ce20，根据条件分支处理。
 // 名称：FUN_0000a6f8
 // 地址：0xa6f8
 // 组件：gst-discoverer-1.0

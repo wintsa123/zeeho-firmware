@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、rwflow_align2page 的调用。
+// 功能：实现 vendor_data_recover_block：处理相关业务逻辑；调用 __android_log_print、rwflow_align2page、malloc、memset、vendor_data_read_partition，使用字符串 "VENDORDATA"，并访问全局量 LAB_00012680，根据条件分支处理。
 // 名称：vendor_data_recover_block
 // 地址：0x124a8
 // 组件：libspvendordata.so

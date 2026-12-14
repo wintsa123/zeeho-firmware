@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_wr_data_obj 的调用。
+// 功能：从 dev 的 chunk 缓存中申请一项：优先取空闲槽，否则选最久未使用的未锁定项，若该项带脏标志则先 yaffs_wr_data_obj 回写并清除对象绑定。
 // 名称：yaffs_grab_chunk_cache
 // 地址：0xc04f3a04
 // 组件：Linux

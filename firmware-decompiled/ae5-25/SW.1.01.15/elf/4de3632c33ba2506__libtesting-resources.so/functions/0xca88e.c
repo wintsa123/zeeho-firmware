@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：转调 uninitialized_fill_n 在未初始化内存中填充 param_2 个 vector<double> 副本并返回尾指针。
 // 名称：__uninitialized_fill_n_a<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>,std::vector<double,std::allocator<double>>>
 // 地址：0xca88e
 // 组件：libtesting-resources.so

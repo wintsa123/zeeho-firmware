@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_page_range 的调用。
+// 功能：解除单个 VMA 在 [start_addr,end_addr) 的映射：裁剪到 VMA 起止范围后调用 unmap_page_range，是 zap/unmap 公共封装。
 // 名称：unmap_single_vma
 // 地址：0xc047b700
 // 组件：Linux

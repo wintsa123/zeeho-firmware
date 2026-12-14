@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Pwd_mcu_inter、get_server_addr6 的调用。
+// 功能：实现 bt_vendor_open_mct：初始化、分配或创建对象并建立所需关联；调用 Pwd_mcu_inter、get_server_addr6、driver_get_time_ms、driver_get_log_level、fprintf，使用字符串 "[GOC-D] bt_vendor_open_mct 20040401 %p,%p%s"，并访问全局量 DAT_00143b9c，根据条件分支处理。
 // 名称：bt_vendor_open_mct
 // 地址：0x298f8
 // 组件：libGbtsDriver.so

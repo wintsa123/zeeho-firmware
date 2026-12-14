@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：std::_Hashtable<shared_ptr<TransferHandle>,...>::_M_deallocate_buckets：释放非内嵌的桶数组。
 // 名称：_M_deallocate_buckets
 // 地址：0x35cf2
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_set_device_state、usb_clear_port_feature 的调用。
+// 功能：禁用 hub 端口：发送 CLEAR_FEATURE/PORT_POWER 或相关请求，等待后更新设备状态并递归断开子设备。
 // 名称：hub_port_disable
 // 地址：0xc05ba29c
 // 组件：Linux

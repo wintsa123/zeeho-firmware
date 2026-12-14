@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：半 orphan skb：当内存紧张时，若 skb destructor 为 sock_wfree/tcp_wfree 且 sk_wmem_alloc 可增加，则减少 truesize 记账并把 destructor 换成 sock_efree；否则执行完整 skb_orphan。
 // 名称：skb_orphan_partial
 // 地址：0xc0618f40
 // 组件：Linux

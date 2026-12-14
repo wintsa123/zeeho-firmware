@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：length match（IPv4）：从 IPv4 头读 total length（字节序转换），判断长度是否在配置的 [min,max] 闭区间内，结合 invert 标志返回匹配结果。
 // 名称：length_mt
 // 地址：0xc064f000
 // 组件：Linux

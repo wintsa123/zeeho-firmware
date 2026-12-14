@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：非空时调用 operator_delete 释放传入指针。
 // 名称：FUN_00014a62
 // 地址：0x14a62
 // 组件：ec_manager_service

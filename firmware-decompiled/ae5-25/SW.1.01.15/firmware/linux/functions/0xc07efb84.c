@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、kmem_cache_alloc 的调用。
+// 功能：为网络命名空间分配 IPv4 MIB 统计区：创建 6 组 per-CPU 计数器及一个 kmem_cache 分配对象，并预置初始计数值，失败时逐级释放。
 // 名称：ipv4_mib_init_net
 // 地址：0xc07efb84
 // 组件：Linux

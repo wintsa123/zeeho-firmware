@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_remove_device_req 的调用。
+// 功能：实现 CsrBtCmSmRemoveDeviceReqHandler：清理、释放相关资源或注销对象；调用 dm_sm_remove_device_req、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmSmRemoveDeviceReqHandler
 // 地址：0x1a1234
 // 组件：libGbtsTask.so

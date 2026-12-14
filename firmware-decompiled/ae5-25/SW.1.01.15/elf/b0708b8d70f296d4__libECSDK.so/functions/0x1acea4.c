@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 geteuid、getpwuid_r 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001acb88、geteuid、getpwuid_r、FUN_00196590、FUN_001acbb0，使用字符串 "%s%s.netrc"，并访问全局量 DAT_002d1540，根据条件分支处理。
 // 名称：FUN_001acea4
 // 地址：0x1acea4
 // 组件：libECSDK.so

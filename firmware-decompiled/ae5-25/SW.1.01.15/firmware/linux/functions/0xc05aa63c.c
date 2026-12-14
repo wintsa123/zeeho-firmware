@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sysfs_remove_files 的调用。
+// 功能：删除 MTD 分区：持锁调用 del_mtd_device 注销分区、移除 sysfs 属性并 kfree 分区结构。
 // 名称：mtd_del_partition
 // 地址：0xc05aa63c
 // 组件：Linux

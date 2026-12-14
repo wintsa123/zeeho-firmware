@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_TouchCalibrationForm::setupUi：构建触摸校准界面（400x600），含 SpMaskBackground 主面板、带图标提示标签、返回按钮及布局，设置背景图与鼠标事件属性，最后调用 retranslateUi 并连接槽。
 // 名称：setupUi
 // 地址：0x80c04
 // 组件：libsetupviews.so.1.0.0

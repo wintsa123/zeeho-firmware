@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_find_program_from_stream、avcodec_find_decoder 的调用。
+// 功能：实现 av_find_best_stream：查询、读取或获取所需数据；调用 av_find_program_from_stream、avcodec_find_decoder，操作全局量 LAB_000a341c、LAB_000a338a，根据条件分支处理，包含循环遍历。
 // 名称：av_find_best_stream
 // 地址：0xa32e8
 // 组件：libavformat.so.56.15.102

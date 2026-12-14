@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask、HintPreloadData 的调用。
+// 功能：在 pmd 下分配 PTE 页表：pte_alloc_one 取零页，加 pmd_lock 后若 pmd 仍为空则安装并更新 NR_PAGETABLE，否则释放多余页，返回 0 或 -ENOMEM。
 // 名称：__pte_alloc
 // 地址：0xc047a59c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、blkcg_print_blkgs 的调用。
+// 功能：输出 blkg 的字节 IO 统计：通过 of_css 取得 blkcg，调用 blkcg_print_blkgs 使用字节统计格式化回调遍历输出。
 // 名称：blkg_print_stat_bytes
 // 地址：0xc0529e74
 // 组件：Linux

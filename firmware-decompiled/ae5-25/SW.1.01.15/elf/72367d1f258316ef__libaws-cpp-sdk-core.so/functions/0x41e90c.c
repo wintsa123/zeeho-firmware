@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_secret_access_key、aws_byte_buf_init 的调用。
+// 功能：拼接 HMAC 派生密钥材料：取凭据的 secret access key，按“固定前缀长度 + 密钥长度”分配缓冲，先追加前缀再追加密钥，失败返回 -1。
 // 名称：FUN_0041e90c
 // 地址：0x41e90c
 // 组件：libaws-cpp-sdk-core.so

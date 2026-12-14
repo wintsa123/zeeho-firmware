@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、remove_element_part_0 的调用。
+// 功能：从 mempool 分配元素：优先调用 pool->alloc 回调，失败时在中断保护下从空闲队列弹元素，若无空闲则等待 io_schedule_timeout 后重试。
 // 名称：mempool_alloc
 // 地址：0xc0464148
 // 组件：Linux

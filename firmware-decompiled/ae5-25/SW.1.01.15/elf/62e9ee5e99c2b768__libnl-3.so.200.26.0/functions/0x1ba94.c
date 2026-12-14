@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_reserve、memcpy 的调用。
+// 功能：实现 nlmsg_append：设置、写入或发送数据；调用 nlmsg_reserve、memcpy、__errno_location、fprintf，使用字符串 "DBG<2>%20s:%-4u %s: msg %p: Appended %zu byte…"，根据条件分支处理，返回处理结果。
 // 名称：nlmsg_append
 // 地址：0x1ba94
 // 组件：libnl-3.so.200.26.0

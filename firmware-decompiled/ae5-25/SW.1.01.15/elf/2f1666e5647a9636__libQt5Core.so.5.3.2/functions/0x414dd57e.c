@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_414dd530。
+// 功能：实现 waitForNextResult：执行同步、等待或加解锁操作；调用 QFutureInterfaceBase::waitForNextResult、FUN_414de02c、FUN_414dd530、FUN_414dd1d8，返回处理结果。
 // 名称：waitForNextResult
 // 地址：0x414dd57e
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_PUBKEY_get0_param、X509_ALGOR_get0 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_PUBKEY_get0_param、X509_ALGOR_get0、d2i_DHxparams、d2i_DHparams、ERR_put_error，使用字符串 "crypto/dh/dh_ameth.c"，并访问全局量 DAT_001c7ec4，根据条件分支处理。
 // 名称：FUN_000aaefc
 // 地址：0xaaefc
 // 组件：libcrypto.so.1.1

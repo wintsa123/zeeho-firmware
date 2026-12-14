@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：实现 _M_push_back_aux<long_const&>：设置、写入或发送数据；调用 std::deque<long, std::allocator<long> >::_M_push_back_aux<long const&>、std::deque<long,std::allocator<long>>::_M_push_back_aux<long_const&>、size、max_size、std::__throw_length_error，使用字符串 "cannot create std::dequ…
 // 名称：_M_push_back_aux<long_const&>
 // 地址：0x23f088
 // 组件：libalibabacloud-oss-cpp-sdk.so

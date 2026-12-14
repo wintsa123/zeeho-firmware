@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_add_timer 的调用。
+// 功能：设置单次探测：把邻居从可达/陈旧状态调整为探测状态，清过期定时，按 parms 的重传/延迟参数启动 neigh_add_timer，已在 dead 状态则跳过。
 // 名称：__neigh_set_probe_once
 // 地址：0xc063142c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child、mutex_lock 的调用。
+// 功能：下线设备：先递归检查子设备，锁保护下调用总线 offline 回调，成功后置离线标志并广播 KOBJ_OFFLINE 事件。
 // 名称：device_offline
 // 地址：0xc0584404
 // 组件：Linux

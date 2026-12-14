@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_find_1stfragopt、ipv6_select_ident 的调用。
+// 功能：IPv6 分片：定位分片头、为片分配新 skb、复制元数据并生成标识，逐片发送。
 // 名称：ip6_fragment
 // 地址：0xc069b020
 // 组件：Linux

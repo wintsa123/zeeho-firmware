@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_create_and_add 的调用。
+// 功能：获取/创建虚拟设备父节点 "virtual"，作为无父设备的 class glue 目录。
 // 名称：virtual_device_parent
 // 地址：0xc0583ca8
 // 组件：Linux

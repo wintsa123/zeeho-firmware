@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_open、__throw_bad_cast 的调用。
+// 功能：实现 imbue：处理相关业务逻辑；调用 std::wfilebuf::imbue、has_facet<std::codecvt<wchar_t,char,__mbstate_t>>、use_facet<std::codecvt<wchar_t,char,__mbstate_t>>、is_open、__throw_bad_cast，操作全局量 LAB_0026cd7a、LAB_0026ce4c，根据条件分支处理，读写参数对象字段。
 // 名称：imbue
 // 地址：0x26cd1c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：复制文件锁的冲突字段：把源锁 param_2 的 fl_owner(+0x1c)、fl_pid(+0x28)、fl_flags(+0x20)、fl_type 字节(+0x24)、fl_start/fl_end(+0x40/+0x48)、fl_lmops(+0x60) 复制到目标锁，清目标 +0x3c 与 fl_ops(+0x5c)；若源 fl_lmops 有 +8 回调（get owner/lock 引用），以源 fl_owner（+0x1c）调用
 // 名称：locks_copy_conflock
 // 地址：0xc04be5b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nlmsg_hdr、nlmsg_data、genlmsg_attrdata、genlmsg_attrlen、nla_parse，使用字符串 "nl80211: No regulatory information available"，并访问全局量 PTR_s_DFS_UNSET_000a22bc，根据条件分支处理。
 // 名称：FUN_0005181e
 // 地址：0x5181e
 // 组件：hostapd

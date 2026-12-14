@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 constData、size 的调用。
+// 功能：将 QString 转换为本地 8 位编码字节串并返回 QByteArray 临时对象。
 // 名称：toLocal8Bit
 // 地址：0x166aa
 // 组件：Launcher

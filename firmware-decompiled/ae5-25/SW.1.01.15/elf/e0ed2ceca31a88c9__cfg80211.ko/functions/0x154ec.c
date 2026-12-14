@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_delayed_work_on 的调用。
+// 功能：实现 regulatory_netlink_notify：处理相关业务逻辑；调用 mod_delayed_work_on，操作全局量 DAT_00038918、DAT_00038914，根据条件分支处理。
 // 名称：regulatory_netlink_notify
 // 地址：0x154ec
 // 组件：cfg80211.ko

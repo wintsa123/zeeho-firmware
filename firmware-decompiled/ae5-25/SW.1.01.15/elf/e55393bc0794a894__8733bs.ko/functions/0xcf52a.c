@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_pw_2_percent、phydm_rxsc_2_bw 的调用。
+// 功能：实现 phydm_get_physts_ofdm_cmn_jgr3：查询、读取或获取所需数据；调用 phydm_pw_2_percent、phydm_rxsc_2_bw，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：phydm_get_physts_ofdm_cmn_jgr3
 // 地址：0xcf52a
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_free_packet 的调用。
+// 功能：实现 avformat_close_input：清理、释放相关资源或注销对象；调用 strcmp、av_free_packet、av_freep、avformat_free_context、avio_close，使用字符串 "image2"，根据条件分支处理，包含循环遍历。
 // 名称：avformat_close_input
 // 地址：0xa3774
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock 的调用。
+// 功能：/proc/net/wireless 的 seq_start：rtnl_lock 后 position=0 返回 SEQ_START_TOKEN(1)，否则从全局 wireless_dev 链表头逐个前进 position-1 次取对应 netdev，链表耗尽返回NULL；锁在 seq_stop 中释放。
 // 名称：wireless_dev_seq_start
 // 地址：0xc06c885c
 // 组件：Linux

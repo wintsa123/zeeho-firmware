@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlStrdup 的调用。
+// 功能：实现 xmlSchemaCollapseString：处理相关业务逻辑；调用 xmlStrndup、xmlStrdup，操作全局量 LAB_0008bb62、LAB_0008bb88，根据条件分支处理，包含循环遍历。
 // 名称：xmlSchemaCollapseString
 // 地址：0x8bb2a
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 logFilterPriForTag：输出日志或调试信息；调用 splog::LogService::logFilterPriForTag、strcmp，操作全局量 LAB_0001824e，根据条件分支处理，包含循环遍历。
 // 名称：logFilterPriForTag
 // 地址：0x18244
 // 组件：libsplog.so

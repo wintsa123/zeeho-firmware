@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__cxx11::string::append 的调用。
+// 功能：DeviceDetectorCallback 回调：在事件字符串 param_3 中查找 "aoa"，命中时把 param_2+0x18 与 +0x30 的字符串以空格拼成前缀，再组装 what=2 消息（前缀、param_2 首字段字符串、事件串）发送给状态机。
 // 名称：FUN_000135b0
 // 地址：0x135b0
 // 组件：ec_manager_service

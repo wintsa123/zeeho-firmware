@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0008bae0、_gfortran_generate_error、FUN_000950b8、FUN_0009cb3c、FUN_000937c4，使用字符串 "Insufficient data descriptors in format after…"，并访问全局量 LAB_00095684，按多分支选择处理路径。
 // 名称：FUN_00095660
 // 地址：0x95660
 // 组件：libgfortran.so.5.0.0

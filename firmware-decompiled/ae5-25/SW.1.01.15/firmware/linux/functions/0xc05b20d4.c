@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的更新路径（nand_update_bbt），调用 __kmalloc、write_bbt。
+// 功能：更新坏块表：定位 BBT 区域、分配临时缓冲并调用 write_bbt 将当前 BBT 写回 NAND，释放缓冲。
 // 名称：nand_update_bbt
 // 地址：0xc05b20d4
 // 组件：Linux

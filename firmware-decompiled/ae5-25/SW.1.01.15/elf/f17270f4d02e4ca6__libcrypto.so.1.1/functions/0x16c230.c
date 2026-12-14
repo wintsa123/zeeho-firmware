@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OTHERNAME_cmp、ASN1_STRING_cmp 的调用。
+// 功能：实现 GENERAL_NAME_cmp：处理相关业务逻辑；调用 OTHERNAME_cmp、ASN1_STRING_cmp、ASN1_TYPE_cmp、X509_NAME_cmp、ASN1_OCTET_STRING_cmp，按多分支选择处理路径，返回处理结果。
 // 名称：GENERAL_NAME_cmp
 // 地址：0x16c230
 // 组件：libcrypto.so.1.1

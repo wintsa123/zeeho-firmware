@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName3、xmlStrEqual 的调用。
+// 功能：实现 xmlValidatePushElement：检查条件或比较数据并返回判断结果；调用 xmlSplitQName3、FUN_0004bec4、xmlStrEqual、xmlStrncmp、xmlRegExecPushString，使用字符串 "Element %s was declared EMPTY this one has co…"，并访问全局量 LAB_0004f8aa，按多分支选择处理路径。
 // 名称：xmlValidatePushElement
 // 地址：0x4f850
 // 组件：libxml2.so.2.7.8

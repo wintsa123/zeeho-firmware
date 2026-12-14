@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::indexOfClassInfo、QMetaObject::classInfoOffset 的调用。
+// 功能：实现 qDBusGenerateMetaObjectXml：处理相关业务逻辑；调用 FUN_00037aa8、FUN_00022f08、QMetaObject::indexOfClassInfo、QMetaObject::classInfoOffset、QMetaObject::methodCount，使用字符串 "<interface name="%1"> %2 </interface> "，根据条件分支处理，读写参数对象字段。
 // 名称：qDBusGenerateMetaObjectXml
 // 地址：0x37950
 // 组件：libQt5DBus.so.5.3.2

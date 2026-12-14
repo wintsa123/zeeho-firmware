@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372728 是否为空。
+// 功能：实现 CRYPTO_realloc：处理相关业务逻辑；调用 CRYPTO_malloc，操作全局量 DAT_00372728、DAT_00362824，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_realloc
 // 地址：0x1be654
 // 组件：libECSDK.so

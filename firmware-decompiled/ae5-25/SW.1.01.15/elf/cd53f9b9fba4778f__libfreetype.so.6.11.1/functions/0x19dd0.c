@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 FT_Outline_Reverse：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffff。
 // 名称：FT_Outline_Reverse
 // 地址：0x19dd0
 // 组件：libfreetype.so.6.11.1

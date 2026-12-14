@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_worker_desc、current_is_workqueue_rescuer 的调用。
+// 功能：wb 写回线程的工作函数：由 work 反推 wb(work-0x8c)，调用 set_worker_desc("flush-%s") 设置当前 worker 描述并置 current->flags|=0x800000；非 rescuer 场景下主循环置 wb 忙位、关 BH 逐个摘取 wb->work_list(0x84) 的 writeback_work 调 wb_writeback 并 finish_writeback_work；再按 30s 周期与脏 inode 数做后台写回(reason 6/3)，检查 wb_over_bg_thresh 触发 reason 0xc 的写回；清忙位，若仍有工作 wb_wakeup/wb_wakeup_delayed；rescue worker 分支则构造 0x400 页 WB_SYNC_ALL 的 wbc，queue_io 后 __writeback_inodes_wb。
 // 名称：wb_workfn
 // 地址：0xc04abc9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、FT_Remove_Module 的调用。
+// 功能：实现 FT_Add_Module：设置、写入或发送数据；调用 strcmp、FT_Remove_Module、ft_mem_alloc、FT_List_Add、FT_Lookup_Renderer，操作全局量 LAB_0001d3fe、LAB_0001d470，根据条件分支处理，包含循环遍历。
 // 名称：FT_Add_Module
 // 地址：0x1d300
 // 组件：libfreetype.so.6.11.1

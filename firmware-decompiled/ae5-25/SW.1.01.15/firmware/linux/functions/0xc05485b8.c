@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的设置路径（gpio_set_first），调用 sp_tset_lock、sp_tset_unlock。
+// 功能：设置/清除 GPIO first 寄存器位：pin<=0x7f 时进入关中断区，调用 sp_tset_lock 串行化后按 param_2 非零置位或清零 regs[0xcb9+(pin>>5)] 的对应 bit，再 sp_tset_unlock；调试开关开启时 printk 输出寄存器值和掩码，返回 0。
 // 名称：gpio_set_first
 // 地址：0xc05485b8
 // 组件：Linux

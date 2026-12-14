@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<1u,std::default_delete<std::__future_base::_State_baseV2::_Make_ready>>：查询、读取或获取所需数据；调用 std::default_delete<std::__future_base::_State_baseV2::_Make_ready>>、_M_head。
 // 名称：__get_helper<1u,std::default_delete<std::__future_base::_State_baseV2::_Make_ready>>
 // 地址：0x2f6ca8
 // 组件：libaws-cpp-sdk-s3.so

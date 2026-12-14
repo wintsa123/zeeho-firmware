@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlazy_walk 的调用。
+// 功能：路径遍历收尾：若仍处 RCU 模式则 unlazy_walk 升级；若路径需要重验证（LOOKUP_REVAL）则按根或父目录重新确认；最后输出 nd->path 供调用者使用。
 // 名称：complete_walk
 // 地址：0xc049957c
 // 组件：Linux

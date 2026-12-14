@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、ListAddToTail 的调用。
+// 功能：实现 rtk_vendor_cmd_to_fw：处理相关业务逻辑；调用 memset、FUN_0001b100、memcpy、pthread_mutex_lock、pthread_mutex_unlock，使用字符串 "rtk_vendor_cmd_to_fw: Opcode:%x, parameter_le…"，并访问全局量 DAT_0003d7b8，根据条件分支处理。
 // 名称：rtk_vendor_cmd_to_fw
 // 地址：0x1b994
 // 组件：libbt-vendor.so

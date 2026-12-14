@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_fraction_percpu、fprop_reflect_period_percpu 的调用。
+// 功能：带最大值限制的 percpu fprop 事件累加，超过阈值时透支计入旧周期
 // 名称：__fprop_inc_percpu_max
 // 地址：0xc052e92c
 // 组件：Linux

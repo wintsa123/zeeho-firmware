@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、has_pid_permissions 的调用。
+// 功能：proc_pid_permission：/proc/pid 的 inode permission；取 pidns 与任务，has_pid_permissions(...,1) 检查访问，允许则 generic_permission，不允许时根据 hidepid==2 返回 -ENOENT/-EACCES。
 // 名称：proc_pid_permission
 // 地址：0xc04c59e4
 // 组件：Linux

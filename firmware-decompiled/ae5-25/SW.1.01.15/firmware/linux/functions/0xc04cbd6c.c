@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：kernfs show_options 回调：由 dentry/superblock 取得 kernfs_super_info 的 super_operations 指针，存在 show_options 钩子时调用并返回其返回值，否则返回 0。
 // 名称：kernfs_sop_show_options
 // 地址：0xc04cbd6c
 // 组件：Linux

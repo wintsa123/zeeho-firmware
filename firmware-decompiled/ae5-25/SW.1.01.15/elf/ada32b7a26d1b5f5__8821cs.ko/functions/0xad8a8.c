@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 hal_mpt_tssi_set_power_offset：设置、写入或发送数据；调用 printk、s，使用字符串 "%s%sRTW: %s()===> path%d = %d "，根据条件分支处理。
 // 名称：hal_mpt_tssi_set_power_offset
 // 地址：0xad8a8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 CsrBtAvrcpImagingClientGetNewInstanceId：初始化、分配或创建对象并建立所需关联；调用 block，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtAvrcpImagingClientGetNewInstanceId
 // 地址：0x1736a0
 // 组件：libGbtsTask.so

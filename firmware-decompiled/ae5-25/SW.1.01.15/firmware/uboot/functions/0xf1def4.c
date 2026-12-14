@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 _DAT_00f97a4c 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f1dc24、FUN_00f1de08、FUN_00f58e68、FUN_00f1dccc、FUN_00f1dc74，使用字符串 " OSD header addr(0x%x) must 32 align "，并访问全局量 LAB_00f1df8c，根据条件分支处理。
 // 名称：FUN_00f1def4
 // 地址：0xf1def4
 // 组件：U-Boot

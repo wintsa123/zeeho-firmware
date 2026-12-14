@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __schedule 的调用。
+// 功能：节结抢占调度循环：反复调用 __schedule(true) 直到当前线程的 TIF_NEED_RESCHED 标志清除(thread_info flags 高位测试)，用于内核态抢占点执行调度；调用者需已禁止抢占。
 // 名称：preempt_schedule_common
 // 地址：0xc06cd100
 // 组件：Linux

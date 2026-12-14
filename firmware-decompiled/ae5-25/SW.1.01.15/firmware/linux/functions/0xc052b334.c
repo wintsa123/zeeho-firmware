@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：初始化队列的 blkcg 根 blkg：预加载 radix tree 后分配并 blkg_create 根 blkg，存入队列字段。
 // 名称：blkcg_init_queue
 // 地址：0xc052b334
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_bss_ex_del_p2p_attr、hal_chk_wl_func 的调用。
+// 功能：实现 rtw_add_network：设置、写入或发送数据；调用 rtw_bss_ex_del_p2p_attr、hal_chk_wl_func、rtw_bss_ex_del_wfd_ie、rtw_update_scanned_network、is_same_network，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_add_network
 // 地址：0x275a8
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的撤销映射路径（usb_hcd_unmap_urb_for_dma），调用 usb_hcd_unmap_urb_setup_for_dma、hcd_buffer_free。
+// 功能：解除 USB urb 传输缓冲的 DMA 映射：处理输入/输出映射标志、释放一致性缓冲并清理 SG 映射。
 // 名称：usb_hcd_unmap_urb_for_dma
 // 地址：0xc05bee94
 // 组件：Linux

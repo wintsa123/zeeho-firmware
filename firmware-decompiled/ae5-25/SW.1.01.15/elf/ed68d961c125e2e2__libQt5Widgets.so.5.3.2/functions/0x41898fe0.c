@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::window、QWidget::hasFocus 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QStyleOption::init、QWidget::window、FUN_418739be、QWidget::hasFocus、QWidget::isActiveWindow，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：init
 // 地址：0x41898fe0
 // 组件：libQt5Widgets.so.5.3.2

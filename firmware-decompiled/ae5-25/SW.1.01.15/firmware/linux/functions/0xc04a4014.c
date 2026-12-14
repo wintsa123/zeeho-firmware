@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：遍历进程 files 的 fd 表：从 start 起扫描 fd 数组，对每个非空 file 调用回调 fn(fd, file, arg)，回调返回非零则立即返回该值；用于 fd 相关诊断与遍历。
 // 名称：iterate_fd
 // 地址：0xc04a4014
 // 组件：Linux

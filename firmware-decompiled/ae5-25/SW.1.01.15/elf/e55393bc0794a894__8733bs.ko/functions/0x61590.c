@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 efuse_PreUpdateAction、rtw_halmac_get_logical_efuse_size 的调用。
+// 功能：实现 rtw_efuse_map_read：查询、读取或获取所需数据；调用 efuse_PreUpdateAction、rtw_halmac_get_logical_efuse_size、printk、s、_rtw_zmalloc，使用字符串 "%s%sRTW: %s() ,addr + cnts) > size fail "，并访问全局量 LAB_00061614，根据条件分支处理。
 // 名称：rtw_efuse_map_read
 // 地址：0x61590
 // 组件：8733bs.ko

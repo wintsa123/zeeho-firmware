@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的停止路径（kthread_stop），调用 __kthread_unpark、wake_up_process、wait_for_completion。
+// 功能：停止内核线程：置位 SHOULD_STOP 并唤醒，等待退出完成量，再释放 task_struct 引用并返回线程退出码。
 // 名称：kthread_stop
 // 地址：0xc042fe68
 // 组件：Linux

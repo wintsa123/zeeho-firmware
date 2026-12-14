@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__wake_up 的调用。
+// 功能：提交 gserial 发送请求：循环从 TX 环形缓冲取数据拷入 usb_request 并 usb_ep_queue 到 IN 端点，发送队列满或缓冲为空时停止，必要时 tty_wakeup 通知上层。
 // 名称：gs_start_tx
 // 地址：0xc05daec4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：token_pair 区间整体重定位分派：将旧存储元素搬到新存储并返回末端指针。
 // 名称：__relocate_a<aws_cognito_identity_provider_token_pair*,aws_cognito_identity_provider_token_pair*,Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>>
 // 地址：0x3f0b0c
 // 组件：libaws-cpp-sdk-core.so

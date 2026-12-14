@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、在给定长度内比较字符串的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020888、memcmp、FUN_00020e90、FUN_0005a760、FUN_0005a5d0，使用字符串 "P2PS: Probe Request service hash values"，并访问全局量 LAB_0005b190，根据条件分支处理。
 // 名称：FUN_0005b0a4
 // 地址：0x5b0a4
 // 组件：wpa_supplicant

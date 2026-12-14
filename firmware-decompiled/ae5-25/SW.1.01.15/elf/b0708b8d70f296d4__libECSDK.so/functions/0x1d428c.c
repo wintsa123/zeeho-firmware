@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_CIPHER_asn1_to_param：处理相关业务逻辑；调用 EVP_CIPHER_CTX_flags、EVP_CIPHER_CTX_iv_length、OpenSSLDie、ASN1_TYPE_get_octetstring、memcpy，使用字符串 "evp_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_asn1_to_param
 // 地址：0x1d428c
 // 组件：libECSDK.so

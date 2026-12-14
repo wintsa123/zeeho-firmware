@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_gettid、fusion_object_pool_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 direct_gettid、fusion_object_pool_destroy、fusion_stop_dispatcher、dfb_wm_close_all_stacks、dfb_core_part_shutdown，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000453a0
 // 地址：0x453a0
 // 组件：libdirectfb-1.6.so.0.3.0

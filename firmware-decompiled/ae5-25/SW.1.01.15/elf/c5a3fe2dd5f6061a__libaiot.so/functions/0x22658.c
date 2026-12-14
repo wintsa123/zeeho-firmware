@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_public、mbedtls_rsa_private 的调用。
+// 功能：实现 mbedtls_rsa_rsassa_pss_verify_ext：检查条件或比较数据并返回判断结果；调用 mbedtls_rsa_public、mbedtls_rsa_private、mbedtls_md_info_from_type、mbedtls_md_get_size、mbedtls_mpi_bitlen，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_rsa_rsassa_pss_verify_ext
 // 地址：0x22658
 // 组件：libaiot.so

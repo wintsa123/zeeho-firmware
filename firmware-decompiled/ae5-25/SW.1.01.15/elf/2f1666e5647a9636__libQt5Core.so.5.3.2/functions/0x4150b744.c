@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QMessageLogger::fatal 的调用。
+// 功能：实现 internalSafetyCheckRemove：清理、释放相关资源或注销对象；调用 QtSharedPointer::internalSafetyCheckRemove、FUN_4150b52a、QMutex::lock、FUN_4150b5c4、FUN_4150b4be，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4178d550，根据条件分支处理。
 // 名称：internalSafetyCheckRemove
 // 地址：0x4150b744
 // 组件：libQt5Core.so.5.3.2

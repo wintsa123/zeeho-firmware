@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、pfkey_xfrm_state_lookup_constprop_0 的调用。
+// 功能：处理 SADB_DELETE：校验消息与地址/SPI 扩展同族，pfkey_xfrm_state_lookup_constprop_0 查状态，未找到返回-ENOENT；若状态未被删除则 xfrm_state_delete 并用 km_state_notify 广播删除通知；最后递减引用，归零时 __xfrm_state_destroy，返回删除结果。
 // 名称：pfkey_delete
 // 地址：0xc06c7f10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance、ecLog 的调用。
+// 功能：ECSDKFrameworkImpl::pauseMirror，调用底层 SDK 暂停镜像并记录结果。
 // 名称：pauseMirror
 // 地址：0x5e7bc
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：获取语音识别状态：向输出参数写入固定值 0x2002。
 // 名称：BTPhoneMgr_BTPhone_getVRStatus
 // 地址：0x3681c
 // 组件：libbt-ipc.so

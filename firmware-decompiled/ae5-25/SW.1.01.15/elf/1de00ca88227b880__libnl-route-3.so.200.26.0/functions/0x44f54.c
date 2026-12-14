@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、rtnl_tc_get_mtu 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、rtnl_tc_get_mtu、rtnl_tc_build_rate_table、nl_get_psched_hz，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00044f54
 // 地址：0x44f54
 // 组件：libnl-route-3.so.200.26.0

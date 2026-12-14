@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_amp_get_fc_type、dm_acl_callback_closed 的调用。
+// 功能：实现 acl_af_disconnect：清理、释放相关资源或注销对象；调用 dm_amp_get_fc_type、dm_acl_callback_closed、timer_cancel、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：acl_af_disconnect
 // 地址：0x263670
 // 组件：libGbtsTask.so

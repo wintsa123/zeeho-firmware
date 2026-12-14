@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、printk 的调用。
+// 功能：按掩码打印寄存器：从 r10 往 r0 检查位掩码，每行最多 6 个寄存器，格式化到栈缓冲后 printk
 // 名称：dump_backtrace_stm
 // 地址：0xc040fbec
 // 组件：Linux

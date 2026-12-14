@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418dc3da、FUN_418dc2d0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418dc3da、FUN_418dc2d0、FUN_418d8548、FUN_418dacc6、FUN_418db38e，操作全局量 LAB_418db62a、LAB_418db636，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418db59e
 // 地址：0x418db59e
 // 组件：libQt5Widgets.so.5.3.2

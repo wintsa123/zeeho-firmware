@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 mbedtls_oid_get_md_alg：查询、读取或获取所需数据；调用 memcmp，操作全局量 DAT_00052c58，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_oid_get_md_alg
 // 地址：0x2e1d0
 // 组件：libaiot.so

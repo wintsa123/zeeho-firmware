@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、snprintf 的调用。
+// 功能：实现 dump：中止执行流程或报告断言失败；调用 volume::BnVolumeManager::dump、android::String8::String8、snprintf、android::String8::append、android::String16::String16，使用字符串 "-[%s]- "，并访问全局量 LAB_0001d4ba，根据条件分支处理。
 // 名称：dump
 // 地址：0x1d3c8
 // 组件：libvolume_common.so.2.4.1

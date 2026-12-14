@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取当前 cycle 计数，按与 cycle_last 的差值乘以 mult/shift 累加纳秒时间；累加部分先存入分数缓存再归一化，实现无精度损失的 timecounter_read。
 // 名称：timecounter_read
 // 地址：0xc044d104
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00019fd8。
+// 功能：实现 GOMP_PLUGIN_acc_default_dim：处理相关业务逻辑；调用 FUN_00019fd8，使用字符串 "invalid dimension argument: %d"，并访问全局量 DAT_00042430，根据条件分支处理。
 // 名称：GOMP_PLUGIN_acc_default_dim
 // 地址：0x2e1cc
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_device_random_u32 的调用。
+// 功能：随机选择事件循环组中的循环并推进轮转索引，实现负载均衡
 // 名称：aws_event_loop_group_get_next_loop
 // 地址：0x4589ae
 // 组件：libaws-cpp-sdk-core.so

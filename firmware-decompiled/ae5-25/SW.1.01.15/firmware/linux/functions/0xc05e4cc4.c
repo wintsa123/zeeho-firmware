@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历输入 handler 挂接的所有 handle，对每个 handle 调用回调直到回调返回非零。
 // 名称：input_handler_for_each_handle
 // 地址：0xc05e4cc4
 // 组件：Linux

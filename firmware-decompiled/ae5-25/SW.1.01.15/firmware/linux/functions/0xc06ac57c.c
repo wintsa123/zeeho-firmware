@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_sysctl_unregister、neigh_table_clear 的调用。
+// 功能：NDISC 子系统退出清理：注销 sysctl、清空邻居表并注销 pernet 子系统。
 // 名称：ndisc_cleanup
 // 地址：0xc06ac57c
 // 组件：Linux

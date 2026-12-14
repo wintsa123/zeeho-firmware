@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 func_0x00015ecc、__local_bh_enable_ip 的调用。
+// 功能：实现 cfg80211_put_bss：设置、写入或发送数据；调用 func_0x00015ecc、FUN_00015d5c、__local_bh_enable_ip，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_put_bss
 // 地址：0x15f3c
 // 组件：cfg80211.ko

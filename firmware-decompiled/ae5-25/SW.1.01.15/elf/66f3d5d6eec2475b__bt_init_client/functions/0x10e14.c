@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spbt::SPBlueTooth::GetInstance、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 printf、spbt::SPBlueTooth::GetInstance、FUN_000111e8、FUN_00011a38、FUN_000117b8，使用字符串 "[BT-INIT-CLIENT] [%s] %s in "，并访问全局量 DAT_000230f4，根据条件分支处理。
 // 名称：FUN_00010e14
 // 地址：0x10e14
 // 组件：bt_init_client

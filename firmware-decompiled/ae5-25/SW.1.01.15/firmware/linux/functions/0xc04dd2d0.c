@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、current_time 的调用。
+// 功能：VFAT 创建文件：加锁后 vfat_add_entry 写入目录项，fat_build_inode 构造 inode 并 d_instantiate，失败回滚。
 // 名称：vfat_create
 // 地址：0xc04dd2d0
 // 组件：Linux

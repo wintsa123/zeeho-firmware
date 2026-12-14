@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_reset_configuration），调用 usb_disable_endpoint、mutex_lock、usb_disable_lpm。
+// 功能：复位当前配置：禁用全部端点，发送 SET_CONFIGURATION 重新激活配置，把各接口恢复到 altsetting 0 并重新启用端点与 sysfs。
 // 名称：usb_reset_configuration
 // 地址：0xc05c2e80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep_free 的调用。
+// 功能：关闭 eventpoll 文件：若 file->private_data 非空则调用 ep_free 释放 epoll 实例，返回 0
 // 名称：ep_eventpoll_release
 // 地址：0xc04ba624
 // 组件：Linux

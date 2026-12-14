@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把绝对 jiffies 向上取整到整秒边界
 // 名称：__round_jiffies_up
 // 地址：0xc0443db0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs atomic_t 属性写回调：把新值写入 i_private 指向的 atomic 变量并返回成功。
 // 名称：debugfs_atomic_t_set
 // 地址：0xc04ed13c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 TCON_SET_PWM_Duty：设置、写入或发送数据；调用 spplfctrl::PlatformControl::TCON_SET_PWM_Duty，操作全局量 LAB_0001c948，返回处理结果。
 // 名称：TCON_SET_PWM_Duty
 // 地址：0x214b8
 // 组件：libpfc_service.so

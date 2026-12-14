@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_uevent、kobject_del 的调用。
+// 功能：注销队列的调度器 sysfs 对象：删除 iosched kobject、发送删除 uevent，并清除队列上的已注册标记。
 // 名称：elv_unregister_queue
 // 地址：0xc0519454
 // 组件：Linux

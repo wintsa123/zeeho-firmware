@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、find_vma 的调用。
+// 功能：进程地址诊断：在当前 mm 查找包含 ip 的文件映射 VMA，读取文件路径并用 printk 输出“prefix 文件[ip-起点+长度]”的地址信息。
 // 名称：print_vma_addr
 // 地址：0xc047cad8
 // 组件：Linux

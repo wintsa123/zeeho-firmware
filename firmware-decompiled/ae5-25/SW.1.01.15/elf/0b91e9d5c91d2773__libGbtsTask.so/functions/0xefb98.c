@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 GocRunOnSched：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、CsrSchedMessagePut，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：GocRunOnSched
 // 地址：0xefb98
 // 组件：libGbtsTask.so

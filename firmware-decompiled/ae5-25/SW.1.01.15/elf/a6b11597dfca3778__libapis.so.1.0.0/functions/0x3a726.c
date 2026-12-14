@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DisplayControlPrivate::videoSourceFromDisplayToQt()：显示端视频源枚举到 Qt 显示模式的转换，大于 8 的值映射为 9。
 // 名称：videoSourceFromDisplayToQt
 // 地址：0x3a726
 // 组件：libapis.so.1.0.0

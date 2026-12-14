@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::sender、__dynamic_cast 的调用。
+// 功能：SetupUsbTest::speedClicked：USB 速率单选项点击槽；动态转换 sender 为 QRadioButton，与当前选中项比较后切换三组控件显隐，并按端口向 usb_speed_switch 写入 0（Full）或 1（High）。
 // 名称：speedClicked
 // 地址：0x8c644
 // 组件：libsetupviews.so.1.0.0

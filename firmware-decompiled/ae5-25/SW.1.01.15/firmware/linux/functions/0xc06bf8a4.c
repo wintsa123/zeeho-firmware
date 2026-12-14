@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secure_ipv6_port_ephemeral、__inet_hash_connect 的调用。
+// 功能：IPv6 TCP连接绑定端口哈希：secure_ipv6_port_ephemeral生成临时端口后调用__inet_hash_connect。
 // 名称：inet6_hash_connect
 // 地址：0xc06bf8a4
 // 组件：Linux

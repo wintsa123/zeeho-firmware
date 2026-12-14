@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为事件头映射 _Rb_tree<string,EventHeaderValue> 分配节点，并用 pair<string,EventHeaderValue> 构造节点内存（_M_get_node 后放置键值）。
 // 名称：_M_create_node<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x3c4496
 // 组件：libaws-cpp-sdk-core.so

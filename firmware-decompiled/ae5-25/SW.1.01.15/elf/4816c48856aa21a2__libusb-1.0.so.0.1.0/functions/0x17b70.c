@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 ioctl、__errno_location、FUN_00013230，使用字符串 "op_detach_kernel_driver"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00017b70
 // 地址：0x17b70
 // 组件：libusb-1.0.so.0.1.0

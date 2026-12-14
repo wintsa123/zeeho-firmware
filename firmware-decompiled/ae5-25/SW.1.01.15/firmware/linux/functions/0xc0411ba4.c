@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__get_user_2 的调用。
+// 功能：转储故障 PC 附近的指令：根据 CPSR Thumb 位按 2/4 字节读取并向回解码 4 条指令，PC 不可读时输出 bad PC value
 // 名称：__dump_instr.constprop.0
 // 地址：0xc0411ba4
 // 组件：Linux

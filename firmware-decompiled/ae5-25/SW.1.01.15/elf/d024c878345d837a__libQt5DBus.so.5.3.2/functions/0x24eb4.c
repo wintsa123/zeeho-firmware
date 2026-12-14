@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_server_allocate_data_slot、dbus_server_set_watch_functions 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024e80、dbus_server_allocate_data_slot、dbus_server_set_watch_functions、dbus_server_set_timeout_functions、dbus_server_set_new_connection_function，操作全局量 DAT_00058fd0、DAT_00025eb5，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024eb4
 // 地址：0x24eb4
 // 组件：libQt5DBus.so.5.3.2

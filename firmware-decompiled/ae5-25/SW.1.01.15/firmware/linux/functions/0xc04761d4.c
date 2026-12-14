@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、pcpu_chunk_slot 的调用。
+// 功能：释放 per-cpu 分配：定位 chunk 与偏移，清位图、合并相邻 area 并更新 chunk 使用量。
 // 名称：free_percpu
 // 地址：0xc04761d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insert_iterator 的调用。
+// 功能：构造并返回指向 vector<string> 指定位置的 insert_iterator。
 // 名称：inserter<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xc0578
 // 组件：libtesting-resources.so

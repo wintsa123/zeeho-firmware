@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：MenuSet::UpOperator：取列表当前行；若为第 0 行，则通过模型虚函数 +0x3c 取总行数作为新行（即回到末行），否则减一；调用 SetSelectRow 选中。
 // 名称：UpOperator
 // 地址：0x1376e8
 // 组件：libdashclustoractivity.so

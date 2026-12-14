@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_bin_file 的调用。
+// 功能：为设备创建 sysfs 二进制属性文件，设备为空返回 -EINVAL。
 // 名称：device_create_bin_file
 // 地址：0xc0582dec
 // 组件：Linux

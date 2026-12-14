@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x10 写入 param_2 偏移 2 处的操作。
+// 功能：实现 CsrBtOpsGetResHandler：查询、读取或获取所需数据；调用 FUN_00157c24、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtOpsGetResHandler
 // 地址：0x158078
 // 组件：libGbtsTask.so

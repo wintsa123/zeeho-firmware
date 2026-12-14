@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrame::firstPosition、QTextTable::cellAt 的调用。
+// 功能：实现 tableBoundingRect：处理相关业务逻辑；调用 QTextDocumentLayout::tableBoundingRect、FUN_41b3c360、FUN_41b3cd18、QTextFrame::firstPosition、FUN_41b367b0，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：tableBoundingRect
 // 地址：0x41b3ac64
 // 组件：libQt5Gui.so.5.3.2

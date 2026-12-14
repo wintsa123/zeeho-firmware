@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_igi、builtin_strncpy 的调用。
+// 功能：实现 phydm_nhm_th_update_chk：设置、写入或发送数据；调用 phydm_get_igi、builtin_strncpy、printk，使用字符串 "\x12\x15\x18\x1b\x1e#(-27<\x1a,.02468:<=\x1e#…"，按多分支选择处理路径，包含循环遍历。
 // 名称：phydm_nhm_th_update_chk
 // 地址：0xe2cd0
 // 组件：8821cs.ko

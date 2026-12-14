@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tg_set_cfs_bandwidth 的调用。
+// 功能：写入 CPU cgroup CFS period：校验周期范围后调用 tg_set_cfs_bandwidth 更新调度周期，返回错误码。
 // 名称：cpu_cfs_period_write_u64
 // 地址：0xc0433e0c
 // 组件：Linux

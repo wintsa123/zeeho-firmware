@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000204c8、FUN_00035c58、FUN_00036650、snprintf、FUN_0003a5ec，使用字符串 "DPP: PKEX Commit-Reveal Response from %02x:%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003a85c
 // 地址：0x3a85c
 // 组件：wpa_supplicant

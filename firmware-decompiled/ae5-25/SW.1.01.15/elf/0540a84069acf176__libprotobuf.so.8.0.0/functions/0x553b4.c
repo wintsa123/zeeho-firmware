@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、VersionString_abi_cxx11_ 的调用。
+// 功能：实现 VerifyVersion：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::VerifyVersion、LogMessage::LogMessage、VersionString_abi_cxx11_、operator_delete、LogMessage::~LogMessage，使用字符串 "google/protobuf/stubs/common.cc"，根据条件分支处理，返回处理结果。
 // 名称：VerifyVersion
 // 地址：0x553b4
 // 组件：libprotobuf.so.8.0.0

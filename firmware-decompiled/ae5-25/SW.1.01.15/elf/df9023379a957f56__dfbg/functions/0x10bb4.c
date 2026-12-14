@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_mcount_nc、fputs 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __gnu_mcount_nc、fprintf、Configuration、fputs、fputc，使用字符串 " DirectFB Desktop Background Configuration (v…"。
 // 名称：FUN_00010bb4
 // 地址：0x10bb4
 // 组件：dfbg

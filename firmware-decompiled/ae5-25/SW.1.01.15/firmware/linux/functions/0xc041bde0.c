@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_f08001ac 与掩码 2 按位与的结果是否为零。
+// 功能：查询 LVDS 模拟显示域模式：f0800008 bit8 未置位返回 8，否则按 f08001ac bit1 返回 12 或 8。
 // 名称：psu_display_analog_lvds_mode
 // 地址：0xc041bde0
 // 组件：Linux

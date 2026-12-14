@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、printk 的调用。
+// 功能：USB Ethernet 链路断开：priv 为空时 warn_slowpath_null 报 u_ether.c 行号 0x475；打印端口日志，关中断将第 0 端点置 carrier off 并 netif_carrier_off，usb_ep_disable 禁用 IN/OUT 端点，清理未完成请求链表、置 port=0、清回调并释放缓冲。
 // 名称：gether_disconnect
 // 地址：0xc05ddde8
 // 组件：Linux

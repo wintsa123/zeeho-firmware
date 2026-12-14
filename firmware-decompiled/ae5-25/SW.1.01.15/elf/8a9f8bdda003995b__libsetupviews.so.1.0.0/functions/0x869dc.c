@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupTime::minuteChangeSlot：分钟滚轮变化槽，读取小时滚轮当前索引，写系统时间并刷新界面。
 // 名称：minuteChangeSlot
 // 地址：0x869dc
 // 组件：libsetupviews.so.1.0.0

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 534 · 未确认 361 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 534 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libpregine.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · STRM\_BUF\_MemPtr\_Free、STRM\_BUF\_CheckSumWrite、STRM\_BUF\_CheckSumRead。以下功能依据静态注释推断。
+共享库 · IPC\_UnitTest\_CbkFuncName\_Handler、IPC\_MwCallBk\_OpenFunc\_Handler、IPC\_MwCallBk\_NavQueueCallBkFunc\_Handler。以下功能依据静态注释推断。
 
-- [0x1786c](functions/0x1786c.c) 直接返回常量 1。
-- [0x17bfc](functions/0x17bfc.c) 直接返回，伪代码中未见其他操作。
-- [0x17c00](functions/0x17c00.c) 直接返回，伪代码中未见其他操作。
+- [0x17440](functions/0x17440.c) 实现 IPC\_UnitTest\_CbkFuncName\_Handler：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，使用常量 0xffffffc8，返回处理结果。
+- [0x1745c](functions/0x1745c.c) 实现 IPC\_MwCallBk\_OpenFunc\_Handler：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0xffffffc8，返回处理结果。
+- [0x1747c](functions/0x1747c.c) 实现 IPC\_MwCallBk\_NavQueueCallBkFunc\_Handler：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffc8、0xffff，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、hfp_sink_get_connected_device 的调用。
+// 功能：设备名称指示：HFP sink 处于连接状态时，按连接设备地址向控制台输出 +FPFDEV=<地址>\x00<名称> 格式文本或单独输出设备地址。
 // 名称：AT_INDICATE_DEVICE_NAME
 // 地址：0x3eee0
 // 组件：libbt-ipc.so

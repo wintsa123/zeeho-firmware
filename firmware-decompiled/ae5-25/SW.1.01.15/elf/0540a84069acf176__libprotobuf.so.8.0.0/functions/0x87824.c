@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::ClearExtension、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 ClearField：清理、释放相关资源或注销对象；调用 google::protobuf::internal::GeneratedMessageReflection::ClearField、FUN_00083f14、ExtensionSet::ClearExtension、std::__cxx11::string::_M_assign，使用字符串 "ClearField"，按多分支选择处理路径，包含循环遍历。
 // 名称：ClearField
 // 地址：0x87824
 // 组件：libprotobuf.so.8.0.0

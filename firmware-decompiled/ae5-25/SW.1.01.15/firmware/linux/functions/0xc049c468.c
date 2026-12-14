@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_kernel、filename_parentat 的调用。
+// 功能：解析路径并锁定父目录：getname_kernel 包装内核路径，filename_parentat 得父目录，down_write 锁目录，__lookup_hash 查找目标 dentry；返回前释放 name 并保持目录锁由调用者解锁。
 // 名称：kern_path_locked
 // 地址：0xc049c468
 // 组件：Linux

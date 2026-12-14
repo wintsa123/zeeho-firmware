@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、sm_acl_from_pairing 的调用。
+// 功能：实现 sm_send_passkey_request：设置、写入或发送数据；调用 CsrPmemAlloc、memset、sm_acl_from_pairing、tbdaddr_copy、DM_SendMessageAMphandle，根据条件分支处理，读写参数对象字段。
 // 名称：sm_send_passkey_request
 // 地址：0x26b12c
 // 组件：libGbtsTask.so

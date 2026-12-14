@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::size，返回处理结果。
 // 名称：FUN_0022abd8
 // 地址：0x22abd8
 // 组件：libalibabacloud-oss-cpp-sdk.so

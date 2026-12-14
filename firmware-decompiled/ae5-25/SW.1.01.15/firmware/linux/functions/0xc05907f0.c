@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_write_i2c_block_data 的调用。
+// 功能：用 I2C block write 写连续寄存器：首字节为寄存器地址，长度限制 1..31。
 // 名称：regmap_i2c_smbus_i2c_write
 // 地址：0xc05907f0
 // 组件：Linux

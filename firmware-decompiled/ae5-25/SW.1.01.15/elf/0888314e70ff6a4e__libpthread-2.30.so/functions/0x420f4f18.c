@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_deallocate_tls、__munmap 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_420f4ef0、_dl_deallocate_tls、__munmap、abort，操作全局量 DAT_421122bc、DAT_421122b8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420f4f18
 // 地址：0x420f4f18
 // 组件：libpthread-2.30.so

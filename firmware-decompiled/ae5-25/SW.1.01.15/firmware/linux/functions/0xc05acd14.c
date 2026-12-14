@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_read、__aeabi_uidivmod 的调用。
+// 功能：mtdblock 读扇区：按扇区号与块大小计算 MTD 偏移，调用 mtd_read 读取并拷贝到请求缓冲区。
 // 名称：mtdblock_readsect
 // 地址：0xc05acd14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WMSItemCommon::WMSItemCommon、android::RefBase::incStrong 的调用。
+// 功能：实现 getVersion[abi:cxx11]：中止执行流程或报告断言失败；调用 network::WifiManager::getVersion_abi_cxx11_、FUN_000167a4、operator_new、WMSItemCommon::WMSItemCommon、android::RefBase::incStrong，使用字符串 "WifiManager"，根据条件分支处理，返回处理结果。
 // 名称：getVersion[abi:cxx11]
 // 地址：0x1766c
 // 组件：libwifi_client.so.1.12.4

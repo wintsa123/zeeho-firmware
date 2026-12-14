@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在 RTNL 保护下应用设备 flags 变更：更新 IFF_UP 并开关设备，处理 PROMISC/ALLMULTI 与标志位变化，刷新 rx_mode 并返回错误。
 // 名称：__dev_change_flags
 // 地址：0xc0629588
 // 组件：Linux

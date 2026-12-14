@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 15,129 · 未确认 5,857 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
+正文 15,129 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 281 · 已解释 0 · 剩余疑点 281
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Widgets.so.5.3.2`
 
@@ -16,9 +16,9 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x4186cec0](functions/0x4186cec0.c) 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。
-- [0x4186d0fc](functions/0x4186d0fc.c) QAction：返回 Qt 元对象信息。
-- [0x4186d124](functions/0x4186d124.c) 发出 QAction 的 changed 信号。
+- [0x4186cec0](functions/0x4186cec0.c) 实现 entry：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit，操作全局量 DAT\_41a3a3e0。
+- [0x4186d258](functions/0x4186d258.c) 实现 parentWidget：处理相关业务逻辑；调用 QAction::parentWidget，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x4186d268](functions/0x4186d268.c) 实现 font：处理相关业务逻辑；调用 QAction::font、QFont::QFont，返回处理结果。
 
 ## 调用线索
 

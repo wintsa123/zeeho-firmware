@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：内核写文件 kernel_write 的 __kernel_write 路径：校验 FMODE_WRITE，限制写入量 0x7ffff000，调用 __vfs_write 并更新 f_pos，写后对普通文件发 fsnotify 事件
 // 名称：__kernel_write
 // 地址：0xc0491d28
 // 组件：Linux

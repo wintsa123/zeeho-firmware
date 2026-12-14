@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、console_unlock 的调用。
+// 功能：读取当前控制台调色板：console_lock 下汇总 16 色 RGB 表并拷回用户空空间。
 // 名称：con_get_cmap
 // 地址：0xc05620a8
 // 组件：Linux

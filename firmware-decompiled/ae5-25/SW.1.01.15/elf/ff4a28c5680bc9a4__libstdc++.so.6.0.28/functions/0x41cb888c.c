@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 strcmp、FUN_41cb87c0、__assert_fail、print_field、FUN_41cb86b0，使用字符串 "name"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41cb888c
 // 地址：0x41cb888c
 // 组件：libstdc++.so.6.0.28

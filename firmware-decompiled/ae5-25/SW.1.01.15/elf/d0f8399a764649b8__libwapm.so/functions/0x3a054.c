@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::Initialize、ProcessingComponent::is_component_enabled 的调用。
+// 功能：实现 Initialize：初始化、分配或创建对象并建立所需关联；调用 webrtc::GainControlImpl::Initialize、ProcessingComponent::Initialize、ProcessingComponent::is_component_enabled、ProcessingComponent::num_handles、_M_fill_assign，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Initialize
 // 地址：0x3a054
 // 组件：libwapm.so

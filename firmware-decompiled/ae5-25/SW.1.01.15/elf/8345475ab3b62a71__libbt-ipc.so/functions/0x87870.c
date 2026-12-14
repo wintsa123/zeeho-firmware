@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_rdft、SUB168 的调用。
+// 功能：初始化噪声抑制核心：按 8/16 kHz 配置频点数与窗表，初始化 DFT、特征参数、策略及状态。
 // 名称：WebRtcNs_InitCore
 // 地址：0x87870
 // 组件：libbt-ipc.so

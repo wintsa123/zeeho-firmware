@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_CloseTtxChan：清理、释放相关资源或注销对象；调用 spfileplayer::FilePlayer::FILE_CloseTtxChan，操作全局量 LAB_00022d1c，返回处理结果。
 // 名称：FILE_CloseTtxChan
 // 地址：0x2d34c
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：实现 config：处理相关业务逻辑；调用 ECIntegration::config、shared_ptr，返回处理结果。
 // 名称：config
 // 地址：0x526e8
 // 组件：libECSink.so

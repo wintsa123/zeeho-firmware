@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_secure_clear_free、RAND_DRBG_generate 的调用。
+// 功能：实现 RAND_DRBG_bytes：处理相关业务逻辑；调用 FUN_00133288、CRYPTO_secure_clear_free、RAND_DRBG_generate，使用字符串 "crypto/rand/drbg_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：RAND_DRBG_bytes
 // 地址：0x1328e0
 // 组件：libcrypto.so.1.1

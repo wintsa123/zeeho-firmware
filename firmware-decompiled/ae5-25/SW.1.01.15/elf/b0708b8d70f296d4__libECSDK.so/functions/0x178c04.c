@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OurReader::parse、OurReader::getFormattedErrorMessages_abi_cxx11_ 的调用。
+// 功能：实现 parse：解析输入并执行相应处理流程；调用 Json::OurCharReader::parse、OurReader::parse、OurReader::getFormattedErrorMessages_abi_cxx11_、memcpy、operator_delete，操作全局量 LAB_00178c4c，根据条件分支处理，读写参数对象字段。
 // 名称：parse
 // 地址：0x178c04
 // 组件：libECSDK.so

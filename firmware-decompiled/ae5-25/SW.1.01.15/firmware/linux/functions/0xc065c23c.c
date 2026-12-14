@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、__tcp_select_window 的调用。
+// 功能：清理已读接收队列并更新接收窗口：检查 coped 序号与 rcv_nxt 一致性，窗口增长时发送窗口更新 ACK。
 // 名称：tcp_cleanup_rbuf
 // 地址：0xc065c23c
 // 组件：Linux

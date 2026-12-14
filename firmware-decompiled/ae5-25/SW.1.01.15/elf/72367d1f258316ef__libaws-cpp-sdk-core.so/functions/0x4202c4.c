@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化数组列表：断言参数有效并为结构清零，计算初始容量、申请填充 0xdd 的缓冲，写入 allocator/item_size 并校验有效性，失败断言全零并返回 -1。
 // 名称：FUN_004202c4
 // 地址：0x4202c4
 // 组件：libaws-cpp-sdk-core.so

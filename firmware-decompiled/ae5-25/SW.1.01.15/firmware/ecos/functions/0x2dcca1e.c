@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar4 偏移 0x544 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02dcc706、FUN_ram_02dcc65c、FUN_ram_02dcc550、FUN_ram_02dcd706，使用字符串 "drop %d, diff%lld. "，并访问全局量 LAB_ram_02dccb18，根据条件分支处理。
 // 名称：FUN_ram_02dcca1e
 // 地址：0x2dcca1e
 // 组件：eCos

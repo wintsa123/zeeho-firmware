@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_switch_to_wget_mode 的调用。
+// 功能：实现 _IO_init_wmarker：初始化、分配或创建对象并建立所需关联；调用 _IO_switch_to_wget_mode，根据条件分支处理，读写参数对象字段。
 // 名称：_IO_init_wmarker
 // 地址：0x41dbb838
 // 组件：libc-2.30.so

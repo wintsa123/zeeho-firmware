@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：状态 8：记录 "Done sending data." 日志，清空 encoder 当前消息指针并回到空闲状态 0
 // 名称：FUN_00431710
 // 地址：0x431710
 // 组件：libaws-cpp-sdk-core.so

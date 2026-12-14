@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ilookup5、fuse_invalidate_attr 的调用。
+// 功能：按 nodeid 反向失效 inode：用 ilookup5 查找 inode，失效属性与 ACL 缓存，并把指定偏移长度范围内的页从页缓存删除，最后 iput 返回成功；无此 inode 返回 -ENOENT。
 // 名称：fuse_reverse_inval_inode
 // 地址：0xc04e8034
 // 组件：Linux

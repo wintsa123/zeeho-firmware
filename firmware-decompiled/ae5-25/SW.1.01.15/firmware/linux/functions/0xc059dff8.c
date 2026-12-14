@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_device_get、sysfs_break_active_protection 的调用。
+// 功能：sysfs delete 写回调：取出设备引用，临时解除 sysfs 活动保护后删除属性文件并调用 scsi_remove_device，最后释放引用。
 // 名称：sdev_store_delete
 // 地址：0xc059dff8
 // 组件：Linux

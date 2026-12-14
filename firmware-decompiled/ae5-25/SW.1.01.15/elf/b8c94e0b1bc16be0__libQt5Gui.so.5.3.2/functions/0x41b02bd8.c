@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::toStringList 的调用。
+// 功能：实现 themeSearchPaths：查询、读取或获取所需数据；调用 QIconLoader::themeSearchPaths、QVariant::~QVariant、QVariant::toStringList、FUN_41adba9e、FUN_41ada9e8，使用字符串 ":/icons"，并访问全局量 LAB_41b02c52，根据条件分支处理。
 // 名称：themeSearchPaths
 // 地址：0x41b02bd8
 // 组件：libQt5Gui.so.5.3.2

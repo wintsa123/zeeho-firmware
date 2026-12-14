@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_reject_and_link、key_revoke 的调用。
+// 功能：结束一次 request_key 构造：ret 为负时调用 key_reject_and_link 用错误码把目标 key 标记拒绝并设置 60s 超时，成功时 key_revoke 撤销该 request_key_auth，随后释放目标 key、目标 keyring 引用并 kfree 请求授权结构。
 // 名称：complete_request_key
 // 地址：0xc0502970
 // 组件：Linux

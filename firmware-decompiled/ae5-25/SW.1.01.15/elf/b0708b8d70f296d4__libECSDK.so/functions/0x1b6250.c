@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BIO_set_callback：设置、写入或发送数据；对传入参数执行基本运算并返回结果。
 // 名称：BIO_set_callback
 // 地址：0x1b6250
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：实现 td_ta_delete：清理、释放相关资源或注销对象；调用 write、free，使用字符串 "td_ta_delete "，并访问全局量 DAT_00025190，根据条件分支处理。
 // 名称：td_ta_delete
 // 地址：0x11124
 // 组件：libthread_db-1.0.so

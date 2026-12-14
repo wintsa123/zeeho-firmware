@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_check_epatch_signature、rtk_get_fw_project_id 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 rtk_check_epatch_signature、rtk_get_fw_project_id、rtk_get_v1_final_fw、rtk_get_v2_final_fw、bw_debug，使用字符串 "fw_patch_len = 0x%x"，并访问全局量 DAT_0002e97e，根据条件分支处理。
 // 名称：FUN_00025be8
 // 地址：0x25be8
 // 组件：librtkvnd.so

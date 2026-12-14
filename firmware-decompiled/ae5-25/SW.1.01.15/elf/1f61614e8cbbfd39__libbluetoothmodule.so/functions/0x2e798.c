@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtAudioTransferProgram::unborrowed：记录音频源被归还的日志，并调用 BlueToothModule::setBtAudio(*(this+4),true) 开启蓝牙音频。
 // 名称：unborrowed
 // 地址：0x2e798
 // 组件：libbluetoothmodule.so

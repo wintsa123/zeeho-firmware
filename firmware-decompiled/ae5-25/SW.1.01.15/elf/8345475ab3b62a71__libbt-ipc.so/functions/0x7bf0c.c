@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageSendLater 的调用。
+// 功能：初始化 RTL 共存扩展：建立空队列头、保存参数并启动两个 1000ms 周期定时器。
 // 名称：coext_init
 // 地址：0x7bf0c
 // 组件：libbt-ipc.so

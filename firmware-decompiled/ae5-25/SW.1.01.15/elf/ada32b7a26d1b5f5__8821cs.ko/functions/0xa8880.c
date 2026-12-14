@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_acs_reset、ATOMIC_READ 的调用。
+// 功能：实现 rtw_acs_start：初始化、分配或创建对象并建立所需关联；调用 rtw_acs_reset、ATOMIC_READ、ATOMIC_SET，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_acs_start
 // 地址：0xa8880
 // 组件：8821cs.ko

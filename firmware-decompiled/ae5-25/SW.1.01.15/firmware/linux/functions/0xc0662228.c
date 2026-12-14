@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、tcp_collapse_one_constprop_0 的调用。
+// 功能：整理 TCP 接收 rbtree 中的小片段：分配更大的 skb 并把多个相邻片段数据复制合并，释放原 skb，降低内存占用。
 // 名称：tcp_collapse
 // 地址：0xc0662228
 // 组件：Linux

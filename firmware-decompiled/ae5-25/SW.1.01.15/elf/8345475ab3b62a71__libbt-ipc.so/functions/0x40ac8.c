@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、app_get_paired_device 的调用。
+// 功能：开机自动重连：蓝牙 profile(8) 启用时优先用配对设备发起连接，否则尝试 profile 0x20，未发起时若仍有挂起连接则延迟 3 秒重试。
 // 名称：app_poweron_reconnet_start
 // 地址：0x40ac8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isMobile、std::__cxx11::string::string 的调用。
+// 功能：Defaults::ResolveAutoClientConfiguration 依据配置的移动端标志、AWS_EXECUTION_ENV、AWS_REGION/AWS_DEFAULT_REGION 及传入 region 推导 auto 模式的默认区域与配置模式。
 // 名称：ResolveAutoClientConfiguration
 // 地址：0x382f30
 // 组件：libaws-cpp-sdk-core.so

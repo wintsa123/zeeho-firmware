@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + -0x80 处的函数指针间接调用。
+// 功能：调用 skcipher 实例内的自定义释放回调，释放整个实例结构。
 // 名称：crypto_skcipher_free_instance
 // 地址：0xc05080b8
 // 组件：Linux

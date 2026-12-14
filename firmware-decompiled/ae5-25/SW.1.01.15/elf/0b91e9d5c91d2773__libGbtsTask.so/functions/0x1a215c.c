@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x14 处的操作。
+// 功能：实现 CsrBtCmDmSyncClearPcmSlotFromTable：清理、释放相关资源或注销对象；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSyncClearPcmSlotFromTable
 // 地址：0x1a215c
 // 组件：libGbtsTask.so

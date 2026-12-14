@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl、QString::startsWith 的调用。
+// 功能：实现 resolved：处理相关业务逻辑；调用 QUrl::resolved、QUrl、FUN_41566780、operator_new、QString::startsWith，操作全局量 LAB_4156610e、LAB_41566204，根据条件分支处理，包含循环遍历。
 // 名称：resolved
 // 地址：0x415660f8
 // 组件：libQt5Core.so.5.3.2

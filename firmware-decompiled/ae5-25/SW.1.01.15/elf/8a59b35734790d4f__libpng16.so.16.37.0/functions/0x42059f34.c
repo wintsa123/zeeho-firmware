@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_error、FUN_42059e04、FUN_42057334、encoding，使用字符串 "color-map index out of range"，并访问全局量 DAT_4206be94，根据条件分支处理。
 // 名称：FUN_42059f34
 // 地址：0x42059f34
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：切取整数低 N 位的测试辅助函数：返回 *param_1 的低 param_2 位并把原值右移 param_2 位写回。
 // 名称：ChopLowBits
 // 地址：0xbd88e
 // 组件：libtesting-resources.so

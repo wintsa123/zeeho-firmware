@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：清理动作处理器全局循环链表：从哨兵出发逐节点 operator_delete 并返回哨兵地址；由 __aeabi_atexit 注册为表 0x2b2ac 的析构。
 // 名称：FUN_000138ea
 // 地址：0x138ea
 // 组件：ec_manager_service

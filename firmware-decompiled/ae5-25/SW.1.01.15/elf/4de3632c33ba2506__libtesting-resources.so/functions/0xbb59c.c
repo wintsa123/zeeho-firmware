@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：计算下一个随机种子：范围为 1..99999，越界时回绕到 1。
 // 名称：GetNextRandomSeed
 // 地址：0xbb59c
 // 组件：libtesting-resources.so

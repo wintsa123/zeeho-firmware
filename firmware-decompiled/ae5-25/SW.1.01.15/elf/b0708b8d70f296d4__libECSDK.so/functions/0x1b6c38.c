@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_init、ENGINE_get_RAND 的调用。
+// 功能：实现 RAND_set_rand_engine：设置、写入或发送数据；调用 ENGINE_init、ENGINE_get_RAND、ENGINE_finish、RAND_set_rand_method，操作全局量 DAT_00371204，根据条件分支处理，返回处理结果。
 // 名称：RAND_set_rand_engine
 // 地址：0x1b6c38
 // 组件：libECSDK.so

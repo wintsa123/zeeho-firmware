@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btPhoneMgr_pbap_test_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btPhoneMgr_pbap_test_connect、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_pbap_test_connect
 // 地址：0x48ad8
 // 组件：libbluetooth_service.so

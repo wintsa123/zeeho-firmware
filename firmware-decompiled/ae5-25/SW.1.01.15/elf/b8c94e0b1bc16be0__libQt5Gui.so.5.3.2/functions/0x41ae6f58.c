@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCursor::shape 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41ad6b32、QCursor、Qt::CursorShape、QCursor::shape，使用字符串 "QCursor(Qt::CursorShape("，并访问全局量 DAT_41bc6d0f，根据条件分支处理。
 // 名称：operator<<
 // 地址：0x41ae6f58
 // 组件：libQt5Gui.so.5.3.2

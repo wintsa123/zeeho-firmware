@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_reflect_period_single、SBORROW4 的调用。
+// 功能：计算单计数器版 fprop 的近期占比（分子/分母）
 // 名称：fprop_fraction_single
 // 地址：0xc052e854
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_time、fusion_reactor_dispatch_channel 的调用。
+// 功能：实现 dfb_surface_dispatch_update：解析输入并执行相应处理流程；调用 direct_clock_get_time、fusion_reactor_dispatch_channel，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_dispatch_update
 // 地址：0x574fc
 // 组件：libdirectfb-1.6.so.0.3.0

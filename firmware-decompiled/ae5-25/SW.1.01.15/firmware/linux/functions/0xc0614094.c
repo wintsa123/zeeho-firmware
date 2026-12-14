@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：在 MTD 坏块表中标记指定块为坏块：置位 BBT 位图、调用底层 block_markbad 回调，并把块偏移表项写成 0xffffffff。
 // 名称：mark_bbt_block_bad
 // 地址：0xc0614094
 // 组件：Linux

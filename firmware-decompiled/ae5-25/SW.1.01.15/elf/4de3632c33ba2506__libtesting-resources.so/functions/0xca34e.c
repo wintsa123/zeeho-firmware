@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__niter_wrap 对 insert_iterator<unordered_set<string>>：把容器指针与迭代器字段写入输出对象并返回该迭代器。
 // 名称：__niter_wrap<std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>
 // 地址：0xca34e
 // 组件：libtesting-resources.so

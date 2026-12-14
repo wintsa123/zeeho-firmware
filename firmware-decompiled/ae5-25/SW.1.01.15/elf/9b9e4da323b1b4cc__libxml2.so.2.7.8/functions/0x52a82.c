@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 htmlIsScriptAttribute：检查条件或比较数据并返回判断结果；调用 xmlStrEqual，操作全局量 DAT_000d3c14，根据条件分支处理，包含循环遍历。
 // 名称：htmlIsScriptAttribute
 // 地址：0x52a82
 // 组件：libxml2.so.2.7.8

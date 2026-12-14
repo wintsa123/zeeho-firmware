@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfAtDialSend：设置、写入或发送数据；调用 strlen、CsrPmemAlloc、CsrStrNCpyZero、memcpy、CsrStrDup，使用字符串 "AT+BLDN\r"，并访问全局量 DAT_00313b34，根据条件分支处理。
 // 名称：CsrBtHfAtDialSend
 // 地址：0x17e09c
 // 组件：libGbtsTask.so

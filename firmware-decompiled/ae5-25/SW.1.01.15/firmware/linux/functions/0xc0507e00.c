@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_first 的调用。
+// 功能：为 AEAD 场景启动 blkcipher walk：使用指定块大小，并从内部 AEAD tfm 读取 blocksize、ivsize 填充 walk 状态。
 // 名称：blkcipher_aead_walk_virt_block
 // 地址：0xc0507e00
 // 组件：Linux

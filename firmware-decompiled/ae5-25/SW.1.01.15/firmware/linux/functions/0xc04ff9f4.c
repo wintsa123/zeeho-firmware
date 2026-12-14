@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_task_permission、__memzero 的调用。
+// 功能：更新密钥内容：检查写权限与 INSTANTIATED 状态，写锁下调用 type->update 替换 payload，失败时恢复标志并返回错误。
 // 名称：key_update
 // 地址：0xc04ff9f4
 // 组件：Linux

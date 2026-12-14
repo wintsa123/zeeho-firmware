@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::rowsInserted、rowsInserted 的调用。
+// 功能：实现 endInsertRows：设置、写入或发送数据；调用 QAbstractItemModel::endInsertRows、FUN_41580e5a、QAbstractItemModelPrivate::rowsInserted、rowsInserted，返回处理结果。
 // 名称：endInsertRows
 // 地址：0x4157f2f8
 // 组件：libQt5Core.so.5.3.2

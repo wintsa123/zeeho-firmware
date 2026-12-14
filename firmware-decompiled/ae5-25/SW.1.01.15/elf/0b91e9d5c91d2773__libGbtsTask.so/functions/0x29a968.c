@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、CsrThreadCreate 的调用。
+// 功能：实现 CsrSched：处理相关业务逻辑；调用 builtin_strncpy、CsrThreadCreate、CsrPanic、CsrEventSet、CsrEventWait，使用字符串 "sched-x"，并访问全局量 LAB_0029aa06，根据条件分支处理。
 // 名称：CsrSched
 // 地址：0x29a968
 // 组件：libGbtsTask.so

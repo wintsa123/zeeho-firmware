@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_mknod 的调用。
+// 功能：目录创建回调：以 mode|0x4000 调用 yaffs_mknod 创建 YAFFS 目录对象。
 // 名称：yaffs_mkdir
 // 地址：0xc04f0344
 // 组件：Linux

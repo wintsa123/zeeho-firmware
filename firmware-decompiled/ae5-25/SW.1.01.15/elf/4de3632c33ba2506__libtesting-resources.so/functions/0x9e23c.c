@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::mutex::lock。
+// 功能：互斥锁加锁封装：在运行标志为真时调用 pthread_mutex_lock 并返回其结果。
 // 名称：FUN_0009e23c
 // 地址：0x9e23c
 // 组件：libtesting-resources.so

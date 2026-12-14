@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_retrieve、OBJ_bsearch_ 的调用。
+// 功能：实现 OBJ_ln2nid：处理相关业务逻辑；调用 lh_retrieve、OBJ_bsearch_，操作全局量 DAT_00372764、DAT_002d60c4，根据条件分支处理，返回处理结果。
 // 名称：OBJ_ln2nid
 // 地址：0x1c0600
 // 组件：libECSDK.so

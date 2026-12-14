@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_find_in_range_node、printk 的调用。
+// 功能：memblock_find_in_range_node 的简化包装：使用 NUMA_NO_NODE 与 flags=0，在 [start,end) 内按 align 查找 size 字节空闲区。
 // 名称：memblock_find_in_range
 // 地址：0xc0485718
 // 组件：Linux

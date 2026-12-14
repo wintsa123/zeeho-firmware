@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：实现 getSubtitleAttribute：查询、读取或获取所需数据；调用 QFunnyPlayerSessionPrivate::getSubtitleAttribute、QMessageLogger::debug、s，使用字符串 "void QFunnyPlayerSessionPrivate::getSubtitleA…"，根据条件分支处理，返回处理结果。
 // 名称：getSubtitleAttribute
 // 地址：0x1b110
 // 组件：libfunnyutil.so.1.0.0

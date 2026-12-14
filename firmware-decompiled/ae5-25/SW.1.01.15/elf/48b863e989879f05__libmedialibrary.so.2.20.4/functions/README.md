@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 270 · 未确认 61 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 270 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x18d74 → 0x18d76 → 0x18d7a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16e6c → 0x16e98 → 0x16f60 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -122,37 +122,37 @@
 | [0x16d08](0x16d08.c) | `<EXTERNAL>::sprintf` | 通过过程链接表转发对 sprintf 的调用。 | 已注释 | — |
 | [0x16d14](0x16d14.c) | `media_library::MediaLibDBImpl::~MediaLibDBImpl` | 通过过程链接表转发对 media\_library::MediaLibDBImpl::\~MediaLibDBImpl 的调用。 | 已注释 | — |
 | [0x16d20](0x16d20.c) | `db_playlist_add_or_update` | 通过过程链接表转发对 db\_playlist\_add\_or\_update 的调用。 | 已注释 | — |
-| [0x16d2c](0x16d2c.c) | `entry` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x16d2c](0x16d2c.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 std::ios\_base::Init::Init、\_\_aeabi\_atexit，操作全局量 DAT\_0002f245、DAT\_0002f240。 | 已确认（静态）、重点复核 | — |
 | [0x16d64](0x16d64.c) | `FUN_00016d64` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16d88](0x16d88.c) | `FUN_00016d88` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16db4](0x16db4.c) | `FUN_00016db4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16de8](0x16de8.c) | `_FINI_0` | ELF 退出清理，0x2f244 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16cf0 调用 \_\_cxa\_finalize，再调用 0x16d88 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16e28](0x16e28.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16e2c](0x16e2c.c) | `FUN_00016e2c` | 功能未能确认；可见对 atoi 的调用。 | 待确认 | — |
-| [0x16e3c](0x16e3c.c) | `FUN_00016e3c` | 功能未能确认；可见对 \_\_assert\_fail、strcpy 的调用。 | 待确认 | — |
-| [0x16e6c](0x16e6c.c) | `db_close` | 功能未能确认；可见对 \_\_assert\_fail、sqlite3\_close 的调用。 | 待确认 | — |
-| [0x16e98](0x16e98.c) | `db_get_version` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x16f60](0x16f60.c) | `db_set_version` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x17048](0x17048.c) | `db_open` | 功能未能确认；可见对 sqlite3\_open、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x172d4](0x172d4.c) | `db_add_item` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x174cc](0x174cc.c) | `db_remove_item` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x175a4](0x175a4.c) | `db_update_item` | 功能未能确认；可见对 \_\_android\_log\_print、snprintf 的调用。 | 待确认 | — |
-| [0x17778](0x17778.c) | `db_select_by_collection_type` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x179d0](0x179d0.c) | `db_select` | 功能未能确认；可见对 \_\_android\_log\_print、snprintf 的调用。 | 待确认 | — |
-| [0x17e88](0x17e88.c) | `db_select_by_media_type` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x17f5c](0x17f5c.c) | `db_select_by_Id` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18048](0x18048.c) | `db_scan` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x181f4](0x181f4.c) | `db_get_item_count` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x182d0](0x182d0.c) | `db_attr_get_file_count` | 功能未能确认；可见对 opendir、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18344](0x18344.c) | `db_attr_get_file_size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18384](0x18384.c) | `FUN_00018384` | 功能未能确认；可见对 atoi 的调用。 | 待确认 | — |
-| [0x18394](0x18394.c) | `db_playlist_create_table` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18480](0x18480.c) | `db_playlist_remove` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18550](0x18550.c) | `db_playlist_update` | 功能未能确认；可见对 \_\_android\_log\_print、sprintf 的调用。 | 待确认 | — |
-| [0x1881c](0x1881c.c) | `db_playlist_add_or_update` | 功能未能确认；可见对 \_\_android\_log\_print、strcat 的调用。 | 待确认 | — |
-| [0x18ae8](0x18ae8.c) | `db_playlist_select` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18bb4](0x18bb4.c) | `db_playlist_scan` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x18c9c](0x18c9c.c) | `db_playlist_get_count` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x16e2c](0x16e2c.c) | `FUN_00016e2c` | 内部函数：作为内部辅助例程执行数据处理；调用 atoi，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16e3c](0x16e3c.c) | `FUN_00016e3c` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail、db\_get\_Version\_Callback、strcpy，使用字符串 "para"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16e6c](0x16e6c.c) | `db_close` | 实现 db\_close：中止执行流程或报告断言失败；调用 \_\_assert\_fail、sqlite3\_close，使用字符串 "db"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16e98](0x16e98.c) | `db_get_version` | 实现 db\_get\_version：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、strcat，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16f60](0x16f60.c) | `db_set_version` | 实现 db\_set\_version：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB\_00016f76，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17048](0x17048.c) | `db_open` | 实现 db\_open：中止执行流程或报告断言失败；调用 sqlite3\_open、\_\_android\_log\_print、sqlite3\_extended\_result\_codes、malloc、memset，使用字符串 "database"，并访问全局量 DAT\_0002eb50，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x172d4](0x172d4.c) | `db_add_item` | 实现 db\_add\_item：中止执行流程或报告断言失败；调用 \_\_assert\_fail、\_\_android\_log\_print、malloc、memset、strcat，使用字符串 "db"，并访问全局量 LAB\_000172f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x174cc](0x174cc.c) | `db_remove_item` | 实现 db\_remove\_item：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x175a4](0x175a4.c) | `db_update_item` | 实现 db\_update\_item：中止执行流程或报告断言失败；调用 malloc、\_\_android\_log\_print、memset、snprintf、strcat，使用字符串 "db"，并访问全局量 DAT\_0002ebc0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17778](0x17778.c) | `db_select_by_collection_type` | 实现 db\_select\_by\_collection\_type：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB\_0001779a，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x179d0](0x179d0.c) | `db_select` | 实现 db\_select：中止执行流程或报告断言失败；调用 malloc、\_\_android\_log\_print、memset、snprintf、\_\_assert\_fail，使用字符串 "db"，并访问全局量 LAB\_000179f8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x17e88](0x17e88.c) | `db_select_by_media_type` | 实现 db\_select\_by\_media\_type：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17f5c](0x17f5c.c) | `db_select_by_Id` | 实现 db\_select\_by\_Id：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB\_00017f9e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18048](0x18048.c) | `db_scan` | 实现 db\_scan：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB\_0001806c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x181f4](0x181f4.c) | `db_get_item_count` | 实现 db\_get\_item\_count：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、snprintf，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x182d0](0x182d0.c) | `db_attr_get_file_count` | 实现 db\_attr\_get\_file\_count：检查条件或比较数据并返回判断结果；调用 opendir、\_\_android\_log\_print、readdir64、strstr、closedir，使用字符串 "databaseAttrbute"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x18344](0x18344.c) | `db_attr_get_file_size` | 实现 db\_attr\_get\_file\_size：检查条件或比较数据并返回判断结果；调用 FUN\_0001b3ec、\_\_android\_log\_print，使用字符串 "databaseAttrbute"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18384](0x18384.c) | `FUN_00018384` | 内部函数：作为内部辅助例程执行数据处理；调用 atoi，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18394](0x18394.c) | `db_playlist_create_table` | 实现 db\_playlist\_create\_table：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、sprintf，使用字符串 "db"，并访问全局量 DAT\_0002ec54，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18480](0x18480.c) | `db_playlist_remove` | 实现 db\_playlist\_remove：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、sprintf，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18550](0x18550.c) | `db_playlist_update` | 实现 db\_playlist\_update：中止执行流程或报告断言失败；调用 \_\_android\_log\_print、malloc、sprintf、memset、strcat，使用字符串 "db"，并访问全局量 DAT\_0002ec30，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1881c](0x1881c.c) | `db_playlist_add_or_update` | 实现 db\_playlist\_add\_or\_update：中止执行流程或报告断言失败；调用 malloc、memset、\_\_android\_log\_print、free、strcat，使用字符串 "db"，并访问全局量 LAB\_0001883c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18ae8](0x18ae8.c) | `db_playlist_select` | 实现 db\_playlist\_select：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、sprintf，使用字符串 "db"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18bb4](0x18bb4.c) | `db_playlist_scan` | 实现 db\_playlist\_scan：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、sprintf，使用字符串 "db"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18c9c](0x18c9c.c) | `db_playlist_get_count` | 实现 db\_playlist\_get\_count：中止执行流程或报告断言失败；调用 \_\_assert\_fail、malloc、\_\_android\_log\_print、memset、sprintf，使用字符串 "db"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18d74](0x18d74.c) | `media_library::MediaItemImpl::~MediaItemImpl` | 析构 MediaItemImpl 对象。 | 已注释 | — |
 | [0x18d76](0x18d76.c) | `media_library::MediaItemImpl::getMask` | MediaItemImpl：读取 Mask。 | 已注释 | — |
 | [0x18d7a](0x18d7a.c) | `media_library::MediaItemImpl::getId` | MediaItemImpl：读取 Id。 | 已注释 | — |
@@ -195,8 +195,8 @@
 | [0x18e54](0x18e54.c) | `media_library::iAP2PlaylistGroupImpl::getCount` | iAP2PlaylistGroupImpl：读取 数量。 | 已注释 | — |
 | [0x18e58](0x18e58.c) | `media_library::iAP2MediaItemGroupImpl::getCount` | iAP2MediaItemGroupImpl：读取 数量。 | 已注释 | — |
 | [0x18e5c](0x18e5c.c) | `media_library::MediaLibDBImpl::~MediaLibDBImpl` | 析构 MediaLibDBImpl 对象。 | 已注释 | — |
-| [0x18e5e](0x18e5e.c) | `FUN_00018e5e` | 功能未能确认。 | 待确认 | — |
-| [0x18e86](0x18e86.c) | `FUN_00018e86` | 功能未能确认。 | 待确认 | — |
+| [0x18e5e](0x18e5e.c) | `FUN_00018e5e` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffffffff。 | 已确认（静态）、重点复核 | — |
+| [0x18e86](0x18e86.c) | `FUN_00018e86` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18eae](0x18eae.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x18eb0](0x18eb0.c) | `media_library::MediaItemImpl::~MediaItemImpl` | 析构 MediaItemImpl 对象。 | 已注释 | — |
 | [0x18ebc](0x18ebc.c) | `media_library::iAP2MediaPlaylistImpl::~iAP2MediaPlaylistImpl` | 析构 iAP2MediaPlaylistImpl 对象。 | 已注释 | — |
@@ -204,8 +204,8 @@
 | [0x18eda](0x18eda.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr_inplace` | 析构 \_Sp\_counted\_ptr\_inplace 对象。 | 已注释 | — |
 | [0x18ee8](0x18ee8.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr\_inplace：查询对象的删除器。 | 已注释 | — |
 | [0x18f20](0x18f20.c) | `media_library::MediaLibDBManagerImpl::setImpactOfFileSizeConditions` | MediaLibDBManagerImpl：设置 ImpactOfFileSizeConditions。 | 已注释 | — |
-| [0x190cc](0x190cc.c) | `media_library::MediaLibDBImpl::open` | 功能未能确认；可见对 db\_open、db\_playlist\_create\_table 的调用。 | 待确认 | — |
-| [0x19128](0x19128.c) | `media_library::MediaLibDBImpl::close` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x190cc](0x190cc.c) | `media_library::MediaLibDBImpl::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 media\_library::MediaLibDBImpl::open、db\_open、db\_playlist\_create\_table、db\_get\_item\_count、db\_playlist\_get\_count，使用字符串 "mediaLibraryDB"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19128](0x19128.c) | `media_library::MediaLibDBImpl::close` | 实现 close：清理、释放相关资源或注销对象；调用 media\_library::MediaLibDBImpl::close，操作全局量 LAB\_00016a04，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19130](0x19130.c) | `media_library::MediaLibDBImpl::getVersion` | MediaLibDBImpl：读取 Version。 | 已注释 | — |
 | [0x1914a](0x1914a.c) | `media_library::MediaLibDBImpl::setVersion` | MediaLibDBImpl：设置 Version。 | 已注释 | — |
 | [0x19154](0x19154.c) | `media_library::MediaLibDBImpl::addMediaItem` | MediaLibDBImpl：添加 MediaItem。 | 已注释 | — |
@@ -216,73 +216,73 @@
 | [0x19350](0x19350.c) | `media_library::MediaLibDBImpl::updatePlaylist` | MediaLibDBImpl：更新 Playlist。 | 已注释 | — |
 | [0x19390](0x19390.c) | `media_library::MediaLibDBManagerImpl::setDBFileMaxNum` | MediaLibDBManagerImpl：设置 DBFileMaxNum。 | 已注释 | — |
 | [0x193c4](0x193c4.c) | `media_library::MediaLibDBManagerImpl::setDBFileMaxSize` | MediaLibDBManagerImpl：设置 DBFileMaxSize。 | 已注释 | — |
-| [0x193f8](0x193f8.c) | `media_library::MediaLibDBImpl::destoryMediaItemGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019438） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
-| [0x19454](0x19454.c) | `media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019494） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
-| [0x194b0](0x194b0.c) | `media_library::MediaLibDBImpl::destoryPlaylistGroup` | 功能未能确认；可见对 \_\_assert\_fail、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000194f0） .text Thumb，入口 ldr r3, \[pc, #0x44\]。核对间接跳转目标及返回寄存器 |
+| [0x193f8](0x193f8.c) | `media_library::MediaLibDBImpl::destoryMediaItemGroup` | 实现 destoryMediaItemGroup：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBImpl::destoryMediaItemGroup、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "itrmGroupImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019438） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0x19454](0x19454.c) | `media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup` | 实现 destoryMediaItemCollectionGroup：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBImpl::destoryMediaItemCollectionGroup、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "GroupImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019494） .text Thumb，入口 ldr r3, \[pc, #0x40\]。核对间接跳转目标及返回寄存器 |
+| [0x194b0](0x194b0.c) | `media_library::MediaLibDBImpl::destoryPlaylistGroup` | 实现 destoryPlaylistGroup：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBImpl::destoryPlaylistGroup、\_\_assert\_fail、\_\_dynamic\_cast，使用字符串 "group"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000194f0） .text Thumb，入口 ldr r3, \[pc, #0x44\]。核对间接跳转目标及返回寄存器 |
 | [0x19510](0x19510.c) | `media_library::MediaLibDBManagerImpl::setDBDirPath` | MediaLibDBManagerImpl：设置 DBDirPath。 | 已注释 | — |
-| [0x19540](0x19540.c) | `FUN_00019540` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
+| [0x19540](0x19540.c) | `FUN_00019540` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars、std::\_\_throw\_logic\_error，使用字符串 "basic\_string::\_M\_construct null not valid"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x19594](0x19594.c) | `media_library::iAP2MediaItemGroupImpl::getMediaItem` | iAP2MediaItemGroupImpl：读取 MediaItem。 | 已注释 | — |
 | [0x195bc](0x195bc.c) | `media_library::MediaCollectionGroupImpl::getCollectionName` | MediaCollectionGroupImpl：读取 CollectionName。 | 已注释 | — |
 | [0x195e4](0x195e4.c) | `media_library::MediaCollectionGroupImpl::getCollectionNameId` | MediaCollectionGroupImpl：读取 CollectionNameId。 | 已注释 | — |
 | [0x19612](0x19612.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr\_inplace：释放受管理的资源。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019618） .text Thumb，入口 ldr r3, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x1961c](0x1961c.c) | `FUN_0001961c` | 功能未能确认；可见对 \_\_assert\_fail、sqlite3\_mprintf 的调用。 | 待确认 | — |
-| [0x196ec](0x196ec.c) | `media_library::playlistValueToStringCallback` | 功能未能确认；可见对 \_\_assert\_fail、sprintf 的调用。 | 待确认 | — |
-| [0x198b0](0x198b0.c) | `media_library::valueToString` | 功能未能确认；可见对 \_\_assert\_fail、sprintf 的调用。 | 待确认 | — |
+| [0x1961c](0x1961c.c) | `FUN_0001961c` | 内部函数：中止执行流程或报告断言失败；调用 \_\_assert\_fail、media\_library::formateString、sqlite3\_mprintf、sqlite3\_free，使用字符串 "dest"，并访问全局量 DAT\_0001ccc3，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x196ec](0x196ec.c) | `media_library::playlistValueToStringCallback` | 实现 playlistValueToStringCallback：中止执行流程或报告断言失败；调用 media\_library::playlistValueToStringCallback、\_\_assert\_fail、FUN\_0001961c、sprintf、strcat，使用字符串 "playlist"，并访问全局量 LAB\_00019710，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x198b0](0x198b0.c) | `media_library::valueToString` | 实现 valueToString：中止执行流程或报告断言失败；调用 media\_library::valueToString、\_\_assert\_fail、FUN\_0001961c、sprintf，使用字符串 "mediaItem"，并访问全局量 LAB\_000198c8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x19b0c](0x19b0c.c) | `std::_Sp_counted_ptr_inplace<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr\_inplace：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x19b10](0x19b10.c) | `media_library::PlaylistImpl::PlaylistImpl` | 构造 PlaylistImpl 对象。 | 已注释 | — |
 | [0x19be8](0x19be8.c) | `media_library::iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl` | 构造 iAP2MediaItemGroupImpl 对象。 | 已注释 | — |
-| [0x19c14](0x19c14.c) | `media_library::MediaLibDBImpl::selectMediaItemByCollectionType` | 功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select 的调用。 | 待确认 | — |
-| [0x19c94](0x19c94.c) | `media_library::MediaLibDBImpl::selectMediaItemByCollectionType` | 功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select\_by\_collection\_type 的调用。 | 待确认 | — |
-| [0x19d0c](0x19d0c.c) | `media_library::MediaLibDBImpl::selectMediaItemByMediaType` | 功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select 的调用。 | 待确认 | — |
-| [0x19d80](0x19d80.c) | `media_library::MediaLibDBImpl::selectMediaItemByMediaItemId` | 功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select\_by\_Id 的调用。 | 待确认 | — |
+| [0x19c14](0x19c14.c) | `media_library::MediaLibDBImpl::selectMediaItemByCollectionType` | 实现 selectMediaItemByCollectionType：查询、读取或获取所需数据；调用 media\_library::MediaLibDBImpl::selectMediaItemByCollectionType、operator\_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select、\_\_android\_log\_print，使用字符串 "mediaLibraryDB"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19c94](0x19c94.c) | `media_library::MediaLibDBImpl::selectMediaItemByCollectionType` | 实现 selectMediaItemByCollectionType：查询、读取或获取所需数据；调用 media\_library::MediaLibDBImpl::selectMediaItemByCollectionType、operator\_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select\_by\_collection\_type、\_\_android\_log\_print，使用字符串 "mediaLibraryDB"，根据条件分支处理，返回… | 已确认（静态）、重点复核 | — |
+| [0x19d0c](0x19d0c.c) | `media_library::MediaLibDBImpl::selectMediaItemByMediaType` | 实现 selectMediaItemByMediaType：查询、读取或获取所需数据；调用 media\_library::MediaLibDBImpl::selectMediaItemByMediaType、operator\_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select、\_\_android\_log\_print，使用字符串 "mediaLibraryDB"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19d80](0x19d80.c) | `media_library::MediaLibDBImpl::selectMediaItemByMediaItemId` | 实现 selectMediaItemByMediaItemId：查询、读取或获取所需数据；调用 media\_library::MediaLibDBImpl::selectMediaItemByMediaItemId、operator\_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db\_select\_by\_Id、\_\_android\_log\_print，使用字符串 "mediaLibraryDB"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19df8](0x19df8.c) | `media_library::MediaLibDBImpl::scanMediaItem` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x19e40](0x19e40.c) | `media_library::MediaCollectionGroupImpl::MediaCollectionGroupImpl` | 构造 MediaCollectionGroupImpl 对象。 | 已注释 | — |
 | [0x19e78](0x19e78.c) | `media_library::MediaItemImpl::MediaItemImpl` | 构造 MediaItemImpl 对象。 | 已注释 | — |
 | [0x19fe0](0x19fe0.c) | `media_library::iAP2MediaPlaylistImpl::iAP2MediaPlaylistImpl` | 构造 iAP2MediaPlaylistImpl 对象。 | 已注释 | — |
 | [0x1a050](0x1a050.c) | `media_library::iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl` | 构造 iAP2PlaylistGroupImpl 对象。 | 已注释 | — |
-| [0x1a07c](0x1a07c.c) | `media_library::MediaLibDBImpl::selectPlaylist` | 功能未能确认；可见对 iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db\_playlist\_select 的调用。 | 待确认 | — |
-| [0x1a0d4](0x1a0d4.c) | `media_library::MediaLibDBImpl::scanPlaylist` | 功能未能确认；可见对 iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db\_playlist\_scan 的调用。 | 待确认 | — |
+| [0x1a07c](0x1a07c.c) | `media_library::MediaLibDBImpl::selectPlaylist` | 实现 selectPlaylist：查询、读取或获取所需数据；调用 media\_library::MediaLibDBImpl::selectPlaylist、operator\_new、iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db\_playlist\_select，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0d4](0x1a0d4.c) | `media_library::MediaLibDBImpl::scanPlaylist` | 实现 scanPlaylist：解析输入并执行相应处理流程；调用 media\_library::MediaLibDBImpl::scanPlaylist、operator\_new、iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db\_playlist\_scan，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a120](0x1a120.c) | `media_library::iAP2PlaylistGroupImpl::addPlaylistImpl` | iAP2PlaylistGroupImpl：添加 PlaylistImpl。 | 已注释 | — |
 | [0x1a1f8](0x1a1f8.c) | `media_library::MediaLibDBImpl::MediaLibDBImpl` | 构造 MediaLibDBImpl 对象。 | 已注释 | — |
 | [0x1a294](0x1a294.c) | `media_library::MediaLibDBImpl::getPath` | MediaLibDBImpl：读取 Path。 | 已注释 | — |
 | [0x1a298](0x1a298.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::~__shared_count` | 析构 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x1a314](0x1a314.c) | `media_library::PlaylistImpl::~PlaylistImpl` | 析构 PlaylistImpl 对象。 | 已注释 | — |
-| [0x1a32e](0x1a32e.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
+| [0x1a32e](0x1a32e.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;int\_const,media\_library::MediaItemImpl\*&gt;&gt;：处理相关业务逻辑；调用 \_M\_emplace\_unique&lt;std::pair&lt;int const, media\_library::MediaItemImpl\*&gt; &gt;、operator\_new、std::\_Rb\_tree\_decrement、operator\_delete、std::\_Rb\_tree\_insert\_and\_rebalance，操作全局量 LAB\_00… | 已确认（静态）、重点复核 | — |
 | [0x1a3c4](0x1a3c4.c) | `media_library::iAP2MediaItemGroupImpl::addMediaItem` | iAP2MediaItemGroupImpl：添加 MediaItem。 | 已注释 | — |
-| [0x1a434](0x1a434.c) | `media_library::selectCallback` | 功能未能确认；可见对 \_\_assert\_fail、MediaItemImpl::MediaItemImpl 的调用。 | 待确认 | — |
-| [0x1a488](0x1a488.c) | `media_library::scanTable` | 功能未能确认；可见对 \_\_assert\_fail、MediaItemImpl::MediaItemImpl 的调用。 | 待确认 | — |
-| [0x1a4f0](0x1a4f0.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x1a434](0x1a434.c) | `media_library::selectCallback` | 实现 selectCallback：中止执行流程或报告断言失败；调用 media\_library::selectCallback、\_\_assert\_fail、operator\_new、MediaItemImpl::MediaItemImpl、iAP2MediaItemGroupImpl::addMediaItem，使用字符串 "para"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a488](0x1a488.c) | `media_library::scanTable` | 实现 scanTable：中止执行流程或报告断言失败；调用 media\_library::scanTable、\_\_assert\_fail、operator\_new、MediaItemImpl::MediaItemImpl、iAP2MediaItemGroupImpl::addMediaItem，使用字符串 "m &lt; INT\_MAX"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1a4f0](0x1a4f0.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a510](0x1a510.c) | `media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl` | 析构 iAP2MediaItemGroupImpl 对象。 | 已注释 | — |
 | [0x1a570](0x1a570.c) | `media_library::iAP2MediaItemGroupImpl::~iAP2MediaItemGroupImpl` | 析构 iAP2MediaItemGroupImpl 对象。 | 已注释 | — |
-| [0x1a582](0x1a582.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x1a5a8](0x1a5a8.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x1a582](0x1a582.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 std::\_\_cxx11::string::\_M\_dispose、operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1a5a8](0x1a5a8.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a5c8](0x1a5c8.c) | `media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl` | 析构 MediaCollectionGroupImpl 对象。 | 已注释 | — |
 | [0x1a5f8](0x1a5f8.c) | `media_library::MediaCollectionGroupImpl::~MediaCollectionGroupImpl` | 析构 MediaCollectionGroupImpl 对象。 | 已注释 | — |
-| [0x1a60a](0x1a60a.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x1a6a6](0x1a6a6.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
+| [0x1a60a](0x1a60a.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>` | 实现 \_M\_insert\_unique&lt;std::pair&lt;unsigned\_int\_const,std::\_\_cxx11::string&gt;&gt;：设置、写入或发送数据；调用 \_M\_insert\_unique&lt;std::pair&lt;unsigned int const, std::\_\_cxx11::string &gt; &gt;、std::\_Rb\_tree\_decrement、operator\_new、std::\_\_cxx11::string::string、std::\_Rb\_tree\_insert\_and\_rebalanc… | 已确认（静态）、重点复核 | — |
+| [0x1a6a6](0x1a6a6.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>` | 实现 \_M\_insert\_unique&lt;std::pair&lt;unsigned\_int\_const,unsigned\_long\_long&gt;&gt;：设置、写入或发送数据；调用 \_M\_insert\_unique&lt;std::pair&lt;unsigned int const, unsigned long long&gt; &gt;、std::\_Rb\_tree\_decrement、operator\_new、std::\_Rb\_tree\_insert\_and\_rebalance，操作全局量 LAB\_0001a6e0、LAB\_0001a6ec，… | 已确认（静态）、重点复核 | — |
 | [0x1a740](0x1a740.c) | `media_library::MediaCollectionGroupImpl::addMediaItemGroup` | MediaCollectionGroupImpl：添加 MediaItemGroup。 | 已注释 | — |
-| [0x1a7f0](0x1a7f0.c) | `media_library::MediaLibDBImpl::selectMediaItemCollection` | 功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、MediaCollectionGroupImpl::MediaCollectionGroupImpl 的调用。 | 待确认 | — |
-| [0x1ab60](0x1ab60.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x1a7f0](0x1a7f0.c) | `media_library::MediaLibDBImpl::selectMediaItemCollection` | 实现 selectMediaItemCollection：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBImpl::selectMediaItemCollection、operator\_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、MediaCollectionGroupImpl::MediaCollectionGroupImpl、db\_scan，使用字符串 "mediaLibraryDB"，并访问全局量 LAB\_0… | 已确认（静态）、重点复核 | — |
+| [0x1ab60](0x1ab60.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ab80](0x1ab80.c) | `media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl` | 析构 iAP2PlaylistGroupImpl 对象。 | 已注释 | — |
 | [0x1abe8](0x1abe8.c) | `media_library::iAP2PlaylistGroupImpl::~iAP2PlaylistGroupImpl` | 析构 iAP2PlaylistGroupImpl 对象。 | 已注释 | — |
 | [0x1abfa](0x1abfa.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0x1ac24](0x1ac24.c) | `media_library::iAP2PlaylistGroupImpl::getPlaylist` | iAP2PlaylistGroupImpl：读取 Playlist。 | 已注释 | — |
 | [0x1ac42](0x1ac42.c) | `media_library::iAP2PlaylistGroupImpl::getItemIdCount` | iAP2PlaylistGroupImpl：读取 ItemIdCount。 | 已注释 | — |
 | [0x1ac60](0x1ac60.c) | `media_library::iAP2PlaylistGroupImpl::getItemIds` | iAP2PlaylistGroupImpl：读取 ItemIds。 | 已注释 | — |
-| [0x1ac7e](0x1ac7e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x1ac7e](0x1ac7e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 std::\_\_cxx11::string::\_M\_dispose、operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1aca4](0x1aca4.c) | `media_library::MediaLibDBManagerImpl::MediaLibDBManagerImpl` | 构造 MediaLibDBManagerImpl 对象。 | 已注释 | — |
 | [0x1ad34](0x1ad34.c) | `media_library::MediaLibDBManager::GetInstance` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x1ad52](0x1ad52.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase_aux` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x1ad74](0x1ad74.c) | `media_library::MediaLibDBManagerImpl::~MediaLibDBManagerImpl` | 析构 MediaLibDBManagerImpl 对象。 | 已注释 | — |
-| [0x1add0](0x1add0.c) | `media_library::MediaLibDBManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、MediaLibDBManagerImpl 的调用。 | 待确认 | — |
+| [0x1add0](0x1add0.c) | `media_library::MediaLibDBManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBManager::ReleaseInstance、\_\_dynamic\_cast、MediaLibDBManagerImpl::\~MediaLibDBManagerImpl、operator\_delete、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ae4c](0x1ae4c.c) | `std::operator<` | std：比较两个值的先后次序。 | 已注释 | — |
-| [0x1ae56](0x1ae56.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1aed4](0x1aed4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x1ae56](0x1ae56.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range` | 实现 equal\_range：检查条件或比较数据并返回判断结果；操作全局量 LAB\_0001aec4，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1aed4](0x1aed4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>` | 实现 \_M\_insert\_unique&lt;std::pair&lt;std::\_\_cxx11::string\_const,media\_library::MediaLibDB\*&gt;&gt;：设置、写入或发送数据；调用 std::pair&lt;std::\_\_cxx11::string const, media\_library::MediaLibDB\*&gt; &gt;、std::pair&lt;std::\_\_cxx11::string\_const,media\_library::MediaLibDB\*&gt;&gt;、std::\_Rb\_tree\_decrement… | 已确认（静态）、重点复核 | — |
 | [0x1af96](0x1af96.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
-| [0x1afd0](0x1afd0.c) | `media_library::MediaLibDBManagerImpl::releaseDBInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、MediaLibDBImpl::getPath 的调用。 | 待确认 | — |
+| [0x1afd0](0x1afd0.c) | `media_library::MediaLibDBManagerImpl::releaseDBInstance` | 实现 releaseDBInstance：中止执行流程或报告断言失败；调用 media\_library::MediaLibDBManagerImpl::releaseDBInstance、\_\_dynamic\_cast、MediaLibDBImpl::getPath、FUN\_00019540、find，使用字符串 "db"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1b0bc](0x1b0bc.c) | `media_library::MediaLibDBManagerImpl::getDBInstance` | MediaLibDBManagerImpl：读取 DBInstance。 | 已注释 | — |
 | [0x1b260](0x1b260.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<media_library::iAP2MediaPlaylistImpl,std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
-| [0x1b2b4](0x1b2b4.c) | `media_library::playlistSelectCallback` | 功能未能确认；可见对 \_\_assert\_fail、atoi 的调用。 | 待确认 | — |
-| [0x1b344](0x1b344.c) | `media_library::scanPlaylistTable` | 功能未能确认；可见对 \_\_assert\_fail、atoi 的调用。 | 待确认 | — |
-| [0x1b3ec](0x1b3ec.c) | `FUN_0001b3ec` | 功能未能确认；可见调用方 db\_attr\_get\_file\_size。 | 待确认 | — |
+| [0x1b2b4](0x1b2b4.c) | `media_library::playlistSelectCallback` | 实现 playlistSelectCallback：中止执行流程或报告断言失败；调用 media\_library::playlistSelectCallback、\_\_assert\_fail、std::allocator&lt;media\_library::iAP2MediaPlaylistImpl&gt;,char\*\*&amp;&gt;、atoi、operator\_new，使用字符串 "para"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b344](0x1b344.c) | `media_library::scanPlaylistTable` | 实现 scanPlaylistTable：中止执行流程或报告断言失败；调用 media\_library::scanPlaylistTable、\_\_assert\_fail、std::allocator&lt;media\_library::iAP2MediaPlaylistImpl&gt;,char\*\*&amp;&gt;、atoi、operator\_new，使用字符串 "m &lt; INT\_MAX"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b3ec](0x1b3ec.c) | `FUN_0001b3ec` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00016b28。 | 已确认（静态）、重点复核 | — |
 | [0x1b3f8](0x1b3f8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

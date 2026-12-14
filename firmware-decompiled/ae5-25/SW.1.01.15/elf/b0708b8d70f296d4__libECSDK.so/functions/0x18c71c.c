@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_RemoveElem、x_SetPos 的调用。
+// 功能：实现 RemoveChildElem：清理、释放相关资源或注销对象；调用 ECSDK_MARKUP::CMarkup::RemoveChildElem、x_RemoveElem、x_SetPos，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：RemoveChildElem
 // 地址：0x18c71c
 // 组件：libECSDK.so

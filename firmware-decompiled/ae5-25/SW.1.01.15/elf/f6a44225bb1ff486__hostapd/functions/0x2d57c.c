@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002a50e、Handshake、FUN_000297cc、malloc、FUN_0002e05c，使用字符串 "sending 1/2 msg of Group Key Handshake (TESTI…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002d57c
 // 地址：0x2d57c
 // 组件：hostapd

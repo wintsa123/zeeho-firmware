@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：调试检查 iov_iter 的内部一致性：核对当前数组索引/偏移是否与底层 pipe 或 bvec 的 head/tail 状态匹配，不一致时 printk 打印状态、warn_slowpath_null 告警并返回 0。
 // 名称：sanity
 // 地址：0xc0538d90
 // 组件：Linux

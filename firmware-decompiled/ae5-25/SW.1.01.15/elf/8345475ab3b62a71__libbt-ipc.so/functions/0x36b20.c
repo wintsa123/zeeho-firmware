@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_mic_is_muted、bw_debug 的调用。
+// 功能：查询麦克风是否处于静音状态，并将布尔结果写入输出参数。
 // 名称：BTPhoneMgr_isMicMute
 // 地址：0x36b20
 // 组件：libbt-ipc.so

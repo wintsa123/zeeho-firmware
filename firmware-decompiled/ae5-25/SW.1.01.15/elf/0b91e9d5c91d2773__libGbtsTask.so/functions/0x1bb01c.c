@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdcAttributeRangeReqSend 的调用。
+// 功能：实现 CsrBtBslSendCmSdcAttributeReq：设置、写入或发送数据；调用 block、CsrBtCmSdcAttributeRangeReqSend，操作全局量 DAT_00319058，读写参数对象字段。
 // 名称：CsrBtBslSendCmSdcAttributeReq
 // 地址：0x1bb01c
 // 组件：libGbtsTask.so

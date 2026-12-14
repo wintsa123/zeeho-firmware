@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoint、dev_pm_qos_update_request 的调用。
+// 功能：写入设备 resume latency 约束：解析整数后调用 dev_pm_qos_update_request 更新 latency 请求。
 // 名称：pm_qos_resume_latency_store
 // 地址：0xc058939c
 // 组件：Linux

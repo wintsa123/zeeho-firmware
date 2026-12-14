@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 bt_vendor_cbacks + 0xc 处的函数指针间接调用。
+// 功能：实现 hw_lpm_ctrl_cback：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x00016ee6，反编译提示：通过 bt_vendor_cbacks + 0xc 处的函数指针间接调用。
 // 名称：hw_lpm_ctrl_cback
 // 地址：0x16ec0
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、__android_log_print 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 service_utils::AccThread::start、pthread_attr_init、__android_log_print、pthread_attr_setschedparam、pthread_attr_setschedpolicy，操作全局量 DAT_00012338，根据条件分支处理，返回处理结果。
 // 名称：start
 // 地址：0x11d78
 // 组件：libwork_queue.so.2.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析或校验 CRL 条目：调用 CRL 辅助函数并检查返回值，将解析结果写入 CRL 对象；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005357f0
 // 地址：0x5357f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_count_timer、free_polling_timer 的调用。
+// 功能：实现 rtk_parse_cleanup：清理、释放相关资源或注销对象；调用 FUN_0001f620、free_count_timer、free_polling_timer、flush_connection_hash、flush_profile_hash，使用字符串 "rtk_profile_cleanup"。
 // 名称：rtk_parse_cleanup
 // 地址：0x22f4c
 // 组件：librtkvnd.so

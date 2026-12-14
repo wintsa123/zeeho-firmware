@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 int_sqrt 的调用。
+// 功能：判断非活动链表是否过低：比较 anon/file 非活动与活动页数量，结合 sc->nid 比例与 int_sqrt 调整。
 // 名称：inactive_list_is_low
 // 地址：0xc046d6a8
 // 组件：Linux

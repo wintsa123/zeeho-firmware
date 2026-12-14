@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 SetDispWin：设置、写入或发送数据；调用 BpDispControl::SetDispWin、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IDispControl"，返回处理结果。
 // 名称：SetDispWin
 // 地址：0x1ce2c
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取连接读端文件描述符
 // 名称：s2n_connection_get_read_fd
 // 地址：0x4a0e00
 // 组件：libaws-cpp-sdk-core.so

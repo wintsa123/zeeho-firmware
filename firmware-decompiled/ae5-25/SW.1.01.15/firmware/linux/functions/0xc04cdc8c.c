@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、kernfs_put_active 的调用。
+// 功能：kernfs 自定义 vma open 回调：从 vma->vm_file->private_data 取 kernfs_open_file，检查其 vm_ops 非空并对 of->kn 取 active 引用；存在 vm_ops->open 时调用它通知底层重新打开映射，最后释放 active 引用；任一前置条件不满足直接返回。
 // 名称：kernfs_vma_open
 // 地址：0xc04cdc8c
 // 组件：Linux

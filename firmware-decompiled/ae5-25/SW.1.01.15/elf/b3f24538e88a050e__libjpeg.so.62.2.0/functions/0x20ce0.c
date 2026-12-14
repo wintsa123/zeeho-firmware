@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_make_c_derived_tbl 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、jpeg_make_c_derived_tbl，操作全局量 LAB_000213b8_1、LAB_000214d4_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00020ce0
 // 地址：0x20ce0
 // 组件：libjpeg.so.62.2.0

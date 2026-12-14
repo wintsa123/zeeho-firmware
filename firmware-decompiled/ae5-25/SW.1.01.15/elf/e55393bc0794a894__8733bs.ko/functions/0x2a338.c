@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、rtw_reset_securitypriv 的调用。
+// 功能：实现 rtw_joinbss_event_prehandle：处理相关业务逻辑；调用 _rtw_memcmp、rtw_reset_securitypriv、mod_timer、rtw_mi_update_iface_status、__local_bh_enable_ip，使用字符串 "%s%sRTW: Can\'t find ptarget_wlan when joinbs…"，并访问全局量 LAB_0002a3b2，根据条件分支处理。
 // 名称：rtw_joinbss_event_prehandle
 // 地址：0x2a338
 // 组件：8733bs.ko

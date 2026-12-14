@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在RCU下按字典序遍历着Leaf/内部节点，返回下一个含有效路由的fib_alias，供/proc和路由dump使用。
 // 名称：leaf_walk_rcu
 // 地址：0xc067f1b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：读取报文传输层端口：按网络头偏移、传输头偏移与 IP 协议（TCP/UDP/其他）用 skb_copy_bits 读取端口字段并拼成 32 位值，失败返回 0。
 // 名称：__skb_flow_get_ports
 // 地址：0xc06228ac
 // 组件：Linux

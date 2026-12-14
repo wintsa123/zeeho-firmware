@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_unique 的调用。
+// 功能：实现 unique：处理相关业务逻辑；调用 Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult, Aws::S3::S3Error>、Aws::Utils::Outcome<Aws::S3::Model::GetObjectResult,Aws::S3::S3Error>、_M_unique。
 // 名称：unique
 // 地址：0x307e28
 // 组件：libaws-cpp-sdk-s3.so

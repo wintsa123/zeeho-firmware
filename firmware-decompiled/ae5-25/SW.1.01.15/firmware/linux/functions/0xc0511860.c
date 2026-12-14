@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_get_nstime、__udivsi3 的调用。
+// 功能：Jitterentropy 时间打乱：以当前纳秒时间与上下文状态异或后，按给定位宽计算掩码并返回混洗后的计时值，用于加入不可预测延迟。
 // 名称：jent_loop_shuffle
 // 地址：0xc0511860
 // 组件：Linux

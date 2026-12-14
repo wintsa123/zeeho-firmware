@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master 的调用。
+// 功能：实现 dfb_core_suspend：处理相关业务逻辑；调用 dfb_core_is_master，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_core_suspend
 // 地址：0x45f1c
 // 组件：libdirectfb-1.6.so.0.3.0

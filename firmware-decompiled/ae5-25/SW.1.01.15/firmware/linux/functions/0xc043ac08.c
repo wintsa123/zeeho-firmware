@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up 的调用。
+// 功能：percpu 读锁释放慢路径：递减当前 CPU 的 percpu 读者计数，若写者正在等待则调用 __wake_up 唤醒写者等待队列。
 // 名称：__percpu_up_read
 // 地址：0xc043ac08
 // 组件：Linux

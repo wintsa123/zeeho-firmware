@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CARRY4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 strlen、CARRY4、__libc_alloca_cutoff、malloc、mempcpy，使用字符串 "old == init_names"，并访问全局量 LAB_41df5800，按多分支选择处理路径。
 // 名称：FUN_41df5770
 // 地址：0x41df5770
 // 组件：libc-2.30.so

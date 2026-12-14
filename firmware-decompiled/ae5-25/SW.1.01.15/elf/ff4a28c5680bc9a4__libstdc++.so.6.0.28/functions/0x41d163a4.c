@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 equal、std::string::reserve 的调用。
+// 功能：实现 _M_extract_int<unsigned_long_long>：查询、读取或获取所需数据；调用 std::char_traits<wchar_t> > >::_M_extract_int<unsigned long long>、std::char_traits<wchar_t>>>:: _M_extract_int<unsigned_long_long>、operator、FUN_41d0b7b0、equal，操作全局量 LAB_41d16546、LAB_41d164be，根据条件分支处理，包含循…
 // 名称：_M_extract_int<unsigned_long_long>
 // 地址：0x41d163a4
 // 组件：libstdc++.so.6.0.28

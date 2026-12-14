@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::append、qHash 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001dac2、QByteArray::append、qHash、FUN_0001c0f8、__aeabi_uidivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00021876
 // 地址：0x21876
 // 组件：libqdirectfb.so

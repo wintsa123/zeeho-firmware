@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 param_1 偏移 0x124 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cbe7c、FUN_00020a34、FUN_0004307a，使用字符串 "WPA: AP mgmt_group_cipher 0x%x network profil…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cbeae
 // 地址：0xcbeae
 // 组件：wpa_supplicant

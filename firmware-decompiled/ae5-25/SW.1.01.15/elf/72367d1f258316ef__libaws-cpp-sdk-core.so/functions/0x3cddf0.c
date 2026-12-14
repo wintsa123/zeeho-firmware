@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：返回 std::string→std::string 的分配器在拷贝构造时应使用的分配器：调用分配器的 select_on_container_copy_construction。
 // 名称：select_on_container_copy_construction
 // 地址：0x3cddf0
 // 组件：libaws-cpp-sdk-core.so

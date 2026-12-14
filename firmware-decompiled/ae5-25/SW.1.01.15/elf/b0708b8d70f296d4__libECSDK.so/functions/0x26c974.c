@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_ext_pos、_M_seek 的调用。
+// 功能：实现 overflow：处理相关业务逻辑；调用 std::wfilebuf::overflow、_M_get_ext_pos、_M_seek、_M_convert_to_external，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：overflow
 // 地址：0x26c974
 // 组件：libECSDK.so

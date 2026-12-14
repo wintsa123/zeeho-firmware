@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::c_str 的调用。
+// 功能：跳过文件内容前 N-1 个字段并读取指定无符号整数字段，用于获取线程数。
 // 名称：FUN_000b6f38
 // 地址：0xb6f38
 // 组件：libtesting-resources.so

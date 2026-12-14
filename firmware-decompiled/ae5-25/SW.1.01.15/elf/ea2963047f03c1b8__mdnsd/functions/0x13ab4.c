@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、FUN_0003cd9c、FUN_00011e5e，使用字符串 "GetValueForIPv6addr: Not enough bytes for IPv…"，并访问全局量 LAB_00013aca，根据条件分支处理。
 // 名称：FUN_00013ab4
 // 地址：0x13ab4
 // 组件：mdnsd

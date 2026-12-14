@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strlen 的调用。
+// 功能：实现 rtnl_netem_set_delay_distribution：执行同步、等待或加解锁操作；调用 strstr、strlen、snprintf、fopen、calloc，使用字符串 "%s%s%s"，并访问全局量 DAT_00072628，根据条件分支处理。
 // 名称：rtnl_netem_set_delay_distribution
 // 地址：0x46f30
 // 组件：libnl-route-3.so.200.26.0

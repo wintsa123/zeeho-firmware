@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECContext::setMirrorLoop、Util::sleep 的调用。
+// 功能：实现 configMirror：处理相关业务逻辑；调用 CarbitECSDK::Mirror::configMirror、ECContext::setMirrorLoop、Util::sleep、sprintf、strlen，使用字符串 "tcp:%d"，并访问全局量 LAB_000f78b4，根据条件分支处理。
 // 名称：configMirror
 // 地址：0xf7868
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_target_reap_part_0、scsi_target_reap_ref_put 的调用。
+// 功能：释放 SCSI target 引用的入口，调用引用计数回收逻辑。
 // 名称：scsi_target_reap
 // 地址：0xc059cc1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QSharedPointer<SetupPage>> 写时复制扩容：detach 后分前后两段拷贝节点。
 // 名称：detach_helper_grow
 // 地址：0x65b2c
 // 组件：libsetupviews.so.1.0.0

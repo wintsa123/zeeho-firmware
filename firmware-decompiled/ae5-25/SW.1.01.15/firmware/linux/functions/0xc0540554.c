@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、bitmap_find_next_zero_area_off 的调用。
+// 功能：按 order 对齐的首次适配算法：对起始位向上对齐到 order 边界，再用 bitmap_find_next_zero_area_off 查找空闲区，返回对齐后起位。
 // 名称：gen_pool_first_fit_order_align
 // 地址：0xc0540554
 // 组件：Linux

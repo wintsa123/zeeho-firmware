@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_rwlock_tryrdlock：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420ffc30、__libc_fatal，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fa60a，根据条件分支处理。
 // 名称：pthread_rwlock_tryrdlock
 // 地址：0x420fa5dc
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断是否为 HTTP 伪首部名称：长度非 0 且首字符为冒号
 // 名称：aws_strutil_is_http_pseudo_header_name
 // 地址：0x450d90
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtl8733b_switch_chnl_and_set_bw：设置、写入或发送数据；调用 printk、ATOMIC_READ、rtw_halmac_set_bandwidth、s、config_phydm_switch_bandwidth_8733b，使用字符串 "%s%sRTW: [%s] bSwChnl=%d, ch=%d, bSetChnlBW=%…"，并访问全局量 LAB_000ae74c，根据条件分支处理。
 // 名称：rtl8733b_switch_chnl_and_set_bw
 // 地址：0xae6d4
 // 组件：8733bs.ko

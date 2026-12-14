@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FieldReferencingExpression、memcmp 的调用。
+// 功能：实现 FixForeignFieldsInField：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixForeignFieldsInField、FieldReferencingExpression、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp，使用字符串 "field_ref…
 // 名称：FixForeignFieldsInField
 // 地址：0x6ab44
 // 组件：libprotoc.so.8.0.0

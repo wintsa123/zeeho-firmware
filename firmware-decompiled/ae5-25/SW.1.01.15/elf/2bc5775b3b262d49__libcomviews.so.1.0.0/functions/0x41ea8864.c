@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：内部字符串编码入口：校验版本/纠错与 QR 类型，创建 QRinput，分段后交给编码核心。
 // 名称：FUN_41ea8864
 // 地址：0x41ea8864
 // 组件：libcomviews.so.1.0.0

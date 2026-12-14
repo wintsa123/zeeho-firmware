@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoDUMP_FrameEnd、gcoDUMP_Control 的调用。
+// 功能：实现 gcoDUMP_Destroy：清理、释放相关资源或注销对象；调用 gcoDUMP_FrameEnd、gcoDUMP_Control、gcoOS_Free，操作全局量 DAT_000554fc、DAT_0005549c，根据条件分支处理，读写参数对象字段。
 // 名称：gcoDUMP_Destroy
 // 地址：0x19a94
 // 组件：libGAL.so

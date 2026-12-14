@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_string、ip6_compressed_string 的调用。
+// 功能：把 struct sockaddr_in6 的 IPv6 地址与端口格式化输出，支持压缩与方括号
 // 名称：ip6_addr_string_sa
 // 地址：0xc0535050
 // 组件：Linux

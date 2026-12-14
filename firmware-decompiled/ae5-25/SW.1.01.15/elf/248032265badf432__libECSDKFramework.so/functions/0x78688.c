@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_append 的调用。
+// 功能：内部辅助函数，实现 JSON 字符串加引号与转义（相当于 valueToQuotedStringN）：输出以双引号包裹的 std::string，逐字节处理控制字符与反斜杠/引号转义，按标志决定保留 UTF-8 多字节还是转成 \u 形式。
 // 名称：FUN_00078688
 // 地址：0x78688
 // 组件：libECSDKFramework.so

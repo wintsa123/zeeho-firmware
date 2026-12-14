@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_UpdateScaling 的调用。
+// 功能：实现 UpdateScaling：设置、写入或发送数据；调用 dispctrl::DispControl::UpdateScaling、MID_DISP_UpdateScaling，返回处理结果。
 // 名称：UpdateScaling
 // 地址：0x20230
 // 组件：libdisp_service.so

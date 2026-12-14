@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_encoder_ctl、opus_encoder_get_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000343c0、FUN_00034408、opus_encoder_ctl、FUN_00031d98、opus_encoder_get_size，操作全局量 LAB_00031958_1、LAB_00034d18，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00034b14
 // 地址：0x34b14
 // 组件：libopus.so.0.5.3

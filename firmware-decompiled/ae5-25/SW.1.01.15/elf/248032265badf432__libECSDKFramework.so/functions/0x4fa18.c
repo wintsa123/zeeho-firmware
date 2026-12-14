@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、AEvent::setVariant 的调用。
+// 功能：构造 0x1500 夜间模式事件，以 isNightModeOn 布尔载荷上报。
 // 名称：uploadNightModeStatus
 // 地址：0x4fa18
 // 组件：libECSDKFramework.so

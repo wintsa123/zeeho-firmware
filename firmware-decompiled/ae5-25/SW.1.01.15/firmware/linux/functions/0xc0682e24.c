@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_pull_rcsum 的调用。
+// 功能：剥离隧道外层协议头：校验/拉取header长度，设置内层协议与校验和状态并scrub packet，返回错误或0。
 // 名称：__iptunnel_pull_header
 // 地址：0xc0682e24
 // 组件：Linux

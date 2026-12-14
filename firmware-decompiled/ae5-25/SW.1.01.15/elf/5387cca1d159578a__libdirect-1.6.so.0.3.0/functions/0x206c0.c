@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cancel 的调用。
+// 功能：实现 direct_thread_cancel：处理相关业务逻辑；调用 pthread_cancel，读写参数对象字段。
 // 名称：direct_thread_cancel
 // 地址：0x206c0
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：把 ARN 各字段按 arn:partition:service:region:account:resource 的格式拼接到字节缓冲区，前置校验缓冲区和字段有效性，空间不足时返回错误。
 // 名称：aws_byte_buf_append_resource_name
 // 地址：0x556e10
 // 组件：libaws-cpp-sdk-core.so

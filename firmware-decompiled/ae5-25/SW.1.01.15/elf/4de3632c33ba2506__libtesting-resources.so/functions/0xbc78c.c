@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::result、TestResult::Passed 的调用。
+// 功能：发送携带通过状态与测试耗时的 "event=TestEnd&..." 行。
 // 名称：OnTestEnd
 // 地址：0xbc78c
 // 组件：libtesting-resources.so

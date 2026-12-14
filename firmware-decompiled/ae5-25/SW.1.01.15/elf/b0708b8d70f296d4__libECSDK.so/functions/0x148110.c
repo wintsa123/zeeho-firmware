@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、mDNSPosixGetFDSet 的调用。
+// 功能：实现 mDNSPosixRunEventLoopOnce：解析输入并执行相应处理流程；调用 memcpy、mDNSPosixGetFDSet、select、mDNSPosixProcessFDSet、sigprocmask，操作全局量 DAT_0036d428、DAT_0036d4a8，根据条件分支处理，包含循环遍历。
 // 名称：mDNSPosixRunEventLoopOnce
 // 地址：0x148110
 // 组件：libECSDK.so

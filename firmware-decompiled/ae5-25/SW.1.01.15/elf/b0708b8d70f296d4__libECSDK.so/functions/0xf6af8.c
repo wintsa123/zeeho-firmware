@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、lambda 的调用。
+// 功能：实现 call_once<void(&)()>：处理相关业务逻辑；调用 block、__tls_get_addr、lambda、pthread_once、__throw_system_error，操作全局量 PTR_0032d308、PTR_0032d960，根据条件分支处理。
 // 名称：call_once<void(&)()>
 // 地址：0xf6af8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Unwind_GetRegionStart：初始化、分配或创建对象并建立所需关联；调用 thunk_FUN_420d9474，返回处理结果。
 // 名称：_Unwind_GetRegionStart
 // 地址：0x420d9784
 // 组件：libgcc_s.so.1

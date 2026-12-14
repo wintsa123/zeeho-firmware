@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：在自定义数组头部插入一个元素：确保容量后把现有元素整体后移，增加元素计数并复制新元素，容量不足时映射为错误 0x1b
 // 名称：FUN_0044d134
 // 地址：0x44d134
 // 组件：libaws-cpp-sdk-core.so

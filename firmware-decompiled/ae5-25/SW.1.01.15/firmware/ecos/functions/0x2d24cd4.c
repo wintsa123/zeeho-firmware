@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0xfff 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d24b6e、FUN_ram_02e6869e、FUN_ram_02d1cff4、FUN_ram_02d24372、FUN_ram_02d24bf8，使用字符串 "[ipc]:error cmd:%d or fun:%p invalid "，并访问全局量 LAB_ram_02d24d6c，根据条件分支处理。
 // 名称：FUN_ram_02d24cd4
 // 地址：0x2d24cd4
 // 组件：eCos

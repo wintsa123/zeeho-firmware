@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_realloc 的调用。
+// 功能：实现 SSL_CTX_use_serverinfo_ex：处理相关业务逻辑；调用 ERR_put_error、FUN_0003847c、CRYPTO_realloc、memcpy，使用字符串 "ssl/ssl_rsa.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_CTX_use_serverinfo_ex
 // 地址：0x39278
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[4] == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003dab8、FUN_0003db24、FUN_00042288、FUN_000427e4、FUN_0004264c，使用字符串 "%d of %d pages missing from overflow list sta…"，并访问全局量 LAB_00042872，根据条件分支处理。
 // 名称：FUN_0004284c
 // 地址：0x4284c
 // 组件：libsqlite3.so.0.8.6

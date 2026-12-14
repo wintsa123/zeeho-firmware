@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmDmSyncRenegotiateIndHandler：执行同步、等待或加解锁操作；调用 CsrCmnListSearch、CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSyncRenegotiateIndHandler
 // 地址：0x1a2c3c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_world、fusion_skirmish_init2 的调用。
+// 功能：实现 dfb_layer_context_init：初始化、分配或创建对象并建立所需关联；调用 dfb_core_world、fusion_skirmish_init2、fusion_object_destroy、fusion_vector_init、dfb_layer_id_translated，使用字符串 "Layer Context"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_layer_context_init
 // 地址：0x513e8
 // 组件：libdirectfb-1.6.so.0.3.0

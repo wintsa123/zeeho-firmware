@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::__cxx11::string::size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001d158a、std::__cxx11::string::c_str、std::__cxx11::string::size、FUN_001d1bb0、FUN_001914ce，使用字符串 "Error"，并访问全局量 LAB_001a00f8，根据条件分支处理。
 // 名称：FUN_001a006c
 // 地址：0x1a006c
 // 组件：libalibabacloud-oss-cpp-sdk.so

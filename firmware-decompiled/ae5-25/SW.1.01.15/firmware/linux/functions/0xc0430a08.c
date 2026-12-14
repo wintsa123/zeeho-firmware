@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、notifier_call_chain 的调用。
+// 功能：阻塞型通知链调用入口：获取读锁后执行通知链，释放读锁并返回通知结果。
 // 名称：blocking_notifier_call_chain
 // 地址：0xc0430a08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_002ae8e0、FUN_002ae902、unique_ptr。
 // 名称：FUN_002ae218
 // 地址：0x2ae218
 // 组件：libaws-cpp-sdk-s3.so

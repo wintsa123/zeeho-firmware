@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netif_receive_skb_core 的调用。
+// 功能：带 PF_MEMALLOC 保护的收包入口：若 skb->pfmemalloc 置位则为当前任务临时设置 PF_MEMALLOC 标志后调用 __netif_receive_skb_core(skb, true)，返回时恢复原线程标志，否则直接以 false 调用核心收包。
 // 名称：FUN_c06270de
 // 地址：0xc06270de
 // 组件：Linux

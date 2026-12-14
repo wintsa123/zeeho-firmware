@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__assert_fail 的调用。
+// 功能：实现 detectorNotifier：中止执行流程或报告断言失败；调用 service_utils::NetworkDetector::detectorNotifier、FUN_00016658、__android_log_print、__assert_fail、android::Mutex::lock，使用字符串 "NetworkDetector"，并访问全局量 LAB_00017662，按多分支选择处理路径。
 // 名称：detectorNotifier
 // 地址：0x172b8
 // 组件：libnetlink_detector.so.2.0.9

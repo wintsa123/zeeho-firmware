@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_del_dad_work、__local_bh_enable_ip 的调用。
+// 功能：中止地址的 DAD 流程：取消 DAD 工作，若地址未通过检测则删除，否则保留并发送状态通知，必要时创建替代临时地址。
 // 名称：addrconf_dad_stop
 // 地址：0xc06a0200
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_get_val、software_udf 的调用。
+// 功能：把寄存器值写入缓存原始字数组对应位置，值未变化时返回 1。
 // 名称：regcache_set_val
 // 地址：0xc058ec5c
 // 组件：Linux

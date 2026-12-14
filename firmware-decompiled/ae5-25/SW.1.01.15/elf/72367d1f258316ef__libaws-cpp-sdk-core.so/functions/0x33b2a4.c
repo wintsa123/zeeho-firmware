@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、Free 的调用。
+// 功能：释放 MonitoringInterface 的 unique_ptr 向量：非空时先析构其元素与向量本体，再调用 Aws::Free 送回内存池。
 // 名称：Delete<std::vector<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>,std::allocator<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>>>
 // 地址：0x33b2a4
 // 组件：libaws-cpp-sdk-core.so

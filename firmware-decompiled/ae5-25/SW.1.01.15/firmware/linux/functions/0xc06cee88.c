@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、qdisc_reset 的调用。
+// 功能：停用一个网络发送队列的 qdisc(dev_deactivate_queue 常量化实现，函数未保留符号名)：取 dev_queue 的 qdisc 指针，为空直接返回；否则增加 BH 禁用计数(0x200)，把该 qdisc 标记停用(flags/state 置位)，将队列 qdisc 指针替换为默认 empty/noop qdisc(&DAT_c082f7b0)，调用 qdisc_reset 重置清空该 qdisc 队列，最后 __local_bh_enable_ip 恢复软中断计数；用于设备重启或关闭时清空排队报文。
 // 名称：c06cee8c
 // 地址：0xc06cee88
 // 组件：Linux

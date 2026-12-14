@@ -9,7 +9,7 @@
     "external": 111,
     "entries": 622,
     "functions": 511,
-    "unconfirmed": 65,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1811,9 +1811,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20c24.c",
-      "sha256": "ba2856154b2f1209d8be57ee19ed9af49ebb1748e275dc53df636b656f8323ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6af7a58fcaadc3f0da6d87e29c3f6ab3f78921b5046f269297f321f45d87309",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"transport.channel.servertoclient\"；并访问全局量 DAT_0003a398"
     },
     {
       "address": "0x20c84",
@@ -1869,9 +1870,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::Atomic::add",
       "relative_path": "functions/0x20d4c.c",
-      "sha256": "f73c9c83eeb78e99bed9b22234a40409f6c7d893866a0a1001df745d8343aad1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "400cf32783a87c3916b441f88a3f629e3e08a0ba88d33040c8c50bacd9867dc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::Atomic::add；操作全局量 LAB_00020870；返回处理结果"
     },
     {
       "address": "0x20d56",
@@ -1900,13 +1902,14 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::taked",
       "relative_path": "functions/0x20d74.c",
-      "sha256": "eec8b633c74c758a69f96e0e54d52a647ae6f9c24cc70b4633131c74b0fa69db",
-      "unconfirmed": true,
+      "sha256": "ee52a17d63ef77c0663a7f623a26e593a5632a3892aadbafb61a4ed5cdb054aa",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00020d82）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对非连续块和共享尾段"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对非连续块和共享尾段",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::taked、RMTLogError；使用字符串 \"resource holder invaild\"；根据条件分支处理"
     },
     {
       "address": "0x20d84",
@@ -1925,13 +1928,14 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::untaked",
       "relative_path": "functions/0x20d8c.c",
-      "sha256": "d703532d651b18409d84457df9b6afa8f1e32e662d1cbc3bd2bae0e5f7b28ddd",
-      "unconfirmed": true,
+      "sha256": "f93821bcd71bc46141c35cd271a08476ac1a7053ef2286f3e0b77d04b5e0ca3c",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00020d9a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::untaked、RMTLogError；使用字符串 \"resource holder invaild\"；根据条件分支处理"
     },
     {
       "address": "0x20d9c",
@@ -1950,13 +1954,14 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::borrowed",
       "relative_path": "functions/0x20da4.c",
-      "sha256": "e887a6eadfffdfd20f2bae9d42ccaabb7c1ff9230ddc7941b5fff92cfa689247",
-      "unconfirmed": true,
+      "sha256": "561386ad85fcdee57c98df325de7fca8b01d61d3fc163b04c9bcf403395c6e8a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00020db2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::borrowed、RMTLogError；使用字符串 \"resource holder invaild\"；根据条件分支处理"
     },
     {
       "address": "0x20db4",
@@ -1975,13 +1980,14 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::unborrowed",
       "relative_path": "functions/0x20dbc.c",
-      "sha256": "1d87757ad4f8e5bccb8e82f04eabdc5b7091ca6e6f5a7ee7727c439b3346d170",
-      "unconfirmed": true,
+      "sha256": "a4eac371cac320936d5af4c58c3f4c421c553abf87bf87c40ea3009bd4278687",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00020dca）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::unborrowed、RMTLogError；使用字符串 \"resource holder invaild\"；根据条件分支处理"
     },
     {
       "address": "0x20dcc",
@@ -2000,13 +2006,14 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::action",
       "relative_path": "functions/0x20dd4.c",
-      "sha256": "e95a58aad7ea6a96551b3278992a83e1ceed35878f46a00d9ef98b2cd55be179",
-      "unconfirmed": true,
+      "sha256": "d39a0d91bca11d16814a27d24c25853aa2c04ec6f62e0f453fb646c4e87689da",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00020de2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #0xc]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::action、RMTLogError；使用字符串 \"resource holder invaild\"；根据条件分支处理"
     },
     {
       "address": "0x20de4",
@@ -2065,9 +2072,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::take",
       "relative_path": "functions/0x20e84.c",
-      "sha256": "14b1060240d6ac49b1960e4fde1b527d1f60b8640c67333ac7cd398f253fd4a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1b82c8e0ae774664f730005f92510fe6da4b95dfdcc51db29ab5c6c93a487c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::take、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"take\"；根据条件分支处理"
     },
     {
       "address": "0x20f6c",
@@ -2086,9 +2094,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::untake",
       "relative_path": "functions/0x20f74.c",
-      "sha256": "01dde5ef3c80908cbe83aecaa309f46e43d69fff3627c495a70f02d82c17bddc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16dced618cff7d5ac9bfef83c7f37c450c3c7791ec987946b3ca5b9f40f2a93d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::untake、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"untake\"；根据条件分支处理"
     },
     {
       "address": "0x2105c",
@@ -2107,9 +2116,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::borrow",
       "relative_path": "functions/0x21064.c",
-      "sha256": "f965fbc47261d0f71521d89f9ecd9f6bc4a03bc2af330482e86ee64263c8fd69",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a41792c437b6fe2076dba4aef5f55f412f5ebef6877221609b03ecd1bb6deaa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::borrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"borrow\"；根据条件分支处理"
     },
     {
       "address": "0x21124",
@@ -2128,9 +2138,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::unborrow",
       "relative_path": "functions/0x2112c.c",
-      "sha256": "4ca803318cb02a12eec312ee42b477b9e577022993f004a15749b273da83fb9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "282713fb6e4be3383046d02fcbc51a2ee72820815798d5d7368e7fc5d1cbee8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::unborrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"unborrow\"；根据条件分支处理"
     },
     {
       "address": "0x211ec",
@@ -2189,9 +2200,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceHolder::state",
       "relative_path": "functions/0x213e8.c",
-      "sha256": "5b81e7af855a58a06276571ffea64b39dc405edd8447a86a9ba2ee18ac6d7a36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "523e300876381b9dc6ff57565790448a61975c723b9e6962aa6e1e2def91c2c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceHolder::state、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、std::__cxx11::string::string；使用字符串 \"state\"；根据条件分支处理"
     },
     {
       "address": "0x215f4",
@@ -2430,9 +2442,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_construct",
       "relative_path": "functions/0x21816.c",
-      "sha256": "de1e529da0dbe9b67e418d947727b1379e3ddcd866e7244af4350e780e9c7c84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff7de040575e9fbd62bec3a89e7f70d738e06b76a94816e4c5e2965c68db44cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；使用常量 0xffffffff"
     },
     {
       "address": "0x21830",
@@ -2441,9 +2454,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_construct",
       "relative_path": "functions/0x21830.c",
-      "sha256": "b8f3f8e47eeb95d1c5ffe1185a81fde7f23bffe9907fb1d81181b81480fe5127",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35a80b3931cb5a5d298dd0062ba116ddb6f78e389600e457cc6e3341dec505a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；使用常量 0xffffffff"
     },
     {
       "address": "0x2184a",
@@ -2551,9 +2565,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x218f4.c",
-      "sha256": "8901636fa9d3f162fa42ecd665e017bc4df6ecf253ecd7f39c7e49de0b007948",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "409a5a954bed0561b13c1704e4225e6084985157a0ae980f142dd3645e14ebce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars、std::__throw_logic_error、resourcemanager::AutoTrace::AutoTrace；使用字符串 \"basic_string::_M_construct null not valid\"；根据条件分支处理"
     },
     {
       "address": "0x21948",
@@ -2592,9 +2607,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ResourceAction::allocBuf",
       "relative_path": "functions/0x21a6c.c",
-      "sha256": "4bbc29d2bd6190d4a98cf95947f0af20a4715adb9801db5932b4f77b9ceb79e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51fe338a5a781858f76aaf6de28f8a6bb57c7a65c759b8761f45093365ab7852",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ResourceAction::allocBuf、operator_delete__、operator_new__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21a8c",
@@ -2623,9 +2639,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::generateHolderMetaData",
       "relative_path": "functions/0x21ad8.c",
-      "sha256": "54e325f74d06a628e32c9a63aa503ef18d51083df0084737693174d11bad9495",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "492c3ecd7651f667c27b9efaa5ee1e9e8ed9c13e3f3ed76dc2880330396ef061",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::generateHolderMetaData；操作全局量 DAT_0003a39c；读写参数对象字段"
     },
     {
       "address": "0x21af0",
@@ -2634,9 +2651,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::generateArbiterMetaData",
       "relative_path": "functions/0x21af0.c",
-      "sha256": "0afe1ec8329a1bf3512c5fe1c18c495cd17c25e1f97b3c288d82b5dbb40d6726",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ae5c8f454f7bf44f4d703189282c3f6ce4b8437fc0d49f23403cf9deb663c21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::generateArbiterMetaData；操作全局量 DAT_0003a3a0；读写参数对象字段"
     },
     {
       "address": "0x21b08",
@@ -2745,9 +2763,10 @@
       "mode": "Thumb",
       "qualified_name": "android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::indexOfKey",
       "relative_path": "functions/0x21d6e.c",
-      "sha256": "6f0757f2126b0b42dad5b8b33ce09ee60a2f738974cefe74fb5cbf05daaf372c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e229867209ebf7eaa0a41eacd1a7912c8495cc184be1caabae7c6699119cfe93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::indexOf、__shared_count"
     },
     {
       "address": "0x21da4",
@@ -2756,9 +2775,10 @@
       "mode": "Thumb",
       "qualified_name": "android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>::valueFor",
       "relative_path": "functions/0x21da4.c",
-      "sha256": "a409ff7c7696d63315acbb96c60bbcb3507c453bf958535ae1e05210048bd376",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3bb9ced1b4af1a3698b2bd7f4f60803bb44ea0b68e0603b687634eef7655ebb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 indexOfKey、__android_log_assert；使用字符串 \"%s: key not found\"；并访问全局量 DAT_00025bba"
     },
     {
       "address": "0x21dd8",
@@ -2767,9 +2787,10 @@
       "mode": "Thumb",
       "qualified_name": "android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::indexOfKey",
       "relative_path": "functions/0x21dd8.c",
-      "sha256": "47b92c052a61fafdc294b6e6a943fc0207767d0b8641bf887f17bdab2811797e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3912109b061cf95f1e17021cb668fbc1b80803085be2b1a47cadf59d8956877e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::indexOf、__shared_count"
     },
     {
       "address": "0x21e0c",
@@ -2778,9 +2799,10 @@
       "mode": "Thumb",
       "qualified_name": "android::KeyedVector<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>::valueFor",
       "relative_path": "functions/0x21e0c.c",
-      "sha256": "1912fb54f104e41aece56dc5b049d3e97d9c8e2f0f7d8d0447c83d638f5dea7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4cd01d61c2a9bd1e2b105aa2a7d6989e9b79c84d4820616d8c17440842d74bcf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 indexOfKey、__android_log_assert；使用字符串 \"%s: key not found\"；并访问全局量 DAT_00025bba"
     },
     {
       "address": "0x21e40",
@@ -2789,9 +2811,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_destroy",
       "relative_path": "functions/0x21e40.c",
-      "sha256": "4c29f0a609ca6a155d16566e33046b36170c118734208e6a0e2c5f5b98b61ad9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4282ffa71b66a931179e671cad75fa53296cf5ca693405e105c2501687788433",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x21e58",
@@ -2800,9 +2823,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_destroy",
       "relative_path": "functions/0x21e58.c",
-      "sha256": "0bd97ec31f725e0adb5bc0ecac09eda57159d40f55c072ba46c354acd1221fd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64d4930de0611d27d6b3aab1507d2de1f70e9b18d517f0eda5ccb156c214e904",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x21e70",
@@ -2871,9 +2895,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::associate",
       "relative_path": "functions/0x220cc.c",
-      "sha256": "709db7751db74dfa743bdeaf4d21eab75b9ce55b7321451ef082b392908f00a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97ade1ff7c53fc19df4657882ddaed61a1d72dc69415a971037e1ea6adb8152f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::associate、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32；使用字符串 \"CResourceManager\"；并访问全局量 PTR___Sp_counted_ptr_0003864c"
     },
     {
       "address": "0x22260",
@@ -2882,9 +2907,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ResourceManager::self",
       "relative_path": "functions/0x22260.c",
-      "sha256": "a132510e8dca1a1cdde96ef2d87737b2094930447cf68301c613ed7e92875887",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d65cb13d23f1e35f4fc591b638bacf219f14d3fd864165d1a3ecae81e06d7322",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ResourceManager::self、operator_new、CResourceManager::CResourceManager、__shared_count；操作全局量 PTR___Sp_counted_ptr_00038684；根据条件分支处理"
     },
     {
       "address": "0x222f0",
@@ -2893,9 +2919,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_splat",
       "relative_path": "functions/0x222f0.c",
-      "sha256": "d0761e246db40e18bf5b2905b56ae8d564c3cf4d8822f202d5f877abcec42f92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aac648c1eac873d5525189216f7c2ecd9d3de493e321c8035cfc1e8c9077155",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22326",
@@ -2904,9 +2931,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_splat",
       "relative_path": "functions/0x22326.c",
-      "sha256": "b946d125676dd6ac35fba1f1c05b1cf72ea1c8d56753510a933443ce6371e9b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6898aaafceac6739ff1bbf00905cdbfeb90a81a5feb13e77d21f56b425fe28af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2235c",
@@ -2915,9 +2943,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_copy",
       "relative_path": "functions/0x2235c.c",
-      "sha256": "3c6c5e5746115029de0b9b287c7ba16bf16eedfa0c1193c528b7908d4054ef30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e071132592879437012dc1e22f53b02123b9b180e3f12382b751972f6db25fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22398",
@@ -2926,9 +2955,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_copy",
       "relative_path": "functions/0x22398.c",
-      "sha256": "a2c5fd967ff724b8bebfefe237ecff5b56ff2c01afcfb6f8f28ff9435fe215c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e95314a8b13f9fffd319e906ded9b9daa4d3251b1485efa2e57ceb5dc0eb166",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x223d4",
@@ -2937,9 +2967,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_backward",
       "relative_path": "functions/0x223d4.c",
-      "sha256": "b67cf6c273b0b63a708534d437e0fafed3ab7da70be6d43e40140e498b4221cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c20159ee22d2781072806a51362c056c600b06078ec97c368d0498b3bccc925f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22416",
@@ -2948,9 +2979,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_backward",
       "relative_path": "functions/0x22416.c",
-      "sha256": "7c2e00b2e18f4edbd3acb48a1e69b8a41f19b6264326205d2cc5b8dd42f83409",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9874e5dc56c8b11412ead436a318ab2706e3ff04871dc52174ef51e316228aad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22458",
@@ -2959,9 +2991,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_move_forward",
       "relative_path": "functions/0x22458.c",
-      "sha256": "f2d79929db5f17d52e91dec9c8006b5af6034597e51f17fa47ca37873cbb087c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50d91794a951a818532c8779ccaba9a1137c4474eaa58711ef2415e717c8108a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22490",
@@ -2970,9 +3003,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_move_forward",
       "relative_path": "functions/0x22490.c",
-      "sha256": "5f3912ba37d1266a9ece757414256404040b7346ea299cd03c90b6e2f6c88822",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72362f8ba23b96c6b2aa0e85c2e53665455c5e5bd3e0be1d13c2b795f6ed5fbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __shared_count；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x224c8",
@@ -2981,9 +3015,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::clear",
       "relative_path": "functions/0x224c8.c",
-      "sha256": "b49ddb3a71b9c2ebb65d5832d9c10a997ae04268326647a514fba5ab7de2d079",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73235fa3be01a5ca6470a93e1ec44f258eddd5a2904cee2b7727ea23f5bb8149",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::clear、android::Mutex::lock、__shared_count、android::VectorImpl::clear、android::Mutex::Autolock::~Autolock；操作全局量 LAB_00022564；根据条件分支处理"
     },
     {
       "address": "0x22568",
@@ -3001,9 +3036,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x22570.c",
-      "sha256": "ce675c6b8f22885ac4591bf1ca6a2446e2880d6788106e851c0250881119cd97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22edb7f213710e517c53b30daddf5c390c437f6b69baf1d8c0bfa4d8da0c4c1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_add_ref_copy、_M_release；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22592",
@@ -3022,9 +3058,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::disassociate",
       "relative_path": "functions/0x2261c.c",
-      "sha256": "37860e9093551f7192852f0942d98e6a895b0aff3917d17c4e05fa25146dda16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e010be0b08481cf369fb82d429d9eebcb59636132ea15cf0b36465175d11b489",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::disassociate、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32；使用字符串 \"CResourceManager\"；根据条件分支处理"
     },
     {
       "address": "0x22704",
@@ -3043,9 +3080,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceManager::releaseArbitrationRight",
       "relative_path": "functions/0x22790.c",
-      "sha256": "7006386866b95d076dfba834c103131abb7ac10d64ccc5b80fb1ebce9c12f832",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40795625b8f873c8da7d3cdb7cfb6ba62d7da1a0144ddf318a41b0eec8659882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceManager::releaseArbitrationRight、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32；使用字符串 \"CResourceManager\"；根据条件分支处理"
     },
     {
       "address": "0x2288c",
@@ -3104,9 +3142,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>",
       "relative_path": "functions/0x22b50.c",
-      "sha256": "827c1b2333afc2d19cdf31f3c84dd25fbf964486eef7420ed59249acf14bf78e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3c02861694ff51d4f98ae2e03bcf00fae59734fa10109671eb8644ac5f11b293",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<resourcemanager::ArbitrationMaterial*>、std::__cxx11::string::_M_dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22b66",
@@ -3125,9 +3164,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>",
       "relative_path": "functions/0x22b7e.c",
-      "sha256": "4f8e224668fada2befba68ed0813cd04957693d770939a8409a1a72e42254b18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9296dff57c6a292def4befb1445c2481187359123ce25671b3c516ccbc874e0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<resourcemanager::ResourceState*>、std::__cxx11::string::_M_dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22b96",
@@ -3146,9 +3186,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ArbitrationMaterial_const*,resourcemanager::ArbitrationMaterial*>",
       "relative_path": "functions/0x22bae.c",
-      "sha256": "2c8eb93b1da18743eb7bfad868c9131a25ed8bfef819049d05a15ed4b3f26359",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4cfba46ed4f549956f7ef5f2df05e6be5d1e9f4bfe6d62bdb2e6324b7322a809",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::string；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22bf8",
@@ -3177,9 +3218,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<resourcemanager::ResourceState_const*,resourcemanager::ResourceState*>",
       "relative_path": "functions/0x22d0e.c",
-      "sha256": "1e8697cedc3104c302c374462c20dc4c8982e3ecfb786374e490530de980a46e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc79443d21eb26927a9e83959bcef5c5078d611c22eecdc46f4ba4a56be19c72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::string；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x22d6c",
@@ -3258,9 +3300,10 @@
       "mode": "Thumb",
       "qualified_name": "android::strictly_order_type<resourcemanager::MetaData>",
       "relative_path": "functions/0x233e2.c",
-      "sha256": "d98533ee71448942fc24ccafc61878d262a1204b6b97e0efaa3988bca1b8b4ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6d53ccd8ef00312e2a4d444107645d34b6959cf21048eb8bbc5d8b14c280f17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::strictly_order_type<resourcemanager::MetaData>；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23400",
@@ -3269,9 +3312,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceHolder>>>::do_compare",
       "relative_path": "functions/0x23400.c",
-      "sha256": "161dc0b1fd482cf35cded586c813675e96ad6932cbc0d9ad87edb3f755682ec8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f9b7b6ce2aeb240919165ce1e6f50f2cc0671fd9ab9c1ccf1242fc3367280af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strictly_order_type<resourcemanager::MetaData>；根据条件分支处理"
     },
     {
       "address": "0x23428",
@@ -3280,9 +3324,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<resourcemanager::MetaData,std::shared_ptr<resourcemanager::ResourceArbiter>>>::do_compare",
       "relative_path": "functions/0x23428.c",
-      "sha256": "4a3088a1160cb1dbdf798094c4bbb4e71682fe0e9c380d3d2c64faf59019d18d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d4f3ef9d3afae3078b06d38a6492bf9681b839a2579ecf726989b8e1c2d5791",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strictly_order_type<resourcemanager::MetaData>；根据条件分支处理"
     },
     {
       "address": "0x23450",
@@ -3311,9 +3356,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::takeRequest",
       "relative_path": "functions/0x23460.c",
-      "sha256": "8d7e1714a0e20ac7d10d9a588e93143fa9ebf8f9d5c121ece10c9540c39384be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b0353998f73019fd58e5bff628a72395fe2c58cb7a0a3b12c60fc05effe1468",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::takeRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"takeRequest\"；根据条件分支处理"
     },
     {
       "address": "0x234b4",
@@ -3332,9 +3378,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::untakeRequest",
       "relative_path": "functions/0x234bc.c",
-      "sha256": "221eb4d63748be6dd76af39bdd398255761577217622bf8ee97db41330bab19f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93b8581c99716ead1bc8c8da861d9b6e5140411591975e3c8a81df576abf0413",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::untakeRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"untakeRequest\"；根据条件分支处理"
     },
     {
       "address": "0x23510",
@@ -3353,9 +3400,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::borrowRequest",
       "relative_path": "functions/0x23518.c",
-      "sha256": "0c03e8037d9b5ca667854717535b2a7b148ac9454b136c46a5845374d510f573",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e3530fe6a8e04920d94e465d16642640fec93a75a0598b04a74887e78aca22a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::borrowRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"borrowRequest\"；根据条件分支处理"
     },
     {
       "address": "0x2356c",
@@ -3374,9 +3422,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::unborrowRequest",
       "relative_path": "functions/0x23574.c",
-      "sha256": "53e5d69ca8aa8ee2b07e34b7606e64dda1c60487f03ea6e68883c6c5ff1efcf9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7dd04f21f81150200cd818501f71c3e5da0a572ecb2b6ebf0bcd0e03ba80c0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::unborrowRequest、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"unborrowRequest\"；根据条件分支处理"
     },
     {
       "address": "0x235c8",
@@ -3395,9 +3444,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::stateReport",
       "relative_path": "functions/0x235d0.c",
-      "sha256": "c9f95aba51b9a959a22ffc3f49d0d585c90a4a2bef5eb57a962cec3efb7a1863",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "204f02f9b5cb7f2aaddc6057c5d610ec035749141896820718321a9ac42927c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::stateReport、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"stateReport\"；根据条件分支处理"
     },
     {
       "address": "0x2361c",
@@ -3416,9 +3466,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::action",
       "relative_path": "functions/0x23624.c",
-      "sha256": "7c7accd63e212e1be7a106188e09948498460f4fce0449557be534a7978dabf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e7942426dda0115d2c12afedc1662ed8e5041c1ad6b4a1c79a75581dff42b13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::action、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace；使用字符串 \"action\"；根据条件分支处理"
     },
     {
       "address": "0x23670",
@@ -3467,9 +3518,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::recover",
       "relative_path": "functions/0x237b8.c",
-      "sha256": "5a4949950ba3ca6fc0baef6fd5ce2dd7a6bbbcbf65174c9135c1f44421420b8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a59dc11da77e46b7a6bbda1d91fa39096bdcd1f96788f89777c825aab40ba64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::recover、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"recover\"；根据条件分支处理"
     },
     {
       "address": "0x238d4",
@@ -3488,9 +3540,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::release",
       "relative_path": "functions/0x238dc.c",
-      "sha256": "83db128a93130a654eec53bb9fccabb61481fecd0c583680252f7fa825a9fbc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5f7e941a3988828afe4c88e15a1b85902ec6cde667b3a8c0d4da7ddfd494c0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::release、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"release\"；根据条件分支处理"
     },
     {
       "address": "0x239f8",
@@ -3509,9 +3562,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::shortTermUse",
       "relative_path": "functions/0x23a00.c",
-      "sha256": "c6d9a61300cfbffc357e04319e81ea4470369b61c6ebd739e7a6efafe03268dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4ffcc102bf4d94155b8020b4b94cedbf451a725d925be0378cd81878aecafee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::shortTermUse、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"shortTermUse\"；根据条件分支处理"
     },
     {
       "address": "0x23b1c",
@@ -3530,9 +3584,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::CResourceArbiter::endUse",
       "relative_path": "functions/0x23b24.c",
-      "sha256": "4c53ba61c3446de1845a245a6ef09b9d7cd61d42321172a67bc3fe39687893da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59cbff9ea5abeb606538725167bc4b383ea1b980e680ca92a163e5b6b611a66f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::CResourceArbiter::endUse、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel；使用字符串 \"endUse\"；根据条件分支处理"
     },
     {
       "address": "0x23c40",
@@ -3681,9 +3736,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ClientPortImpl::transact",
       "relative_path": "functions/0x23f32.c",
-      "sha256": "65ade50fd593da27ce5273a0fc2db2e4d03064a65739627cf2672322057ad76b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f977270e3001f132c64c4b159c7d75e7753f76c117e8fcfa361ea2e0efe8744",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ClientPortImpl::transact、pthread_mutex_lock、pthread_mutex_unlock；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x23f66",
@@ -3692,9 +3748,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied",
       "relative_path": "functions/0x23f66.c",
-      "sha256": "94c328ee7c5c39d0d77173ed0d219dd4a700f89960d002cb34dd4a4237c0db79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5093a2b4befbc087276af7fad10872cbfaeb6de9e8c36370afa51ab57a6ac6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ClientPortImpl::ClientChannelDeathRecipient::binderDied、android::RefBase::decStrong、exit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23f9a",
@@ -3983,9 +4040,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ClientPortImpl::connect",
       "relative_path": "functions/0x24348.c",
-      "sha256": "a7b6588b3c870b627575399e6155f8b2ef4668b8a1b9208aa0aa21f1280aff5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ddc0ef280167d33a067026d7a30bf431a2d741fcffc6b19698fcbe85538b3a75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ClientPortImpl::connect、AutoTrace::AutoTrace、android::Parcel::Parcel、android::defaultServiceManager、RMTLogInfo；使用字符串 \"ClientPort\"；根据条件分支处理"
     },
     {
       "address": "0x24524",
@@ -3993,9 +4051,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24524.c",
-      "sha256": "438cd2b803113e884a1d689ccf5e3ef234219e60330669aeb8168d794cf35a1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cde83cafb4b13e67119b80b1bef070d6ab376ba3272429d6272d17ed42ddfcd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::RefBase、resourcemanager::ClientPort::ClientPort、android::String16::String16、pthread_mutex_init、resourcemanager::AutoTrace::AutoTrace；使用字符串 \"ClientPort\"；根据条件分支处理"
     },
     {
       "address": "0x246dc",
@@ -4223,9 +4282,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x248b2.c",
-      "sha256": "2ffcdf97e34f2326fd8a2ffd5950b173d8a0ca10cbb59a39ae052b7447bad025",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d81cd727aa5066b51c1b04045e268d72771c88e7ea3956f6deeeb17d196269e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x248e0",
@@ -4233,9 +4293,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x248e0.c",
-      "sha256": "fdd3ff01d324e5f8adc3376dc4eb2de3e7e97e5102806892e944887792641a2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8dfa5ef7cd5c44da77b9f1de6733a382ae4ca806f00aa5fd3a5c3f7ab2d671d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x24910",
@@ -4244,9 +4305,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::BnTransportChannelCToS::dump",
       "relative_path": "functions/0x24910.c",
-      "sha256": "e9959eb4dfa87a6654024f88c5bf532bde82dfbf4987dfdc6c2d0fdf5fb073d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83d152652259f0ea845de54a26b30466f41695d32d43712e19f09a1a6b170fac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::BnTransportChannelCToS::dump、android::String8::String8、android::IPCThreadState::self、android::IPCThreadState::getCallingPid、android::IPCThreadState::getCallingUid；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2497c",
@@ -4264,9 +4326,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x24984.c",
-      "sha256": "86caafd2e8cfdf58de1c5615f331af97490f63d97b7c4aaf1197ae7f5fc77fae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7482df0a9efc838ce725802e129ea6c778a3705a8a8557b9a78d883db4795938",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strzcmp16；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x249b0",
@@ -4825,9 +4888,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ITransportChannelSToC::asInterface",
       "relative_path": "functions/0x251ac.c",
-      "sha256": "b7c20c2b0b9a6d335dee85556f8f2a724080f84e95776bf8baffd5bf23945eed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b898b1cdd2215d02049ae549acc8ce43444f772e377ee1bcf279ad5d332512c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ITransportChannelSToC::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x25274",
@@ -4876,9 +4940,10 @@
       "mode": "Thumb",
       "qualified_name": "resourcemanager::ITransportChannelCToS::asInterface",
       "relative_path": "functions/0x253cc.c",
-      "sha256": "55a4c528246512840e172aa83d406c57fc9c764e8d8db56617215993317fa8fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cc720b85dc46ddfc6f47702e832d03fd10948f4ff83bc2cb5e83f776600e983",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 resourcemanager::ITransportChannelCToS::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x25494",

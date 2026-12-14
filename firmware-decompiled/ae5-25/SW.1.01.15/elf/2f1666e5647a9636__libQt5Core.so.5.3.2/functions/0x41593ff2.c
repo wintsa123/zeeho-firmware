@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPluginLoader::staticPlugins、QStaticPlugin::metaData 的调用。
+// 功能：实现 metaData：处理相关业务逻辑；调用 QFactoryLoader::metaData、FUN_414de02c、FUN_4159523a、QPluginLoader::staticPlugins、FUN_41593978，使用字符串 "IID"，根据条件分支处理，包含循环遍历。
 // 名称：metaData
 // 地址：0x41593ff2
 // 组件：libQt5Core.so.5.3.2

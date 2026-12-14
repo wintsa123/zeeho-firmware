@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_DownsampleBy2：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x400、0x2fa7、0xffff。
 // 名称：WebRtcSpl_DownsampleBy2
 // 地址：0x28ee4
 // 组件：libwapm.so

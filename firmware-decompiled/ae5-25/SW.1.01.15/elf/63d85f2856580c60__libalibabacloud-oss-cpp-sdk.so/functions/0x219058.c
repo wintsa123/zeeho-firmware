@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：实现 _M_insert_<unsigned_long_long,std::_Rb_tree<unsigned_long_long,unsigned_long_long,std::_Identity<…：设置、写入或发送数据；调用 std::allocator<unsigned long long> >::_Alloc_node>、std::allocator<unsigned_long_long>>::_Alloc_node>、_M_end、operator、_S_key，操作全局量 LAB_002190a…
 // 名称：_M_insert_<unsigned_long_long,std::_Rb_tree<unsigned_long_long,unsigned_long_long,std::_Identity<unsigned_long_long>,std::less<unsigned_long_long>,std::allocator<unsigned_long_long>>::_Alloc_node>
 // 地址：0x219058
 // 组件：libalibabacloud-oss-cpp-sdk.so

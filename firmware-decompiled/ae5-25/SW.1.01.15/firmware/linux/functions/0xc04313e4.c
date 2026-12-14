@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_cmd、printk 的调用。
+// 功能：poweroff 工作函数：打印关机提示，emergency_sync 同步文件系统，运行 /sbin/poweroff 命令后调用 kernel_power_off。
 // 名称：poweroff_work_func
 // 地址：0xc04313e4
 // 组件：Linux

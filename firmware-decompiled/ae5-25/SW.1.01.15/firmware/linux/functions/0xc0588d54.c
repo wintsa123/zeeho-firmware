@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_unshare、sys_mount 的调用。
+// 功能：devtmpfs 内核守护线程：unshare 挂载命名空间并挂载 devtmpfs 后 chroot，循环处理节点创建/删除请求、通知完成并调度。
 // 名称：devtmpfsd
 // 地址：0xc0588d54
 // 组件：Linux

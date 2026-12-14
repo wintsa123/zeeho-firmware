@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、devpts_get_priv 的调用。
+// 功能：按 inode 查找 unix98 pty 从设备 tty：持 devpts 全局 mutex 调用 devpts_get_priv，找不到返回 -EIO
 // 名称：pts_unix98_lookup
 // 地址：0xc0559284
 // 组件：Linux

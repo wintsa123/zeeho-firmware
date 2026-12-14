@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：smartPhone::OnoffBtn 信号分发器：case0 激活 onoffStateChanged(bool) 信号，case1 激活 disableButtonClicked 信号；case10 按方法指针对应清理连接记录。
 // 名称：FUN_000a7898
 // 地址：0xa7898
 // 组件：libsetupviews.so.1.0.0

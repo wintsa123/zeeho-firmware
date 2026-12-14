@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_reset 的调用。
+// 功能：实现 sqlite3_step：处理相关业务逻辑；调用 FUN_00034964、FUN_00031f9c、sqlite3_mutex_enter、sqlite3_reset、FUN_0001c340，使用字符串 "ded16"，并访问全局量 LAB_0005f140，按多分支选择处理路径。
 // 名称：sqlite3_step
 // 地址：0x5f0ec
 // 组件：libsqlite3.so.0.8.6

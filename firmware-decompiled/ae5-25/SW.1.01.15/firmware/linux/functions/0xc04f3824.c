@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的更新路径（yaffs_update_parent），调用 yaffs_load_current_time、yaffs_update_oh。
+// 功能：更新父目录元数据：置对象脏标志、刷新目录时间戳；若 dev 未启用延迟目录更新则直接 yaffs_update_oh 写回对象头，否则把目录挂入 dirty_dirs 链表等待后台刷写。
 // 名称：yaffs_update_parent
 // 地址：0xc04f3824
 // 组件：Linux

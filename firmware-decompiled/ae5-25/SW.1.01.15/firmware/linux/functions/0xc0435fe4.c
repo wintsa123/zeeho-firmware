@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、HintPreloadData 的调用。
+// 功能：内核态时间记账：若任务带 PF_VCPU 且处于 guest 上下文则把时间记入 guest/utime 分支；否则累加 stime/stimescaled，按 preempt_count 判定硬中断/软中断/普通内核并计入对应 cpustat 项，同时同步 cpuacct 与 acct 统计。
 // 名称：account_system_time
 // 地址：0xc0435fe4
 // 组件：Linux

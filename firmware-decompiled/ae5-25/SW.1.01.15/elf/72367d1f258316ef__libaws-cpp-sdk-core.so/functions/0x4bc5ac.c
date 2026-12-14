@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：取得 Extended Master Secret 计算所需握手摘要；先检查 param_1、param_2、param_4 是否为空；主要调用 FUN_004ab692、FUN_004fbab4、FUN_00512778、FUN_0050e5c2；返回计算结果或状态码。
 // 名称：FUN_004bc5ac
 // 地址：0x4bc5ac
 // 组件：libaws-cpp-sdk-core.so

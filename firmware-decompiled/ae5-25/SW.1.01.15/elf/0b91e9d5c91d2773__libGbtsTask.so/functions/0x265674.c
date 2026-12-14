@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle 的调用。
+// 功能：实现 dm_sm_read_encryption_key_size_cc：查询、读取或获取所需数据；调用 dm_acl_find_by_handle、FUN_00264e04、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_read_encryption_key_size_cc
 // 地址：0x265674
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QObject::connect 的调用。
+// 功能：实现 platformHelper：处理相关业务逻辑；调用 QDialogPrivate::platformHelper、QMetaObject::cast、QObject::connect、QMetaObject::Connection::~Connection，使用字符串 "2accept()"，根据条件分支处理，读写参数对象字段。
 // 名称：platformHelper
 // 地址：0x41917a14
 // 组件：libQt5Widgets.so.5.3.2

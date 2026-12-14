@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、MakeFont 的调用。
+// 功能：Wi-Fi 设备页开关标题样式：设置 Alibaba PuHuiTi 字体与 #000000 前景并调用 SetFirstBaseStyle。
 // 名称：SetTitleSwitchStyle
 // 地址：0x154a8c
 // 组件：libdashclustoractivity.so

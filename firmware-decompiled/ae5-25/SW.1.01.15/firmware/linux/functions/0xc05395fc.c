@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、warn_slowpath_null 的调用。
+// 功能：计算 iov_iter 各数据段间隙（gap）所需的地址对齐信息：逐向量比较首尾地址的对齐位并累加，返回间隙对齐掩码供直接 I/O 校验。
 // 名称：iov_iter_gap_alignment
 // 地址：0xc05395fc
 // 组件：Linux

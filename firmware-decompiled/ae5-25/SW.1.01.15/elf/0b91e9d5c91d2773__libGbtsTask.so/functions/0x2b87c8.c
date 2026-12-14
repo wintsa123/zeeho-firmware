@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、__xstat 的调用。
+// 功能：实现 profile_get_file_size：检查条件或比较数据并返回判断结果；调用 access、__xstat、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s not access"，并访问全局量 LAB_002b87ea，根据条件分支处理。
 // 名称：profile_get_file_size
 // 地址：0x2b87c8
 // 组件：libGbtsTask.so

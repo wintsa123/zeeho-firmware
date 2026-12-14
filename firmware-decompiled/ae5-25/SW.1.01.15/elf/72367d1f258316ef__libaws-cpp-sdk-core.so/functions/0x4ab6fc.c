@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把连接字段 param_2 对应标志置 1 并返回成功
 // 名称：FUN_004ab6fc
 // 地址：0x4ab6fc
 // 组件：libaws-cpp-sdk-core.so

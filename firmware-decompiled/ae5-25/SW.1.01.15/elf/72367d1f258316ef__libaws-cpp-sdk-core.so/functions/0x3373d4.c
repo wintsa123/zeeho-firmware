@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node 的调用。
+// 功能：递归复制红黑树子树中每个 pair<std::string_const,std::string> 节点，构造新树
 // 名称：_M_copy
 // 地址：0x3373d4
 // 组件：libaws-cpp-sdk-core.so

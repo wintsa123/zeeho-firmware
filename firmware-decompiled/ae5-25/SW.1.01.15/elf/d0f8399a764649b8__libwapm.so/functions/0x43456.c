@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Trace::Add、strcmp 的调用。
+// 功能：实现 Run：解析输入并执行相应处理流程；调用 webrtc::ThreadPosix::Run、Trace::Add、strcmp，使用字符串 "Thread without name started"，并访问全局量 LAB_00043490，根据条件分支处理。
 // 名称：Run
 // 地址：0x43456
 // 组件：libwapm.so

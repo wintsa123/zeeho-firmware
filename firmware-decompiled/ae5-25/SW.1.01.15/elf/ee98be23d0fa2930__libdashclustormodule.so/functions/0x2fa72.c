@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 释放器：逆序析构每个 QString 元素后释放 QList 数据块。
 // 名称：FUN_0002fa72
 // 地址：0x2fa72
 // 组件：libdashclustormodule.so

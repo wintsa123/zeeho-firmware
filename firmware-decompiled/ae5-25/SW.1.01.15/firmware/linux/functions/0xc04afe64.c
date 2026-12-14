@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__memzero 的调用。
+// 功能：清零页上新分配的 buffer 范围：遍历页 buffer 链，对与 [from,from+to) 重叠且仍带 BH_New 位的 buffer，若页未 uptodate 则用 __memzero 把该 buffer 在区间内的字节清零并 flush_dcache_page，置 BH_Uptodate；随后清除 BH_New(掩码 0xffffffbf)并调用 mark_buffer_dirty 标脏，统计新缓冲写入字节数并做 uaccess 计数校验。
 // 名称：page_zero_new_buffers
 // 地址：0xc04afe64
 // 组件：Linux

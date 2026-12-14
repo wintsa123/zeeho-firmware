@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、next_resource_part_0 的调用。
+// 功能：seq_file 起始定位函数：从根资源开始按位置遍历资源树返回对应节点。
 // 名称：r_start
 // 地址：0xc0421ca4
 // 组件：Linux

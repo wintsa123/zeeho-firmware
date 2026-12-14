@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__kmalloc 的调用。
+// 功能：初始化 ARM VDSO(vdso_init)：检查 VDSO 镜像魔数(DAT_c078c000 与 DAT_c07492ac 比较4字节)，不匹配 printk 后返回 -ENOSYS(-8=0xfffffff8)；匹配则 kmalloc(4) 分配页指针数组，将两个 4KB 页对应 struct page 指针填入，设置 VDSO 结构字段(页数2、页数组、基址)，用 find_section 定位 .dynsym/.dynstr，用 find_symbol 定位 __vdso_gettimeofday 与 __vdso_clock_gettime 并把符号值清零(重定位占位)；分配失败返回 -ENOMEM(-12)。
 // 名称：vdso_init
 // 地址：0xc07e006c
 // 组件：Linux

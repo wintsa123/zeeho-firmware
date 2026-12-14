@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：QSharedPointer<QStringList>::clear：清空共享指针，析构并释放原对象。
 // 名称：clear
 // 地址：0x658ca
 // 组件：libsetupviews.so.1.0.0

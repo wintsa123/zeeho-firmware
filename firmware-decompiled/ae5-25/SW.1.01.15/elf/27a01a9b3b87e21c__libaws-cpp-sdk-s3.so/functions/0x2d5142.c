@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::S3::Model::RoutingRule*,Aws::S3::Model::RoutingRule>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::RoutingRule*, Aws::S3::Model::RoutingRule>、std::_Destroy<Aws::S3::Model::RoutingRule*,Aws::S3::Model::RoutingRule>、_Destroy<Aws::S3::Model:…
 // 名称：_Destroy<Aws::S3::Model::RoutingRule*,Aws::S3::Model::RoutingRule>
 // 地址：0x2d5142
 // 组件：libaws-cpp-sdk-s3.so

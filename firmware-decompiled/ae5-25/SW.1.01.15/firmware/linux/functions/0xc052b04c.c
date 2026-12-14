@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：停用 blkcg 策略：bypass 队列后遍历所有 blkg，释放并清空该策略的 pd 指针，最后 bypass_end。
 // 名称：blkcg_deactivate_policy
 // 地址：0xc052b04c
 // 组件：Linux

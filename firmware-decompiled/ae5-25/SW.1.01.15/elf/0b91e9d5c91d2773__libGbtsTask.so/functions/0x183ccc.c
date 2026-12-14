@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtBdAddrZero 的调用。
+// 功能：实现 CsrBtScRemoveAclFromList：清理、释放相关资源或注销对象；调用 CsrBtBdAddrEq、CsrBtBdAddrZero、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtScRemoveAclFromList
 // 地址：0x183ccc
 // 组件：libGbtsTask.so

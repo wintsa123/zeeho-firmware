@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 nl80211_set_multicast_to_unicast：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffffff0、0x188、0x1cc。
 // 名称：nl80211_set_multicast_to_unicast
 // 地址：0x18240
 // 组件：cfg80211.ko

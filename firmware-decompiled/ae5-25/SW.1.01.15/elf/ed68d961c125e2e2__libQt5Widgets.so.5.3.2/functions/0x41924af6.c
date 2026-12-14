@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::verticalScrollBar、QAbstractSlider::maximum 的调用。
+// 功能：实现 scrollToBottom：处理相关业务逻辑；调用 QAbstractItemView::scrollToBottom、FUN_419296cc、QAbstractScrollArea::verticalScrollBar、QAbstractSlider::maximum、QAbstractSlider::setValue，根据条件分支处理，返回处理结果。
 // 名称：scrollToBottom
 // 地址：0x41924af6
 // 组件：libQt5Widgets.so.5.3.2

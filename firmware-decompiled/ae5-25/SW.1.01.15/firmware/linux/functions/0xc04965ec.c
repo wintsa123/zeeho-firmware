@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filp_open、kernel_read_file 的调用。
+// 功能：按路径读取整个文件：空路径返回 -EINVAL，filp_open 打开后 kernel_read_file 读取并 fput
 // 名称：kernel_read_file_from_path
 // 地址：0xc04965ec
 // 组件：Linux

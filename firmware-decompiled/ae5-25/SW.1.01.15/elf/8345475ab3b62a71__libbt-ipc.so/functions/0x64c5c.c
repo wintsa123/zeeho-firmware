@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：向已连接的播放器发送 SetAddressedPlayer 命令并更新事务计数与待发送状态。
 // 名称：lib_avrcp_controller_set_addressed_player
 // 地址：0x64c5c
 // 组件：libbt-ipc.so

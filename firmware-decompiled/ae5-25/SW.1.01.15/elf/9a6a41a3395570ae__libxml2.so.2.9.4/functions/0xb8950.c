@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlSplitQName 的调用。
+// 功能：实现 xmlSAX2AttributeDecl：处理相关业务逻辑；调用 xmlStrEqual、FUN_000b6928、xmlSplitQName、FUN_000b87c0、xmlFreeEnumeration，使用字符串 "xml:id : attribute type should be ID "，并访问全局量 DAT_000df920，根据条件分支处理。
 // 名称：xmlSAX2AttributeDecl
 // 地址：0xb8950
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、memcmp 的调用。
+// 功能：实现 GenerateNotImplementedMethods：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::ServiceGenerator::GenerateNotImplementedMethods、std::tuple<std::__cxx11::string&&>,std::tuple<>>、std::__cxx11::string::_M_assign、operator_delete、memcmp，使用字符串 "ut_t"，并访问全局量 DAT_000…
 // 名称：GenerateNotImplementedMethods
 // 地址：0x50c78
 // 组件：libprotoc.so.8.0.0

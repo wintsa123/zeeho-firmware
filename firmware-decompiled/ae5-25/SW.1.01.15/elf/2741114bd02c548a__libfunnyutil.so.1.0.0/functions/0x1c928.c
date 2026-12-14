@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：实现 detach_helper：清理、释放相关资源或注销对象；调用 QListData::detach、node_copy、QtPrivate::RefCount::deref、FUN_0001c4a2，根据条件分支处理，返回处理结果。
 // 名称：detach_helper
 // 地址：0x1c928
 // 组件：libfunnyutil.so.1.0.0

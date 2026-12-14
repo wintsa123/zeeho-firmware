@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：统计全部块设备页缓存页数：遍历块设备 inode 链表 DAT_c0819ad8，逐个累加 inode 地址空间的 nrpages（mapping+0x20），返回总页数
 // 名称：nr_blockdev_pages
 // 地址：0xc04b40ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、SIG_FlushToL2H 的调用。
+// 功能：实现 SIG_ConfigParallelise：处理相关业务逻辑；调用 read_uint16、SIG_FlushToL2H、CsrPmemAlloc、read_uints、read_uint8，操作全局量 LAB_0026e646，按多分支选择处理路径，读写参数对象字段。
 // 名称：SIG_ConfigParallelise
 // 地址：0x26e5e4
 // 组件：libGbtsTask.so

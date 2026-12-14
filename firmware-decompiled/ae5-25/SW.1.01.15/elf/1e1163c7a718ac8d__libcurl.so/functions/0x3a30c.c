@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：实现 curl_multi_cleanup：清理、释放相关资源或注销对象；调用 FUN_00039f88、FUN_00039fe8、FUN_0002c1e4、FUN_0001d608、FUN_00038c10，操作全局量 LAB_0003a392、DAT_00075874，根据条件分支处理，包含循环遍历。
 // 名称：curl_multi_cleanup
 // 地址：0x3a30c
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::mouseButtons、QGuiApplication::keyboardModifiers 的调用。
+// 功能：实现 processDrop：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processDrop、FUN_41ae3544、QGuiApplication::mouseButtons、QGuiApplication::keyboardModifiers、QDropEvent::QDropEvent，根据条件分支处理，返回处理结果。
 // 名称：processDrop
 // 地址：0x41ae2cd0
 // 组件：libQt5Gui.so.5.3.2

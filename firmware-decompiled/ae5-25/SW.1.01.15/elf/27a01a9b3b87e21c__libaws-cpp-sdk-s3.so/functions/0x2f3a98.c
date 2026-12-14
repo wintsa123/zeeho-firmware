@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_rebalance_for_erase、_M_drop_node 的调用。
+// 功能：实现 _M_erase_aux：清理、释放相关资源或注销对象；调用 std::_Rb_tree_rebalance_for_erase、_M_drop_node，读写参数对象字段。
 // 名称：_M_erase_aux
 // 地址：0x2f3a98
 // 组件：libaws-cpp-sdk-s3.so

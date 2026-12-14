@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4155284c、FUN_41573670。
+// 功能：实现 absolutePath：处理相关业务逻辑；调用 QDir::absolutePath、FUN_4155284c、FUN_41573670，返回处理结果。
 // 名称：absolutePath
 // 地址：0x41550e90
 // 组件：libQt5Core.so.5.3.2

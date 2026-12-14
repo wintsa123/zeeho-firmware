@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、ERR_put_error 的调用。
+// 功能：实现 cms_env_asn1_ctrl：处理相关业务逻辑；调用 EVP_PKEY_CTX_get0_pkey、ERR_put_error，使用字符串 "cms_env.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cms_env_asn1_ctrl
 // 地址：0x219ad8
 // 组件：libECSDK.so

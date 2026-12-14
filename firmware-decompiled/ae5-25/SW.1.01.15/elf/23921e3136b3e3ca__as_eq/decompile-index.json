@@ -9,7 +9,7 @@
     "external": 11,
     "entries": 30,
     "functions": 19,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -166,9 +166,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10734.c",
-      "sha256": "a2d99e157242cf0f762f95c0b13c74f1a51ce13e6888545ef722bb4bfc731ee5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70ecc1871c5e61c6df54e28bd2efc36f663a04472a3e10a508644c07de49f8e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioAppSetting、puts、strncmp；使用字符串 \"get app setting failed\"；并访问全局量 DAT_00021050"
     },
     {
       "address": "0x1088c",
@@ -176,9 +177,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1088c.c",
-      "sha256": "e607c5ce874423033a54a61d70d096d4678105cb8ed54ec3073a069a47a6efca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8a31e7c9d6152be3efdd0c25cb7bec3acaa37bb4b5211464667893ea17edae3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioCreator::createAudioAppSetting、puts、printf；使用字符串 \"get app setting failed\"；并访问全局量 DAT_0002106c"
     },
     {
       "address": "0x109e4",
@@ -186,9 +188,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109e4.c",
-      "sha256": "85997fa7d9a65042b5c2f24e0dae69ab03e983f31cfa6e90138c8cc4aaaef24c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "036885b9d857d267330ee75f80dc3d5676d1f1a568a95950ada4f2a682cf6c2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10a28",

@@ -9,7 +9,7 @@
     "external": 98,
     "entries": 888,
     "functions": 790,
-    "unconfirmed": 148,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1940,9 +1940,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28758.c",
-      "sha256": "2bade04edbc2dc5760fd5ea232e1fc28bad313cd2209b3d43d0e2b75bd4fe439",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dd967813ef6dce2cb776d9df3ea9cd0887732df0f11527a45233aad8ac9be14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"usb.UsbManager\"；并访问全局量 DAT_00048450"
     },
     {
       "address": "0x28798",
@@ -1950,9 +1951,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28798.c",
-      "sha256": "268caa6efbfe350e2b2f6188705500494819a6b8725c747a9047971e6aebb79c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64a02b23e1d9ed2f0119d0cbf5cdce42b4420f2401ae06d0d072c619a648c60d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"usb.UsbManagerNotifier\"；并访问全局量 DAT_00048450"
     },
     {
       "address": "0x287d8",
@@ -1960,9 +1962,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x287d8.c",
-      "sha256": "46db7ffca38b178b40fa10992491374b0d36b947cacdb5151953a53fb1483d47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a32ba9001bce5f96b14c19f1f566385b7aea1c7e6fbccbbe90f36c9a713c8213",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"usb.UsbHostNotifier\"；并访问全局量 DAT_00048450"
     },
     {
       "address": "0x28818",
@@ -1970,9 +1973,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28818.c",
-      "sha256": "e2ade5c93ea85dc9d2c0c20bc33f8ad647d901b434ca2515e0422cb5f9637f57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b6b56eb6b9e167390935c5256f298ff95773d3c40220d02491be3202edd72a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"usb.UsbDeviceNotifier\"；并访问全局量 DAT_00048450"
     },
     {
       "address": "0x28858",
@@ -2038,13 +2042,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::startup",
       "relative_path": "functions/0x2893c.c",
-      "sha256": "c3044a8a7f7d6c4892f53da501d46ca64d740bda6209a4beafdab1a2873dea09",
-      "unconfirmed": true,
+      "sha256": "3ed181349d06e70943a8b9c2206e6ff73e6094895b7e72aa5b5e6f8ea9d06fb5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002894c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::startup；返回处理结果"
     },
     {
       "address": "0x2894e",
@@ -2053,13 +2058,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::shutdown",
       "relative_path": "functions/0x2894e.c",
-      "sha256": "bca7daac4deb3048a396401771764f8357aedc13eb0cf20ed14563c2e1a594bc",
-      "unconfirmed": true,
+      "sha256": "9f151cb4a0f5735b87c3096f77ddc492b4f9460328eeab952fc3bf4a3ba217db",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002895e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::shutdown；返回处理结果"
     },
     {
       "address": "0x28960",
@@ -2068,13 +2074,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configUsbEnumerateScheme",
       "relative_path": "functions/0x28960.c",
-      "sha256": "80d5dfd4289d480d11ab8076de2bf4cb7f8ee793d45fb6c0bd07f1c986056d0c",
-      "unconfirmed": true,
+      "sha256": "028fb6fbd177f6d8ef20d7cd8557a4fd92fbb4c4165e49ec3e554d4a222039cf",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028970）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configUsbEnumerateScheme；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28972",
@@ -2083,13 +2090,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configHostEnumFeature",
       "relative_path": "functions/0x28972.c",
-      "sha256": "a3590b3d6833e16c8b4031c33da7eaeeb6dc20f51a7c69127c4d2e0e12c836de",
-      "unconfirmed": true,
+      "sha256": "23e841991a7fc07d6c0c00462e482c50f99aab117989fe76f25960336f1cf522",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002898a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configHostEnumFeature；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2898c",
@@ -2112,13 +2120,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAoaFeature",
       "relative_path": "functions/0x2899e.c",
-      "sha256": "186bcd5f41f65da0388f09b81de904cac1ca3dd168d17182fb7d0d15a4a9b992",
-      "unconfirmed": true,
+      "sha256": "3c70e4e33cf9e05b741c0c8e8e021f7502decc28ffb30991e8336be9ddc579cf",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289ae）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaFeature；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x289b0",
@@ -2127,13 +2136,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::aoaModeSwitchFilter",
       "relative_path": "functions/0x289b0.c",
-      "sha256": "d13affea56740705b6b740113f2ab8c2f4bf1c96fd084bd16f9c601294243b87",
-      "unconfirmed": true,
+      "sha256": "48be40d2dd02b32032185f4e2e020f5ebad79f60678f358070a58445daeea2e3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289c0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::aoaModeSwitchFilter；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x289c2",
@@ -2142,13 +2152,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAoaTimeoutAction",
       "relative_path": "functions/0x289c2.c",
-      "sha256": "343fb93d0470fd66e6027953ba31f1427ae5f3bb086452b737f65599d4779b92",
-      "unconfirmed": true,
+      "sha256": "9f48a3223b481096a3075e1504aa652883990939ae95edcf0e1ae8e7b097ada2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289d2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaTimeoutAction；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x289d4",
@@ -2157,13 +2168,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAoaEnable",
       "relative_path": "functions/0x289d4.c",
-      "sha256": "7f5aefb506faac275831f4cb3d2f4a4759159341baee3d23e3f23ea44abda20c",
-      "unconfirmed": true,
+      "sha256": "36d346080530f9fcab52b322070b9cfd19d07aca54734c3f3f8065fd856ce536",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289e4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAoaEnable；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x289e6",
@@ -2172,13 +2184,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAppleFunction",
       "relative_path": "functions/0x289e6.c",
-      "sha256": "a0053efa8a4e94b54aa7bcd9816fa5ce5bfef2e8d324c0821f831fa86bcfb26c",
-      "unconfirmed": true,
+      "sha256": "9c54a9e13e272e11f0d00e643396dd090b66ddf7ead971dcff6614b0a25e5b76",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000289f6）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleFunction；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x289f8",
@@ -2187,13 +2200,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configUsbFunction",
       "relative_path": "functions/0x289f8.c",
-      "sha256": "ff98601c11d42378464e1204fda84f8262622a38a6b11301041558a4a159d514",
-      "unconfirmed": true,
+      "sha256": "fea91932baec6bc3555dd7bb733aa20756f9b8bad99cfd7cc82fc0a39e4c59aa",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a08）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configUsbFunction；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a0a",
@@ -2202,13 +2216,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAppleIapNodeName",
       "relative_path": "functions/0x28a0a.c",
-      "sha256": "8ac67cdc9670e634dd6bbc3b859ea2e91fe1a00fd0467ef5960c3447a6c0a115",
-      "unconfirmed": true,
+      "sha256": "e5ae53448147d4c3e0869d610dc31ecba6a333d8f68809388f462223b24be4e1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a1a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleIapNodeName；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a1c",
@@ -2217,13 +2232,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAppleEanNodeName",
       "relative_path": "functions/0x28a1c.c",
-      "sha256": "431117d26856d6914766a5763d0742af341e6ee94b09074a7f0c8618e4828d12",
-      "unconfirmed": true,
+      "sha256": "1caeb212255412eb56697a269c6e9bd5cbeee5b65a50cbae49ef557fdabf785b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a2c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleEanNodeName；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a2e",
@@ -2246,13 +2262,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::appleRoleSwitch",
       "relative_path": "functions/0x28a40.c",
-      "sha256": "12553652b1edf9550697da515126ab97c4abfea35934239d7ac62dd892c95c6b",
-      "unconfirmed": true,
+      "sha256": "866a6ffacc5f5003bceb8c0c0eee058925cae880978c0da6792c11274f5d90a3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a50）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::appleRoleSwitch；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a52",
@@ -2261,13 +2278,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::isAppleCarplaySupport",
       "relative_path": "functions/0x28a52.c",
-      "sha256": "cd5aaeaebdc039f071b3418415a0838ab8de327896f80e11d2b78821fe4ffd5d",
-      "unconfirmed": true,
+      "sha256": "3fc00d9ce3e0bc115ab51c58037d42a6aa7b84d73728d3f6d4c98a9a4d2e5c47",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a62）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::isAppleCarplaySupport；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a64",
@@ -2276,13 +2294,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configAppleEanStringName",
       "relative_path": "functions/0x28a64.c",
-      "sha256": "27465df0d6dca6b126b2bfe173a4b765c946fc8bfd0c92241fbee9bdcf14f837",
-      "unconfirmed": true,
+      "sha256": "420f085cd094a9358a8fa50156e091722b741d541bb79a849a6a8e2e0bf9855b",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a74）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configAppleEanStringName；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a76",
@@ -2291,13 +2310,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::requestHiCarNcmSwitch",
       "relative_path": "functions/0x28a76.c",
-      "sha256": "615e6cde557326bbc44f1f47c930a4143c231d1a1df22d84e36ebcf095fe37e2",
-      "unconfirmed": true,
+      "sha256": "d0065f187770dd00e2cbe3ee8173e2093b29a529e25a5bf117eda8e340ef53e4",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028a8c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r0, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r0, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::requestHiCarNcmSwitch；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28a8e",
@@ -2306,9 +2326,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::getUsbSerialNumber[abi:cxx11]",
       "relative_path": "functions/0x28a8e.c",
-      "sha256": "9aa4550e398e3ad3292eb0fe6b4cfc7d15f687c6d95ab21acd782982b868e1ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4332bf9e5467851ae2479201207acb981d92f0919629559ab8a5863748859aed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbSerialNumber_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x28aa8",
@@ -2317,13 +2338,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::power",
       "relative_path": "functions/0x28aa8.c",
-      "sha256": "83310372ed0f05f0884cdc55c096bdc934c84705c87602ef03f1069329d260f2",
-      "unconfirmed": true,
+      "sha256": "67d5443e86009a8b920b0fb3fbffb703d258e2803945dbb1febd6de37c073b85",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ac0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::power；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28ac2",
@@ -2332,13 +2354,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::reset",
       "relative_path": "functions/0x28ac2.c",
-      "sha256": "135a4de1cdff8e596bf098b35ffd6b0b2e10ff20d14ecbd5eb0497051d59cda9",
-      "unconfirmed": true,
+      "sha256": "95956a692b02dcb17a0e2a62393f1467e71dfc8508752eb597656a3c8ffd9d06",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ad2）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::reset；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28ad4",
@@ -2347,13 +2370,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::getUsbDeviceCount",
       "relative_path": "functions/0x28ad4.c",
-      "sha256": "ba99fcd061468668992b5f18851d1aec88591dff41b0cf4a343f3ea3439e5259",
-      "unconfirmed": true,
+      "sha256": "e5e5fed86dc004e585846814458de70d7b1443762aceadb4f39a922666c67f62",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028ae4）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbDeviceCount；返回处理结果"
     },
     {
       "address": "0x28ae6",
@@ -2372,13 +2396,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::usbDeviceIsActived",
       "relative_path": "functions/0x28b00.c",
-      "sha256": "00d96a660f5c37df8c4d8fddde17ca9537aac8257434ca83f0d06ffce9c05ea2",
-      "unconfirmed": true,
+      "sha256": "adb49527c8ba5df78d82596f116c9f654854895ea4d6ed2ea919128db44f2cd4",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b10）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::usbDeviceIsActived；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28b12",
@@ -2387,9 +2412,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::getServerVersion",
       "relative_path": "functions/0x28b12.c",
-      "sha256": "09fb1ed719fc62fee76f86668fcc1f7784cdbc998f6b9f62aa1cff38c0931613",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26ce84f142995f4f33561b414c3188d70606016849c584568fe11cfd15aba4d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getServerVersion；返回处理结果"
     },
     {
       "address": "0x28b2c",
@@ -2398,13 +2424,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::configMessageEvent",
       "relative_path": "functions/0x28b2c.c",
-      "sha256": "627e165e136f8606c25aad4c541ae03ca8f9af3997ce1621dfdc5b9f1aa5bc9f",
-      "unconfirmed": true,
+      "sha256": "3a920d9ec14f90f0a2804640cb3689bcdf40d9a82c902e9170c60fa97c3411f2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b3c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::configMessageEvent；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28b3e",
@@ -2441,13 +2468,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::getUsbBcMode",
       "relative_path": "functions/0x28b6a.c",
-      "sha256": "d6ac22c2c80c6c004dde7cc520768ee26ded41f6193af4a0c2ba20f008c0686b",
-      "unconfirmed": true,
+      "sha256": "58d56593ed4142b7a99cb5a1e53fa6817f96a77ddc7e29e5b78ebbe12b7415d2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028b7a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbBcMode；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x28b7c",
@@ -2512,13 +2540,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::getUsbCertificationSetting",
       "relative_path": "functions/0x28bca.c",
-      "sha256": "8ab0a72600cbf303b4a32327afcac6302739f808e15bd6279852a4da288925d8",
-      "unconfirmed": true,
+      "sha256": "f1c851fcb3b7108045ab7880e1d1cdc454a684aaa753526f4a3f80e3212e7527",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00028bdc）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr.w r3, [r0, #0x80]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::getUsbCertificationSetting；返回处理结果"
     },
     {
       "address": "0x28bde",
@@ -2567,9 +2596,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_construct",
       "relative_path": "functions/0x28bf0.c",
-      "sha256": "815f05ef18eb0719f9ee07bbb3c335c5e7a8926b8c38ab4612f1305c09568691",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9b7abd71117d905c2d6a288a00b0275d2c34d0950a0c1bd8ffcb15584e69be5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x28c00",
@@ -2578,9 +2608,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_construct",
       "relative_path": "functions/0x28c00.c",
-      "sha256": "092b194b1e1e47484257e9158145844109989582252871787ab3ec1e15ea645e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c055afbb148ac8c23c3dead457a89cc430afebb4591c9f1537a15afffcda357e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x28c10",
@@ -2589,9 +2620,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_construct",
       "relative_path": "functions/0x28c10.c",
-      "sha256": "dc59f860aa8bdc8929b5e1562712525c6f6f5c3c6d5f4e9579349f89f20d3a2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30f452d91584fa6e8360b931e9a552beae058b0efc1df993f1b048ef3f95de96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x28c20",
@@ -2600,9 +2632,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_construct",
       "relative_path": "functions/0x28c20.c",
-      "sha256": "9c34f1011ecacb6cc886e99d7c81583969078aba4a9459a7d3d880c18cd01d1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17ebeb9eb02a6abdf0f428204a5ba3e00a9f39997e653a67318eb79273470d71",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x28c30",
@@ -2611,9 +2644,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::startup",
       "relative_path": "functions/0x28c30.c",
-      "sha256": "57b9c2491cac9067123ac03591273d3efed9e3745d89673e73baf1c35d8f2d2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7ba4b616e17efc26f097de5482fde891cc377d5da6e3c5a32fc367243cc115d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::startup、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode；返回处理结果"
     },
     {
       "address": "0x28c9a",
@@ -2622,9 +2656,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::shutdown",
       "relative_path": "functions/0x28c9a.c",
-      "sha256": "472ec5d4a7458693eacac199fa52266b1c504dfcbded08bc9107624912a5ab37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6b0f39469550f1bb11a46e2c55092cfffd8f2d61a017379060d020a898df1cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::shutdown、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode；返回处理结果"
     },
     {
       "address": "0x28d04",
@@ -2693,9 +2728,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configUsbEnumerateScheme",
       "relative_path": "functions/0x28fa8.c",
-      "sha256": "832d6315052ad4038486325c0ddcb5883ab63cb6de8ea2fa081c583a37588349",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f4d9d44269b8fae2eb8cf504759c9730c5aeea99030e4e045e8fa1332e10875",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configUsbEnumerateScheme、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x290b4",
@@ -2704,9 +2740,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configHostEnumFeature",
       "relative_path": "functions/0x290b4.c",
-      "sha256": "1449db30567e4ce8e15ec01b3977ebf21ec894ec501941542017b61b041c8f02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "743dd8082d591bdbb25d7c427da7c7e3eb16f2b7dec27e0cba37c58387cc9f6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configHostEnumFeature、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x29138",
@@ -2725,9 +2762,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAoaTimeoutAction",
       "relative_path": "functions/0x29248.c",
-      "sha256": "ae07030eedf49ed4a4291b234458d02426c418b6195c4ecdb0154917cebe6f11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "450525ab6c55a68777a6869420df3eaa597c1eab289819b24891796248891665",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAoaTimeoutAction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29354",
@@ -2736,9 +2774,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAoaEnable",
       "relative_path": "functions/0x29354.c",
-      "sha256": "6a1e586f1ec4d87bdbcb5b94d9983ae18cf7994423ccb8362525014011e2e63e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c3b58f931446fefc538424633b9fe93497a30cd5fd171d476a44d06eb6222b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAoaEnable、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29460",
@@ -2747,9 +2786,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAppleFunction",
       "relative_path": "functions/0x29460.c",
-      "sha256": "16c84eaeb8faa0e53036fe958adcbe2c7bcf25b16c6c5dc231d497dd042e6261",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73ed468c1607cc690ea8bc041635b5469a417513e5ea1eb04ebc793726e675db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAppleFunction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x294d4",
@@ -2758,9 +2798,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configUsbFunction",
       "relative_path": "functions/0x294d4.c",
-      "sha256": "279f63f6106bd2dda917dfe123a626d9d8fc87548ef4ca96070a9d2ec8d6a4d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4cbfd5f62c386eb229a0313093bcd94bb91d54fbcaa13a6e498fe85b65fc8fbe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configUsbFunction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x29548",
@@ -2779,9 +2820,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::appleRoleSwitch",
       "relative_path": "functions/0x295bc.c",
-      "sha256": "d17890306865e17c89ba9ef0af8eeccc8028175f7f76b4135e437d6de3c6a796",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85856432d7cb3f1c1b27b64e2f905dfca21f7a85688bdae23f08fdcb6ccc4f0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::appleRoleSwitch、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x29630",
@@ -2800,9 +2842,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::power",
       "relative_path": "functions/0x296a6.c",
-      "sha256": "8d9f054c208f1f133398b7c6f1a77929f0fab32162516af532717b56faea756e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "693bd72ad39392947d2c7278e65f30e6a8f5c944d5eb82b1581e8bad52e7e000",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::power、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x29728",
@@ -2811,9 +2854,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::reset",
       "relative_path": "functions/0x29728.c",
-      "sha256": "ae4b95d380de546bb6ca8223b153dcab81c40b3d3ea9255cadc8b33dccaf7629",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a96b7aa6e4bc8556a20575cc499b03aa3d7e10e8e10246205357d0e9d5e20cdb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::reset、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2979c",
@@ -2822,9 +2866,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::usbDeviceIsActived",
       "relative_path": "functions/0x2979c.c",
-      "sha256": "72815890d2b424eb9398d926a090f676b585a77eb4c163bfd830f0a0bbd1acb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a780b46f2bc2d2f67caa30a1074b0a9efc09415900b3a022b111e7b07eb6137",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::usbDeviceIsActived、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x298b4",
@@ -2833,9 +2878,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configMessageEvent",
       "relative_path": "functions/0x298b4.c",
-      "sha256": "4114dbc33111a06de1dfe41e468e0b4a46cfbad19482e49041f0e59f1048fac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbd466307da729991f5ece89de9043f6551159bc3a9adb7ec9a08264ccf73ebe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configMessageEvent、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x299c8",
@@ -2914,9 +2960,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAoaFeature",
       "relative_path": "functions/0x29d04.c",
-      "sha256": "e38fc0fbd83d04e42ff82c8f03a07d8e4ca8251bf39e5cbaa8d003d28a65946c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01d91bed34fe19ba209144c56a7c3a1d7e72caa0502ff63712b88f4c01dc27a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAoaFeature、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29da0",
@@ -2925,9 +2972,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::aoaModeSwitchFilter",
       "relative_path": "functions/0x29da0.c",
-      "sha256": "600614883b929c879e34324030617b8ee58fed4beecfbc4624c45687ba4d8670",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3823148e24237cfcaf215dc9556576fd03d15980a95c9b9df0631376196813f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::aoaModeSwitchFilter、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29eac",
@@ -2936,9 +2984,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAppleIapNodeName",
       "relative_path": "functions/0x29eac.c",
-      "sha256": "a2ba6986e31b918a45e0e1934caa7fcf44f78830d265a459182e822a768b6eb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d7ac1ea82e00acdf84787aa03a70142aa39bf9d3ce778d697324f11d397b70d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAppleIapNodeName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29f48",
@@ -2947,9 +2996,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAppleEanNodeName",
       "relative_path": "functions/0x29f48.c",
-      "sha256": "66d97b4b88c72262d72b81780b4933e7e5bf2034559e13455950f67200bc14a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "470807dee65e7fd409a32e287d5b9baf736d6998611952972403d920a253c51c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAppleEanNodeName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x29fe4",
@@ -2958,9 +3008,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::configAppleEanStringName",
       "relative_path": "functions/0x29fe4.c",
-      "sha256": "55ad22383dabde7a9a865a8e60da77233bb99a873d3fa2bf0307fefed01722ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4135bf21fb0ca573c539c81cf99ad69392fee90fed6d15af0ef510f9324306c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::configAppleEanStringName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2a084",
@@ -2969,9 +3020,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::requestHiCarNcmSwitch",
       "relative_path": "functions/0x2a084.c",
-      "sha256": "43f44dbf9007f3cf0ba440b53d158d83800f2740271d67a664a32e85aabd5dba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c53cbfa0ca78b8a1e640e87ed818566c96d4cb7c68ebcb96f23fb7a667187656",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::requestHiCarNcmSwitch、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2a18c",
@@ -2980,9 +3032,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::getUsbSerialNumber[abi:cxx11]",
       "relative_path": "functions/0x2a18c.c",
-      "sha256": "5534d7b7bee0bde83373a68cc9ab8d48b1bcd311b2a47ff68274d46975a07e06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01f5de1fee7150fd22defaeb91e5623679589b6d23ce185a5141a4bebacb2a0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::getUsbSerialNumber_abi_cxx11_、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2a24c",
@@ -3001,9 +3054,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbManager::getServerVersion",
       "relative_path": "functions/0x2a2c8.c",
-      "sha256": "a8c7331ae4e1ff9b1ab8866b119800bebde1c35121f8c45b3e3b040a1a796d32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "daf845b1c19e953e7b93990b9f910bf8ff11356a8ee8050d395fc0318a991d21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbManager::getServerVersion、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2a3b0",
@@ -3091,9 +3145,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a4a0.c",
-      "sha256": "e065ca59ea5d957826ea938e30b44054d2e52af509b82ef5fbb826dde88f3849",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf72ccb5fdd37900618ef4b032ff521e33ceefd955631477822cda2298cf5ade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2a4d0",
@@ -3101,9 +3156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a4d0.c",
-      "sha256": "39f8d579b9f6f8947ada968a08cb1a535c7a3dae1f75b6e9c7209f38f035072a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d073b775e999e7debd0104a86a84203d78310bc9ec9013e029d113640373bd22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_assert、valueFor；使用字符串 \"IUsbManager\"；并访问全局量 DAT_00030766"
     },
     {
       "address": "0x2a4f8",
@@ -3111,9 +3167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a4f8.c",
-      "sha256": "350953d2178e80102dab62960ca462ff22878e94dac4494c07f3585b05370e0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d018063950a4d0cba8f65034026667e78b720e5e09f0abd4f4800f38c89e7ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_assert、valueFor；使用字符串 \"IUsbManager\"；并访问全局量 DAT_00030766"
     },
     {
       "address": "0x2a520",
@@ -3122,9 +3179,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_compare",
       "relative_path": "functions/0x2a520.c",
-      "sha256": "e5c9ae0c3a09672dc9277a74e0f8f7a17c2fed58dd68429818b44fb7e4798695",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0d7dbc52448099f0f357e24e9a7ab628342bf5110be4148a3161d63fc5cc4d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x2a538",
@@ -3133,9 +3191,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_compare",
       "relative_path": "functions/0x2a538.c",
-      "sha256": "36be436e806e3f9c07c06a49ade47cdc27add42dd0c263d849bd3249b1573689",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a4143160fef1b0dbeff7dd3a24540c6706ffe76cc81175222e395df76b37355",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x2a550",
@@ -3144,9 +3203,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_compare",
       "relative_path": "functions/0x2a550.c",
-      "sha256": "4c20edeb9e6c1ee7ad9ffa958b37065b27922400b7697ceba9e39712b26b09ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "faa5408f7bac1ea8a91c6c0e5858d285e282430ca874b6a21d051377a490e379",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x2a568",
@@ -3155,9 +3215,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_compare",
       "relative_path": "functions/0x2a568.c",
-      "sha256": "2d8e12f923813e543b6cfc1989a242e92ddd871f709cc376750f749647db862b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8da9830c1877e4ce21b9a4991bfa52ffa7fbaf2646d3005a5a054507f7cf5ec3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x2a580",
@@ -3165,9 +3226,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2a580.c",
-      "sha256": "1ab4b495205e925dab3aa7b78d673d1b7b34c6bb35b484f8c1d14f9a93cf270b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7180c4ca231f9be35c50a57eb4e1027d2cb6c60baba9137bf598125d7251e96e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strzcmp16；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2a5ac",
@@ -3556,9 +3618,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::IUsbManager::asInterface",
       "relative_path": "functions/0x2aac4.c",
-      "sha256": "5f6d2649f86047e3234d7e8e7504c14f6718ee196acfc5154756a514a3e6eaa6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66106f21427e66c4df8888ee4459de26188d02acfe443824dafd10590d645dda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::IUsbManager::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2ab8c",
@@ -3676,9 +3739,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2acf0.c",
-      "sha256": "02607db71cec4e5edef05bf551d9484deccb0d706bd008a5c0de4ba9ec6ded40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97f13303cfb9c640e67ba24959b1512f4851dc41eafb3e46035645ed12221d00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::RefBase、__assert_fail、get、usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient、FUN_0002a4a0；使用字符串 \"manager.get()\"；根据条件分支处理"
     },
     {
       "address": "0x2adb0",
@@ -3706,9 +3770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2add8.c",
-      "sha256": "221a34497b3d78f473da29272bc5566bd1a3d90d43c4d37ecf79a8a7cd084c9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95aabda34bc11fb15c0e9cd233e5d1b4e0300e503181710f7ee046bd5fd3ccdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::RefBase、__assert_fail、get、usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient、FUN_0002a4a0；使用字符串 \"manager.get()\"；根据条件分支处理"
     },
     {
       "address": "0x2ae98",
@@ -3747,9 +3812,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_splat",
       "relative_path": "functions/0x2aedc.c",
-      "sha256": "6e838dd17e537bf5806d3d4aeedf7f8e3810f4f5be44a9f3e4810ab5f4875c30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d082e8939e1fdb3cd5e34f7443b65aa50bdb3a46f3740d2071c36b2a9077b03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2af04",
@@ -3758,9 +3824,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_copy",
       "relative_path": "functions/0x2af04.c",
-      "sha256": "15faff28e392e18311398131771f8307f7cad80eeb2c2a7af8da495627a99966",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "301c1b993977341fb362217d1623f1c5520485aeba882e2fed4cbee761b5415e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2af2e",
@@ -3778,9 +3845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2af48.c",
-      "sha256": "6f62356fd08b3a73824e027610af0118f1cf05f6611b623d26a2a4c6b961234e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1d4fb5b8fe45404f7eb778b9f368008e9972e7a537022e1f0f5e5d6a6dd9dc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::indexOf、sp；返回处理结果"
     },
     {
       "address": "0x2af72",
@@ -3788,9 +3856,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2af72.c",
-      "sha256": "3ff2ade5157adef5231a0bf45699a4f7c18b41fb3304300fb343edfc0e78c1cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acf15343103a9633c102dfabb02e551906577842399d21939e0dfecd214d7735",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::remove、sp；返回处理结果"
     },
     {
       "address": "0x2af9c",
@@ -3799,9 +3868,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbManager::dump",
       "relative_path": "functions/0x2af9c.c",
-      "sha256": "de2a5cb23c363e087009384a33c72a2bf092e05fb0b2fa8cb3a662cceec64167",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef3029ee6ca04e30b8c2a0ec22311d9d4f32c19f7b54c71c2ce410570dad8cf3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbManager::dump、android::String8::String8、snprintf、android::String8::append、android::String16::String16；使用字符串 \"-[%s]- \"；并访问全局量 LAB_0002b08e"
     },
     {
       "address": "0x2b108",
@@ -3820,9 +3890,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_destroy",
       "relative_path": "functions/0x2b110.c",
-      "sha256": "b0469121e3a4c95557ec8d83b4d95aa4c5aacec23fe8fd0d0a00b08febc7b325",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "03d3b2e8c76a08fe7878515d90cfc1b6e2b192f100938ffd30df4fd401366e13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b126",
@@ -3831,9 +3902,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_backward",
       "relative_path": "functions/0x2b126.c",
-      "sha256": "c8a30feced30992bf5e25034f1339cfb3dccd25e21462a07a6d33424a6443cdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33990afdc9158fde95c85a81c52f62796fa9ed5fb18f4a39fefbd8fefe672725",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b15a",
@@ -3842,9 +3914,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_forward",
       "relative_path": "functions/0x2b15a.c",
-      "sha256": "ed4c4db818fb6a7a737f146cdc4cf5bc51fc0bc9d45ef25bd1b7640ad6f773e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "953676100b4a01b5d7387e85204d3836d7811a81346756385bc8b536653c603a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b18a",
@@ -3883,9 +3956,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_splat",
       "relative_path": "functions/0x2b1e6.c",
-      "sha256": "560b9813f48a9dc8fbee50c8662b4c8a8fcfec754361ba9273082c1a2d923551",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aac6d400d4b6ecf5cc76b6c2912da1baf828663c186df11843e89b57a8a76f77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b20e",
@@ -3894,9 +3968,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_copy",
       "relative_path": "functions/0x2b20e.c",
-      "sha256": "2b77c365b1036218dc113f1f5fbda26be59ae33296778a8a0729e3916f8167b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66dafaeb113586f8a002b9dc6cb4085abd8db4cdb8b69647e537a3978ca9a36b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b238",
@@ -3914,9 +3989,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b252.c",
-      "sha256": "4f05a849af074ef69cc88eeda9c16de75b8243f7ac8dfe029a0f8aeb07a2c1db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad395cb36d38701ff026a752bf3374fee8735c181e4d50ef91b5b9c127c41eb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::indexOf、sp；返回处理结果"
     },
     {
       "address": "0x2b27c",
@@ -3924,9 +4000,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b27c.c",
-      "sha256": "af891147b5bce4c09d702483d41d2b84599e767f67d0fb4bd6b226b2299b3fa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a4237b8df2654fd742efba46ff9509dca9b9b4001df506bc6d2a9a314385bea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::remove、sp；返回处理结果"
     },
     {
       "address": "0x2b2a6",
@@ -3935,9 +4012,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_destroy",
       "relative_path": "functions/0x2b2a6.c",
-      "sha256": "c292e68992e6f70bb685fd7f2d3aec0a0d4da44fca67aa3d9526c64d84e8ce55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c251d7807942c2c3baa2ce7deb0c8ae880de3fe2dc39f07b0169a2bce4a02c87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b2bc",
@@ -3946,9 +4024,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_backward",
       "relative_path": "functions/0x2b2bc.c",
-      "sha256": "0f0fc2dc7aca08f4732d285c7bb22f1fbc9e5c5f7e3e76e3437aac1381e511de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8f88d8d142ff9770413b860d8773f1d79ea64c310659cf754fd8d3da411b262",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b2f0",
@@ -3957,9 +4036,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_forward",
       "relative_path": "functions/0x2b2f0.c",
-      "sha256": "b6b2c9cbb28a6592a28b94095b3032cbb2035a37c86734ec4b7b07b9c0f86598",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4473b3e88e02b4d57e86368a49fe07f4a117906b24e7d008d8b52f72f1b381bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b320",
@@ -4067,9 +4147,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2b6c6.c",
-      "sha256": "1f1fc9839cefb409685d7ec2df534cb461569d66de818e9cc65d7969428a4a6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63b36a614d662a906276478f7d695b3894107c86bcb3b8153128174559a26346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::remove、sp；返回处理结果"
     },
     {
       "address": "0x2b6f0",
@@ -4078,9 +4159,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbManagerNotifierDeathRecipient::binderDied",
       "relative_path": "functions/0x2b6f0.c",
-      "sha256": "8215646fad4e85c788aeaa27958b886a36177e72be6a3cd5159c6253aa06ba3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e1a8b0ccd9c0794db5614f371a4edf57a05c5e69316f296e54896192f006d28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbManagerNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_0002af48、sp；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2b7a4",
@@ -4089,9 +4171,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_destroy",
       "relative_path": "functions/0x2b7a4.c",
-      "sha256": "7c8117ba6466101d4127278ba2819a42fbf1d9a7d33bd4247e896876268498d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69e6404ccdc0609e4c20a79e350da551cbd1f2adf01d3174ef2a2562fca40d56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b7ba",
@@ -4110,9 +4193,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_forward",
       "relative_path": "functions/0x2b7d6.c",
-      "sha256": "e79fc4b1c52974684481d8299598eedc82cdadf2cb578c0bf85e4d44a3b82cb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e45481a8e7bd9921bed70dbe376c01d10b6ee6568bbf8883ee314776e4b5178",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2b806",
@@ -4121,9 +4205,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_splat",
       "relative_path": "functions/0x2b806.c",
-      "sha256": "533f3e8d6707e7d9a44a98b2626bab7ccbba1c61892f31469055da0ca0560bd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09a2b133d8780f092f9b6d794d6ff070f138a91257932ba9a6d93784cd9b6c25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b82e",
@@ -4132,9 +4217,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_copy",
       "relative_path": "functions/0x2b82e.c",
-      "sha256": "d56b89f3b28584a3cf59b37dec3f68914e3b32b8d44ace6752daa2423d85579d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f2d727516839878be70ef85ea7735c66bc5140626e470f037c2fcf2452e3c50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b858",
@@ -4143,9 +4229,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_backward",
       "relative_path": "functions/0x2b858.c",
-      "sha256": "93fcc19a0670e96582464181f08876269e15ff888f737d099400d32d7f3dd3b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6a9d6f0572d49bd0bedbae4970deded6b94fc771a24ec1d80596bbdee99fb2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2b88c",
@@ -4203,9 +4290,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2bc42.c",
-      "sha256": "6173b0d9144f2b29c1c5354fb2156ba272d1e2972a8b5acc63ab1f6d7a9da732",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "227528363c2139bf5237d7a307177b9b6318b6d41e6051024f0b0e205ed756f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::SortedVectorImpl::remove、sp；返回处理结果"
     },
     {
       "address": "0x2bc6c",
@@ -4214,9 +4302,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbHostNotifierDeathRecipient::binderDied",
       "relative_path": "functions/0x2bc6c.c",
-      "sha256": "9371301ca559b2d8b3d26ff36804d803613043b095ab87872798e02fe693ac86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28286edc838f0f9d4b0c4c67ecf8d4955bf52c6474333d309c219b6a8ffc81db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbHostNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_0002b252、sp；使用字符串 \"IUsbManager\"；根据条件分支处理"
     },
     {
       "address": "0x2bd20",
@@ -4225,9 +4314,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_destroy",
       "relative_path": "functions/0x2bd20.c",
-      "sha256": "856e8467e44c2504464cced39c5d0e51388221a61a804b00b4d3e54cad86a947",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf72e13cdcda8da9af2445e91173465c71bf5795f425dd8fd9b4af5d85b0539b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2bd36",
@@ -4266,9 +4356,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_forward",
       "relative_path": "functions/0x2c0c0.c",
-      "sha256": "c980a3ec952d800cf9cab8ae8caf2d265be8afae69b0ba89b89d4264ee20a513",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5f28ed89ee54f25f2a1706078a2b741b37b684c8759771444e91eefbb7a8936",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2c0f0",
@@ -4277,9 +4368,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_splat",
       "relative_path": "functions/0x2c0f0.c",
-      "sha256": "f777e6dd4b9f9363a2340b34e0121ec87a7e84cac76b6b9e4985e2f40d47bce5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "954cb066cfeb9f80cfabad4205309d3e16c886f60e708953731a00c0762e87f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2c118",
@@ -4288,9 +4380,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_copy",
       "relative_path": "functions/0x2c118.c",
-      "sha256": "31ee12e9640dc99b022a02949fadf7f02aa2865e2eaac25179ab976d22fd32b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d200586ae6797dce946b0dd779420c12324e9e5fd159258953101a77b6a395a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2c142",
@@ -4299,9 +4392,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_backward",
       "relative_path": "functions/0x2c142.c",
-      "sha256": "22c9a968419b336c124419d53ba9c5bfe3ab7aca5fb3ed8d19d2f31848e23653",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6723cce4d19af6143f90aaae52a3503be56fcfc1224ecd1b1db29a0640c9e58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2c176",
@@ -4610,9 +4704,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_construct",
       "relative_path": "functions/0x2c95c.c",
-      "sha256": "49f08e0e11004def77f6577680d90dc4b5d530c22f0f94b4cdf1d7f40c42ceae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7e6b0afcac930ddb4c86e9d870fb090e89c1d54893644d6631bb03d1b9aebb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2c96a",
@@ -4621,9 +4716,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_compare",
       "relative_path": "functions/0x2c96a.c",
-      "sha256": "fa2d0f93e986f47e01123a5be28268d474bb63329897c0a2ddaea162ae17f4f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d47c9d895c0bf3f613d4a97b4a19718a131058ea531e3e9a038eaacb3d9017f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2c982",
@@ -4642,9 +4738,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbDevice::getConfig",
       "relative_path": "functions/0x2c9a2.c",
-      "sha256": "ef196ed428fa6e149e69df6e5b48535fd8f5c4872f63efeb54860c51a775e09d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa110abf8c9c2919142931cae2b2e4718c1732f96ad426ed9553a9f06c44bfbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbDevice::getConfig、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2c9be",
@@ -4663,9 +4760,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_destroy",
       "relative_path": "functions/0x2c9e4.c",
-      "sha256": "253e3f2d9712b7902eee699fa2e7c929d5b9897cb0261f1681371b786eb1f6b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37e245f0e6c8416a79ba30d5c16359e015683f58d6b3c71a2a2d6e6eeabce4ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::decStrong；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2ca08",
@@ -4713,9 +4811,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2ca9c.c",
-      "sha256": "b0ebb79cfbfea7cbc5fd5fbd1cef06ea42b21bd0cefdc830df84bf4c29299e12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15308cd2573074fdf42489b28db2b98f8b566c85de6af8e7b73c46d5444b18fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::~RefBase；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2cb00",
@@ -4903,9 +5002,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2cd1c.c",
-      "sha256": "a2218535ba542e5ee138803382eae380ab801c573d7ca52efd3c9ead9571a8fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b02b01e9b74ceb1944c1c01393d7ccdbf45d9fcbe5d2f9a4ddd5a603d507175",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::RefBase、android::RefBase::incStrong、android::SortedVectorImpl::SortedVectorImpl、android::SortedVectorImpl::add、__android_log_print；使用字符串 \"UsbDevice\"；并访问全局量 PTR__SortedVector_000456ac"
     },
     {
       "address": "0x2ce50",
@@ -4944,9 +5044,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_splat",
       "relative_path": "functions/0x2ced2.c",
-      "sha256": "e2ddbf47d878649475e3a2faba3a30f13c158174a7c63051f92c5b99440c0353",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c96f188a03f040aa074d28d6f9d8b54eda740fc26a9aace3d55caddc46e8c7c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2ceec",
@@ -4955,9 +5056,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_copy",
       "relative_path": "functions/0x2ceec.c",
-      "sha256": "b10f0b78839ee5983641314c3a96a1a16fda9b7a613dee265fccda36df2ac1f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb0470f68b1edce7385661c460ab63052cf0cab28cffa1b488da975865b0b2bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2cf08",
@@ -4976,9 +5078,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_move_backward",
       "relative_path": "functions/0x2cf3c.c",
-      "sha256": "cbd6515175142492ec3aa767061b440cbebd6f39a6d718dd6a8a1b7bf1793e64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06d9b99ef74d26eac218c02198f8a6e0984f0c0995cc5be8a97104610fb6e354",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00028034；返回处理结果"
     },
     {
       "address": "0x2cf46",
@@ -4987,9 +5090,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::sp<usb::UsbInterface>>::do_move_forward",
       "relative_path": "functions/0x2cf46.c",
-      "sha256": "9aea91a1e0a7b1b5b03962a7498e3f46a5b551c16ee9e5e7a65ba411b5dcfc55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e734e74f35595aca4491b3662ac8b07db31cad0467e05de86125bfaa91fab0f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00028034；返回处理结果"
     },
     {
       "address": "0x2cf50",
@@ -5018,9 +5122,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::serializeUsbDevice",
       "relative_path": "functions/0x2cf84.c",
-      "sha256": "025e8c152f18c6dd5e8409ad0222d218ede73c2135414e30f745ef003ff661f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9370ecc86b4512e65da9aee0b9a5c8313d8796ffc39b6aa254ad7920c9b3302e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::serializeUsbDevice、android::Parcel::writeInt32、sp；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x2d0ae",
@@ -5049,9 +5154,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::deserializeUsbDevice",
       "relative_path": "functions/0x2d0e4.c",
-      "sha256": "64d3c41ac82995f7832d7ffcda43ed7bb91272fc24e32c86c3d3aca39b1ba008",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45c81d136b63b819e0f8a67fca0f177003a1b3c7975b15683d995c691d6d0920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::deserializeUsbDevice、android::Parcel::readInt32、operator_new、UsbConfig::UsbConfig、android::RefBase::incStrong；使用字符串 \"interfaces add fail, ret=%zd\"；并访问全局量 PTR__SortedVector_000456ac"
     },
     {
       "address": "0x2d29c",
@@ -5153,9 +5259,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2d3bc.c",
-      "sha256": "93cfd344d935212c2ac2bca6cb302aba604b5cdca83f4eb67fad20eff04f3ed6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afc70469fbc75d0f56f58ab5f7917a0271ff9597685c08c8deb525fef949e6ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2d3ec",
@@ -5454,9 +5561,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::IUsbManagerNotifier::asInterface",
       "relative_path": "functions/0x2d848.c",
-      "sha256": "1c519c02e15c945c5f5378932720b9b9fc37ce829b84189e1ba35d66ef1d49a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8976445eeaffe97cb1ea3990147552f397357f0b028d1a68ae5be914851ecb3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::IUsbManagerNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2d910",
@@ -5625,9 +5733,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_construct",
       "relative_path": "functions/0x2db8c.c",
-      "sha256": "33c463fce6a7bb78b070cf9fe0e8829d54b7707f19f62c6c9cc186f7b59e1232",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30676399ac118f583aa5667ebd9b98c82f16ab3c097ebdfcedf4936b28e38967",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2db9e",
@@ -5646,9 +5755,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_copy",
       "relative_path": "functions/0x2dbb0.c",
-      "sha256": "233d3b907f7887557da66a46929123592dfb134f8e6c5fcfe1f59bedf3bb402d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27b25d074e2bb792b273a6a2a4a2b5a70bfc02cc86c02f0a8e43edd6a31cb76c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2dbda",
@@ -5657,9 +5767,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_destroy",
       "relative_path": "functions/0x2dbda.c",
-      "sha256": "198d84f51408ab77c81cefe15a8b232e35fc7b3dc1338f670dda59e62e9e174f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af9e34f384387b953c0110f11aa343bf99ac5787db3d7b17d1df0b88141ca3ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::decWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2dbf8",
@@ -5688,9 +5799,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbManagerNotifierProxy::size",
       "relative_path": "functions/0x2dc34.c",
-      "sha256": "24f92f8d5812bc31b8f180e843627723fd1ca9055f187871ab599e651238a876",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6014daba45382b674d427a5c5d365f6970d370927b50b7d3705cc712fa3de13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbManagerNotifierProxy::size、__android_log_print；使用字符串 \"UsbManagerNotifierProxy\"；返回处理结果"
     },
     {
       "address": "0x2dc54",
@@ -5699,9 +5811,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_splat",
       "relative_path": "functions/0x2dc54.c",
-      "sha256": "685743f77c69fc7936602aeba3dc0ff5be7f301941ef652b921d67292e4b5096",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae02b13bafc1a7a3d26521efdde092c02787cfeeb5a539fbf5696cdb7d89d919",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2dc76",
@@ -5710,9 +5823,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_compare",
       "relative_path": "functions/0x2dc76.c",
-      "sha256": "e264c2695187717ecc3b9235d291518035a28880846b32778cf55d18286b383f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "742e9a9188a08fc6381a01fd5c6260928a1a2b1fd84ceeda8261d018988482ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2dc94",
@@ -5861,9 +5975,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_backward",
       "relative_path": "functions/0x2df6c.c",
-      "sha256": "bac02281ad50f318d6c0c18727ac1c0ac593e7d55eeefa60c3c62dd020b02b4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7413fff5c4b0bca138ada6095eab23801cb0a9ddc13c98460ae2ddc43fbd4b07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00027f34；返回处理结果"
     },
     {
       "address": "0x2df76",
@@ -5872,9 +5987,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_forward",
       "relative_path": "functions/0x2df76.c",
-      "sha256": "aab013cf409ec5370789e8ee16fd131c715eabd215de35a28721829c2d5d92cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f56ad8595724f47275ba5f4cf519b5dff7dc98dd7ea8010d6a4879465909700b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00027f34；返回处理结果"
     },
     {
       "address": "0x2df80",
@@ -6031,13 +6147,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbHostNotifier::attach",
       "relative_path": "functions/0x2e1f0.c",
-      "sha256": "b79cebe7e9b819ba1edf582934ff657ace0e6a4507d3810d20384140a4332bbd",
-      "unconfirmed": true,
+      "sha256": "fc0c3cc4082bbf450f0d310502d24fc7ffcd0041b5deda20d8763dbc48680ae1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002e1f6）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbHostNotifier::attach；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2e1f8",
@@ -6110,9 +6227,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbHostNotifier::attach",
       "relative_path": "functions/0x2e28e.c",
-      "sha256": "9ada881c5f9a196be3d52bffcf1f55d44d31daca2764cdc2e306eb14d845fb5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa68e1359043c5f79c5bd050975f4ee73837996aaaa3fbaedf94bc24d5966fa9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbHostNotifier::attach、android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice；返回处理结果"
     },
     {
       "address": "0x2e2fc",
@@ -6121,9 +6239,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbHostNotifier::detach",
       "relative_path": "functions/0x2e2fc.c",
-      "sha256": "b7fc355154c0f0868be76f275c666b93fdf9e24ff0e1f0563cfaafe1bd71a918",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51f1f636741da651a4e0e1eafa45c3588473388090a2762cf2abc7f9448caa61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbHostNotifier::detach、android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice；返回处理结果"
     },
     {
       "address": "0x2e36a",
@@ -6131,9 +6250,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2e36a.c",
-      "sha256": "0835691de588d8b6cf9cb0fb6b6f16a0f218a95ec54bf69a0c32389e4556abbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff262a6ef07df23575d6070d72480fa56e20492298dadcecd04e5f6b8d166b84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2e398",
@@ -6432,9 +6552,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::IUsbHostNotifier::asInterface",
       "relative_path": "functions/0x2e7f4.c",
-      "sha256": "7353f4f6518c6dd0a1652484fdb051e9e1de9a0120520bca72a41ba7b178ff3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e2a8badd02fad0d33e7c25a7281b962c7e1d60fa602971d3749a0533ddfc5e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::IUsbHostNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2e8bc",
@@ -6623,9 +6744,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_construct",
       "relative_path": "functions/0x2ec0c.c",
-      "sha256": "45310c8168778079fe24265e53dd3385c2aee5bd548fc0fd3c0110765ff8117f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ddbbb8535666f6699675abb60e519f78b2e88396478fb58b9adb8773fafa8c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2ec1e",
@@ -6644,9 +6766,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_copy",
       "relative_path": "functions/0x2ec30.c",
-      "sha256": "00f92e650c76d0a26a52d342bb262d593d8b0e7bc24623e3c9185d5f50e9a1b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc2fae7e1d3c4b151e1696e01fc2be44c53e10dc2857a754cf5cb2eaf56bd3ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2ec5a",
@@ -6655,9 +6778,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_destroy",
       "relative_path": "functions/0x2ec5a.c",
-      "sha256": "156c502664275ac0ff233f91963f58d59f3dac9e8cbba1ac2a063edb3379a5ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "339500f03d2e265388e6cf29225da0ca5f3e8ad7fde1613aa77e3bacd897cfca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::decWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2ec78",
@@ -6686,9 +6810,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbHostNotifierProxy::size",
       "relative_path": "functions/0x2ecb4.c",
-      "sha256": "bb8625a547370ffc241318a0dca618e4d380196154694ca530abb9e076fb52f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d24c8ef33fd60252aab86408bff2b7836c67346fb13b6e5e00a2b23087719f81",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbHostNotifierProxy::size、__android_log_print；使用字符串 \"notifier size[%zd]\"；并访问全局量 DAT_000314f0"
     },
     {
       "address": "0x2ecd4",
@@ -6697,9 +6822,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_splat",
       "relative_path": "functions/0x2ecd4.c",
-      "sha256": "96314d0e5ec3f39c7696655e40bc360c33bda547ea644b00f5203a265c1903e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5376157030efc310139a2d1462e6040e56704974a89d4ea51acba6e560799c95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2ecf6",
@@ -6708,9 +6834,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_compare",
       "relative_path": "functions/0x2ecf6.c",
-      "sha256": "603407e556e85845986e28608e1da573b8cbe94ce20ff11b56d636b46b5e0b20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bdee25390bddbd60172b639049f7d763810a8866248390438f0dd302eff4a94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2ed14",
@@ -6829,9 +6956,10 @@
       "mode": "Thumb",
       "qualified_name": "android::wp<usb::UsbHostNotifierItf>::promote",
       "relative_path": "functions/0x2ef20.c",
-      "sha256": "981f3b1b867a23fb21b6d6f093f2a5d4f20f3b3383314c05f3f858e51295a0c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ed432a04e117c0ed5c5726f6bad73613974952b0c8d10a5358e3f31fd4fc6c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::attemptIncStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2ef4a",
@@ -6860,9 +6988,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbHostNotifierProxy::attach",
       "relative_path": "functions/0x2efc2.c",
-      "sha256": "f88d59e586dfba6c53099efce0417e595b5be87be5f5862f42e4453db2e44b20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3315b3be925a9397ca593af2dac8d4da336817a7a165eb5441f9471986ed4e7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbHostNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::~Autolock；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2f024",
@@ -6881,9 +7010,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbHostNotifierProxy::detach",
       "relative_path": "functions/0x2f036.c",
-      "sha256": "988251858238a4580ac6bd56d26b644e4d9b4b1d22e0e4046b58a82ee64c12c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fc7f3e689748f5c6e966d6fb4f1eaf9cfe5b81f40fc29beb3dea297236754d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbHostNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::~Autolock；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2f098",
@@ -6912,9 +7042,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_backward",
       "relative_path": "functions/0x2f0e0.c",
-      "sha256": "59d2544fa7658f040969fda871333ecd637b204b512177ade05a6671c8f22f15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3458500bd4b16169f6851f8bc992405b424bc195aa72bf5abae997646e469a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000280cc；返回处理结果"
     },
     {
       "address": "0x2f0ea",
@@ -6923,9 +7054,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_forward",
       "relative_path": "functions/0x2f0ea.c",
-      "sha256": "306411991457a71406e1acf6d68cac592f842a50add0a31039d48af8fbca4f2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0929c8c14eba67c4f73f4629ae0d4862a46d15b21d24009f6f7447208fdbb17c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000280cc；返回处理结果"
     },
     {
       "address": "0x2f0f4",
@@ -7130,13 +7262,14 @@
       "mode": "Thumb",
       "qualified_name": "usb::BnUsbDeviceNotifier::attach",
       "relative_path": "functions/0x2f398.c",
-      "sha256": "05335a4f8bda81757e9235de84469ec594820a622a63b2eccdfe6c4ae695fea8",
-      "unconfirmed": true,
+      "sha256": "b150c47781e03879e589dc182969fdac756515944bbfd7729c3353b54895e205",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002f39e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0x10]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BnUsbDeviceNotifier::attach；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2f3a0",
@@ -7209,9 +7342,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbDeviceNotifier::attach",
       "relative_path": "functions/0x2f436.c",
-      "sha256": "89f2bb55c72c3c25a3394c1943c2eb12947542d1d3c876e63ad012682e11fc9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b55251ae951f0bf0e39a41ac80f8e575c60360d95edfcf09b6110afc9155cb4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbDeviceNotifier::attach、android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice；返回处理结果"
     },
     {
       "address": "0x2f4a4",
@@ -7220,9 +7354,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::BpUsbDeviceNotifier::detach",
       "relative_path": "functions/0x2f4a4.c",
-      "sha256": "9a50c3c39e72771777c0a9dab33ea794aa92e9843beb7404f6154b59205be085",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e4aacaf2c492334a9d014d0ec3e14bff258781e72f7c1ac2e1f305bea479630",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::BpUsbDeviceNotifier::detach、android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice；返回处理结果"
     },
     {
       "address": "0x2f512",
@@ -7230,9 +7365,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2f512.c",
-      "sha256": "356bf07de3dc734f3912e8460e73204944cc2fb46267bf7f30f8584ecbffe5f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d751cedf4e4050fb40d662511873a57112ac74220f33b6cf0cd0660f437bb0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2f540",
@@ -7531,9 +7667,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::IUsbDeviceNotifier::asInterface",
       "relative_path": "functions/0x2f99c.c",
-      "sha256": "23e3369cf879b735d9e3b3c2eae5249a17676f58133a019ceb3ca40bc9d6b168",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7013ecaf2e24d55596b944a060317128ded3b6a9fcd97c6b3f87c2b11bc669fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::IUsbDeviceNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2fa64",
@@ -7732,9 +7869,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_construct",
       "relative_path": "functions/0x2fe00.c",
-      "sha256": "be002d546665fbe51e16d17e2abac50bfaa2429da64c65114bf3d13df5855b1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c4450637336761a939e2e0d30acea42b749f6774ddd1d968d0caf0850989b00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2fe12",
@@ -7753,9 +7891,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_copy",
       "relative_path": "functions/0x2fe24.c",
-      "sha256": "c3faab5d9ec80d77bdbc30bde4472aa0c5e4d72b2da3f1977d24fcc50e1b5dd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "144c86021cca05e87ecb8eb918f06c8c0b5c0e63f3ad65539a2f3e3cc4044e62",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2fe4e",
@@ -7764,9 +7903,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_destroy",
       "relative_path": "functions/0x2fe4e.c",
-      "sha256": "e295c2d8a680bcb3def50e9c426d2594aabaf0634f304a70e84b36458fa0dada",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "603048b14bed5a7ba5ae342926ff01ec1e949d75f4ec78902dd0827dfde21546",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::decWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2fe6c",
@@ -7795,9 +7935,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbDeviceNotifierProxy::size",
       "relative_path": "functions/0x2fea8.c",
-      "sha256": "fd201d84158e2cb91f620735b01f45a4c2732b842f04f0c9063d3c3cde5e8533",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53bfc7750afe969c3a3c6fd3f164d97e9004c45bcb85e37a2135695af1a16aed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbDeviceNotifierProxy::size、__android_log_print；使用字符串 \"notifier size[%zd]\"；并访问全局量 DAT_000317ec"
     },
     {
       "address": "0x2fec8",
@@ -7806,9 +7947,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_splat",
       "relative_path": "functions/0x2fec8.c",
-      "sha256": "c1500473550ed479bb16f169413eef43569b40c80b2d411687a867218921f247",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e6d9ddef1140a0abe7c565b92c0af895677e67a75404e2ef23bec3c03318d8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::incWeak；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2feea",
@@ -7817,9 +7959,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_compare",
       "relative_path": "functions/0x2feea.c",
-      "sha256": "54326a5812db764a12738907e9c59ef15569f27860fda78c0181c8d7cf549a45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8354f3364a413e17d4cbc73b4061d56489d342b2a475bf04593af6e3078c61d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x2ff08",
@@ -7938,9 +8081,10 @@
       "mode": "Thumb",
       "qualified_name": "android::wp<usb::UsbDeviceNotifierItf>::promote",
       "relative_path": "functions/0x30114.c",
-      "sha256": "38ffde993ee726a0b628ce809533a726394ac69be670522c673c2eda9f6a3df2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebbec04706694cc9b60eaebecbb98ccfdd3779f1f09bf72f4a504fc3fea373ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::weakref_type::attemptIncStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x3013e",
@@ -7969,9 +8113,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbDeviceNotifierProxy::attach",
       "relative_path": "functions/0x301b6.c",
-      "sha256": "6a62d066fda3741a17837191732c94bf0e8c52e8b05a9ae0c00a9d5c35df0180",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04b3f44a93178bb6ea018807dcc922825caf5ad08aba9e1f34328346b5ec5bac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbDeviceNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::~Autolock；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x30218",
@@ -7990,9 +8135,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbDeviceNotifierProxy::detach",
       "relative_path": "functions/0x3022a.c",
-      "sha256": "946008a866bd3c72d9f93d844be300f2ee06463ea254f56f238217e09fc0d424",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f4a0e2762e3533aff77f409fe3730d7262474a4108c494de7e5e509ea87a228",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbDeviceNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::~Autolock；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x3028c",
@@ -8021,9 +8167,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_backward",
       "relative_path": "functions/0x302d4.c",
-      "sha256": "f396c49f169bd2d54d66239fa5a49f6a9f4a09081df90d1ccbe53d719b18cca9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9fcf863b1652bc008813d2720f1f47f581d49eabd401c0f86afa84c32652250c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00028168；返回处理结果"
     },
     {
       "address": "0x302de",
@@ -8032,9 +8179,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_forward",
       "relative_path": "functions/0x302de.c",
-      "sha256": "effdbff30b7edf018206782001e74c3e01785226e47276a0b8610afc897cc616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cf3638cedc2edecabdd33e500185cb8e619ce25332b29dbdde4cfea160bc0ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00028168；返回处理结果"
     },
     {
       "address": "0x302e8",

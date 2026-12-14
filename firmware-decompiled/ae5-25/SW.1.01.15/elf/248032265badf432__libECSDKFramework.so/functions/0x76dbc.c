@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、Value::isArray 的调用。
+// 功能：Json::Path::resolve(Value const&) 的返回副本版本：沿路径下钻，成功返回目标 Value 的副本，失败返回 nullSingleton 的副本。
 // 名称：resolve
 // 地址：0x76dbc
 // 组件：libECSDKFramework.so

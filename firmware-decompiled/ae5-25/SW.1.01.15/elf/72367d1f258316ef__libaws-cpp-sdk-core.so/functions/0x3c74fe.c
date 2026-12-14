@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：处理 allocator<string> 在移动构造/赋值时的传播，按 propagate_on_move 规则返回移动源/目标分配器。
 // 名称：__alloc_on_move<std::allocator<std::__cxx11::string>>
 // 地址：0x3c74fe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 记录写入：把多个分散缓冲区顺序封装为 TLS 记录发送；主要调用 __aeabi_idivmod、FUN_004f3c00、FUN_00514ee0、FUN_004c9144；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004ca2dc
 // 地址：0x4ca2dc
 // 组件：libaws-cpp-sdk-core.so

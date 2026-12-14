@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、__type___ 的调用。
+// 功能：实现 operator()：处理相关业务逻辑；调用 lambda、TEMPNAMEPLACEHOLDERVALUE、operator、__type___。
 // 名称：operator()
 // 地址：0x2bb97c
 // 组件：libaws-cpp-sdk-s3.so

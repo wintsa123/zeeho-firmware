@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 功能：从配置文件中删除指定键/节项并回写文件。
 // 名称：config_delete_element
 // 地址：0x55944
 // 组件：libbt-ipc.so

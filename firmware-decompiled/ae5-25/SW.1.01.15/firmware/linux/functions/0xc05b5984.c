@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_2 偏移 0xe 处的操作。
+// 功能：处理 CDROMSTART/CDROMSTOP ioctl：向驱动器发送启动/停止命令并返回结果。
 // 名称：mmc_ioctl_cdrom_start_stop
 // 地址：0xc05b5984
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_seek_file、avio_size 的调用。
+// 功能：实现 av_seek_frame：中止执行流程或报告断言失败；调用 avformat_seek_file、FUN_0009e404、avio_size、SBORROW4、avio_seek，使用字符串 "seek_frame_generic failed as this stream seem…"，并访问全局量 LAB_000a10aa，根据条件分支处理。
 // 名称：av_seek_frame
 // 地址：0xa1034
 // 组件：libavformat.so.56.15.102

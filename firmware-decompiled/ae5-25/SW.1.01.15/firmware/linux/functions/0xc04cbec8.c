@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sget_userns 的调用。
+// 功能：挂载 kernfs 文件系统：分配 kernfs_super_info，保存 root/ns 参数；sget_userns 按 test_super/kernfs_set_super 查找或新建 super_block；首次挂载时设置 kernfs 的 s_op、s_root、s_flags、s_time_gran 等，创建根 inode 与 dentry，并把 info 挂入全局 kernfs_supers 链表；返回挂载点根 dentry 或 ERR_PTR。
 // 名称：kernfs_mount_ns
 // 地址：0xc04cbec8
 // 组件：Linux

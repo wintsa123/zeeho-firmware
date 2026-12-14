@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、pthread_create 的调用。
+// 功能：实现 LogInit：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、fopen64、pthread_mutex_unlock、pthread_create、puts，使用字符串 "wb+"，并访问全局量 DAT_0002a4cc，根据条件分支处理。
 // 名称：LogInit
 // 地址：0x15f10
 // 组件：libxosal.so

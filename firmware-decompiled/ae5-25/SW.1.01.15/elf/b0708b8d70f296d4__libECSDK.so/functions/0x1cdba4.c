@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_doall_arg 的调用。
+// 功能：实现 engine_table_doall：处理相关业务逻辑；调用 lh_doall_arg，操作全局量 LAB_001cd898_1，根据条件分支处理。
 // 名称：engine_table_doall
 // 地址：0x1cdba4
 // 组件：libECSDK.so

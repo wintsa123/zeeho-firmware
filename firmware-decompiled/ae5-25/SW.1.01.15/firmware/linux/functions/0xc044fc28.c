@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：输出 nohz 睡眠时间直方图：按 2 的幂次划分时间段，逐桶打印对应计数值。
 // 名称：tk_debug_show_sleep_time
 // 地址：0xc044fc28
 // 组件：Linux

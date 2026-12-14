@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 mq_timedreceive：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_42203790、FUN_4220396c、FUN_422039dc，根据条件分支处理，返回处理结果。
 // 名称：mq_timedreceive
 // 地址：0x422036a4
 // 组件：librt-2.30.so

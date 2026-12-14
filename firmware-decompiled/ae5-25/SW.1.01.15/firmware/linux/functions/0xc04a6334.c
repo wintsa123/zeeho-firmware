@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_set_mountpoint、__attach_mnt 的调用。
+// 功能：把挂载迁移到新的 mountpoint：先摘除旧 mountpoint 链表和旧父挂载关联并清空相关字段，再 mnt_set_mountpoint 绑定新挂载点、__attach_mnt 接入父挂载，最后 put_mountpoint 并递减旧父/旧 dentry 计数
 // 名称：mnt_change_mountpoint
 // 地址：0xc04a6334
 // 组件：Linux

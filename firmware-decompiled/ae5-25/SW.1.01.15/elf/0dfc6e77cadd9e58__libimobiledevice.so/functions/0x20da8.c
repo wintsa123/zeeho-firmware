@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 np_observe_notification：处理相关业务逻辑；调用 FUN_00020988、plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist，使用字符串 "ObserveNotification"，并访问全局量 LAB_00020e06，根据条件分支处理。
 // 名称：np_observe_notification
 // 地址：0x20da8
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、v7wbi_flush_kern_tlb_range 的调用。
+// 功能：为连续 DMA 区域建立早期内核映射(dma_contiguous_remap)：遍历已记录的区域(DAT_c07f8004 起，共 DAT_c07f8000 项)，把结束地址裁剪到 DAT_c07f90b0 上限，对区间按 2MB(0x200000)分段：清零对应页表项并按段类型写值，用 coprocessor_moveto 更新页表基，v7wbi_flush_kern_tlb_range 刷新 TLB，最后用 iotable_init 保存一份静态映射描述。
 // 名称：dma_contiguous_remap
 // 地址：0xc07e02e0
 // 组件：Linux

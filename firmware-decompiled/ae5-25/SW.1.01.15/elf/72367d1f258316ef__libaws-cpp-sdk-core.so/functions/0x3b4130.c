@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Empty、Pop 的调用。
+// 功能：清空 tinyxml2 的 60 字节块内存池：循环弹出并释放所有 Block，重置池状态。
 // 名称：Clear
 // 地址：0x3b4130
 // 组件：libaws-cpp-sdk-core.so

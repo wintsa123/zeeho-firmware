@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_cleanup_queue、del_gendisk 的调用。
+// 功能：注销 loop 设备的 gendisk、清理请求队列并释放 loop 结构。
 // 名称：loop_remove
 // 地址：0xc0590c78
 // 组件：Linux

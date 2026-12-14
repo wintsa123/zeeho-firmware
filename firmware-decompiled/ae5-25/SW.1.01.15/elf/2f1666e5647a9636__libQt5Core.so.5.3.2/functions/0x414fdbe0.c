@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414fc2bc、FUN_414fdb48。
+// 功能：实现 toDouble：处理相关业务逻辑；调用 QLocale::toDouble、FUN_414fc2bc、FUN_414fdb48，读写参数对象字段，返回处理结果。
 // 名称：toDouble
 // 地址：0x414fdbe0
 // 组件：libQt5Core.so.5.3.2

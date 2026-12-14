@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmioset 的调用。
+// 功能：向控制台 unimap 插入 Unicode 成对映射：必要时分配 unimapdesc，按页/行插入 (unicode, fontpos) 子表项。
 // 名称：con_insert_unipair
 // 地址：0xc055e628
 // 组件：Linux

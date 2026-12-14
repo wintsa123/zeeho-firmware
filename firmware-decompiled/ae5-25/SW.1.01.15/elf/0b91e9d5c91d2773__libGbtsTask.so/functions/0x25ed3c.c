@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0025e7d0、FUN_0025e87c。
+// 功能：实现 dm_acl_exit_park_mode：处理相关业务逻辑；调用 FUN_0025e7d0、FUN_0025e87c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_exit_park_mode
 // 地址：0x25ed3c
 // 组件：libGbtsTask.so

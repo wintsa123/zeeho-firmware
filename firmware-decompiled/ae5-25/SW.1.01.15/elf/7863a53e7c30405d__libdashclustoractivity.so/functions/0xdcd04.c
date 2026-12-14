@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<PassNumberSeclect*>::detach_helper_grow(int,int)：QList 尾部扩容辅助（隐式共享分离）；调用 QListData::detach_grow 后用 FUN_000db774 搬移两段已有元素指针，旧数据引用计数归零时 dispose，返回新元素槽地址。
 // 名称：detach_helper_grow
 // 地址：0xdcd04
 // 组件：libdashclustoractivity.so

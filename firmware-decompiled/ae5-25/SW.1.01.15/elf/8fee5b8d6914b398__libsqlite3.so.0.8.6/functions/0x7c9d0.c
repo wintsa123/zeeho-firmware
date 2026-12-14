@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00099370 是否为空。
+// 功能：实现 sqlite3_shutdown：清理、释放相关资源或注销对象；调用 sqlite3_os_end、sqlite3_reset_auto_extension，操作全局量 DAT_000993dc、DAT_000993ec，根据条件分支处理，返回处理结果。
 // 名称：sqlite3_shutdown
 // 地址：0x7c9d0
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、slab_is_available 的调用。
+// 功能：memblock 虚拟分配的公共实现：对 MAX_NUMNODES 发出弃用告警；slab 已可用时用 kmalloc 并清零，否则在 memblock 中查找、保留并按对齐清零内存，失败时打印错误。
 // 名称：memblock_virt_alloc_internal
 // 地址：0xc07e664a
 // 组件：Linux

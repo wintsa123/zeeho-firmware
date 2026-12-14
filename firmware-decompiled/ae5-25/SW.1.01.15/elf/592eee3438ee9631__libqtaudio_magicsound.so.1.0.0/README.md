@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 364 · 未确认 70 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 364 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/qt/plugins/audio/libqtaudio_magicsound.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~QByteArray、QMagicsoundPlugin、availableDevices。以下功能依据静态注释推断。
+共享库 · availableDevices、ref、deref。以下功能依据静态注释推断。
 
-- [0x17b08](functions/0x17b08.c) 析构 QByteArray 对象。
-- [0x17b3c](functions/0x17b3c.c) 构造 QMagicsoundPlugin 对象。
-- [0x17b72](functions/0x17b72.c) 将调用转交给 availableDevices。
+- [0x17b64](functions/0x17b64.c) 实现 availableDevices：处理相关业务逻辑；调用 QMagicsoundPlugin::availableDevices、QMagicsoundAudioDeviceInfo::availableDevices，返回处理结果。
+- [0x17cb2](functions/0x17cb2.c) 实现 ref：处理相关业务逻辑；调用 QtPrivate::RefCount::ref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
+- [0x17d0c](functions/0x17d0c.c) 实现 deref：处理相关业务逻辑；调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 
 ## 调用线索
 

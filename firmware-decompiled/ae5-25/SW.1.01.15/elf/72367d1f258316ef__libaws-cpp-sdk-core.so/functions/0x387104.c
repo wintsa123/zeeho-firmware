@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InsertChildPreamble 的调用。
+// 功能：XMLNode 的 InsertEndChild 实现：把给定子节点插入当前节点子链末端，处理已有父节点时先解除链接。
 // 名称：InsertEndChild
 // 地址：0x387104
 // 组件：libaws-cpp-sdk-core.so

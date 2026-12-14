@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x38 处的操作。
+// 功能：实现 xmlSchemaValidateOneElement：检查条件或比较数据并返回判断结果；调用 FUN_00088f10，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlSchemaValidateOneElement
 // 地址：0x8919a
 // 组件：libxml2.so.2.7.8

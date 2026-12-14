@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_verify_client 的调用。
+// 功能：i2cdev 地址冲突检查回调：用 i2c_verify_client 取得 i2c_client 并比较地址，若匹配且设备已绑定驱动则返回 -EBUSY，否则返回 0。
 // 名称：i2cdev_check
 // 地址：0xc05ed44c
 // 组件：Linux

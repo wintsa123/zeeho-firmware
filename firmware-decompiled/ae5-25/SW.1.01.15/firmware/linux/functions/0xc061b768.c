@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：安全释放 skb：空指针直接返回，否则递减 skb->users 引用计数，只有计数减至 0 时才调用 skb_release_all 释放资源并归还控制块。
 // 名称：kfree_skb
 // 地址：0xc061b768
 // 组件：Linux

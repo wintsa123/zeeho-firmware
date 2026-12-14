@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_hash_table_new_full、g_variant_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_hash_table_new_full、g_variant_new、g_dbus_connection_call_sync、g_variant_type_checked_、g_variant_get，使用字符串 "org.freedesktop.DBus.Properties"，并访问全局量 DAT_0000ed60，根据条件分支处理。
 // 名称：FUN_0000cbe4
 // 地址：0xcbe4
 // 组件：gdbus

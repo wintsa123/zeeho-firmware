@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对 TestPartResult 的输出重载，把测试结果格式化写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xc072c
 // 组件：libtesting-resources.so

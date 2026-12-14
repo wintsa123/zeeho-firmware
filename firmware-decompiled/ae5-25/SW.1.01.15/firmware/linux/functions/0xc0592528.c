@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、loop_lookup 的调用。
+// 功能：块设备探测回调：按请求的 loop 编号查找或动态创建 loop 设备并返回对应的 gendisk。
 // 名称：loop_probe
 // 地址：0xc0592528
 // 组件：Linux

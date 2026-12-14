@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ieee_exceptions_MOD_ieee_support_halting、__ieee_exceptions_MOD_ieee_get_halting_mode 的调用。
+// 功能：实现 __ieee_arithmetic_MOD_ieee_value_8：处理相关业务逻辑；调用 __ieee_exceptions_MOD_ieee_support_halting、__ieee_exceptions_MOD_ieee_get_halting_mode、__ieee_exceptions_MOD_ieee_set_halting_mode，操作全局量 DAT_000b23c0、LAB_000a507e，按多分支选择处理路径，返回处理结果。
 // 名称：__ieee_arithmetic_MOD_ieee_value_8
 // 地址：0xa4fd0
 // 组件：libgfortran.so.5.0.0

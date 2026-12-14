@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gostdecrypt：处理相关业务逻辑；读写参数对象字段，使用常量 0x308、0xffffff、0x108。
 // 名称：gostdecrypt
 // 地址：0x171a4
 // 组件：libgost.so

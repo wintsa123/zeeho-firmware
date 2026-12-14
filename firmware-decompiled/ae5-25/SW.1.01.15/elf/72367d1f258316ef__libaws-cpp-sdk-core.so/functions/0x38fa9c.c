@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_logger_set 的调用。
+// 功能：关闭 CRT 日志：清理 CRT 日志系统单例并释放相关资源。
 // 名称：ShutdownCRTLogging
 // 地址：0x38fa9c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDir::homePath、QLibraryInfo::location 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4156ae38、QDir::homePath、FUN_4156ad7a、QLibraryInfo::location、FUN_414d7bdc，使用字符串 "XDG_CONFIG_HOME"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4156c498
 // 地址：0x4156c498
 // 组件：libQt5Core.so.5.3.2

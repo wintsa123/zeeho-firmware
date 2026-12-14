@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 inode 挂入 FAT inode 哈希表：按 i_pos 计算桶插入，目录 inode 还可挂入基于 i_start 的目录哈希。
 // 名称：fat_attach
 // 地址：0xc04d983c
 // 组件：Linux

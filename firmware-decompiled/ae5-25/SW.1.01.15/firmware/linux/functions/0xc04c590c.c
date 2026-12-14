@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_fd_access_allowed、nd_jump_link 的调用。
+// 功能：proc_pid_get_link.part.0：proc pid 符号链接解析的公共部分；proc_fd_access_allowed 做权限检查失败返回 -EACCES，调用 inode 的 get_link 回调取得 path，成功则 nd_jump_link 跳转到该路径。
 // 名称：proc_pid_get_link.part.0
 // 地址：0xc04c590c
 // 组件：Linux

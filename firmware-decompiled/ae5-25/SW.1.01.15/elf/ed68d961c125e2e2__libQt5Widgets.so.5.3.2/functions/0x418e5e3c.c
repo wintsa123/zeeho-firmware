@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QMainWindow::restoreDockWidget。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418d7bcc、FUN_418dc2e8、FUN_418e72d2、FUN_4189290c，操作全局量 DAT_419a81a8、LAB_418e5e56，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418e5e3c
 // 地址：0x418e5e3c
 // 组件：libQt5Widgets.so.5.3.2

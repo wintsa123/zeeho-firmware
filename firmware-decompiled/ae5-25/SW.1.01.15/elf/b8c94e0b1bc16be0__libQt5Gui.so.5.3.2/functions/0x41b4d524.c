@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QCss::StyleSheet::buildIndexes。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b4d3d4、FUN_41b4d404、FUN_41b4cede，操作全局量 LAB_41b4d546，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b4d524
 // 地址：0x41b4d524
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathErr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 valuePop、FUN_0006ab20、xmlXPathErr、FUN_0006d32c、FUN_00067684，使用字符串 "Unimplemented block at %s:%d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_0006d6a4
 // 地址：0x6d6a4
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_action_frame_parse：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段。
 // 名称：rtw_action_frame_parse
 // 地址：0x26450
 // 组件：8821cs.ko

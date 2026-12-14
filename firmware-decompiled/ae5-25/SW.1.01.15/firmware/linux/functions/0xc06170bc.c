@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、synchronize_sched 的调用。
+// 功能：注销网络协议族：family<=42 时清空 net_families[family]，synchronize_sched 等待在途使用结束并打印注销信息。
 // 名称：sock_unregister
 // 地址：0xc06170bc
 // 组件：Linux

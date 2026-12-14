@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把任务运行时间计入 cpuacct：更新任务所属 css 的 percpu cpuusage 累计值。
 // 名称：cpuacct_charge
 // 地址：0xc043a8d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__linkwatch_run_queue 的调用。
+// 功能：linkwatch 工作队列回调：加 RTNL 锁后调用 __linkwatch_run_queue 处理所有待处理的链路事件，再解锁。
 // 名称：linkwatch_event
 // 地址：0xc0636a34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 0x20 处的操作。
+// 功能：实现 curl_mime_data_cb：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffb、0x168。
 // 名称：curl_mime_data_cb
 // 地址：0x364d8
 // 组件：libcurl.so

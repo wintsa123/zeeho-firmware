@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：EventPrivateData::getEventData：按值返回事件私有数据中偏移 8 的 QVariant 事件数据。
 // 名称：getEventData
 // 地址：0x41f9816a
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create_vargs、debugfs_create_dir 的调用。
+// 功能：注册 bdi：创建设备节点与 debugfs 统计文件并把 bdi 加入全局链表。
 // 名称：bdi_register
 // 地址：0xc0474eb0
 // 组件：Linux

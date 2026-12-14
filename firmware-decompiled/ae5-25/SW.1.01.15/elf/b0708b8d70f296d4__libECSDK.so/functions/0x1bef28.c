@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl 的调用。
+// 功能：实现 CRYPTO_dbg_free：清理、释放相关资源或注销对象；调用 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl、lh_delete、FUN_001bea38、CRYPTO_free，操作全局量 DAT_00372750，根据条件分支处理。
 // 名称：CRYPTO_dbg_free
 // 地址：0x1bef28
 // 组件：libECSDK.so

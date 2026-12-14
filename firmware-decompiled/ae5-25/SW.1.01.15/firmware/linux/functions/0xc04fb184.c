@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_rwsem、idr_init 的调用。
+// 功能：初始化 ipc_ids 结构：初始化内部 rwsem 与 idr，并清空序列号/计数等字段。
 // 名称：ipc_init_ids
 // 地址：0xc04fb184
 // 组件：Linux

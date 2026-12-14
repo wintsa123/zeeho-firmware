@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、FUN_000204c8、FUN_000d6b9e、FUN_00024f92、FUN_000256e6，使用字符串 "bgscan simple: Request a background scan"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c5c68
 // 地址：0xc5c68
 // 组件：wpa_supplicant

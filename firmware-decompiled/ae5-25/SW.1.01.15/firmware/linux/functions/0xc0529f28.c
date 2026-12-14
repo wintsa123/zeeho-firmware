@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、blkcg_print_blkgs 的调用。
+// 功能：输出包含子 cgroup 的递归 IO 次数统计：of_css 取 blkcg 后调用 blkcg_print_blkgs 并启用递归汇总回调。
 // 名称：blkg_print_stat_ios_recursive
 // 地址：0xc0529f28
 // 组件：Linux

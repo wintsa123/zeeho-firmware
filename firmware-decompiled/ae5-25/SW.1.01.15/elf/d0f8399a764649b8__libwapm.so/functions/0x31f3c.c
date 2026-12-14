@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtcAgc_ProcessVad 的调用。
+// 功能：实现 WebRtcAgc_ProcessDigital：解析输入并执行相应处理流程；调用 memcpy、WebRtcAgc_ProcessVad、FUN_00031abe、CONCAT24、FUN_00031a78，操作全局量 LAB_00032368、LAB_00032084，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAgc_ProcessDigital
 // 地址：0x31f3c
 // 组件：libwapm.so

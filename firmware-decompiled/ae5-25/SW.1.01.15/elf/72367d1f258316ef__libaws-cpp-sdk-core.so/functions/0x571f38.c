@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：动态初始化 20 字节数组列表：断言参数非空，计算初始字节数并为空项填充 0xdd 毒值，设置 allocator/item_size，返回 0 或 -1
 // 名称：FUN_00571f38
 // 地址：0x571f38
 // 组件：libaws-cpp-sdk-core.so

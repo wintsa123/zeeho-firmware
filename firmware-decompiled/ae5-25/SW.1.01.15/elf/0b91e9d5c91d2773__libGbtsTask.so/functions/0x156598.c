@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtObexUtilAddApplicationParametersHeaderField、strlen 的调用。
+// 功能：实现 CsrBtMapcGetConversationListingReqHandler：查询、读取或获取所需数据；调用 CsrBtObexUtilAddApplicationParametersHeaderField、strlen、CsrPmemFree、CsrPmemAlloc、ObexUtilGetRequestEx，使用字符串 "x-bt/MAP-convo-listing"，并访问全局量 DAT_00154ac9，根据条件分支处理。
 // 名称：CsrBtMapcGetConversationListingReqHandler
 // 地址：0x156598
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 frame、FUN_000204c8、FUN_0008b624、FUN_00020888、FUN_000252ba，使用字符串 "IEEE 802.11: Too short SA Query Action frame …"，并访问全局量 LAB_0008f864，根据条件分支处理。
 // 名称：FUN_0008f850
 // 地址：0x8f850
 // 组件：wpa_supplicant

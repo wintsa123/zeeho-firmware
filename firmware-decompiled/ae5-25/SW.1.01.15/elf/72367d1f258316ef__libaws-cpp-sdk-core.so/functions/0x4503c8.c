@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：增加 HTTP 流引用计数并记录剩余引用数日志，返回流指针
 // 名称：aws_http_stream_acquire
 // 地址：0x4503c8
 // 组件：libaws-cpp-sdk-core.so

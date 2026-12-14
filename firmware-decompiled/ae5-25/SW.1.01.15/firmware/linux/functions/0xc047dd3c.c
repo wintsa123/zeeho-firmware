@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把 VMA 挂入文件 address_space：处理 VM_DENYWRITE 的 inode->i_writecount、VM_SHARED 时递增 i_mmap_writable，在 dcache 映射锁保护下 vma_interval_tree_insert。
 // 名称：__vma_link_file
 // 地址：0xc047dd3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ps_deny、_rtw_pwr_wakeup 的调用。
+// 功能：实现 cfg80211_rtw_join_ibss：处理相关业务逻辑；调用 rtw_ps_deny、_rtw_pwr_wakeup、_rtw_memset、_rtw_memcpy、FUN_0007916c，使用字符串 "cfg80211_rtw_join_ibss"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rtw_join_ibss
 // 地址：0x7a918
 // 组件：8733bs.ko

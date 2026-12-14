@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_asn1_get_tag、mbedtls_asn1_get_len 的调用。
+// 功能：实现 mbedtls_x509_get_name：查询、读取或获取所需数据；调用 mbedtls_asn1_get_tag、mbedtls_asn1_get_len、mbedtls_calloc，操作全局量 LAB_00025934、LAB_00025966，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_x509_get_name
 // 地址：0x25924
 // 组件：libaiot.so

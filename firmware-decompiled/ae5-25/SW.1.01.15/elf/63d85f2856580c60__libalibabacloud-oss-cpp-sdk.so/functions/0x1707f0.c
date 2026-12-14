@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018ce54。
+// 功能：实现 GetObject：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetObject、FUN_0017cf3a、FUN_0018ce54，返回处理结果。
 // 名称：GetObject
 // 地址：0x1707f0
 // 组件：libalibabacloud-oss-cpp-sdk.so

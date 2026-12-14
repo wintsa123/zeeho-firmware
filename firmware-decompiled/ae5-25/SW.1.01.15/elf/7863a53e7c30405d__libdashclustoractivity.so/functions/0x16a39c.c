@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme04,void>> 深拷贝：为每个元素分配 0xc 字节并复制回调对象的 3 个字段。
 // 名称：node_copy
 // 地址：0x16a39c
 // 组件：libdashclustoractivity.so

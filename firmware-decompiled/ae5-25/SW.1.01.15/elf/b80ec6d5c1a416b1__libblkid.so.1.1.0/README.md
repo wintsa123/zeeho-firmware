@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 668 · 未确认 399 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 668 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libblkid.so.1.1.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · blkid\_probe\_get\_devno、blkid\_probe\_get\_size、blkid\_probe\_get\_offset。以下功能依据静态注释推断。
+共享库 · blkid\_init\_debug、blkid\_get\_cache、blkid\_put\_cache。以下功能依据静态注释推断。
 
-- [0x1a84c](functions/0x1a84c.c) 读取并返回 param\_1 偏移 0x18 处的字段。
-- [0x1a8e0](functions/0x1a8e0.c) 读取并返回 param\_1 偏移 0x10 处的字段。
-- [0x1a8e8](functions/0x1a8e8.c) 读取并返回 param\_1 偏移 8 处的字段。
+- [0x15f98](functions/0x15f98.c) 实现 blkid\_init\_debug：输出日志或调试信息；调用 getenv、strtoul、strcmp、strdup、strtok\_r，使用字符串 "LIBBLKID\_DEBUG"，并访问全局量 DAT\_0004f5b4，根据条件分支处理。
+- [0x162dc](functions/0x162dc.c) 实现 blkid\_get\_cache：查询、读取或获取所需数据；调用 blkid\_init\_debug、calloc、getpid、fprintf、FUN\_000161c4，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT\_0004f5b4，根据条件分支处理。
+- [0x163a8](functions/0x163a8.c) 实现 blkid\_put\_cache：设置、写入或发送数据；调用 FUN\_0001c898、getpid、fprintf、FUN\_000161c4、FUN\_00016b9c，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT\_0004f5b4，根据条件分支处理。
 
 ## 调用线索
 
-[0x15308](functions/0x15308.c) → [0x15e98](functions/0x15e98.c) · [0x15f1c](functions/0x15f1c.c) → [0x15ebc](functions/0x15ebc.c) · [0x15f98](functions/0x15f98.c) → [0x15f60](functions/0x15f60.c) · [0x1625c](functions/0x1625c.c) → [0x29f40](functions/0x29f40.c) · [0x1625c](functions/0x1625c.c) → [0x16910](functions/0x16910.c)
+[0x15f98](functions/0x15f98.c) → [0x15f60](functions/0x15f60.c) · [0x162dc](functions/0x162dc.c) → [0x161c4](functions/0x161c4.c) · [0x162dc](functions/0x162dc.c) → [0x1625c](functions/0x1625c.c) · [0x162dc](functions/0x162dc.c) → [0x1be48](functions/0x1be48.c) · [0x163a8](functions/0x163a8.c) → [0x1c898](functions/0x1c898.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

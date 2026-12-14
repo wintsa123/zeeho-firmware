@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_flush_kern_cache_all、coprocessor_moveto 的调用。
+// 功能：解除页表区段映射：遍历 [start,end] 范围的一级页表项，清零并释放对应页，刷新内核 TLB
 // 名称：unmap_area_sections
 // 地址：0xc04131e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、SPDeviceImpl 的调用。
+// 功能：实现 freeDevice：中止执行流程或报告断言失败；调用 sp_device::SPDeviceManagerImpl::freeDevice、__assert_fail、SPDeviceImpl::~SPDeviceImpl、operator_delete，使用字符串 "device"，根据条件分支处理，返回处理结果。
 // 名称：freeDevice
 // 地址：0x146e0
 // 组件：libdevice_manager.so.2.0.6

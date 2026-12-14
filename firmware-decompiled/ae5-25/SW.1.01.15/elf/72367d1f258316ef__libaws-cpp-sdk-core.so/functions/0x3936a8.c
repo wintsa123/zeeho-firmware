@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、StringUtils::Replace 的调用。
+// 功能：复制输入字符串并依次把 &quot;、&apos;、&lt;、&gt;、&amp; 替换回对应字符，返回反转义文本。
 // 名称：DecodeEscapedXmlText
 // 地址：0x3936a8
 // 组件：libaws-cpp-sdk-core.so

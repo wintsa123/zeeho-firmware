@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_mod_mul 的调用。
+// 功能：实现 BN_BLINDING_invert_ex：处理相关业务逻辑；调用 ERR_put_error、BN_mod_mul、HintPreloadData、BN_mod_mul_montgomery，使用字符串 "bn_blind.c"，根据条件分支处理，包含循环遍历。
 // 名称：BN_BLINDING_invert_ex
 // 地址：0x1c4578
 // 组件：libECSDK.so

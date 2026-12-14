@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_last_error 的调用。
+// 功能：STS Web Identity 获取 HTTP 状态码回调：若首次调用成功读取状态码保存到 +0x50，失败记录日志并返回 -1，成功后也记录状态码日志。
 // 名称：FUN_0041b164
 // 地址：0x41b164
 // 组件：libaws-cpp-sdk-core.so

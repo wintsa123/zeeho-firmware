@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：同步签名路径：计算密钥输出长度后调用 s2n_pkey_sign 对输入签名
 // 名称：FUN_00491cac
 // 地址：0x491cac
 // 组件：libaws-cpp-sdk-core.so

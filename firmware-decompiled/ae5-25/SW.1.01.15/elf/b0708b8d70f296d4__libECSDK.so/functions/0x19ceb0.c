@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、FUN_001b146c、FUN_001b1494、FUN_0019cdbc，操作全局量 DAT_003624e0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0019ceb0
 // 地址：0x19ceb0
 // 组件：libECSDK.so

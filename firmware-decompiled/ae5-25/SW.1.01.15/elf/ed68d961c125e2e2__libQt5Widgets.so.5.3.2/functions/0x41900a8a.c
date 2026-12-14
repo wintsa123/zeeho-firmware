@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetAction::QWidgetAction、QWidgetAction::setDefaultWidget 的调用。
+// 功能：实现 insertWidget：设置、写入或发送数据；调用 QToolBar::insertWidget、operator_new、QWidgetAction::QWidgetAction、QWidgetAction::setDefaultWidget、QWidget::insertAction，返回处理结果。
 // 名称：insertWidget
 // 地址：0x41900a8a
 // 组件：libQt5Widgets.so.5.3.2

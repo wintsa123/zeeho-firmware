@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_irq_event 的调用。
+// 功能：IRQ 轮询路径：检查描述符是否适合轮询，反复执行 handle_irq_event 直到无待处理事件并清理轮询标志
 // 名称：try_one_irq
 // 地址：0xc04401f8
 // 组件：Linux

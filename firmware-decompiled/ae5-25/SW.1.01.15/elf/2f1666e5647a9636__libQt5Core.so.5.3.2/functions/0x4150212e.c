@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QLocalePrivate::updateSystemPrivate。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41501ce4、FUN_414d7b82、FUN_414d552c、operator_delete，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4150212e
 // 地址：0x4150212e
 // 组件：libQt5Core.so.5.3.2

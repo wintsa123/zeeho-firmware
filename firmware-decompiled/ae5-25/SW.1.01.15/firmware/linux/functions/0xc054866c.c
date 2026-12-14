@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：读取 GPIO 输入电平：pin<=0x7f 时关中断并执行 DSB，取 regs[0xd8+(pin>>5)] 的 (1<<(pin&31)) 位，结果写 *param_2 并返回 0；调试开关开启时 printk 打印寄存器值；越界返回 -EINVAL。
 // 名称：gpio_in
 // 地址：0xc054866c
 // 组件：Linux

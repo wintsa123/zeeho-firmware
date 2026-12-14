@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 5。
+// 功能：从 AVCTP 包中提取 AV/C 命令操作码：负载不足 5 字节时返回 0xff，否则返回第 5 字节。
 // 名称：avrcp_cmd_opcode
 // 地址：0x63d7c
 // 组件：libbt-ipc.so

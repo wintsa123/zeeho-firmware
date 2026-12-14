@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate slot_timeout_keyFnLong10s 中可见停止定时器。
+// 功能：KeyDelegate::slot_timeout_keyFnLong10s：Fn 键长按 10 秒超时槽；打印 keylong10s 日志，置 this[0xbc]=1，停止计时器并发出 signal_10sClick(this,4)。
 // 名称：slot_timeout_keyFnLong10s
 // 地址：0xe0800
 // 组件：libdashclustoractivity.so

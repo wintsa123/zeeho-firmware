@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compute_score_constprop_0、udp6_ehashfn 的调用。
+// 功能：在 UDPv6 ehash 桶中遍历 socket，用 compute_score 选最佳匹配，支持 reuseport 选择。
 // 名称：udp6_lib_lookup2
 // 地址：0xc06ada80
 // 组件：Linux

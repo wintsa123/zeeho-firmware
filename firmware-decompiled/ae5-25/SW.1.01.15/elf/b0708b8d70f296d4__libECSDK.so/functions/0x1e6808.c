@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_delete 的调用。
+// 功能：实现 X509v3_delete_ext：清理、释放相关资源或注销对象；调用 sk_num、sk_delete，根据条件分支处理，返回处理结果。
 // 名称：X509v3_delete_ext
 // 地址：0x1e6808
 // 组件：libECSDK.so

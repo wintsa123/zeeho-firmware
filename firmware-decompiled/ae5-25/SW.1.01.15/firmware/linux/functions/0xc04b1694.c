@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_write_begin、__memzero 的调用。
+// 功能：支持子页块大小的连续文件写准备：按块大小对齐并逐块读取/清零页尾，推进文件位置后调用 block_write_begin 建立写入缓冲
 // 名称：cont_write_begin
 // 地址：0xc04b1694
 // 组件：Linux

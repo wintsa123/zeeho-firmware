@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_GetCidcb、L2CA_DataWriteCfm 的调用。
+// 功能：实现 CH_FlushTxqe：复制、移动或整理数据；调用 CIDME_GetCidcb、L2CA_DataWriteCfm、FLOW_DataWriteComplete、CH_EmptyAbortQueue、CsrMblkDestroy，根据条件分支处理，读写参数对象字段。
 // 名称：CH_FlushTxqe
 // 地址：0x26d7d0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack 的调用。
+// 功能：实现 bufferingProgessChanged：处理相关业务逻辑；调用 MSPCBK_NavQueue::bufferingProgessChanged、QVariant::QVariant、QFunnyPlayerSessionPrivate::navQueueCallBack、QVariant::~QVariant，返回处理结果。
 // 名称：bufferingProgessChanged
 // 地址：0x1b6e4
 // 组件：libfunnyutil.so.1.0.0

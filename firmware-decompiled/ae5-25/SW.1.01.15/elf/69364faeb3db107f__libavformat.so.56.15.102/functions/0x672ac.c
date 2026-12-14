@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rl32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_skip、avio_rl32、avio_rl24、avio_rl16、avio_r8，使用字符串 "Header claims %dbpp (!= 16). Ignoring "，并访问全局量 LAB_00067330，根据条件分支处理。
 // 名称：FUN_000672ac
 // 地址：0x672ac
 // 组件：libavformat.so.56.15.102

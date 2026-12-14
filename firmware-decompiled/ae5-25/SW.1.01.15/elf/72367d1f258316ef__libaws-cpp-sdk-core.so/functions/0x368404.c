@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetNameForError、allocator 的调用。
+// 功能：将事件流解析错误映射为 AWS 错误码/错误类别。
 // 名称：GetAwsErrorForEventStreamError
 // 地址：0x368404
 // 组件：libaws-cpp-sdk-core.so

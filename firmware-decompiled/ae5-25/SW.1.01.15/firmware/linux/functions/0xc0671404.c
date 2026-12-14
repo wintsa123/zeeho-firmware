@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、csum_partial_copy_nocheck 的调用。
+// 功能：原始套接字发送取片：从用户拷贝数据到 skb 片段，需要校验和时调用 csum_partial_copy_nocheck 计算，否则委托 ip_generic_getfrag。
 // 名称：raw_getfrag
 // 地址：0xc0671404
 // 组件：Linux

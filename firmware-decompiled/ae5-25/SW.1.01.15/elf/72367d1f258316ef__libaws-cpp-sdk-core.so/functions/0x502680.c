@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_free 的调用。
+// 功能：释放 EVP 密码上下文：*param_1 非空时调用 EVP_CIPHER_CTX_free 并把槽位置 0，返回 0。
 // 名称：FUN_00502680
 // 地址：0x502680
 // 组件：libaws-cpp-sdk-core.so

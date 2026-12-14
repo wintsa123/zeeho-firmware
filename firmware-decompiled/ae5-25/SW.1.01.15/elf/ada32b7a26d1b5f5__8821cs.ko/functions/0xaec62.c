@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、hal_chk_bw_cap 的调用。
+// 功能：实现 mpt_ProSetPMacTx：设置、写入或发送数据；调用 printk、hal_chk_bw_cap、rtw_hal_write_bbreg、FUN_000ac5b4、FUN_000aca42，使用字符串 "%s%sRTW: SGI %d bSPreamble %d bSTBC %d bLDPC …"，并访问全局量 LAB_000aef7a，根据条件分支处理。
 // 名称：mpt_ProSetPMacTx
 // 地址：0xaec62
 // 组件：8821cs.ko

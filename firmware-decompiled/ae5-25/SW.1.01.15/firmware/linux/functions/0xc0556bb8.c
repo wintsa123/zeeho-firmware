@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 termios 中硬件相关波特率位域（0xc80）从新结构复制到旧结构，并同步 c_ispeed/c_ospeed
 // 名称：tty_termios_copy_hw
 // 地址：0xc0556bb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e34b80、FUN_ram_02e34918、FUN_ram_02e34bb0、FUN_ram_02d19c30、FUN_ram_02e6869e，使用字符串 "[TCON]write reg[%d]:0x%02x error read 0x%02x,…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e34ee8
 // 地址：0x2e34ee8
 // 组件：eCos

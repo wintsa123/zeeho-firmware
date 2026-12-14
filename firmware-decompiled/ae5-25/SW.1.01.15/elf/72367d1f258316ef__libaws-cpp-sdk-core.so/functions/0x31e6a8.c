@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、time_point 的调用。
+// 功能：把 system_clock 时间点按时钟精度转换为毫秒/其他 duration 时间点
 // 名称：time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
 // 地址：0x31e6a8
 // 组件：libaws-cpp-sdk-core.so

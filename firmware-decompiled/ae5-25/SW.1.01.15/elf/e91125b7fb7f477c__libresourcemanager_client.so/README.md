@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 511 · 未确认 65 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 511 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libresourcemanager_client.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · setHolderName、taked。以下功能依据静态注释推断。
+共享库 · add、taked、untaked。以下功能依据静态注释推断。
 
-- [0x20d56](functions/0x20d56.c) CResourceHolder：设置 HolderName。
-- [0x20d5c](functions/0x20d5c.c) CResourceHolder：设置 HolderName。
-- [0x20d84](functions/0x20d84.c) 将调用转交给 taked。
+- [0x20d4c](functions/0x20d4c.c) 实现 add：设置、写入或发送数据；调用 resourcemanager::Atomic::add，操作全局量 LAB\_00020870，返回处理结果。
+- [0x20d74](functions/0x20d74.c) 实现 taked：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::taked、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。
+- [0x20d8c](functions/0x20d8c.c) 实现 untaked：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::untaked、RMTLogError，使用字符串 "resource holder invaild"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

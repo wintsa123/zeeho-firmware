@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_trust、__android_log_print 的调用。
+// 功能：实现 sm_af_access_authorise：处理相关业务逻辑；调用 dm_sm_trust、ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc，使用字符串 "sm DM_SM_UNACCEPTABLE protocol:0x%x channel:0…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：sm_af_access_authorise
 // 地址：0x267e98
 // 组件：libGbtsTask.so

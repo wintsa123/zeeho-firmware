@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err 的调用。
+// 功能：解析 HID 全局项：处理 Usage Page/Logical Min-Max/Physical Min-Max/Report Size/ID/Count/Push/Pop 等标签，更新解析器全局状态并校验取值。
 // 名称：hid_parser_global
 // 地址：0xc0606d24
 // 组件：Linux

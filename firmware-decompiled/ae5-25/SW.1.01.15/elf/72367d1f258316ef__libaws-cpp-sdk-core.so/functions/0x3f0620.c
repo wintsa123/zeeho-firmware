@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：StlAllocator<token_pair>::deallocate：断言 allocator 后对 token_pair 数组调用 aws_mem_release。
 // 名称：deallocate
 // 地址：0x3f0620
 // 组件：libaws-cpp-sdk-core.so

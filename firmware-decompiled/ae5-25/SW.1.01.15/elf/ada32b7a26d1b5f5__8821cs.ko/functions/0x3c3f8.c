@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_tx_beacon_cmd 的调用。
+// 功能：实现 _rtw_mi_set_tx_beacon_cmd：设置、写入或发送数据；调用 set_tx_beacon_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_mi_set_tx_beacon_cmd
 // 地址：0x3c3f8
 // 组件：8821cs.ko

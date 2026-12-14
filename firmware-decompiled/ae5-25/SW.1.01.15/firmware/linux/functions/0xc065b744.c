@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：从请求队列中移除指定请求套接字：删除定时器、摘链并释放其引用，处理已存在于 ehash 的请求。
 // 名称：inet_csk_reqsk_queue_drop
 // 地址：0xc065b744
 // 组件：Linux

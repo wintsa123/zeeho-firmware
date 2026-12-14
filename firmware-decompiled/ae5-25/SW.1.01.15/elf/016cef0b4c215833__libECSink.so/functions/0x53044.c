@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、fwrite 的调用。
+// 功能：实现 switchToPrivate：处理相关业务逻辑；调用 ECStateMachine::switchToPrivate、Autolock::Autolock、fwrite、fputc、Autolock::~Autolock，使用字符串 "state switch error,unknown state type"，并访问全局量 LAB_0005312e，根据条件分支处理。
 // 名称：switchToPrivate
 // 地址：0x53044
 // 组件：libECSink.so

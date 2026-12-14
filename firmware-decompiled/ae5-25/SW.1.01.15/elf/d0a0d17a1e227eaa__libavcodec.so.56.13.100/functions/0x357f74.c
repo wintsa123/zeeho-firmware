@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memmove 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00220c34、memset、FUN_00282284、FUN_0035276c、FUN_00354c18，使用字符串 "Bits overconsumption: %i > %i at %ix%i "，并访问全局量 LAB_00359720，根据条件分支处理。
 // 名称：FUN_00357f74
 // 地址：0x357f74
 // 组件：libavcodec.so.56.13.100

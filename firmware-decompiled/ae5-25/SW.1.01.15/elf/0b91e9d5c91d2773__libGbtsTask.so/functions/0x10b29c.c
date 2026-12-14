@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtAvrcpAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrGeneralExceptionWithInfo、av2HandleAvrcpPrim、av2HandleAvrcpImagingPrim、ap_is_log_enable，使用字符串 "CSR_BT_AVRCP_APP"，并访问全局量 LAB_0010b30a，根据条件分支处理。
 // 名称：CsrBtAvrcpAppHandler
 // 地址：0x10b29c
 // 组件：libGbtsTask.so

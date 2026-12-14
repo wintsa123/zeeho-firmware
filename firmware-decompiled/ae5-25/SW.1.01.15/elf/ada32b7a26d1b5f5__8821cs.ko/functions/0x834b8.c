@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_oper_ch、rtw_ch2freq 的调用。
+// 功能：实现 rtw_cfg80211_rx_action：处理相关业务逻辑；调用 rtw_get_oper_ch、rtw_ch2freq、printk、d、rtw_action_frame_parse，使用字符串 "%s%sRTW: RTW_Rx:ch=%d(%d), ta=%02x:%02x:%02x:…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_rx_action
 // 地址：0x834b8
 // 组件：8821cs.ko

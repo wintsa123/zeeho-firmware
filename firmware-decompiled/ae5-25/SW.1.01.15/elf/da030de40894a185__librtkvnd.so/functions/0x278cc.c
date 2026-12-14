@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、timer_delete 的调用。
+// 功能：实现 poll_cleanup：清理、释放相关资源或注销对象；调用 bw_debug、timer_delete，使用字符串 "poll_cleanup: timer_created %d"，并访问全局量 DAT_0004935c，根据条件分支处理。
 // 名称：poll_cleanup
 // 地址：0x278cc
 // 组件：librtkvnd.so

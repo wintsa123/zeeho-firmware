@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：UDP 隧道报文分段：解析内层 UDP 头，按 GSO 类型调用相应 mac/网络层分段回调，逐段重算 UDP 校验和与长度并更新 GRO/GSO 字段，失败返回 -EINVAL。
 // 名称：skb_udp_tunnel_segment
 // 地址：0xc0675078
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::_M_dispose、android::RefBase::~RefBase，操作全局量 PTR_FUN_0001a2c8_1_0003dea4、PTR_LAB_0001a2d0_1_0003dec8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001a274
 // 地址：0x1a274
 // 组件：networkmanager

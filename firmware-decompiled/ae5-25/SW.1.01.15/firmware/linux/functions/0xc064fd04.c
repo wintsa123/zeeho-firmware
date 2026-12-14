@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：IPv4 IPID 生成器预留段号：在给定哈希索引的 per-CPU 表中用原子比较交换更新最近生成值，预留一段连续 ID（按给定数量步进），冲突或回绕时用 prandom_u32 重新选择并继续，保证 ID 不重复。
 // 名称：ip_idents_reserve
 // 地址：0xc064fd04
 // 组件：Linux

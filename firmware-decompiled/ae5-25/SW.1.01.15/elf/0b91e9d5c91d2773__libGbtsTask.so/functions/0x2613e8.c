@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMblkDestroy 的调用。
+// 功能：实现 CsrBtDmHciDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、__stack_chk_fail、CsrMblkDestroy、CsrPmemFree、pdestroy_array，操作全局量 LAB_00261408，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtDmHciDeinit
 // 地址：0x2613e8
 // 组件：libGbtsTask.so

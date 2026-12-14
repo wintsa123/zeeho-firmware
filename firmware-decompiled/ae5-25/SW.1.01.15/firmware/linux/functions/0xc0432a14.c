@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_fair_sched_group、free_rt_sched_group 的调用。
+// 功能：释放调度组：依次释放 CFS 与 RT 调度实体的资源，再从调度组缓存归还 task_group。
 // 名称：sched_free_group
 // 地址：0xc0432a14
 // 组件：Linux

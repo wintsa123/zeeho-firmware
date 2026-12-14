@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001cddcc、FUN_001cc48e。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::Json::OurReader::StructuredError*>,AlibabaClo…：清理、释放相关资源或注销对象；调用 FUN_001cddcc、FUN_001cc48e、FUN_001cde10、FUN_001cde5e、FUN_001cddee，包含循环遍历。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::Json::OurReader::StructuredError*>,AlibabaCloud::OSS::Json::OurReader::StructuredError*>
 // 地址：0x1cd3ec
 // 组件：libalibabacloud-oss-cpp-sdk.so

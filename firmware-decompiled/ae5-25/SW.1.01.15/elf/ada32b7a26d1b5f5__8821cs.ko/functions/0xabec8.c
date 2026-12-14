@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_SetManualControl：设置、写入或发送数据；使用常量 0x30a。
 // 名称：hal_btcoex_SetManualControl
 // 地址：0xabec8
 // 组件：8821cs.ko

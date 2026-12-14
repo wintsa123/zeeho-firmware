@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、__aeabi_l2d 的调用。
+// 功能：将毫秒耗时转换为 JSON 使用的秒数文本（三位小数加 "s" 后缀）。
 // 名称：FUN_000b0ec4
 // 地址：0xb0ec4
 // 组件：libtesting-resources.so

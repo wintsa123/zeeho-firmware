@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：在 mm 的 VMA 缓存中查找包含 addr 的项：校验 seqnum 与 mm->vmacache_seqnum 一致且 addr 落在 vm_start..vm_end 内，命中返回 VMA，否则 NULL。
 // 名称：vmacache_find
 // 地址：0xc0478554
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、RSA_size 的调用。
+// 功能：实现 decryptData：处理相关业务逻辑；调用 CarbitECSDK::LicenseManager::decryptData、ecLog、RSA_size、calloc、RSA_public_decrypt，使用字符串 "ERROR"，并访问全局量 LAB_0012bbf0，根据条件分支处理。
 // 名称：decryptData
 // 地址：0x12bb6c
 // 组件：libECSDK.so

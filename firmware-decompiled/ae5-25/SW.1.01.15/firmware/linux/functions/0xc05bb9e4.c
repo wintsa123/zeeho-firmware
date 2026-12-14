@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_reset_device），调用 usb_autoresume_device、mutex_lock、usb_reset_and_verify_device。
+// 功能：复位 USB 设备并重新绑定驱动：必要时解除接口绑定，调用复位校验流程，失败后重新绑定接口。
 // 名称：usb_reset_device
 // 地址：0xc05bb9e4
 // 组件：Linux

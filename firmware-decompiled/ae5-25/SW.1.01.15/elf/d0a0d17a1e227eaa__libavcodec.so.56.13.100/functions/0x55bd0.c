@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SQRT、ABS 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 SQRT、ABS、VectorSignedToFloat、memset，操作全局量 PTR_LAB_00054a20_1_005acfa0、PTR_DAT_005acfd0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00055bd0
 // 地址：0x55bd0
 // 组件：libavcodec.so.56.13.100

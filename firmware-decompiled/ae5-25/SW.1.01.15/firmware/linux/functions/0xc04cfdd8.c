@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kmem_cache_free 的调用。
+// 功能：从 configfs_dirent 缓存分配并初始化 dirent：设置父子链表、类型、名称指针、inode 号、fragment 引用，失败释放。
 // 名称：configfs_new_dirent
 // 地址：0xc04cfdd8
 // 组件：Linux

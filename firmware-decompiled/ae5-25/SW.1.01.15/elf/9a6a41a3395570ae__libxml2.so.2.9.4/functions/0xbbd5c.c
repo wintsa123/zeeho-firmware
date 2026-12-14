@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterWriteDTDNotation：设置、写入或发送数据；调用 xmlListFront、xmlLinkGetData、xmlOutputBufferWriteString、FUN_000b949c、xmlOutputBufferWrite，使用字符串 " "，并访问全局量 LAB_000bbda4，根据条件分支处理。
 // 名称：xmlTextWriterWriteDTDNotation
 // 地址：0xbbd5c
 // 组件：libxml2.so.2.9.4

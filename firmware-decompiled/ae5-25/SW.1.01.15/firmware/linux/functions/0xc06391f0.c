@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 inet 兼容的 sock_diag 处理回调：在全局互斥锁保护下把回调指针写入兼容处理入口。
 // 名称：sock_diag_register_inet_compat
 // 地址：0xc06391f0
 // 组件：Linux

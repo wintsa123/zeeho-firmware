@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CallInfo CycleTimerStop 中可见停止定时器。
+// 功能：CallInfo::CycleTimerStop：当循环定时器处于激活状态（字段 >=0）时停止 QTimer，置 this[0xd4]=0 并打印 "m_cycleTimer stop!"。
 // 名称：CycleTimerStop
 // 地址：0x124644
 // 组件：libdashclustoractivity.so

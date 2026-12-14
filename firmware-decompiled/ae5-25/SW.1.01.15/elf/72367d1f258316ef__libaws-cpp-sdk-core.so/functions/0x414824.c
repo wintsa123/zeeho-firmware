@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_retry_strategy_release 的调用。
+// 功能：销毁 Cognito 凭证提供者：关停回调、释放重试策略与多个字符串，遍历清理登录列表，释放实现与提供者结构。
 // 名称：FUN_00414824
 // 地址：0x414824
 // 组件：libaws-cpp-sdk-core.so

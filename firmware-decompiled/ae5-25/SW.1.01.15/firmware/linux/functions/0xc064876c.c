@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：genetlink start 回调的加锁包装：cb->start 存在时持全局 genl_mutex 调用并解锁，返回结果。
 // 名称：genl_lock_start
 // 地址：0xc064876c
 // 组件：Linux

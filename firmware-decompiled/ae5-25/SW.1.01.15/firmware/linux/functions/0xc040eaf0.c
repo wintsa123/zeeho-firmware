@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、arm_copy_to_user 的调用。
+// 功能：ptrace 读取 FPA 浮点寄存器：按偏移和长度从任务浮点区复制到用户缓冲
 // 名称：fpa_get
 // 地址：0xc040eaf0
 // 组件：Linux

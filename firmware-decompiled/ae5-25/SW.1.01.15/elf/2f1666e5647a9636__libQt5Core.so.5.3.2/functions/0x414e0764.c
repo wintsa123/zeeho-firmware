@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 stealRunnable：处理相关业务逻辑；调用 QThreadPoolPrivate::stealRunnable、FUN_414de02c、FUN_414e0db4、FUN_414e0da4、FUN_414e0dd2，操作全局量 LAB_414e07b6，根据条件分支处理，包含循环遍历。
 // 名称：stealRunnable
 // 地址：0x414e0764
 // 组件：libQt5Core.so.5.3.2

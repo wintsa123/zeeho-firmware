@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cache_mngt_require_safe、nl_addr2str 的调用。
+// 功能：实现 rtnl_route_nh_dump：输出日志或调试信息；调用 nl_cache_mngt_require_safe、FUN_000432d4、nl_addr2str、nl_dump、rtnl_link_i2name，使用字符串 "route/link"，并访问全局量 DAT_000587d4，根据条件分支处理。
 // 名称：rtnl_route_nh_dump
 // 地址：0x4306c
 // 组件：libnl-route-3.so.200.26.0

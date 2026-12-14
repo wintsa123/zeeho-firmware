@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_new_table、mnt_table_set_parser_errcb 的调用。
+// 功能：实现 mnt_context_get_fstab：查询、读取或获取所需数据；调用 mnt_new_table、mnt_table_set_parser_errcb、mnt_context_switch_target_ns、mnt_context_get_cache、mnt_table_set_cache，操作全局量 LAB_00028aec，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_context_get_fstab
 // 地址：0x28ae0
 // 组件：libmount.so.1.1.0

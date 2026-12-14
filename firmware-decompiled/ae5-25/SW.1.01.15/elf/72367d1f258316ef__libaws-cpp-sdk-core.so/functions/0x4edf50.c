@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：从 DER 数据读取单张 ASN.1 证书并加入链；先检查 param_2 是否为空；把结果写入输出参数 *param_2；主要调用 FUN_00484d54、FUN_00482df8；返回计算结果或状态码。
 // 名称：FUN_004edf50
 // 地址：0x4edf50
 // 组件：libaws-cpp-sdk-core.so

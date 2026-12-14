@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、mem_is_zero 的调用。
+// 功能：处理查询完成事件：若仍在查询且打开了名称查询，则在缓存中查找待查名称的目标并切换到名称查询阶段，否则结束查询并上报 BLUEWARE_INQURIY_SCAN_COMPLETE_IND。
 // 名称：FUN_00059a90
 // 地址：0x59a90
 // 组件：libbt-ipc.so

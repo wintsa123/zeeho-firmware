@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ntoa_abi_cxx11_ 的调用。
+// 功能：实现 inet_ntoa[abi:cxx11]：处理相关业务逻辑；调用 CarbitECSDK::SockUtil::inet_ntoa_abi_cxx11_、inet_ntoa_abi_cxx11_，返回处理结果。
 // 名称：inet_ntoa[abi:cxx11]
 // 地址：0x192cd4
 // 组件：libECSDK.so

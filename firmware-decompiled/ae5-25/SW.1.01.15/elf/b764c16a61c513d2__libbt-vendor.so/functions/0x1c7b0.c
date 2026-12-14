@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：实现 btcoex_chr_send：设置、写入或发送数据；调用 FUN_0001b100、write、__errno_location，使用字符串 "btcoex_chr_send tx_msg:%s"，根据条件分支处理，包含循环遍历。
 // 名称：btcoex_chr_send
 // 地址：0x1c7b0
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _gfortran_runtime_error、FUN_0002262c、FUN_000229a8、memcpy、__aeabi_idiv，使用字符串 "Funny sized logical array"，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：FUN_0009f608
 // 地址：0x9f608
 // 组件：libgfortran.so.5.0.0

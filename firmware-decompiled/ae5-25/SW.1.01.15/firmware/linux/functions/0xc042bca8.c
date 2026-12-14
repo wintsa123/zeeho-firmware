@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_pwq_unlocked_part_0、kfree 的调用。
+// 功能：清理属性切换临时对象：释放新旧 pwq 引用并 kfree 属性结构，避免属性更新失败时残留资源。
 // 名称：apply_wqattrs_cleanup
 // 地址：0xc042bca8
 // 组件：Linux

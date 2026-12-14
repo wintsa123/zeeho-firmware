@@ -1,4 +1,4 @@
-// 功能：功能未能确认；原分析范围与已核实的 Thumb 入口 0x17aab0 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17aab0.c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 at、block、CsrBtHfSendHfGeneralCfmMsg、CsrStrDup、__stack_chk_fail，使用字符串 "AT+CLIP=?\r"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0017aaa8
 // 地址：0x17aaa8
 // 组件：libGbtsTask.so

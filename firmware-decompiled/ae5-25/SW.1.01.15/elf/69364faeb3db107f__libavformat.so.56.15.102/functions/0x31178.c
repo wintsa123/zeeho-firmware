@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_feof 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_seek、avio_feof、avio_rl16、avio_read、av_new_packet，操作全局量 LAB_00031388，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00031178
 // 地址：0x31178
 // 组件：libavformat.so.56.15.102

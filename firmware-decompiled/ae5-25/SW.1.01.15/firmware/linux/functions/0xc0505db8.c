@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：用 snprintf 按 "%s(%s)" 把驱动名与底层算法名拼成实例名，分别写入实例的 name 与 driver_name 两个 0x40 字节字段，超长返回 -EINVAL。
 // 名称：crypto_inst_setname
 // 地址：0xc0505db8
 // 组件：Linux

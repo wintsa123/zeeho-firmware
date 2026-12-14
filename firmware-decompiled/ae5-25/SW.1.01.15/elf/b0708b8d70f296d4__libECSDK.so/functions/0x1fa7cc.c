@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HMAC_CTX_init、HMAC_Init 的调用。
+// 功能：实现 HMAC：处理相关业务逻辑；调用 HMAC_CTX_init、HMAC_Init、HMAC_Update、HMAC_Final、HMAC_CTX_cleanup，根据条件分支处理，返回处理结果。
 // 名称：HMAC
 // 地址：0x1fa7cc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 basic_string_view 的调用。
+// 功能：把 aws_byte_cursor 转 basic_string_view：取 cursor 的 ptr/len 构造字符串视图，不复制底层字节。
 // 名称：ByteCursorToStringView
 // 地址：0x3f39d8
 // 组件：libaws-cpp-sdk-core.so

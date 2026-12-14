@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取每 CPU 目的缓存项：缓存 dst 非空时先增加引用计数，检查时间戳是否过期及路由 check 回调（含 input 路由），有效则返回该 dst，否则释放并清空缓存、写回过期标记后返回 NULL。
 // 名称：dst_cache_per_cpu_get
 // 地址：0xc063ce1c
 // 组件：Linux

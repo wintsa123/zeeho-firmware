@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport 的调用。
+// 功能：实现 CsrBtHiddCmDisconnectHandler：清理、释放相关资源或注销对象；调用 CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "BtHiddCmDisconnectHandler instData->intrCh.ci…"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtHiddCmDisconnectHandler
 // 地址：0x14d528
 // 组件：libGbtsTask.so

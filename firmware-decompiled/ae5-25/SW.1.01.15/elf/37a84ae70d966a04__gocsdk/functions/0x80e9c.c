@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、FloatVectorMultiplyAccumulate 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 undefined1、memcpy、FloatVectorMultiplyAccumulate、FloatVectorAdd、FloatVectorPairwiseAdd，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00080e9c
 // 地址：0x80e9c
 // 组件：gocsdk

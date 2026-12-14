@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00093984、__errno_location、FUN_0009cbc4、FUN_00094850、SBORROW4，操作全局量 LAB_000951aa、LAB_000951c8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000950b8
 // 地址：0x950b8
 // 组件：libgfortran.so.5.0.0

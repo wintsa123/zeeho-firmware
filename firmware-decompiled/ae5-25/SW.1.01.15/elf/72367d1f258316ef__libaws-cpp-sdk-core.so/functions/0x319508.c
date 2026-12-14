@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_aws_allocator、aws_fatal_assert 的调用。
+// 功能：分配全局 Aws::Crt::ApiHandle 并输出当前 AWS CRT 版本日志
 // 名称：InitializeCrt
 // 地址：0x319508
 // 组件：libaws-cpp-sdk-core.so

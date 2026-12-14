@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、asprintf 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、asprintf、__errno_location、free、inotify_add_watch，使用字符串 "me"，并访问全局量 LAB_00030e4e，根据条件分支处理。
 // 名称：FUN_00030d6c
 // 地址：0x30d6c
 // 组件：libmount.so.1.1.0

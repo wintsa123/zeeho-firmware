@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02db240e、FUN_ram_02d1adfc。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02d7f3c0、FUN_ram_02d7d100、FUN_ram_02d1a954，使用字符串 "%s wait pe thread receive internal message er…"，并访问全局量 LAB_ram_02db2860，根据条件分支处理。
 // 名称：FUN_ram_02db271a
 // 地址：0x2db271a
 // 组件：eCos

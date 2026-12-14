@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fseek、ftell 的调用。
+// 功能：取得文件大小：fseek 到文件尾后用 ftell 返回偏移量。
 // 名称：GetFileSize
 // 地址：0xa48c4
 // 组件：libtesting-resources.so

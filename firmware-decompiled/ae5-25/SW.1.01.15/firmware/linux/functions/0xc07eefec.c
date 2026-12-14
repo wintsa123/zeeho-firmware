@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、panic 的调用。
+// 功能：初始化 IPv4 路由子系统：分配 ID 表与时间戳、创建 ip_dst_cache 目标缓存，初始化 devinet 与 FIB，注册 pernet 子系统和 rtnl 处理器，并初始化 xfrm；关键分配失败触发 panic。
 // 名称：ip_rt_init
 // 地址：0xc07eefec
 // 组件：Linux

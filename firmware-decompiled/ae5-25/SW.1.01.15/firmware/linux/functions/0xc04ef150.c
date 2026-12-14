@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：回写单页：由 page 取 inode 与映射，按文件大小截断页尾并补零，持全局锁调用 yaffs_wr_file 将页内容写入对象，设置 writeback 后 unlock_page/end_page_writeback，写入字节不足整页时返回 -EIO。
 // 名称：yaffs_writepage
 // 地址：0xc04ef150
 // 组件：Linux

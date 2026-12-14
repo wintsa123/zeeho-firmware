@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterState::QPainterState 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、QPainterState::QPainterState，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41ba673e
 // 地址：0x41ba673e
 // 组件：libQt5Gui.so.5.3.2

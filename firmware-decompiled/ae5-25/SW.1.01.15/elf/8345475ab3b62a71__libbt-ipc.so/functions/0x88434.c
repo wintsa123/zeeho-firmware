@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logf、VectorSignedToFloat 的调用。
+// 功能：计算各频点的语音/噪声后验概率：基于似然比取对数并做逻辑斯蒂和 tanh 压缩。
 // 名称：WebRtcNs_SpeechNoiseProb
 // 地址：0x88434
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 2。
+// 功能：从 PF_KEY 地址扩展(sadb_address)中提取 IP 地址：sa_family 为 AF_INET 时拷出4字节地址并返回2，为 AF_INET6 时拷出16字节并返回10，其它地址族返回0。
 // 名称：pfkey_sockaddr_extract
 // 地址：0xc06c4a28
 // 组件：Linux

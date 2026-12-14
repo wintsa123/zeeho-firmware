@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ChopLowBits、allocator 的调用。
+// 功能：CodePointToUtf8：把 Unicode 码点编码为 UTF-8 字节序列，超出范围时输出 "(Invalid Unicode 0x...)" 说明。
 // 名称：CodePointToUtf8[abi:cxx11]
 // 地址：0xa9db0
 // 组件：libtesting-resources.so

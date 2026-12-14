@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_strdup、core_http_setopt 的调用。
+// 功能：实现 aiot_http_setopt：处理相关业务逻辑；调用 FUN_00036ef4、core_strdup、core_http_setopt、FUN_00036f12，操作全局量 LAB_0003712a、DAT_00038ed1，按多分支选择处理路径，读写参数对象字段。
 // 名称：aiot_http_setopt
 // 地址：0x370ac
 // 组件：libaiot.so

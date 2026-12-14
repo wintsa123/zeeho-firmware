@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlNodeAddContentLen 的调用。
+// 功能：实现 xmlNodeAddContent：设置、写入或发送数据；调用 xmlStrlen、xmlNodeAddContentLen，根据条件分支处理。
 // 名称：xmlNodeAddContent
 // 地址：0x4375c
 // 组件：libxml2.so.2.7.8

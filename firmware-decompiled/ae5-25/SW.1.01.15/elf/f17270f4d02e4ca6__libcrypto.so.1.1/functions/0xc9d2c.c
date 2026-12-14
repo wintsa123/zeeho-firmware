@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EC_POINT_get_Jprojective_coordinates_GFp：查询、读取或获取所需数据；调用 ERR_put_error，使用字符串 "crypto/ec/ec_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EC_POINT_get_Jprojective_coordinates_GFp
 // 地址：0xc9d2c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_equiv_mode、capable_wrt_inode_uidgid 的调用。
+// 功能：更新 inode mode 与 ACL 状态：posix_acl_equiv_mode(*param_3, &mode_tmp) 计算 ACL 等效 mode，失败返回负错误；equiv==0 时把 *acl 置 NULL（ACL 可丢弃）；若当前进程不在 inode 所属组且不具备 CAP_FSETID（capable_wrt_inode_uidgid），清除 mode 中 S_ISGID(0x400) 位；把 mode_tmp 写回 *param_2；返回 0
 // 名称：posix_acl_update_mode
 // 地址：0xc04c1fd8
 // 组件：Linux

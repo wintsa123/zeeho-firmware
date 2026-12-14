@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt6_lookup、dst_release 的调用。
+// 功能：在RCU保护下按组地址和接口索引定位IPv6组播成员：先用rt6_lookup尝试路由查找，再dev_get_by_index_rcu取设备，最终返回in6_dev与组条目并释放dst。
 // 名称：ip6_mc_find_dev_rcu.constprop.0
 // 地址：0xc06b1e9c
 // 组件：Linux

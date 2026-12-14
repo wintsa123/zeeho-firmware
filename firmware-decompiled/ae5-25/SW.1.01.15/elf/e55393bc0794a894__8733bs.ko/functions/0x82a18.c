@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_cfgvendor_attach：处理相关业务逻辑；调用 printk、cmd，使用字符串 "%s%sRTW: Register RTW cfg80211 vendor cmd(0x%…"，并访问全局量 DAT_001213ec，根据条件分支处理。
 // 名称：rtw_cfgvendor_attach
 // 地址：0x82a18
 // 组件：8733bs.ko

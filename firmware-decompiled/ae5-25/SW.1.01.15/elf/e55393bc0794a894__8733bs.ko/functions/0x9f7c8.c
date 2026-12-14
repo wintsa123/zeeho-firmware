@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_is_band_support、printk 的调用。
+// 功能：实现 dump_tx_power_by_rate：输出日志或调试信息；调用 hal_is_band_support、printk、seq_printf、rate_section_str、phy_get_txpwr_by_rate，使用字符串 "(dup)"，并访问全局量 LAB_0009fbfe，根据条件分支处理。
 // 名称：dump_tx_power_by_rate
 // 地址：0x9f7c8
 // 组件：8733bs.ko

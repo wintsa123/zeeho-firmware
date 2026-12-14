@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_dict_get_item 的调用。
+// 功能：实现 plist_dict_set_item：设置、写入或发送数据；调用 plist_get_node_type、plist_dict_get_item、plist_new_plist_data、strdup、strlen，操作全局量 LAB_0001494e_1、LAB_00014990_1，根据条件分支处理，包含循环遍历。
 // 名称：plist_dict_set_item
 // 地址：0x14fa0
 // 组件：libplist.so

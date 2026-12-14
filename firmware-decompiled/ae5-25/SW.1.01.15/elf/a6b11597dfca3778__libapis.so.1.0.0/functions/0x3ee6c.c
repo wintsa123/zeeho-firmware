@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 connect、rxMsg 的调用。
+// 功能：CfcpControl::run()：运行循环：this[0x10] 非零时调用 connect()，成功则进入 rxMsg() 接收解析，每次循环 QThread::msleep(100)。
 // 名称：run
 // 地址：0x3ee6c
 // 组件：libapis.so.1.0.0

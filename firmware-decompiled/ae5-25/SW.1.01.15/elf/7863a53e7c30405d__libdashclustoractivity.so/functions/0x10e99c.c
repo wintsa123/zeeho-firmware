@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、initSetting 的调用。
+// 功能：FnClickDialog::moduleStateChanged：把传入的 QString 与常量 DAT_00199c0d 比较，相等且模块状态 param_3==2 时调用 initSetting 初始化设置界面。
 // 名称：moduleStateChanged
 // 地址：0x10e99c
 // 组件：libdashclustoractivity.so

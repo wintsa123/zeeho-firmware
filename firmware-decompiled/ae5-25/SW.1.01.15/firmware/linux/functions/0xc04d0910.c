@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_get、software_udf 的调用。
+// 功能：configfs 删除目录的 VFS 实现：取父 item 与 dirent，检查非根且有 make/commit 路径，加全局锁执行 detach_prep 与 detach_group，标记 dying、断开客户端、unlink_group 并更新链接数，失败回滚。
 // 名称：configfs_rmdir
 // 地址：0xc04d0910
 // 组件：Linux

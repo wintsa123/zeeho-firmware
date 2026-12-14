@@ -1,4 +1,4 @@
-// 功能：功能未能确认；WifiConnect slot_otaRotate 中可见请求重绘。
+// 功能：OTA 进度旋转槽：把角度字段（double，偏移 0x118）增加 45.0 度并触发 QWidget::update 重绘。
 // 名称：slot_otaRotate
 // 地址：0x158bc0
 // 组件：libdashclustoractivity.so

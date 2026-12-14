@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::focusWidget、QCoreApplication::sendEvent 的调用。
+// 功能：实现 inputMethodEvent：处理相关业务逻辑；调用 QGraphicsProxyWidget::inputMethodEvent、FUN_4186e0fe、QWidget::focusWidget、FUN_418739be、QCoreApplication::sendEvent，根据条件分支处理，返回处理结果。
 // 名称：inputMethodEvent
 // 地址：0x41964596
 // 组件：libQt5Widgets.so.5.3.2

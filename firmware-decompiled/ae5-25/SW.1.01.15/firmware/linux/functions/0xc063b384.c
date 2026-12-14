@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取设备别名 ifalias：rtnl 锁保护下若 netdev->ifalias 非空则以 %s 输出该字符串，返回长度，否则返回 0。
 // 名称：ifalias_show
 // 地址：0xc063b384
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_link_service_disconnect、device_link_service_client_free 的调用。
+// 功能：实现 mobilesync_client_free：清理、释放相关资源或注销对象；调用 device_link_service_disconnect、device_link_service_client_free、free，使用字符串 "All done, thanks for the memories"，根据条件分支处理。
 // 名称：mobilesync_client_free
 // 地址：0x216ec
 // 组件：libimobiledevice.so

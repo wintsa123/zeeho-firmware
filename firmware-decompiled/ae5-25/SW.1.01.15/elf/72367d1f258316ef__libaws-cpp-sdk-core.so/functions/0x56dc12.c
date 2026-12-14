@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子减并返回旧值：校验内存序参数并加屏障，循环通过独占访问读取旧值并写回 old-param_2，成功后再加屏障并返回旧值。
 // 名称：FUN_0056dc12
 // 地址：0x56dc12
 // 组件：libaws-cpp-sdk-core.so

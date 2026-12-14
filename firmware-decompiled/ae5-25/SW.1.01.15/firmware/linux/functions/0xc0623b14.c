@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历设备的 lower 邻接列表并返回下一项的 private 私有数据指针（不取引用），到表尾返回 NULL。
 // 名称：netdev_lower_get_next_private
 // 地址：0xc0623b14
 // 组件：Linux

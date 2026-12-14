@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的分配路径（yaffs_alloc_raw_obj），调用 software_udf、kmem_cache_alloc。
+// 功能：从 raw 对象池分配一个对象：空闲链空时批量申请 100 个对象并用 kmem_cache_alloc 申请描述符链接到链表，之后取下链表头节点返回其对象地址，并更新已分配计数。
 // 名称：yaffs_alloc_raw_obj
 // 地址：0xc04f7a0c
 // 组件：Linux

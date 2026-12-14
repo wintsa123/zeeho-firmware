@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003542f4。
+// 功能：SetAES_GCMFactory：调用 FUN_003542f4 获取全局 AES-GCM 工厂槽位并赋值传入的 shared_ptr<SymmetricCipherFactory>。
 // 名称：SetAES_GCMFactory
 // 地址：0x354e9a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、pthread_mutex_init 的调用。
+// 功能：实现 BT_GL_QueueCreate：初始化、分配或创建对象并建立所需关联；调用 logsystem_get_level、puts、malloc、memset、pthread_mutex_init，使用字符串 "[Bt_Stack][bt_gsl]BT_GL_QueueCreate"，根据条件分支处理，包含循环遍历。
 // 名称：BT_GL_QueueCreate
 // 地址：0x13354
 // 组件：libbt_gsl.so

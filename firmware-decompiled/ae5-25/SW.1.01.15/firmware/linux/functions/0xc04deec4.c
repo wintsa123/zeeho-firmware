@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_page），调用 __memzero、warn_slowpath_null、fuse_copy_fill。
+// 功能：在请求页与目标页之间逐页复制数据：支持页缓存页替换、页清零、映射判断、标脏与解锁，并处理引用计数和非缓存路径。
 // 名称：fuse_copy_page
 // 地址：0xc04deec4
 // 组件：Linux

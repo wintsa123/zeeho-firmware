@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、QString::fromLatin1_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 memcmp、FUN_414dabe4、QString::fromLatin1_helper、FUN_41574f1c、FUN_41575a62，操作全局量 DAT_416848c7、DAT_4178d6fc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41575000
 // 地址：0x41575000
 // 组件：libQt5Core.so.5.3.2

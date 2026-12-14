@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel 的调用。
+// 功能：停止链路连接流程：取消 0x19 号消息并清除当前连接的 profile 与地址状态。
 // 名称：app_stop_linker
 // 地址：0x40d48
 // 组件：libbt-ipc.so

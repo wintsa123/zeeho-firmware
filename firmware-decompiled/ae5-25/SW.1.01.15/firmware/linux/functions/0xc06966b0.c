@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：按名称查 unix 套接字：按哈希和地址比较（memcmp）查找绑定该名称的 socket。
 // 名称：__unix_find_socket_byname.constprop.0
 // 地址：0xc06966b0
 // 组件：Linux

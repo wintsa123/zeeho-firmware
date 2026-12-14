@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_write_file_bool、dev_warn 的调用。
+// 功能：写 cache_only 调试开关：切回非 only 模式时先 regcache_sync 同步缓存，切到 only 时告警并标记 taint。
 // 名称：regmap_cache_only_write_file
 // 地址：0xc058fc4c
 // 组件：Linux

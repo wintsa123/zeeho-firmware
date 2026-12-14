@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64、disableIRQinterrupts 的调用。
+// 功能：密钥垃圾回收主循环：加锁遍历 keyring 名单调用 keyring_gc 清理无引用链接，再遍历 key_serial_tree 收集过期/失效密钥交给 key_gc_unused_keys 释放，随后重新调度 GC 并唤醒等待者。
 // 名称：key_garbage_collector
 // 地址：0xc04ff344
 // 组件：Linux

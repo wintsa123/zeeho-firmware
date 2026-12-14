@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、wios::clear 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 std::wostream::TEMPNAMEPLACEHOLDERVALUE、sentry::sentry、wios::clear、sentry::~sentry、__copy_streambufs_eof<wchar_t,std::char_traits<wchar_t>>，操作全局量 LAB_002868e8，根据条件分支处理，返回处理结果。
 // 名称：operator<<
 // 地址：0x286888
 // 组件：libECSDK.so

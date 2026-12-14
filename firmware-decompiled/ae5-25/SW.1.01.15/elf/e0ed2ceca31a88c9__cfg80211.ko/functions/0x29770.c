@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、mutex_lock 的调用。
+// 功能：实现 disconnect_work：清理、释放相关资源或注销对象；调用 rtnl_lock、mutex_lock、mutex_unlock、rtnl_unlock、regulatory_hint_disconnect，根据条件分支处理，包含循环遍历。
 // 名称：disconnect_work
 // 地址：0x29770
 // 组件：cfg80211.ko

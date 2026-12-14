@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_loadBTConfig：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTSrv_loadBTConfig、AutoCheckApiTime::AutoCheckApiTime、memset、__android_log_print、PropertyOpen，使用字符串 "BTSrv_loadBTConfig"，并访问全局量 LAB_0002ffb4，根据条件分支处理。
 // 名称：BTSrv_loadBTConfig
 // 地址：0x2ff74
 // 组件：libspbluetooth.so

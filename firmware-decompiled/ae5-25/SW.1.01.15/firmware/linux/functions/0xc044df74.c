@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_timer_get、alarm_try_to_cancel 的调用。
+// 功能：设置 POSIX alarm 定时器：取消旧 alarm，按 TIMER_ABSTIME 或相对时间计算新到期点并调用 alarm_start，回填旧值。
 // 名称：alarm_timer_set
 // 地址：0xc044df74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：StrPair 的 Reset 实现：释放 StrPair 所持有的堆分配字符串（带销毁标记时）并把起始/结束/销毁字段清零。
 // 名称：Reset
 // 地址：0x3861e6
 // 组件：libaws-cpp-sdk-core.so

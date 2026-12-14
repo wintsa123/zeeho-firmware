@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_profile_collection_release 的调用。
+// 功能：销毁 profile 凭证提供者：释放上下文中的三个字符串与 profile collection 引用，调用关停回调并释放提供者内存。
 // 名称：FUN_00417be0
 // 地址：0x417be0
 // 组件：libaws-cpp-sdk-core.so

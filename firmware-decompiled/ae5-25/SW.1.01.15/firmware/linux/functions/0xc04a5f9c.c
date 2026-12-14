@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove 的调用。
+// 功能：释放挂载共享组号：调用 ida_remove 从全局 group_ids 中删除该 mount 的 mnt_group_id，更新可用于分配的最小空闲号并清零该字段
 // 名称：mnt_release_group_id
 // 地址：0xc04a5f9c
 // 组件：Linux

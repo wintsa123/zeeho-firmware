@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、build_nego_req_wfd_ie 的调用。
+// 功能：实现 rtw_xframe_build_wfd_ie：处理相关业务逻辑；调用 _rtw_memcmp、build_nego_req_wfd_ie、build_nego_resp_wfd_ie、build_nego_confirm_wfd_ie、build_invitation_req_wfd_ie，使用字符串 "%s%sRTW: %s, action frame category=%d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_xframe_build_wfd_ie
 // 地址：0x5c7a4
 // 组件：8821cs.ko

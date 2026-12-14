@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、value 的调用。
+// 功能：SetupTimeCorrection::releaseControlBtn：隐藏 6 个按钮控件；若当前通道索引 this+0x34 有效（<6），从延迟表取值并调用 AudioControl::setSpeakerDealy 应用，随后把通道索引置 6 表示释放。
 // 名称：releaseControlBtn
 // 地址：0x91ea8
 // 组件：libsetupviews.so.1.0.0

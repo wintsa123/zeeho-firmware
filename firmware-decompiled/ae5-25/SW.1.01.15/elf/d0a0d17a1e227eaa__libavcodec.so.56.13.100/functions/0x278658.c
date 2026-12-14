@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003e7d00。
+// 功能：实现 avpriv_mpegaudio_decode_header：解析输入并执行相应处理流程；调用 FUN_003e7d00，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avpriv_mpegaudio_decode_header
 // 地址：0x278658
 // 组件：libavcodec.so.56.13.100

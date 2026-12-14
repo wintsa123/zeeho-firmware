@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：用已编译正则匹配文本：校验文本长度在1至50之间，逐节点按类型匹配与消费游标，最终判断是否整体匹配。
 // 名称：aws_endpoints_regex_match
 // 地址：0x5583e4
 // 组件：libaws-cpp-sdk-core.so

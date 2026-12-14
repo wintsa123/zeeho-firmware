@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SRP_get_default_gN、BN_dup 的调用。
+// 功能：实现 SSL_set_srp_server_param_pw：设置、写入或发送数据；调用 SRP_get_default_gN、BN_dup、BN_clear_free、SRP_create_verifier_BN，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_set_srp_server_param_pw
 // 地址：0x536f0
 // 组件：libssl.so.1.1

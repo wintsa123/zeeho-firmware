@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 功能：实现 PEM_write_PKCS8PrivateKey：设置、写入或发送数据；调用 BIO_new_fp、ERR_put_error、FUN_00127c44、BIO_free，使用字符串 "crypto/pem/pem_pk8.c"，根据条件分支处理。
 // 名称：PEM_write_PKCS8PrivateKey
 // 地址：0x127e74
 // 组件：libcrypto.so.1.1

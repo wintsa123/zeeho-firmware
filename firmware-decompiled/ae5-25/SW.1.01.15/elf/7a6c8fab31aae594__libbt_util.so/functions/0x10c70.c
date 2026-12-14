@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：实现 string_to_uuid：处理相关业务逻辑；调用 __isoc99_sscanf，使用字符串 "%08x-%04hx-%04hx-%04hx-%08x%04hx"，读写参数对象字段。
 // 名称：string_to_uuid
 // 地址：0x10c70
 // 组件：libbt_util.so

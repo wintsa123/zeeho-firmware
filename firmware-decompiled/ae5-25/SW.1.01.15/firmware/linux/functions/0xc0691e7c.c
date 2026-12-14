@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup、xfrm_update_ae_params 的调用。
+// 功能：更新 SA 的 AE 参数：查找状态、调用 xfrm_update_ae_params，必要时通知 KM 并释放引用。
 // 名称：xfrm_new_ae
 // 地址：0xc0691e7c
 // 组件：Linux

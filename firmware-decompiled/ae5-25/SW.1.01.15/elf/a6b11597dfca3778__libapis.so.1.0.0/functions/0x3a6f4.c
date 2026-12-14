@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DisplayControlPrivate::aspectFromQtToDisplay()：Qt::AspectRatioMode 到显示端枚举的映射，仅保留 1/2，其余归为 0。
 // 名称：aspectFromQtToDisplay
 // 地址：0x3a6f4
 // 组件：libapis.so.1.0.0

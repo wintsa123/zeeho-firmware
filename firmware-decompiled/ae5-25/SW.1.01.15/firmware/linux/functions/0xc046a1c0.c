@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fprop_inc_percpu_max、mod_timer 的调用。
+// 功能：增加写回域完成页计数，调用 __fprop_inc_percpu_max 并按需触发周期定时器。
 // 名称：wb_domain_writeout_inc.constprop.0
 // 地址：0xc046a1c0
 // 组件：Linux

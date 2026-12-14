@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_root_from_sb、percpu_ref_kill_and_confirm 的调用。
+// 功能：cgroup 超级块销毁：查找 cgroup 根并释放或终止其 percpu_ref，处理 cgroup namespace 关联后调用 kernfs_kill_sb。
 // 名称：cgroup_kill_sb
 // 地址：0xc04568f4
 // 组件：Linux

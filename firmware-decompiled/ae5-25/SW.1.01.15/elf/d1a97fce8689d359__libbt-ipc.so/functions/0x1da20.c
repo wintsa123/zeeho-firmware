@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmd_write、command_stop 的调用。
+// 功能：实现 BTSrv_deinitBTService：清理、释放相关资源或注销对象；调用 cmd_write、command_stop、__stack_chk_fail，使用字符串 "P0"，并访问全局量 DAT_0003e45c，根据条件分支处理。
 // 名称：BTSrv_deinitBTService
 // 地址：0x1da20
 // 组件：libbt-ipc.so

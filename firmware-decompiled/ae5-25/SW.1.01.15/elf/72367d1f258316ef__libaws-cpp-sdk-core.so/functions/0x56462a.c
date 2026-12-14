@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_005638c8、FUN_005635e4。
+// 功能：迭代器回退到上一个目录条目：当前节点为空或已是首节点时上报错误0x19，否则取前驱更新当前节点并返回0。
 // 名称：aws_directory_entry_iterator_previous
 // 地址：0x56462a
 // 组件：libaws-cpp-sdk-core.so

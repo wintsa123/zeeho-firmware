@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_settings_list_keys、g_strfreev 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_settings_list_keys、FUN_00009ab0、g_strfreev，操作全局量 DAT_000157f4。
 // 名称：FUN_00009bf8
 // 地址：0x9bf8
 // 组件：gsettings

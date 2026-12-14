@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrHciRegisterHandle、CsrHciSendRegisterScoHandlerCfm 的调用。
+// 功能：实现 CsrHciRegisterScoHandlerReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrHciRegisterHandle、CsrHciSendRegisterScoHandlerCfm，读写参数对象字段。
 // 名称：CsrHciRegisterScoHandlerReqHandler
 // 地址：0x295bc0
 // 组件：libGbtsTask.so

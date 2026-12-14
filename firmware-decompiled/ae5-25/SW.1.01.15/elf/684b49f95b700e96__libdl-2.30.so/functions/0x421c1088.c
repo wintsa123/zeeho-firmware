@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_getspecific、__pthread_setspecific 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、FUN_421c0d08、__pthread_getspecific、free、__pthread_setspecific，操作全局量 DAT_421d2094、DAT_421d20b0，根据条件分支处理。
 // 名称：FUN_421c1088
 // 地址：0x421c1088
 // 组件：libdl-2.30.so

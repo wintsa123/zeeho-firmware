@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000226a0、FUN_000230e0、operator_new、FUN_0002397c、FUN_00022ab6，使用字符串 "SmHandler"，并访问全局量 LAB_00023ffc，根据条件分支处理。
 // 名称：FUN_00023fa4
 // 地址：0x23fa4
 // 组件：resourcemanager

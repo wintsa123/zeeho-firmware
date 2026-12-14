@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、lib_le_server_init 的调用。
+// 功能：初始化 BLE 外设：使能 profile 后清零状态、设置默认 MTU/句柄并注册 GATT 数据库，加载广播与扫描响应数据。
 // 名称：le_peripheral_init
 // 地址：0x4c3d8
 // 组件：libbt-ipc.so

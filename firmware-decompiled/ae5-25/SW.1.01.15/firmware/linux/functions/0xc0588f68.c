@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_get_devnode、__init_waitqueue_head 的调用。
+// 功能：向 devtmpfsd 提交创建设备节点请求：取 devnode 名称与 mode，构造请求挂入队列、唤醒线程并等待完成。
 // 名称：devtmpfs_create_node
 // 地址：0xc0588f68
 // 组件：Linux

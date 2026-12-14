@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Qt 元类型构造辅助（QList<int> 的顺序迭代器）：在指定内存上拷贝构造 QSequentialIterableImpl。
 // 名称：Construct
 // 地址：0xa4e8c
 // 组件：libsetupviews.so.1.0.0

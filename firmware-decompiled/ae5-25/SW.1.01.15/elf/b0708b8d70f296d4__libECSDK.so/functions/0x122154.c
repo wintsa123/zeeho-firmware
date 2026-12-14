@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、__throw_bad_alloc 的调用。
+// 功能：实现 _M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent>const&>：设置、写入或发送数据；调用 block、_M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent> const&>、memmove、__throw_bad_alloc、operator_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent>const&>
 // 地址：0x122154
 // 组件：libECSDK.so

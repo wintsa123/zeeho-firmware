@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::mid、QString::toLower 的调用。
+// 功能：实现 mightBeRichText：处理相关业务逻辑；调用 Qt::mightBeRichText、FUN_41b27e08、FUN_41b1729a、QString::mid、FUN_41ae827e，使用字符串 "<?xml"，并访问全局量 LAB_41b28ca0，根据条件分支处理。
 // 名称：mightBeRichText
 // 地址：0x41b28b6c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00030fde、FUN_0003cd9c、FUN_000310a8、FUN_000124f4、memcpy，使用字符串 "ERROR: DNSDigest_VerifyMessage - TSIG algorit…"，并访问全局量 DAT_000470fc，根据条件分支处理。
 // 名称：FUN_000288d8
 // 地址：0x288d8
 // 组件：mdnsd

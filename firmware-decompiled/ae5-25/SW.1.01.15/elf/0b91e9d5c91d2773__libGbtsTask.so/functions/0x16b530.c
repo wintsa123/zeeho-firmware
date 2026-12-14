@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpDisconnectIndSend、CsrBtAvrcpConnectCfmSend 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtAvrcpDisconnectIndSend、CsrBtAvrcpConnectCfmSend、__stack_chk_fail、CsrBtAvrcpUtilGo2Idle，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0016b530
 // 地址：0x16b530
 // 组件：libGbtsTask.so

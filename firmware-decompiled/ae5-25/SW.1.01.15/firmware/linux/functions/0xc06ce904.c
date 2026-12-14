@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns、schedule 的调用。
+// 功能：相对时间高精度睡眠(do_nanosleep)：初始化栈上 hrtimer 到期回调与当前任务指针，循环设置 TASK_INTERRUPTIBLE(1)、计算相对到期时间并 hrtimer_start_range_ns 启动，schedule() 睡眠；若任务被冻结则 freezing_slow_path 检查后进入 __refrigerator；hrtimer_try_to_cancel 重试取消定时器，若因信号提前唤醒(TIF_SIGPENDING)则返回0，否则返回定时器是否已到期(1)。
 // 名称：do_nanosleep
 // 地址：0xc06ce904
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x538 处的操作。
+// 功能：初始化套接字拥塞控制状态：清零私有区，置 ca_state=OPEN，调用 ca->init，并把 snd_cwnd 设为初始窗口值。
 // 名称：tcp_init_congestion_control
 // 地址：0xc066e748
 // 组件：Linux

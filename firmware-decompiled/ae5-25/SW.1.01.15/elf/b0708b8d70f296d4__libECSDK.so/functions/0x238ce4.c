@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 istream::sentry::sentry、__cxx11::string::_M_mutate 的调用。
+// 功能：实现 getline<char,std::char_traits<char>,std::allocator<char>>：处理相关业务逻辑；调用 std::getline<char, std::char_traits<char>, std::allocator<char> >、std::getline<char,std::char_traits<char>,std::allocator<char>>、istream::sentry::sentry、__cxx11::string::_M_mutate、memc…
 // 名称：getline<char,std::char_traits<char>,std::allocator<char>>
 // 地址：0x238ce4
 // 组件：libECSDK.so

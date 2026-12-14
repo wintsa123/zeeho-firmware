@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_unregister_target 的调用。
+// 功能：批量注销 xt targets 数组：从最后一个元素（每项 0x48 字节）向前逐个调用 xt_unregister_target。
 // 名称：xt_unregister_targets
 // 地址：0xc064d228
 // 组件：Linux

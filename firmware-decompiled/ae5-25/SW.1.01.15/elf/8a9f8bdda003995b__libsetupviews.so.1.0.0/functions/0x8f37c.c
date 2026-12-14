@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::UIManager::getSystemViewRect、spappframework::UIManager::getUIHerarchy 的调用。
+// 功能：creatSPManagerListView：获取系统视图矩形和 UI 层级后创建并返回 WidgetListView 列表控件。
 // 名称：creatSPManagerListView
 // 地址：0x8f37c
 // 组件：libsetupviews.so.1.0.0

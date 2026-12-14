@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBezier::fromPoints、sqrtf 的调用。
+// 功能：实现 computeBoundingRect：处理相关业务逻辑；调用 QPainterPath::computeBoundingRect、QBezier::fromPoints、FUN_41b8f268、sqrtf、FUN_41b56cfe，操作全局量 LAB_41b8fe3e、LAB_41b8fef4，根据条件分支处理，包含循环遍历。
 // 名称：computeBoundingRect
 // 地址：0x41b8fc92
 // 组件：libQt5Gui.so.5.3.2

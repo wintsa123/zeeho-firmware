@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete 的调用。
+// 功能：解析 JSON 数组：限制嵌套深度、循环解析元素并串成 child/next/prev 链表，失败时释放已建节点
 // 名称：FUN_0031bafc
 // 地址：0x31bafc
 // 组件：libaws-cpp-sdk-core.so

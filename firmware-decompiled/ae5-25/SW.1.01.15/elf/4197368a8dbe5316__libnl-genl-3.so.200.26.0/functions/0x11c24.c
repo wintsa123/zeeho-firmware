@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nla_data 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、nla_data、nla_len、nla_ok，使用字符串 "BUG at file position %s:%d:%s "，并访问全局量 DAT_00024170，根据条件分支处理。
 // 名称：FUN_00011c24
 // 地址：0x11c24
 // 组件：libnl-genl-3.so.200.26.0

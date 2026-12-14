@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_rf_reg、printk 的调用。
+// 功能：实现 _dpk_gainloss_auto_agc_8733b：处理相关业务逻辑；调用 odm_get_rf_reg、printk、_dpk_one_shot_8733b、_dpk_dbg_report_read_8733b、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [DPK][AGC] Start TXAGC=0x%x, PG…"，并访问全局量 LAB_0010a1ea，按多分支选择处理路径。
 // 名称：_dpk_gainloss_auto_agc_8733b
 // 地址：0x109ecc
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：深拷贝 EVP 摘要上下文；把结果写入输出参数 *param_1；主要调用 EVP_MD_CTX_copy_ex；失败返回 -1。
 // 名称：FUN_00511afc
 // 地址：0x511afc
 // 组件：libaws-cpp-sdk-core.so

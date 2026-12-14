@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：SetHeaderValue 重载：std::string 键转小写并 Trim 值后写入头 map，覆盖同名头。
 // 名称：SetHeaderValue
 // 地址：0x38a5d8
 // 组件：libaws-cpp-sdk-core.so

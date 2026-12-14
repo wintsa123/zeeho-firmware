@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_Sco_Connect_By_addr、is_log_enable 的调用。
+// 功能：实现 BTPhoneMgr_BTPhone_getScoSamplingRate：查询、读取或获取所需数据；调用 is_Sco_Connect_By_addr、is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "goc-ipc"，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhoneMgr_BTPhone_getScoSamplingRate
 // 地址：0x19528
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free、operator_delete 的调用。
+// 功能：实现 _clearDumpInfoList：清理、释放相关资源或注销对象；调用 AudioAutoDump::_clearDumpInfoList、free、operator_delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_clearDumpInfoList
 // 地址：0x2e7c8
 // 组件：libasclient.so.2.14.4

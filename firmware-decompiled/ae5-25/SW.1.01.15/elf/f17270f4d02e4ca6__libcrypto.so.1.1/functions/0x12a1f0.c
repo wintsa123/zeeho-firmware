@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY2PKCS8、PKCS8_add_keyusage 的调用。
+// 功能：实现 PKCS12_add_key：设置、写入或发送数据；调用 EVP_PKEY2PKCS8、PKCS8_add_keyusage、PKCS12_SAFEBAG_create0_p8inf、PKCS12_SAFEBAG_create_pkcs8_encrypt、PKCS8_PRIV_KEY_INFO_free，根据条件分支处理。
 // 名称：PKCS12_add_key
 // 地址：0x12a1f0
 // 组件：libcrypto.so.1.1

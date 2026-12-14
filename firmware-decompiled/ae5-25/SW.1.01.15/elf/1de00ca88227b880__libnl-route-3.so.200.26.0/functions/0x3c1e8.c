@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_get_name、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_link_get_name、nl_dump、nl_dump_line，使用字符串 "peer"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003c1e8
 // 地址：0x3c1e8
 // 组件：libnl-route-3.so.200.26.0

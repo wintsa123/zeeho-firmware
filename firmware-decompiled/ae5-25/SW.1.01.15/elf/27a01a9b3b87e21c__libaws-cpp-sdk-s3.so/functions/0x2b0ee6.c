@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetServiceSpecificParameters：设置、写入或发送数据；调用 Aws::AmazonWebServiceRequest::SetServiceSpecificParameters，返回处理结果。
 // 名称：SetServiceSpecificParameters
 // 地址：0x2b0ee6
 // 组件：libaws-cpp-sdk-s3.so

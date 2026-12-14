@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。
+// 功能：实现 CsrBtCmLeUnLockSmQueueHandler：执行同步、等待或加解锁操作；调用 CsrMutexLock、CsrMutexUnlock、cancelServiceManagerMsg、dm_sm_unregister_outgoing_req、ap_is_log_enable，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmLeUnLockSmQueueHandler
 // 地址：0x1b8f5c
 // 组件：libGbtsTask.so

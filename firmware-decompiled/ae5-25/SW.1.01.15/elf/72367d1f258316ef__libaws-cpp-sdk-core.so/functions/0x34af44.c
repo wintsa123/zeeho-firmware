@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node、_M_get_Node_allocator 的调用。
+// 功能：list<Array<uchar>>::_M_create_node(const Array&)：分配节点并用给定 Array<uchar> 拷贝构造节点值，返回新节点指针。
 // 名称：_M_create_node<Aws::Utils::Array<unsigned_char>const&>
 // 地址：0x34af44
 // 组件：libaws-cpp-sdk-core.so

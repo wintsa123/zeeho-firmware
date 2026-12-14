@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create、QRegion::QRegion 的调用。
+// 功能：实现 raise：处理异常、断言或终止执行流程；调用 QWidget::raise、FUN_4188ac06、FUN_4188ac50、FUN_4188ad38、FUN_418739be，根据条件分支处理，返回处理结果。
 // 名称：raise
 // 地址：0x41885bfa
 // 组件：libQt5Widgets.so.5.3.2

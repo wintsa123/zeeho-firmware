@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette::brush 的调用。
+// 功能：实现 qDrawWinButton：处理相关业务逻辑；调用 FUN_41897a2c、FUN_41897a1c、FUN_41897a24、QPalette::brush、FUN_41896040，根据条件分支处理，返回处理结果。
 // 名称：qDrawWinButton
 // 地址：0x41896844
 // 组件：libQt5Widgets.so.5.3.2

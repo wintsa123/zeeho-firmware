@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。
+// 功能：实现 CsrBtGattDispatchSc：解析输入并执行相应处理流程；调用 CsrCmnListSearch、CsrStateEventExceptionWithInfo、CsrBtGattQueueRestoreHandler、__stack_chk_fail，使用字符串 "CSR_BT_SC_LE_SECURITY_CFM received without GA…"，并访问全局量 DAT_0000801b，根据条件分支处理。
 // 名称：CsrBtGattDispatchSc
 // 地址：0x2dae14
 // 组件：libGbtsTask.so

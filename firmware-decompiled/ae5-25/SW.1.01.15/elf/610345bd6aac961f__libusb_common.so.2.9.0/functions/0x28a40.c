@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 appleRoleSwitch：处理相关业务逻辑；调用 usb::BnUsbManager::appleRoleSwitch，读写参数对象字段，返回处理结果。
 // 名称：appleRoleSwitch
 // 地址：0x28a40
 // 组件：libusb_common.so.2.9.0

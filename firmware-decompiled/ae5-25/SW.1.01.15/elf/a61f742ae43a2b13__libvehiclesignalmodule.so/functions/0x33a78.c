@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uploadProgerss、property_get 的调用。
+// 功能：日志上传线程主体：上报进度 0，读取 persist.sys.ihuid 与 persist.sys.vin，tar 打包后按日期与 VIN 拼接对象键，ihuid/vin 为 "no" 时仅打印日志，否则按 this[8] 分派 aliyunUpload（国内）或 awsUpload（海外），最后清理日志文件。
 // 名称：run
 // 地址：0x33a78
 // 组件：libvehiclesignalmodule.so

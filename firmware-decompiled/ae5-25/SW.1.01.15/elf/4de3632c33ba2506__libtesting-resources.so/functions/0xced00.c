@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate 的调用。
+// 功能：为 list<pair<char,const char*>> 分配一个链表结点。
 // 名称：_M_get_node
 // 地址：0xced00
 // 组件：libtesting-resources.so

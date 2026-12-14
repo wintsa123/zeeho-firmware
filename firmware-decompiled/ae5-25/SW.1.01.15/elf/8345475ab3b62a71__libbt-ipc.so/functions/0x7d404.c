@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc 写入 param_1 偏移 8 处的操作。
+// 功能：从 SBC 位流读取 4 位对齐字段：位偏移为 8 时走快速路径，否则补读 1 字节并提取 4 位。
 // 名称：OI_BITSTREAM_ReadUINT4Aligned
 // 地址：0x7d404
 // 组件：libbt-ipc.so

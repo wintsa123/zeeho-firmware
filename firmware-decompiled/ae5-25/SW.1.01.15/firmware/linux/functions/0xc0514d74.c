@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、printk 的调用。
+// 功能：向摘要上下文追加数据：设置请求的输入指针与长度并调用 ahash update 回调，返回 -EINPROGRESS 或 -EBUSY 时用完成量等待异步结果。
 // 名称：cryptodev_hash_update
 // 地址：0xc0514d74
 // 组件：Linux

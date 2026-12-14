@@ -9,7 +9,7 @@
     "external": 6,
     "entries": 21,
     "functions": 15,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -143,9 +143,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10538.c",
-      "sha256": "3b971b1bee6f318bd5469ab3b927b59cb050107c88560cf91d299ba2d1ed2004",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60ec265c5ee4813c6cdaa6b05bece053ddb0d4f0688364f8b48d8907b119d107",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf；使用字符串 \"[Bt_Stack][BT_CONTROLLER_MODULE_ThirdParty]no…\"；根据条件分支处理"
     },
     {
       "address": "0x10578",

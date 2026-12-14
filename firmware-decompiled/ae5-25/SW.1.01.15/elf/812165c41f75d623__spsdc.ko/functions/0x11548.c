@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp 的调用。
+// 功能：实现 config_mode_store：设置、写入或发送数据；调用 strcasecmp、FUN_000108e8，使用字符串 "sd"，根据条件分支处理，返回处理结果。
 // 名称：config_mode_store
 // 地址：0x11548
 // 组件：spsdc.ko

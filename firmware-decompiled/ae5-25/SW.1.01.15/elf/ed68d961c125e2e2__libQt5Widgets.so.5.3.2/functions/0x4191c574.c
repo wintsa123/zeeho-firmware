@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::toString、QDateTime 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418cd85a、FUN_4191c288、FUN_4191be80、QDateTime::toString、QDateTime::~QDateTime，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_4191c574
 // 地址：0x4191c574
 // 组件：libQt5Widgets.so.5.3.2

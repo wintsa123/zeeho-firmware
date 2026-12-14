@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlXPathNodeSetAddNs：设置、写入或发送数据；调用 xmlStrEqual、FUN_00067294、FUN_00067610，使用字符串 "growing nodeset "，并访问全局量 LAB_0006a23e，根据条件分支处理。
 // 名称：xmlXPathNodeSetAddNs
 // 地址：0x6a1d0
 // 组件：libxml2.so.2.9.4

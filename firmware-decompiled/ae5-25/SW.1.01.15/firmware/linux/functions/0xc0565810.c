@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_fmt 的调用。
+// 功能：串口挂断：加锁校验端口，flush/shutdown 端口，解除 tty 关联并唤醒相关等待者。
 // 名称：uart_hangup
 // 地址：0xc0565810
 // 组件：Linux

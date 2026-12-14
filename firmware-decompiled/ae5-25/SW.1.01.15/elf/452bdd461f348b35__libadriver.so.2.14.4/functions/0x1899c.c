@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit、pthread_mutex_init 的调用。
+// 功能：实现 _INIT_10：初始化全局对象并登记析构回调；调用 __aeabi_atexit、pthread_mutex_init，操作全局量 DAT_00043370。
 // 名称：_INIT_10
 // 地址：0x1899c
 // 组件：libadriver.so.2.14.4

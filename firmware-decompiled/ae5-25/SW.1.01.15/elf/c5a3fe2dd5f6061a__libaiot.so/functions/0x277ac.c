@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_ssl_session_free 的调用。
+// 功能：实现 mbedtls_ssl_handshake_wrapup：处理相关业务逻辑；调用 mbedtls_debug_print_msg、mbedtls_ssl_session_free、mbedtls_free、FUN_000265c2、FUN_0002771a，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_handshake_wrapup
 // 地址：0x277ac
 // 组件：libaiot.so

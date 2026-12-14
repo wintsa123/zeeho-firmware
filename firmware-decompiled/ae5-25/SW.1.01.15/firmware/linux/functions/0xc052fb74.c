@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_del_part_0、kobject_put 的调用。
+// 功能：注销 kset：删除其 sysfs 目录并释放核心引用
 // 名称：kset_unregister
 // 地址：0xc052fb74
 // 组件：Linux

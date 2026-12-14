@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mprintf、sqlite3_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_mprintf、sqlite3_free、sqlite3_prepare_v2、sqlite3_column_name、sqlite3_finalize，使用字符串 "SELECT * FROM %Q.%Q"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006ee3c
 // 地址：0x6ee3c
 // 组件：libsqlite3.so.0.8.6

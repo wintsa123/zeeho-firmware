@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__wake_up_sync_key 的调用。
+// 功能：管道文件端释放：加锁后根据文件读写标志递减 pipe 的 readers/writers 计数，唤醒另一端并发送 fasync 通知；两端都关闭时调用 free_pipe_info 回收整个管道。
 // 名称：pipe_release
 // 地址：0xc0497f08
 // 组件：Linux

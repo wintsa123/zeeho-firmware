@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、__mutex_init 的调用。
+// 功能：初始化 per-netns flow cache：创建 flow_cache slab，初始化链表头、刷新互斥锁和等待队列，设定哈希位数 10 与刷新阈值 0x800/0x1000，分配 per-cpu 结构并启动 30000 jiffies 的定时器。
 // 名称：flow_cache_init
 // 地址：0xc063a9b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_device_at、containers_detach_device 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_input_device_at、containers_detach_device、stack_containers_detach_device、direct_free、direct_messages_error，使用字符串 "DirectFB/Input:Can\'t find the device to be r…"，并访问全局量 DAT_000c0c54，根据条件分支处理。
 // 名称：FUN_00050304
 // 地址：0x50304
 // 组件：libdirectfb-1.6.so.0.3.0

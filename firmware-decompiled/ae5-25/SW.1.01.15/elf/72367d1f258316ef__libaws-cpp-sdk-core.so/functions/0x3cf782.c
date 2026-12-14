@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_bucket_index 的调用。
+// 功能：从 std::thread::id→std::thread 哈希表中删除指定节点：在所属桶链中找到它、调整桶首/前驱链接，析构并释放节点，返回后继节点。
 // 名称：_M_erase
 // 地址：0x3cf782
 // 组件：libaws-cpp-sdk-core.so

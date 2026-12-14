@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::resolveReference(char const*)：取得对象中键对应的可写 Value 引用；null 自动转对象，非对象抛 LogicError，未命中时创建新成员插入红黑树。
 // 名称：resolveReference
 // 地址：0x77370
 // 组件：libECSDKFramework.so

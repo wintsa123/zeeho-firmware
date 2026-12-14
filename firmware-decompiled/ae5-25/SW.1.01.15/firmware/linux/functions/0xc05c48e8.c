@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的销毁路径（usb_destroy_configuration），调用 usb_release_interface_cache。
+// 功能：释放设备配置描述符缓存：释放配置字符串、各接口及其 usb_interface_cache 引用，清空 dev->config。
 // 名称：usb_destroy_configuration
 // 地址：0xc05c48e8
 // 组件：Linux

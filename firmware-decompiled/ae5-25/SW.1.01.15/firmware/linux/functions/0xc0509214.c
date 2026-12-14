@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_hash_walk_first、crypto_shash_update 的调用。
+// 功能：把 ahash 散列表数据通过 hash walk 分段交给 crypto_shash_update 处理，并推进 walk 游标。
 // 名称：shash_ahash_update
 // 地址：0xc0509214
 // 组件：Linux

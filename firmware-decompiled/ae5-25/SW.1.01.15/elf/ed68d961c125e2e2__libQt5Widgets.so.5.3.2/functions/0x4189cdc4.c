@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::proxy、QRect::contains 的调用。
+// 功能：实现 hitTestComplexControl：检查条件或比较数据并返回判断结果；调用 QCommonStyle::hitTestComplexControl、FUN_418a8094、QStyle::proxy、FUN_4188a94c、QRect::contains，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，按多分支选择处理路径，包含循环遍历。
 // 名称：hitTestComplexControl
 // 地址：0x4189cdc4
 // 组件：libQt5Widgets.so.5.3.2

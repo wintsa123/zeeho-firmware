@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 3。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3a722、FUN_ram_02e6869e，使用字符串 "[Disp][%s:%d] Invalid parameter \'win_id\' = …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e44dd0
 // 地址：0x2e44dd0
 // 组件：eCos

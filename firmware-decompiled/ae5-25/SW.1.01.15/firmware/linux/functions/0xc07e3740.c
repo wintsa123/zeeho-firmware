@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __printk_nmi_flush 的调用。
+// 功能：初始化 NMI 打印支持：初始化 printk_nmi 相关全局状态并调用 __printk_nmi_flush 处理 NMI 安全缓冲刷新。
 // 名称：printk_nmi_init
 // 地址：0xc07e3740
 // 组件：Linux

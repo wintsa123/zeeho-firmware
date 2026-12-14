@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、kmem_cache_alloc 的调用。
+// 功能：拼接设备擦除：按子设备边界拆分擦除区间，为每段分配 erase_info，调用 mtd_erase 并使用等待队列等待异步擦除完成后回收。
 // 名称：concat_erase
 // 地址：0xc05a96cc
 // 组件：Linux

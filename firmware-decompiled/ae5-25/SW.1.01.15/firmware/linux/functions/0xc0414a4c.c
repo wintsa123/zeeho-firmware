@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_page、warn_slowpath_null 的调用。
+// 功能：非别名高页复制：在禁用缺页计数保护下调用 copy_page 复制整页
 // 名称：v6_copy_user_highpage_nonaliasing
 // 地址：0xc0414a4c
 // 组件：Linux

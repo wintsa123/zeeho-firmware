@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、SBORROW4，使用字符串 "darkening-parameters"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002fd4c
 // 地址：0x2fd4c
 // 组件：libfreetype.so.6.11.1

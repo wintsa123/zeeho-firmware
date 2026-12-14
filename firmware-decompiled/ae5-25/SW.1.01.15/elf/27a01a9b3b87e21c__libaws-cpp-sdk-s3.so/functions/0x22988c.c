@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 OverrideEndpoint：处理相关业务逻辑；调用 Aws::S3::S3Client::OverrideEndpoint、Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream、std::__cxx11::ostringstream::~ostringstream，使用字符串 "Unexpected nullptr: m_endpointProvider"，并访问全局量 DAT_003248cc，根…
 // 名称：OverrideEndpoint
 // 地址：0x22988c
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：Android 配置 idProduct sysfs 显示：把全局 DAT_c082ab4e 以 4 位十六进制加换行格式化到缓冲并返回长度 5。
 // 名称：idProduct_show
 // 地址：0xc05df230
 // 组件：Linux

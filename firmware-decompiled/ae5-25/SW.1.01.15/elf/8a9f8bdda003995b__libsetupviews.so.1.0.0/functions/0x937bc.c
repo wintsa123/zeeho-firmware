@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_TimeCorrectionForm::setupUi：构建延时校正界面，1024x600，背景 06_bg.png，返回/重置按钮、6 个 SpDisLabel（声场图标注）、13 个 SpIconButton 与 12 个支持长按连发（setSupportLongPress/setTimerInterval）的加减按钮、6 个 SpBackgroundImage（correction01/02、arrow2_prev/next 等）和 13 个标签，多层嵌套布局与弹簧、字体/调色板/几何尺寸设置，末尾 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x937bc
 // 组件：libsetupviews.so.1.0.0

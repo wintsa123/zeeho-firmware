@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、OpenDiskFile 的调用。
+// 功能：实现 DiskFileToVirtualFile：处理相关业务逻辑；调用 google::protobuf::compiler::DiskSourceTree::DiskFileToVirtualFile、std::__cxx11::string::_M_construct<char*>、FUN_00098628、operator_delete、FUN_00098144，操作全局量 LAB_00098a7e、LAB_00098a42，根据条件分支处理，包含循环遍历。
 // 名称：DiskFileToVirtualFile
 // 地址：0x989b0
 // 组件：libprotobuf.so.8.0.0

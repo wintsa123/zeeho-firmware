@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、do_acct_process 的调用。
+// 功能：销毁 pin 的记账对象：持锁写入最终记账记录，排队并等待 pin_remove 工作完成，清空 pid 关联后解锁、解除 pin 并递减引用。
 // 名称：acct_pin_kill
 // 地址：0xc0455cf8
 // 组件：Linux

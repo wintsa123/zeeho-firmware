@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、DES_set_odd_parity 的调用。
+// 功能：实现 DES_string_to_2keys：处理相关业务逻辑；调用 strlen、DES_set_odd_parity、DES_set_key_unchecked、DES_cbc_cksum、OPENSSL_cleanse，操作全局量 LAB_000aa4aa、LAB_000aa4b0，根据条件分支处理，包含循环遍历。
 // 名称：DES_string_to_2keys
 // 地址：0xaa3f4
 // 组件：libcrypto.so.1.1

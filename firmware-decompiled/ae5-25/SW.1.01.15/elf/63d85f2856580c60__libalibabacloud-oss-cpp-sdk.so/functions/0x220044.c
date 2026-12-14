@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0021fcbe、FUN_002201c0。
+// 功能：实现 __uninit_copy<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::GetObject…：清理、释放相关资源或注销对象；调用 FUN_0021fcbe、FUN_002201c0，根据条件分支处理，包含循环遍历。
 // 名称：__uninit_copy<AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::GetObjectResult>const*,AlibabaCloud::OSS::Outcome<AlibabaCloud::OSS::OssError,AlibabaCloud::OSS::GetObjectResult>*>
 // 地址：0x220044
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::InitializeSdk、std::fstream::fstream 的调用。
+// 功能：使用阿里云 OSS SDK 将 /media/flash/userdata/log_service.tar 上传到桶 "yf2bota"、对象键 param_1（杭州端点、硬编码凭证），注册进度回调并按 PutObject Outcome 成功/失败上报 0x66/0x65。
 // 名称：aliyunUpload
 // 地址：0x331fc
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、FUN_00012fec、__cxa_guard_release、__aeabi_atexit，使用字符串 "/sys/kernel/debug/tracing/"，并访问全局量 DAT_000261f8，根据条件分支处理。
 // 名称：FUN_00013034
 // 地址：0x13034
 // 组件：atrace

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、strlen 的调用。
+// 功能：删除扩展属性：构造 FUSE_REMOVEXATTR（opcode 0x18）请求携带属性名；ENOSYS 时记录不支持并返回 EOPNOTSUPP，成功后失效属性并更新 ctime。
 // 名称：fuse_removexattr
 // 地址：0xc04e8834
 // 组件：Linux

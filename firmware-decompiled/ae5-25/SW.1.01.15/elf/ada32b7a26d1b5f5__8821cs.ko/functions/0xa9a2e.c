@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_tx_power_level 的调用。
+// 功能：实现 halbtcoutsrc_reduce_wl_tx_power：处理相关业务逻辑；调用 rtw_hal_set_tx_power_level，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_reduce_wl_tx_power
 // 地址：0xa9a2e
 // 组件：8821cs.ko

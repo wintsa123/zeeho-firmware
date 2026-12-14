@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_report_missing_feature、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00381a68、FUN_00381f90、avpriv_report_missing_feature、av_log、FUN_0033fa10，使用字符串 "Interlacing"，并访问全局量 DAT_0058074c，根据条件分支处理。
 // 名称：FUN_00384a80
 // 地址：0x384a80
 // 组件：libavcodec.so.56.13.100

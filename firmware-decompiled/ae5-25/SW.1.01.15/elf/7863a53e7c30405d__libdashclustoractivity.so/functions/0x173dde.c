@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox TC_CloseACCmode 中可见启动定时器。
+// 功能：TC 关闭 ACC 模式槽：读取并备份 setItem2/setItem3，将 local_3c 与 uStack_24 的高位字节清零后保存、写回 IPC 配置项，并启动 this+0x14 定时器。
 // 名称：TC_CloseACCmode
 // 地址：0x173dde
 // 组件：libdashclustoractivity.so

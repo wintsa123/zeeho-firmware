@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 4 处的操作。
+// 功能：构造 0x7c 字节 IPC 记录：设置 vtable 0x2a74c，初始化 +4/+0x20/+0x3c 三个 IPCString、+0x40 空 std::string、+0x60 的 0x139ec 列表对象和 +0x70 字段向量，并调用 0x14eb4 登记 5 个字段地址。
 // 名称：FUN_00014f04
 // 地址：0x14f04
 // 组件：ec_manager_service

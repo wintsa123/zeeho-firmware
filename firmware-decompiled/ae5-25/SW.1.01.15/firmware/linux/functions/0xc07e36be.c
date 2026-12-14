@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_console 的调用。
+// 功能：清理启动控制台：遍历 console 链表，若未启用 keep_bootcon 且控制台对象位于 init 段地址范围，则调用 unregister_console 移除该启动期控制台。
 // 名称：printk_late_init
 // 地址：0xc07e36be
 // 组件：Linux

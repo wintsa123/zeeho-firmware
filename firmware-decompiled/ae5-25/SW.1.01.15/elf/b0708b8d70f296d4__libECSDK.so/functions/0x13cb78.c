@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：实现 postOTANotify：设置、写入或发送数据；调用 block、CarbitECSDK::OTAManager::postOTANotify、pthread_mutex_lock、std::__throw_system_error、operator_new，操作全局量 PTR___Sp_counted_ptr_00322738、LAB_0013cc86，根据条件分支处理，包含循环遍历。
 // 名称：postOTANotify
 // 地址：0x13cb78
 // 组件：libECSDK.so

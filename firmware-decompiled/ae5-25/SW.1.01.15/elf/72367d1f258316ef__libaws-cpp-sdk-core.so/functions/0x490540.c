@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取连接当前允许的最低 TLS 协议版本
 // 名称：FUN_00490540
 // 地址：0x490540
 // 组件：libaws-cpp-sdk-core.so

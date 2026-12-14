@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sprintf、_ota_publish_base 的调用。
+// 功能：实现 aiot_ota_report_version_ext：处理相关业务逻辑；调用 core_sprintf、_ota_publish_base，使用字符串 "{"version":""，并访问全局量 DAT_000392c2，根据条件分支处理。
 // 名称：aiot_ota_report_version_ext
 // 地址：0x1ce94
 // 组件：libaiot.so

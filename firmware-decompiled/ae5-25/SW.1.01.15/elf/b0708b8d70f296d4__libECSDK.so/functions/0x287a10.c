@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 crbegin：处理相关业务逻辑；调用 std::string::crbegin，返回处理结果。
 // 名称：crbegin
 // 地址：0x287a10
 // 组件：libECSDK.so

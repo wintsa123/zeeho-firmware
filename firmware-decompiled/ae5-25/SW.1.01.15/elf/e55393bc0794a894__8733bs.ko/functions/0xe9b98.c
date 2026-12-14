@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_write_cck_pd_type5：设置、写入或发送数据；调用 printk、parameters、odm_set_bb_reg，使用字符串 "%s%sRTW: [PHYDM] write CCK CCA parameters(CS_…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_write_cck_pd_type5
 // 地址：0xe9b98
 // 组件：8733bs.ko

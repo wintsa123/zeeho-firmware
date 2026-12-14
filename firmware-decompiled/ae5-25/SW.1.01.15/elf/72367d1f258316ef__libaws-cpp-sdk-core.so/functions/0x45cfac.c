@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_group_release、aws_hash_table_clean_up 的调用。
+// 功能：销毁默认主机解析器：释放事件循环组、哈希表、互斥锁及回调
 // 名称：FUN_0045cfac
 // 地址：0x45cfac
 // 组件：libaws-cpp-sdk-core.so

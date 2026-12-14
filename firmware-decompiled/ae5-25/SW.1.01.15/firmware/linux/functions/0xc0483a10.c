@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：vfree 的延迟释放 work：在 workqueue 上下文中调用 __vunmap(addr, 1)，等待/完成 vmalloc 区域及页面的释放。
 // 名称：free_work
 // 地址：0xc0483a10
 // 组件：Linux

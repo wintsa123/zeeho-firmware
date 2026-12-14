@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：在 ipc_ids 的 idr 中按索引获取 IPC 对象：idr_find，并检查对象是否已标记删除。
 // 名称：ipc_obtain_object_idr
 // 地址：0xc04fb4a0
 // 组件：Linux

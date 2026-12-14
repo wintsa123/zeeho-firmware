@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：实现 tjGetScalingFactors：查询、读取或获取所需数据；调用 builtin_strncpy，使用字符串 "tjGetScal"，并访问全局量 DAT_000621d4，根据条件分支处理。
 // 名称：tjGetScalingFactors
 // 地址：0x4106c
 // 组件：libturbojpeg.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_overload_function：处理相关业务逻辑；调用 sqlite3_mutex_enter、FUN_0001e6b4、FUN_00034f14、FUN_00027830、sqlite3_mutex_leave，操作全局量 DAT_0003f365、LAB_000352a8，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_overload_function
 // 地址：0x3523c
 // 组件：libsqlite3.so.0.8.6

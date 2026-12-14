@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError 的调用。
+// 功能：实现 xmlBufFromBuffer：处理相关业务逻辑；调用 __xmlSimpleError，使用字符串 "creating buffer"，根据条件分支处理，返回处理结果。
 // 名称：xmlBufFromBuffer
 // 地址：0x82da0
 // 组件：libxml2.so.2.9.4

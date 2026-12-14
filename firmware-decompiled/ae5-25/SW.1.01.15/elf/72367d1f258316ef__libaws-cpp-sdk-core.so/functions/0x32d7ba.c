@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetPayload、std::__cxx11::string::string 的调用。
+// 功能：调用虚方法发出对指定 API 版本与资源路径的 HTTP 请求，返回结果 payload 字符串
 // 名称：GetResource[abi:cxx11]
 // 地址：0x32d7ba
 // 组件：libaws-cpp-sdk-core.so

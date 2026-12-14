@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_4 & 0xf 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d7f68a、FUN_ram_02daffac，使用字符串 "[VC1]ERROR, invalid option, %s:%d "，并访问全局量 LAB_ram_02da613e，按多分支选择处理路径。
 // 名称：FUN_ram_02da6024
 // 地址：0x2da6024
 // 组件：eCos

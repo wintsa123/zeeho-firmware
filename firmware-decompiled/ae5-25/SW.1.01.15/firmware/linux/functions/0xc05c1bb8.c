@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_alloc_urb 的调用。
+// 功能：构造 8 字节 setup 包并分配控制 URB，调用 usb_start_wait_urb 同步发送控制传输，返回实际长度或错误码，超时参数由调用者给出。
 // 名称：usb_control_msg
 // 地址：0xc05c1bb8
 // 组件：Linux

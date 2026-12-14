@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、rtw_retrieve_from_file 的调用。
+// 功能：实现 rtw_halmac_init_hal_fw_file：初始化、分配或创建对象并建立所需关联；调用 FUN_000b4300、_rtw_zmalloc、rtw_retrieve_from_file、FUN_000b736c、_rtw_mfree，使用字符串 "%s%sRTW: ERROR %s: Fail to get Firmware MAX s…"，根据条件分支处理，返回处理结果。
 // 名称：rtw_halmac_init_hal_fw_file
 // 地址：0xb7488
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 10。
+// 功能：按索引取加密算法描述：遍历 xfrm_algo 表匹配 alg 索引。
 // 名称：xfrm_ealg_get_byidx
 // 地址：0xc0691704
 // 组件：Linux

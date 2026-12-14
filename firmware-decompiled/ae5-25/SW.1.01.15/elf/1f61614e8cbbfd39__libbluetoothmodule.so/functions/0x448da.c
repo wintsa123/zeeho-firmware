@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：QWeakPointer<QObject>::assign：把裸 QObject 指针转换为弱指针并正确维护外部引用计数，替换旧值。
 // 名称：assign<QObject>
 // 地址：0x448da
 // 组件：libbluetoothmodule.so

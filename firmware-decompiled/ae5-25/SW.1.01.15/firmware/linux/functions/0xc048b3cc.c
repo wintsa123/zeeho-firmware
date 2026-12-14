@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：关闭 kmem_cache：与 shrink 相同地排空各 CPU 缓存与 node partial 列表、释放空闲 slab，返回缓存是否已无对象供上层销毁
 // 名称：__kmem_cache_shutdown
 // 地址：0xc048b3cc
 // 组件：Linux

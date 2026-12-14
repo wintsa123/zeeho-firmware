@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_log_level：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "%s%sRTW: drv_log_level:%d "，并访问全局量 DAT_0017f120，根据条件分支处理。
 // 名称：dump_log_level
 // 地址：0x17126
 // 组件：8821cs.ko

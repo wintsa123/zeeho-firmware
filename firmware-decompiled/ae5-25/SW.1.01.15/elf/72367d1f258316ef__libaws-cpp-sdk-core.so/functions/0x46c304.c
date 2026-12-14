@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_socket_is_open 的调用。
+// 功能：socket 处理程序关闭：关闭 socket 并按方向通知槽位关闭完成
 // 名称：FUN_0046c304
 // 地址：0x46c304
 // 组件：libaws-cpp-sdk-core.so

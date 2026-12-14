@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、X509_PUBKEY_get0_param 的调用。
+// 功能：实现 NETSCAPE_SPKI_print：输出日志或调试信息；调用 BIO_printf、X509_PUBKEY_get0_param、OBJ_obj2nid、OBJ_nid2ln、X509_PUBKEY_get，使用字符串 "Netscape SPKI: "，并访问全局量 DAT_00174d80，根据条件分支处理。
 // 名称：NETSCAPE_SPKI_print
 // 地址：0x71bc0
 // 组件：libcrypto.so.1.1

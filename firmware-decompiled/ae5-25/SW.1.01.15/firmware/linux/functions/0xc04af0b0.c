@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open_related_ns 的调用。
+// 功能：nsfs ioctl 实现：NS_GET_USERNS(0xb701) 调 open_related_ns(ns, 0xc04aeec9) 打开属主用户命名空间；NS_GET_PARENT(0xb702) 先检查 ns->ops->parent? (ns+4→ops+0x18) 是否存在，缺失返回 -EINVAL，存在则调用 open_related_ns 打开父命名空间；其他命令返回 -ENOTTY。
 // 名称：ns_ioctl
 // 地址：0xc04af0b0
 // 组件：Linux

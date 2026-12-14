@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、prepend_path 的调用。
+// 功能：d_path 实现：对 path 调用 prepend_path 得到相对全局根的绝对路径字符串，返回缓冲中起始指针；若路径不可达则返回带“ (unreachable)”标记的结果。
 // 名称：d_path
 // 地址：0xc049fd8c
 // 组件：Linux

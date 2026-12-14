@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、__aeabi_uidivmod 的调用。
+// 功能：实现 rehash：构造异常对象并抛出异常；调用 QHashData::rehash、operator_new__、__cxa_throw_bad_array_new_length、__aeabi_uidivmod、operator_delete__，操作全局量 DAT_415e2658，根据条件分支处理，包含循环遍历。
 // 名称：rehash
 // 地址：0x414fc144
 // 组件：libQt5Core.so.5.3.2

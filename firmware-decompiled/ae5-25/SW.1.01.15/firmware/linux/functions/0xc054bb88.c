@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、simple_strtoul 的调用。
+// 功能：sysfs 属性 virtual_size 的 store 回调：拷贝当前 var，用 simple_strtoul 连续解析两个数分别写入 xres_virtual、yres_virtual，第二个数缺失返回 -EINVAL；随后调用 activate 应用新 var，成功返回写入字节数 count。
 // 名称：store_virtual
 // 地址：0xc054bb88
 // 组件：Linux

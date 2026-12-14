@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_aes_expand_key 的调用。
+// 功能：AES setkey：调用 crypto_aes_expand_key 扩展密钥，成功返回 0；失败则在 tfm flags 置 0x200000 错误位并返回 -EINVAL。
 // 名称：crypto_aes_set_key
 // 地址：0xc050df24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTabBar::elideMode 的调用。
+// 功能：实现 elideMode：处理相关业务逻辑；调用 QTabWidget::elideMode、QTabBar::elideMode，返回处理结果。
 // 名称：elideMode
 // 地址：0x418fb00c
 // 组件：libQt5Widgets.so.5.3.2

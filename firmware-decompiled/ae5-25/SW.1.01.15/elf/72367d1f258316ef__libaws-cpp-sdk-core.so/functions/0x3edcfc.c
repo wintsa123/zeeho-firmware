@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、shared_ptr 的调用。
+// 功能：创建 STS 凭证提供器：检查配置中的提供器句柄，缺失时记录错误日志；补齐 role/session/TLS/bootstrap 等选项后调用 aws_credentials_provider_new_sts。
 // 名称：CreateCredentialsProviderSTS
 // 地址：0x3edcfc
 // 组件：libaws-cpp-sdk-core.so

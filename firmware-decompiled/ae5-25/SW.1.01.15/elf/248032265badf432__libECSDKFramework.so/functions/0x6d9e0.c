@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_mutate 的调用。
+// 功能：Json::Reader::decodeString，解析字符串 token 的转义序列并输出内容。
 // 名称：decodeString
 // 地址：0x6d9e0
 // 组件：libECSDKFramework.so

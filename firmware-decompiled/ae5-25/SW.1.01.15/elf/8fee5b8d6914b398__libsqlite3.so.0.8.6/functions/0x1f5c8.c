@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_file_control：处理相关业务逻辑；调用 sqlite3_mutex_enter、FUN_000199b0、sqlite3_mutex_leave、FUN_0001f48c、FUN_0001f4c8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_file_control
 // 地址：0x1f5c8
 // 组件：libsqlite3.so.0.8.6

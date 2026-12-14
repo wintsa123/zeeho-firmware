@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 gzwrite：处理相关业务逻辑；调用 FUN_4215ce74、FUN_4215c068，使用字符串 "requested length does not fit in int"，根据条件分支处理，读写参数对象字段。
 // 名称：gzwrite
 // 地址：0x4215cfb4
 // 组件：libz.so.1.2.11

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、CryptoBuffer::CryptoBuffer 的调用。
+// 功能：EncryptBuffer：对输入缓冲区调用 EVP_EncryptUpdate，将密文写入输出缓冲并更新已处理长度。
 // 名称：EncryptBuffer
 // 地址：0x38d8ec
 // 组件：libaws-cpp-sdk-core.so

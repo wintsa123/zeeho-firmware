@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：发送 RFCOMM 通道打开结果指示，并在通道可发送且还有信用时补发 MORE_SPACE 指示。
 // 名称：FUN_0006aac0
 // 地址：0x6aac0
 // 组件：libbt-ipc.so

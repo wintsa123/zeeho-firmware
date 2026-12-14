@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、capable 的调用。
+// 功能：cap_inode_setxattr 回调：设置 xattr 时的权限检查：“security.capability” 需要 CAP_SETFCAP(0x1f)，其他 “security.” 前缀属性需要 CAP_SYS_ADMIN(0x15)，其余放行返回 0。
 // 名称：cap_inode_setxattr
 // 地址：0xc0504120
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：实现 qt_convert_rgb888_to_rgb32_neon：转换、编码或序列化数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xff000000、0x3f8、0x400。
 // 名称：qt_convert_rgb888_to_rgb32_neon
 // 地址：0x41b092ba
 // 组件：libQt5Gui.so.5.3.2

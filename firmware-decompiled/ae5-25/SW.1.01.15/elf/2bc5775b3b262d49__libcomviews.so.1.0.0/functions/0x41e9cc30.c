@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRound 的调用。
+// 功能：QPointF::toPoint：对 x、y 坐标分别 qRound 后写入 QPoint。
 // 名称：toPoint
 // 地址：0x41e9cc30
 // 组件：libcomviews.so.1.0.0

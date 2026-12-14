@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock、CARRY4 的调用。
+// 功能：测量 SYN-ACK 往返时间：用发送时间戳与当前时间计算 RTT 样本，更新最小 RTT、srtt 与 RTO。
 // 名称：tcp_synack_rtt_meas
 // 地址：0xc06644d8
 // 组件：Linux

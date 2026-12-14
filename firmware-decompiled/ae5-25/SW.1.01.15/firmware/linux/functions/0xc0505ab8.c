@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、builtin_strncpy 的调用。
+// 功能：校验 crypto_alg 参数合法性：检查 cra_alignmask+1 必须为 2 的幂、cra_blocksize 范围、cra_priority 非负等，初始化 cra_refcnt=1，若未提供 driver_name 则用 "<name>-generic" 生成并校验长度限制。
 // 名称：crypto_check_alg
 // 地址：0xc0505ab8
 // 组件：Linux

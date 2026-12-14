@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toUtf8_helper、FUN_00038048、FUN_00022f3c，读写参数对象字段。
 // 名称：FUN_0003845a
 // 地址：0x3845a
 // 组件：libQt5DBus.so.5.3.2

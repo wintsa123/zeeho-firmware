@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_bus_get_unique_name、dbus_connection_can_send_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00024e80、dbus_bus_get_unique_name、FUN_00024890、FUN_00022f08、dbus_connection_can_send_type，使用字符串 "NameAcquired:org.freedesktop.DBus"，并访问全局量 DAT_00025eb5，根据条件分支处理。
 // 名称：FUN_000273d4
 // 地址：0x273d4
 // 组件：libQt5DBus.so.5.3.2

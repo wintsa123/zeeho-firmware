@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：估算字母数字模式编码位数：每 2 字符 11 bit，奇数长度 +6。
 // 名称：QRinput_estimateBitsModeAn
 // 地址：0x41ea8d5c
 // 组件：libcomviews.so.1.0.0

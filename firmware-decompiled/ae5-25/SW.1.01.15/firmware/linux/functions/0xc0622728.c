@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：生成 IPv6 TCP 初始序列号：一次性初始化随机密钥后，把源/目的 IPv6 地址、端口与 ktime_get_with_offset 取得的时间戳输入 MD5，取哈希低 32 位作为 ISN。
 // 名称：secure_tcpv6_sequence_number
 // 地址：0xc0622728
 // 组件：Linux

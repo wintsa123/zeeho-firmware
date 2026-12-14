@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 availableData：处理相关业务逻辑；调用 RingBuffer::availableData，返回处理结果。
 // 名称：availableData
 // 地址：0x1a0e2
 // 组件：libqtaudio_magicsound.so.1.0.0

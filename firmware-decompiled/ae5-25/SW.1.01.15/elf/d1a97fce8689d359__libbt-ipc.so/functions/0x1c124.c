@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand：设置、写入或发送数据；调用 is_log_enable、get_log_level、__android_log_print、memset、cmd_write，使用字符串 "goc-ipc"，按多分支选择处理路径。
 // 名称：BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand
 // 地址：0x1c124
 // 组件：libbt-ipc.so

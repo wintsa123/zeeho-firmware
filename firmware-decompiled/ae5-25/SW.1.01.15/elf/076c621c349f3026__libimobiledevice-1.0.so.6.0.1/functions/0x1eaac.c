@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mobilebackup_receive、plist_free 的调用。
+// 功能：实现 mobilebackup_send_restore_complete：设置、写入或发送数据；调用 FUN_0001e63c、mobilebackup_receive、plist_free、plist_get_node_type、plist_array_get_size，使用字符串 "BackupMessageRestoreComplete"，并访问全局量 LAB_0001eae8，根据条件分支处理。
 // 名称：mobilebackup_send_restore_complete
 // 地址：0x1eaac
 // 组件：libimobiledevice-1.0.so.6.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_1 偏移 0x9e8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_00020888、requested、FUN_0002b520、FUN_00020f40，使用字符串 "SME: SAE authentication transaction %u status…"，并访问全局量 LAB_000c2126，根据条件分支处理。
 // 名称：FUN_000c20a8
 // 地址：0xc20a8
 // 组件：wpa_supplicant

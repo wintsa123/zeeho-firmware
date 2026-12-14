@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::red、QColor::green 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QColor::red、QColor::green、QColor::blue、QColor::alpha、VectorSignedToFloat，返回处理结果。
 // 名称：FUN_41bba48a
 // 地址：0x41bba48a
 // 组件：libQt5Gui.so.5.3.2

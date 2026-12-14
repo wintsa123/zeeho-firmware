@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：为 fd 订阅 epoll 事件并分配事件节点
 // 名称：FUN_00460744
 // 地址：0x460744
 // 组件：libaws-cpp-sdk-core.so

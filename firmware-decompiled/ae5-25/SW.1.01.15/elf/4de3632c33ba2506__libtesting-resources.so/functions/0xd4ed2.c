@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为 unordered_set<string> 分配一个哈希结点并在结点值区移动构造 string。
 // 名称：_M_allocate_node<std::__cxx11::string>
 // 地址：0xd4ed2
 // 组件：libtesting-resources.so

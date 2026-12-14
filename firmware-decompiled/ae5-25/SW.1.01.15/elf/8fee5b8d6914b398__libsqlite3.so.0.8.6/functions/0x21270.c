@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；使用字符串 "REINDEXEDESCAPEACHECKEYBEFOREIGNOREGEXPLAINST…"，并访问全局量 DAT_00084744，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00021270
 // 地址：0x21270
 // 组件：libsqlite3.so.0.8.6

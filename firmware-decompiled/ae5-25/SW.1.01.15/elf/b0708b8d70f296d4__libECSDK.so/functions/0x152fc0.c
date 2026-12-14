@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、FindCompressionPointer 的调用。
+// 功能：实现 putDomainNameAsLabels：设置、写入或发送数据；调用 LogMsgWithLevel、s、FindCompressionPointer，使用字符串 "putDomainNameAsLabels %##s ptr is null"，根据条件分支处理，包含循环遍历。
 // 名称：putDomainNameAsLabels
 // 地址：0x152fc0
 // 组件：libECSDK.so

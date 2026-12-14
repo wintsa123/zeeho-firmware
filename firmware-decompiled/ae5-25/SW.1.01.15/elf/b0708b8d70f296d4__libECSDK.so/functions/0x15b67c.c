@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameHashValue、CacheGroupForName 的调用。
+// 功能：实现 GrantCacheExtensions：处理相关业务逻辑；调用 DomainNameHashValue、CacheGroupForName、FUN_0015ad5c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GrantCacheExtensions
 // 地址：0x15b67c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：创建缓存凭证提供者：校验 options->source，分配提供者与缓存状态、初始化互斥锁和等待队列，保存源提供者、TTL 转换、时钟函数与回调设置。
 // 名称：aws_credentials_provider_new_cached
 // 地址：0x4121ce
 // 组件：libaws-cpp-sdk-core.so

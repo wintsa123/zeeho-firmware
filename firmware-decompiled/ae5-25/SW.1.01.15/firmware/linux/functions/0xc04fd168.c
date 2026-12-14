@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：检查等待队列 q 是否包含针对 semnum 的有效操作：若队首 sembuf 的 sem_num 等于 semnum，则按 sem_op 符号和 count 标志返回条件真假；首次调用打印一次诊断信息。
 // 名称：check_qop.constprop.0
 // 地址：0xc04fd168
 // 组件：Linux

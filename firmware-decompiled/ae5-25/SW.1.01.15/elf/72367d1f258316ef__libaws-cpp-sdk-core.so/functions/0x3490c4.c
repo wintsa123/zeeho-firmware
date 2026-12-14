@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Threading::WriterLockGuard::WriterLockGuard、Logging::GetLogSystem 的调用。
+// 功能：EnumParseOverflowContainer::StoreOverflow(int, const string&)：获取 WriterLockGuard 后把未知枚举成员名写入溢出 map，并记录“Encountered enum member ... not modeled”警告日志。
 // 名称：StoreOverflow
 // 地址：0x3490c4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_421982b5 的操作。
+// 功能：实现 atrace_set_debuggable：设置、写入或发送数据；操作全局量 DAT_421982b5、LAB_4218304c。
 // 名称：atrace_set_debuggable
 // 地址：0x42184aa0
 // 组件：libcutils.so

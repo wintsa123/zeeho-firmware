@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_want_write、ovl_copy_up 的调用。
+// 功能：overlay 硬链接实现：获取写权限并对源 dentry copy_up，ihold 源 inode，copy_up 目标父目录后在 upper 中调用 ovl_create_or_link 创建指向同一真实 inode 的硬链接，失败时释放 inode 引用与写权限。
 // 名称：ovl_link
 // 地址：0xc04eb700
 // 组件：Linux

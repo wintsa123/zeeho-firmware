@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup 的调用。
+// 功能：实现 xmlXPathCastBooleanToString：处理相关业务逻辑；调用 xmlStrdup，使用字符串 "false"，根据条件分支处理。
 // 名称：xmlXPathCastBooleanToString
 // 地址：0x5d30e
 // 组件：libxml2.so.2.7.8

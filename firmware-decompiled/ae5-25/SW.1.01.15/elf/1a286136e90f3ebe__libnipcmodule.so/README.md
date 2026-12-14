@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 406 · 未确认 86 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 406 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spapp/lib/module/default/libnipcmodule.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getModuleObj、Destruct、Construct。以下功能依据静态注释推断。
+共享库 · convert、getImpl&lt;std::vector&lt;int,std::allocator&lt;int&gt;&gt;&gt;。以下功能依据静态注释推断。
 
-- [0x18368](functions/0x18368.c) Module：读取 ModuleObj。
-- [0x1836c](functions/0x1836c.c) 原样返回传入的 param\_1。
-- [0x1836e](functions/0x1836e.c) 在调用方提供的存储中构造 Qt 元类型实例。
+- [0x183b0](functions/0x183b0.c) Qt 元类型转换器：把 std::vector&lt;int&gt; 适配为 QSequentialIterableImpl，填入数据指针、类型号与迭代函数表并返回1。
+- [0x18428](functions/0x18428.c) Qt 元类型转换器：把 std::vector&lt;unsigned char&gt; 适配为 QSequentialIterableImpl，填入数据指针、类型号与迭代函数表并返回1。
+- [0x184ba](functions/0x184ba.c) QSequentialIterableImpl::getImpl&lt;std::vector&lt;int&gt;&gt;：按索引组装 QMetaTypePrivate::VariantData（类型号、元素地址、索引）。
 
 ## 调用线索
 

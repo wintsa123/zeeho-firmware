@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_gro_complete 的调用。
+// 功能：完成IPv6-in-IPv6 GRO：取隧道内层IPv6头后调用ipv6_gro_complete。
 // 名称：ip6ip6_gro_complete
 // 地址：0xc06bf0f8
 // 组件：Linux

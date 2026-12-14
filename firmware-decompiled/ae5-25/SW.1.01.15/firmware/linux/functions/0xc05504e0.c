@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_hw_get_flags、clk_hw_get_num_parents 的调用。
+// 功能：composite 时钟的 determine_rate：优先调用 rate_ops->determine_rate，否则结合 mux 的 determine_rate/round_rate 与 rate_ops->round_rate 为各父时钟选最优速率
 // 名称：clk_composite_determine_rate
 // 地址：0xc05504e0
 // 组件：Linux

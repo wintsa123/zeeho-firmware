@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WriteMessageDocComment、strlen 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageGenerator::Generate、WriteMessageDocComment、strlen、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::io::Printer::Print，使用字符串 "static"，并访问全局量 LAB_0005e31c，根据条件分支处理。
 // 名称：Generate
 // 地址：0x5e190
 // 组件：libprotoc.so.8.0.0

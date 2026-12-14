@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::wstring::resize、_V2::generic_category 的调用。
+// 功能：实现 _S_convert_loc：构造异常对象并抛出异常；调用 std::filesystem::__cxx11::path::_S_convert_loc、use_facet<std::codecvt<wchar_t,char,__mbstate_t>>、std::__cxx11::wstring::resize、__cxa_allocate_exception、std::__cxx11::string::_M_construct<char_const*>，使用字符串 "Cannot convert ch…
 // 名称：_S_convert_loc
 // 地址：0x41d27a00
 // 组件：libstdc++.so.6.0.28

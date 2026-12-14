@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、pfn_valid 的调用。
+// 功能：混合映射接口：若 pfn 对应有效 struct page 则走 vm_insert_page，否则视作纯 PFN 走 insert_pfn，兼容设备/保留内存映射。
 // 名称：vm_insert_mixed
 // 地址：0xc047bcc8
 // 组件：Linux

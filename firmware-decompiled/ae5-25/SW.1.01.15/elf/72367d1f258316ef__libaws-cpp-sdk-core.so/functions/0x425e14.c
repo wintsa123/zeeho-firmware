@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：从待获取队列取出一个请求并扣减 pending_acquisition_count，将本次连接与错误码填入请求后挂入待完成工作链表。
 // 名称：FUN_00425e14
 // 地址：0x425e14
 // 组件：libaws-cpp-sdk-core.so

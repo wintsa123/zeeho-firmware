@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、BLE_SIGNAL_TIRE_FAULT_POPUP 的调用。
+// 功能：BaseWidget::slot_BLEpopupTimeout：复制 this+300 处的 vector<unsigned char> 为局部副本，调用 BLE_SIGNAL_TIRE_FAULT_POPUP(this, vec) 弹出胎压故障提示，随后析构副本。
 // 名称：slot_BLEpopupTimeout
 // 地址：0x67130
 // 组件：libcfeasyconnect.so

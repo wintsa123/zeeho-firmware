@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 afc_make_link：处理相关业务逻辑；调用 strlen、pthread_mutex_lock、FUN_0001a4a0、pthread_mutex_unlock、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_make_link
 // 地址：0x1b350
 // 组件：libimobiledevice-1.0.so.6.0.1

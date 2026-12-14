@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback DownOperatorRelease 中可见停止定时器。
+// 功能：问题反馈下滚动松开：方向大于 0 时清零并停止滚动定时器。
 // 名称：DownOperatorRelease
 // 地址：0x148a9e
 // 组件：libdashclustoractivity.so

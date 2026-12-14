@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map 的调用。
+// 功能：默认实现返回空的请求特定头 map<string,string>
 // 名称：GetRequestSpecificHeaders[abi:cxx11]
 // 地址：0x3148a2
 // 组件：libaws-cpp-sdk-core.so

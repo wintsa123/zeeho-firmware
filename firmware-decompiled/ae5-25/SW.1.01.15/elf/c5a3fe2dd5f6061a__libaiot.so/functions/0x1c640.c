@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、查找字符串中的字符的操作。
+// 功能：实现 _ota_prase_topic：处理相关业务逻辑；调用 memcmp、strchr、strstr、memset、memcpy，使用字符串 "/ota/device/upgrade"，并访问全局量 DAT_00039116，根据条件分支处理。
 // 名称：_ota_prase_topic
 // 地址：0x1c640
 // 组件：libaiot.so

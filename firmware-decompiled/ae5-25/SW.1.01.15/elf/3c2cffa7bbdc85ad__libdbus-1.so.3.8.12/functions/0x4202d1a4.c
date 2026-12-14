@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_free 的调用。
+// 功能：实现 dbus_shutdown：清理、释放相关资源或注销对象；调用 dbus_free、FUN_420306d8、FUN_420306e8，操作全局量 DAT_420494bc、DAT_4204941c，包含循环遍历。
 // 名称：dbus_shutdown
 // 地址：0x4202d1a4
 // 组件：libdbus-1.so.3.8.12

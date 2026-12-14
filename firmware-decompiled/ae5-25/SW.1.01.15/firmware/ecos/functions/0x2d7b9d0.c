@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff 写入 iVar2 偏移 0x40 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7b926、FUN_ram_02d7b826、FUN_ram_02e6869e，使用字符串 "[CDDA_RIP]Rip tatal files size :[%d] kbytes "，并访问全局量 LAB_ram_02d7b9f6，根据条件分支处理。
 // 名称：FUN_ram_02d7b9d0
 // 地址：0x2d7b9d0
 // 组件：eCos

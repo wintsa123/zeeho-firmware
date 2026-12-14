@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、rpc_write_new 的调用。
+// 功能：实现 IPC_FunctionCall_timeout：执行同步、等待或加解锁操作；调用 memcpy、rpc_write_new，根据条件分支处理，返回处理结果。
 // 名称：IPC_FunctionCall_timeout
 // 地址：0x113b8
 // 组件：libdrv_ipc.so

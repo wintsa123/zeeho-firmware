@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isAncestorOf、parentItem 的调用。
+// 功能：实现 collidesWithItem：处理相关业务逻辑；调用 QGraphicsItem::collidesWithItem、isAncestorOf、parentItem、flags、mapFromItem，操作全局量 LAB_41959770、LAB_41959796，根据条件分支处理，包含循环遍历。
 // 名称：collidesWithItem
 // 地址：0x41959738
 // 组件：libQt5Widgets.so.5.3.2

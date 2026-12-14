@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：基类默认实现：不解析端点信息，直接返回空 std::string。
 // 名称：ExtractEndpoint[abi:cxx11]
 // 地址：0x3a4030
 // 组件：libaws-cpp-sdk-core.so

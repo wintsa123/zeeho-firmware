@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、QDistanceFieldData::QDistanceFieldData 的调用。
+// 功能：实现 copy：复制、移动或整理数据；调用 QDistanceField::copy、isNull、operator_new、QDistanceFieldData::QDistanceFieldData、QDistanceField，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：copy
 // 地址：0x41b51882
 // 组件：libQt5Gui.so.5.3.2

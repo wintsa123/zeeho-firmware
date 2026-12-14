@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x240 处的函数指针间接调用。
+// 功能：panic 路径的 NAND 等待：忙等芯片就绪，超时或就绪后触发 panic 记录状态。
 // 名称：panic_nand_wait.constprop.0
 // 地址：0xc05afd54
 // 组件：Linux

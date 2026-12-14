@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::hasRegisteredConverterFunction、DataMemoryBarrier 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 FUN_0003c540、QMetaType::hasRegisteredConverterFunction、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_00059158、DAT_0005915c，根据条件分支处理。
 // 名称：FUN_0003db48
 // 地址：0x3db48
 // 组件：libQt5DBus.so.5.3.2

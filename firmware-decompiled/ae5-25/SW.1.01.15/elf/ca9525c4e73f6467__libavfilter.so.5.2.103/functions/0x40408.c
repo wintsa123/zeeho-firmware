@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_pix_fmt、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_pix_fmt、strtol、av_pix_fmt_desc_get、av_log，使用字符串 "Invalid pixel format \'%s\' "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00040408
 // 地址：0x40408
 // 组件：libavfilter.so.5.2.103

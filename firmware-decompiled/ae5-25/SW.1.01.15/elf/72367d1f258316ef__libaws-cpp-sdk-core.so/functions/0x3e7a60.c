@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 BYO 加密 SHA1 工厂回调；当前未编译 BYO_CRYPTO，函数仅按 logger 等级 3 以错误码 0x404 输出该回调无效的告警。
 // 名称：SetBYOCryptoNewSHA1Callback
 // 地址：0x3e7a60
 // 组件：libaws-cpp-sdk-core.so

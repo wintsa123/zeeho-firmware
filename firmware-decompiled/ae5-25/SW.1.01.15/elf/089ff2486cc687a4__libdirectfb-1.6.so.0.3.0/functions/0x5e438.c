@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreWindow_Deinit_Dispatch、dfb_windowstack_lock 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CoreWindow_Deinit_Dispatch、dfb_windowstack_lock、dfb_window_destroy、fusion_ref_down、fusion_vector_destroy，操作全局量 LAB_0005e492，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0005e438
 // 地址：0x5e438
 // 组件：libdirectfb-1.6.so.0.3.0

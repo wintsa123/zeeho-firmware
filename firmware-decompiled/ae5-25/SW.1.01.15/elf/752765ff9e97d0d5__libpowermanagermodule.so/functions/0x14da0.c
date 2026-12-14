@@ -1,4 +1,4 @@
-// 功能：功能未能确认；电源管理 processVehicleSignal 中可见启动定时器。
+// 功能：PowerManagerModule::processVehicleSignal：处理三路整车信号。0x21400030(ACC)：0 时记录 ACC OFF、切到关机中状态 this+0x4c=2、打印 10 秒后关机并启动 this+0x30 定时器；1/2 时记录 ACC ON 并按电池状态调用 accOn_batteryVoltageLevelNormal，同时更新去抖字段 this+0x34/0x38。0x21400031(电池电压)：0 时清 this+0x3c，恢复时若在关机中且 ACC 有效则回调 accOn_batteryVoltageLevelNormal；1/2 时置位并调用 batteryVoltageLevelUnnormal，更新 this+0x40。0x21407180(OPC 状态)：关机中且上一次状态 this+0x48==1 且值为 0 时输出 MCU 通知 OPC 退出并 shutDown；其它值打印调试。0x2140100e 仅记录电源状态。
 // 名称：processVehicleSignal
 // 地址：0x14da0
 // 组件：libpowermanagermodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的加锁路径（yaffs_gross_lock），调用 mutex_lock。
+// 功能：获取 YAFFS 全局互斥锁：对 dev 的 gross_lock(+0x18) 加 mutex_lock，按调试级别打印加锁日志。
 // 名称：yaffs_gross_lock
 // 地址：0xc04ee530
 // 组件：Linux

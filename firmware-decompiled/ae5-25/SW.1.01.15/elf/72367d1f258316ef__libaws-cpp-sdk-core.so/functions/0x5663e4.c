@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_is_valid 的调用。
+// 功能：初始化哈希表：断言表和分配器、哈希函数非空，计算内部状态所需字节并分配，保存哈希/比较/销毁等回调及分配器，设定容量、负载因子并初始化探测参数，最后把状态指针写入表对象。
 // 名称：aws_hash_table_init
 // 地址：0x5663e4
 // 组件：libaws-cpp-sdk-core.so

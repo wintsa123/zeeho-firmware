@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_do_rcv、tcp_filter 的调用。
+// 功能：IPv6 TCP报文接收处理：克隆skb、做socket过滤和校验，按状态调用tcp_rcv_established或tcp_rcv_state_process，处理选项、乱序与重置并释放dst。
 // 名称：tcp_v6_do_rcv
 // 地址：0xc06b68ac
 // 组件：Linux

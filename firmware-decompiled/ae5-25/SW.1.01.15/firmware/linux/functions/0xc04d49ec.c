@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的配置路径（squashfs_decompressor_setup），调用 kmem_cache_alloc、squashfs_page_actor_init、squashfs_read_data。
+// 功能：初始化解压器：分配临时缓冲，调用解压器的 init 回调读取压缩选项并配置工作流，失败打印错误并释放。
 // 名称：squashfs_decompressor_setup
 // 地址：0xc04d49ec
 // 组件：Linux

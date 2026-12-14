@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、writeback_single_inode 的调用。
+// 功能：同步 inode 元数据：把 0x20 字节的 writeback_control 清零，将 sync_mode 字段(0x18)设为 (param_2!=0)?WB_SYNC_ALL:WB_SYNC_NONE，然后调用 writeback_single_inode(inode, &wbc) 完成元数据写回。
 // 名称：sync_inode_metadata
 // 地址：0xc04abbbc
 // 组件：Linux

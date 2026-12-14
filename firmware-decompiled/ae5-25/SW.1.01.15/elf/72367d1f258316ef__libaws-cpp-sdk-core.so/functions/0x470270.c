@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up_secure、aws_string_destroy 的调用。
+// 功能：释放 PEM 对象数组及其持有的字符串/字节缓冲
 // 名称：aws_pem_objects_clean_up
 // 地址：0x470270
 // 组件：libaws-cpp-sdk-core.so

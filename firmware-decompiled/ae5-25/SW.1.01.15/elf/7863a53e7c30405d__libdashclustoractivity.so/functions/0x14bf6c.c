@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemInfo slot_VERSION_GAUGE 中可见请求重绘，间接调用目标待核。
+// 功能：仪表版本信号槽：在版本数据条件满足时以参数构造 QSharedPointer 并调用虚表 0x100 刷新显示，随后 QWidget::update。
 // 名称：slot_VERSION_GAUGE
 // 地址：0x14bf6c
 // 组件：libdashclustoractivity.so

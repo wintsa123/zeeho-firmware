@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：下键长按处理：置长按标志，按界面查询结果切换摄像头/相机状态。
 // 名称：button_long_click_down
 // 地址：0x6b5bc
 // 组件：libcfeasyconnect.so

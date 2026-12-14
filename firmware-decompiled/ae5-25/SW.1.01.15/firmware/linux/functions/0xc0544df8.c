@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_zero_bit_le、_test_and_set_bit 的调用。
+// 功能：从 sbitmap 分配一个空闲位：按 hint 偏移用 _find_next_zero_bit_le 查空位，_test_and_set_bit 原子占用并按 round_robin 更新下一提示，无空位返回 -1。
 // 名称：sbitmap_get
 // 地址：0xc0544df8
 // 组件：Linux

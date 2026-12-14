@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read_page_swecc），调用 mtd_ooblayout_get_eccbytes。
+// 功能：软件 ECC 读页：读主区和 OOB 后逐段计算校验码并调用纠正函数，处理擦除页并返回状态。
 // 名称：nand_read_page_swecc
 // 地址：0xc05aec40
 // 组件：Linux

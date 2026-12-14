@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem3 的调用。
+// 功能：DrivingAssistanceSet::VHAL_DrivingAssistanceSet：IpcModule 存在时读取 setItem3/setItem4 报文，按名称写字段并下发：DAT_0019f075→setItem3 第 2 字节（日志 acc_mode）、DAT_0019f082→setItem3 第 3 字节（acc_follow_car_level）、DAT_0019f09e→setItem4 第 4 字节（dynamic_cruise_control_switch）；各分支附带时间戳与值的调试日志，未匹配直接返回。
 // 名称：VHAL_DrivingAssistanceSet
 // 地址：0x13d618
 // 组件：libdashclustoractivity.so

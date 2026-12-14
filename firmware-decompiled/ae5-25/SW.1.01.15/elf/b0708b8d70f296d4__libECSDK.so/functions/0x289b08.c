@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _txnal_cow_string_D1_commit：处理相关业务逻辑；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、std::string::_Rep::_M_destroy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_txnal_cow_string_D1_commit
 // 地址：0x289b08
 // 组件：libECSDK.so

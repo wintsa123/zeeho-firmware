@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Document::Document 的调用。
+// 功能：DocumentView::Materialize() const：用当前视图的 m_json 构造并返回新的 Document 对象。
 // 名称：Materialize
 // 地址：0x3478d0
 // 组件：libaws-cpp-sdk-core.so

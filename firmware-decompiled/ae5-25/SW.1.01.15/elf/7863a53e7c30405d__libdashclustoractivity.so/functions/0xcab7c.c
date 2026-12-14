@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::slot_SetECActivieState：记录 EasyConnect 激活状态到 this+0x71c 并打印日志；状态为 4 时，若当前不处于充电控件/关机页面则刷新工具栏并（按 this[0x301]/this[0x300] 状态）停止 Pstop 动画、启动 cfeasyconnect 界面并把父对象状态置 3；其它状态仅刷新工具栏。
 // 名称：slot_SetECActivieState
 // 地址：0xcab7c
 // 组件：libdashclustoractivity.so

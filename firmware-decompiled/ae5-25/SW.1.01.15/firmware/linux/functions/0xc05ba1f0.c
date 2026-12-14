@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dev_info 的调用。
+// 功能：判断 USB 设备是否支持 LPM：检查设备属性、BOS 中的 USB2/USB3 延迟字段与 HCD 能力，不满足时打印原因。
 // 名称：usb_device_supports_lpm
 // 地址：0xc05ba1f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetError、SaveFile 的调用。
+// 功能：清空文档错误状态后打开目标文件，调用 FILE* 重载输出 XML，写入失败或关闭失败时记录错误。
 // 名称：SaveFile
 // 地址：0x389254
 // 组件：libaws-cpp-sdk-core.so

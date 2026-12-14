@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、sprintf 的调用。
+// 功能：生成 usbfs devices 文本：按层级递归输出总线/设备/配置/接口/端点与字符串描述符信息到用户缓冲区。
 // 名称：usb_device_dump
 // 地址：0xc05ca910
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_spawn_tfm2 的调用。
+// 功能：初始化 HMAC 模板实例：通过 crypto_spawn_tfm2 创建内部 shash tfm，保存摘要长度与块大小等参数并设置回调。
 // 名称：hmac_init_tfm
 // 地址：0xc0509e54
 // 组件：Linux

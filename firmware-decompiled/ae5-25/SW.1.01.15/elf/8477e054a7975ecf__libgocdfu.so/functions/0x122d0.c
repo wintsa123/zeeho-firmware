@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 UpgradeHostIFClientSendData：设置、写入或发送数据；调用 malloc、memset、memcpy、FUN_00012148、free，返回处理结果。
 // 名称：UpgradeHostIFClientSendData
 // 地址：0x122d0
 // 组件：libgocdfu.so

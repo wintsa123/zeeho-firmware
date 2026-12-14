@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_string_len_trim、_gfortran_string_len_trim_char4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _gfortran_string_len_trim、_gfortran_string_len_trim_char4、FUN_000229a8、FUN_00094654、FUN_00098ee0，操作全局量 LAB_00097ac0、LAB_00097a4c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009793c
 // 地址：0x9793c
 // 组件：libgfortran.so.5.0.0

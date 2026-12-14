@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readInt32、readInplace 的调用。
+// 功能：实现 read：构造异常对象并抛出异常；调用 android::Parcel::read、readInt32、readInplace、operator_new__、__cxa_throw_bad_array_new_length，使用字符串 "Parcel"，并访问全局量 LAB_0002bf2a，根据条件分支处理。
 // 名称：read
 // 地址：0x2beec
 // 组件：libbinder.so

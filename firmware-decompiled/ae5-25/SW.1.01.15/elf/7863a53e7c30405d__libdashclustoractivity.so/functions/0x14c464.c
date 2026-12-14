@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：写入 VIN 属性：记录日志后把字符串以 persist.sys.vin 为键调用 property_set。
 // 名称：SetPERSIST_SYS_PROP_VIN_MENU
 // 地址：0x14c464
 // 组件：libdashclustoractivity.so

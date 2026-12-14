@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：IPCVector 容器析构函数：重置 vtable 为 0x2a60c，逐个调用 [begin,end) 内每个 8 字节元素的首字函数指针，随后释放元素缓冲区。
 // 名称：FUN_000139ec
 // 地址：0x139ec
 // 组件：ec_manager_service

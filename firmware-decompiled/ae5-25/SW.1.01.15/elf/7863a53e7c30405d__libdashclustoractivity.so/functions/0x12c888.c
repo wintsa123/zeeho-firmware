@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo DownOperator 中可见请求重绘。
+// 功能：RideDataInfo::DownOperator：同样在允许且列表多于 1 条时，索引 this+0xbc 加一（超过列表长度时回绕减长度），复制对应记录到 this+0x90 并刷新界面，日志 Key_Down。
 // 名称：DownOperator
 // 地址：0x12c888
 // 组件：libdashclustoractivity.so

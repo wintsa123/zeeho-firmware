@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的查找路径（fuse_lookup），调用 fuse_lock_inode、fuse_lookup_name、fuse_unlock_inode。
+// 功能：FUSE lookup：持 inode 互斥锁调用 fuse_lookup_name，负目录项返回 -ENOENT，成功则用 d_splice_alias 挂接 inode/dentry 并设置目录项超时；负结果可回退。
 // 名称：fuse_lookup
 // 地址：0xc04e2650
 // 组件：Linux

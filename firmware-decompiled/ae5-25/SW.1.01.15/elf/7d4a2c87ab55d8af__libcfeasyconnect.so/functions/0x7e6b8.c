@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、allocate 的调用。
+// 功能：QVector<LineElement> 写时复制分离：共享引用>1时按当前容量调用 reallocData，空容量则重新分配。
 // 名称：detach
 // 地址：0x7e6b8
 // 组件：libcfeasyconnect.so

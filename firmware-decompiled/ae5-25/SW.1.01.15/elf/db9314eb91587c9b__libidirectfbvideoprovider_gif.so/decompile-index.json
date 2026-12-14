@@ -9,7 +9,7 @@
     "external": 35,
     "entries": 84,
     "functions": 49,
-    "unconfirmed": 13,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -310,9 +310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ce8.c",
-      "sha256": "9fd23ac419d815c99e834f4126cbfc43a7c04779dec1d45bc23a1e5c7ce5d54e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0d7ec4a07ea8e70181866221713ba94c6836d94738dbf41c0c9d68ff1c56b69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010c10、PTR_s_HxDpG_000230a0"
     },
     {
       "address": "0x10cf4",
@@ -320,9 +321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10cf4.c",
-      "sha256": "c605e2e75ae5952ae4fff95b4c09e8f8594b6b53a4bb199e2927c495898f18d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c79b06fa5eabe6a5642250e23a48888a80b194c97a7a3d75cc9856f2402ee409",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010c98、PTR_s_HxDpG_000230a0"
     },
     {
       "address": "0x10d00",
@@ -377,9 +379,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10de0.c",
-      "sha256": "f44bc32b448691ec8635e40aa07903f10115047935a52e531153b236844723aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a120aac424ad623f1de019d21d3f1e4df9c1afe6a0509e90a91e206d6d2a522",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x11080",
@@ -387,9 +390,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11080.c",
-      "sha256": "29ce454909e0b3d3d4fbb648874a6b7f003449b8ef051c2915ff8649894ecc12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b09322dc9a2aa71c74ac74e0936f4f3166164e873dfa5735deb1bcec30fae4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、direct_calloc、direct_messages_warn、direct_thread_create；使用字符串 \"IDirectFBVideoProvider_GIF_PlayTo\"；根据条件分支处理"
     },
     {
       "address": "0x11274",
@@ -397,9 +401,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11274.c",
-      "sha256": "e8d3740330c9201195a2a3e0ed087d2913e88f21b5deea0172595a5870cc7669",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "438fa31271794b353efd3fe654420d74823d56d20949719c0f654f1f2af24c61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010de0、direct_messages_error；使用字符串 \"IDirectFBVideoProvider_GIF: \"bad colormap\"! \"；根据条件分支处理"
     },
     {
       "address": "0x112ec",
@@ -407,9 +412,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x112ec.c",
-      "sha256": "27575c7cb9bc4752991eecaac647ac268c56178a6268a28ac2ae0c904db483f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "627f5ad2f85624d4334e89a59c50f5dcfeffeda6f9730e748e2f1ae5ad9bf3ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11348",
@@ -417,9 +423,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11348.c",
-      "sha256": "0a936185251630c76684d6d2295d8e1d6b05a3d68802bcfbe77cd720b23d5c88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c97a76f86250336e4f7f7d4dd78bca2dfc0bc4a782aa92c973b6ce94f491082a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11364",
@@ -427,9 +434,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11364.c",
-      "sha256": "2ee90d91458efe8c4f05a3af160c030bbfc8ce99c580ea2e0c389b2f250cca79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f26265338ff34468965987acb6a7430749aaac173e211c4f4e8e0b50732263e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free、pthread_cond_destroy、pthread_mutex_destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x113a4",
@@ -437,9 +445,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x113a4.c",
-      "sha256": "66f9b0fe2c5e887dd17e6b3a7076247803092f0a85a681aad144654769342845",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f72cad059f4c0a487b7f0150408ae68b8a89f22d5bca82bd32594070850f8a60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_calloc、FUN_000112ec、FUN_00010de0、FUN_00012258、FUN_00011274；使用字符串 \"ble\"；并访问全局量 LAB_00010e30_1"
     },
     {
       "address": "0x116a8",
@@ -447,9 +456,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116a8.c",
-      "sha256": "62be8bc7e92e12f2406cc623947a2d865336f0230f56f2ec97eb12e9f0f5779e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fd48a18330f88cc678fe3197527bb76a93269eb8f40698be094512f2a9d2392",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010de0、direct_messages_error；使用字符串 \"IDirectFBVideoProvider_GIF: \"error in reading…\"；并访问全局量 DAT_000230bc"
     },
     {
       "address": "0x11738",
@@ -457,9 +467,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11738.c",
-      "sha256": "a7be7edfc857e95df699c6933e5a22d4d9e9df74badce6cb7fb2b36713822764",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f26b85c233aaa33d0b35facfd63a4249d11f01c6807d6cda8047f55bcbcdb14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_messages_error、FUN_000116a8；使用字符串 \"IDirectFBVideoProvider_GIF: \"ran off the end …\"；根据条件分支处理"
     },
     {
       "address": "0x11818",
@@ -467,9 +478,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11818.c",
-      "sha256": "3396d1851a1ecd8becec8a24c36b4255d606862deadbcf2f3f2c607a93fd86e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d10627a8df05cf3dbf79bba8a11447482ce30bf10dcbf73346fb4d26352da821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011738、FUN_000116a8、direct_messages_error、stream；使用字符串 \"_ITM_deregisterTMCloneTable\"；并访问全局量 LAB_000119d4"
     },
     {
       "address": "0x11a7c",
@@ -486,13 +498,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12258.c",
-      "sha256": "1c9c01bcdaa3328a4c465a5ea0642d33c5d18a93422816bb29b017271c0c8ee5",
-      "unconfirmed": true,
+      "sha256": "abbd40f1478b9396784606192cc2934dda78c774060cd4c0839f71e84847aae3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00012288）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00012290；根据条件分支处理"
     },
     {
       "address": "0x1278c",

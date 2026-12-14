@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_prefix_printk、sd_start_stop_device 的调用。
+// 功能：恢复 sd 设备：检查设备 manage_start_stop 标志，需要时打印 Starting disk 并调用 sd_start_stop_device 启动磁盘。
 // 名称：sd_resume
 // 地址：0xc05a1830
 // 组件：Linux

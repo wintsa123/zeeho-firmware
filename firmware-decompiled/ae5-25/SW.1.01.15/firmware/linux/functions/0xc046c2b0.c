@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lru_cache_add 的调用。
+// 功能：将文件页加入 LRU：按页标志选择活动/非活动链表并调用 __lru_cache_add。
 // 名称：lru_cache_add_file
 // 地址：0xc046c2b0
 // 组件：Linux

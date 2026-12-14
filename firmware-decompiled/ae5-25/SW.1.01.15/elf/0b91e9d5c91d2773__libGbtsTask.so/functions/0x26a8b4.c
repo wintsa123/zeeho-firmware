@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMemDup、sm_lock_acl 的调用。
+// 功能：实现 sm_handle_security_req：解析输入并执行相应处理流程；调用 CsrMemDup、sm_lock_acl、sm_add、sm_unlock_acl、CsrPmemFree，操作全局量 LAB_0026a92e，根据条件分支处理，读写参数对象字段。
 // 名称：sm_handle_security_req
 // 地址：0x26a8b4
 // 组件：libGbtsTask.so

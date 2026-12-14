@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 46 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 46 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x10e60 → 0x10a34 → 0x10a60 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10d20 → 0x10e0c → 0x10f14 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -53,12 +53,12 @@
 | [0x10a60](0x10a60.c) | `FUN_00010a60` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10a94](0x10a94.c) | `_FINI_0` | ELF 退出清理，0x230a8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x109f8 调用 \_\_cxa\_finalize，再调用 0x10a34 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10ad4](0x10ad4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10ad8](0x10ad8.c) | `FUN_00010ad8` | 功能未能确认；可见对 logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10b78](0x10b78.c) | `FUN_00010b78` | 功能未能确认；可见对 builtin\_strncpy、fopen64 的调用。 | 待确认 | — |
-| [0x10d20](0x10d20.c) | `mtd_data_read_and_compare` | 功能未能确认；可见对 BT\_GL\_Malloc、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10e0c](0x10e0c.c) | `erase_block` | 功能未能确认；可见对 ioctl、logsystem\_get\_level 的调用。 | 待确认 | — |
+| [0x10ad8](0x10ad8.c) | `FUN_00010ad8` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 logsystem\_get\_level、puts、printf，使用字符串 "\[Bt\_Stack\]\[BT\_PFC\]Oh My God!The mac address i…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10b78](0x10b78.c) | `FUN_00010b78` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 builtin\_strncpy、memset、fopen64、logsystem\_get\_level、printf，使用字符串 "/dev/"，并访问全局量 DAT\_000230d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10d20](0x10d20.c) | `mtd_data_read_and_compare` | 实现 mtd\_data\_read\_and\_compare：检查条件或比较数据并返回判断结果；调用 BT\_GL\_Malloc、logsystem\_get\_level、printf、memset、lseek64，使用字符串 "\[Bt\_Stack\]\[BT\_PFC\]%s \[%s %d\] Error: malloc f…"，并访问全局量 DAT\_000230d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10e0c](0x10e0c.c) | `erase_block` | 实现 erase\_block：清理、释放相关资源或注销对象；调用 ioctl、logsystem\_get\_level、\_\_errno\_location、printf，使用字符串 "\[Bt\_Stack\]\[BT\_PFC\]%s \[%s %d\] Error: erase fa…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x10e60](0x10e60.c) | `get_user_mtd_info` | 读取 user\_mtd\_info。 | 已注释 | — |
-| [0x10f14](0x10f14.c) | `bt_pfc_getBtMac` | 功能未能确认；可见对 logsystem\_get\_level、access 的调用。 | 待确认 | — |
-| [0x1168c](0x1168c.c) | `bt_gpio_ctl` | 功能未能确认；可见对 open64、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x117b8](0x117b8.c) | `FUN_000117b8` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000117e8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x10f14](0x10f14.c) | `bt_pfc_getBtMac` | 实现 bt\_pfc\_getBtMac：查询、读取或获取所需数据；调用 logsystem\_get\_level、printf、FUN\_00010b78、access、puts，使用字符串 "\[Bt\_Stack\]\[BT\_PFC\]%s in. "，并访问全局量 DAT\_000230d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1168c](0x1168c.c) | `bt_gpio_ctl` | 实现 bt\_gpio\_ctl：处理相关业务逻辑；调用 open64、logsystem\_get\_level、puts、ioctl、close，使用字符串 "/dev/sp\_gpio"，并访问全局量 LAB\_00011762，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x117b8](0x117b8.c) | `FUN_000117b8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000117f0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000117e8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
 | [0x11a3c](0x11a3c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

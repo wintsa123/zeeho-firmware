@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012998、FUN_00013e44、fwrite、fprintf、d，使用字符串 "[AST][WRN]Treat as PCM raw data because faile…"，并访问全局量 PTR_FUN_00013d54_1_00027e4c，根据条件分支处理。
 // 名称：FUN_000141a0
 // 地址：0x141a0
 // 组件：as_spaudiotrack

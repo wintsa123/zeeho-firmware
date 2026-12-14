@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo slot_Debug 中可见请求重绘。
+// 功能：RideDataInfo::slot_Debug：动画调试槽，遍历信息类型列表（this+0x6c），按类型 0→this+0x94、1→+0x9c、2→+0xa4、3→+0xa0、4→+0xa8、5→+0x98，把 this+0x74 中对应原始值乘以静态计数 DAT_0213689c 再除以 100 写入显示字段；计数递增后对 0x65(101) 取模并刷新界面。
 // 名称：slot_Debug
 // 地址：0x12bfd4
 // 组件：libdashclustoractivity.so

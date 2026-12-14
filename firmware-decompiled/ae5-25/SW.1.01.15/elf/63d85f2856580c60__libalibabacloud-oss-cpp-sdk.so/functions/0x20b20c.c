@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、allocator 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、allocator、std::__cxx11::string::string、set，使用字符串 "GET"，并访问全局量 DAT_0027c978，根据条件分支处理。
 // 名称：FUN_0020b20c
 // 地址：0x20b20c
 // 组件：libalibabacloud-oss-cpp-sdk.so

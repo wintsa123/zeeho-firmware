@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zero 的调用。
+// 功能：实现 zero：处理相关业务逻辑；调用 duration<long_long,void>，返回处理结果。
 // 名称：zero
 // 地址：0x5555a
 // 组件：libECSink.so

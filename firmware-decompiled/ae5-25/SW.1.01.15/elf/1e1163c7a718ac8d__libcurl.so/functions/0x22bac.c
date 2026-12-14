@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_easy_setopt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、FUN_00020dc4、FUN_00023ba0、FUN_0001debc、FUN_0004bb24，使用字符串 "Failed to encode DoH packet [%d]"，并访问全局量 LAB_00022fb6，根据条件分支处理。
 // 名称：FUN_00022bac
 // 地址：0x22bac
 // 组件：libcurl.so

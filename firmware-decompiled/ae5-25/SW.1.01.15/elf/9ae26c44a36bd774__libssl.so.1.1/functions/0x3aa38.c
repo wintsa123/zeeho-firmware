@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_state 的调用。
+// 功能：实现 SSL_state_string_long：处理相关业务逻辑；调用 FUN_000428d0、SSL_get_state，使用字符串 "error"，按多分支选择处理路径，返回处理结果。
 // 名称：SSL_state_string_long
 // 地址：0x3aa38
 // 组件：libssl.so.1.1

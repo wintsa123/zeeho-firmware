@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、ioctl 的调用。
+// 功能：实现 flush：复制、移动或整理数据；调用 ShareMemory::flush、audioPrint、ioctl、failed，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：flush
 // 地址：0x2ff3c
 // 组件：libasclient.so.2.14.4

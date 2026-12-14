@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getLocationLineAndColumn、snprintf 的调用。
+// 功能：Json::Reader::getLocationLineAndColumn 的字符串重载，输出 "Line x, Column y"。
 // 名称：getLocationLineAndColumn[abi:cxx11]
 // 地址：0x6b820
 // 组件：libECSDKFramework.so

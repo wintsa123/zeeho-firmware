@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strstr、FUN_0002cc20、strchr、strlen、FUN_0001f8f2，使用字符串 "conf=sta-"，并访问全局量 LAB_0002cdac，根据条件分支处理。
 // 名称：FUN_0002cd10
 // 地址：0x2cd10
 // 组件：wpa_supplicant

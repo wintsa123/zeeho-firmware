@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 200 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000a66b0、FUN_000a6f1e、FUN_000204c8、SETKEYS、FUN_000a6558，使用字符串 "WPA: group state machine entering state SETKE…"，并访问全局量 LAB_000a7008，根据条件分支处理。
 // 名称：FUN_000a6fe8
 // 地址：0xa6fe8
 // 组件：wpa_supplicant

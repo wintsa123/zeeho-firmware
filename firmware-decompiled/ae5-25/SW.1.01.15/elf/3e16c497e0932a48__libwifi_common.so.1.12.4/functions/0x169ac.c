@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::assign、std::__cxx11::string::string 的调用。
+// 功能：实现 deserialization：处理相关业务逻辑；调用 network::WMSItemConfig::deserialization、std::__cxx11::string::assign、_M_realloc_insert<network::SubElement_const&>、std::__cxx11::string::string、std::__cxx11::string::_M_dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：deserialization
 // 地址：0x169ac
 // 组件：libwifi_common.so.1.12.4

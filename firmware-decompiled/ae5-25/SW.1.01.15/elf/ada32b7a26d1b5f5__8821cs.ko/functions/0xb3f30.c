@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、rtw_halmac_get_tx_desc_size 的调用。
+// 功能：实现 rtl8821c_update_txdesc：设置、写入或发送数据；调用 rtw_hal_get_port、rtw_halmac_get_tx_desc_size、_rtw_memset、rtl8821c_fill_txdesc_sectype、fill_txdesc_force_bmc_camid，使用字符串 "%s%sRTW: %s(%s): SP Packet(0x%04X) rate=0x%x …"，并访问全局量 LAB_000b4058，根据条件分支处理。
 // 名称：rtl8821c_update_txdesc
 // 地址：0xb3f30
 // 组件：8821cs.ko

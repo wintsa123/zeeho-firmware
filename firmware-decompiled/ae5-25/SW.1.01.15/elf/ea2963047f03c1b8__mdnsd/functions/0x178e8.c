@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00011df0、FUN_0003cd9c。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00011df0、FUN_0003cd9c、FUN_000124ca、FUN_00011df2，使用字符串 "mDNS_TimeNow called while holding mDNS lock. …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000178e8
 // 地址：0x178e8
 // 组件：mdnsd

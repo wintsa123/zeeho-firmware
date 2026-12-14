@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c5e80、FUN_001cbfac、std::__throw_length_error、max_size、FUN_001cbfce，使用字符串 "cannot create std::deque larger than max_size…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001ca834
 // 地址：0x1ca834
 // 组件：libalibabacloud-oss-cpp-sdk.so

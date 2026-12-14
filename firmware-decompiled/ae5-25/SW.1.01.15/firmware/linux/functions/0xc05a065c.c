@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sd_pr_command 的调用。
+// 功能：持久预留释放封装：校验 1..6 的预留类型并查表取得对应键值，调用 sd_pr_command 发送 RELEASE 服务动作。
 // 名称：sd_pr_release
 // 地址：0xc05a065c
 // 组件：Linux

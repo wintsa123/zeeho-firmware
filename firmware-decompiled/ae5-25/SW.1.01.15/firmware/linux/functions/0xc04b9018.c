@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：增加 fsnotify mark 引用计数：在原子访问保护下把 mark->refcnt（偏移 4）加一
 // 名称：fsnotify_get_mark
 // 地址：0xc04b9018
 // 组件：Linux

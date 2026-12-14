@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_get_link_part_0 的调用。
+// 功能：proc_pid_get_link：proc pid 链接的 get_link 入口；对空 inode 返回 -EINVAL，否则转发到 proc_pid_get_link.part.0 完成权限检查、路径获取和 nd_jump_link。
 // 名称：proc_pid_get_link
 // 地址：0xc04c5940
 // 组件：Linux

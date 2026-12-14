@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kthread_create_on_node 的调用。
+// 功能：实现 cfcp_thread_init：初始化、分配或创建对象并建立所需关联；调用 printk、kthread_create_on_node、wake_up_process，使用字符串 "cfcp_thread_init"，根据条件分支处理，返回处理结果。
 // 名称：cfcp_thread_init
 // 地址：0x132c8
 // 组件：rcar-taurus-cfcp.ko

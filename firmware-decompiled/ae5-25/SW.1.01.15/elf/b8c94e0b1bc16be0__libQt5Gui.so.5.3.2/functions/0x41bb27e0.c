@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 transpose：处理相关业务逻辑；调用 QGridLayoutItem::transpose，读写参数对象字段，返回处理结果。
 // 名称：transpose
 // 地址：0x41bb27e0
 // 组件：libQt5Gui.so.5.3.2

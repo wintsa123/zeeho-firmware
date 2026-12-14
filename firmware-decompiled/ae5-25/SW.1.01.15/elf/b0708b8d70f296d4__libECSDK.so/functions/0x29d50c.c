@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rep::_S_create、wmemcpy 的调用。
+// 功能：实现 _S_construct<__gnu_cxx::__normal_iterator<wchar_t*,std::wstring>>：处理相关业务逻辑；调用 std::wstring::_S_construct<__gnu_cxx::__normal_iterator<wchar_t*, std::wstring > >、std::wstring::_S_construct<__gnu_cxx::__normal_iterator<wchar_t*,std::wstring>>、_Rep::_S_crea…
 // 名称：_S_construct<__gnu_cxx::__normal_iterator<wchar_t*,std::wstring>>
 // 地址：0x29d50c
 // 组件：libECSDK.so

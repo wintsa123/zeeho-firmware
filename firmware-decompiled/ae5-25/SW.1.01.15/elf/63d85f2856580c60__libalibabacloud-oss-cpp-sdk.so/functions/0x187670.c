@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、shared_ptr 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0019fbdc、std::__cxx11::string::string、shared_ptr、FUN_00192e02、FUN_00192eb2，操作全局量 DAT_0027c62c、PTR_FUN_00187750_1_00271c90，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00187670
 // 地址：0x187670
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_destroy、__dst_free 的调用。
+// 功能：RCU 回调中释放 dst 目的项：先执行 dst_destroy 再调用 __dst_free 回收内存。
 // 名称：dst_rcu_free
 // 地址：0xc06a6f54
 // 组件：Linux

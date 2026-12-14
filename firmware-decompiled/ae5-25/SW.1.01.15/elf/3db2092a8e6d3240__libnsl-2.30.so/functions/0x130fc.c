@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_enum、xdr_u_int 的调用。
+// 功能：实现 xdr_ypresp_order：处理相关业务逻辑；调用 xdr_enum、xdr_u_int，根据条件分支处理，返回处理结果。
 // 名称：xdr_ypresp_order
 // 地址：0x130fc
 // 组件：libnsl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_attr_getstacksize：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420fdabc、FUN_420ffc30，操作全局量 DAT_421142d8、LAB_420f71da，根据条件分支处理，包含循环遍历。
 // 名称：pthread_attr_getstacksize
 // 地址：0x420f71b8
 // 组件：libpthread-2.30.so

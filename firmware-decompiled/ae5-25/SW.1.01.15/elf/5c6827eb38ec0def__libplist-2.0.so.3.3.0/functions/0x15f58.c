@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、VectorShiftRight 的调用。
+// 功能：实现 plist_from_bin：处理相关业务逻辑；调用 memcmp、VectorShiftRight、CARRY4、FUN_000120a8、FUN_000153f4，使用字符串 "bplist"，根据条件分支处理，读写参数对象字段。
 // 名称：plist_from_bin
 // 地址：0x15f58
 // 组件：libplist-2.0.so.3.3.0

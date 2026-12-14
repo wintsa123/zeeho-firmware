@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、postEvent 的调用。
+// 功能：实现 postEvent：设置、写入或发送数据；调用 block、CarbitECSDK::ECHandler::postEvent、operator_new、AEvent::AEvent、DataMemoryBarrier，操作全局量 PTR___Sp_counted_ptr_inplace_00321ec0，根据条件分支处理，包含循环遍历。
 // 名称：postEvent
 // 地址：0x1828fc
 // 组件：libECSDK.so

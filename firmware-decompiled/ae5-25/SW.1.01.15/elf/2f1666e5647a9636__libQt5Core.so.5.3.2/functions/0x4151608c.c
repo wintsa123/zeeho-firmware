@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x24 处的函数指针间接调用。
+// 功能：实现 offsetFromUtc：处理相关业务逻辑；调用 QTimeZonePrivate::offsetFromUtc，返回处理结果，反编译提示：通过 *piVar1 + 0x24 处的函数指针间接调用。
 // 名称：offsetFromUtc
 // 地址：0x4151608c
 // 组件：libQt5Core.so.5.3.2

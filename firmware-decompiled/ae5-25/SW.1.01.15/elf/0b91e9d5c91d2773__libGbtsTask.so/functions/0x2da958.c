@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtGattDispatchSc 的调用。
+// 功能：实现 CsrBtGattInterfaceHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrBtGattDispatchSc、CsrBtScFreeUpstreamMessageContents、CsrStateEventExceptionWithInfo、dm_free_upstream_primitive，使用字符串 "GATT handler - unknown ATT primitive"，并访问全局量 LAB_002da9c0，根据条件分支处理。
 // 名称：CsrBtGattInterfaceHandler
 // 地址：0x2da958
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::fpos<mbstate_t>::operator-=：从 fpos 内部位置减去 long long 偏移并返回自身引用。
 // 名称：operator-=
 // 地址：0x351bac
 // 组件：libaws-cpp-sdk-core.so

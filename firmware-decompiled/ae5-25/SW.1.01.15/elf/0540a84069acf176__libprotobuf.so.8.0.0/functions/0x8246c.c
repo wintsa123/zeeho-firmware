@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StringSpaceUsedExcludingSelf 的调用。
+// 功能：实现 SpaceUsedExcludingSelf：处理相关业务逻辑；调用 google::protobuf::internal::ExtensionSet::Extension::SpaceUsedExcludingSelf、StringSpaceUsedExcludingSelf，操作全局量 LAB_0008252c，按多分支选择处理路径，包含循环遍历。
 // 名称：SpaceUsedExcludingSelf
 // 地址：0x8246c
 // 组件：libprotobuf.so.8.0.0

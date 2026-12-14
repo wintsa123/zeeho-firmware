@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __asan_unregister_globals。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e6f10、location，使用字符串 "%s Global[%p]: beg=%p size=%zu/%zu name=%s mo…"，根据条件分支处理。
 // 名称：FUN_0003f944
 // 地址：0x3f944
 // 组件：libasan.so.5.0.0

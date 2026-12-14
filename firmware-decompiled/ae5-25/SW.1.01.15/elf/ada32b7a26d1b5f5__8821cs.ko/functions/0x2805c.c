@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_ch_setting_union、hal_chk_bw_cap 的调用。
+// 功能：实现 rtw_mlme_reset_auto_scan_int：清理、释放相关资源或注销对象；调用 rtw_mi_get_ch_setting_union、hal_chk_bw_cap、is_client_associated_to_ap，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mlme_reset_auto_scan_int
 // 地址：0x2805c
 // 组件：8821cs.ko

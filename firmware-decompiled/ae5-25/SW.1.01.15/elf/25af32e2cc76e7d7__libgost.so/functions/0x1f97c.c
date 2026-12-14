@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSA_SIG_new、ERR_GOST_error 的调用。
+// 功能：实现 unpack_cp_signature：处理相关业务逻辑；调用 DSA_SIG_new、ERR_GOST_error、getbnfrombuf，使用字符串 "gost_sign.c"，根据条件分支处理，读写参数对象字段。
 // 名称：unpack_cp_signature
 // 地址：0x1f97c
 // 组件：libgost.so

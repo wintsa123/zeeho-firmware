@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_gadget_udc_name），调用 mutex_lock、mutex_unlock。
+// 功能：获取第一个空闲 UDC 的名称：持锁遍历 UDC 链表找未绑定驱动的 UDC，kstrdup 复制其名称返回。
 // 名称：usb_get_gadget_udc_name
 // 地址：0xc05d30c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、add_grec 的调用。
+// 功能：MLD接口变化定时器到期处理：遍历组播组补齐v1/v2报告记录，add_grec汇总后mld_sendpack发送，清空延迟记录并按状态重启定时器，引用归零时释放idev。
 // 名称：mld_ifc_timer_expire
 // 地址：0xc06b254c
 // 组件：Linux

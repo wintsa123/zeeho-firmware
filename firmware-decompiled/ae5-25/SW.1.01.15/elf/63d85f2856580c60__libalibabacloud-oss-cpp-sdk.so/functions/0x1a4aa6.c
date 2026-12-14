@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、empty 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 vector、empty、BIO_s_mem、BIO_new、AlibabaCloud::OSS::AsymmetricCipher::PublicKey_abi_cxx11_，使用字符串 "-----BEGIN RSA"，根据条件分支处理。
 // 名称：FUN_001a4aa6
 // 地址：0x1a4aa6
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从命名空间钩子链摘除指定钩子：持锁遍历找到对应节点并摘链，未找到打印警告；随后递减 static_key 计数、synchronize_net 并通知 nf_queue 丢弃相关排队项，再同步一次后 kfree。
 // 名称：nf_unregister_net_hook
 // 地址：0xc0649b6c
 // 组件：Linux

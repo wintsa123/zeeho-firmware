@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、igmp_mcf_get_next 的调用。
+// 功能：/proc/net/igmp_mcf遍历推进：以igmp_mcf_get_next取得下一个组播组/源条目并更新seq位置。
 // 名称：igmp_mcf_seq_next
 // 地址：0xc067b594
 // 组件：Linux

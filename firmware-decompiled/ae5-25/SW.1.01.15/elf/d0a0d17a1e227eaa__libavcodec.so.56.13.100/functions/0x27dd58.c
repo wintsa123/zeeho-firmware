@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、FUN_0027a9fc、av_log，使用字符串 "failed to allocate context scratch buffers. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0027dd58
 // 地址：0x27dd58
 // 组件：libavcodec.so.56.13.100

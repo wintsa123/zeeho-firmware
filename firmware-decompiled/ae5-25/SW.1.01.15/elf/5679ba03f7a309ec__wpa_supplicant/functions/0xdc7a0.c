@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000dc78e、FUN_000eb158、FUN_000204c8、memcmp、d，使用字符串 "nl80211: %s: failed to re-read MAC address"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000dc7a0
 // 地址：0xdc7a0
 // 组件：wpa_supplicant

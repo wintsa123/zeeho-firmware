@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 6,718 · 未确认 1,262 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 6,718 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9d03c → 0x9d062 → 0x9d07c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9d9bc → 0x9db2c → 0x9de8a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -3275,7 +3275,7 @@
 | [0x9cef0](0x9cef0.c) | `FUN_0009cef0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x9cf24](0x9cf24.c) | `_FINI_0` | ELF 退出清理，0xef4c8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x98228 调用 \_\_cxa\_finalize，再调用 0x9cec4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x9cf64](0x9cf64.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x9cf68](0x9cf68.c) | `FUN_0009cf68` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x9cf68](0x9cf68.c) | `FUN_0009cf68` | 静态初始化器：初始化标准流全局对象，构造 AWS 测试套件的全局 SDKOptions，并登记其析构与测试内存系统 unique\_ptr 的析构。 | 已确认（静态）、重点复核 | — |
 | [0x9d010](0x9d010.c) | `_INIT_1` | 将调用转交给 FUN\_0009cf68。 | 已注释 | — |
 | [0x9d020](0x9d020.c) | `std::_Function_base::_Function_base` | 构造 \_Function\_base 对象。 | 已注释 | — |
 | [0x9d03c](0x9d03c.c) | `std::_Function_base::~_Function_base` | 析构 \_Function\_base 对象。 | 已注释 | — |
@@ -3327,44 +3327,44 @@
 | [0x9d6b8](0x9d6b8.c) | `__gnu_cxx::new_allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0x9d6ce](0x9d6ce.c) | `std::_Vector_base<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>,std::allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0x9d6f4](0x9d6f4.c) | `std::_Vector_base<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>,std::allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0x9d70a](0x9d70a.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*,std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>` | 功能未能确认。 | 待确认 | — |
+| [0x9d70a](0x9d70a.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*,std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>` | 区间销毁模板：对 \[first,last) 内每个 std::function&lt;unique\_ptr&lt;MonitoringFactory&gt;()&gt; 元素调用析构。 | 已确认（静态）、重点复核 | — |
 | [0x9d726](0x9d726.c) | `std::get<0u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0x9d740](0x9d740.c) | `std::__uniq_ptr_impl<ExactTestMemorySystem,std::default_delete<ExactTestMemorySystem>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0x9d740](0x9d740.c) | `std::__uniq_ptr_impl<ExactTestMemorySystem,std::default_delete<ExactTestMemorySystem>>::_M_deleter` | 返回 unique\_ptr&lt;ExactTestMemorySystem&gt; 的删除器引用。 | 已确认（静态）、重点复核 | — |
 | [0x9d75a](0x9d75a.c) | `__gnu_cxx::new_allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x9d770](0x9d770.c) | `std::allocator_traits<std::allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0x9d78e](0x9d78e.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*>` | 功能未能确认。 | 待确认 | — |
-| [0x9d7a8](0x9d7a8.c) | `std::__get_helper<0u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9d78e](0x9d78e.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*>` | 区间销毁模板：把 std::function 元素区间的销毁转发给 \_Destroy\_aux&lt;false&gt;::\_\_destroy。 | 已确认（静态）、重点复核 | — |
+| [0x9d7a8](0x9d7a8.c) | `std::__get_helper<0u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>` | 取 unique\_ptr 内部 tuple 第 0 项，返回 ExactTestMemorySystem 裸指针成员地址。 | 已确认（静态）、重点复核 | — |
 | [0x9d7c0](0x9d7c0.c) | `std::get<1u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0x9d7d8](0x9d7d8.c) | `__gnu_cxx::new_allocator<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0x9d7f2](0x9d7f2.c) | `std::_Destroy_aux<false>::__destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*>` | 功能未能确认。 | 待确认 | — |
+| [0x9d7f2](0x9d7f2.c) | `std::_Destroy_aux<false>::__destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*>` | 按键步长 0x10 遍历区间，对每个 std::function&lt;unique\_ptr&lt;MonitoringFactory&gt;()&gt; 元素调用 \_Destroy 单元素析构。 | 已确认（静态）、重点复核 | — |
 | [0x9d822](0x9d822.c) | `std::_Tuple_impl<0u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0x9d83c](0x9d83c.c) | `std::__get_helper<1u,std::default_delete<ExactTestMemorySystem>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9d83c](0x9d83c.c) | `std::__get_helper<1u,std::default_delete<ExactTestMemorySystem>>` | 取 unique\_ptr 内部 tuple 第 1 项，返回 default\_delete&lt;ExactTestMemorySystem&gt; 引用。 | 已确认（静态）、重点复核 | — |
 | [0x9d854](0x9d854.c) | `std::__addressof<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>` | 取得对象地址。 | 已注释 | — |
 | [0x9d86a](0x9d86a.c) | `std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>::~function` | 析构 function 对象。 | 已注释 | — |
-| [0x9d884](0x9d884.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>` | 功能未能确认；可见对 function 的调用。 | 待确认 | — |
+| [0x9d884](0x9d884.c) | `std::_Destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>>` | 单元素销毁：调用 std::function&lt;unique\_ptr&lt;MonitoringFactory&gt;()&gt;::\~function 释放监控工厂回调捕获。 | 已确认（静态）、重点复核 | — |
 | [0x9d89a](0x9d89a.c) | `std::_Head_base<0u,ExactTestMemorySystem*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9d8b0](0x9d8b0.c) | `std::_Tuple_impl<1u,std::default_delete<ExactTestMemorySystem>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0x9d8c8](0x9d8c8.c) | `std::_Head_base<1u,std::default_delete<ExactTestMemorySystem>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9d8de](0x9d8de.c) | `Aws::SDKOptions::~SDKOptions` | 析构 SDKOptions 对象。 | 已注释 | — |
 | [0x9d920](0x9d920.c) | `FUN_0009d920` | 直接返回常量 1。 | 已注释 | — |
 | [0x9d94c](0x9d94c.c) | `BaseTestMemorySystem::BaseTestMemorySystem` | 构造 BaseTestMemorySystem 对象。 | 已注释 | — |
-| [0x9d9bc](0x9d9bc.c) | `BaseTestMemorySystem::AllocateMemory` | 功能未能确认；可见对 CARRY4、testing::AssertionResult::operator\_cast\_to\_bool 的调用。 | 待确认 | — |
-| [0x9db2c](0x9db2c.c) | `BaseTestMemorySystem::FreeMemory` | 功能未能确认；可见对 testing::AssertionResult::operator\_cast\_to\_bool、testing::AssertionResult::failure\_message 的调用。 | 待确认 | — |
+| [0x9d9bc](0x9d9bc.c) | `BaseTestMemorySystem::AllocateMemory` | BaseTestMemorySystem 分配记账：累加分配次数与当前/峰值字节统计，malloc(size+8) 分配并在块头存长度，断言 rawMemory 非空。 | 已确认（静态）、重点复核 | — |
+| [0x9db2c](0x9db2c.c) | `BaseTestMemorySystem::FreeMemory` | BaseTestMemorySystem 释放记账：断言未释放计数非零与 blockSize&lt;=已分配字节，回退计数并 free 原分配块。 | 已确认（静态）、重点复核 | — |
 | [0x9dcdc](0x9dcdc.c) | `ExactTestMemorySystem::ExactTestMemorySystem` | 构造 ExactTestMemorySystem 对象。 | 已注释 | — |
 | [0x9de34](0x9de34.c) | `ExactTestMemorySystem::~ExactTestMemorySystem` | 析构 ExactTestMemorySystem 对象。 | 已注释 | — |
 | [0x9de6c](0x9de6c.c) | `ExactTestMemorySystem::~ExactTestMemorySystem` | 析构 ExactTestMemorySystem 对象。 | 已注释 | — |
-| [0x9de8a](0x9de8a.c) | `ExactTestMemorySystem::Cleanup` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x9dec4](0x9dec4.c) | `ExactTestMemorySystem::GrowFreePool` | 功能未能确认；可见对 testing::AssertionResult::operator\_cast\_to\_bool、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0x9dfec](0x9dfec.c) | `ExactTestMemorySystem::CalculateBucketIndex` | 功能未能确认；可见对 \_\_aeabi\_uldivmod 的调用。 | 待确认 | — |
-| [0x9e032](0x9e032.c) | `ExactTestMemorySystem::AllocateTracker` | 功能未能确认；可见对 GrowFreePool 的调用。 | 待确认 | — |
-| [0x9e062](0x9e062.c) | `ExactTestMemorySystem::AllocateMemory` | 功能未能确认；可见对 lock\_guard、BaseTestMemorySystem::AllocateMemory 的调用。 | 待确认 | — |
-| [0x9e0e8](0x9e0e8.c) | `ExactTestMemorySystem::FreeMemory` | 功能未能确认；可见对 lock\_guard、CalculateBucketIndex 的调用。 | 待确认 | — |
-| [0x9e192](0x9e192.c) | `ExactTestMemorySystem::IsClean` | 功能未能确认。 | 待确认 | — |
-| [0x9e1d2](0x9e1d2.c) | `FUN_0009e1d2` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x9de8a](0x9de8a.c) | `ExactTestMemorySystem::Cleanup` | 清理精确测试内存系统：沿自由/残留链表释放所有块并释放桶数组。 | 已确认（静态）、重点复核 | — |
+| [0x9dec4](0x9dec4.c) | `ExactTestMemorySystem::GrowFreePool` | 扩展精确内存跟踪器的空闲池：按块数 malloc(count\*0x10+4) 新池并断言 block 指针非空。 | 已确认（静态）、重点复核 | — |
+| [0x9dfec](0x9dfec.c) | `ExactTestMemorySystem::CalculateBucketIndex` | 计算分配块所属哈希桶索引：将指针右移 2 位后按桶数做无符号除法取余。 | 已确认（静态）、重点复核 | — |
+| [0x9e032](0x9e032.c) | `ExactTestMemorySystem::AllocateTracker` | 分配一个跟踪节点：空闲链为空时先 GrowFreePool，再从 this+0x44 链表头弹出并返回。 | 已确认（静态）、重点复核 | — |
+| [0x9e062](0x9e062.c) | `ExactTestMemorySystem::AllocateMemory` | ExactTestMemorySystem 分配入口：加互斥锁，调用基类分配并在对应桶的跟踪链表中记录块地址、大小与调用点。 | 已确认（静态）、重点复核 | — |
+| [0x9e0e8](0x9e0e8.c) | `ExactTestMemorySystem::FreeMemory` | ExactTestMemorySystem 释放入口：加锁后按指针定位桶，沿跟踪链表找到该块并摘除回收到空闲链，再调用基类释放。 | 已确认（静态）、重点复核 | — |
+| [0x9e192](0x9e192.c) | `ExactTestMemorySystem::IsClean` | 检查精确内存系统是否干净：遍历所有哈希桶，任一头指针非空即返回 0，否则返回 1。 | 已确认（静态）、重点复核 | — |
+| [0x9e1d2](0x9e1d2.c) | `FUN_0009e1d2` | 静态初始化器：初始化位于 DAT\_000ef5d8 的 std::ios\_base::Init 全局对象并登记析构。 | 已确认（静态）、重点复核 | — |
 | [0x9e22c](0x9e22c.c) | `_INIT_2` | 将调用转交给 FUN\_0009e1d2。 | 已注释 | — |
-| [0x9e23c](0x9e23c.c) | `FUN_0009e23c` | 功能未能确认；可见调用方 std::mutex::lock。 | 待确认 | — |
-| [0x9e26c](0x9e26c.c) | `FUN_0009e26c` | 功能未能确认；可见调用方 std::mutex::unlock。 | 待确认 | — |
-| [0x9e29c](0x9e29c.c) | `std::mutex::lock` | 功能未能确认；可见对 std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
+| [0x9e23c](0x9e23c.c) | `FUN_0009e23c` | 互斥锁加锁封装：在运行标志为真时调用 pthread\_mutex\_lock 并返回其结果。 | 已确认（静态）、重点复核 | — |
+| [0x9e26c](0x9e26c.c) | `FUN_0009e26c` | 互斥锁解锁封装：在运行标志为真时调用 pthread\_mutex\_unlock 并返回其结果。 | 已确认（静态）、重点复核 | — |
+| [0x9e29c](0x9e29c.c) | `std::mutex::lock` | std::mutex::lock 实现：调用底层加锁函数，失败时以错误码抛出 std::\_\_throw\_system\_error。 | 已确认（静态）、重点复核 | — |
 | [0x9e2c2](0x9e2c2.c) | `std::mutex::unlock` | 将调用转交给 FUN\_0009e26c。 | 已注释 | — |
 | [0x9e2dc](0x9e2dc.c) | `Aws::Utils::Memory::MemorySystemInterface::~MemorySystemInterface` | 析构 MemorySystemInterface 对象。 | 已注释 | — |
 | [0x9e30c](0x9e30c.c) | `Aws::Utils::Memory::MemorySystemInterface::~MemorySystemInterface` | 析构 MemorySystemInterface 对象。 | 已注释 | — |
@@ -3375,25 +3375,25 @@
 | [0x9e3a6](0x9e3a6.c) | `std::__mutex_base::__mutex_base` | 构造 \_\_mutex\_base 对象。 | 已注释 | — |
 | [0x9e3ca](0x9e3ca.c) | `std::mutex::mutex` | 构造 mutex 对象。 | 已注释 | — |
 | [0x9e3e4](0x9e3e4.c) | `testing::AssertionResult::operator.cast.to.bool` | AssertionResult：将对象转换为布尔值。 | 已注释 | — |
-| [0x9e3fc](0x9e3fc.c) | `testing::AssertionResult::message` | 功能未能确认；可见对 get、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0x9e3fc](0x9e3fc.c) | `testing::AssertionResult::message` | AssertionResult::message 访问器：返回内部错误消息字符串的 C 指针，没有消息时返回空串。 | 已确认（静态）、重点复核 | — |
 | [0x9e43c](0x9e43c.c) | `testing::AssertionResult::failure_message` | 调用 message 并返回其结果。 | 已注释 | — |
 | [0x9e454](0x9e454.c) | `testing::Message::~Message` | 析构 Message 对象。 | 已注释 | — |
-| [0x9e46e](0x9e46e.c) | `testing::AssertionResult::AppendMessage` | 功能未能确认；可见对 get、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x9e46e](0x9e46e.c) | `testing::AssertionResult::AppendMessage` | AssertionResult::AppendMessage：把新 Message 的文本追加到已有失败消息后，若无消息则用新文本构造字符串。 | 已确认（静态）、重点复核 | — |
 | [0x9e4ec](0x9e4ec.c) | `testing::AssertionResult::~AssertionResult` | 析构 AssertionResult 对象。 | 已注释 | — |
 | [0x9e508](0x9e508.c) | `Aws::Utils::Memory::MemorySystemInterface::MemorySystemInterface` | 构造 MemorySystemInterface 对象。 | 已注释 | — |
 | [0x9e538](0x9e538.c) | `std::lock_guard<std::mutex>::lock_guard` | 构造 lock\_guard 对象。 | 已注释 | — |
 | [0x9e55c](0x9e55c.c) | `std::lock_guard<std::mutex>::~lock_guard` | 析构 lock\_guard 对象。 | 已注释 | — |
 | [0x9e578](0x9e578.c) | `std::unique_ptr<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0x9e5bc](0x9e5bc.c) | `std::unique_ptr<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::operator*` | 解引用 unique\_ptr 以访问所指对象。 | 已注释 | — |
-| [0x9e5d4](0x9e5d4.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0x9e5d4](0x9e5d4.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(char const\* const&amp;)：向内部 stringstream 输出 C 字符串，空指针输出 "(null)"。 | 已确认（静态）、重点复核 | — |
 | [0x9e628](0x9e628.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::get` | 返回 unique\_ptr 持有的指针。 | 已注释 | — |
 | [0x9e642](0x9e642.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::operator->` | unique\_ptr：提供指针式成员访问。 | 已注释 | — |
-| [0x9e65a](0x9e65a.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::reset` | 功能未能确认；可见对 \_M\_ptr、get\_deleter 的调用。 | 待确认 | — |
+| [0x9e65a](0x9e65a.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::reset` | std::unique\_ptr&lt;string&gt;::reset：换入新指针并释放旧 string 对象。 | 已确认（静态）、重点复核 | — |
 | [0x9e6a2](0x9e6a2.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0x9e6e6](0x9e6e6.c) | `std::max<unsigned_long_long>` | 选取较大的值。 | 已注释 | — |
 | [0x9e716](0x9e716.c) | `testing::AssertionResult::AssertionResult<char*>` | 构造 AssertionResult 对象。 | 已注释 | — |
-| [0x9e748](0x9e748.c) | `testing::internal::CmpHelperNE<unsigned_long_long,unsigned_long_long>` | 功能未能确认；可见对 AssertionSuccess 的调用。 | 待确认 | — |
-| [0x9e798](0x9e798.c) | `testing::internal::CmpHelperGE<unsigned_long_long,unsigned_int>` | 功能未能确认；可见对 AssertionSuccess 的调用。 | 待确认 | — |
+| [0x9e748](0x9e748.c) | `testing::internal::CmpHelperNE<unsigned_long_long,unsigned_long_long>` | CmpHelperNE&lt;unsigned long long,unsigned long long&gt;：比较两值是否不等，不等返回 AssertionSuccess，否则生成 "!=" 失败断言。 | 已确认（静态）、重点复核 | — |
+| [0x9e798](0x9e798.c) | `testing::internal::CmpHelperGE<unsigned_long_long,unsigned_int>` | CmpHelperGE&lt;unsigned long long,unsigned int&gt;：比较 unsigned long long &gt;= unsigned int，成功返回 AssertionSuccess，否则生成 "&gt;=" 失败断言。 | 已确认（静态）、重点复核 | — |
 | [0x9e7ec](0x9e7ec.c) | `testing::AssertionResult::AssertionResult<ExactTestMemorySystem::TaggedMemoryTracker**>` | 构造 AssertionResult 对象。 | 已注释 | — |
 | [0x9e81e](0x9e81e.c) | `testing::AssertionResult::AssertionResult<ExactTestMemorySystem::RawBlock*>` | 构造 AssertionResult 对象。 | 已注释 | — |
 | [0x9e850](0x9e850.c) | `std::__uniq_ptr_impl<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
@@ -3410,76 +3410,76 @@
 | [0x9e99e](0x9e99e.c) | `std::tuple<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::tuple<std::__cxx11::string*,std::default_delete<std::__cxx11::string>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0x9e9b8](0x9e9b8.c) | `std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::__uniq_ptr_impl` | 构造 \_\_uniq\_ptr\_impl 对象。 | 已注释 | — |
 | [0x9e9d2](0x9e9d2.c) | `std::unique_ptr<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::unique_ptr<std::default_delete<std::__cxx11::string>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
-| [0x9e9f4](0x9e9f4.c) | `testing::internal::CmpHelperOpFailure<unsigned_long_long,unsigned_long_long>` | 功能未能确认；可见对 AssertionFailure、AssertionResult::AssertionResult 的调用。 | 待确认 | — |
-| [0x9eafc](0x9eafc.c) | `testing::internal::CmpHelperOpFailure<unsigned_long_long,unsigned_int>` | 功能未能确认；可见对 AssertionFailure、AssertionResult::AssertionResult 的调用。 | 待确认 | — |
+| [0x9e9f4](0x9e9f4.c) | `testing::internal::CmpHelperOpFailure<unsigned_long_long,unsigned_long_long>` | CmpHelperOpFailure&lt;unsigned long long,unsigned long long&gt;：构造二元比较失败消息，含 Expected、actual 与实际值。 | 已确认（静态）、重点复核 | — |
+| [0x9eafc](0x9eafc.c) | `testing::internal::CmpHelperOpFailure<unsigned_long_long,unsigned_int>` | CmpHelperOpFailure&lt;unsigned long long,unsigned int&gt;：为 unsigned long long 与 unsigned int 的比较失败生成详细断言消息。 | 已确认（静态）、重点复核 | — |
 | [0x9ec04](0x9ec04.c) | `std::get<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0x9ec1e](0x9ec1e.c) | `std::__uniq_ptr_impl<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0x9ec1e](0x9ec1e.c) | `std::__uniq_ptr_impl<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::_M_deleter` | 返回 unique\_ptr&lt;stringstream&gt; 的删除器引用。 | 已确认（静态）、重点复核 | — |
 | [0x9ec38](0x9ec38.c) | `std::__uniq_ptr_impl<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
 | [0x9ec54](0x9ec54.c) | `std::get<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0x9ec6e](0x9ec6e.c) | `std::get<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0x9ec88](0x9ec88.c) | `std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0x9ec88](0x9ec88.c) | `std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::_M_deleter` | 返回 unique\_ptr&lt;string&gt; 的删除器引用。 | 已确认（静态）、重点复核 | — |
 | [0x9eca2](0x9eca2.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0x9ecc2](0x9ecc2.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0x9ed00](0x9ed00.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0x9ed3e](0x9ed3e.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0x9ed7c](0x9ed7c.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_long_long,unsigned_long_long>` | 功能未能确认；可见对 Format\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x9ed9a](0x9ed9a.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0x9edd8](0x9edd8.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0x9ee16](0x9ee16.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_long_long,unsigned_int>` | 功能未能确认；可见对 Format\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x9ee34](0x9ee34.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_int,unsigned_long_long>` | 功能未能确认；可见对 Format\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x9ee52](0x9ee52.c) | `std::__get_helper<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9ecc2](0x9ecc2.c) | `testing::AssertionResult::operator<<` | AssertionResult::operator&lt;&lt;(char const(&amp;)\[12\])：把 12 字节字符串常量包装为 Message 后追加到断言消息。 | 已确认（静态）、重点复核 | — |
+| [0x9ed00](0x9ed00.c) | `testing::AssertionResult::operator<<` | AssertionResult::operator&lt;&lt;(char const\* const&amp;)：把 C 字符串指针（空指针打印 "(null)"）追加到断言消息。 | 已确认（静态）、重点复核 | — |
+| [0x9ed3e](0x9ed3e.c) | `testing::AssertionResult::operator<<` | AssertionResult::operator&lt;&lt;(char const(&amp;)\[3\])：把 3 字节字符串常量追加到断言消息。 | 已确认（静态）、重点复核 | — |
+| [0x9ed7c](0x9ed7c.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_long_long,unsigned_long_long>` | FormatForComparisonFailureMessage&lt;unsigned long long,unsigned long long&gt;：格式化同类型无符号长整型的比较失败值文本。 | 已确认（静态）、重点复核 | — |
+| [0x9ed9a](0x9ed9a.c) | `testing::AssertionResult::operator<<` | AssertionResult::operator&lt;&lt;(std::string const&amp;)：把 C++ 字符串追加到断言消息。 | 已确认（静态）、重点复核 | — |
+| [0x9edd8](0x9edd8.c) | `testing::AssertionResult::operator<<` | AssertionResult::operator&lt;&lt;(char const(&amp;)\[5\])：把 5 字节字符串常量追加到断言消息。 | 已确认（静态）、重点复核 | — |
+| [0x9ee16](0x9ee16.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_long_long,unsigned_int>` | FormatForComparisonFailureMessage&lt;unsigned long long,unsigned int&gt;：格式化无符号长整型与无符号整型比较失败时的值文本。 | 已确认（静态）、重点复核 | — |
+| [0x9ee34](0x9ee34.c) | `testing::internal::FormatForComparisonFailureMessage<unsigned_int,unsigned_long_long>` | FormatForComparisonFailureMessage&lt;unsigned int,unsigned long long&gt;：格式化无符号整型与无符号长整型比较失败时的值文本。 | 已确认（静态）、重点复核 | — |
+| [0x9ee52](0x9ee52.c) | `std::__get_helper<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 取 unique\_ptr&lt;stringstream&gt; 内部 tuple 第 0 项，返回 stringstream 裸指针成员地址。 | 已确认（静态）、重点复核 | — |
 | [0x9ee6a](0x9ee6a.c) | `std::get<1u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0x9ee82](0x9ee82.c) | `std::get<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0x9ee9c](0x9ee9c.c) | `std::__get_helper<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0x9eeb4](0x9eeb4.c) | `std::__get_helper<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9ee9c](0x9ee9c.c) | `std::__get_helper<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 取 unique\_ptr&lt;string&gt; 内部 tuple 第 0 项，返回 string 裸指针成员地址。 | 已确认（静态）、重点复核 | — |
+| [0x9eeb4](0x9eeb4.c) | `std::__get_helper<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 取 unique\_ptr&lt;string&gt; 内部 tuple 第 0 项，返回 string 裸指针成员地址（另一内联副本）。 | 已确认（静态）、重点复核 | — |
 | [0x9eecc](0x9eecc.c) | `std::get<1u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0x9eee4](0x9eee4.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::string>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0x9eefc](0x9eefc.c) | `std::_Head_base<0u,std::__cxx11::string*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
-| [0x9ef18](0x9ef18.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0x9ef40](0x9ef40.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0x9ef68](0x9ef68.c) | `testing::internal::FormatForComparison<unsigned_long_long,unsigned_long_long>::Format[abi:cxx11]` | 功能未能确认。 | 待确认 | — |
-| [0x9ef84](0x9ef84.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0x9efac](0x9efac.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0x9efd4](0x9efd4.c) | `testing::internal::FormatForComparison<unsigned_long_long,unsigned_int>::Format[abi:cxx11]` | 功能未能确认。 | 待确认 | — |
-| [0x9eff0](0x9eff0.c) | `testing::internal::FormatForComparison<unsigned_int,unsigned_long_long>::Format[abi:cxx11]` | 功能未能确认。 | 待确认 | — |
+| [0x9ef18](0x9ef18.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(char const(&amp;)\[12\])：把 12 字节字符串常量写入 Message 的内部字符串流。 | 已确认（静态）、重点复核 | — |
+| [0x9ef40](0x9ef40.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(char const(&amp;)\[3\])：把 3 字节字符串常量写入 Message 的内部字符串流。 | 已确认（静态）、重点复核 | — |
+| [0x9ef68](0x9ef68.c) | `testing::internal::FormatForComparison<unsigned_long_long,unsigned_long_long>::Format[abi:cxx11]` | FormatForComparison&lt;unsigned long long,unsigned long long&gt;::Format：用 PrintToString&lt;unsigned long long&gt; 把值转成比较文本。 | 已确认（静态）、重点复核 | — |
+| [0x9ef84](0x9ef84.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(std::string const&amp;)：把 C++ 字符串写入内部字符串流。 | 已确认（静态）、重点复核 | — |
+| [0x9efac](0x9efac.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(char const(&amp;)\[5\])：把 5 字节字符串常量写入内部字符串流。 | 已确认（静态）、重点复核 | — |
+| [0x9efd4](0x9efd4.c) | `testing::internal::FormatForComparison<unsigned_long_long,unsigned_int>::Format[abi:cxx11]` | FormatForComparison&lt;unsigned long long,unsigned int&gt;::Format：把两个比较值分别格式化为字符串并拼接。 | 已确认（静态）、重点复核 | — |
+| [0x9eff0](0x9eff0.c) | `testing::internal::FormatForComparison<unsigned_int,unsigned_long_long>::Format[abi:cxx11]` | FormatForComparison&lt;unsigned int,unsigned long long&gt;::Format：把两个比较值分别格式化为字符串并拼接。 | 已确认（静态）、重点复核 | — |
 | [0x9f00c](0x9f00c.c) | `std::_Tuple_impl<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0x9f026](0x9f026.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::stringstream>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0x9f03e](0x9f03e.c) | `std::__get_helper<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9f026](0x9f026.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::stringstream>>` | 取 unique\_ptr&lt;stringstream&gt; 内部 tuple 第 1 项，返回 default\_delete&lt;stringstream&gt; 引用。 | 已确认（静态）、重点复核 | — |
+| [0x9f03e](0x9f03e.c) | `std::__get_helper<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>` | 取 unique\_ptr&lt;stringstream&gt; 内部 tuple 第 0 项，返回 stringstream 裸指针成员地址（另一内联副本）。 | 已确认（静态）、重点复核 | — |
 | [0x9f056](0x9f056.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0x9f070](0x9f070.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0x9f08a](0x9f08a.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::string>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0x9f08a](0x9f08a.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::string>>` | 取 unique\_ptr&lt;string&gt; 内部 tuple 第 1 项，返回 default\_delete&lt;string&gt; 引用。 | 已确认（静态）、重点复核 | — |
 | [0x9f0a2](0x9f0a2.c) | `std::_Head_base<1u,std::default_delete<std::__cxx11::string>,true>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
-| [0x9f0b8](0x9f0b8.c) | `testing::PrintToString<unsigned_long_long>` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、Print 的调用。 | 待确认 | — |
-| [0x9f0fc](0x9f0fc.c) | `testing::PrintToString<unsigned_int>` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、Print 的调用。 | 待确认 | — |
+| [0x9f0b8](0x9f0b8.c) | `testing::PrintToString<unsigned_long_long>` | PrintToString&lt;unsigned long long&gt;：通过 stringstream 与 UniversalTersePrinter 把无符号长整型转为字符串。 | 已确认（静态）、重点复核 | — |
+| [0x9f0fc](0x9f0fc.c) | `testing::PrintToString<unsigned_int>` | PrintToString&lt;unsigned int&gt;：通过 stringstream 与 UniversalTersePrinter 把无符号整型转为字符串。 | 已确认（静态）、重点复核 | — |
 | [0x9f140](0x9f140.c) | `std::_Head_base<0u,std::__cxx11::stringstream*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9f156](0x9f156.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::stringstream>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0x9f16e](0x9f16e.c) | `std::_Tuple_impl<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0x9f188](0x9f188.c) | `std::_Head_base<0u,std::__cxx11::string*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9f19e](0x9f19e.c) | `std::_Head_base<0u,std::__cxx11::string*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9f1b4](0x9f1b4.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::string>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0x9f1cc](0x9f1cc.c) | `testing::internal::UniversalTersePrinter<unsigned_long_long>::Print` | 功能未能确认。 | 待确认 | — |
-| [0x9f1e6](0x9f1e6.c) | `testing::internal::UniversalTersePrinter<unsigned_int>::Print` | 功能未能确认。 | 待确认 | — |
+| [0x9f1cc](0x9f1cc.c) | `testing::internal::UniversalTersePrinter<unsigned_long_long>::Print` | UniversalTersePrinter&lt;unsigned long long&gt;::Print：把无符号长整型值交给 UniversalPrint 输出到流。 | 已确认（静态）、重点复核 | — |
+| [0x9f1e6](0x9f1e6.c) | `testing::internal::UniversalTersePrinter<unsigned_int>::Print` | UniversalTersePrinter&lt;unsigned int&gt;::Print：把无符号整型值交给 UniversalPrint 输出到流。 | 已确认（静态）、重点复核 | — |
 | [0x9f200](0x9f200.c) | `std::_Head_base<1u,std::default_delete<std::__cxx11::stringstream>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9f216](0x9f216.c) | `std::_Head_base<0u,std::__cxx11::stringstream*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0x9f22c](0x9f22c.c) | `std::_Head_base<1u,std::default_delete<std::__cxx11::string>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
-| [0x9f242](0x9f242.c) | `testing::internal::UniversalPrint<unsigned_long_long>` | 功能未能确认；可见对 Print 的调用。 | 待确认 | — |
-| [0x9f25c](0x9f25c.c) | `testing::internal::UniversalPrint<unsigned_int>` | 功能未能确认；可见对 Print 的调用。 | 待确认 | — |
-| [0x9f276](0x9f276.c) | `testing::internal::UniversalPrinter<unsigned_long_long>::Print` | 功能未能确认。 | 待确认 | — |
-| [0x9f290](0x9f290.c) | `testing::internal::UniversalPrinter<unsigned_int>::Print` | 功能未能确认。 | 待确认 | — |
-| [0x9f2aa](0x9f2aa.c) | `testing::internal::PrintTo<unsigned_long_long>` | 功能未能确认。 | 待确认 | — |
-| [0x9f2c4](0x9f2c4.c) | `testing::internal::PrintTo<unsigned_int>` | 功能未能确认。 | 待确认 | — |
-| [0x9f2de](0x9f2de.c) | `testing::internal::PrintWithFallback<unsigned_long_long>` | 功能未能确认。 | 待确认 | — |
-| [0x9f2f8](0x9f2f8.c) | `testing::internal::PrintWithFallback<unsigned_int>` | 功能未能确认。 | 待确认 | — |
-| [0x9f312](0x9f312.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_long_long,void,std::ostream&>` | 功能未能确认。 | 待确认 | — |
-| [0x9f330](0x9f330.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_int,void,std::ostream&>` | 功能未能确认。 | 待确认 | — |
-| [0x9f350](0x9f350.c) | `Aws::Testing::RedirectHomeToTempIfAppropriate` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、std::\_\_cxx11::stringstream::str 的调用。 | 待确认 | — |
-| [0x9f458](0x9f458.c) | `Aws::Testing::SetAwsResourcePrefix` | 功能未能确认。 | 待确认 | — |
-| [0x9f498](0x9f498.c) | `Aws::Testing::GetAwsResourcePrefix[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、allocator 的调用。 | 待确认 | — |
-| [0x9f4dc](0x9f4dc.c) | `Aws::Testing::ParseArgs` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x9f5d8](0x9f5d8.c) | `Aws::Testing::SaveEnvironmentVariable` | 功能未能确认；可见对 Aws::Environment::GetEnv\_abi\_cxx11\_、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0x9f624](0x9f624.c) | `Aws::Testing::RestoreEnvironmentVariables` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0x9f242](0x9f242.c) | `testing::internal::UniversalPrint<unsigned_long_long>` | UniversalPrint&lt;unsigned long long&gt;：经 UniversalPrinter&lt;unsigned long long&gt;::Print 输出值。 | 已确认（静态）、重点复核 | — |
+| [0x9f25c](0x9f25c.c) | `testing::internal::UniversalPrint<unsigned_int>` | UniversalPrint&lt;unsigned int&gt;：经 UniversalPrinter&lt;unsigned int&gt;::Print 输出值。 | 已确认（静态）、重点复核 | — |
+| [0x9f276](0x9f276.c) | `testing::internal::UniversalPrinter<unsigned_long_long>::Print` | UniversalPrinter&lt;unsigned long long&gt;::Print：调用 PrintTo&lt;unsigned long long&gt; 输出无符号长整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f290](0x9f290.c) | `testing::internal::UniversalPrinter<unsigned_int>::Print` | UniversalPrinter&lt;unsigned int&gt;::Print：调用 PrintTo&lt;unsigned int&gt; 输出无符号整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f2aa](0x9f2aa.c) | `testing::internal::PrintTo<unsigned_long_long>` | PrintTo&lt;unsigned long long&gt;：调用 PrintWithFallback&lt;unsigned long long&gt; 输出无符号长整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f2c4](0x9f2c4.c) | `testing::internal::PrintTo<unsigned_int>` | PrintTo&lt;unsigned int&gt;：调用 PrintWithFallback&lt;unsigned int&gt; 输出无符号整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f2de](0x9f2de.c) | `testing::internal::PrintWithFallback<unsigned_long_long>` | PrintWithFallback&lt;unsigned long long&gt;：以流插入运算符作为回退方式打印无符号长整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f2f8](0x9f2f8.c) | `testing::internal::PrintWithFallback<unsigned_int>` | PrintWithFallback&lt;unsigned int&gt;：以流插入运算符作为回退方式打印无符号整型。 | 已确认（静态）、重点复核 | — |
+| [0x9f312](0x9f312.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_long_long,void,std::ostream&>` | StreamPrinter::PrintValue&lt;unsigned long long,void,ostream&amp;&gt;：调用 std::ostream::operator&lt;&lt; 输出 unsigned long long 值。 | 已确认（静态）、重点复核 | — |
+| [0x9f330](0x9f330.c) | `testing::internal::internal_stream_operator_without_lexical_name_lookup::StreamPrinter::PrintValue<unsigned_int,void,std::ostream&>` | StreamPrinter::PrintValue&lt;unsigned int,void,ostream&amp;&gt;：调用 std::ostream::operator&lt;&lt; 输出 unsigned int 值。 | 已确认（静态）、重点复核 | — |
+| [0x9f350](0x9f350.c) | `Aws::Testing::RedirectHomeToTempIfAppropriate` | AWS 测试环境重定向：构造以 /tmp 开头的路径并设置 HOME 环境变量。 | 已确认（静态）、重点复核 | — |
+| [0x9f458](0x9f458.c) | `Aws::Testing::SetAwsResourcePrefix` | 设置 AWS 资源前缀全局字符串：传入空指针时清空为 ""，否则复制该 C 字符串。 | 已确认（静态）、重点复核 | — |
+| [0x9f498](0x9f498.c) | `Aws::Testing::GetAwsResourcePrefix[abi:cxx11]` | 读取 AWS 资源前缀全局字符串的副本。 | 已确认（静态）、重点复核 | — |
+| [0x9f4dc](0x9f4dc.c) | `Aws::Testing::ParseArgs` | 解析命令行参数：扫描 "--aws\_resource\_prefix=" 前缀并提取其值设置资源前缀。 | 已确认（静态）、重点复核 | — |
+| [0x9f5d8](0x9f5d8.c) | `Aws::Testing::SaveEnvironmentVariable` | 保存环境变量当前值：读取指定变量并把它以 (名称,值) 追加到全局保存向量。 | 已确认（静态）、重点复核 | — |
+| [0x9f624](0x9f624.c) | `Aws::Testing::RestoreEnvironmentVariables` | 恢复已保存的环境变量：非空值调用 SetEnv 写回，空值调用 UnSetEnv 删除。 | 已确认（静态）、重点复核 | — |
 | [0x9f6ac](0x9f6ac.c) | `Aws::Testing::SetDefaultSigPipeHandler` | 将调用转交给 signal。 | 已注释 | — |
-| [0x9f6bc](0x9f6bc.c) | `FUN_0009f6bc` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x9f6bc](0x9f6bc.c) | `FUN_0009f6bc` | 静态初始化器：初始化标准流全局对象、空全局资源前缀 std::string 和保存环境变量的 pair 向量并登记析构。 | 已确认（静态）、重点复核 | — |
 | [0x9f79c](0x9f79c.c) | `_INIT_3` | 将调用转交给 FUN\_0009f6bc。 | 已注释 | — |
 | [0x9f7ac](0x9f7ac.c) | `operator.new` | 分配对象存储空间。 | 已注释 | — |
 | [0x9f7c4](0x9f7c4.c) | `std::_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
@@ -3511,40 +3511,40 @@
 | [0x9fcc6](0x9fcc6.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x9fcdc](0x9fcdc.c) | `std::allocator_traits<std::allocator<std::pair<char_const*,std::__cxx11::string>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0x9fcfa](0x9fcfa.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::construct<std::pair<char_const*,std::__cxx11::string>,char_const*&,char_const*>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0x9fd36](0x9fd36.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0x9fdc4](0x9fdc4.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0x9fd36](0x9fd36.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_check_len` | vector&lt;pair&lt;char const\*,string&gt;&gt;::\_M\_check\_len：检查增长请求是否超过 max\_size，否则以 max(size,1) 计算新容量并抛长度异常。 | 已确认（静态）、重点复核 | — |
+| [0x9fdc4](0x9fdc4.c) | `__gnu_cxx::operator-` | \_\_gnu\_cxx::operator-：计算两个迭代器之间的元素距离。 | 已确认（静态）、重点复核 | — |
 | [0x9fdfa](0x9fdfa.c) | `std::_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0x9fe22](0x9fe22.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0x9fe4a](0x9fe4a.c) | `std::_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0x9fe60](0x9fe60.c) | `std::__uninitialized_move_if_noexcept_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | 功能未能确认。 | 待确认 | — |
+| [0x9fe60](0x9fe60.c) | `std::__uninitialized_move_if_noexcept_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | 以 move\_if\_noexcept 方式把 pair&lt;char const\*,string&gt; 区间未初始化搬移到新存储。 | 已确认（静态）、重点复核 | — |
 | [0x9fe92](0x9fe92.c) | `std::allocator_traits<std::allocator<std::pair<char_const*,std::__cxx11::string>>>::destroy<std::pair<char_const*,std::__cxx11::string>>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0x9feac](0x9feac.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0x9feac](0x9feac.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>` | 销毁 pair&lt;char const\*,string&gt; 区间中的每个元素（调用 pair 析构以释放 string）。 | 已确认（静态）、重点复核 | — |
 | [0x9fec8](0x9fec8.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0x9fee2](0x9fee2.c) | `std::pair<char_const*,std::__cxx11::string>::pair<char_const*&,char_const*,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0x9ff36](0x9ff36.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x9ff58](0x9ff58.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0x9ff84](0x9ff84.c) | `std::allocator_traits<std::allocator<std::pair<char_const*,std::__cxx11::string>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0x9ffa2](0x9ffa2.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0x9ffc6](0x9ffc6.c) | `std::__make_move_if_noexcept_iterator<std::pair<char_const*,std::__cxx11::string>,std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0x9ffe4](0x9ffe4.c) | `std::__uninitialized_copy_a<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0x9ffa2](0x9ffa2.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_S_do_relocate` | vector&lt;pair&lt;char const\*,string&gt;&gt;::\_S\_do\_relocate：对区间执行移动并析构旧元素的搬移实现。 | 已确认（静态）、重点复核 | — |
+| [0x9ffc6](0x9ffc6.c) | `std::__make_move_if_noexcept_iterator<std::pair<char_const*,std::__cxx11::string>,std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>>` | 把 pair 指针包装为 move\_iterator 的移动哨兵。 | 已确认（静态）、重点复核 | — |
+| [0x9ffe4](0x9ffe4.c) | `std::__uninitialized_copy_a<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>>` | 对 move\_iterator&lt;pair\*&gt; 区间执行未初始化复制构造。 | 已确认（静态）、重点复核 | — |
 | [0xa0006](0xa0006.c) | `std::pair<char_const*,std::__cxx11::string>::~pair` | 析构 pair 对象。 | 已注释 | — |
 | [0xa0022](0xa0022.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::destroy<std::pair<char_const*,std::__cxx11::string>>` | new\_allocator：销毁指定对象。 | 已注释 | — |
-| [0xa003a](0xa003a.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>*>` | 功能未能确认。 | 待确认 | — |
-| [0xa0054](0xa0054.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xa003a](0xa003a.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>*>` | 销毁单个 pair&lt;char const\*,string&gt;\* 元素（空指针安全）。 | 已确认（静态）、重点复核 | — |
+| [0xa0054](0xa0054.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_S_max_size` | vector&lt;pair&lt;char const\*,string&gt;&gt;::\_S\_max\_size：计算向量可容纳的最大元素数。 | 已确认（静态）、重点复核 | — |
 | [0xa008c](0xa008c.c) | `std::_Vector_base<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xa00a2](0xa00a2.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xa00e2](0xa00e2.c) | `std::__relocate_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | 功能未能确认。 | 待确认 | — |
+| [0xa00e2](0xa00e2.c) | `std::__relocate_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | vector&lt;pair&lt;char const\*,string&gt;&gt; 搬移范围内元素到新存储。 | 已确认（静态）、重点复核 | — |
 | [0xa011c](0xa011c.c) | `std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xa013a](0xa013a.c) | `std::uninitialized_copy<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*>` | 功能未能确认。 | 待确认 | — |
-| [0xa015e](0xa015e.c) | `std::_Destroy_aux<false>::__destroy<std::pair<char_const*,std::__cxx11::string>*>` | 功能未能确认。 | 待确认 | — |
+| [0xa013a](0xa013a.c) | `std::uninitialized_copy<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*>` | std::uninitialized\_copy 特化：对 move\_iterator&lt;pair\*&gt; 区间逐个构造元素。 | 已确认（静态）、重点复核 | — |
+| [0xa015e](0xa015e.c) | `std::_Destroy_aux<false>::__destroy<std::pair<char_const*,std::__cxx11::string>*>` | std::\_Destroy\_aux&lt;false&gt;::\_\_destroy：循环销毁 \[first,last) 内每个 pair 元素。 | 已确认（静态）、重点复核 | — |
 | [0xa018e](0xa018e.c) | `std::allocator_traits<std::allocator<std::pair<char_const*,std::__cxx11::string>>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xa01a6](0xa01a6.c) | `__gnu_cxx::new_allocator<std::pair<char_const*,std::__cxx11::string>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xa01c2](0xa01c2.c) | `std::__niter_base<std::pair<char_const*,std::__cxx11::string>*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xa01d8](0xa01d8.c) | `std::__relocate_a_1<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | 功能未能确认。 | 待确认 | — |
-| [0xa0224](0xa0224.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xa01d8](0xa01d8.c) | `std::__relocate_a_1<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | vector&lt;pair&lt;char const\*,string&gt;&gt; 的 \_\_relocate\_a\_1：逐元素移动构造并析构旧对象。 | 已确认（静态）、重点复核 | — |
+| [0xa0224](0xa0224.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*>` | 未初始化复制实现：循环到 last 前，通过 allocator construct 构造 move\_iterator 指向的 pair。 | 已确认（静态）、重点复核 | — |
 | [0xa0282](0xa0282.c) | `std::__addressof<std::pair<char_const*,std::__cxx11::string>>` | 取得对象地址。 | 已注释 | — |
-| [0xa0298](0xa0298.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>>` | 功能未能确认；可见对 pair 的调用。 | 待确认 | — |
-| [0xa02ae](0xa02ae.c) | `std::__relocate_object_a<std::pair<char_const*,std::__cxx11::string>,std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | 功能未能确认。 | 待确认 | — |
+| [0xa0298](0xa0298.c) | `std::_Destroy<std::pair<char_const*,std::__cxx11::string>>` | 销毁单个 pair&lt;char const\*,string&gt; 元素。 | 已确认（静态）、重点复核 | — |
+| [0xa02ae](0xa02ae.c) | `std::__relocate_object_a<std::pair<char_const*,std::__cxx11::string>,std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>` | vector 搬移单个 pair 元素：用移动构造在新位置创建对象并析构旧对象。 | 已确认（静态）、重点复核 | — |
 | [0xa02e4](0xa02e4.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xa0306](0xa0306.c) | `std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0xa0328](0xa0328.c) | `std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -3558,107 +3558,107 @@
 | [0xa0448](0xa0448.c) | `std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xa0460](0xa0460.c) | `std::vector<std::pair<char_const*,std::__cxx11::string>,std::allocator<std::pair<char_const*,std::__cxx11::string>>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0xa0498](0xa0498.c) | `testing::AssertionResult::AssertionResult` | 构造 AssertionResult 对象。 | 已注释 | — |
-| [0xa04f2](0xa04f2.c) | `testing::AssertionResult::swap` | 功能未能确认。 | 待确认 | — |
-| [0xa0520](0xa0520.c) | `testing::AssertionResult::operator!` | 功能未能确认；可见对 get 的调用。 | 待确认 | — |
-| [0xa057c](0xa057c.c) | `testing::AssertionSuccess` | 功能未能确认。 | 待确认 | — |
-| [0xa059e](0xa059e.c) | `testing::AssertionFailure` | 功能未能确认。 | 待确认 | — |
-| [0xa05c0](0xa05c0.c) | `testing::AssertionFailure` | 功能未能确认；可见对 AssertionFailure、AssertionResult::AssertionResult 的调用。 | 待确认 | — |
-| [0xa05fe](0xa05fe.c) | `testing::internal::InDeathTestChild` | 功能未能确认；可见对 std::\_\_cxx11::string::empty 的调用。 | 待确认 | — |
+| [0xa04f2](0xa04f2.c) | `testing::AssertionResult::swap` | 交换两个 AssertionResult 的成功标志与失败消息所有权。 | 已确认（静态）、重点复核 | — |
+| [0xa0520](0xa0520.c) | `testing::AssertionResult::operator!` | AssertionResult::operator!：返回成功标志取反的新断言结果，并复制原失败消息。 | 已确认（静态）、重点复核 | — |
+| [0xa057c](0xa057c.c) | `testing::AssertionSuccess` | 构造成功的 AssertionResult（无失败消息）。 | 已确认（静态）、重点复核 | — |
+| [0xa059e](0xa059e.c) | `testing::AssertionFailure` | 构造失败的 AssertionResult（无附加消息）。 | 已确认（静态）、重点复核 | — |
+| [0xa05c0](0xa05c0.c) | `testing::AssertionFailure` | 构造带 Message 文本的失败 AssertionResult。 | 已确认（静态）、重点复核 | — |
+| [0xa05fe](0xa05fe.c) | `testing::internal::InDeathTestChild` | 判断当前是否运行在死亡测试子进程中。 | 已确认（静态）、重点复核 | — |
 | [0xa0650](0xa0650.c) | `testing::ExitedWithCode::ExitedWithCode` | 构造 ExitedWithCode 对象。 | 已注释 | — |
 | [0xa066e](0xa066e.c) | `testing::ExitedWithCode::operator()` | ExitedWithCode：执行函数调用运算。 | 已注释 | — |
 | [0xa06a2](0xa06a2.c) | `testing::KilledBySignal::KilledBySignal` | 构造 KilledBySignal 对象。 | 已注释 | — |
 | [0xa06c0](0xa06c0.c) | `testing::KilledBySignal::operator()` | KilledBySignal：执行函数调用运算。 | 已注释 | — |
-| [0xa0700](0xa0700.c) | `FUN_000a0700` | 功能未能确认；可见对 testing::Message::Message、testing::Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa07cc](0xa07cc.c) | `testing::internal::ExitedUnsuccessfully` | 功能未能确认；可见对 ExitedWithCode::ExitedWithCode、ExitedWithCode::operator 的调用。 | 待确认 | — |
-| [0xa07fc](0xa07fc.c) | `FUN_000a07fc` | 功能未能确认；可见对 testing::Message::Message、testing::Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa0904](0xa0904.c) | `FUN_000a0904` | 功能未能确认；可见对 testing::internal::GetUnitTestImpl、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa0990](0xa0990.c) | `testing::internal::GetLastErrnoDescription[abi:cxx11]` | 功能未能确认；可见对 \_\_errno\_location、posix::StrError 的调用。 | 待确认 | — |
-| [0xa09ec](0xa09ec.c) | `FUN_000a09ec` | 功能未能确认；可见对 testing::Message::Message、testing::internal::posix::Read 的调用。 | 待确认 | — |
+| [0xa0700](0xa0700.c) | `FUN_000a0700` | 把 wait 状态格式化为描述文本：退出码、终止信号及 core dumped 标记。 | 已确认（静态）、重点复核 | — |
+| [0xa07cc](0xa07cc.c) | `testing::internal::ExitedUnsuccessfully` | 判断等待到的子进程是否以非零退出码结束。 | 已确认（静态）、重点复核 | — |
+| [0xa07fc](0xa07fc.c) | `FUN_000a07fc` | 构造死亡测试多线程告警文本：提示 fork 在线程环境不安全并给出检测到的线程数与文档链接。 | 已确认（静态）、重点复核 | — |
+| [0xa0904](0xa0904.c) | `FUN_000a0904` | 死亡测试内部失败出口：无内部运行标志时把消息写 stderr 并 abort，否则向 write\_fd 写 'I'+消息后 \_exit(1)。 | 已确认（静态）、重点复核 | — |
+| [0xa0990](0xa0990.c) | `testing::internal::GetLastErrnoDescription[abi:cxx11]` | 取得当前 errno 的描述字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa09ec](0xa09ec.c) | `FUN_000a09ec` | 读取并记录死亡测试内部管道的错误输出。 | 已确认（静态）、重点复核 | — |
 | [0xa0b68](0xa0b68.c) | `testing::internal::DeathTest::DeathTest` | 构造 DeathTest 对象。 | 已注释 | — |
-| [0xa0be4](0xa0be4.c) | `testing::internal::DeathTest::Create` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::death\_test\_factory 的调用。 | 待确认 | — |
+| [0xa0be4](0xa0be4.c) | `testing::internal::DeathTest::Create` | DeathTest::Create 静态入口：通过全局 UnitTestImpl 的 death\_test\_factory 虚调用实际工厂创建死亡测试对象。 | 已确认（静态）、重点复核 | — |
 | [0xa0c46](0xa0c46.c) | `testing::internal::DeathTest::LastMessage` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xa0c68](0xa0c68.c) | `testing::internal::DeathTest::set_last_death_test_message` | DeathTest：设置 last\_death\_test\_message。 | 已注释 | — |
-| [0xa0c90](0xa0c90.c) | `testing::internal::DeathTestImpl::ReadAndInterpretStatusByte` | 功能未能确认；可见对 read\_fd、posix::Read 的调用。 | 待确认 | — |
-| [0xa0f90](0xa0f90.c) | `testing::internal::DeathTestImpl::GetErrorLogs[abi:cxx11]` | 功能未能确认；可见对 GetCapturedStderr\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa0faa](0xa0faa.c) | `testing::internal::DeathTestImpl::Abort` | 功能未能确认；可见对 write\_fd、posix::Write 的调用。 | 待确认 | — |
-| [0xa1134](0xa1134.c) | `FUN_000a1134` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::find 的调用。 | 待确认 | — |
-| [0xa11d0](0xa11d0.c) | `testing::internal::DeathTestImpl::Passed` | 功能未能确认；可见对 spawned、Message::Message 的调用。 | 待确认 | — |
+| [0xa0c90](0xa0c90.c) | `testing::internal::DeathTestImpl::ReadAndInterpretStatusByte` | 读取并解释死亡测试子进程回传的状态字节。 | 已确认（静态）、重点复核 | — |
+| [0xa0f90](0xa0f90.c) | `testing::internal::DeathTestImpl::GetErrorLogs[abi:cxx11]` | 返回死亡测试捕获的 stderr 文本。 | 已确认（静态）、重点复核 | — |
+| [0xa0faa](0xa0faa.c) | `testing::internal::DeathTestImpl::Abort` | 中止当前死亡测试：按 AbortReason 生成 'R'/'T'/'L' 字节写入 write\_fd，写失败时致命退出。 | 已确认（静态）、重点复核 | — |
+| [0xa1134](0xa1134.c) | `FUN_000a1134` | 为死亡测试输出正文逐行添加 "\[  DEATH   \] " 前缀并拼接成字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa11d0](0xa11d0.c) | `testing::internal::DeathTestImpl::Passed` | DeathTestImpl::Passed：比对死亡测试结果（退出/信号/日志正则/是否失败）并生成通过或失败的断言结果与报告文本。 | 已确认（静态）、重点复核 | — |
 | [0xa158c](0xa158c.c) | `testing::internal::ForkingDeathTest::ForkingDeathTest` | 构造 ForkingDeathTest 对象。 | 已注释 | — |
-| [0xa15f0](0xa15f0.c) | `testing::internal::ForkingDeathTest::Wait` | 功能未能确认；可见对 DeathTestImpl::spawned、DeathTestImpl::ReadAndInterpretStatusByte 的调用。 | 待确认 | — |
-| [0xa1790](0xa1790.c) | `testing::internal::NoExecDeathTest::AssumeRole` | 功能未能确认；可见对 GetThreadCount、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xa1dec](0xa1dec.c) | `FUN_000a1dec` | 功能未能确认；可见对 close、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0xa2140](0xa2140.c) | `FUN_000a2140` | 功能未能确认。 | 待确认 | — |
-| [0xa216e](0xa216e.c) | `FUN_000a216e` | 功能未能确认；函数体调用了 FUN\_000a2140。 | 待确认 | — |
-| [0xa218e](0xa218e.c) | `FUN_000a218e` | 功能未能确认；可见对 sigemptyset、sigaction 的调用。 | 待确认 | — |
-| [0xa2ac0](0xa2ac0.c) | `testing::internal::ExecDeathTest::AssumeRole` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::internal\_run\_death\_test\_flag 的调用。 | 待确认 | — |
-| [0xa3284](0xa3284.c) | `testing::internal::DefaultDeathTestFactory::Create` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::internal\_run\_death\_test\_flag 的调用。 | 待确认 | — |
-| [0xa3528](0xa3528.c) | `testing::internal::ParseInternalRunDeathTestFlag` | 功能未能确认；可见对 vector、SplitString 的调用。 | 待确认 | — |
-| [0xa366c](0xa366c.c) | `FUN_000a366c` | 功能未能确认。 | 待确认 | — |
-| [0xa368e](0xa368e.c) | `testing::internal::FilePath::GetCurrentDir` | 功能未能确认；可见对 getcwd、allocator 的调用。 | 待确认 | — |
-| [0xa376c](0xa376c.c) | `testing::internal::FilePath::RemoveExtension` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa3828](0xa3828.c) | `testing::internal::FilePath::FindLastPathSeparator` | 功能未能确认；可见对 c\_str、strrchr 的调用。 | 待确认 | — |
-| [0xa384c](0xa384c.c) | `testing::internal::FilePath::RemoveDirectoryName` | 功能未能确认；可见对 FindLastPathSeparator、FilePath 的调用。 | 待确认 | — |
-| [0xa38c6](0xa38c6.c) | `testing::internal::FilePath::RemoveFileName` | 功能未能确认；可见对 FindLastPathSeparator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa3974](0xa3974.c) | `testing::internal::FilePath::MakeFileName` | 功能未能确认；可见对 std::\_\_cxx11::string::string、string\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa3ac4](0xa3ac4.c) | `testing::internal::FilePath::ConcatPaths` | 功能未能确认；可见对 IsEmpty、RemoveTrailingPathSeparator 的调用。 | 待确认 | — |
+| [0xa15f0](0xa15f0.c) | `testing::internal::ForkingDeathTest::Wait` | ForkingDeathTest::Wait：读取子进程回传字节后 waitpid 等待其结束，失败时记录 CHECK 错误。 | 已确认（静态）、重点复核 | — |
+| [0xa1790](0xa1790.c) | `testing::internal::NoExecDeathTest::AssumeRole` | NoExecDeathTest::AssumeRole：检测线程数并创建管道、fork 子进程，为父子设置死亡测试读写描述符。 | 已确认（静态）、重点复核 | — |
+| [0xa1dec](0xa1dec.c) | `FUN_000a1dec` | 死亡测试子进程重新执行入口：关闭传入描述符、切换到原工作目录并 execv 当前测试程序，失败时写入错误日志并退出。 | 已确认（静态）、重点复核 | — |
+| [0xa2140](0xa2140.c) | `FUN_000a2140` | 辅助比较函数：用 std::less&lt;void const\*&gt; 比较局部零值与给定指针，把布尔结果写到输出字节。 | 已确认（静态）、重点复核 | — |
+| [0xa216e](0xa216e.c) | `FUN_000a216e` | 辅助布尔判定：以局部零值地址调用 FUN\_000a2140 并返回比较结果，供静态初始化保护使用。 | 已确认（静态）、重点复核 | — |
+| [0xa218e](0xa218e.c) | `FUN_000a218e` | 死亡测试子进程启动实现：按 FLAGS\_gtest\_death\_test\_use\_fork 选择 clone 或 fork 拉起执行 FUN\_000a1dec 的子进程，临时安装信号 0x1b 处理并在结束后恢复，返回子进程 PID。 | 已确认（静态）、重点复核 | — |
+| [0xa2ac0](0xa2ac0.c) | `testing::internal::ExecDeathTest::AssumeRole` | ExecDeathTest::AssumeRole：为 exec 风格死亡测试建立管道与监视子进程，设置读写 fd 并构造内部运行标志参数。 | 已确认（静态）、重点复核 | — |
+| [0xa3284](0xa3284.c) | `testing::internal::DefaultDeathTestFactory::Create` | DefaultDeathTestFactory::Create：递增死亡测试计数，校验内部运行标志，按 death\_test\_style 选择 ExecDeathTest 或 NoExecDeathTest。 | 已确认（静态）、重点复核 | — |
+| [0xa3528](0xa3528.c) | `testing::internal::ParseInternalRunDeathTestFlag` | 解析 --gtest\_internal\_run\_death\_test 标志并构造 InternalRunDeathTestFlag。 | 已确认（静态）、重点复核 | — |
+| [0xa366c](0xa366c.c) | `FUN_000a366c` | 判断给定字符是否为路径分隔符 '/'。 | 已确认（静态）、重点复核 | — |
+| [0xa368e](0xa368e.c) | `testing::internal::FilePath::GetCurrentDir` | 获取当前工作目录并包装为 FilePath，失败时返回空路径字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa376c](0xa376c.c) | `testing::internal::FilePath::RemoveExtension` | 去掉路径末尾的扩展名（最后一个 '.' 及其后部分），否则返回原路径副本。 | 已确认（静态）、重点复核 | — |
+| [0xa3828](0xa3828.c) | `testing::internal::FilePath::FindLastPathSeparator` | 查找路径中最后一个 '/' 的位置。 | 已确认（静态）、重点复核 | — |
+| [0xa384c](0xa384c.c) | `testing::internal::FilePath::RemoveDirectoryName` | 返回去掉目录部分后的文件名。 | 已确认（静态）、重点复核 | — |
+| [0xa38c6](0xa38c6.c) | `testing::internal::FilePath::RemoveFileName` | 返回去掉文件名后的目录部分；路径无 '/' 时返回 "./"。 | 已确认（静态）、重点复核 | — |
+| [0xa3974](0xa3974.c) | `testing::internal::FilePath::MakeFileName` | 生成带编号/后缀的文件名：将前缀、编号、后缀拼接后与目录经 ConcatPaths 合并。 | 已确认（静态）、重点复核 | — |
+| [0xa3ac4](0xa3ac4.c) | `testing::internal::FilePath::ConcatPaths` | 拼接两个路径：first 为空返回 second，否则去掉 first 尾部分隔符后连接 second。 | 已确认（静态）、重点复核 | — |
 | [0xa3b52](0xa3b52.c) | `testing::internal::FilePath::FileOrDirectoryExists` | 调用 memset 按字节填充内存。 | 已注释 | — |
-| [0xa3b92](0xa3b92.c) | `testing::internal::FilePath::DirectoryExists` | 功能未能确认；可见对 c\_str、posix::Stat 的调用。 | 待确认 | — |
-| [0xa3bf2](0xa3bf2.c) | `testing::internal::FilePath::IsRootDirectory` | 功能未能确认；可见对 std::\_\_cxx11::string::length、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa3c2e](0xa3c2e.c) | `testing::internal::FilePath::IsAbsolutePath` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa3c54](0xa3c54.c) | `testing::internal::FilePath::GenerateUniqueFileName` | 功能未能确认；可见对 FilePath、MakeFileName 的调用。 | 待确认 | — |
-| [0xa3cb0](0xa3cb0.c) | `testing::internal::FilePath::IsDirectory` | 功能未能确认；可见对 std::\_\_cxx11::string::empty、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa3d00](0xa3d00.c) | `testing::internal::FilePath::CreateDirectoriesRecursively` | 功能未能确认；可见对 IsDirectory、std::\_\_cxx11::string::length 的调用。 | 待确认 | — |
-| [0xa3da2](0xa3da2.c) | `testing::internal::FilePath::CreateFolder` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、mkdir 的调用。 | 待确认 | — |
-| [0xa3ddc](0xa3ddc.c) | `testing::internal::FilePath::RemoveTrailingPathSeparator` | 功能未能确认；可见对 IsDirectory、FilePath 的调用。 | 待确认 | — |
-| [0xa3e3e](0xa3e3e.c) | `testing::internal::FilePath::Normalize` | 功能未能确认；可见对 std::\_\_cxx11::string::begin、std::\_\_cxx11::string::end 的调用。 | 待确认 | — |
+| [0xa3b92](0xa3b92.c) | `testing::internal::FilePath::DirectoryExists` | 判断路径是否存在且为目录。 | 已确认（静态）、重点复核 | — |
+| [0xa3bf2](0xa3bf2.c) | `testing::internal::FilePath::IsRootDirectory` | 判断是否为根目录路径（长度为 1 且字符为 '/'）。 | 已确认（静态）、重点复核 | — |
+| [0xa3c2e](0xa3c2e.c) | `testing::internal::FilePath::IsAbsolutePath` | 判断路径是否为绝对路径（第一个字符是否为 '/'）。 | 已确认（静态）、重点复核 | — |
+| [0xa3c54](0xa3c54.c) | `testing::internal::FilePath::GenerateUniqueFileName` | 生成当前尚不存在的唯一文件名：从编号 0 起递增，直到 FileOrDirectoryExists 返回假。 | 已确认（静态）、重点复核 | — |
+| [0xa3cb0](0xa3cb0.c) | `testing::internal::FilePath::IsDirectory` | 判断路径是否以目录分隔符 '/' 结尾（gtest 的目录形式判断）。 | 已确认（静态）、重点复核 | — |
+| [0xa3d00](0xa3d00.c) | `testing::internal::FilePath::CreateDirectoriesRecursively` | 递归创建目录：对以 '/' 结尾的路径检查父目录存在性，必要时递归创建父目录再创建自身。 | 已确认（静态）、重点复核 | — |
+| [0xa3da2](0xa3da2.c) | `testing::internal::FilePath::CreateFolder` | 创建单个目录，已存在时视为成功。 | 已确认（静态）、重点复核 | — |
+| [0xa3ddc](0xa3ddc.c) | `testing::internal::FilePath::RemoveTrailingPathSeparator` | 去掉路径末尾的 '/'，非目录形式路径返回原副本。 | 已确认（静态）、重点复核 | — |
+| [0xa3e3e](0xa3e3e.c) | `testing::internal::FilePath::Normalize` | 规范化路径：删除字符串中重复的 '/'，保留每段之间的单分隔符。 | 已确认（静态）、重点复核 | — |
 | [0xa3f86](0xa3f86.c) | `testing::Matcher<std::__cxx11::string_const&>::Matcher` | 构造 Matcher 对象。 | 已注释 | — |
 | [0xa4010](0xa4010.c) | `testing::Matcher<std::__cxx11::string_const&>::Matcher` | 构造 Matcher 对象。 | 已注释 | — |
 | [0xa40b4](0xa40b4.c) | `testing::Matcher<std::__cxx11::string>::Matcher` | 构造 Matcher 对象。 | 已注释 | — |
 | [0xa4140](0xa4140.c) | `testing::Matcher<std::__cxx11::string>::Matcher` | 构造 Matcher 对象。 | 已注释 | — |
-| [0xa41e4](0xa41e4.c) | `testing::internal::GetThreadCount` | 功能未能确认；可见对 Message::Message、getpid 的调用。 | 待确认 | — |
+| [0xa41e4](0xa41e4.c) | `testing::internal::GetThreadCount` | 读取 /proc/&lt;pid&gt;/stat 并解析第 19 个字段得到当前进程线程数。 | 已确认（静态）、重点复核 | — |
 | [0xa4268](0xa4268.c) | `testing::internal::RE::~RE` | 析构 RE 对象。 | 已注释 | — |
-| [0xa42a0](0xa42a0.c) | `testing::internal::RE::FullMatch` | 功能未能确认；可见对 regexec 的调用。 | 待确认 | — |
-| [0xa42e6](0xa42e6.c) | `testing::internal::RE::PartialMatch` | 功能未能确认；可见对 regexec 的调用。 | 待确认 | — |
-| [0xa432c](0xa432c.c) | `testing::internal::RE::Init` | 功能未能确认；可见对 posix::StrDup、strlen 的调用。 | 待确认 | — |
-| [0xa44b8](0xa44b8.c) | `testing::internal::FormatFileLocation[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa4594](0xa4594.c) | `testing::internal::FormatCompilerIndependentFileLocation[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xa42a0](0xa42a0.c) | `testing::internal::RE::FullMatch` | RE::FullMatch：若正则有效则用 regexec 对整串（^(...)$ 编译版）做完全匹配。 | 已确认（静态）、重点复核 | — |
+| [0xa42e6](0xa42e6.c) | `testing::internal::RE::PartialMatch` | RE::PartialMatch：若正则有效则用 regexec 做子串匹配。 | 已确认（静态）、重点复核 | — |
+| [0xa432c](0xa432c.c) | `testing::internal::RE::Init` | 初始化 POSIX 扩展正则表达式：复制模式串、分别编译整串与子串两个 regex\_t，并断言编译有效。 | 已确认（静态）、重点复核 | — |
+| [0xa44b8](0xa44b8.c) | `testing::internal::FormatFileLocation[abi:cxx11]` | 格式化文件位置文本：空文件名为 "unknown file"，行号非负时追加 ":行号"。 | 已确认（静态）、重点复核 | — |
+| [0xa4594](0xa4594.c) | `testing::internal::FormatCompilerIndependentFileLocation[abi:cxx11]` | 格式化与编译器无关的文件位置文本：空文件名写 "unknown file"，行号非负时追加行号。 | 已确认（静态）、重点复核 | — |
 | [0xa4648](0xa4648.c) | `testing::internal::GTestLog::GTestLog` | 构造 GTestLog 对象。 | 已注释 | — |
 | [0xa471c](0xa471c.c) | `testing::internal::GTestLog::~GTestLog` | 析构 GTestLog 对象。 | 已注释 | — |
-| [0xa476c](0xa476c.c) | `FUN_000a476c` | 功能未能确认；可见对 testing::internal::GTestLog::GTestLog、testing::internal::GTestLog::GetStream 的调用。 | 待确认 | — |
-| [0xa47f8](0xa47f8.c) | `FUN_000a47f8` | 功能未能确认；可见对 CapturedStream 的调用。 | 待确认 | — |
+| [0xa476c](0xa476c.c) | `FUN_000a476c` | 创建输出捕获流：检查独占性后分配 CapturedStream 并保存到全局捕获器指针。 | 已确认（静态）、重点复核 | — |
+| [0xa47f8](0xa47f8.c) | `FUN_000a47f8` | 取走捕获的文本并销毁捕获流对象。 | 已确认（静态）、重点复核 | — |
 | [0xa4834](0xa4834.c) | `testing::internal::CaptureStdout` | 将调用转交给 FUN\_000a476c。 | 已注释 | — |
 | [0xa4858](0xa4858.c) | `testing::internal::CaptureStderr` | 将调用转交给 FUN\_000a476c。 | 已注释 | — |
-| [0xa487c](0xa487c.c) | `testing::internal::GetCapturedStdout[abi:cxx11]` | 功能未能确认；函数体调用了 FUN\_000a47f8。 | 待确认 | — |
-| [0xa48a0](0xa48a0.c) | `testing::internal::GetCapturedStderr[abi:cxx11]` | 功能未能确认；函数体调用了 FUN\_000a47f8。 | 待确认 | — |
-| [0xa48c4](0xa48c4.c) | `testing::internal::GetFileSize` | 功能未能确认；可见对 fseek、ftell 的调用。 | 待确认 | — |
-| [0xa48e6](0xa48e6.c) | `testing::internal::ReadEntireFile[abi:cxx11]` | 功能未能确认；可见对 GetFileSize、operator\_new\_\_ 的调用。 | 待确认 | — |
-| [0xa497a](0xa497a.c) | `testing::internal::GetInjectableArgvs[abi:cxx11]` | 功能未能确认；可见对 GetArgvs\_abi\_cxx11\_、vector 的调用。 | 待确认 | — |
-| [0xa49b4](0xa49b4.c) | `testing::internal::SetInjectableArgvs` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
-| [0xa49fc](0xa49fc.c) | `testing::internal::SetInjectableArgvs` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xa4a54](0xa4a54.c) | `testing::internal::ClearInjectableArgvs` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
-| [0xa4a84](0xa4a84.c) | `FUN_000a4a84` | 功能未能确认；可见对 testing::Message::Message、testing::Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa4b5c](0xa4b5c.c) | `testing::internal::ParseInt32` | 功能未能确认；可见对 strtol、Message::Message 的调用。 | 待确认 | — |
-| [0xa4d38](0xa4d38.c) | `testing::internal::BoolFromGTestEnv` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、posix::GetEnv 的调用。 | 待确认 | — |
-| [0xa4da8](0xa4da8.c) | `testing::internal::Int32FromGTestEnv` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、posix::GetEnv 的调用。 | 待确认 | — |
-| [0xa4eb8](0xa4eb8.c) | `testing::internal::OutputFlagAlsoCheckEnvVar[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa4f64](0xa4f64.c) | `testing::internal::StringFromGTestEnv` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、posix::GetEnv 的调用。 | 待确认 | — |
-| [0xa4fae](0xa4fae.c) | `FUN_000a4fae` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
-| [0xa5030](0xa5030.c) | `FUN_000a5030` | 功能未能确认；检查条件 param\_2 &lt; 0x84。 | 待确认 | — |
+| [0xa487c](0xa487c.c) | `testing::internal::GetCapturedStdout[abi:cxx11]` | 取得并清空标准输出捕获内容。 | 已确认（静态）、重点复核 | — |
+| [0xa48a0](0xa48a0.c) | `testing::internal::GetCapturedStderr[abi:cxx11]` | 取得并清空标准错误捕获内容。 | 已确认（静态）、重点复核 | — |
+| [0xa48c4](0xa48c4.c) | `testing::internal::GetFileSize` | 取得文件大小：fseek 到文件尾后用 ftell 返回偏移量。 | 已确认（静态）、重点复核 | — |
+| [0xa48e6](0xa48e6.c) | `testing::internal::ReadEntireFile[abi:cxx11]` | 读取整个文件内容到 std::string。 | 已确认（静态）、重点复核 | — |
+| [0xa497a](0xa497a.c) | `testing::internal::GetInjectableArgvs[abi:cxx11]` | 取得注入的命令行参数向量；未注入时返回默认 GetArgvs()。 | 已确认（静态）、重点复核 | — |
+| [0xa49b4](0xa49b4.c) | `testing::internal::SetInjectableArgvs` | 接管堆上的注入 argv 向量指针并释放旧向量。 | 已确认（静态）、重点复核 | — |
+| [0xa49fc](0xa49fc.c) | `testing::internal::SetInjectableArgvs` | 按值注入命令行参数：拷贝传入 vector 到堆并交给指针版 SetInjectableArgvs。 | 已确认（静态）、重点复核 | — |
+| [0xa4a54](0xa4a54.c) | `testing::internal::ClearInjectableArgvs` | 清除注入的 argv 向量并释放其内存。 | 已确认（静态）、重点复核 | — |
+| [0xa4a84](0xa4a84.c) | `FUN_000a4a84` | 构造 gtest 环境变量名：以 "gtest\_" 拼接参数名并将全部字符转大写，得到 GTEST\_ 形式变量名。 | 已确认（静态）、重点复核 | — |
+| [0xa4b5c](0xa4b5c.c) | `testing::internal::ParseInt32` | 解析 32 位十进制整数：strtol 后检查整串消耗及 int32 溢出，失败时向 stdout 打印 WARNING 并返回 0。 | 已确认（静态）、重点复核 | — |
+| [0xa4d38](0xa4d38.c) | `testing::internal::BoolFromGTestEnv` | 从 gtest 环境变量读取布尔开关：变量不存在用默认值，存在时按是否等于 "0" 判定，其余值为真。 | 已确认（静态）、重点复核 | — |
+| [0xa4da8](0xa4da8.c) | `testing::internal::Int32FromGTestEnv` | 从 gtest 环境变量读取 32 位整数开关：解析失败时打印默认值提示并回退默认值。 | 已确认（静态）、重点复核 | — |
+| [0xa4eb8](0xa4eb8.c) | `testing::internal::OutputFlagAlsoCheckEnvVar[abi:cxx11]` | 决定测试输出格式：若环境变量 XML\_OUTPUT\_FILE 存在则返回 "xml:"，否则返回空串。 | 已确认（静态）、重点复核 | — |
+| [0xa4f64](0xa4f64.c) | `testing::internal::StringFromGTestEnv` | 从 gtest 环境变量读取字符串开关，未设置时返回默认 C 字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa4fae](0xa4fae.c) | `FUN_000a4fae` | 按十六进制打印一段字节：每字节两位大写 HEX，字节间交替输出 '-' 与 ' '。 | 已确认（静态）、重点复核 | — |
+| [0xa5030](0xa5030.c) | `FUN_000a5030` | 打印对象的字节转储：输出 "&lt;长度&gt;-byte object &lt;HEX...&gt;"，过长时截取首尾并用 " ... " 省略中段。 | 已确认（静态）、重点复核 | — |
 | [0xa50c0](0xa50c0.c) | `testing::internal::PrintBytesInObjectTo` | 将调用转交给 FUN\_000a5030。 | 已注释 | — |
-| [0xa50de](0xa50de.c) | `FUN_000a50de` | 功能未能确认；检查条件 param\_1 == 0x22。 | 待确认 | — |
+| [0xa50de](0xa50de.c) | `FUN_000a50de` | 字符转义输出辅助：双引号输出 \\"，单引号原样输出，其余交给 FUN\_000b6fce 转义。 | 已确认（静态）、重点复核 | — |
 | [0xa5130](0xa5130.c) | `FUN_000a5130` | 返回表达式 &amp;DAT\_000d6828 的值。 | 已注释 | — |
 | [0xa5150](0xa5150.c) | `FUN_000a5150` | 返回表达式 &amp;DAT\_000d6828 的值。 | 已注释 | — |
 | [0xa5170](0xa5170.c) | `FUN_000a5170` | 返回表达式 &amp;DAT\_000d6828 的值。 | 已注释 | — |
 | [0xa5190](0xa5190.c) | `FUN_000a5190` | 返回表达式 &amp;DAT\_000d7720 的值。 | 已注释 | — |
 | [0xa51b0](0xa51b0.c) | `FUN_000a51b0` | 返回表达式 &amp;DAT\_000d7724 的值。 | 已注释 | — |
 | [0xa51cc](0xa51cc.c) | `FUN_000a51cc` | 返回表达式 &amp;DAT\_000d7728 的值。 | 已注释 | — |
-| [0xa51e8](0xa51e8.c) | `FUN_000a51e8` | 功能未能确认；函数体调用了 FUN\_000b71f4、FUN\_000a50de。 | 待确认 | — |
-| [0xa5210](0xa5210.c) | `FUN_000a5210` | 功能未能确认；函数体调用了 FUN\_000b720c、FUN\_000a50de。 | 待确认 | — |
-| [0xa5238](0xa5238.c) | `FUN_000a5238` | 功能未能确认；函数体调用了 FUN\_000b7224、FUN\_000a50de。 | 待确认 | — |
-| [0xa525c](0xa525c.c) | `testing::internal::PrintTo` | 功能未能确认。 | 待确认 | — |
-| [0xa527a](0xa527a.c) | `testing::internal::PrintTo` | 功能未能确认。 | 待确认 | — |
-| [0xa529a](0xa529a.c) | `testing::internal::PrintTo` | 功能未能确认。 | 待确认 | — |
-| [0xa52b4](0xa52b4.c) | `testing::internal::PrintTo` | 功能未能确认；可见对 std::setw 的调用。 | 待确认 | — |
+| [0xa51e8](0xa51e8.c) | `FUN_000a51e8` | char 类型值的转义打印：先经 FUN\_000b71f4 转换再调用字符转义输出。 | 已确认（静态）、重点复核 | — |
+| [0xa5210](0xa5210.c) | `FUN_000a5210` | 16 位字符的转义打印：先经 FUN\_000b720c 扩展码值，再调用字符转义输出。 | 已确认（静态）、重点复核 | — |
+| [0xa5238](0xa5238.c) | `FUN_000a5238` | 32 位字符（wchar/码点）的转义打印：先经 FUN\_000b7224 转换再调用字符转义输出。 | 已确认（静态）、重点复核 | — |
+| [0xa525c](0xa525c.c) | `testing::internal::PrintTo` | PrintTo(unsigned char,ostream\*)：通过 PrintCharAndCodeTo&lt;unsigned char&gt; 输出字符及其码值。 | 已确认（静态）、重点复核 | — |
+| [0xa527a](0xa527a.c) | `testing::internal::PrintTo` | PrintTo(signed char,ostream\*)：通过 PrintCharAndCodeTo&lt;signed char&gt; 输出字符及其码值。 | 已确认（静态）、重点复核 | — |
+| [0xa529a](0xa529a.c) | `testing::internal::PrintTo` | PrintTo(wchar\_t,ostream\*)：通过 PrintCharAndCodeTo&lt;wchar\_t&gt; 输出宽字符及其码值。 | 已确认（静态）、重点复核 | — |
+| [0xa52b4](0xa52b4.c) | `testing::internal::PrintTo` | PrintTo(char32\_t,ostream\*)：以大写十六进制输出 "U+XXXX" 形式的 Unicode 码点。 | 已确认（静态）、重点复核 | — |
 | [0xa5330](0xa5330.c) | `testing::internal::UniversalPrintArray` | 将调用转交给 FUN\_000b723a。 | 已注释 | — |
 | [0xa534e](0xa534e.c) | `testing::internal::UniversalPrintArray` | 将调用转交给 FUN\_000b728c。 | 已注释 | — |
 | [0xa536c](0xa536c.c) | `testing::internal::UniversalPrintArray` | 将调用转交给 FUN\_000b72e4。 | 已注释 | — |
@@ -3667,95 +3667,95 @@
 | [0xa53c2](0xa53c2.c) | `testing::internal::PrintTo` | 将调用转交给 FUN\_000b73f4。 | 已注释 | — |
 | [0xa53dc](0xa53dc.c) | `testing::internal::PrintTo` | 将调用转交给 FUN\_000b7454。 | 已注释 | — |
 | [0xa53f6](0xa53f6.c) | `testing::internal::PrintTo` | 将调用转交给 FUN\_000b74b4。 | 已注释 | — |
-| [0xa5410](0xa5410.c) | `FUN_000a5410` | 功能未能确认；可见对 iscntrl 的调用。 | 待确认 | — |
-| [0xa546a](0xa546a.c) | `FUN_000a546a` | 功能未能确认。 | 待确认 | — |
-| [0xa5494](0xa5494.c) | `FUN_000a5494` | 功能未能确认；函数体调用了 FUN\_000a546a。 | 待确认 | — |
-| [0xa561c](0xa561c.c) | `FUN_000a561c` | 功能未能确认；可见调用方 testing::internal::PrintStringTo。 | 待确认 | — |
-| [0xa5688](0xa5688.c) | `testing::internal::PrintStringTo` | 功能未能确认；可见对 std::\_\_cxx11::string::data、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xa56f4](0xa56f4.c) | `testing::internal::PrintU16StringTo` | 功能未能确认；可见对 std::\_\_cxx11::u16string::data、std::\_\_cxx11::u16string::size 的调用。 | 待确认 | — |
-| [0xa5720](0xa5720.c) | `testing::internal::PrintU32StringTo` | 功能未能确认；可见对 std::\_\_cxx11::u32string::data、std::\_\_cxx11::u32string::size 的调用。 | 待确认 | — |
-| [0xa574c](0xa574c.c) | `testing::internal::PrintWideStringTo` | 功能未能确认；可见对 std::\_\_cxx11::wstring::data、std::\_\_cxx11::wstring::size 的调用。 | 待确认 | — |
-| [0xa5778](0xa5778.c) | `testing::TestPartResult::ExtractSummary[abi:cxx11]` | 功能未能确认；可见对 strstr、allocator 的调用。 | 待确认 | — |
-| [0xa5800](0xa5800.c) | `testing::operator<<` | 功能未能确认；可见对 TestPartResult::file\_name、TestPartResult::line\_number 的调用。 | 待确认 | — |
-| [0xa58ec](0xa58ec.c) | `testing::TestPartResultArray::Append` | 功能未能确认；可见对 push\_back 的调用。 | 待确认 | — |
-| [0xa5908](0xa5908.c) | `testing::TestPartResultArray::GetTestPartResult` | 功能未能确认；可见对 size、internal::posix::Abort 的调用。 | 待确认 | — |
-| [0xa595c](0xa595c.c) | `testing::TestPartResultArray::size` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xa5410](0xa5410.c) | `FUN_000a5410` | 判断字节串前 param\_2 字节是否含有不可打印控制字符（允许 \\t、\\n、\\v、\\f、\\r）。 | 已确认（静态）、重点复核 | — |
+| [0xa546a](0xa546a.c) | `FUN_000a546a` | 判断字节是否为 UTF-8 后续字节（0x80–0xBF）。 | 已确认（静态）、重点复核 | — |
+| [0xa5494](0xa5494.c) | `FUN_000a5494` | 校验字节串是否为合法 UTF-8：按首字节长度检查续字节并约束 E0/ED/F0/F4 的特殊范围。 | 已确认（静态）、重点复核 | — |
+| [0xa561c](0xa561c.c) | `FUN_000a561c` | 如果字符串含有控制字符但整体是合法 UTF-8 文本，则向输出流追加 \\n    As Text: "正文" 形式。 | 已确认（静态）、重点复核 | — |
+| [0xa5688](0xa5688.c) | `testing::internal::PrintStringTo` | PrintStringTo(std::string const&amp;,ostream\*)：输出转义后的字符串，并可能附加其可读正文。 | 已确认（静态）、重点复核 | — |
+| [0xa56f4](0xa56f4.c) | `testing::internal::PrintU16StringTo` | PrintU16StringTo(u16string const&amp;,ostream\*)：按 UTF-16 内容转义打印字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa5720](0xa5720.c) | `testing::internal::PrintU32StringTo` | PrintU32StringTo(u32string const&amp;,ostream\*)：按 UTF-32 内容转义打印字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa574c](0xa574c.c) | `testing::internal::PrintWideStringTo` | PrintWideStringTo(wstring const&amp;,ostream\*)：按宽字符串内容转义打印字符串。 | 已确认（静态）、重点复核 | — |
+| [0xa5778](0xa5778.c) | `testing::TestPartResult::ExtractSummary[abi:cxx11]` | TestPartResult::ExtractSummary：截取失败消息中 "\\nStack trace:\\n" 之前的部分作为摘要，否则返回全文。 | 已确认（静态）、重点复核 | — |
+| [0xa5800](0xa5800.c) | `testing::operator<<` | operator&lt;&lt;(ostream&amp;, TestPartResult const&amp;)：输出 "文件:行号 类型\\n消息" 的测试结果文本。 | 已确认（静态）、重点复核 | — |
+| [0xa58ec](0xa58ec.c) | `testing::TestPartResultArray::Append` | TestPartResultArray::Append：把测试结果副本追加到内部 vector。 | 已确认（静态）、重点复核 | — |
+| [0xa5908](0xa5908.c) | `testing::TestPartResultArray::GetTestPartResult` | TestPartResultArray::GetTestPartResult：按索引返回结果，越界时打印错误并 Abort。 | 已确认（静态）、重点复核 | — |
+| [0xa595c](0xa595c.c) | `testing::TestPartResultArray::size` | TestPartResultArray::size：返回结果向量元素数量。 | 已确认（静态）、重点复核 | — |
 | [0xa5976](0xa5976.c) | `testing::internal::HasNewFatalFailureHelper::HasNewFatalFailureHelper` | 构造 HasNewFatalFailureHelper 对象。 | 已注释 | — |
 | [0xa59d0](0xa59d0.c) | `testing::internal::HasNewFatalFailureHelper::~HasNewFatalFailureHelper` | 析构 HasNewFatalFailureHelper 对象。 | 已注释 | — |
 | [0xa5a14](0xa5a14.c) | `testing::internal::HasNewFatalFailureHelper::~HasNewFatalFailureHelper` | 析构 HasNewFatalFailureHelper 对象。 | 已注释 | — |
-| [0xa5a32](0xa5a32.c) | `testing::internal::HasNewFatalFailureHelper::ReportTestPartResult` | 功能未能确认；可见对 TestPartResult::fatally\_failed 的调用。 | 待确认 | — |
-| [0xa5a6a](0xa5a6a.c) | `FUN_000a5a6a` | 功能未能确认；可见对 testing::internal::IsSpace 的调用。 | 待确认 | — |
-| [0xa5a94](0xa5a94.c) | `FUN_000a5a94` | 功能未能确认；可见对 vector、testing::internal::SkipComma 的调用。 | 待确认 | — |
-| [0xa5b02](0xa5b02.c) | `testing::internal::TypedTestSuitePState::VerifyRegisteredTestNames` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa5e30](0xa5e30.c) | `FUN_000a5e30` | 功能未能确认；可见对 testing::internal::FilePath::FilePath、testing::internal::FilePath::RemoveFileName 的调用。 | 待确认 | — |
-| [0xa5f00](0xa5f00.c) | `FUN_000a5f00` | 功能未能确认；可见对 testing::internal::posix::GetEnv 的调用。 | 待确认 | — |
-| [0xa5f30](0xa5f30.c) | `FUN_000a5f30` | 功能未能确认；可见对 testing::internal::posix::GetEnv、strcmp 的调用。 | 待确认 | — |
-| [0xa5f74](0xa5f74.c) | `testing::internal::Random::Generate` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xa60cc](0xa60cc.c) | `FUN_000a60cc` | 功能未能确认；可见对 testing::internal::GetArgvs\_abi\_cxx11\_、size 的调用。 | 待确认 | — |
-| [0xa6100](0xa6100.c) | `FUN_000a6100` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xa617a](0xa617a.c) | `FUN_000a617a` | 功能未能确认；可见对 testing::TestSuite::should\_run、testing::TestSuite::Passed 的调用。 | 待确认 | — |
-| [0xa61a8](0xa61a8.c) | `FUN_000a61a8` | 功能未能确认；可见对 testing::TestSuite::should\_run、testing::TestSuite::Failed 的调用。 | 待确认 | — |
+| [0xa5a32](0xa5a32.c) | `testing::internal::HasNewFatalFailureHelper::ReportTestPartResult` | HasNewFatalFailureHelper::ReportTestPartResult：若收到致命失败则置位内部标志。 | 已确认（静态）、重点复核 | — |
+| [0xa5a6a](0xa5a6a.c) | `FUN_000a5a6a` | 跳过字符串前导空白：循环 testing::internal::IsSpace 直到非空白并返回指针。 | 已确认（静态）、重点复核 | — |
+| [0xa5a94](0xa5a94.c) | `FUN_000a5a94` | 把逗号分隔字符串拆成 std::string 向量：跳过空白与逗号，去除尾部空格后逐项追加。 | 已确认（静态）、重点复核 | — |
+| [0xa5b02](0xa5b02.c) | `testing::internal::TypedTestSuitePState::VerifyRegisteredTestNames` | TypedTestSuitePState::VerifyRegisteredTestNames：解析注册测试名列表，重复或缺失项报错，并把未注册套件登记为忽略。 | 已确认（静态）、重点复核 | — |
+| [0xa5e30](0xa5e30.c) | `FUN_000a5e30` | 打开写模式输出文件：先递归创建其目录，失败时用 GTestLog 报告 "Unable to open file". | 已确认（静态）、重点复核 | — |
+| [0xa5f00](0xa5f00.c) | `FUN_000a5f00` | 读取 TESTBRIDGE\_TEST\_ONLY 环境变量，未设置时返回空串默认值。 | 已确认（静态）、重点复核 | — |
+| [0xa5f30](0xa5f30.c) | `FUN_000a5f30` | 判断 TESTBRIDGE\_TEST\_RUNNER\_FAIL\_FAST 是否等于 "1"。 | 已确认（静态）、重点复核 | — |
+| [0xa5f74](0xa5f74.c) | `testing::internal::Random::Generate` | Random::Generate(range)：推进线性同余随机数状态并返回 \[0,range) 内的值，同时校验 range 上限。 | 已确认（静态）、重点复核 | — |
+| [0xa60cc](0xa60cc.c) | `FUN_000a60cc` | 判断命令行参数向量是否非空。 | 已确认（静态）、重点复核 | — |
+| [0xa6100](0xa6100.c) | `FUN_000a6100` | 统计测试套件向量中满足成员函数的条目数：按函数指针/虚表偏移调用谓词并累加结果为真数。 | 已确认（静态）、重点复核 | — |
+| [0xa617a](0xa617a.c) | `FUN_000a617a` | 判断测试套件是否已运行且通过。 | 已确认（静态）、重点复核 | — |
+| [0xa61a8](0xa61a8.c) | `FUN_000a61a8` | 判断测试套件是否已运行且失败。 | 已确认（静态）、重点复核 | — |
 | [0xa61d6](0xa61d6.c) | `FUN_000a61d6` | 调用 testing::TestSuite::should\_run 并返回其结果。 | 已注释 | — |
 | [0xa61ee](0xa61ee.c) | `testing::internal::AssertHelper::AssertHelper` | 构造 AssertHelper 对象。 | 已注释 | — |
 | [0xa6224](0xa6224.c) | `testing::internal::AssertHelper::~AssertHelper` | 析构 AssertHelper 对象。 | 已注释 | — |
 | [0xa6252](0xa6252.c) | `testing::internal::AssertHelper::operator=` | AssertHelper：执行赋值操作。 | 已注释 | — |
-| [0xa62da](0xa62da.c) | `FUN_000a62da` | 功能未能确认；可见对 testing::Test::Test、testing::internal::CodeLocation::CodeLocation 的调用。 | 待确认 | — |
-| [0xa6334](0xa6334.c) | `FUN_000a6334` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、testing::internal::AssertHelper::AssertHelper 的调用。 | 待确认 | — |
-| [0xa63e0](0xa63e0.c) | `testing::internal::GetIgnoredParameterizedTestSuites[abi:cxx11]` | 功能未能确认；可见对 UnitTest::GetInstance、UnitTest::impl 的调用。 | 待确认 | — |
+| [0xa62da](0xa62da.c) | `FUN_000a62da` | 构造 gtest 测试用例对象：初始化 Test 基类与 vtable，复制 CodeLocation、名称字符串并保存布尔标志。 | 已确认（静态）、重点复核 | — |
+| [0xa6334](0xa6334.c) | `FUN_000a6334` | 输出测试对象名称：根据标志把名称写入 std::cout，或以 AssertHelper 发出致命失败消息。 | 已确认（静态）、重点复核 | — |
+| [0xa63e0](0xa63e0.c) | `testing::internal::GetIgnoredParameterizedTestSuites[abi:cxx11]` | 取得被忽略的参数化测试套件名称集合。 | 已确认（静态）、重点复核 | — |
 | [0xa63fe](0xa63fe.c) | `testing::internal::MarkAsIgnored::MarkAsIgnored` | 构造 MarkAsIgnored 对象。 | 已注释 | — |
-| [0xa6456](0xa6456.c) | `FUN_000a6456` | 功能未能确认；可见对 std::\_\_cxx11::string::string、string 的调用。 | 待确认 | — |
-| [0xa649e](0xa649e.c) | `FUN_000a649e` | 功能未能确认；可见对 CodeLocation、string 的调用。 | 待确认 | — |
-| [0xa64c2](0xa64c2.c) | `FUN_000a64c2` | 功能未能确认；可见对 std::\_\_cxx11::string::string、testing::internal::CodeLocation::CodeLocation 的调用。 | 待确认 | — |
-| [0xa64f4](0xa64f4.c) | `testing::internal::InsertSyntheticTestCase` | 功能未能确认；可见对 GetIgnoredParameterizedTestSuites\_abi\_cxx11\_、find 的调用。 | 待确认 | — |
-| [0xa66e4](0xa66e4.c) | `testing::internal::RegisterTypeParameterizedTestSuite` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::type\_parameterized\_test\_registry 的调用。 | 待确认 | — |
-| [0xa6728](0xa6728.c) | `testing::internal::RegisterTypeParameterizedTestSuiteInstantiation` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::type\_parameterized\_test\_registry 的调用。 | 待确认 | — |
-| [0xa674e](0xa674e.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::RegisterTestSuite` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa67d4](0xa67d4.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::RegisterInstantiation` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa68b4](0xa68b4.c) | `FUN_000a68b4` | 功能未能确认；可见对 std::\_\_cxx11::string::string、string 的调用。 | 待确认 | — |
-| [0xa68fc](0xa68fc.c) | `FUN_000a68fc` | 功能未能确认；可见对 pair、string 的调用。 | 待确认 | — |
-| [0xa6920](0xa6920.c) | `FUN_000a6920` | 功能未能确认；可见对 std::\_\_cxx11::string::string、pair 的调用。 | 待确认 | — |
-| [0xa6952](0xa6952.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::CheckForInstantiations` | 功能未能确认；可见对 GetIgnoredParameterizedTestSuites\_abi\_cxx11\_、begin 的调用。 | 待确认 | — |
-| [0xa6b30](0xa6b30.c) | `testing::internal::GetArgvs[abi:cxx11]` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
-| [0xa6b50](0xa6b50.c) | `testing::internal::GetCurrentExecutableName` | 功能未能确认；可见对 FilePath::FilePath、GetArgvs\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xa6bcc](0xa6bcc.c) | `testing::internal::UnitTestOptions::GetOutputFormat[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa6c7c](0xa6c7c.c) | `testing::internal::UnitTestOptions::GetAbsolutePathToOutputFile[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xa6ff8](0xa6ff8.c) | `FUN_000a6ff8` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xa70c4](0xa70c4.c) | `FUN_000a70c4` | 功能未能确认。 | 待确认 | — |
-| [0xa70ee](0xa70ee.c) | `FUN_000a70ee` | 功能未能确认；可见对 std::\_\_cxx11::string::begin、std::\_\_cxx11::string::end 的调用。 | 待确认 | — |
-| [0xa711a](0xa711a.c) | `FUN_000a711a` | 功能未能确认；可见对 vector、unordered\_set 的调用。 | 待确认 | — |
-| [0xa7220](0xa7220.c) | `FUN_000a7220` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xa725c](0xa725c.c) | `FUN_000a725c` | 功能未能确认；可见对 count、begin 的调用。 | 待确认 | — |
-| [0xa72aa](0xa72aa.c) | `FUN_000a72aa` | 功能未能确认；可见对 vector、unordered\_set 的调用。 | 待确认 | — |
-| [0xa72ce](0xa72ce.c) | `FUN_000a72ce` | 功能未能确认；可见对 unordered\_set、vector 的调用。 | 待确认 | — |
-| [0xa72f2](0xa72f2.c) | `FUN_000a72f2` | 功能未能确认。 | 待确认 | — |
-| [0xa7324](0xa7324.c) | `FUN_000a7324` | 功能未能确认；可见对 vector、testing::internal::SplitString 的调用。 | 待确认 | — |
-| [0xa7514](0xa7514.c) | `FUN_000a7514` | 功能未能确认；可见对 string 的调用。 | 待确认 | — |
-| [0xa7574](0xa7574.c) | `FUN_000a7574` | 功能未能确认；函数体调用了 FUN\_000a725c。 | 待确认 | — |
-| [0xa75b4](0xa75b4.c) | `testing::internal::UnitTestOptions::MatchesFilter` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xa7622](0xa7622.c) | `FUN_000a7622` | 功能未能确认；可见调用方 testing::internal::UnitTestOptions::FilterMatchesTest。 | 待确认 | — |
-| [0xa7646](0xa7646.c) | `testing::internal::UnitTestOptions::FilterMatchesTest` | 功能未能确认；函数体调用了 FUN\_000a7324、FUN\_000a7514。 | 待确认 | — |
+| [0xa6456](0xa6456.c) | `FUN_000a6456` | 分配并构造一个测试套件记录对象（复制名称和 CodeLocation，设置标志为 1）。 | 已确认（静态）、重点复核 | — |
+| [0xa649e](0xa649e.c) | `FUN_000a649e` | 析构套件记录对象的 CodeLocation 与名称成员并返回原地对象。 | 已确认（静态）、重点复核 | — |
+| [0xa64c2](0xa64c2.c) | `FUN_000a64c2` | 拷贝构造套件记录对象（复制名称字符串与 CodeLocation）。 | 已确认（静态）、重点复核 | — |
+| [0xa64f4](0xa64f4.c) | `testing::internal::InsertSyntheticTestCase` | InsertSyntheticTestCase：对未忽略的参数化测试套件注册一个合成测试用例，并报告未实例化套件名称。 | 已确认（静态）、重点复核 | — |
+| [0xa66e4](0xa66e4.c) | `testing::internal::RegisterTypeParameterizedTestSuite` | 注册类型参数化测试套件：向 UnitTestImpl::type\_parameterized\_test\_registry 登记套件与位置。 | 已确认（静态）、重点复核 | — |
+| [0xa6728](0xa6728.c) | `testing::internal::RegisterTypeParameterizedTestSuiteInstantiation` | 登记类型参数化测试套件的实例化名称。 | 已确认（静态）、重点复核 | — |
+| [0xa674e](0xa674e.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::RegisterTestSuite` | TypeParameterizedTestSuiteRegistry::RegisterTestSuite：在套件表中查找或插入对应 TypeParameterizedTestSuiteInfo。 | 已确认（静态）、重点复核 | — |
+| [0xa67d4](0xa67d4.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::RegisterInstantiation` | TypeParameterizedTestSuiteRegistry::RegisterInstantiation：在套件表中查找并记录其实例化标志，未知套件时写日志。 | 已确认（静态）、重点复核 | — |
+| [0xa68b4](0xa68b4.c) | `FUN_000a68b4` | 分配并构造第二个测试套件记录对象（位置信息取自 param\_1+0x30）。 | 已确认（静态）、重点复核 | — |
+| [0xa68fc](0xa68fc.c) | `FUN_000a68fc` | 析构类型参数化测试套件记录中的 pair 与字符串成员并返回原地对象。 | 已确认（静态）、重点复核 | — |
+| [0xa6920](0xa6920.c) | `FUN_000a6920` | 拷贝构造类型参数化测试套件记录对象（字符串与 pair 成员）。 | 已确认（静态）、重点复核 | — |
+| [0xa6952](0xa6952.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::CheckForInstantiations` | TypeParameterizedTestSuiteRegistry::CheckForInstantiations：遍历所有类型参数化套件，对其未实例化的套件生成合成失败测试。 | 已确认（静态）、重点复核 | — |
+| [0xa6b30](0xa6b30.c) | `testing::internal::GetArgvs[abi:cxx11]` | 返回进程命令行参数向量。 | 已确认（静态）、重点复核 | — |
+| [0xa6b50](0xa6b50.c) | `testing::internal::GetCurrentExecutableName` | 取得当前可执行文件名：取 argv\[0\] 去掉目录部分。 | 已确认（静态）、重点复核 | — |
+| [0xa6bcc](0xa6bcc.c) | `testing::internal::UnitTestOptions::GetOutputFormat[abi:cxx11]` | UnitTestOptions::GetOutputFormat：从 --gtest\_output 值中取冒号前的格式名。 | 已确认（静态）、重点复核 | — |
+| [0xa6c7c](0xa6c7c.c) | `testing::internal::UnitTestOptions::GetAbsolutePathToOutputFile[abi:cxx11]` | UnitTestOptions::GetAbsolutePathToOutputFile：依据 --gtest\_output 与工作目录生成输出文件绝对路径。 | 已确认（静态）、重点复核 | — |
+| [0xa6ff8](0xa6ff8.c) | `FUN_000a6ff8` | 通配符匹配实现：以 '\*'（任意串）和 '?'（单字符）匹配模式与字符串，支持星号回溯。 | 已确认（静态）、重点复核 | — |
+| [0xa70c4](0xa70c4.c) | `FUN_000a70c4` | 判断字符是否为通配符 '?' 或 '\*'。 | 已确认（静态）、重点复核 | — |
+| [0xa70ee](0xa70ee.c) | `FUN_000a70ee` | 过滤模式分组谓词：对字符串区间调用 FUN\_000b7b20 判断其是否为正/负过滤项。 | 已确认（静态）、重点复核 | — |
+| [0xa711a](0xa711a.c) | `FUN_000a711a` | 解析过滤表达式：按 ':' 拆分后用 partition 分为正向 vector 与负向 unordered\_set 并存入输出结构。 | 已确认（静态）、重点复核 | — |
+| [0xa7220](0xa7220.c) | `FUN_000a7220` | 按当前过滤对象判断名称是否匹配：拼接字符串范围后调用通配符匹配。 | 已确认（静态）、重点复核 | — |
+| [0xa725c](0xa725c.c) | `FUN_000a725c` | 在过滤对象中查找名称：先查负向 unordered\_set，未命中则在正向 vector 中匹配。 | 已确认（静态）、重点复核 | — |
+| [0xa72aa](0xa72aa.c) | `FUN_000a72aa` | 构造过滤器对象：初始化正向 vector 与负向 unordered\_set 成员。 | 已确认（静态）、重点复核 | — |
+| [0xa72ce](0xa72ce.c) | `FUN_000a72ce` | 析构过滤器对象：销毁负向 unordered\_set 与正向 vector。 | 已确认（静态）、重点复核 | — |
+| [0xa72f2](0xa72f2.c) | `FUN_000a72f2` | 复制赋值过滤器对象：复制正向 vector 与负向 unordered\_set。 | 已确认（静态）、重点复核 | — |
+| [0xa7324](0xa7324.c) | `FUN_000a7324` | 解析测试过滤器：按 '-' 拆分出正向与负向模式串，为负向部分把后续项用 '@' 拼接成完整模式。 | 已确认（静态）、重点复核 | — |
+| [0xa7514](0xa7514.c) | `FUN_000a7514` | 判断过滤对象是否匹配名称：把过滤串追加到名称后再调用匹配检查。 | 已确认（静态）、重点复核 | — |
+| [0xa7574](0xa7574.c) | `FUN_000a7574` | 判定名称是否命中正向且未命中负向过滤列表。 | 已确认（静态）、重点复核 | — |
+| [0xa75b4](0xa75b4.c) | `testing::internal::UnitTestOptions::MatchesFilter` | UnitTestOptions::MatchesFilter：构造过滤器对象并判断名称是否匹配给定过滤表达式。 | 已确认（静态）、重点复核 | — |
+| [0xa7622](0xa7622.c) | `FUN_000a7622` | 析构过滤器对象（调用 FUN\_000a72ce 销毁负向与正向成员）并返回原对象。 | 已确认（静态）、重点复核 | — |
+| [0xa7646](0xa7646.c) | `testing::internal::UnitTestOptions::FilterMatchesTest` | UnitTestOptions::FilterMatchesTest：解析 --gtest\_filter 并判断测试套件名与测试名组合是否匹配。 | 已确认（静态）、重点复核 | — |
 | [0xa7694](0xa7694.c) | `testing::ScopedFakeTestPartResultReporter::ScopedFakeTestPartResultReporter` | 构造 ScopedFakeTestPartResultReporter 对象。 | 已注释 | — |
 | [0xa76dc](0xa76dc.c) | `testing::ScopedFakeTestPartResultReporter::ScopedFakeTestPartResultReporter` | 构造 ScopedFakeTestPartResultReporter 对象。 | 已注释 | — |
-| [0xa7724](0xa7724.c) | `testing::ScopedFakeTestPartResultReporter::Init` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::GetGlobalTestPartResultReporter 的调用。 | 待确认 | — |
+| [0xa7724](0xa7724.c) | `testing::ScopedFakeTestPartResultReporter::Init` | ScopedFakeTestPartResultReporter::Init：保存并替换当前的作用域测试结果报告器。 | 已确认（静态）、重点复核 | — |
 | [0xa7770](0xa7770.c) | `testing::ScopedFakeTestPartResultReporter::~ScopedFakeTestPartResultReporter` | 析构 ScopedFakeTestPartResultReporter 对象。 | 已注释 | — |
 | [0xa77cc](0xa77cc.c) | `testing::ScopedFakeTestPartResultReporter::~ScopedFakeTestPartResultReporter` | 析构 ScopedFakeTestPartResultReporter 对象。 | 已注释 | — |
 | [0xa77ea](0xa77ea.c) | `testing::ScopedFakeTestPartResultReporter::ReportTestPartResult` | 将调用转交给 TestPartResultArray::Append。 | 已注释 | — |
-| [0xa7808](0xa7808.c) | `testing::internal::GetTestTypeId` | 功能未能确认。 | 待确认 | — |
-| [0xa7816](0xa7816.c) | `FUN_000a7816` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xa7808](0xa7808.c) | `testing::internal::GetTestTypeId` | 返回 testing::Test 的静态类型标识。 | 已确认（静态）、重点复核 | — |
+| [0xa7816](0xa7816.c) | `FUN_000a7816` | 构造测试结果匹配断言：核验 TestPartResultArray 数量与期望类型，并检查消息是否包含指定子串，生成 AssertionResult。 | 已确认（静态）、重点复核 | — |
 | [0xa7adc](0xa7adc.c) | `testing::internal::SingleFailureChecker::SingleFailureChecker` | 构造 SingleFailureChecker 对象。 | 已注释 | — |
 | [0xa7b0c](0xa7b0c.c) | `testing::internal::SingleFailureChecker::~SingleFailureChecker` | 析构 SingleFailureChecker 对象。 | 已注释 | — |
 | [0xa7bc8](0xa7bc8.c) | `testing::internal::DefaultGlobalTestPartResultReporter::DefaultGlobalTestPartResultReporter` | 构造 DefaultGlobalTestPartResultReporter 对象。 | 已注释 | — |
-| [0xa7c04](0xa7c04.c) | `testing::internal::DefaultGlobalTestPartResultReporter::ReportTestPartResult` | 功能未能确认；可见对 UnitTestImpl::current\_test\_result、TestResult::AddTestPartResult 的调用。 | 待确认 | — |
+| [0xa7c04](0xa7c04.c) | `testing::internal::DefaultGlobalTestPartResultReporter::ReportTestPartResult` | DefaultGlobalTestPartResultReporter::ReportTestPartResult：把测试结果加入当前 TestResult 并转发给监听器 repeater。 | 已确认（静态）、重点复核 | — |
 | [0xa7c4a](0xa7c4a.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::DefaultPerThreadTestPartResultReporter` | 构造 DefaultPerThreadTestPartResultReporter 对象。 | 已注释 | — |
-| [0xa7c84](0xa7c84.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::ReportTestPartResult` | 功能未能确认；可见对 UnitTestImpl::GetGlobalTestPartResultReporter 的调用。 | 待确认 | — |
-| [0xa7cae](0xa7cae.c) | `testing::internal::UnitTestImpl::GetGlobalTestPartResultReporter` | 功能未能确认；可见对 GTestMutexLock::GTestMutexLock、GTestMutexLock 的调用。 | 待确认 | — |
-| [0xa7ce0](0xa7ce0.c) | `testing::internal::UnitTestImpl::SetGlobalTestPartResultReporter` | 功能未能确认；可见对 GTestMutexLock::GTestMutexLock、GTestMutexLock 的调用。 | 待确认 | — |
-| [0xa7d14](0xa7d14.c) | `testing::internal::UnitTestImpl::GetTestPartResultReporterForCurrentThread` | 功能未能确认；可见对 get 的调用。 | 待确认 | — |
-| [0xa7d32](0xa7d32.c) | `testing::internal::UnitTestImpl::SetTestPartResultReporterForCurrentThread` | 功能未能确认；可见对 set 的调用。 | 待确认 | — |
-| [0xa7d52](0xa7d52.c) | `testing::internal::UnitTestImpl::successful_test_suite_count` | 功能未能确认。 | 待确认 | — |
-| [0xa7d78](0xa7d78.c) | `testing::internal::UnitTestImpl::failed_test_suite_count` | 功能未能确认。 | 待确认 | — |
-| [0xa7da0](0xa7da0.c) | `testing::internal::UnitTestImpl::total_test_suite_count` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xa7dbc](0xa7dbc.c) | `testing::internal::UnitTestImpl::test_suite_to_run_count` | 功能未能确认。 | 待确认 | — |
+| [0xa7c84](0xa7c84.c) | `testing::internal::DefaultPerThreadTestPartResultReporter::ReportTestPartResult` | DefaultPerThreadTestPartResultReporter::ReportTestPartResult：把结果转发给当前全局测试结果报告器。 | 已确认（静态）、重点复核 | — |
+| [0xa7cae](0xa7cae.c) | `testing::internal::UnitTestImpl::GetGlobalTestPartResultReporter` | UnitTestImpl::GetGlobalTestPartResultReporter：在互斥锁保护下返回当前全局报告器。 | 已确认（静态）、重点复核 | — |
+| [0xa7ce0](0xa7ce0.c) | `testing::internal::UnitTestImpl::SetGlobalTestPartResultReporter` | UnitTestImpl::SetGlobalTestPartResultReporter：在互斥锁保护下替换全局报告器。 | 已确认（静态）、重点复核 | — |
+| [0xa7d14](0xa7d14.c) | `testing::internal::UnitTestImpl::GetTestPartResultReporterForCurrentThread` | UnitTestImpl::GetTestPartResultReporterForCurrentThread：返回当前线程绑定的结果报告器。 | 已确认（静态）、重点复核 | — |
+| [0xa7d32](0xa7d32.c) | `testing::internal::UnitTestImpl::SetTestPartResultReporterForCurrentThread` | UnitTestImpl::SetTestPartResultReporterForCurrentThread：替换当前线程绑定的结果报告器。 | 已确认（静态）、重点复核 | — |
+| [0xa7d52](0xa7d52.c) | `testing::internal::UnitTestImpl::successful_test_suite_count` | 统计运行且通过的测试套件数量。 | 已确认（静态）、重点复核 | — |
+| [0xa7d78](0xa7d78.c) | `testing::internal::UnitTestImpl::failed_test_suite_count` | 统计运行且失败的测试套件数量。 | 已确认（静态）、重点复核 | — |
+| [0xa7da0](0xa7da0.c) | `testing::internal::UnitTestImpl::total_test_suite_count` | 返回测试套件总数（test\_suites 向量大小）。 | 已确认（静态）、重点复核 | — |
+| [0xa7dbc](0xa7dbc.c) | `testing::internal::UnitTestImpl::test_suite_to_run_count` | 统计计划运行的测试套件数量。 | 已确认（静态）、重点复核 | — |
 | [0xa7de4](0xa7de4.c) | `testing::internal::UnitTestImpl::successful_test_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
 | [0xa7e20](0xa7e20.c) | `testing::internal::UnitTestImpl::skipped_test_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
 | [0xa7e5c](0xa7e5c.c) | `testing::internal::UnitTestImpl::failed_test_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
@@ -3764,381 +3764,381 @@
 | [0xa7f10](0xa7f10.c) | `testing::internal::UnitTestImpl::reportable_test_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
 | [0xa7f4c](0xa7f4c.c) | `testing::internal::UnitTestImpl::total_test_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
 | [0xa7f88](0xa7f88.c) | `testing::internal::UnitTestImpl::test_to_run_count` | 调用 FUN\_000a6100 并返回其结果。 | 已注释 | — |
-| [0xa7fc4](0xa7fc4.c) | `testing::internal::UnitTestImpl::CurrentOsStackTraceExceptTop[abi:cxx11]` | 功能未能确认；可见对 os\_stack\_trace\_getter 的调用。 | 待确认 | — |
-| [0xa8000](0xa8000.c) | `testing::internal::GetTimeInMillis` | 功能未能确认；可见对 std::chrono::\_V2::system\_clock::now、std::chrono::\_V2::system\_clock::from\_time\_t 的调用。 | 待确认 | — |
-| [0xa8052](0xa8052.c) | `testing::internal::String::CStringEquals` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0xa8096](0xa8096.c) | `FUN_000a8096` | 功能未能确认；可见对 testing::internal::WideStringToUtf8\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0xa812c](0xa812c.c) | `testing::internal::SplitString` | 功能未能确认；可见对 vector、AlwaysTrue 的调用。 | 待确认 | — |
+| [0xa7fc4](0xa7fc4.c) | `testing::internal::UnitTestImpl::CurrentOsStackTraceExceptTop[abi:cxx11]` | UnitTestImpl::CurrentOsStackTraceExceptTop：通过栈跟踪获取器生成当前调用栈文本（跳过顶部若干帧）。 | 已确认（静态）、重点复核 | — |
+| [0xa8000](0xa8000.c) | `testing::internal::GetTimeInMillis` | 取得当前系统时间对应的毫秒数。 | 已确认（静态）、重点复核 | — |
+| [0xa8052](0xa8052.c) | `testing::internal::String::CStringEquals` | 判断两个 C 字符串是否相等（空指针视为相等，否则 strcmp==0）。 | 已确认（静态）、重点复核 | — |
+| [0xa8096](0xa8096.c) | `FUN_000a8096` | 打印宽字符序列（Message 追加）：连续非零宽字符段调用 WideStringToUtf8 转码，遇到 0 写入 NUL 字符。 | 已确认（静态）、重点复核 | — |
+| [0xa812c](0xa812c.c) | `testing::internal::SplitString` | SplitString：按分隔符把字符串拆成子串向量，支持空分隔符/特殊分隔语义。 | 已确认（静态）、重点复核 | — |
 | [0xa81e6](0xa81e6.c) | `testing::Message::Message` | 构造 Message 对象。 | 已注释 | — |
-| [0xa8230](0xa8230.c) | `testing::Message::operator<<` | 功能未能确认；可见对 internal::String::ShowWideCString\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0xa8268](0xa8268.c) | `testing::Message::operator<<` | 功能未能确认；可见对 internal::String::ShowWideCString\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0xa82a0](0xa82a0.c) | `testing::Message::operator<<` | 功能未能确认；可见对 std::\_\_cxx11::wstring::c\_str、std::\_\_cxx11::wstring::length 的调用。 | 待确认 | — |
-| [0xa82ce](0xa82ce.c) | `testing::Message::GetString[abi:cxx11]` | 功能未能确认；可见对 get、internal::StringStreamToString 的调用。 | 待确认 | — |
-| [0xa82f4](0xa82f4.c) | `testing::internal::edit_distance::CalculateOptimalEdits` | 功能未能确认；可见对 size、allocator 的调用。 | 待确认 | — |
-| [0xa8808](0xa8808.c) | `FUN_000a8808` | 功能未能确认；可见对 find、end 的调用。 | 待确认 | — |
-| [0xa8876](0xa8876.c) | `FUN_000a8876` | 功能未能确认；可见对 map 的调用。 | 待确认 | — |
-| [0xa8890](0xa8890.c) | `FUN_000a8890` | 功能未能确认；可见对 map 的调用。 | 待确认 | — |
-| [0xa88aa](0xa88aa.c) | `testing::internal::edit_distance::CalculateOptimalEdits` | 功能未能确认；可见对 vector、size 的调用。 | 待确认 | — |
-| [0xa89a8](0xa89a8.c) | `FUN_000a89a8` | 功能未能确认；可见对 list 的调用。 | 待确认 | — |
-| [0xa89fa](0xa89fa.c) | `FUN_000a89fa` | 功能未能确认；可见对 push\_back 的调用。 | 待确认 | — |
-| [0xa8ac4](0xa8ac4.c) | `FUN_000a8ac4` | 功能未能确认；可见对 begin、\_List\_const\_iterator 的调用。 | 待确认 | — |
-| [0xa8b84](0xa8b84.c) | `FUN_000a8b84` | 功能未能确认；可见调用方 testing::internal::edit\_distance::CreateUnifiedDiff。 | 待确认 | — |
-| [0xa8bae](0xa8bae.c) | `FUN_000a8bae` | 功能未能确认；可见对 end、\_List\_const\_iterator 的调用。 | 待确认 | — |
-| [0xa8c22](0xa8c22.c) | `FUN_000a8c22` | 功能未能确认；检查条件 param\_1\[3\] != 0。 | 待确认 | — |
-| [0xa8d04](0xa8d04.c) | `FUN_000a8d04` | 功能未能确认；可见对 list 的调用。 | 待确认 | — |
-| [0xa8d34](0xa8d34.c) | `testing::internal::edit_distance::CreateUnifiedDiff` | 功能未能确认；可见对 CalculateOptimalEdits、std::\_\_cxx11::stringstream::stringstream 的调用。 | 待确认 | — |
-| [0xa90e6](0xa90e6.c) | `FUN_000a90e6` | 功能未能确认；可见对 vector、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xa9202](0xa9202.c) | `testing::internal::EqFailure` | 功能未能确认；可见对 Message::Message、std::\_\_cxx11::string::empty 的调用。 | 待确认 | — |
-| [0xa93ec](0xa93ec.c) | `testing::internal::GetBoolAssertionFailureMessage[abi:cxx11]` | 功能未能确认；可见对 AssertionResult::message、Message::Message 的调用。 | 待确认 | — |
-| [0xa94cc](0xa94cc.c) | `testing::internal::DoubleNearPredFormat` | 功能未能确认；可见对 ABS、infinity 的调用。 | 待确认 | — |
-| [0xa98b4](0xa98b4.c) | `testing::FloatLE` | 功能未能确认。 | 待确认 | — |
-| [0xa98e4](0xa98e4.c) | `testing::DoubleLE` | 功能未能确认。 | 待确认 | — |
-| [0xa9914](0xa9914.c) | `testing::internal::CmpHelperSTREQ` | 功能未能确认；可见对 String::CStringEquals、EqFailure 的调用。 | 待确认 | — |
-| [0xa9990](0xa9990.c) | `testing::internal::CmpHelperSTRCASEEQ` | 功能未能确认；可见对 String::CaseInsensitiveCStringEquals、EqFailure 的调用。 | 待确认 | — |
-| [0xa9a0c](0xa9a0c.c) | `testing::internal::CmpHelperSTRNE` | 功能未能确认；可见对 String::CStringEquals、AssertionFailure 的调用。 | 待确认 | — |
-| [0xa9af0](0xa9af0.c) | `testing::internal::CmpHelperSTRCASENE` | 功能未能确认；可见对 String::CaseInsensitiveCStringEquals、AssertionFailure 的调用。 | 待确认 | — |
-| [0xa9bd4](0xa9bd4.c) | `FUN_000a9bd4` | 功能未能确认；可见查找子串的操作。 | 待确认 | — |
-| [0xa9c16](0xa9c16.c) | `FUN_000a9c16` | 功能未能确认；可见对 wcsstr 的调用。 | 待确认 | — |
-| [0xa9c58](0xa9c58.c) | `testing::IsSubstring` | 功能未能确认；函数体调用了 FUN\_000b7b6c。 | 待确认 | — |
-| [0xa9c84](0xa9c84.c) | `testing::IsSubstring` | 功能未能确认；函数体调用了 FUN\_000b7cf4。 | 待确认 | — |
-| [0xa9cb0](0xa9cb0.c) | `testing::IsNotSubstring` | 功能未能确认；函数体调用了 FUN\_000b7b6c。 | 待确认 | — |
-| [0xa9cdc](0xa9cdc.c) | `testing::IsNotSubstring` | 功能未能确认；函数体调用了 FUN\_000b7cf4。 | 待确认 | — |
-| [0xa9d08](0xa9d08.c) | `testing::IsSubstring` | 功能未能确认；函数体调用了 FUN\_000b7e7c。 | 待确认 | — |
-| [0xa9d32](0xa9d32.c) | `testing::IsNotSubstring` | 功能未能确认；函数体调用了 FUN\_000b7e7c。 | 待确认 | — |
-| [0xa9d5c](0xa9d5c.c) | `testing::IsSubstring` | 功能未能确认；函数体调用了 FUN\_000b7ffc。 | 待确认 | — |
-| [0xa9d86](0xa9d86.c) | `testing::IsNotSubstring` | 功能未能确认；函数体调用了 FUN\_000b7ffc。 | 待确认 | — |
-| [0xa9db0](0xa9db0.c) | `testing::internal::CodePointToUtf8[abi:cxx11]` | 功能未能确认；可见对 ChopLowBits、allocator 的调用。 | 待确认 | — |
-| [0xa9f18](0xa9f18.c) | `testing::internal::WideStringToUtf8[abi:cxx11]` | 功能未能确认；可见对 wcslen、std::\_\_cxx11::stringstream::stringstream 的调用。 | 待确认 | — |
-| [0xaa038](0xaa038.c) | `testing::internal::String::ShowWideCString[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xaa08c](0xaa08c.c) | `testing::internal::String::WideCStringEquals` | 功能未能确认；可见对 wcscmp 的调用。 | 待确认 | — |
-| [0xaa0d0](0xaa0d0.c) | `testing::internal::CmpHelperSTREQ` | 功能未能确认；可见对 String::WideCStringEquals、EqFailure 的调用。 | 待确认 | — |
-| [0xaa14c](0xaa14c.c) | `testing::internal::CmpHelperSTRNE` | 功能未能确认；可见对 String::WideCStringEquals、AssertionFailure 的调用。 | 待确认 | — |
-| [0xaa254](0xaa254.c) | `testing::internal::String::CaseInsensitiveCStringEquals` | 功能未能确认；可见对 posix::StrCaseCmp 的调用。 | 待确认 | — |
-| [0xaa298](0xaa298.c) | `testing::internal::String::CaseInsensitiveWideCStringEquals` | 功能未能确认；可见对 wcscasecmp 的调用。 | 待确认 | — |
-| [0xaa2dc](0xaa2dc.c) | `testing::internal::String::EndsWithCaseInsensitive` | 功能未能确认；可见对 std::\_\_cxx11::string::length、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xaa332](0xaa332.c) | `testing::internal::String::FormatIntWidth2[abi:cxx11]` | 功能未能确认；可见对 FormatIntWidthN\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xaa350](0xaa350.c) | `testing::internal::String::FormatIntWidthN[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、std::setw 的调用。 | 待确认 | — |
-| [0xaa3ba](0xaa3ba.c) | `testing::internal::String::FormatHexUInt32[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、std::\_\_cxx11::stringstream::str 的调用。 | 待确认 | — |
-| [0xaa42c](0xaa42c.c) | `testing::internal::String::FormatHexInt[abi:cxx11]` | 功能未能确认；可见对 FormatHexUInt32\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xaa44a](0xaa44a.c) | `testing::internal::String::FormatByte[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、std::setw 的调用。 | 待确认 | — |
-| [0xaa4e4](0xaa4e4.c) | `testing::internal::StringStreamToString` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::str、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xaa57c](0xaa57c.c) | `testing::internal::AppendUserMessage` | 功能未能确认；可见对 Message::GetString\_abi\_cxx11\_、std::\_\_cxx11::string::empty 的调用。 | 待确认 | — |
+| [0xa8230](0xa8230.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(wchar\_t const\*)：把宽字符串经 ShowWideCString 转为可见文本后写入消息。 | 已确认（静态）、重点复核 | — |
+| [0xa8268](0xa8268.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(wchar\_t\*)：把可修改宽字符串经 ShowWideCString 转为可见文本后写入消息。 | 已确认（静态）、重点复核 | — |
+| [0xa82a0](0xa82a0.c) | `testing::Message::operator<<` | testing::Message::operator&lt;&lt;(wstring const&amp;)：把宽字符串按长度逐段转 UTF-8 后写入消息。 | 已确认（静态）、重点复核 | — |
+| [0xa82ce](0xa82ce.c) | `testing::Message::GetString[abi:cxx11]` | testing::Message::GetString：取内部 stringstream 内容转成 std::string。 | 已确认（静态）、重点复核 | — |
+| [0xa82f4](0xa82f4.c) | `testing::internal::edit_distance::CalculateOptimalEdits` | edit\_distance::CalculateOptimalEdits(vector&lt;unsigned int&gt;,vector&lt;unsigned int&gt;)：用动态规划计算两整数序列的编辑距离并回溯生成编辑操作序列。 | 已确认（静态）、重点复核 | — |
+| [0xa8808](0xa8808.c) | `FUN_000a8808` | 在 map&lt;string,unsigned int&gt; 中取已存在值，不存在时以当前 size 作为新值插入并返回。 | 已确认（静态）、重点复核 | — |
+| [0xa8876](0xa8876.c) | `FUN_000a8876` | 构造 map&lt;string,unsigned int&gt; 对象。 | 已确认（静态）、重点复核 | — |
+| [0xa8890](0xa8890.c) | `FUN_000a8890` | 析构 map&lt;string,unsigned int&gt; 对象并返回 this。 | 已确认（静态）、重点复核 | — |
+| [0xa88aa](0xa88aa.c) | `testing::internal::edit_distance::CalculateOptimalEdits` | edit\_distance::CalculateOptimalEdits(vector&lt;string&gt;,vector&lt;string&gt;)：把字符串向量借助行号映射转换为整数序列后求最优编辑序列。 | 已确认（静态）、重点复核 | — |
+| [0xa89a8](0xa89a8.c) | `FUN_000a89a8` | 构造统一 diff 状态结构：初始化左右起始行与计数，并构造三个 pair&lt;char,char const\*&gt; 列表（块/删除/添加）。 | 已确认（静态）、重点复核 | — |
+| [0xa89fa](0xa89fa.c) | `FUN_000a89fa` | 根据编辑字符把当前行记录到删除/添加/上下文列表：'-' 记删除、'+' 记添加、' ' 记上下文并冲刷待处理块。 | 已确认（静态）、重点复核 | — |
+| [0xa8ac4](0xa8ac4.c) | `FUN_000a8ac4` | 输出当前 diff 块：先写块头，刷新行列表，再输出所有删除/添加行的字符与文本。 | 已确认（静态）、重点复核 | — |
+| [0xa8b84](0xa8b84.c) | `FUN_000a8b84` | 判断当前 diff 块是否有变更（old 或 new 计数非零）。 | 已确认（静态）、重点复核 | — |
+| [0xa8bae](0xa8bae.c) | `FUN_000a8bae` | 把待处理的删除/添加行列表 splice 到当前块的行列表中。 | 已确认（静态）、重点复核 | — |
+| [0xa8c22](0xa8c22.c) | `FUN_000a8c22` | 输出统一 diff 块头："@@ -old,oldlen +new,newlen @@\\n"，按段长度是否为 0 决定是否省略。 | 已确认（静态）、重点复核 | — |
+| [0xa8d04](0xa8d04.c) | `FUN_000a8d04` | 析构统一 diff 状态结构中的三个 std::list 成员并返回原对象。 | 已确认（静态）、重点复核 | — |
+| [0xa8d34](0xa8d34.c) | `testing::internal::edit_distance::CreateUnifiedDiff` | edit\_distance::CreateUnifiedDiff：对两行文本向量计算编辑操作并生成带上下文行的统一 diff 文本。 | 已确认（静态）、重点复核 | — |
+| [0xa90e6](0xa90e6.c) | `FUN_000a90e6` | 把字符串按转义换行符 \\n 拆分成行向量，支持两端引号剥离与反斜杠转义处理。 | 已确认（静态）、重点复核 | — |
+| [0xa9202](0xa9202.c) | `testing::internal::EqFailure` | EqFailure：生成相等断言失败消息，含两个表达式、对比值、可选忽略大小写及逐行统一 diff。 | 已确认（静态）、重点复核 | — |
+| [0xa93ec](0xa93ec.c) | `testing::internal::GetBoolAssertionFailureMessage[abi:cxx11]` | GetBoolAssertionFailureMessage：由断言结果与表达式/实际值构造布尔断言失败描述文本。 | 已确认（静态）、重点复核 | — |
+| [0xa94cc](0xa94cc.c) | `testing::internal::DoubleNearPredFormat` | DoubleNearPredFormat：判断两个 double 的绝对误差是否不超过 abs\_error，失败时生成含差值与误差值的断言消息。 | 已确认（静态）、重点复核 | — |
+| [0xa98b4](0xa98b4.c) | `testing::FloatLE` | FloatLE：判断 float 值是否小于等于给定上界。 | 已确认（静态）、重点复核 | — |
+| [0xa98e4](0xa98e4.c) | `testing::DoubleLE` | DoubleLE：判断 double 值是否小于等于给定上界。 | 已确认（静态）、重点复核 | — |
+| [0xa9914](0xa9914.c) | `testing::internal::CmpHelperSTREQ` | CmpHelperSTREQ：比较两个 C 字符串是否相等，不相等时调用 EqFailure 生成断言消息。 | 已确认（静态）、重点复核 | — |
+| [0xa9990](0xa9990.c) | `testing::internal::CmpHelperSTRCASEEQ` | CmpHelperSTRCASEEQ：忽略大小写比较两个 C 字符串是否相等，失败时调用 EqFailure。 | 已确认（静态）、重点复核 | — |
+| [0xa9a0c](0xa9a0c.c) | `testing::internal::CmpHelperSTRNE` | CmpHelperSTRNE：比较两个 C 字符串是否不等，相等时生成带引号实际值的 AssertionFailure。 | 已确认（静态）、重点复核 | — |
+| [0xa9af0](0xa9af0.c) | `testing::internal::CmpHelperSTRCASENE` | CmpHelperSTRCASENE：忽略大小写比较两个 C 字符串是否不等，相等时生成 AssertionFailure。 | 已确认（静态）、重点复核 | — |
+| [0xa9bd4](0xa9bd4.c) | `FUN_000a9bd4` | 判断 C 字符串 needle 是否为 haystack 的子串，空指针按相等语义处理。 | 已确认（静态）、重点复核 | — |
+| [0xa9c16](0xa9c16.c) | `FUN_000a9c16` | 宽字符版本子串判断：needle 是否出现在 haystack 中，空指针按相等处理。 | 已确认（静态）、重点复核 | — |
+| [0xa9c58](0xa9c58.c) | `testing::IsSubstring` | IsSubstring（C 字符串字面量版本）：委托 FUN\_000b7b6c 按正匹配标志生成子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9c84](0xa9c84.c) | `testing::IsSubstring` | IsSubstring（C 宽字符串版本）：委托 FUN\_000b7cf4 按正匹配标志生成子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9cb0](0xa9cb0.c) | `testing::IsNotSubstring` | IsNotSubstring（C 字符串版本）：委托 FUN\_000b7b6c 按否定标志生成非子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9cdc](0xa9cdc.c) | `testing::IsNotSubstring` | IsNotSubstring（C 宽字符串版本）：委托 FUN\_000b7cf4 按否定标志生成非子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9d08](0xa9d08.c) | `testing::IsSubstring` | IsSubstring（std::string 版本）：委托 FUN\_000b7e7c 按正匹配标志生成子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9d32](0xa9d32.c) | `testing::IsNotSubstring` | IsNotSubstring（std::string 版本）：委托 FUN\_000b7e7c 按否定标志生成非子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9d5c](0xa9d5c.c) | `testing::IsSubstring` | IsSubstring（wstring 版本）：委托 FUN\_000b7ffc 按正匹配标志生成子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9d86](0xa9d86.c) | `testing::IsNotSubstring` | IsNotSubstring（wstring 版本）：委托 FUN\_000b7ffc 按否定标志生成非子串断言结果。 | 已确认（静态）、重点复核 | — |
+| [0xa9db0](0xa9db0.c) | `testing::internal::CodePointToUtf8[abi:cxx11]` | CodePointToUtf8：把 Unicode 码点编码为 UTF-8 字节序列，超出范围时输出 "(Invalid Unicode 0x...)" 说明。 | 已确认（静态）、重点复核 | — |
+| [0xa9f18](0xa9f18.c) | `testing::internal::WideStringToUtf8[abi:cxx11]` | WideStringToUtf8：把宽字符串（长度 -1 时用 wcslen）转为 UTF-8，处理 UTF-16 代理对并跳过 NUL。 | 已确认（静态）、重点复核 | — |
+| [0xaa038](0xaa038.c) | `testing::internal::String::ShowWideCString[abi:cxx11]` | String::ShowWideCString：宽字符串转可见文本，空指针返回 "(null)"。 | 已确认（静态）、重点复核 | — |
+| [0xaa08c](0xaa08c.c) | `testing::internal::String::WideCStringEquals` | String::WideCStringEquals：比较两个宽字符串是否相等。 | 已确认（静态）、重点复核 | — |
+| [0xaa0d0](0xaa0d0.c) | `testing::internal::CmpHelperSTREQ` | CmpHelperSTREQ（宽字符串版本）：比较两个宽字符串，不相等时用 EqFailure 生成消息。 | 已确认（静态）、重点复核 | — |
+| [0xaa14c](0xaa14c.c) | `testing::internal::CmpHelperSTRNE` | CmpHelperSTRNE（宽字符串版本）：比较两个宽字符串是否不等，相等时生成 AssertionFailure。 | 已确认（静态）、重点复核 | — |
+| [0xaa254](0xaa254.c) | `testing::internal::String::CaseInsensitiveCStringEquals` | String::CaseInsensitiveCStringEquals：忽略大小写比较两个 C 字符串。 | 已确认（静态）、重点复核 | — |
+| [0xaa298](0xaa298.c) | `testing::internal::String::CaseInsensitiveWideCStringEquals` | String::CaseInsensitiveWideCStringEquals：忽略大小写比较两个宽字符串。 | 已确认（静态）、重点复核 | — |
+| [0xaa2dc](0xaa2dc.c) | `testing::internal::String::EndsWithCaseInsensitive` | String::EndsWithCaseInsensitive：判断字符串是否以给定后缀结尾（忽略大小写）。 | 已确认（静态）、重点复核 | — |
+| [0xaa332](0xaa332.c) | `testing::internal::String::FormatIntWidth2[abi:cxx11]` | String::FormatIntWidth2：把整数格式化为宽度 2 的文本（左侧补零）。 | 已确认（静态）、重点复核 | — |
+| [0xaa350](0xaa350.c) | `testing::internal::String::FormatIntWidthN[abi:cxx11]` | String::FormatIntWidthN：把整数格式化为指定宽度（左侧补 0）的字符串。 | 已确认（静态）、重点复核 | — |
+| [0xaa3ba](0xaa3ba.c) | `testing::internal::String::FormatHexUInt32[abi:cxx11]` | String::FormatHexUInt32：把 32 位无符号整数格式化为十六进制字符串。 | 已确认（静态）、重点复核 | — |
+| [0xaa42c](0xaa42c.c) | `testing::internal::String::FormatHexInt[abi:cxx11]` | String::FormatHexInt：把整数格式化为十六进制字符串。 | 已确认（静态）、重点复核 | — |
+| [0xaa44a](0xaa44a.c) | `testing::internal::String::FormatByte[abi:cxx11]` | String::FormatByte：把字节值格式化为两位大写十六进制文本。 | 已确认（静态）、重点复核 | — |
+| [0xaa4e4](0xaa4e4.c) | `testing::internal::StringStreamToString` | StringStreamToString：把 stringstream 内容转成 std::string，并把 NUL 字节转义为两个字符 "\\0"。 | 已确认（静态）、重点复核 | — |
+| [0xaa57c](0xaa57c.c) | `testing::internal::AppendUserMessage` | AppendUserMessage：把用户消息与 testing::Message 文本拼接成完整消息。 | 已确认（静态）、重点复核 | — |
 | [0xaa608](0xaa608.c) | `testing::TestResult::TestResult` | 构造 TestResult 对象。 | 已注释 | — |
 | [0xaa650](0xaa650.c) | `testing::TestResult::~TestResult` | 析构 TestResult 对象。 | 已注释 | — |
-| [0xaa67e](0xaa67e.c) | `testing::TestResult::GetTestPartResult` | 功能未能确认；可见对 total\_part\_count、internal::posix::Abort 的调用。 | 待确认 | — |
-| [0xaa6c2](0xaa6c2.c) | `testing::TestResult::GetTestProperty` | 功能未能确认；可见对 test\_property\_count、internal::posix::Abort 的调用。 | 待确认 | — |
-| [0xaa706](0xaa706.c) | `testing::TestResult::ClearTestPartResults` | 功能未能确认；可见对 clear 的调用。 | 待确认 | — |
-| [0xaa720](0xaa720.c) | `testing::TestResult::AddTestPartResult` | 功能未能确认；可见对 push\_back 的调用。 | 待确认 | — |
-| [0xaa73e](0xaa73e.c) | `testing::TestResult::RecordProperty` | 功能未能确认；可见对 ValidateTestProperty、internal::GTestMutexLock::GTestMutexLock 的调用。 | 待确认 | — |
-| [0xaa882](0xaa882.c) | `FUN_000aa882` | 功能未能确认；可见对 testing::internal::IsTrue、testing::internal::GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xaa990](0xaa990.c) | `FUN_000aa990` | 功能未能确认；可见对 testing::internal::IsTrue、testing::internal::GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xaaa9c](0xaaa9c.c) | `FUN_000aaa9c` | 功能未能确认；可见对 testing::Message::Message、size 的调用。 | 待确认 | — |
-| [0xaab90](0xaab90.c) | `FUN_000aab90` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xaacbc](0xaacbc.c) | `testing::TestResult::ValidateTestProperty` | 功能未能确认；可见对 TestProperty::key、allocator 的调用。 | 待确认 | — |
-| [0xaad32](0xaad32.c) | `testing::TestResult::Clear` | 功能未能确认；可见对 clear 的调用。 | 待确认 | — |
+| [0xaa67e](0xaa67e.c) | `testing::TestResult::GetTestPartResult` | TestResult::GetTestPartResult：按索引返回测试结果，越界时 Abort。 | 已确认（静态）、重点复核 | — |
+| [0xaa6c2](0xaa6c2.c) | `testing::TestResult::GetTestProperty` | TestResult::GetTestProperty：按索引返回测试属性，越界时 Abort。 | 已确认（静态）、重点复核 | — |
+| [0xaa706](0xaa706.c) | `testing::TestResult::ClearTestPartResults` | TestResult::ClearTestPartResults：清空测试结果数组。 | 已确认（静态）、重点复核 | — |
+| [0xaa720](0xaa720.c) | `testing::TestResult::AddTestPartResult` | TestResult::AddTestPartResult：把测试结果追加到结果数组。 | 已确认（静态）、重点复核 | — |
+| [0xaa73e](0xaa73e.c) | `testing::TestResult::RecordProperty` | TestResult::RecordProperty：校验属性键后加锁，在属性数组中按 key 查找并更新或追加。 | 已确认（静态）、重点复核 | — |
+| [0xaa882](0xaa882.c) | `FUN_000aa882` | 按 XML 元素名返回允许属性列表：testsuites/testsuite 返回 disabled 属性组，testcase 返回 classname 属性组，未知元素记录日志并返回空向量。 | 已确认（静态）、重点复核 | — |
+| [0xaa990](0xaa990.c) | `FUN_000aa990` | 按 XML 元素名返回允许属性列表（宽表版本）：testsuites/testsuite 用 disabled 属性组，testcase 用 10 项 classname 属性组，未知元素记日志。 | 已确认（静态）、重点复核 | — |
+| [0xaaa9c](0xaaa9c.c) | `FUN_000aaa9c` | 把字符串列表格式化为带引号的可读列表：元素用 ", " 分隔，末项前加 "and "。 | 已确认（静态）、重点复核 | — |
+| [0xaab90](0xaab90.c) | `FUN_000aab90` | 检查属性键是否属于保留键列表，命中时通过 AssertHelper 报告 "Reserved key used in RecordProperty()"。 | 已确认（静态）、重点复核 | — |
+| [0xaacbc](0xaacbc.c) | `testing::TestResult::ValidateTestProperty` | TestResult::ValidateTestProperty：取属性键并调用 XML 属性白名单校验函数确认其不是保留键。 | 已确认（静态）、重点复核 | — |
+| [0xaad32](0xaad32.c) | `testing::TestResult::Clear` | TestResult::Clear：清空测试结果数组与测试属性数组。 | 已确认（静态）、重点复核 | — |
 | [0xaad66](0xaad66.c) | `FUN_000aad66` | 调用 testing::TestPartResult::skipped 并返回其结果。 | 已注释 | — |
-| [0xaad7e](0xaad7e.c) | `testing::TestResult::Skipped` | 功能未能确认；可见对 Failed 的调用。 | 待确认 | — |
-| [0xaadc0](0xaadc0.c) | `testing::TestResult::Failed` | 功能未能确认；可见对 total\_part\_count、GetTestPartResult 的调用。 | 待确认 | — |
+| [0xaad7e](0xaad7e.c) | `testing::TestResult::Skipped` | TestResult::Skipped：判断当前测试结果是否仅有跳过标记且未失败。 | 已确认（静态）、重点复核 | — |
+| [0xaadc0](0xaadc0.c) | `testing::TestResult::Failed` | TestResult::Failed：检查结果数组中是否存在任意失败项。 | 已确认（静态）、重点复核 | — |
 | [0xaae10](0xaae10.c) | `FUN_000aae10` | 调用 testing::TestPartResult::fatally\_failed 并返回其结果。 | 已注释 | — |
-| [0xaae28](0xaae28.c) | `testing::TestResult::HasFatalFailure` | 功能未能确认；可见返回表达式 0 &lt; iVar1。 | 待确认 | — |
+| [0xaae28](0xaae28.c) | `testing::TestResult::HasFatalFailure` | TestResult::HasFatalFailure：判断是否存在致命失败。 | 已确认（静态）、重点复核 | — |
 | [0xaae58](0xaae58.c) | `FUN_000aae58` | 调用 testing::TestPartResult::nonfatally\_failed 并返回其结果。 | 已注释 | — |
-| [0xaae70](0xaae70.c) | `testing::TestResult::HasNonfatalFailure` | 功能未能确认；可见返回表达式 0 &lt; iVar1。 | 待确认 | — |
-| [0xaaea0](0xaaea0.c) | `testing::TestResult::total_part_count` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xaaebc](0xaaebc.c) | `testing::TestResult::test_property_count` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xaae70](0xaae70.c) | `testing::TestResult::HasNonfatalFailure` | TestResult::HasNonfatalFailure：判断是否存在非致命失败。 | 已确认（静态）、重点复核 | — |
+| [0xaaea0](0xaaea0.c) | `testing::TestResult::total_part_count` | TestResult::total\_part\_count：返回测试结果项数量。 | 已确认（静态）、重点复核 | — |
+| [0xaaebc](0xaaebc.c) | `testing::TestResult::test_property_count` | TestResult::test\_property\_count：返回测试属性项数量。 | 已确认（静态）、重点复核 | — |
 | [0xaaed8](0xaaed8.c) | `testing::Test::Test` | 构造 Test 对象。 | 已注释 | — |
 | [0xaaf20](0xaaf20.c) | `testing::Test::~Test` | 析构 Test 对象。 | 已注释 | — |
 | [0xaaf54](0xaaf54.c) | `testing::Test::~Test` | 析构 Test 对象。 | 已注释 | — |
 | [0xaaf72](0xaaf72.c) | `testing::Test::SetUp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xaaf86](0xaaf86.c) | `testing::Test::TearDown` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xaaf9a](0xaaf9a.c) | `testing::Test::RecordProperty` | 功能未能确认；可见对 UnitTest::GetInstance、UnitTest::RecordProperty 的调用。 | 待确认 | — |
-| [0xaafbc](0xaafbc.c) | `testing::Test::RecordProperty` | 功能未能确认；可见对 Message::Message、Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xab050](0xab050.c) | `testing::internal::ReportFailureInUnknownLocation` | 功能未能确认；可见对 UnitTest::GetInstance、allocator 的调用。 | 待确认 | — |
-| [0xab0b4](0xab0b4.c) | `testing::Test::HasSameFixtureClass` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current\_test\_suite 的调用。 | 待确认 | — |
-| [0xab3e4](0xab3e4.c) | `testing::Test::Run` | 功能未能确认；可见对 HasSameFixtureClass、internal::GetUnitTestImpl 的调用。 | 待确认 | — |
-| [0xab4ec](0xab4ec.c) | `testing::Test::HasFatalFailure` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current\_test\_result 的调用。 | 待确认 | — |
-| [0xab50a](0xab50a.c) | `testing::Test::HasNonfatalFailure` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current\_test\_result 的调用。 | 待确认 | — |
-| [0xab528](0xab528.c) | `testing::Test::IsSkipped` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current\_test\_result 的调用。 | 待确认 | — |
+| [0xaaf9a](0xaaf9a.c) | `testing::Test::RecordProperty` | Test::RecordProperty(string,string)：把属性键值对转发给全局 UnitTest 实例。 | 已确认（静态）、重点复核 | — |
+| [0xaafbc](0xaafbc.c) | `testing::Test::RecordProperty` | Test::RecordProperty(string,int)：把整数值通过 Message 转成字符串后登记为测试属性。 | 已确认（静态）、重点复核 | — |
+| [0xab050](0xab050.c) | `testing::internal::ReportFailureInUnknownLocation` | ReportFailureInUnknownLocation：以未知文件位置向全局 UnitTest 报告指定类型的测试失败。 | 已确认（静态）、重点复核 | — |
+| [0xab0b4](0xab0b4.c) | `testing::Test::HasSameFixtureClass` | 检查当前测试套件内所有 TestInfo 的夹具类是否一致，不一致时记录“Attempted redefinition of test suite”断言错误并返回 false。 | 已确认（静态）、重点复核 | — |
+| [0xab3e4](0xab3e4.c) | `testing::Test::Run` | 执行当前测试用例：先校验夹具类一致性，再调用测试体，最后依据致命失败或跳过状态返回是否通过。 | 已确认（静态）、重点复核 | — |
+| [0xab4ec](0xab4ec.c) | `testing::Test::HasFatalFailure` | 读取当前测试结果并判断该测试是否存在致命失败。 | 已确认（静态）、重点复核 | — |
+| [0xab50a](0xab50a.c) | `testing::Test::HasNonfatalFailure` | 读取当前测试结果并判断该测试是否存在非致命失败。 | 已确认（静态）、重点复核 | — |
+| [0xab528](0xab528.c) | `testing::Test::IsSkipped` | 读取当前测试结果并判断该测试是否被标记为跳过。 | 已确认（静态）、重点复核 | — |
 | [0xab546](0xab546.c) | `testing::TestInfo::TestInfo` | 构造 TestInfo 对象。 | 已注释 | — |
 | [0xab652](0xab652.c) | `testing::TestInfo::~TestInfo` | 析构 TestInfo 对象。 | 已注释 | — |
-| [0xab6b8](0xab6b8.c) | `testing::internal::MakeAndRegisterTestInfo` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xab790](0xab790.c) | `testing::internal::ReportInvalidTestSuiteType` | 功能未能确认；可见对 Message::Message、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xab918](0xab918.c) | `testing::internal::UnitTestImpl::RegisterParameterizedTests` | 功能未能确认；可见对 ParameterizedTestSuiteRegistry::RegisterTests 的调用。 | 待确认 | — |
-| [0xab954](0xab954.c) | `testing::TestInfo::Run` | 功能未能确认；可见对 UnitTest::GetInstance、UnitTest::listeners 的调用。 | 待确认 | — |
-| [0xabad4](0xabad4.c) | `testing::TestInfo::Skip` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set\_current\_test\_info 的调用。 | 待确认 | — |
-| [0xabb84](0xabb84.c) | `testing::TestSuite::successful_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabbb4](0xabbb4.c) | `testing::TestSuite::skipped_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabbe4](0xabbe4.c) | `testing::TestSuite::failed_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabc14](0xabc14.c) | `testing::TestSuite::reportable_disabled_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabc44](0xabc44.c) | `testing::TestSuite::disabled_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabc74](0xabc74.c) | `testing::TestSuite::reportable_test_count` | 功能未能确认。 | 待确认 | — |
-| [0xabca4](0xabca4.c) | `testing::TestSuite::test_to_run_count` | 功能未能确认。 | 待确认 | — |
-| [0xabcd4](0xabcd4.c) | `testing::TestSuite::total_test_count` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xab6b8](0xab6b8.c) | `testing::internal::MakeAndRegisterTestInfo` | 根据套件名、测试名、类型/值参数和代码位置构造 TestInfo，向内建 UnitTestImpl 注册并返回该对象。 | 已确认（静态）、重点复核 | — |
+| [0xab790](0xab790.c) | `testing::internal::ReportInvalidTestSuiteType` | 当同一测试套件被以不同夹具类重复定义时，向 GTestLog 输出带有类型名称的诊断并加重错误计数。 | 已确认（静态）、重点复核 | — |
+| [0xab918](0xab918.c) | `testing::internal::UnitTestImpl::RegisterParameterizedTests` | 在尚未注册时调用参数化测试注册表触发参数化与类型参数化测试的注册，并标记为已注册以防重复。 | 已确认（静态）、重点复核 | — |
+| [0xab954](0xab954.c) | `testing::TestInfo::Run` | 执行单条测试：设置当前 TestInfo、通知监听器开始/结束事件、创建夹具并运行测试体后清理。 | 已确认（静态）、重点复核 | — |
+| [0xabad4](0xabad4.c) | `testing::TestInfo::Skip` | 将单条测试标记为跳过并记录跳过结果，同时通知监听器的测试开始与结束事件。 | 已确认（静态）、重点复核 | — |
+| [0xabb84](0xabb84.c) | `testing::TestSuite::successful_test_count` | 遍历测试套件内 TestInfo，统计应运行且测试结果通过的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabbb4](0xabbb4.c) | `testing::TestSuite::skipped_test_count` | 遍历测试套件内 TestInfo，统计应运行且被跳过的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabbe4](0xabbe4.c) | `testing::TestSuite::failed_test_count` | 遍历测试套件内 TestInfo，统计应运行且失败的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabc14](0xabc14.c) | `testing::TestSuite::reportable_disabled_test_count` | 遍历测试套件内 TestInfo，统计为可报告且被禁用的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabc44](0xabc44.c) | `testing::TestSuite::disabled_test_count` | 遍历测试套件内 TestInfo，统计被禁用测试的总数。 | 已确认（静态）、重点复核 | — |
+| [0xabc74](0xabc74.c) | `testing::TestSuite::reportable_test_count` | 遍历测试套件内 TestInfo，统计可报告且应运行的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabca4](0xabca4.c) | `testing::TestSuite::test_to_run_count` | 遍历测试套件内 TestInfo，统计计划运行的测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xabcd4](0xabcd4.c) | `testing::TestSuite::total_test_count` | 返回测试套件内测试信息列表的元素总数。 | 已确认（静态）、重点复核 | — |
 | [0xabcf0](0xabcf0.c) | `testing::TestSuite::TestSuite` | 构造 TestSuite 对象。 | 已注释 | — |
 | [0xabddc](0xabddc.c) | `testing::TestSuite::~TestSuite` | 析构 TestSuite 对象。 | 已注释 | — |
 | [0xabe4c](0xabe4c.c) | `testing::TestSuite::~TestSuite` | 析构 TestSuite 对象。 | 已注释 | — |
-| [0xabe6a](0xabe6a.c) | `testing::TestSuite::GetTestInfo` | 功能未能确认。 | 待确认 | — |
-| [0xabeaa](0xabeaa.c) | `testing::TestSuite::GetMutableTestInfo` | 功能未能确认。 | 待确认 | — |
-| [0xabeea](0xabeea.c) | `testing::TestSuite::AddTestInfo` | 功能未能确认；可见对 push\_back、size 的调用。 | 待确认 | — |
-| [0xabf2a](0xabf2a.c) | `testing::TestSuite::Run` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set\_current\_test\_suite 的调用。 | 待确认 | — |
-| [0xac120](0xac120.c) | `testing::TestSuite::Skip` | 功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set\_current\_test\_suite 的调用。 | 待确认 | — |
-| [0xac1da](0xac1da.c) | `testing::TestSuite::ClearResult` | 功能未能确认；可见对 TestResult::Clear 的调用。 | 待确认 | — |
-| [0xac214](0xac214.c) | `testing::TestSuite::ShuffleTests` | 功能未能确认。 | 待确认 | — |
-| [0xac232](0xac232.c) | `testing::TestSuite::UnshuffleTests` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xac27c](0xac27c.c) | `FUN_000ac27c` | 功能未能确认；可见对 string 的调用。 | 待确认 | — |
-| [0xac2e8](0xac2e8.c) | `FUN_000ac2e8` | 功能未能确认；函数体调用了 FUN\_000ac27c。 | 待确认 | — |
-| [0xac314](0xac314.c) | `FUN_000ac314` | 功能未能确认；函数体调用了 FUN\_000ac27c。 | 待确认 | — |
-| [0xac340](0xac340.c) | `FUN_000ac340` | 功能未能确认；检查条件 param\_1 == 3。 | 待确认 | — |
-| [0xac394](0xac394.c) | `FUN_000ac394` | 功能未能确认；可见对 testing::Message::Message、testing::TestPartResult::file\_name 的调用。 | 待确认 | — |
-| [0xac448](0xac448.c) | `FUN_000ac448` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、fflush 的调用。 | 待确认 | — |
-| [0xac49c](0xac49c.c) | `FUN_000ac49c` | 功能未能确认；检查条件 param\_1 == 3。 | 待确认 | — |
-| [0xac4ec](0xac4ec.c) | `testing::internal::ShouldUseColor` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xac6c8](0xac6c8.c) | `FUN_000ac6c8` | 功能未能确认；可见对 DataMemoryBarrier、testing::internal::posix::FileNo 的调用。 | 待确认 | — |
-| [0xac7d4](0xac7d4.c) | `FUN_000ac7d4` | 功能未能确认；可见对 testing::TestInfo::type\_param、testing::TestInfo::value\_param 的调用。 | 待确认 | — |
-| [0xac864](0xac864.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestIterationStart` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xabe6a](0xabe6a.c) | `testing::TestSuite::GetTestInfo` | 按下标从套件 test\_info\_list 读取只读 TestInfo 指针，越界时返回空。 | 已确认（静态）、重点复核 | — |
+| [0xabeaa](0xabeaa.c) | `testing::TestSuite::GetMutableTestInfo` | 按下标从套件 test\_info\_list 读取可变 TestInfo 指针，越界时返回空。 | 已确认（静态）、重点复核 | — |
+| [0xabeea](0xabeea.c) | `testing::TestSuite::AddTestInfo` | 将 TestInfo 追加到套件列表，并同步扩充 test\_indices\_ 顺序数组。 | 已确认（静态）、重点复核 | — |
+| [0xabf2a](0xabf2a.c) | `testing::TestSuite::Run` | 运行整个测试套件：设置当前套件、执行 SetUpTestSuite/TearDownTestSuite 钩子并遍历运行各测试、上报结果。 | 已确认（静态）、重点复核 | — |
+| [0xac120](0xac120.c) | `testing::TestSuite::Skip` | 跳过整个测试套件：为套件内每条测试记录跳过结果并触发相应监听器事件。 | 已确认（静态）、重点复核 | — |
+| [0xac1da](0xac1da.c) | `testing::TestSuite::ClearResult` | 清空测试套件的汇总 TestResult 数据。 | 已确认（静态）、重点复核 | — |
+| [0xac214](0xac214.c) | `testing::TestSuite::ShuffleTests` | 使用随机数生成器打乱套件内 test\_indices\_ 的测试执行顺序。 | 已确认（静态）、重点复核 | — |
+| [0xac232](0xac232.c) | `testing::TestSuite::UnshuffleTests` | 将套件内 test\_indices\_ 恢复为注册顺序（索引等于下标）。 | 已确认（静态）、重点复核 | — |
+| [0xac27c](0xac27c.c) | `FUN_000ac27c` | 把整数计数与单/复数名词拼接为“N test(s)”形式的统计字符串，供运行摘要打印。 | 已确认（静态）、重点复核 | — |
+| [0xac2e8](0xac2e8.c) | `FUN_000ac2e8` | 调用通用计数格式化函数并以 "test"/"tests" 为名词生成测试数量文本。 | 已确认（静态）、重点复核 | — |
+| [0xac314](0xac314.c) | `FUN_000ac314` | 调用通用计数格式化函数并以 "test suite"/"test suites" 为名词生成测试套件数量文本。 | 已确认（静态）、重点复核 | — |
+| [0xac340](0xac340.c) | `FUN_000ac340` | 将 TestPartResult 类型枚举转换为 "Success"、"Failure\\n"、"Skipped\\n" 或 "Unknown result type" 文本。 | 已确认（静态）、重点复核 | — |
+| [0xac394](0xac394.c) | `FUN_000ac394` | 将测试部分结果的文件名、行号、结果类型文本和消息拼接为一条可读的诊断字符串。 | 已确认（静态）、重点复核 | — |
+| [0xac448](0xac448.c) | `FUN_000ac448` | 将格式化后的测试部分结果字符串打印到 stdout 并刷新输出缓冲区。 | 已确认（静态）、重点复核 | — |
+| [0xac49c](0xac49c.c) | `FUN_000ac49c` | 按测试结果类型返回对应的 ANSI 颜色码字符串，供彩色输出函数使用。 | 已确认（静态）、重点复核 | — |
+| [0xac4ec](0xac4ec.c) | `testing::internal::ShouldUseColor` | 根据 TERM 环境变量、终端类型与 GTEST 相关开关判断是否应启用彩色输出。 | 已确认（静态）、重点复核 | — |
+| [0xac6c8](0xac6c8.c) | `FUN_000ac6c8` | 按颜色需求将格式串包裹 ANSI 转义序列后执行 printf 风格输出，并恢复默认颜色。 | 已确认（静态）、重点复核 | — |
+| [0xac7d4](0xac7d4.c) | `FUN_000ac7d4` | 若当前测试定义了类型参数或值参数，则追加输出 ", where TypeParam = ..." 与 "GetParam() = ..." 说明。 | 已确认（静态）、重点复核 | — |
+| [0xac864](0xac864.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestIterationStart` | Pretty 打印器处理测试迭代开始：输出运行/过滤统计与随机种子是否重排的信息。 | 已确认（静态）、重点复核 | — |
 | [0xaca08](0xaca08.c) | `testing::internal::PrettyUnitTestResultPrinter::OnEnvironmentsSetUpStart` | 调用 fflush 刷新流缓冲区。 | 已注释 | — |
-| [0xaca50](0xaca50.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestCaseStart` | 功能未能确认；可见对 TestSuite::test\_to\_run\_count、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xacb1c](0xacb1c.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestStart` | 功能未能确认；可见对 TestInfo::test\_suite\_name、TestInfo::name 的调用。 | 待确认 | — |
-| [0xacb74](0xacb74.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestDisabled` | 功能未能确认；可见对 TestInfo::test\_suite\_name、TestInfo::name 的调用。 | 待确认 | — |
-| [0xacbcc](0xacbcc.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestPartResult` | 功能未能确认；可见对 TestPartResult::type、fflush 的调用。 | 待确认 | — |
-| [0xacc0c](0xacc0c.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestEnd` | 功能未能确认；可见对 TestInfo::result、TestResult::Passed 的调用。 | 待确认 | — |
-| [0xacd28](0xacd28.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestCaseEnd` | 功能未能确认；可见对 TestSuite::test\_to\_run\_count、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xaca50](0xaca50.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestCaseStart` | Pretty 打印器处理测试套件开始：输出该套件将运行的测试数量标题。 | 已确认（静态）、重点复核 | — |
+| [0xacb1c](0xacb1c.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestStart` | Pretty 打印器处理单条测试开始：输出 "\[ RUN      \] 套件.测试名"。 | 已确认（静态）、重点复核 | — |
+| [0xacb74](0xacb74.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestDisabled` | Pretty 打印器处理被禁用测试：输出 "\[ DISABLED \] 套件.测试名"。 | 已确认（静态）、重点复核 | — |
+| [0xacbcc](0xacbcc.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestPartResult` | Pretty 打印器处理测试部分结果：按结果类型着色输出格式化后的结果文本并刷新 stdout。 | 已确认（静态）、重点复核 | — |
+| [0xacc0c](0xacc0c.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestEnd` | Pretty 打印器处理测试结束：输出 OK/FAILED/SKIPPED 状态与耗时，并在失败时补全参数信息。 | 已确认（静态）、重点复核 | — |
+| [0xacd28](0xacd28.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestCaseEnd` | Pretty 打印器处理测试套件结束：输出套件内测试通过/失败数量汇总与实际耗时。 | 已确认（静态）、重点复核 | — |
 | [0xacdfc](0xacdfc.c) | `testing::internal::PrettyUnitTestResultPrinter::OnEnvironmentsTearDownStart` | 调用 fflush 刷新流缓冲区。 | 已注释 | — |
-| [0xace44](0xace44.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintFailedTests` | 功能未能确认；可见对 UnitTest::failed\_test\_count、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xacfc8](0xacfc8.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintFailedTestSuites` | 功能未能确认；可见对 UnitTest::total\_test\_suite\_count、UnitTest::GetTestSuite 的调用。 | 待确认 | — |
-| [0xad094](0xad094.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintSkippedTests` | 功能未能确认；可见对 UnitTest::skipped\_test\_count、UnitTest::total\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xad1ac](0xad1ac.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestIterationEnd` | 功能未能确认；可见对 UnitTest::test\_to\_run\_count、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xad3d0](0xad3d0.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestPartResult` | 功能未能确认；可见对 TestPartResult::type、fflush 的调用。 | 待确认 | — |
-| [0xad410](0xad410.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestEnd` | 功能未能确认；可见对 TestInfo::result、TestResult::Failed 的调用。 | 待确认 | — |
-| [0xad4e0](0xad4e0.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestIterationEnd` | 功能未能确认；可见对 UnitTest::test\_to\_run\_count、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xace44](0xace44.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintFailedTests` | Pretty 打印器输出失败测试列表，并在每项后标注类型/值参数。 | 已确认（静态）、重点复核 | — |
+| [0xacfc8](0xacfc8.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintFailedTestSuites` | Pretty 打印器输出失败测试套件列表及其失败测试数量。 | 已确认（静态）、重点复核 | — |
+| [0xad094](0xad094.c) | `testing::internal::PrettyUnitTestResultPrinter::PrintSkippedTests` | Pretty 打印器输出被跳过测试的列表及对应套件名。 | 已确认（静态）、重点复核 | — |
+| [0xad1ac](0xad1ac.c) | `testing::internal::PrettyUnitTestResultPrinter::OnTestIterationEnd` | Pretty 打印器处理测试迭代结束：输出通过/失败测试统计、耗时与最终成功失败标记。 | 已确认（静态）、重点复核 | — |
+| [0xad3d0](0xad3d0.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestPartResult` | Brief 打印器处理测试部分结果：按结果类型着色输出格式化后的结果文本并刷新 stdout。 | 已确认（静态）、重点复核 | — |
+| [0xad410](0xad410.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestEnd` | Brief 打印器处理测试结束：仅在测试失败时输出失败测试名与参数信息。 | 已确认（静态）、重点复核 | — |
+| [0xad4e0](0xad4e0.c) | `testing::internal::BriefUnitTestResultPrinter::OnTestIterationEnd` | Brief 打印器处理测试迭代结束：输出简短的通过/失败测试总数和结果标记。 | 已确认（静态）、重点复核 | — |
 | [0xad6e0](0xad6e0.c) | `testing::internal::TestEventRepeater::~TestEventRepeater` | 析构 TestEventRepeater 对象。 | 已注释 | — |
 | [0xad730](0xad730.c) | `testing::internal::TestEventRepeater::~TestEventRepeater` | 析构 TestEventRepeater 对象。 | 已注释 | — |
-| [0xad74e](0xad74e.c) | `testing::internal::TestEventRepeater::Append` | 功能未能确认；可见对 push\_back 的调用。 | 待确认 | — |
-| [0xad76e](0xad76e.c) | `testing::internal::TestEventRepeater::Release` | 功能未能确认；可见对 size、begin 的调用。 | 待确认 | — |
-| [0xad80c](0xad80c.c) | `testing::internal::TestEventRepeater::OnTestProgramStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xad86a](0xad86a.c) | `testing::internal::TestEventRepeater::OnEnvironmentsSetUpStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xad8c8](0xad8c8.c) | `testing::internal::TestEventRepeater::OnTestCaseStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xad926](0xad926.c) | `testing::internal::TestEventRepeater::OnTestSuiteStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xad984](0xad984.c) | `testing::internal::TestEventRepeater::OnTestStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xad9e2](0xad9e2.c) | `testing::internal::TestEventRepeater::OnTestDisabled` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xada40](0xada40.c) | `testing::internal::TestEventRepeater::OnTestPartResult` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xada9e](0xada9e.c) | `testing::internal::TestEventRepeater::OnEnvironmentsTearDownStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadafc](0xadafc.c) | `testing::internal::TestEventRepeater::OnEnvironmentsSetUpEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadb52](0xadb52.c) | `testing::internal::TestEventRepeater::OnEnvironmentsTearDownEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadba8](0xadba8.c) | `testing::internal::TestEventRepeater::OnTestEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadbfe](0xadbfe.c) | `testing::internal::TestEventRepeater::OnTestCaseEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadc54](0xadc54.c) | `testing::internal::TestEventRepeater::OnTestSuiteEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadcaa](0xadcaa.c) | `testing::internal::TestEventRepeater::OnTestProgramEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadd00](0xadd00.c) | `testing::internal::TestEventRepeater::OnTestIterationStart` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0xadd62](0xadd62.c) | `testing::internal::TestEventRepeater::OnTestIterationEnd` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xad74e](0xad74e.c) | `testing::internal::TestEventRepeater::Append` | 将测试事件监听器追加到事件转发器的监听器列表中。 | 已确认（静态）、重点复核 | — |
+| [0xad76e](0xad76e.c) | `testing::internal::TestEventRepeater::Release` | 释放事件转发器持有的全部监听器并清空列表。 | 已确认（静态）、重点复核 | — |
+| [0xad80c](0xad80c.c) | `testing::internal::TestEventRepeater::OnTestProgramStart` | 将测试程序开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xad86a](0xad86a.c) | `testing::internal::TestEventRepeater::OnEnvironmentsSetUpStart` | 将全局环境 SetUp 开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xad8c8](0xad8c8.c) | `testing::internal::TestEventRepeater::OnTestCaseStart` | 将测试套件开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xad926](0xad926.c) | `testing::internal::TestEventRepeater::OnTestSuiteStart` | 将 TestSuite 开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xad984](0xad984.c) | `testing::internal::TestEventRepeater::OnTestStart` | 将单条测试开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xad9e2](0xad9e2.c) | `testing::internal::TestEventRepeater::OnTestDisabled` | 将测试禁用事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xada40](0xada40.c) | `testing::internal::TestEventRepeater::OnTestPartResult` | 将测试部分结果事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xada9e](0xada9e.c) | `testing::internal::TestEventRepeater::OnEnvironmentsTearDownStart` | 将全局环境 TearDown 开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadafc](0xadafc.c) | `testing::internal::TestEventRepeater::OnEnvironmentsSetUpEnd` | 将全局环境 SetUp 结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadb52](0xadb52.c) | `testing::internal::TestEventRepeater::OnEnvironmentsTearDownEnd` | 将全局环境 TearDown 结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadba8](0xadba8.c) | `testing::internal::TestEventRepeater::OnTestEnd` | 将单条测试结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadbfe](0xadbfe.c) | `testing::internal::TestEventRepeater::OnTestCaseEnd` | 将测试套件结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadc54](0xadc54.c) | `testing::internal::TestEventRepeater::OnTestSuiteEnd` | 将 TestSuite 结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadcaa](0xadcaa.c) | `testing::internal::TestEventRepeater::OnTestProgramEnd` | 将测试程序结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadd00](0xadd00.c) | `testing::internal::TestEventRepeater::OnTestIterationStart` | 将测试迭代开始事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
+| [0xadd62](0xadd62.c) | `testing::internal::TestEventRepeater::OnTestIterationEnd` | 将测试迭代结束事件转发给所有已注册监听器。 | 已确认（静态）、重点复核 | — |
 | [0xaddbc](0xaddbc.c) | `testing::internal::XmlUnitTestResultPrinter::XmlUnitTestResultPrinter` | 构造 XmlUnitTestResultPrinter 对象。 | 已注释 | — |
-| [0xade64](0xade64.c) | `testing::internal::XmlUnitTestResultPrinter::OnTestIterationEnd` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、PrintXmlUnitTest 的调用。 | 待确认 | — |
-| [0xadee2](0xadee2.c) | `testing::internal::XmlUnitTestResultPrinter::ListTestsMatchingFilter` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、PrintXmlTestsList 的调用。 | 待确认 | — |
-| [0xadf5c](0xadf5c.c) | `testing::internal::XmlUnitTestResultPrinter::EscapeXml` | 功能未能确认；可见对 Message::Message、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xae184](0xae184.c) | `testing::internal::XmlUnitTestResultPrinter::RemoveInvalidXmlCharacters` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xae214](0xae214.c) | `testing::internal::FormatTimeInMillisAsSeconds[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、\_\_aeabi\_l2d 的调用。 | 待确认 | — |
-| [0xae278](0xae278.c) | `FUN_000ae278` | 功能未能确认；可见对 localtime\_r 的调用。 | 待确认 | — |
-| [0xae2a0](0xae2a0.c) | `testing::internal::FormatEpochTimeInMillisAsIso8601[abi:cxx11]` | 功能未能确认；可见对 \_\_aeabi\_ldivmod、String::FormatIntWidth2\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xae560](0xae560.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlCDataSection` | 功能未能确认；可见对 strstr、std::ostream::write 的调用。 | 待确认 | — |
-| [0xae5e0](0xae5e0.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlAttribute` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xae740](0xae740.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestSuiteForTestResult` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xaf134](0xaf134.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestInfo` | 功能未能确认；可见对 TestInfo::result、allocator 的调用。 | 待确认 | — |
-| [0xaf754](0xaf754.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestResult` | 功能未能确认；可见对 TestResult::total\_part\_count、TestResult::GetTestPartResult 的调用。 | 待确认 | — |
-| [0xafb74](0xafb74.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlTestSuite` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb0074](0xb0074.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlUnitTest` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb05a8](0xb05a8.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlTestsList` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb07f8](0xb07f8.c) | `testing::internal::XmlUnitTestResultPrinter::TestPropertiesAsXmlAttributes[abi:cxx11]` | 功能未能确认；可见对 Message::Message、TestResult::test\_property\_count 的调用。 | 待确认 | — |
-| [0xb091c](0xb091c.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestProperties` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xade64](0xade64.c) | `testing::internal::XmlUnitTestResultPrinter::OnTestIterationEnd` | 将当前测试运行结果序列化为 XML 并通过 PrintXmlUnitTest 写到配置的输出目标或 stdout。 | 已确认（静态）、重点复核 | — |
+| [0xadee2](0xadee2.c) | `testing::internal::XmlUnitTestResultPrinter::ListTestsMatchingFilter` | 生成匹配过滤器测试列表的 XML 文档并通过 PrintXmlTestsList 输出。 | 已确认（静态）、重点复核 | — |
+| [0xadf5c](0xadf5c.c) | `testing::internal::XmlUnitTestResultPrinter::EscapeXml` | 转义 XML 文本中的 &amp;、&lt;、&gt;、引号、控制字符及换行，生成可安全嵌入 XML 的文本。 | 已确认（静态）、重点复核 | — |
+| [0xae184](0xae184.c) | `testing::internal::XmlUnitTestResultPrinter::RemoveInvalidXmlCharacters` | 过滤字符串中 XML 1.0 不允许的字符，仅保留合法字符并返回新字符串。 | 已确认（静态）、重点复核 | — |
+| [0xae214](0xae214.c) | `testing::internal::FormatTimeInMillisAsSeconds[abi:cxx11]` | 将毫秒数转换为以秒为单位、保留三位小数的 "%.3fs" 文本。 | 已确认（静态）、重点复核 | — |
+| [0xae278](0xae278.c) | `FUN_000ae278` | 调用 localtime\_r 将 time\_t 转换为本地时间结构，失败时返回 false。 | 已确认（静态）、重点复核 | — |
+| [0xae2a0](0xae2a0.c) | `testing::internal::FormatEpochTimeInMillisAsIso8601[abi:cxx11]` | 将毫秒时间戳转换为本地时区的 ISO8601 日期时间字符串，用于测试 XML 报告。 | 已确认（静态）、重点复核 | — |
+| [0xae560](0xae560.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlCDataSection` | 向输出流写入 XML CDATA 段，并对含 "\]\]&gt;" 的文本进行分段转义处理。 | 已确认（静态）、重点复核 | — |
+| [0xae5e0](0xae5e0.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlAttribute` | 向输出流写出过滤非法字符并转义后的 XML 属性 name="value"。 | 已确认（静态）、重点复核 | — |
+| [0xae740](0xae740.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestSuiteForTestResult` | 输出仅包含测试结果级 testsuite 节点的 XML 片段。 | 已确认（静态）、重点复核 | — |
+| [0xaf134](0xaf134.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestInfo` | 输出单个测试的 testcase XML 节点，包含名称、状态、耗时、失败摘要与属性。 | 已确认（静态）、重点复核 | — |
+| [0xaf754](0xaf754.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestResult` | 输出测试结果的 XML failure/error/skipped 子节点及结果汇总计数属性。 | 已确认（静态）、重点复核 | — |
+| [0xafb74](0xafb74.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlTestSuite` | 输出完整测试套件的 XML testsuite 节点（含 testcase 列表、计数与耗时）。 | 已确认（静态）、重点复核 | — |
+| [0xb0074](0xb0074.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlUnitTest` | 输出整个单元测试运行结果的 XML 文档（testsuites 根节点及属性）。 | 已确认（静态）、重点复核 | — |
+| [0xb05a8](0xb05a8.c) | `testing::internal::XmlUnitTestResultPrinter::PrintXmlTestsList` | 输出过滤后待运行测试列表的 XML 文档，遍历套件与测试并调用 OutputXmlTestInfo。 | 已确认（静态）、重点复核 | — |
+| [0xb07f8](0xb07f8.c) | `testing::internal::XmlUnitTestResultPrinter::TestPropertiesAsXmlAttributes[abi:cxx11]` | 将测试结果中的测试属性（TestProperty）拼接为 XML 属性字符串。 | 已确认（静态）、重点复核 | — |
+| [0xb091c](0xb091c.c) | `testing::internal::XmlUnitTestResultPrinter::OutputXmlTestProperties` | 输出测试属性节点的 XML（&lt;properties&gt;&lt;property name=... value=.../&gt;&lt;/properties&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xb0b8c](0xb0b8c.c) | `testing::internal::JsonUnitTestResultPrinter::JsonUnitTestResultPrinter` | 构造 JsonUnitTestResultPrinter 对象。 | 已注释 | — |
-| [0xb0c34](0xb0c34.c) | `testing::internal::JsonUnitTestResultPrinter::OnTestIterationEnd` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、PrintJsonUnitTest 的调用。 | 待确认 | — |
-| [0xb0cb2](0xb0cb2.c) | `testing::internal::JsonUnitTestResultPrinter::EscapeJson` | 功能未能确认；可见对 Message::Message、std::\_\_cxx11::string::size 的调用。 | 待确认 | — |
-| [0xb0ec4](0xb0ec4.c) | `FUN_000b0ec4` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、\_\_aeabi\_l2d 的调用。 | 待确认 | — |
-| [0xb0f3c](0xb0f3c.c) | `FUN_000b0f3c` | 功能未能确认；可见对 \_\_aeabi\_ldivmod、testing::internal::String::FormatIntWidth2\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xb11b8](0xb11b8.c) | `FUN_000b11b8` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb11ec](0xb11ec.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonKey` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xb1370](0xb1370.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonKey` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xb14e4](0xb14e4.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestSuiteForTestResult` | 功能未能确认；可见对 string、allocator 的调用。 | 待确认 | — |
-| [0xb20d8](0xb20d8.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestInfo` | 功能未能确认；可见对 TestInfo::result、allocator 的调用。 | 待确认 | — |
-| [0xb27f4](0xb27f4.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestResult` | 功能未能确认；可见对 TestResult::total\_part\_count、TestResult::GetTestPartResult 的调用。 | 待确认 | — |
-| [0xb2a80](0xb2a80.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonTestSuite` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb2f8c](0xb2f8c.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonUnitTest` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb34cc](0xb34cc.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonTestList` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb3754](0xb3754.c) | `testing::internal::JsonUnitTestResultPrinter::TestPropertiesAsJson` | 功能未能确认；可见对 Message::Message、TestResult::test\_property\_count 的调用。 | 待确认 | — |
-| [0xb3898](0xb3898.c) | `testing::internal::StreamingListener::UrlEncode[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::string、strlen 的调用。 | 待确认 | — |
-| [0xb3954](0xb3954.c) | `testing::internal::StreamingListener::SocketWriter::MakeConnection` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xb3b54](0xb3b54.c) | `testing::internal::OsStackTraceGetter::CurrentStackTrace[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xb0c34](0xb0c34.c) | `testing::internal::JsonUnitTestResultPrinter::OnTestIterationEnd` | 将当前测试运行结果序列化为 JSON 并通过 PrintJsonUnitTest 写入配置输出目标或 stdout。 | 已确认（静态）、重点复核 | — |
+| [0xb0cb2](0xb0cb2.c) | `testing::internal::JsonUnitTestResultPrinter::EscapeJson` | 转义 JSON 字符串中的引号、反斜杠、控制字符与换行等特殊字符。 | 已确认（静态）、重点复核 | — |
+| [0xb0ec4](0xb0ec4.c) | `FUN_000b0ec4` | 将毫秒耗时转换为 JSON 使用的秒数文本（三位小数加 "s" 后缀）。 | 已确认（静态）、重点复核 | — |
+| [0xb0f3c](0xb0f3c.c) | `FUN_000b0f3c` | 将毫秒时间戳转换为 ISO8601 本地日期时间字符串，供 JSON 报告使用。 | 已确认（静态）、重点复核 | — |
+| [0xb11b8](0xb11b8.c) | `FUN_000b11b8` | 构造由指定数量空格组成的 std::string，用作 JSON 缩进。 | 已确认（静态）、重点复核 | — |
+| [0xb11ec](0xb11ec.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonKey` | 在允许键名列表校验通过后，向 JSON 输出流写出带缩进的字符串类型键值对。 | 已确认（静态）、重点复核 | — |
+| [0xb1370](0xb1370.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonKey` | 在允许键名列表校验通过后，向 JSON 输出流写出带缩进的整数类型键值对。 | 已确认（静态）、重点复核 | — |
+| [0xb14e4](0xb14e4.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestSuiteForTestResult` | 输出仅包含测试结果级 testsuite 对象的 JSON 片段。 | 已确认（静态）、重点复核 | — |
+| [0xb20d8](0xb20d8.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestInfo` | 输出单个测试的 testcase JSON 对象，包含名称、状态、耗时、失败摘录与属性。 | 已确认（静态）、重点复核 | — |
+| [0xb27f4](0xb27f4.c) | `testing::internal::JsonUnitTestResultPrinter::OutputJsonTestResult` | 输出测试结果的 JSON failure/skipped 数组及结果汇总计数。 | 已确认（静态）、重点复核 | — |
+| [0xb2a80](0xb2a80.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonTestSuite` | 输出完整测试套件的 JSON testsuite 对象（含 testcase 列表、汇总计数与耗时）。 | 已确认（静态）、重点复核 | — |
+| [0xb2f8c](0xb2f8c.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonUnitTest` | 输出整个单元测试结果的 JSON 文档（testsuites 数组及总耗时、各套件）。 | 已确认（静态）、重点复核 | — |
+| [0xb34cc](0xb34cc.c) | `testing::internal::JsonUnitTestResultPrinter::PrintJsonTestList` | 输出过滤后待运行测试列表的 JSON 文档，遍历套件与测试生成名称、位置与参数信息。 | 已确认（静态）、重点复核 | — |
+| [0xb3754](0xb3754.c) | `testing::internal::JsonUnitTestResultPrinter::TestPropertiesAsJson` | 遍历测试结果的 TestProperty 列表并将其拼接为带缩进与逗号的 JSON 键值对。 | 已确认（静态）、重点复核 | — |
+| [0xb3898](0xb3898.c) | `testing::internal::StreamingListener::UrlEncode[abi:cxx11]` | 对输入字符串执行 URL 编码，对 =、换行、%、&amp;、+ 等需要转义的字节使用 FormatByte 转义。 | 已确认（静态）、重点复核 | — |
+| [0xb3954](0xb3954.c) | `testing::internal::StreamingListener::SocketWriter::MakeConnection` | 解析主机与服务名并通过 getaddrinfo/socket/connect 建立到流式结果接收端的 TCP 连接。 | 已确认（静态）、重点复核 | — |
+| [0xb3b54](0xb3b54.c) | `testing::internal::OsStackTraceGetter::CurrentStackTrace[abi:cxx11]` | 获取当前调用栈的文本表示（OsStackTraceGetter 实现）。 | 已确认（静态）、重点复核 | — |
 | [0xb3b94](0xb3b94.c) | `testing::internal::OsStackTraceGetter::UponLeavingGTest` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xb3ba8](0xb3ba8.c) | `testing::TestEventListeners::TestEventListeners` | 构造 TestEventListeners 对象。 | 已注释 | — |
 | [0xb3bda](0xb3bda.c) | `testing::TestEventListeners::~TestEventListeners` | 析构 TestEventListeners 对象。 | 已注释 | — |
 | [0xb3bfe](0xb3bfe.c) | `testing::TestEventListeners::Append` | 将调用转交给 internal::TestEventRepeater::Append。 | 已注释 | — |
-| [0xb3c1c](0xb3c1c.c) | `testing::TestEventListeners::Release` | 功能未能确认；可见对 internal::TestEventRepeater::Release 的调用。 | 待确认 | — |
+| [0xb3c1c](0xb3c1c.c) | `testing::TestEventListeners::Release` | 释放 TestEventListeners 默认监听器与默认事件转发器持有的资源。 | 已确认（静态）、重点复核 | — |
 | [0xb3c5e](0xb3c5e.c) | `testing::TestEventListeners::repeater` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
-| [0xb3c76](0xb3c76.c) | `testing::TestEventListeners::SetDefaultResultPrinter` | 功能未能确认；可见对 Release、Append 的调用。 | 待确认 | — |
-| [0xb3cc2](0xb3cc2.c) | `testing::TestEventListeners::SetDefaultXmlGenerator` | 功能未能确认；可见对 Release、Append 的调用。 | 待确认 | — |
+| [0xb3c76](0xb3c76.c) | `testing::TestEventListeners::SetDefaultResultPrinter` | 替换默认结果打印器：释放旧打印器、设置新指针、追加到转发器并管理其所有权。 | 已确认（静态）、重点复核 | — |
+| [0xb3cc2](0xb3cc2.c) | `testing::TestEventListeners::SetDefaultXmlGenerator` | 替换默认 XML 生成器：释放旧生成器、设置新指针、追加到转发器并管理其所有权。 | 已确认（静态）、重点复核 | — |
 | [0xb3d0e](0xb3d0e.c) | `testing::TestEventListeners::EventForwardingEnabled` | 调用 internal::TestEventRepeater::forwarding\_enabled 并返回其结果。 | 已注释 | — |
 | [0xb3d2a](0xb3d2a.c) | `testing::TestEventListeners::SuppressEventForwarding` | 将调用转交给 internal::TestEventRepeater::set\_forwarding\_enabled。 | 已注释 | — |
-| [0xb3d46](0xb3d46.c) | `testing::UnitTest::GetInstance` | 功能未能确认；可见对 DataMemoryBarrier、UnitTest 的调用。 | 待确认 | — |
-| [0xb3ddc](0xb3ddc.c) | `testing::UnitTest::successful_test_suite_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::successful\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3dfc](0xb3dfc.c) | `testing::UnitTest::failed_test_suite_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::failed\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3e1c](0xb3e1c.c) | `testing::UnitTest::total_test_suite_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::total\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3e3c](0xb3e3c.c) | `testing::UnitTest::test_suite_to_run_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::test\_suite\_to\_run\_count 的调用。 | 待确认 | — |
-| [0xb3e5c](0xb3e5c.c) | `testing::UnitTest::successful_test_case_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::successful\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3e7c](0xb3e7c.c) | `testing::UnitTest::failed_test_case_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::failed\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3e9c](0xb3e9c.c) | `testing::UnitTest::total_test_case_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::total\_test\_suite\_count 的调用。 | 待确认 | — |
-| [0xb3ebc](0xb3ebc.c) | `testing::UnitTest::test_case_to_run_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::test\_suite\_to\_run\_count 的调用。 | 待确认 | — |
-| [0xb3edc](0xb3edc.c) | `testing::UnitTest::successful_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::successful\_test\_count 的调用。 | 待确认 | — |
-| [0xb3efc](0xb3efc.c) | `testing::UnitTest::skipped_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::skipped\_test\_count 的调用。 | 待确认 | — |
-| [0xb3f1c](0xb3f1c.c) | `testing::UnitTest::failed_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::failed\_test\_count 的调用。 | 待确认 | — |
-| [0xb3f3c](0xb3f3c.c) | `testing::UnitTest::reportable_disabled_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::reportable\_disabled\_test\_count 的调用。 | 待确认 | — |
-| [0xb3f5c](0xb3f5c.c) | `testing::UnitTest::disabled_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::disabled\_test\_count 的调用。 | 待确认 | — |
-| [0xb3f7c](0xb3f7c.c) | `testing::UnitTest::reportable_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::reportable\_test\_count 的调用。 | 待确认 | — |
-| [0xb3f9c](0xb3f9c.c) | `testing::UnitTest::total_test_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::total\_test\_count 的调用。 | 待确认 | — |
-| [0xb3fbc](0xb3fbc.c) | `testing::UnitTest::test_to_run_count` | 功能未能确认；可见对 impl、internal::UnitTestImpl::test\_to\_run\_count 的调用。 | 待确认 | — |
+| [0xb3d46](0xb3d46.c) | `testing::UnitTest::GetInstance` | 通过一次性初始化和内存屏障返回 UnitTest 全局单例实例。 | 已确认（静态）、重点复核 | — |
+| [0xb3ddc](0xb3ddc.c) | `testing::UnitTest::successful_test_suite_count` | 返回成功测试套件数量（委托给内建 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3dfc](0xb3dfc.c) | `testing::UnitTest::failed_test_suite_count` | 返回失败测试套件数量（委托给内建 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3e1c](0xb3e1c.c) | `testing::UnitTest::total_test_suite_count` | 返回测试套件总数（委托给内建 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3e3c](0xb3e3c.c) | `testing::UnitTest::test_suite_to_run_count` | 返回计划运行的测试套件数量（委托给内建 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3e5c](0xb3e5c.c) | `testing::UnitTest::successful_test_case_count` | 返回成功测试数量（委托给 UnitTestImpl::successful\_test\_suite\_count 的兼容旧接口）。 | 已确认（静态）、重点复核 | — |
+| [0xb3e7c](0xb3e7c.c) | `testing::UnitTest::failed_test_case_count` | 返回失败测试数量（委托给 UnitTestImpl::failed\_test\_suite\_count 的兼容旧接口）。 | 已确认（静态）、重点复核 | — |
+| [0xb3e9c](0xb3e9c.c) | `testing::UnitTest::total_test_case_count` | 返回测试总数（委托给 UnitTestImpl::total\_test\_suite\_count 的兼容旧接口）。 | 已确认（静态）、重点复核 | — |
+| [0xb3ebc](0xb3ebc.c) | `testing::UnitTest::test_case_to_run_count` | 返回计划运行的测试数量（委托给 UnitTestImpl::test\_suite\_to\_run\_count 的兼容旧接口）。 | 已确认（静态）、重点复核 | — |
+| [0xb3edc](0xb3edc.c) | `testing::UnitTest::successful_test_count` | 返回成功的单条测试总数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3efc](0xb3efc.c) | `testing::UnitTest::skipped_test_count` | 返回被跳过的单条测试总数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3f1c](0xb3f1c.c) | `testing::UnitTest::failed_test_count` | 返回失败的单条测试总数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3f3c](0xb3f3c.c) | `testing::UnitTest::reportable_disabled_test_count` | 返回可报告的被禁用测试数量（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3f5c](0xb3f5c.c) | `testing::UnitTest::disabled_test_count` | 返回被禁用测试总数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3f7c](0xb3f7c.c) | `testing::UnitTest::reportable_test_count` | 返回可报告测试数量（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3f9c](0xb3f9c.c) | `testing::UnitTest::total_test_count` | 返回单条测试总数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb3fbc](0xb3fbc.c) | `testing::UnitTest::test_to_run_count` | 返回计划运行的单条测试数量（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
 | [0xb3fdc](0xb3fdc.c) | `testing::UnitTest::start_timestamp` | UnitTest：启动 timestamp。 | 已注释 | — |
-| [0xb4000](0xb4000.c) | `testing::UnitTest::elapsed_time` | 功能未能确认；可见对 impl、internal::UnitTestImpl::elapsed\_time 的调用。 | 待确认 | — |
-| [0xb4024](0xb4024.c) | `testing::UnitTest::Passed` | 功能未能确认；可见对 impl、internal::UnitTestImpl::Passed 的调用。 | 待确认 | — |
-| [0xb4044](0xb4044.c) | `testing::UnitTest::Failed` | 功能未能确认；可见对 impl、internal::UnitTestImpl::Failed 的调用。 | 待确认 | — |
-| [0xb4064](0xb4064.c) | `testing::UnitTest::GetTestSuite` | 功能未能确认；可见对 impl、internal::UnitTestImpl::GetTestSuite 的调用。 | 待确认 | — |
-| [0xb4088](0xb4088.c) | `testing::UnitTest::GetTestCase` | 功能未能确认；可见对 impl、internal::UnitTestImpl::GetTestCase 的调用。 | 待确认 | — |
-| [0xb40ac](0xb40ac.c) | `testing::UnitTest::ad_hoc_test_result` | 功能未能确认；可见对 impl、internal::UnitTestImpl::ad\_hoc\_test\_result 的调用。 | 待确认 | — |
-| [0xb40cc](0xb40cc.c) | `testing::UnitTest::GetMutableTestSuite` | 功能未能确认；可见对 impl、internal::UnitTestImpl::GetMutableSuiteCase 的调用。 | 待确认 | — |
-| [0xb40f0](0xb40f0.c) | `testing::UnitTest::listeners` | 功能未能确认；可见对 impl、internal::UnitTestImpl::listeners 的调用。 | 待确认 | — |
-| [0xb4110](0xb4110.c) | `testing::UnitTest::AddEnvironment` | 功能未能确认；可见对 internal::UnitTestImpl::environments、push\_back 的调用。 | 待确认 | — |
-| [0xb4144](0xb4144.c) | `testing::UnitTest::AddTestPartResult` | 功能未能确认；可见对 Message::Message、internal::GTestMutexLock::GTestMutexLock 的调用。 | 待确认 | — |
-| [0xb4380](0xb4380.c) | `testing::UnitTest::RecordProperty` | 功能未能确认；可见对 TestProperty::TestProperty、internal::UnitTestImpl::RecordProperty 的调用。 | 待确认 | — |
-| [0xb43bc](0xb43bc.c) | `testing::UnitTest::Run` | 功能未能确认；可见对 std::\_\_cxx11::string::length、internal::posix::GetEnv 的调用。 | 待确认 | — |
+| [0xb4000](0xb4000.c) | `testing::UnitTest::elapsed_time` | 返回整个测试运行的耗时毫秒数（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb4024](0xb4024.c) | `testing::UnitTest::Passed` | 判断本次测试运行是否全部通过（委托给 UnitTestImpl::Passed）。 | 已确认（静态）、重点复核 | — |
+| [0xb4044](0xb4044.c) | `testing::UnitTest::Failed` | 判断本次测试运行是否存在失败（委托给 UnitTestImpl::Failed）。 | 已确认（静态）、重点复核 | — |
+| [0xb4064](0xb4064.c) | `testing::UnitTest::GetTestSuite` | 按索引返回测试套件（委托给 UnitTestImpl::GetTestSuite）。 | 已确认（静态）、重点复核 | — |
+| [0xb4088](0xb4088.c) | `testing::UnitTest::GetTestCase` | 按索引返回测试套件（兼容 TestCase 命名的委托接口）。 | 已确认（静态）、重点复核 | — |
+| [0xb40ac](0xb40ac.c) | `testing::UnitTest::ad_hoc_test_result` | 返回 ad-hoc 测试结果对象（委托给 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb40cc](0xb40cc.c) | `testing::UnitTest::GetMutableTestSuite` | 按索引返回可变测试套件（委托给 UnitTestImpl::GetMutableSuiteCase）。 | 已确认（静态）、重点复核 | — |
+| [0xb40f0](0xb40f0.c) | `testing::UnitTest::listeners` | 返回测试事件监听器集合（委托给 UnitTestImpl::listeners）。 | 已确认（静态）、重点复核 | — |
+| [0xb4110](0xb4110.c) | `testing::UnitTest::AddEnvironment` | 将环境对象追加到 UnitTestImpl 的 environments 列表。 | 已确认（静态）、重点复核 | — |
+| [0xb4144](0xb4144.c) | `testing::UnitTest::AddTestPartResult` | 记录一条测试部分结果：加锁后调用 UnitTestImpl::AddTestPartResult 处理失败消息。 | 已确认（静态）、重点复核 | — |
+| [0xb4380](0xb4380.c) | `testing::UnitTest::RecordProperty` | 以键值构造 TestProperty 并转交 UnitTestImpl::RecordProperty 记录测试属性。 | 已确认（静态）、重点复核 | — |
+| [0xb43bc](0xb43bc.c) | `testing::UnitTest::Run` | 执行全部测试：检查 GTest 是否已在运行、解析环境开关并由 UnitTestImpl::RunAllTests 完成运行。 | 已确认（静态）、重点复核 | — |
 | [0xb4470](0xb4470.c) | `testing::UnitTest::original_working_dir` | 调用 internal::FilePath::c\_str 并返回其结果。 | 已注释 | — |
-| [0xb448e](0xb448e.c) | `testing::UnitTest::current_test_suite` | 功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::current\_test\_suite 的调用。 | 待确认 | — |
-| [0xb44c8](0xb44c8.c) | `testing::UnitTest::current_test_case` | 功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::current\_test\_suite 的调用。 | 待确认 | — |
-| [0xb4502](0xb4502.c) | `testing::UnitTest::current_test_info` | 功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::current\_test\_info 的调用。 | 待确认 | — |
+| [0xb448e](0xb448e.c) | `testing::UnitTest::current_test_suite` | 返回当前正在运行的测试套件（加锁后委托 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb44c8](0xb44c8.c) | `testing::UnitTest::current_test_case` | 返回当前测试套件（current\_test\_case 兼容接口，加锁后委托 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
+| [0xb4502](0xb4502.c) | `testing::UnitTest::current_test_info` | 返回当前正在运行的 TestInfo（加锁后委托 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
 | [0xb453c](0xb453c.c) | `testing::UnitTest::random_seed` | 调用 internal::UnitTestImpl::random\_seed 并返回其结果。 | 已注释 | — |
 | [0xb4558](0xb4558.c) | `testing::UnitTest::parameterized_test_registry` | 调用 internal::UnitTestImpl::parameterized\_test\_registry 并返回其结果。 | 已注释 | — |
 | [0xb4574](0xb4574.c) | `testing::UnitTest::UnitTest` | 构造 UnitTest 对象。 | 已注释 | — |
 | [0xb45c0](0xb45c0.c) | `testing::UnitTest::~UnitTest` | 析构 UnitTest 对象。 | 已注释 | — |
 | [0xb4608](0xb4608.c) | `testing::UnitTest::~UnitTest` | 析构 UnitTest 对象。 | 已注释 | — |
-| [0xb4626](0xb4626.c) | `testing::UnitTest::PushGTestTrace` | 功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::gtest\_trace\_stack 的调用。 | 待确认 | — |
-| [0xb4666](0xb4666.c) | `testing::UnitTest::PopGTestTrace` | 功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::gtest\_trace\_stack 的调用。 | 待确认 | — |
+| [0xb4626](0xb4626.c) | `testing::UnitTest::PushGTestTrace` | 将 TraceInfo（文件、行号、消息）压入 gtest 跟踪栈（加锁保护）。 | 已确认（静态）、重点复核 | — |
+| [0xb4666](0xb4666.c) | `testing::UnitTest::PopGTestTrace` | 从 gtest 跟踪栈弹出最近一条 TraceInfo（加锁保护）。 | 已确认（静态）、重点复核 | — |
 | [0xb46a2](0xb46a2.c) | `testing::internal::UnitTestImpl::UnitTestImpl` | 构造 UnitTestImpl 对象。 | 已注释 | — |
 | [0xb4830](0xb4830.c) | `testing::internal::UnitTestImpl::~UnitTestImpl` | 析构 UnitTestImpl 对象。 | 已注释 | — |
 | [0xb4940](0xb4940.c) | `testing::internal::UnitTestImpl::~UnitTestImpl` | 析构 UnitTestImpl 对象。 | 已注释 | — |
-| [0xb495e](0xb495e.c) | `testing::internal::UnitTestImpl::RecordProperty` | 功能未能确认；可见对 std::\_\_cxx11::string::string、TestResult::RecordProperty 的调用。 | 待确认 | — |
-| [0xb4a00](0xb4a00.c) | `testing::internal::UnitTestImpl::SuppressTestEventsIfInSubprocess` | 功能未能确认；可见对 get、listeners 的调用。 | 待确认 | — |
-| [0xb4a3a](0xb4a3a.c) | `testing::internal::UnitTestImpl::ConfigureXmlOutput` | 功能未能确认；可见对 UnitTestOptions::GetOutputFormat\_abi\_cxx11\_、listeners 的调用。 | 待确认 | — |
-| [0xb4b88](0xb4b88.c) | `testing::internal::UnitTestImpl::ConfigureStreamingOutput` | 功能未能确认；可见对 std::\_\_cxx11::string::empty、std::\_\_cxx11::string::find 的调用。 | 待确认 | — |
-| [0xb4c90](0xb4c90.c) | `testing::internal::UnitTestImpl::PostFlagParsingInit` | 功能未能确认；可见对 InitDeathTestSubprocessControlInfo、SuppressTestEventsIfInSubprocess 的调用。 | 待确认 | — |
-| [0xb4d0c](0xb4d0c.c) | `testing::internal::UnitTestImpl::GetTestSuite` | 功能未能确认；可见对 rbegin、rend 的调用。 | 待确认 | — |
+| [0xb495e](0xb495e.c) | `testing::internal::UnitTestImpl::RecordProperty` | 根据当前是否在运行测试，将 TestProperty 记录到当前测试结果、当前套件结果或 ad-hoc 结果。 | 已确认（静态）、重点复核 | — |
+| [0xb4a00](0xb4a00.c) | `testing::internal::UnitTestImpl::SuppressTestEventsIfInSubprocess` | 当当前进程是死亡测试子进程时调用监听器集合的 SuppressEventForwarding 抑制事件转发。 | 已确认（静态）、重点复核 | — |
+| [0xb4a3a](0xb4a3a.c) | `testing::internal::UnitTestImpl::ConfigureXmlOutput` | 根据 --gtest\_output 的 xml 输出配置向监听器追加 XML 结果打印器。 | 已确认（静态）、重点复核 | — |
+| [0xb4b88](0xb4b88.c) | `testing::internal::UnitTestImpl::ConfigureStreamingOutput` | 解析 --gtest\_stream\_result\_to 目标地址，非空时创建 StreamingListener 并注册为监听器。 | 已确认（静态）、重点复核 | — |
+| [0xb4c90](0xb4c90.c) | `testing::internal::UnitTestImpl::PostFlagParsingInit` | 标志解析后的幂等初始化：死亡测试子进程信息、事件抑制、参数化测试注册、XML/流式输出与 brief 打印器配置。 | 已确认（静态）、重点复核 | — |
+| [0xb4d0c](0xb4d0c.c) | `testing::internal::UnitTestImpl::GetTestSuite` | 按套件名（及类型参数）在 TestSuite 列表中查找已有套件，未找到则创建新 TestSuite 并加入。 | 已确认（静态）、重点复核 | — |
 | [0xb4f20](0xb4f20.c) | `FUN_000b4f20` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | — |
 | [0xb4f3c](0xb4f3c.c) | `FUN_000b4f3c` | 通过表中偏移 0xc 处的函数指针转发调用。 | 已注释 | — |
-| [0xb4f58](0xb4f58.c) | `testing::internal::UnitTestImpl::RunAllTests` | 功能未能确认；可见对 PostFlagParsingInit、WriteToShardStatusFileIfNeeded 的调用。 | 待确认 | — |
-| [0xb5424](0xb5424.c) | `testing::internal::WriteToShardStatusFileIfNeeded` | 功能未能确认；可见对 posix::GetEnv、posix::FOpen 的调用。 | 待确认 | — |
-| [0xb549c](0xb549c.c) | `testing::internal::ShouldShard` | 功能未能确认；可见对 Int32FromEnvOrDie、Message::Message 的调用。 | 待确认 | — |
+| [0xb4f58](0xb4f58.c) | `testing::internal::UnitTestImpl::RunAllTests` | 过滤测试并按随机种子和重复次数调度执行所有测试迭代，汇总并返回测试结果。 | 已确认（静态）、重点复核 | — |
+| [0xb5424](0xb5424.c) | `testing::internal::WriteToShardStatusFileIfNeeded` | 当设置 GTEST\_SHARD\_STATUS\_FILE 时创建或截断该状态文件，失败时输出致命错误并退出进程。 | 已确认（静态）、重点复核 | — |
+| [0xb549c](0xb549c.c) | `testing::internal::ShouldShard` | 读取并校验 GTEST\_TOTAL\_SHARDS 与 GTEST\_SHARD\_INDEX 环境变量，判断当前是否启用分片运行。 | 已确认（静态）、重点复核 | — |
 
 <a id="range-4000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xb5854](0xb5854.c) | `testing::internal::Int32FromEnvOrDie` | 功能未能确认；可见对 posix::GetEnv、Message::Message 的调用。 | 待确认 | — |
-| [0xb58d0](0xb58d0.c) | `testing::internal::ShouldRunTestOnShard` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0xb58fe](0xb58fe.c) | `testing::internal::UnitTestImpl::FilterTests` | 功能未能确认；可见对 Int32FromEnvOrDie、allocator 的调用。 | 待确认 | — |
-| [0xb5c50](0xb5c50.c) | `FUN_000b5c50` | 功能未能确认；可见对 putchar 的调用。 | 待确认 | — |
-| [0xb5cc4](0xb5cc4.c) | `testing::internal::UnitTestImpl::ListTestsMatchingFilter` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xb5854](0xb5854.c) | `testing::internal::Int32FromEnvOrDie` | 从指定环境变量读取整数；未设置时返回默认值，解析失败时输出错误信息并终止进程。 | 已确认（静态）、重点复核 | — |
+| [0xb58d0](0xb58d0.c) | `testing::internal::ShouldRunTestOnShard` | 按测试索引对总分片数取模判断当前测试是否应在本分片运行。 | 已确认（静态）、重点复核 | — |
+| [0xb58fe](0xb58fe.c) | `testing::internal::UnitTestImpl::FilterTests` | 按 --gtest\_filter、禁用测试开关及分片配置标记每个 TestInfo 的 should\_run 状态并统计数量。 | 已确认（静态）、重点复核 | — |
+| [0xb5c50](0xb5c50.c) | `FUN_000b5c50` | 逐字节输出字符串内容（换行转义为 "\\\\n"，超过最大长度时追加 "..."），用于测试列表打印。 | 已确认（静态）、重点复核 | — |
+| [0xb5cc4](0xb5cc4.c) | `testing::internal::UnitTestImpl::ListTestsMatchingFilter` | 遍历所有测试套件和测试，按过滤器匹配结果输出待运行测试列表。 | 已确认（静态）、重点复核 | — |
 | [0xb6058](0xb6058.c) | `testing::internal::UnitTestImpl::set_os_stack_trace_getter` | UnitTestImpl：设置 os\_stack\_trace\_getter。 | 已注释 | — |
-| [0xb6092](0xb6092.c) | `testing::internal::UnitTestImpl::os_stack_trace_getter` | 功能未能确认；可见对 OsStackTraceGetter::OsStackTraceGetter 的调用。 | 待确认 | — |
-| [0xb60c8](0xb60c8.c) | `testing::internal::UnitTestImpl::current_test_result` | 功能未能确认。 | 待确认 | — |
-| [0xb6108](0xb6108.c) | `testing::internal::UnitTestImpl::ShuffleTests` | 功能未能确认；可见对 random、size 的调用。 | 待确认 | — |
-| [0xb61b6](0xb61b6.c) | `testing::internal::UnitTestImpl::UnshuffleTests` | 功能未能确认；可见对 size、TestSuite::UnshuffleTests 的调用。 | 待确认 | — |
-| [0xb6216](0xb6216.c) | `testing::internal::GetCurrentOsStackTraceExceptTop[abi:cxx11]` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::CurrentOsStackTraceExceptTop\_abi\_cxx11\_ 的调用。 | 待确认 | — |
+| [0xb6092](0xb6092.c) | `testing::internal::UnitTestImpl::os_stack_trace_getter` | 若栈跟踪获取器尚未创建则创建 OsStackTraceGetter 单例并返回。 | 已确认（静态）、重点复核 | — |
+| [0xb60c8](0xb60c8.c) | `testing::internal::UnitTestImpl::current_test_result` | 返回当前测试结果：优先当前测试结果，其次当前套件结果，否则返回 ad-hoc 结果。 | 已确认（静态）、重点复核 | — |
+| [0xb6108](0xb6108.c) | `testing::internal::UnitTestImpl::ShuffleTests` | 按随机种子打乱所有 TestSuite 的顺序及其内部测试顺序，并更新随机种子。 | 已确认（静态）、重点复核 | — |
+| [0xb61b6](0xb61b6.c) | `testing::internal::UnitTestImpl::UnshuffleTests` | 恢复所有 TestSuite 到注册顺序并取消内部测试顺序的随机化。 | 已确认（静态）、重点复核 | — |
+| [0xb6216](0xb6216.c) | `testing::internal::GetCurrentOsStackTraceExceptTop[abi:cxx11]` | 获取排除指定栈顶帧数后的当前 OS 调用栈字符串（通过 UnitTestImpl）。 | 已确认（静态）、重点复核 | — |
 | [0xb623c](0xb623c.c) | `testing::internal::IsTrue` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xb6254](0xb6254.c) | `testing::internal::AlwaysTrue` | 直接返回常量 1。 | 已注释 | — |
-| [0xb6264](0xb6264.c) | `testing::internal::SkipPrefix` | 功能未能确认；可见计算字符串长度、在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0xb62a4](0xb62a4.c) | `FUN_000b62a4` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb639c](0xb639c.c) | `FUN_000b639c` | 功能未能确认；函数体调用了 FUN\_000b62a4。 | 待确认 | — |
-| [0xb63ea](0xb63ea.c) | `testing::internal::ParseFlag` | 功能未能确认；可见对 Message::Message、ParseInt32 的调用。 | 待确认 | — |
-| [0xb6460](0xb6460.c) | `FUN_000b6460` | 功能未能确认；可见对 testing::internal::SkipPrefix 的调用。 | 待确认 | — |
-| [0xb650c](0xb650c.c) | `FUN_000b650c` | 功能未能确认；可见对 strchr、allocator 的调用。 | 待确认 | — |
-| [0xb65f8](0xb65f8.c) | `FUN_000b65f8` | 功能未能确认；可见对 std::\_\_cxx11::string::string、string 的调用。 | 待确认 | — |
-| [0xb6b84](0xb6b84.c) | `FUN_000b6b84` | 功能未能确认；可见对 std::\_\_cxx11::string::c\_str、testing::internal::posix::FOpen 的调用。 | 待确认 | — |
-| [0xb6cd8](0xb6cd8.c) | `testing::internal::ParseGoogleTestFlagsOnly` | 功能未能确认。 | 待确认 | — |
-| [0xb6cf2](0xb6cf2.c) | `testing::internal::ParseGoogleTestFlagsOnly` | 功能未能确认。 | 待确认 | — |
-| [0xb6d0c](0xb6d0c.c) | `testing::InitGoogleTest` | 功能未能确认。 | 待确认 | — |
-| [0xb6d26](0xb6d26.c) | `testing::InitGoogleTest` | 功能未能确认。 | 待确认 | — |
-| [0xb6d40](0xb6d40.c) | `testing::InitGoogleTest` | 功能未能确认。 | 待确认 | — |
-| [0xb6d74](0xb6d74.c) | `FUN_000b6d74` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xb6e7e](0xb6e7e.c) | `testing::TempDir[abi:cxx11]` | 功能未能确认；函数体调用了 FUN\_000b6d74。 | 待确认 | — |
-| [0xb6ec8](0xb6ec8.c) | `testing::ScopedTrace::PushTrace` | 功能未能确认；可见对 internal::TraceInfo::TraceInfo、std::\_\_cxx11::string::swap 的调用。 | 待确认 | — |
+| [0xb6264](0xb6264.c) | `testing::internal::SkipPrefix` | 若字符串以指定前缀开头则跳过该前缀并返回 true，否则保持原指针并返回 false。 | 已确认（静态）、重点复核 | — |
+| [0xb62a4](0xb62a4.c) | `FUN_000b62a4` | 解析 "--flag=value"/"--flag" 形式的命令行参数并返回标志名或值部分的指针。 | 已确认（静态）、重点复核 | — |
+| [0xb639c](0xb639c.c) | `FUN_000b639c` | 解析布尔类型标志值（"0"、"f"、"F" 为 false，其余为 true）写回目标变量。 | 已确认（静态）、重点复核 | — |
+| [0xb63ea](0xb63ea.c) | `testing::internal::ParseFlag` | 解析 "--name=value" 形式整数标志，调用 ParseInt32 校验并写回目标 int，失败返回 false。 | 已确认（静态）、重点复核 | — |
+| [0xb6460](0xb6460.c) | `FUN_000b6460` | 判断字符串是否带有 GoogleTest 参数前缀（--、-、/、gtest\_、gtest-、gtest\_internal\_）。 | 已确认（静态）、重点复核 | — |
+| [0xb650c](0xb650c.c) | `FUN_000b650c` | 解析含 @D/@R/@G/@Y/@ 颜色控制符的文本并以相应颜色分段输出。 | 已确认（静态）、重点复核 | — |
+| [0xb65f8](0xb65f8.c) | `FUN_000b65f8` | 解析单个 GoogleTest 长标志并更新对应全局 FLAGS\_gtest\_\* 变量，无法识别时返回 false。 | 已确认（静态）、重点复核 | — |
+| [0xb6b84](0xb6b84.c) | `FUN_000b6b84` | 读取 gtest\_flagfile 指定的文件并逐行拆分为标志参数解析，失败时设置 g\_help\_flag。 | 已确认（静态）、重点复核 | — |
+| [0xb6cd8](0xb6cd8.c) | `testing::internal::ParseGoogleTestFlagsOnly` | 解析命令行中的 GoogleTest 标志（char 版入口），转调内部宽字符/模板实现。 | 已确认（静态）、重点复核 | — |
+| [0xb6cf2](0xb6cf2.c) | `testing::internal::ParseGoogleTestFlagsOnly` | 解析命令行中的 GoogleTest 标志（wchar\_t 版入口）。 | 已确认（静态）、重点复核 | — |
+| [0xb6d0c](0xb6d0c.c) | `testing::InitGoogleTest` | 初始化 GoogleTest 的 char 版入口：解析 gtest 标志并返回剩余参数。 | 已确认（静态）、重点复核 | — |
+| [0xb6d26](0xb6d26.c) | `testing::InitGoogleTest` | 初始化 GoogleTest 的 wchar\_t 版入口：解析 gtest 标志并返回剩余参数。 | 已确认（静态）、重点复核 | — |
+| [0xb6d40](0xb6d40.c) | `testing::InitGoogleTest` | 无参 InitGoogleTest 入口，用虚拟 argv 调用初始化实现。 | 已确认（静态）、重点复核 | — |
+| [0xb6d74](0xb6d74.c) | `FUN_000b6d74` | 依次检查候选环境变量并返回首个非空值，缺少时使用默认临时目录并补末尾路径分隔符。 | 已确认（静态）、重点复核 | — |
+| [0xb6e7e](0xb6e7e.c) | `testing::TempDir[abi:cxx11]` | 返回临时目录路径（优先 TMPDIR/TEMP 环境变量，默认 "/tmp/"）。 | 已确认（静态）、重点复核 | — |
+| [0xb6ec8](0xb6ec8.c) | `testing::ScopedTrace::PushTrace` | 将文件、行号和消息构造为 TraceInfo 并压入 UnitTest 跟踪栈。 | 已确认（静态）、重点复核 | — |
 | [0xb6f1a](0xb6f1a.c) | `testing::ScopedTrace::~ScopedTrace` | 析构 ScopedTrace 对象。 | 已注释 | — |
-| [0xb6f38](0xb6f38.c) | `FUN_000b6f38` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xb6fce](0xb6fce.c) | `FUN_000b6fce` | 功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios\_base::flags 的调用。 | 待确认 | — |
+| [0xb6f38](0xb6f38.c) | `FUN_000b6f38` | 跳过文件内容前 N-1 个字段并读取指定无符号整数字段，用于获取线程数。 | 已确认（静态）、重点复核 | — |
+| [0xb6fce](0xb6fce.c) | `FUN_000b6fce` | 将单个字符以可读转义形式输出到流：非可打印字符输出 \\\\xHH 并返回 1，普通字符直接输出返回 0。 | 已确认（静态）、重点复核 | — |
 | [0xb71f4](0xb71f4.c) | `FUN_000b71f4` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xb720c](0xb720c.c) | `FUN_000b720c` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xb7224](0xb7224.c) | `FUN_000b7224` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb723a](0xb723a.c) | `FUN_000b723a` | 功能未能确认；可见调用方 testing::internal::UniversalPrintArray。 | 待确认 | — |
-| [0xb728c](0xb728c.c) | `FUN_000b728c` | 功能未能确认；可见调用方 testing::internal::UniversalPrintArray。 | 待确认 | — |
-| [0xb72e4](0xb72e4.c) | `FUN_000b72e4` | 功能未能确认；可见调用方 testing::internal::UniversalPrintArray。 | 待确认 | — |
-| [0xb733c](0xb733c.c) | `FUN_000b733c` | 功能未能确认；可见调用方 testing::internal::UniversalPrintArray。 | 待确认 | — |
-| [0xb7394](0xb7394.c) | `FUN_000b7394` | 功能未能确认；可见对 length 的调用。 | 待确认 | — |
-| [0xb73f4](0xb73f4.c) | `FUN_000b73f4` | 功能未能确认；可见对 length 的调用。 | 待确认 | — |
-| [0xb7454](0xb7454.c) | `FUN_000b7454` | 功能未能确认；可见对 length 的调用。 | 待确认 | — |
-| [0xb74b4](0xb74b4.c) | `FUN_000b74b4` | 功能未能确认；可见对 length 的调用。 | 待确认 | — |
-| [0xb7514](0xb7514.c) | `FUN_000b7514` | 功能未能确认；可见对 testing::internal::IsXDigit 的调用。 | 待确认 | — |
-| [0xb75f8](0xb75f8.c) | `FUN_000b75f8` | 功能未能确认；可见对 testing::internal::IsXDigit 的调用。 | 待确认 | — |
-| [0xb76e0](0xb76e0.c) | `FUN_000b76e0` | 功能未能确认；可见对 testing::internal::IsXDigit 的调用。 | 待确认 | — |
-| [0xb77c4](0xb77c4.c) | `FUN_000b77c4` | 功能未能确认；可见对 testing::internal::IsXDigit 的调用。 | 待确认 | — |
-| [0xb78a8](0xb78a8.c) | `FUN_000b78a8` | 功能未能确认；可见对 testing::internal::TestFactoryBase::TestFactoryBase 的调用。 | 待确认 | — |
+| [0xb723a](0xb723a.c) | `FUN_000b723a` | 打印以 NUL 结尾的 char 字符串，缺少终止 NUL 时追加 "(no terminating NUL)"。 | 已确认（静态）、重点复核 | — |
+| [0xb728c](0xb728c.c) | `FUN_000b728c` | 打印以 NUL 结尾的 char16\_t 字符串，缺少终止 NUL 时追加提示。 | 已确认（静态）、重点复核 | — |
+| [0xb72e4](0xb72e4.c) | `FUN_000b72e4` | 打印以 NUL 结尾的 char32\_t 字符串，缺少终止 NUL 时追加提示。 | 已确认（静态）、重点复核 | — |
+| [0xb733c](0xb733c.c) | `FUN_000b733c` | 打印以 NUL 结尾的 wchar\_t 字符串，缺少终止 NUL 时追加提示。 | 已确认（静态）、重点复核 | — |
+| [0xb7394](0xb7394.c) | `FUN_000b7394` | 输出指针地址及指向内容：空指针打印 "&lt;nullptr&gt;" 或 NULL，否则打印地址与字符串。 | 已确认（静态）、重点复核 | — |
+| [0xb73f4](0xb73f4.c) | `FUN_000b73f4` | 输出 char16\_t 指针地址及指向的 UTF-16 字符串内容。 | 已确认（静态）、重点复核 | — |
+| [0xb7454](0xb7454.c) | `FUN_000b7454` | 输出 char32\_t 指针地址及指向的 UTF-32 字符串内容。 | 已确认（静态）、重点复核 | — |
+| [0xb74b4](0xb74b4.c) | `FUN_000b74b4` | 输出 wchar\_t 指针地址及指向的宽字符串内容。 | 已确认（静态）、重点复核 | — |
+| [0xb7514](0xb7514.c) | `FUN_000b7514` | 以带引号并转义的形式打印 char 字符数组，并标记是否发生十六进制转义。 | 已确认（静态）、重点复核 | — |
+| [0xb75f8](0xb75f8.c) | `FUN_000b75f8` | 以带引号并转义的形式打印 char16\_t 字符数组。 | 已确认（静态）、重点复核 | — |
+| [0xb76e0](0xb76e0.c) | `FUN_000b76e0` | 以带引号并转义的形式打印 char32\_t 字符数组。 | 已确认（静态）、重点复核 | — |
+| [0xb77c4](0xb77c4.c) | `FUN_000b77c4` | 以带引号并转义的形式打印 wchar\_t 字符数组。 | 已确认（静态）、重点复核 | — |
+| [0xb78a8](0xb78a8.c) | `FUN_000b78a8` | 构造内部测试工厂对象（TestFactoryBase 派生，保存测试名与代码位置），用于按需创建测试实例。 | 已确认（静态）、重点复核 | — |
 | [0xb78e8](0xb78e8.c) | `FUN_000b78e8` | 调用 FUN\_000a6456 并返回其结果。 | 已注释 | — |
-| [0xb7904](0xb7904.c) | `FUN_000b7904` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb79e4](0xb79e4.c) | `FUN_000b79e4` | 功能未能确认；可见对 testing::internal::TestFactoryBase::TestFactoryBase 的调用。 | 待确认 | — |
+| [0xb7904](0xb7904.c) | `FUN_000b7904` | 类型参数化测试的注册辅助：解析套件 SetUp/TearDown 钩子与工厂并调用 MakeAndRegisterTestInfo。 | 已确认（静态）、重点复核 | — |
+| [0xb79e4](0xb79e4.c) | `FUN_000b79e4` | 构造另一测试工厂对象（保存 pair&lt;string,CodeLocation&gt;），用于参数化测试生成。 | 已确认（静态）、重点复核 | — |
 | [0xb7a24](0xb7a24.c) | `FUN_000b7a24` | 调用 FUN\_000a68b4 并返回其结果。 | 已注释 | — |
-| [0xb7a40](0xb7a40.c) | `FUN_000b7a40` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xb7b20](0xb7b20.c) | `FUN_000b7b20` | 功能未能确认；可见返回表达式 bVar1 ^ 1。 | 待确认 | — |
-| [0xb7b46](0xb7b46.c) | `FUN_000b7b46` | 功能未能确认；可见返回表达式 bVar1 ^ 1。 | 待确认 | — |
-| [0xb7b6c](0xb7b6c.c) | `FUN_000b7b6c` | 功能未能确认；可见对 testing::AssertionSuccess、testing::AssertionFailure 的调用。 | 待确认 | — |
-| [0xb7cf4](0xb7cf4.c) | `FUN_000b7cf4` | 功能未能确认；可见对 testing::AssertionSuccess、testing::AssertionFailure 的调用。 | 待确认 | — |
-| [0xb7e7c](0xb7e7c.c) | `FUN_000b7e7c` | 功能未能确认；可见对 testing::AssertionSuccess、testing::AssertionFailure 的调用。 | 待确认 | — |
-| [0xb7ffc](0xb7ffc.c) | `FUN_000b7ffc` | 功能未能确认；可见对 testing::AssertionSuccess、testing::AssertionFailure 的调用。 | 待确认 | — |
-| [0xb817c](0xb817c.c) | `FUN_000b817c` | 功能未能确认；可见对 TestInfo 的调用。 | 待确认 | — |
-| [0xb819e](0xb819e.c) | `FUN_000b819e` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
-| [0xb81be](0xb81be.c) | `FUN_000b81be` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
-| [0xb81de](0xb81de.c) | `FUN_000b81de` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
-| [0xb81fe](0xb81fe.c) | `FUN_000b81fe` | 功能未能确认；可见调用方 testing::internal::ParseGoogleTestFlagsOnlyImpl。 | 待确认 | — |
+| [0xb7a40](0xb7a40.c) | `FUN_000b7a40` | 另一参数化测试注册辅助：解析钩子、拷贝参数化名与代码位置并注册生成的 TestInfo。 | 已确认（静态）、重点复核 | — |
+| [0xb7b20](0xb7b20.c) | `FUN_000b7b20` | 对子串查找结果取反并返回布尔值，用于“不包含子串”判断。 | 已确认（静态）、重点复核 | — |
+| [0xb7b46](0xb7b46.c) | `FUN_000b7b46` | 对宽字符串子串查找结果取反并返回布尔值。 | 已确认（静态）、重点复核 | — |
+| [0xb7b6c](0xb7b6c.c) | `FUN_000b7b6c` | 实现 char\* 版本的 HasSubstr 匹配器：比较查找结果，失败时生成带实际值与期望值的 AssertionResult。 | 已确认（静态）、重点复核 | — |
+| [0xb7cf4](0xb7cf4.c) | `FUN_000b7cf4` | 实现 wchar\_t\* 版本的 HasSubstr 匹配器及失败断言描述。 | 已确认（静态）、重点复核 | — |
+| [0xb7e7c](0xb7e7c.c) | `FUN_000b7e7c` | 实现 std::string 版本的 HasSubstr 匹配器及失败断言描述。 | 已确认（静态）、重点复核 | — |
+| [0xb7ffc](0xb7ffc.c) | `FUN_000b7ffc` | 实现 std::wstring 版本的 HasSubstr 匹配器及失败断言描述。 | 已确认（静态）、重点复核 | — |
+| [0xb817c](0xb817c.c) | `FUN_000b817c` | 销毁并释放 TestInfo 对象（调用析构后 operator delete），供测试套件析构遍历使用。 | 已确认（静态）、重点复核 | — |
+| [0xb819e](0xb819e.c) | `FUN_000b819e` | 若指针非空则通过虚表析构槽删除该对象（监听器/环境对象删除器）。 | 已确认（静态）、重点复核 | — |
+| [0xb81be](0xb81be.c) | `FUN_000b81be` | 若指针非空则通过虚表析构槽删除该对象（另一类型删除器）。 | 已确认（静态）、重点复核 | — |
+| [0xb81de](0xb81de.c) | `FUN_000b81de` | 若指针非空则通过虚表析构槽删除该对象（第三处删除器）。 | 已确认（静态）、重点复核 | — |
+| [0xb81fe](0xb81fe.c) | `FUN_000b81fe` | 解析 "--name=value" 形式字符串标志并写入目标 std::string，成功时返回 true。 | 已确认（静态）、重点复核 | — |
 | [0xb8232](0xb8232.c) | `FUN_000b8232` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb8248](0xb8248.c) | `FUN_000b8248` | 功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios\_base::flags 的调用。 | 待确认 | — |
-| [0xb8470](0xb8470.c) | `FUN_000b8470` | 功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios\_base::flags 的调用。 | 待确认 | — |
-| [0xb8698](0xb8698.c) | `FUN_000b8698` | 功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios\_base::flags 的调用。 | 待确认 | — |
+| [0xb8248](0xb8248.c) | `FUN_000b8248` | 将 char 字符按转义规则输出到流（处理 \\\\0、\\\\a、\\\\b 等及非可打印字符的 \\\\xHH 形式）。 | 已确认（静态）、重点复核 | — |
+| [0xb8470](0xb8470.c) | `FUN_000b8470` | 将 char16\_t 字符按转义规则输出到流。 | 已确认（静态）、重点复核 | — |
+| [0xb8698](0xb8698.c) | `FUN_000b8698` | 将 wchar\_t/char32\_t 字符按转义规则输出到流。 | 已确认（静态）、重点复核 | — |
 | [0xb88c0](0xb88c0.c) | `FUN_000b88c0` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xb88d6](0xb88d6.c) | `FUN_000b88d6` | 返回表达式 &amp;DAT\_000ef744 的值。 | 已注释 | — |
-| [0xb88ec](0xb88ec.c) | `FUN_000b88ec` | 功能未能确认；可见对 testing::internal::GetNotDefaultOrNull、testing::internal::IsTrue 的调用。 | 待确认 | — |
-| [0xb89d0](0xb89d0.c) | `FUN_000b89d0` | 功能未能确认；可见对 testing::internal::GetNotDefaultOrNull、testing::internal::IsTrue 的调用。 | 待确认 | — |
+| [0xb88ec](0xb88ec.c) | `FUN_000b88ec` | 返回 SetUpTestSuite/SetUpTestCase 钩子中非默认者，两者同时定义时打印冲突日志。 | 已确认（静态）、重点复核 | — |
+| [0xb89d0](0xb89d0.c) | `FUN_000b89d0` | 返回 TearDownTestSuite/TearDownTestCase 钩子中非默认者，冲突时打印日志。 | 已确认（静态）、重点复核 | — |
 | [0xb8ab4](0xb8ab4.c) | `FUN_000b8ab4` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb8aca](0xb8aca.c) | `FUN_000b8aca` | 功能未能确认；函数体调用了 FUN\_000b8bb6。 | 待确认 | — |
-| [0xb8afe](0xb8afe.c) | `FUN_000b8afe` | 功能未能确认；函数体调用了 FUN\_000b8bdc。 | 待确认 | — |
-| [0xb8b32](0xb8b32.c) | `FUN_000b8b32` | 功能未能确认；可见对 std::\_\_cxx11::string::find 的调用。 | 待确认 | — |
-| [0xb8b5c](0xb8b5c.c) | `FUN_000b8b5c` | 功能未能确认；可见对 std::\_\_cxx11::wstring::find 的调用。 | 待确认 | — |
+| [0xb8aca](0xb8aca.c) | `FUN_000b8aca` | 在区间中查找指定字符并返回是否找到，用于参数名去重检查。 | 已确认（静态）、重点复核 | — |
+| [0xb8afe](0xb8afe.c) | `FUN_000b8afe` | 在字符串向量区间中查找指定字符串并返回是否找到。 | 已确认（静态）、重点复核 | — |
+| [0xb8b32](0xb8b32.c) | `FUN_000b8b32` | 判断 std::string 中是否包含指定字符串（find 结果与 npos 比较）。 | 已确认（静态）、重点复核 | — |
+| [0xb8b5c](0xb8b5c.c) | `FUN_000b8b5c` | 判断 std::wstring 中是否包含指定宽字符串。 | 已确认（静态）、重点复核 | — |
 | [0xb8b86](0xb8b86.c) | `FUN_000b8b86` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xb8b9e](0xb8b9e.c) | `FUN_000b8b9e` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb8bb6](0xb8bb6.c) | `FUN_000b8bb6` | 功能未能确认；函数体调用了 FUN\_000b8c04、FUN\_000b8c28。 | 待确认 | — |
-| [0xb8bdc](0xb8bdc.c) | `FUN_000b8bdc` | 功能未能确认；函数体调用了 FUN\_000b8c54、FUN\_000b8c7c。 | 待确认 | — |
-| [0xb8c04](0xb8c04.c) | `FUN_000b8c04` | 功能未能确认；函数体调用了 FUN\_000b8ca8、FUN\_000b8cbe。 | 待确认 | — |
-| [0xb8c28](0xb8c28.c) | `FUN_000b8c28` | 功能未能确认；函数体调用了 FUN\_000b8cda。 | 待确认 | — |
-| [0xb8c54](0xb8c54.c) | `FUN_000b8c54` | 功能未能确认；函数体调用了 FUN\_000b8e0c、FUN\_000b8e22。 | 待确认 | — |
-| [0xb8c7c](0xb8c7c.c) | `FUN_000b8c7c` | 功能未能确认；函数体调用了 FUN\_000b8e46。 | 待确认 | — |
+| [0xb8bb6](0xb8bb6.c) | `FUN_000b8bb6` | 在字符迭代器区间中查找目标并返回是否找到（std::find 布尔封装）。 | 已确认（静态）、重点复核 | — |
+| [0xb8bdc](0xb8bdc.c) | `FUN_000b8bdc` | 在 std::string 向量区间中查找目标字符串并返回是否找到。 | 已确认（静态）、重点复核 | — |
+| [0xb8c04](0xb8c04.c) | `FUN_000b8c04` | 将单字符值构造为字符串查找所需的临时对象，供 std::find 辅助使用。 | 已确认（静态）、重点复核 | — |
+| [0xb8c28](0xb8c28.c) | `FUN_000b8c28` | 将 std::string 字符迭代器适配为 std::find 辅助接口。 | 已确认（静态）、重点复核 | — |
+| [0xb8c54](0xb8c54.c) | `FUN_000b8c54` | 将单字符值包装为 std::string 视图供后续查找。 | 已确认（静态）、重点复核 | — |
+| [0xb8c7c](0xb8c7c.c) | `FUN_000b8c7c` | 将 vector&lt;string&gt; 迭代器适配为 std::find 辅助接口。 | 已确认（静态）、重点复核 | — |
 | [0xb8ca8](0xb8ca8.c) | `FUN_000b8ca8` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb8cbe](0xb8cbe.c) | `FUN_000b8cbe` | 功能未能确认；函数体调用了 FUN\_000b8ca8。 | 待确认 | — |
-| [0xb8cda](0xb8cda.c) | `FUN_000b8cda` | 功能未能确认；函数体调用了 FUN\_000b8f78。 | 待确认 | — |
+| [0xb8cbe](0xb8cbe.c) | `FUN_000b8cbe` | 构造单字符临时对象以驱动字符串迭代器查找。 | 已确认（静态）、重点复核 | — |
+| [0xb8cda](0xb8cda.c) | `FUN_000b8cda` | 在 std::string 区间内逐字符扫描查找目标字符的核心循环。 | 已确认（静态）、重点复核 | — |
 | [0xb8e0c](0xb8e0c.c) | `FUN_000b8e0c` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xb8e22](0xb8e22.c) | `FUN_000b8e22` | 功能未能确认；函数体调用了 FUN\_000b8e0c。 | 待确认 | — |
-| [0xb8e46](0xb8e46.c) | `FUN_000b8e46` | 功能未能确认；函数体调用了 FUN\_000b8fa2。 | 待确认 | — |
-| [0xb8f78](0xb8f78.c) | `FUN_000b8f78` | 功能未能确认；函数体调用了 FUN\_000a70c4。 | 待确认 | — |
-| [0xb8fa2](0xb8fa2.c) | `FUN_000b8fa2` | 功能未能确认；函数体调用了 FUN\_000a7220。 | 待确认 | — |
-| [0xb8fca](0xb8fca.c) | `FUN_000b8fca` | 功能未能确认；可见对 TestFactoryBase 的调用。 | 待确认 | — |
+| [0xb8e22](0xb8e22.c) | `FUN_000b8e22` | 从字符值构造字符串迭代器辅助对象。 | 已确认（静态）、重点复核 | — |
+| [0xb8e46](0xb8e46.c) | `FUN_000b8e46` | 在 vector&lt;string&gt; 区间内逐元素比较查找目标字符串的核心循环。 | 已确认（静态）、重点复核 | — |
+| [0xb8f78](0xb8f78.c) | `FUN_000b8f78` | 字符相等谓词，调用底层字符串比较辅助判断两字符是否相等。 | 已确认（静态）、重点复核 | — |
+| [0xb8fa2](0xb8fa2.c) | `FUN_000b8fa2` | 字符串相等谓词，调用底层比较辅助判断两字符串是否相等。 | 已确认（静态）、重点复核 | — |
+| [0xb8fca](0xb8fca.c) | `FUN_000b8fca` | 析构参数化测试工厂派生类：释放 pair&lt;string,CodeLocation&gt; 成员并调用 TestFactoryBase 基类析构。 | 已确认（静态）、重点复核 | — |
 | [0xb9000](0xb9000.c) | `FUN_000b9000` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0xb901e](0xb901e.c) | `FUN_000b901e` | 功能未能确认；可见对 TestFactoryBase 的调用。 | 待确认 | — |
+| [0xb901e](0xb901e.c) | `FUN_000b901e` | 析构另一测试工厂派生类：释放 string 与 CodeLocation 成员并调用基类析构。 | 已确认（静态）、重点复核 | — |
 | [0xb9054](0xb9054.c) | `FUN_000b9054` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0xb9072](0xb9072.c) | `FUN_000b9072` | 功能未能确认；可见对 string、CodeLocation 的调用。 | 待确认 | — |
+| [0xb9072](0xb9072.c) | `FUN_000b9072` | 析构含 CodeLocation 与 string 成员的测试派生类对象。 | 已确认（静态）、重点复核 | — |
 | [0xb90b0](0xb90b0.c) | `FUN_000b90b0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0xb90ce](0xb90ce.c) | `FUN_000b90ce` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0xb90ce](0xb90ce.c) | `FUN_000b90ce` | 全局静态初始化：按 GTEST\_\* 环境变量初始化所有 GoogleTest 标志（filter、output、repeat、death\_test\_style、color 等默认值）。 | 已确认（静态）、重点复核 | — |
 | [0xb95f4](0xb95f4.c) | `_INIT_4` | 将调用转交给 FUN\_000b90ce。 | 已注释 | — |
 | [0xb9604](0xb9604.c) | `std::numeric_limits<double>::infinity` | 直接返回常量 0。 | 已注释 | — |
-| [0xb9624](0xb9624.c) | `std::char_traits<char>::compare` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
+| [0xb9624](0xb9624.c) | `std::char_traits<char>::compare` | 比较两段 char 字符序列（std::char\_traits&lt;char&gt;::compare）。 | 已确认（静态）、重点复核 | — |
 | [0xb9650](0xb9650.c) | `std::char_traits<char>::length` | char\_traits：取得内容长度。 | 已注释 | — |
 | [0xb9668](0xb9668.c) | `std::char_traits<wchar_t>::length` | char\_traits：取得内容长度。 | 已注释 | — |
 | [0xb9680](0xb9680.c) | `std::char_traits<char16_t>::eq` | 返回表达式 \*param\_1 == \*param\_2 的值。 | 已注释 | — |
@@ -4149,45 +4149,45 @@
 | [0xb9774](0xb9774.c) | `std::hash<std::__cxx11::string>::operator()` | hash：执行函数调用运算。 | 已注释 | — |
 | [0xb97a8](0xb97a8.c) | `std::operator&` | 返回表达式 param\_2 &amp; param\_1 的值。 | 已注释 | — |
 | [0xb97c4](0xb97c4.c) | `std::operator\|` | 返回表达式 param\_2 \| param\_1 的值。 | 已注释 | — |
-| [0xb97e0](0xb97e0.c) | `std::operator~` | 功能未能确认。 | 待确认 | — |
-| [0xb97f8](0xb97f8.c) | `std::operator\|=` | 功能未能确认。 | 待确认 | — |
-| [0xb981e](0xb981e.c) | `std::operator&=` | 功能未能确认。 | 待确认 | — |
+| [0xb97e0](0xb97e0.c) | `std::operator~` | 对 std::ios 格式标志位执行按位取反并返回。 | 已确认（静态）、重点复核 | — |
+| [0xb97f8](0xb97f8.c) | `std::operator\|=` | 对 std::ios 格式标志位执行按位或并写回目标。 | 已确认（静态）、重点复核 | — |
+| [0xb981e](0xb981e.c) | `std::operator&=` | 对 std::ios 格式标志位执行按位与并写回目标。 | 已确认（静态）、重点复核 | — |
 | [0xb9844](0xb9844.c) | `std::ios_base::flags` | 读取并返回 this 偏移 0xc 处的字段。 | 已注释 | — |
-| [0xb985c](0xb985c.c) | `std::ios_base::flags` | 功能未能确认；可见将 param\_2 写入 this 偏移 0xc 处的操作。 | 待确认 | — |
-| [0xb9880](0xb9880.c) | `std::ios_base::setf` | 功能未能确认。 | 待确认 | — |
-| [0xb98a6](0xb98a6.c) | `std::ios_base::setf` | 功能未能确认。 | 待确认 | — |
-| [0xb98f0](0xb98f0.c) | `std::uppercase` | 功能未能确认；可见对 ios\_base::setf 的调用。 | 待确认 | — |
-| [0xb990c](0xb990c.c) | `std::hex` | 功能未能确认；可见对 ios\_base::setf 的调用。 | 待确认 | — |
+| [0xb985c](0xb985c.c) | `std::ios_base::flags` | 读取或设置 ios\_base 的格式标志，返回旧值。 | 已确认（静态）、重点复核 | — |
+| [0xb9880](0xb9880.c) | `std::ios_base::setf` | 向 ios\_base 追加格式标志位并返回旧值。 | 已确认（静态）、重点复核 | — |
+| [0xb98a6](0xb98a6.c) | `std::ios_base::setf` | 在掩码清除后设置指定 ios\_base 格式标志位并返回旧值。 | 已确认（静态）、重点复核 | — |
+| [0xb98f0](0xb98f0.c) | `std::uppercase` | 为 ios\_base 设置 uppercase 格式标志。 | 已确认（静态）、重点复核 | — |
+| [0xb990c](0xb990c.c) | `std::hex` | 为 ios\_base 设置十六进制（hex）输出格式标志。 | 已确认（静态）、重点复核 | — |
 | [0xb9928](0xb9928.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>::count` | 返回表达式 \*(undefined8 \*)this 的值。 | 已注释 | — |
 | [0xb9944](0xb9944.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>::duration<long_long,void>` | 构造 duration 对象。 | 已注释 | — |
-| [0xb9968](0xb9968.c) | `std::chrono::_V2::system_clock::from_time_t` | 功能未能确认；可见对 time\_point 的调用。 | 待确认 | — |
-| [0xb99a8](0xb99a8.c) | `testing::internal::GTestLog::GetStream` | 功能未能确认。 | 待确认 | — |
+| [0xb9968](0xb9968.c) | `std::chrono::_V2::system_clock::from_time_t` | 将 time\_t 转换为 system\_clock 的 time\_point。 | 已确认（静态）、重点复核 | — |
+| [0xb99a8](0xb99a8.c) | `testing::internal::GTestLog::GetStream` | 返回 GTestLog 内部用于日志输出的 ostream 引用。 | 已确认（静态）、重点复核 | — |
 | [0xb99cc](0xb99cc.c) | `testing::internal::LogToStderr` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xb99da](0xb99da.c) | `testing::internal::FlushInfoLog` | 刷新流缓冲区（fflush）。 | 已注释 | — |
-| [0xb99e8](0xb99e8.c) | `testing::internal::MutexBase::Lock` | 功能未能确认；可见对 GTestLog::GTestLog、GTestLog::GetStream 的调用。 | 待确认 | — |
-| [0xb9a70](0xb9a70.c) | `testing::internal::MutexBase::Unlock` | 功能未能确认；可见对 GTestLog::GTestLog、GTestLog::GetStream 的调用。 | 待确认 | — |
+| [0xb99e8](0xb99e8.c) | `testing::internal::MutexBase::Lock` | 加锁互斥量，失败时通过 GTestLog 输出 pthread\_mutex\_lock 错误原因。 | 已确认（静态）、重点复核 | — |
+| [0xb9a70](0xb9a70.c) | `testing::internal::MutexBase::Unlock` | 解锁互斥量，失败时通过 GTestLog 输出 pthread\_mutex\_unlock 错误原因。 | 已确认（静态）、重点复核 | — |
 | [0xb9af0](0xb9af0.c) | `testing::internal::Mutex::Mutex` | 构造 Mutex 对象。 | 已注释 | — |
 | [0xb9b74](0xb9b74.c) | `testing::internal::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0xb9bf0](0xb9bf0.c) | `testing::internal::GTestMutexLock::GTestMutexLock` | 构造 GTestMutexLock 对象。 | 已注释 | — |
 | [0xb9c14](0xb9c14.c) | `testing::internal::GTestMutexLock::~GTestMutexLock` | 析构 GTestMutexLock 对象。 | 已注释 | — |
 | [0xb9c30](0xb9c30.c) | `testing::internal::ThreadLocalValueHolderBase::~ThreadLocalValueHolderBase` | 析构 ThreadLocalValueHolderBase 对象。 | 已注释 | — |
 | [0xb9c60](0xb9c60.c) | `testing::internal::ThreadLocalValueHolderBase::~ThreadLocalValueHolderBase` | 析构 ThreadLocalValueHolderBase 对象。 | 已注释 | — |
-| [0xb9c7e](0xb9c7e.c) | `DeleteThreadLocalValue` | 功能未能确认；通过 \*param\_1 + 4 处的函数指针间接调用。 | 待确认 | — |
+| [0xb9c7e](0xb9c7e.c) | `DeleteThreadLocalValue` | 删除线程本地存储对象：非空时调用其虚析构槽释放内存。 | 已确认（静态）、重点复核 | — |
 | [0xb9c9e](0xb9c9e.c) | `testing::internal::IsDigit` | 返回表达式 (byte)param\_1 - 0x30 &lt; 10 的值。 | 已注释 | — |
-| [0xb9ccc](0xb9ccc.c) | `testing::internal::IsSpace` | 功能未能确认；可见对 isspace 的调用。 | 待确认 | — |
-| [0xb9cf2](0xb9cf2.c) | `testing::internal::IsXDigit` | 功能未能确认；可见对 isxdigit 的调用。 | 待确认 | — |
-| [0xb9d18](0xb9d18.c) | `testing::internal::IsXDigit` | 功能未能确认；可见对 isxdigit 的调用。 | 待确认 | — |
-| [0xb9d4c](0xb9d4c.c) | `testing::internal::IsXDigit` | 功能未能确认；可见对 isxdigit 的调用。 | 待确认 | — |
-| [0xb9d7c](0xb9d7c.c) | `testing::internal::IsXDigit` | 功能未能确认；可见对 isxdigit 的调用。 | 待确认 | — |
-| [0xb9dac](0xb9dac.c) | `testing::internal::ToUpper` | 功能未能确认；可见对 toupper 的调用。 | 待确认 | — |
-| [0xb9dca](0xb9dca.c) | `testing::internal::StripTrailingSpaces` | 功能未能确认；可见对 std::\_\_cxx11::string::end、std::\_\_cxx11::string::begin 的调用。 | 待确认 | — |
+| [0xb9ccc](0xb9ccc.c) | `testing::internal::IsSpace` | 调用 isspace 判断字符是否为空白。 | 已确认（静态）、重点复核 | — |
+| [0xb9cf2](0xb9cf2.c) | `testing::internal::IsXDigit` | 调用 isxdigit 判断字符串指针处的字符是否为十六进制数字（char 版）。 | 已确认（静态）、重点复核 | — |
+| [0xb9d18](0xb9d18.c) | `testing::internal::IsXDigit` | 调用 isxdigit 判断字符是否为十六进制数字（char16\_t 版）。 | 已确认（静态）、重点复核 | — |
+| [0xb9d4c](0xb9d4c.c) | `testing::internal::IsXDigit` | 调用 isxdigit 判断字符是否为十六进制数字（char32\_t 版）。 | 已确认（静态）、重点复核 | — |
+| [0xb9d7c](0xb9d7c.c) | `testing::internal::IsXDigit` | 调用 isxdigit 判断字符是否为十六进制数字（wchar\_t 版）。 | 已确认（静态）、重点复核 | — |
+| [0xb9dac](0xb9dac.c) | `testing::internal::ToUpper` | 调用 toupper 将字符转换为大写。 | 已确认（静态）、重点复核 | — |
+| [0xb9dca](0xb9dca.c) | `testing::internal::StripTrailingSpaces` | 去除字符串尾部的空格字符并返回修改后的字符串。 | 已确认（静态）、重点复核 | — |
 | [0xb9e58](0xb9e58.c) | `testing::internal::posix::FileNo` | 调用 fileno 并返回其结果。 | 已注释 | — |
 | [0xb9e70](0xb9e70.c) | `testing::internal::posix::DoIsATTY` | 调用 isatty 并返回其结果。 | 已注释 | — |
 | [0xb9e88](0xb9e88.c) | `testing::internal::posix::Stat` | 调用 FUN\_000d6004 并返回其结果。 | 已注释 | — |
 | [0xb9ea4](0xb9ea4.c) | `testing::internal::posix::StrCaseCmp` | 调用 strcasecmp 并返回其结果。 | 已注释 | — |
 | [0xb9ec0](0xb9ec0.c) | `testing::internal::posix::StrDup` | 复制字符串并分配存储空间 并返回调用结果。 | 已注释 | — |
 | [0xb9ed8](0xb9ed8.c) | `testing::internal::posix::IsDir` | 返回表达式 (param\_1-&gt;st\_mode &amp; 0xf000) == 0x4000 的值。 | 已注释 | — |
-| [0xb9f00](0xb9f00.c) | `testing::internal::posix::IsATTY` | 功能未能确认；可见对 \_\_errno\_location、DoIsATTY 的调用。 | 待确认 | — |
+| [0xb9f00](0xb9f00.c) | `testing::internal::posix::IsATTY` | 判断文件描述符是否连接终端（保存并恢复 errno）。 | 已确认（静态）、重点复核 | — |
 | [0xb9f2e](0xb9f2e.c) | `testing::internal::posix::FOpen` | 打开文件流 并返回调用结果。 | 已注释 | — |
 | [0xb9f4a](0xb9f4a.c) | `testing::internal::posix::FDOpen` | 调用 fdopen 并返回其结果。 | 已注释 | — |
 | [0xb9f66](0xb9f66.c) | `testing::internal::posix::FClose` | 关闭文件流 并返回调用结果。 | 已注释 | — |
@@ -4196,19 +4196,19 @@
 | [0xb9fbe](0xb9fbe.c) | `testing::internal::posix::Close` | 调用 close 并返回其结果。 | 已注释 | — |
 | [0xb9fd6](0xb9fd6.c) | `testing::internal::posix::StrError` | 调用 strerror 并返回其结果。 | 已注释 | — |
 | [0xb9fee](0xb9fee.c) | `testing::internal::posix::GetEnv` | 调用 getenv 并返回其结果。 | 已注释 | — |
-| [0xba006](0xba006.c) | `testing::internal::posix::Abort` | 功能未能确认；可见对 abort 的调用。 | 待确认 | — |
+| [0xba006](0xba006.c) | `testing::internal::posix::Abort` | 调用 abort 终止当前进程（测试断言失败兜底路径）。 | 已确认（静态）、重点复核 | — |
 | [0xba00e](0xba00e.c) | `testing::Message::Message` | 构造 Message 对象。 | 已注释 | — |
-| [0xba06c](0xba06c.c) | `testing::operator<<` | 功能未能确认；可见对 Message::GetString\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
+| [0xba06c](0xba06c.c) | `testing::operator<<` | 将 Message 对象内容通过 GetString 输出到 std::ostream。 | 已确认（静态）、重点复核 | — |
 | [0xba0a4](0xba0a4.c) | `std::atomic<int>::atomic` | 构造 atomic 对象。 | 已注释 | — |
 | [0xba0c2](0xba0c2.c) | `std::setprecision` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xba0d8](0xba0d8.c) | `std::setw` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xba0ee](0xba0ee.c) | `std::_Rb_tree_header::_Rb_tree_header` | 构造 \_Rb\_tree\_header 对象。 | 已注释 | — |
-| [0xba10c](0xba10c.c) | `std::_Rb_tree_header::_M_reset` | 功能未能确认；可见将 0 写入 this 偏移 4 处的操作。 | 待确认 | — |
+| [0xba10c](0xba10c.c) | `std::_Rb_tree_header::_M_reset` | 重置红黑树头节点使其重新指向自身并清零节点计数。 | 已确认（静态）、重点复核 | — |
 | [0xba138](0xba138.c) | `testing::internal::FilePath::FilePath` | 构造 FilePath 对象。 | 已注释 | — |
 | [0xba178](0xba178.c) | `testing::internal::FilePath::FilePath` | 构造 FilePath 对象。 | 已注释 | — |
 | [0xba198](0xba198.c) | `testing::internal::FilePath::FilePath` | 构造 FilePath 对象。 | 已注释 | — |
 | [0xba1bc](0xba1bc.c) | `testing::internal::FilePath::operator=` | FilePath：执行赋值操作。 | 已注释 | — |
-| [0xba1d8](0xba1d8.c) | `testing::internal::FilePath::Set` | 功能未能确认。 | 待确认 | — |
+| [0xba1d8](0xba1d8.c) | `testing::internal::FilePath::Set` | 将路径字符串复制到 FilePath 对象的内部存储。 | 已确认（静态）、重点复核 | — |
 | [0xba1f6](0xba1f6.c) | `testing::internal::FilePath::string[abi:cxx11]` | 原样返回传入的 this。 | 已注释 | — |
 | [0xba20c](0xba20c.c) | `testing::internal::FilePath::c_str` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xba226](0xba226.c) | `testing::internal::FilePath::IsEmpty` | 调用 std::\_\_cxx11::string::empty 并返回其结果。 | 已注释 | — |
@@ -4216,26 +4216,26 @@
 | [0xba270](0xba270.c) | `testing::internal::TestFactoryBase::~TestFactoryBase` | 析构 TestFactoryBase 对象。 | 已注释 | — |
 | [0xba290](0xba290.c) | `testing::internal::TestFactoryBase::TestFactoryBase` | 构造 TestFactoryBase 对象。 | 已注释 | — |
 | [0xba2c0](0xba2c0.c) | `testing::internal::CodeLocation::CodeLocation` | 构造 CodeLocation 对象。 | 已注释 | — |
-| [0xba2e6](0xba2e6.c) | `testing::internal::GetNotDefaultOrNull` | 功能未能确认。 | 待确认 | — |
+| [0xba2e6](0xba2e6.c) | `testing::internal::GetNotDefaultOrNull` | 若给定函数指针不等于默认值则返回该指针，否则返回空。 | 已确认（静态）、重点复核 | — |
 | [0xba30a](0xba30a.c) | `testing::internal::CodeLocation::~CodeLocation` | 析构 CodeLocation 对象。 | 已注释 | — |
-| [0xba324](0xba324.c) | `testing::internal::SkipComma` | 功能未能确认；可见对 strchr、IsSpace 的调用。 | 待确认 | — |
-| [0xba362](0xba362.c) | `testing::internal::GetPrefixUntilComma[abi:cxx11]` | 功能未能确认；可见对 strchr、allocator 的调用。 | 待确认 | — |
-| [0xba3da](0xba3da.c) | `testing::internal::AlwaysFalse` | 功能未能确认；可见对 AlwaysTrue 的调用。 | 待确认 | — |
+| [0xba324](0xba324.c) | `testing::internal::SkipComma` | 跳过逗号后的空白字符并返回下一个字段起始位置。 | 已确认（静态）、重点复核 | — |
+| [0xba362](0xba362.c) | `testing::internal::GetPrefixUntilComma[abi:cxx11]` | 提取字符串中第一个逗号之前的子串，没有逗号时返回整个字符串。 | 已确认（静态）、重点复核 | — |
+| [0xba3da](0xba3da.c) | `testing::internal::AlwaysFalse` | 恒返回 false（借助 AlwaysTrue 防止编译器优化掉条件分支）。 | 已确认（静态）、重点复核 | — |
 | [0xba3ee](0xba3ee.c) | `testing::internal::Random::Random` | 构造 Random 对象。 | 已注释 | — |
-| [0xba40c](0xba40c.c) | `testing::internal::Random::Reseed` | 功能未能确认。 | 待确认 | — |
+| [0xba40c](0xba40c.c) | `testing::internal::Random::Reseed` | 用给定种子重置 Random 生成器的状态。 | 已确认（静态）、重点复核 | — |
 | [0xba428](0xba428.c) | `testing::internal::PrintTo` | 将调用转交给 PrintStringTo。 | 已注释 | — |
 | [0xba442](0xba442.c) | `testing::internal::PrintTo` | 将调用转交给 PrintWideStringTo。 | 已注释 | — |
-| [0xba45c](0xba45c.c) | `testing::internal::UniversalTersePrinter<char_const*>::Print` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xba4c0](0xba4c0.c) | `testing::internal::UniversalTersePrinter<wchar_t_const*>::Print` | 功能未能确认；可见对 allocator、std::\_\_cxx11::wstring::wstring 的调用。 | 待确认 | — |
+| [0xba45c](0xba45c.c) | `testing::internal::UniversalTersePrinter<char_const*>::Print` | 将 char const\* 字符串以带引号和转义的形式打印到输出流。 | 已确认（静态）、重点复核 | — |
+| [0xba4c0](0xba4c0.c) | `testing::internal::UniversalTersePrinter<wchar_t_const*>::Print` | 将 wchar\_t const\* 字符串以带引号转义的宽字符形式打印到输出流。 | 已确认（静态）、重点复核 | — |
 | [0xba524](0xba524.c) | `testing::MatchResultListener::MatchResultListener` | 构造 MatchResultListener 对象。 | 已注释 | — |
 | [0xba55c](0xba55c.c) | `testing::MatchResultListener::stream` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0xba574](0xba574.c) | `testing::MatchResultListener::~MatchResultListener` | 析构 MatchResultListener 对象。 | 已注释 | — |
 | [0xba5a4](0xba5a4.c) | `testing::MatchResultListener::~MatchResultListener` | 析构 MatchResultListener 对象。 | 已注释 | — |
 | [0xba5c4](0xba5c4.c) | `testing::MatcherDescriberInterface::~MatcherDescriberInterface` | 析构 MatcherDescriberInterface 对象。 | 已注释 | — |
 | [0xba5f4](0xba5f4.c) | `testing::MatcherDescriberInterface::~MatcherDescriberInterface` | 析构 MatcherDescriberInterface 对象。 | 已注释 | — |
-| [0xba614](0xba614.c) | `testing::MatcherDescriberInterface::DescribeNegationTo` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0xba614](0xba614.c) | `testing::MatcherDescriberInterface::DescribeNegationTo` | 输出否定匹配器的描述：在正向描述前加 "not "。 | 已确认（静态）、重点复核 | — |
 | [0xba654](0xba654.c) | `testing::internal::DummyMatchResultListener::DummyMatchResultListener` | 构造 DummyMatchResultListener 对象。 | 已注释 | — |
-| [0xba688](0xba688.c) | `testing::internal::SharedPayloadBase::Unref` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0xba688](0xba688.c) | `testing::internal::SharedPayloadBase::Unref` | 以原子操作递减 SharedPayloadBase 引用计数，返回是否降到零。 | 已确认（静态）、重点复核 | — |
 | [0xba6d4](0xba6d4.c) | `testing::internal::DeathTest::~DeathTest` | 析构 DeathTest 对象。 | 已注释 | — |
 | [0xba704](0xba704.c) | `testing::internal::DeathTest::~DeathTest` | 析构 DeathTest 对象。 | 已注释 | — |
 | [0xba724](0xba724.c) | `testing::internal::DeathTestFactory::~DeathTestFactory` | 析构 DeathTestFactory 对象。 | 已注释 | — |
@@ -4249,14 +4249,14 @@
 | [0xba852](0xba852.c) | `testing::internal::InternalRunDeathTestFlag::write_fd` | InternalRunDeathTestFlag：写入 fd。 | 已注释 | — |
 | [0xba86c](0xba86c.c) | `testing::TestPartResult::TestPartResult` | 构造 TestPartResult 对象。 | 已注释 | — |
 | [0xba900](0xba900.c) | `testing::TestPartResult::type` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
-| [0xba918](0xba918.c) | `testing::TestPartResult::file_name` | 功能未能确认；可见对 std::\_\_cxx11::string::empty、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xba918](0xba918.c) | `testing::TestPartResult::file_name` | 返回 TestPartResult 的文件名 C 字符串，文件名缺失时返回空指针。 | 已确认（静态）、重点复核 | — |
 | [0xba948](0xba948.c) | `testing::TestPartResult::line_number` | 读取并返回 this 偏移 0x1c 处的字段。 | 已注释 | — |
 | [0xba960](0xba960.c) | `testing::TestPartResult::summary` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xba97c](0xba97c.c) | `testing::TestPartResult::message` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xba998](0xba998.c) | `testing::TestPartResult::skipped` | 返回表达式 \*(int \*)this == 3 的值。 | 已注释 | — |
 | [0xba9ba](0xba9ba.c) | `testing::TestPartResult::nonfatally_failed` | 返回表达式 \*(int \*)this == 1 的值。 | 已注释 | — |
 | [0xba9dc](0xba9dc.c) | `testing::TestPartResult::fatally_failed` | 返回表达式 \*(int \*)this == 2 的值。 | 已注释 | — |
-| [0xba9fe](0xba9fe.c) | `testing::TestPartResult::failed` | 功能未能确认；可见对 fatally\_failed、nonfatally\_failed 的调用。 | 待确认 | — |
+| [0xba9fe](0xba9fe.c) | `testing::TestPartResult::failed` | 判断 TestPartResult 是否为致命或非致命失败。 | 已确认（静态）、重点复核 | — |
 | [0xbaa2c](0xbaa2c.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xbaa44](0xbaa44.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xbaa5e](0xbaa5e.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::vector` | 构造 vector 对象。 | 已注释 | — |
@@ -4267,30 +4267,30 @@
 | [0xbaaf8](0xbaaf8.c) | `std::vector<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0xbab12](0xbab12.c) | `testing::internal::ParameterizedTestSuiteRegistry::ParameterizedTestSuiteRegistry` | 构造 ParameterizedTestSuiteRegistry 对象。 | 已注释 | — |
 | [0xbab2c](0xbab2c.c) | `testing::internal::ParameterizedTestSuiteRegistry::~ParameterizedTestSuiteRegistry` | 析构 ParameterizedTestSuiteRegistry 对象。 | 已注释 | — |
-| [0xbab9e](0xbab9e.c) | `testing::internal::ParameterizedTestSuiteRegistry::RegisterTests` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xbab9e](0xbab9e.c) | `testing::internal::ParameterizedTestSuiteRegistry::RegisterTests` | 遍历参数化测试套件信息并调用其 RegisterTests 虚函数完成注册。 | 已确认（静态）、重点复核 | — |
 | [0xbac06](0xbac06.c) | `testing::internal::CodeLocation::CodeLocation` | 构造 CodeLocation 对象。 | 已注释 | — |
 | [0xbac2e](0xbac2e.c) | `testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo::TypeParameterizedTestSuiteInfo` | 构造 TypeParameterizedTestSuiteInfo 对象。 | 已注释 | — |
 | [0xbac52](0xbac52.c) | `testing::Test::SetUpTestSuite` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xbac60](0xbac60.c) | `testing::Test::TearDownTestSuite` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xbac6e](0xbac6e.c) | `testing::Test::TearDownTestCase` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xbac7c](0xbac7c.c) | `testing::Test::SetUpTestCase` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xbac8a](0xbac8a.c) | `testing::Test::DeleteSelf_` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0xbac8a](0xbac8a.c) | `testing::Test::DeleteSelf_` | 通过虚析构槽删除当前 Test 对象自身。 | 已确认（静态）、重点复核 | — |
 | [0xbacac](0xbacac.c) | `testing::Test::Setup` | 直接返回常量 0。 | 已注释 | — |
 | [0xbacc2](0xbacc2.c) | `testing::TestProperty::TestProperty` | 构造 TestProperty 对象。 | 已注释 | — |
 | [0xbacee](0xbacee.c) | `testing::TestProperty::key` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xbad08](0xbad08.c) | `testing::TestProperty::value` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
-| [0xbad24](0xbad24.c) | `testing::TestProperty::SetValue` | 功能未能确认。 | 待确认 | — |
-| [0xbad42](0xbad42.c) | `testing::TestResult::Passed` | 功能未能确认；可见对 Skipped、Failed 的调用。 | 待确认 | — |
+| [0xbad24](0xbad24.c) | `testing::TestProperty::SetValue` | 设置 TestProperty 对象的字符串值。 | 已确认（静态）、重点复核 | — |
+| [0xbad42](0xbad42.c) | `testing::TestResult::Passed` | 判断 TestResult 是否通过（未被跳过且无失败结果）。 | 已确认（静态）、重点复核 | — |
 | [0xbad7c](0xbad7c.c) | `testing::TestResult::elapsed_time` | 读取并返回 this 偏移 0x48 处的字段。 | 已注释 | — |
 | [0xbad98](0xbad98.c) | `testing::TestResult::start_timestamp` | TestResult：启动 timestamp。 | 已注释 | — |
 | [0xbadb4](0xbadb4.c) | `testing::TestResult::set_start_timestamp` | TestResult：设置 start\_timestamp。 | 已注释 | — |
 | [0xbadd6](0xbadd6.c) | `testing::TestResult::set_elapsed_time` | TestResult：设置 elapsed\_time。 | 已注释 | — |
 | [0xbadf8](0xbadf8.c) | `testing::TestResult::death_test_count` | 读取并返回 this 偏移 0x38 处的字段。 | 已注释 | — |
-| [0xbae10](0xbae10.c) | `testing::TestResult::increment_death_test_count` | 功能未能确认。 | 待确认 | — |
+| [0xbae10](0xbae10.c) | `testing::TestResult::increment_death_test_count` | 递增 TestResult 中的死亡测试计数。 | 已确认（静态）、重点复核 | — |
 | [0xbae32](0xbae32.c) | `testing::TestInfo::test_suite_name` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xbae4c](0xbae4c.c) | `testing::TestInfo::name` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
-| [0xbae68](0xbae68.c) | `testing::TestInfo::type_param` | 功能未能确认；可见对 get、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xbaeaa](0xbaeaa.c) | `testing::TestInfo::value_param` | 功能未能确认；可见对 get、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xbae68](0xbae68.c) | `testing::TestInfo::type_param` | 返回 TestInfo 的类型参数 C 字符串（未设置为空）。 | 已确认（静态）、重点复核 | — |
+| [0xbaeaa](0xbaeaa.c) | `testing::TestInfo::value_param` | 返回 TestInfo 的值参数 C 字符串（未设置为空）。 | 已确认（静态）、重点复核 | — |
 | [0xbaeec](0xbaeec.c) | `testing::TestInfo::file` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
 | [0xbaf08](0xbaf08.c) | `testing::TestInfo::line` | 读取并返回 this 偏移 0x50 处的字段。 | 已注释 | — |
 | [0xbaf20](0xbaf20.c) | `testing::TestInfo::is_in_another_shard` | TestInfo：判断是否为 in\_another\_shard。 | 已注释 | — |
@@ -4300,10 +4300,10 @@
 | [0xbafa0](0xbafa0.c) | `testing::TestInfo::increment_death_test_count` | 调用 TestResult::increment\_death\_test\_count 并返回其结果。 | 已注释 | — |
 | [0xbafbc](0xbafbc.c) | `testing::TestInfo::ClearTestResult` | 将调用转交给 TestResult::Clear。 | 已注释 | — |
 | [0xbafd6](0xbafd6.c) | `testing::TestSuite::name` | 调用 std::\_\_cxx11::string::c\_str 并返回其结果。 | 已注释 | — |
-| [0xbaff2](0xbaff2.c) | `testing::TestSuite::type_param` | 功能未能确认；可见对 get、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
+| [0xbaff2](0xbaff2.c) | `testing::TestSuite::type_param` | 返回 TestSuite 的类型参数 C 字符串（未设置为空）。 | 已确认（静态）、重点复核 | — |
 | [0xbb034](0xbb034.c) | `testing::TestSuite::should_run` | 返回表达式 this\[0x40\] 的值。 | 已注释 | — |
-| [0xbb04e](0xbb04e.c) | `testing::TestSuite::Passed` | 功能未能确认；可见对 Failed 的调用。 | 待确认 | — |
-| [0xbb06c](0xbb06c.c) | `testing::TestSuite::Failed` | 功能未能确认；可见对 failed\_test\_count、ad\_hoc\_test\_result 的调用。 | 待确认 | — |
+| [0xbb04e](0xbb04e.c) | `testing::TestSuite::Passed` | 判断测试套件是否通过（未失败）。 | 已确认（静态）、重点复核 | — |
+| [0xbb06c](0xbb06c.c) | `testing::TestSuite::Failed` | 判断测试套件是否失败（存在失败测试或 ad-hoc 测试失败）。 | 已确认（静态）、重点复核 | — |
 | [0xbb0a2](0xbb0a2.c) | `testing::TestSuite::elapsed_time` | 读取并返回 this 偏移 0x50 处的字段。 | 已注释 | — |
 | [0xbb0be](0xbb0be.c) | `testing::TestSuite::start_timestamp` | TestSuite：启动 timestamp。 | 已注释 | — |
 | [0xbb0da](0xbb0da.c) | `testing::TestSuite::ad_hoc_test_result` | 返回表达式 this + 0x58 的值。 | 已注释 | — |
@@ -4311,12 +4311,12 @@
 | [0xbb10a](0xbb10a.c) | `testing::TestSuite::test_info_list` | 返回表达式 this + 0x20 的值。 | 已注释 | — |
 | [0xbb122](0xbb122.c) | `testing::TestSuite::set_should_run` | TestSuite：设置 should\_run。 | 已注释 | — |
 | [0xbb142](0xbb142.c) | `testing::TestSuite::ClearTestSuiteResult` | 将调用转交给 ClearResult。 | 已注释 | — |
-| [0xbb158](0xbb158.c) | `testing::TestSuite::RunSetUpTestSuite` | 功能未能确认；通过 this + 0x38 处的函数指针间接调用。 | 待确认 | — |
-| [0xbb176](0xbb176.c) | `testing::TestSuite::RunTearDownTestSuite` | 功能未能确认；通过 this + 0x3c 处的函数指针间接调用。 | 待确认 | — |
-| [0xbb194](0xbb194.c) | `testing::TestSuite::TestPassed` | 功能未能确认；可见对 TestInfo::should\_run、TestInfo::result 的调用。 | 待确认 | — |
-| [0xbb1ca](0xbb1ca.c) | `testing::TestSuite::TestSkipped` | 功能未能确认；可见对 TestInfo::should\_run、TestInfo::result 的调用。 | 待确认 | — |
-| [0xbb200](0xbb200.c) | `testing::TestSuite::TestFailed` | 功能未能确认；可见对 TestInfo::should\_run、TestInfo::result 的调用。 | 待确认 | — |
-| [0xbb236](0xbb236.c) | `testing::TestSuite::TestReportableDisabled` | 功能未能确认；可见对 TestInfo::is\_reportable 的调用。 | 待确认 | — |
+| [0xbb158](0xbb158.c) | `testing::TestSuite::RunSetUpTestSuite` | 若套件定义了 SetUpTestSuite 钩子则调用它。 | 已确认（静态）、重点复核 | — |
+| [0xbb176](0xbb176.c) | `testing::TestSuite::RunTearDownTestSuite` | 若套件定义了 TearDownTestSuite 钩子则调用它。 | 已确认（静态）、重点复核 | — |
+| [0xbb194](0xbb194.c) | `testing::TestSuite::TestPassed` | 判断指定索引测试是否应运行且通过。 | 已确认（静态）、重点复核 | — |
+| [0xbb1ca](0xbb1ca.c) | `testing::TestSuite::TestSkipped` | 判断指定索引测试是否应运行且被跳过。 | 已确认（静态）、重点复核 | — |
+| [0xbb200](0xbb200.c) | `testing::TestSuite::TestFailed` | 判断指定索引测试是否应运行且失败。 | 已确认（静态）、重点复核 | — |
+| [0xbb236](0xbb236.c) | `testing::TestSuite::TestReportableDisabled` | 判断指定索引测试是否为可报告且被禁用的测试。 | 已确认（静态）、重点复核 | — |
 | [0xbb262](0xbb262.c) | `testing::TestSuite::TestDisabled` | 返回表达式 param\_1\[0x59\] 的值。 | 已注释 | — |
 | [0xbb27c](0xbb27c.c) | `testing::TestSuite::TestReportable` | 调用 TestInfo::is\_reportable 并返回其结果。 | 已注释 | — |
 | [0xbb294](0xbb294.c) | `testing::TestSuite::ShouldRunTest` | 调用 TestInfo::should\_run 并返回其结果。 | 已注释 | — |
@@ -4346,8 +4346,8 @@
 | [0xbb4cc](0xbb4cc.c) | `testing::UnitTest::impl` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
 | [0xbb4e4](0xbb4e4.c) | `testing::UnitTest::impl` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
 | [0xbb4fc](0xbb4fc.c) | `testing::internal::AssertHelper::AssertHelperData::AssertHelperData` | 构造 AssertHelperData 对象。 | 已注释 | — |
-| [0xbb54e](0xbb54e.c) | `testing::internal::GetRandomSeedFromFlag` | 功能未能确认；可见对 GetTimeInMillis 的调用。 | 待确认 | — |
-| [0xbb59c](0xbb59c.c) | `testing::internal::GetNextRandomSeed` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xbb54e](0xbb54e.c) | `testing::internal::GetRandomSeedFromFlag` | 将 --gtest\_random\_seed 配置值归一化为 1..99999 的随机种子，0 时取当前时间。 | 已确认（静态）、重点复核 | — |
+| [0xbb59c](0xbb59c.c) | `testing::internal::GetNextRandomSeed` | 计算下一个随机种子：范围为 1..99999，越界时回绕到 1。 | 已确认（静态）、重点复核 | — |
 | [0xbb678](0xbb678.c) | `testing::internal::GTestFlagSaver::GTestFlagSaver` | 构造 GTestFlagSaver 对象。 | 已注释 | — |
 | [0xbb83c](0xbb83c.c) | `testing::internal::GTestFlagSaver::~GTestFlagSaver` | 析构 GTestFlagSaver 对象。 | 已注释 | — |
 | [0xbb9f4](0xbb9f4.c) | `testing::internal::TestPropertyKeyIs::TestPropertyKeyIs` | 构造 TestPropertyKeyIs 对象。 | 已注释 | — |
@@ -4358,61 +4358,61 @@
 | [0xbbab8](0xbbab8.c) | `testing::internal::OsStackTraceGetter::OsStackTraceGetter` | 构造 OsStackTraceGetter 对象。 | 已注释 | — |
 | [0xbbaec](0xbbaec.c) | `testing::internal::UnitTestImpl::start_timestamp` | UnitTestImpl：启动 timestamp。 | 已注释 | — |
 | [0xbbb08](0xbbb08.c) | `testing::internal::UnitTestImpl::elapsed_time` | 读取并返回 this 偏移 0x148 处的字段。 | 已注释 | — |
-| [0xbbb24](0xbbb24.c) | `testing::internal::UnitTestImpl::Passed` | 功能未能确认；可见对 Failed 的调用。 | 待确认 | — |
-| [0xbbb42](0xbbb42.c) | `testing::internal::UnitTestImpl::Failed` | 功能未能确认；可见对 failed\_test\_suite\_count、ad\_hoc\_test\_result 的调用。 | 待确认 | — |
-| [0xbbb78](0xbbb78.c) | `testing::internal::UnitTestImpl::GetTestSuite` | 功能未能确认。 | 待确认 | — |
+| [0xbbb24](0xbbb24.c) | `testing::internal::UnitTestImpl::Passed` | 判断整体测试运行是否通过（未失败）。 | 已确认（静态）、重点复核 | — |
+| [0xbbb42](0xbbb42.c) | `testing::internal::UnitTestImpl::Failed` | 判断整体测试运行是否失败（存在失败套件或 ad-hoc 失败）。 | 已确认（静态）、重点复核 | — |
+| [0xbbb78](0xbbb78.c) | `testing::internal::UnitTestImpl::GetTestSuite` | 按下标安全读取测试套件，索引越界时返回空。 | 已确认（静态）、重点复核 | — |
 | [0xbbbb8](0xbbbb8.c) | `testing::internal::UnitTestImpl::GetTestCase` | 调用 GetTestSuite 并返回其结果。 | 已注释 | — |
-| [0xbbbd4](0xbbbd4.c) | `testing::internal::UnitTestImpl::GetMutableSuiteCase` | 功能未能确认。 | 待确认 | — |
+| [0xbbbd4](0xbbbd4.c) | `testing::internal::UnitTestImpl::GetMutableSuiteCase` | 按下标安全读取可变测试套件，索引越界时返回空。 | 已确认（静态）、重点复核 | — |
 | [0xbbc14](0xbbc14.c) | `testing::internal::UnitTestImpl::listeners` | 返回表达式 this + 0x120 的值。 | 已注释 | — |
 | [0xbbc2e](0xbbc2e.c) | `testing::internal::UnitTestImpl::ad_hoc_test_result` | 返回表达式 this + 0xd0 的值。 | 已注释 | — |
 | [0xbbc46](0xbbc46.c) | `testing::internal::FilePath::~FilePath` | 析构 FilePath 对象。 | 已注释 | — |
-| [0xbbc60](0xbbc60.c) | `testing::internal::UnitTestImpl::AddTestInfo` | 功能未能确认；可见对 FilePath::IsEmpty、FilePath::GetCurrentDir 的调用。 | 待确认 | — |
+| [0xbbc60](0xbbc60.c) | `testing::internal::UnitTestImpl::AddTestInfo` | 记录当前工作目录，按套件名/类型参数获取或创建 TestSuite 并加入 TestInfo。 | 已确认（静态）、重点复核 | — |
 | [0xbbd40](0xbbd40.c) | `testing::internal::UnitTestImpl::parameterized_test_registry` | 返回表达式 this + 0x80 的值。 | 已注释 | — |
 | [0xbbd58](0xbbd58.c) | `testing::internal::UnitTestImpl::ignored_parameterized_test_suites[abi:cxx11]` | 返回表达式 this + 0xa4 的值。 | 已注释 | — |
 | [0xbbd70](0xbbd70.c) | `testing::internal::UnitTestImpl::type_parameterized_test_registry` | 返回表达式 this + 0x8c 的值。 | 已注释 | — |
 | [0xbbd88](0xbbd88.c) | `testing::internal::UnitTestImpl::set_current_test_suite` | UnitTestImpl：设置 current\_test\_suite。 | 已注释 | — |
 | [0xbbda6](0xbbda6.c) | `testing::internal::UnitTestImpl::set_current_test_info` | UnitTestImpl：设置 current\_test\_info。 | 已注释 | — |
-| [0xbbdc4](0xbbdc4.c) | `testing::internal::UnitTestImpl::ClearNonAdHocTestResult` | 功能未能确认。 | 待确认 | — |
+| [0xbbdc4](0xbbdc4.c) | `testing::internal::UnitTestImpl::ClearNonAdHocTestResult` | 遍历所有测试套件并清空各自的测试结果。 | 已确认（静态）、重点复核 | — |
 | [0xbbdf0](0xbbdf0.c) | `testing::internal::UnitTestImpl::current_test_suite` | 读取并返回 this 偏移 0xc4 处的字段。 | 已注释 | — |
 | [0xbbe0a](0xbbe0a.c) | `testing::internal::UnitTestImpl::current_test_info` | 读取并返回 this 偏移 200 处的字段。 | 已注释 | — |
 | [0xbbe24](0xbbe24.c) | `testing::internal::UnitTestImpl::current_test_info` | 读取并返回 this 偏移 200 处的字段。 | 已注释 | — |
 | [0xbbe3e](0xbbe3e.c) | `testing::internal::UnitTestImpl::environments` | 返回表达式 this + 0x5c 的值。 | 已注释 | — |
-| [0xbbe56](0xbbe56.c) | `testing::internal::UnitTestImpl::gtest_trace_stack` | 功能未能确认；可见对 pointer 的调用。 | 待确认 | — |
-| [0xbbe74](0xbbe74.c) | `testing::internal::UnitTestImpl::InitDeathTestSubprocessControlInfo` | 功能未能确认；可见对 ParseInternalRunDeathTestFlag、reset 的调用。 | 待确认 | — |
-| [0xbbe98](0xbbe98.c) | `testing::internal::UnitTestImpl::internal_run_death_test_flag` | 功能未能确认；可见对 get 的调用。 | 待确认 | — |
-| [0xbbeb6](0xbbeb6.c) | `testing::internal::UnitTestImpl::death_test_factory` | 功能未能确认；可见对 get 的调用。 | 待确认 | — |
+| [0xbbe56](0xbbe56.c) | `testing::internal::UnitTestImpl::gtest_trace_stack` | 返回 gtest 跟踪栈 vector 的指针。 | 已确认（静态）、重点复核 | — |
+| [0xbbe74](0xbbe74.c) | `testing::internal::UnitTestImpl::InitDeathTestSubprocessControlInfo` | 解析命令行中的死亡测试子进程控制标志并保存到 unique\_ptr。 | 已确认（静态）、重点复核 | — |
+| [0xbbe98](0xbbe98.c) | `testing::internal::UnitTestImpl::internal_run_death_test_flag` | 返回死亡测试子进程控制标志的 unique\_ptr 引用。 | 已确认（静态）、重点复核 | — |
+| [0xbbeb6](0xbbeb6.c) | `testing::internal::UnitTestImpl::death_test_factory` | 返回死亡测试工厂对象的指针。 | 已确认（静态）、重点复核 | — |
 | [0xbbed4](0xbbed4.c) | `testing::internal::UnitTestImpl::random_seed` | 读取并返回 this 偏移 0x134 处的字段。 | 已注释 | — |
 | [0xbbeee](0xbbeee.c) | `testing::internal::UnitTestImpl::random` | 返回表达式 this + 0x138 的值。 | 已注释 | — |
 | [0xbbf08](0xbbf08.c) | `testing::internal::UnitTestImpl::catch_exceptions` | 返回表达式 this\[0x160\] 的值。 | 已注释 | — |
 | [0xbbf22](0xbbf22.c) | `testing::internal::UnitTestImpl::set_catch_exceptions` | UnitTestImpl：设置 catch\_exceptions。 | 已注释 | — |
-| [0xbbf42](0xbbf42.c) | `testing::internal::GetUnitTestImpl` | 功能未能确认；可见对 UnitTest::GetInstance、UnitTest::impl 的调用。 | 待确认 | — |
+| [0xbbf42](0xbbf42.c) | `testing::internal::GetUnitTestImpl` | 获取 UnitTest 单例并返回其内部 UnitTestImpl 指针。 | 已确认（静态）、重点复核 | — |
 | [0xbbf58](0xbbf58.c) | `testing::internal::StreamingListener::AbstractSocketWriter::~AbstractSocketWriter` | 析构 AbstractSocketWriter 对象。 | 已注释 | — |
 | [0xbbf88](0xbbf88.c) | `testing::internal::StreamingListener::AbstractSocketWriter::~AbstractSocketWriter` | 析构 AbstractSocketWriter 对象。 | 已注释 | — |
 | [0xbbfa6](0xbbfa6.c) | `testing::internal::StreamingListener::AbstractSocketWriter::CloseConnection` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xbbfbc](0xbbfbc.c) | `testing::internal::StreamingListener::AbstractSocketWriter::SendLn` | 功能未能确认；可见对 string 的调用。 | 待确认 | — |
+| [0xbbfbc](0xbbfbc.c) | `testing::internal::StreamingListener::AbstractSocketWriter::SendLn` | 在字符串末尾追加换行后调用虚函数 Send 发送。 | 已确认（静态）、重点复核 | — |
 | [0xbc000](0xbc000.c) | `testing::internal::StreamingListener::AbstractSocketWriter::AbstractSocketWriter` | 构造 AbstractSocketWriter 对象。 | 已注释 | — |
 | [0xbc030](0xbc030.c) | `testing::internal::StreamingListener::SocketWriter::SocketWriter` | 构造 SocketWriter 对象。 | 已注释 | — |
 | [0xbc08c](0xbc08c.c) | `testing::internal::StreamingListener::SocketWriter::~SocketWriter` | 析构 SocketWriter 对象。 | 已注释 | — |
 | [0xbc0e4](0xbc0e4.c) | `testing::internal::StreamingListener::SocketWriter::~SocketWriter` | 析构 SocketWriter 对象。 | 已注释 | — |
-| [0xbc104](0xbc104.c) | `testing::internal::StreamingListener::SocketWriter::Send` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xbc21c](0xbc21c.c) | `testing::internal::StreamingListener::SocketWriter::CloseConnection` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xbc104](0xbc104.c) | `testing::internal::StreamingListener::SocketWriter::Send` | 通过已连接 socket 写入字符串内容，写入长度不符时通过 GTestLog 报错。 | 已确认（静态）、重点复核 | — |
+| [0xbc21c](0xbc21c.c) | `testing::internal::StreamingListener::SocketWriter::CloseConnection` | 关闭 socket 连接并将内部描述符重置为 -1。 | 已确认（静态）、重点复核 | — |
 | [0xbc2a8](0xbc2a8.c) | `testing::TestEventListener::TestEventListener` | 构造 TestEventListener 对象。 | 已注释 | — |
 | [0xbc2d8](0xbc2d8.c) | `testing::EmptyTestEventListener::EmptyTestEventListener` | 构造 EmptyTestEventListener 对象。 | 已注释 | — |
 | [0xbc30c](0xbc30c.c) | `testing::EmptyTestEventListener::~EmptyTestEventListener` | 析构 EmptyTestEventListener 对象。 | 已注释 | — |
 | [0xbc340](0xbc340.c) | `testing::EmptyTestEventListener::~EmptyTestEventListener` | 析构 EmptyTestEventListener 对象。 | 已注释 | — |
 | [0xbc360](0xbc360.c) | `testing::internal::StreamingListener::StreamingListener` | 构造 StreamingListener 对象。 | 已注释 | — |
-| [0xbc3bc](0xbc3bc.c) | `testing::internal::StreamingListener::OnTestProgramStart` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbc410](0xbc410.c) | `testing::internal::StreamingListener::OnTestProgramEnd` | 功能未能确认；可见对 UnitTest::Passed、FormatBool\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xbc484](0xbc484.c) | `testing::internal::StreamingListener::OnTestIterationStart` | 功能未能确认；可见对 SendLn、string 的调用。 | 待确认 | — |
-| [0xbc4dc](0xbc4dc.c) | `testing::internal::StreamingListener::OnTestIterationEnd` | 功能未能确认；可见对 UnitTest::Passed、FormatBool\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xbc5c0](0xbc5c0.c) | `testing::internal::StreamingListener::OnTestSuiteStart` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbc634](0xbc634.c) | `testing::internal::StreamingListener::OnTestSuiteEnd` | 功能未能确认；可见对 TestSuite::Passed、FormatBool\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xbc718](0xbc718.c) | `testing::internal::StreamingListener::OnTestStart` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbc78c](0xbc78c.c) | `testing::internal::StreamingListener::OnTestEnd` | 功能未能确认；可见对 TestInfo::result、TestResult::Passed 的调用。 | 待确认 | — |
-| [0xbc880](0xbc880.c) | `testing::internal::StreamingListener::OnTestPartResult` | 功能未能确认；可见对 TestPartResult::file\_name、UrlEncode\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xbc9b0](0xbc9b0.c) | `testing::internal::StreamingListener::SendLn` | 功能未能确认；可见对 AbstractSocketWriter::SendLn 的调用。 | 待确认 | — |
-| [0xbc9d8](0xbc9d8.c) | `testing::internal::StreamingListener::Start` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbca28](0xbca28.c) | `testing::internal::StreamingListener::FormatBool[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xbc3bc](0xbc3bc.c) | `testing::internal::StreamingListener::OnTestProgramStart` | 向流式结果接收端发送 "event=TestProgramStart" 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc410](0xbc410.c) | `testing::internal::StreamingListener::OnTestProgramEnd` | 发送 "event=TestProgramEnd&amp;passed=..." 行并关闭流式连接。 | 已确认（静态）、重点复核 | — |
+| [0xbc484](0xbc484.c) | `testing::internal::StreamingListener::OnTestIterationStart` | 发送携带迭代编号的 "event=TestIterationStart&amp;iteration=..." 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc4dc](0xbc4dc.c) | `testing::internal::StreamingListener::OnTestIterationEnd` | 发送携带通过状态与耗时的 "event=TestIterationEnd&amp;passed=...&amp;elapsed\_time=..." 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc5c0](0xbc5c0.c) | `testing::internal::StreamingListener::OnTestSuiteStart` | 发送 "event=TestCaseStart&amp;name=..." 行（测试套件开始）。 | 已确认（静态）、重点复核 | — |
+| [0xbc634](0xbc634.c) | `testing::internal::StreamingListener::OnTestSuiteEnd` | 发送携带通过状态与套件耗时的 "event=TestCaseEnd&amp;..." 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc718](0xbc718.c) | `testing::internal::StreamingListener::OnTestStart` | 发送 "event=TestStart&amp;name=..." 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc78c](0xbc78c.c) | `testing::internal::StreamingListener::OnTestEnd` | 发送携带通过状态与测试耗时的 "event=TestEnd&amp;..." 行。 | 已确认（静态）、重点复核 | — |
+| [0xbc880](0xbc880.c) | `testing::internal::StreamingListener::OnTestPartResult` | 发送测试部分结果事件行，对文件路径与消息做 URL 编码并附带行号。 | 已确认（静态）、重点复核 | — |
+| [0xbc9b0](0xbc9b0.c) | `testing::internal::StreamingListener::SendLn` | 流式监听器发送单行协议消息的封装，转调抽象 socket writer 的 SendLn。 | 已确认（静态）、重点复核 | — |
+| [0xbc9d8](0xbc9d8.c) | `testing::internal::StreamingListener::Start` | 发送流式协议握手行 "gtest\_streaming\_protocol\_version=1.0"。 | 已确认（静态）、重点复核 | — |
+| [0xbca28](0xbca28.c) | `testing::internal::StreamingListener::FormatBool[abi:cxx11]` | 将布尔值格式化为协议用的 "1" 或 "0" 字符串。 | 已确认（静态）、重点复核 | — |
 | [0xbca7c](0xbca7c.c) | `testing::internal::DeathTestImpl::DeathTestImpl` | 构造 DeathTestImpl 对象。 | 已注释 | — |
 | [0xbcaf4](0xbcaf4.c) | `testing::internal::DeathTestImpl::~DeathTestImpl` | 析构 DeathTestImpl 对象。 | 已注释 | — |
 | [0xbcc5c](0xbcc5c.c) | `testing::internal::DeathTestImpl::~DeathTestImpl` | 析构 DeathTestImpl 对象。 | 已注释 | — |
@@ -4433,14 +4433,14 @@
 | [0xbce08](0xbce08.c) | `testing::internal::NoExecDeathTest::NoExecDeathTest` | 构造 NoExecDeathTest 对象。 | 已注释 | — |
 | [0xbce64](0xbce64.c) | `testing::internal::ExecDeathTest::ExecDeathTest` | 构造 ExecDeathTest 对象。 | 已注释 | — |
 | [0xbced0](0xbced0.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
-| [0xbcee8](0xbcee8.c) | `testing::internal::ExecDeathTest::GetArgvsForDeathTestChildProcess[abi:cxx11]` | 功能未能确认；可见对 GetInjectableArgvs\_abi\_cxx11\_ 的调用。 | 待确认 | — |
+| [0xbcee8](0xbcee8.c) | `testing::internal::ExecDeathTest::GetArgvsForDeathTestChildProcess[abi:cxx11]` | 返回注入给死亡测试子进程的参数列表（GetInjectableArgvs）。 | 已确认（静态）、重点复核 | — |
 | [0xbcf02](0xbcf02.c) | `std::_Vector_base<char*,std::allocator<char*>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xbcf1a](0xbcf1a.c) | `std::_Vector_base<char*,std::allocator<char*>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xbcf34](0xbcf34.c) | `std::vector<char*,std::allocator<char*>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0xbcf4e](0xbcf4e.c) | `testing::internal::Arguments::Arguments` | 构造 Arguments 对象。 | 已注释 | — |
 | [0xbcf7a](0xbcf7a.c) | `testing::internal::Arguments::~Arguments` | 析构 Arguments 对象。 | 已注释 | — |
-| [0xbcfe2](0xbcfe2.c) | `testing::internal::Arguments::AddArgument` | 功能未能确认；可见对 end、posix::StrDup 的调用。 | 待确认 | — |
-| [0xbd03a](0xbd03a.c) | `testing::internal::Arguments::Argv` | 功能未能确认。 | 待确认 | — |
+| [0xbcfe2](0xbcfe2.c) | `testing::internal::Arguments::AddArgument` | 在参数向量倒数第一个元素位置插入由 StrDup 复制的参数字符串。 | 已确认（静态）、重点复核 | — |
+| [0xbd03a](0xbd03a.c) | `testing::internal::Arguments::Argv` | 返回参数向量的首元素（char\*\* argv 起始指针）。 | 已确认（静态）、重点复核 | — |
 | [0xbd056](0xbd056.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xbd070](0xbd070.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0xbd08a](0xbd08a.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::~ComparisonBase` | 析构 ComparisonBase 对象。 | 已注释 | — |
@@ -4449,8 +4449,8 @@
 | [0xbd0de](0xbd0de.c) | `testing::Matcher<std::__cxx11::string>::operator=` | Matcher：执行赋值操作。 | 已注释 | — |
 | [0xbd100](0xbd100.c) | `testing::internal::CapturedStream::CapturedStream` | 构造 CapturedStream 对象。 | 已注释 | — |
 | [0xbd218](0xbd218.c) | `testing::internal::CapturedStream::~CapturedStream` | 析构 CapturedStream 对象。 | 已注释 | — |
-| [0xbd248](0xbd248.c) | `testing::internal::CapturedStream::GetCapturedString[abi:cxx11]` | 功能未能确认；可见对 fflush、dup2 的调用。 | 待确认 | — |
-| [0xbd320](0xbd320.c) | `testing::internal::IsPrintableAscii` | 功能未能确认。 | 待确认 | — |
+| [0xbd248](0xbd248.c) | `testing::internal::CapturedStream::GetCapturedString[abi:cxx11]` | 恢复被重定向的文件描述符，关闭临时文件并读取其中捕获的内容返回。 | 已确认（静态）、重点复核 | — |
+| [0xbd320](0xbd320.c) | `testing::internal::IsPrintableAscii` | 判断字符是否处于可打印 ASCII 范围 0x20–0x7e。 | 已确认（静态）、重点复核 | — |
 | [0xbd348](0xbd348.c) | `testing::TestPartResultReporterInterface::TestPartResultReporterInterface` | 构造 TestPartResultReporterInterface 对象。 | 已注释 | — |
 | [0xbd378](0xbd378.c) | `testing::internal::CodeLocation::CodeLocation` | 构造 CodeLocation 对象。 | 已注释 | — |
 | [0xbd3a0](0xbd3a0.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Rb_tree_impl<std::less<std::__cxx11::string>,true>::~_Rb_tree_impl` | 析构 \_Rb\_tree\_impl 对象。 | 已注释 | — |
@@ -4459,7 +4459,7 @@
 | [0xbd3ec](0xbd3ec.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::~set` | 析构 set 对象。 | 已注释 | — |
 | [0xbd406](0xbd406.c) | `std::isnan` | 返回表达式 NAN(param\_1) 的值。 | 已注释 | — |
 | [0xbd43e](0xbd43e.c) | `std::__detail::_List_node_header::_List_node_header` | 构造 \_List\_node\_header 对象。 | 已注释 | — |
-| [0xbd456](0xbd456.c) | `std::__detail::_List_node_header::_M_init` | 功能未能确认；可见将 0 写入 this 偏移 8 处的操作。 | 待确认 | — |
+| [0xbd456](0xbd456.c) | `std::__detail::_List_node_header::_M_init` | 初始化 std::list 节点头，使前后指针指向自身并置大小为 0。 | 已确认（静态）、重点复核 | — |
 | [0xbd47e](0xbd47e.c) | `std::__detail::_Hash_node_base::_Hash_node_base` | 构造 \_Hash\_node\_base 对象。 | 已注释 | — |
 | [0xbd49a](0xbd49a.c) | `std::__detail::_Mod_range_hashing::operator()` | \_Mod\_range\_hashing：执行函数调用运算。 | 已注释 | — |
 | [0xbd4ba](0xbd4ba.c) | `std::__detail::_Prime_rehash_policy::_Prime_rehash_policy` | 构造 \_Prime\_rehash\_policy 对象。 | 已注释 | — |
@@ -4479,7 +4479,7 @@
 | [0xbd68c](0xbd68c.c) | `std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::~unordered_set` | 析构 unordered\_set 对象。 | 已注释 | — |
 | [0xbd6a6](0xbd6a6.c) | `std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::operator=` | unordered\_set：执行赋值操作。 | 已注释 | — |
 | [0xbd6c6](0xbd6c6.c) | `testing::internal::Timer::Timer` | 构造 Timer 对象。 | 已注释 | — |
-| [0xbd6e0](0xbd6e0.c) | `testing::internal::Timer::Elapsed` | 功能未能确认；可见对 std::chrono::\_V2::steady\_clock::now、count 的调用。 | 待确认 | — |
+| [0xbd6e0](0xbd6e0.c) | `testing::internal::Timer::Elapsed` | 返回 Timer 从记录起点（或构造时刻）到当前 steady\_clock 的毫秒耗时。 | 已确认（静态）、重点复核 | — |
 | [0xbd72a](0xbd72a.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xbd742](0xbd742.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xbd75c](0xbd75c.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::vector` | 构造 vector 对象。 | 已注释 | — |
@@ -4494,7 +4494,7 @@
 | [0xbd840](0xbd840.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_List_base` | 构造 \_List\_base 对象。 | 已注释 | — |
 | [0xbd85a](0xbd85a.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::list` | 构造 list 对象。 | 已注释 | — |
 | [0xbd874](0xbd874.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::~list` | 析构 list 对象。 | 已注释 | — |
-| [0xbd88e](0xbd88e.c) | `testing::internal::ChopLowBits` | 功能未能确认。 | 待确认 | — |
+| [0xbd88e](0xbd88e.c) | `testing::internal::ChopLowBits` | 切取整数低 N 位的测试辅助函数：返回 \*param\_1 的低 param\_2 位并把原值右移 param\_2 位写回。 | 已确认（静态）、重点复核 | — |
 | [0xbd8c6](0xbd8c6.c) | `testing::internal::IsUtf16SurrogatePair` | 直接返回常量 0。 | 已注释 | — |
 | [0xbd8de](0xbd8de.c) | `testing::internal::CreateCodePointFromUtf16SurrogatePair` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xbd904](0xbd904.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
@@ -4535,9 +4535,9 @@
 | [0xbdcf4](0xbdcf4.c) | `testing::internal::TestEventRepeater::TestEventRepeater` | 构造 TestEventRepeater 对象。 | 已注释 | — |
 | [0xbdd38](0xbdd38.c) | `testing::internal::TestEventRepeater::forwarding_enabled` | 返回表达式 this\[4\] 的值。 | 已注释 | — |
 | [0xbdd50](0xbdd50.c) | `testing::internal::TestEventRepeater::set_forwarding_enabled` | TestEventRepeater：设置 forwarding\_enabled。 | 已注释 | — |
-| [0xbdd6e](0xbdd6e.c) | `testing::internal::XmlUnitTestResultPrinter::IsNormalizableWhitespace` | 功能未能确认。 | 待确认 | — |
-| [0xbdd9c](0xbdd9c.c) | `testing::internal::XmlUnitTestResultPrinter::IsValidXmlCharacter` | 功能未能确认；可见对 IsNormalizableWhitespace 的调用。 | 待确认 | — |
-| [0xbddc8](0xbddc8.c) | `testing::internal::XmlUnitTestResultPrinter::EscapeXmlAttribute` | 功能未能确认；可见对 EscapeXml 的调用。 | 待确认 | — |
+| [0xbdd6e](0xbdd6e.c) | `testing::internal::XmlUnitTestResultPrinter::IsNormalizableWhitespace` | 判断字节是否为可规范化空白字符（制表符、换行或回车）并返回布尔结果。 | 已确认（静态）、重点复核 | — |
+| [0xbdd9c](0xbdd9c.c) | `testing::internal::XmlUnitTestResultPrinter::IsValidXmlCharacter` | 校验字节能否作为 XML 字符：调用 IsNormalizableWhitespace，非空白且小于 0x20 的控制字符判为非法。 | 已确认（静态）、重点复核 | — |
+| [0xbddc8](0xbddc8.c) | `testing::internal::XmlUnitTestResultPrinter::EscapeXmlAttribute` | 将输入字符串按 XML 属性规则转义并返回结果字符串对象。 | 已确认（静态）、重点复核 | — |
 | [0xbdde8](0xbdde8.c) | `testing::internal::ScopedPrematureExitFile::ScopedPrematureExitFile` | 构造 ScopedPrematureExitFile 对象。 | 已注释 | — |
 | [0xbde7c](0xbde7c.c) | `testing::internal::ScopedPrematureExitFile::~ScopedPrematureExitFile` | 析构 ScopedPrematureExitFile 对象。 | 已注释 | — |
 | [0xbdf28](0xbdf28.c) | `testing::TestProperty::~TestProperty` | 析构 TestProperty 对象。 | 已注释 | — |
@@ -4563,29 +4563,29 @@
 | [0xbe194](0xbe194.c) | `testing::internal::TraceInfo::~TraceInfo` | 析构 TraceInfo 对象。 | 已注释 | — |
 | [0xbe1b0](0xbe1b0.c) | `std::__cxx11::u16string::data` | u16string：获取底层数据的指针。 | 已注释 | — |
 | [0xbe1c8](0xbe1c8.c) | `std::__cxx11::u32string::data` | u32string：获取底层数据的指针。 | 已注释 | — |
-| [0xbe1e0](0xbe1e0.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::append 的调用。 | 待确认 | — |
-| [0xbe206](0xbe206.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::size、std::\_\_cxx11::string::capacity 的调用。 | 待确认 | — |
-| [0xbe288](0xbe288.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::insert、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbe2b8](0xbe2b8.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>::time_since_epoch` | 功能未能确认。 | 待确认 | — |
+| [0xbe1e0](0xbe1e0.c) | `std::operator+` | std::string 与 const char\* 的拼接重载，复制字符串后 append C 串并返回结果。 | 已确认（静态）、重点复核 | — |
+| [0xbe206](0xbe206.c) | `std::operator+` | std::string 右值拼接重载：按容量选择 insert 或 append 第二参数并移动构造返回。 | 已确认（静态）、重点复核 | — |
+| [0xbe288](0xbe288.c) | `std::operator+` | const char\* 前缀与 std::string 右值的拼接重载，通过 insert 前缀并移动构造返回。 | 已确认（静态）、重点复核 | — |
+| [0xbe2b8](0xbe2b8.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>::time_since_epoch` | 读取 time\_point 的 time\_since\_epoch，把内部 8 字节 duration 拷贝到返回对象。 | 已确认（静态）、重点复核 | — |
 | [0xbe2da](0xbe2da.c) | `std::chrono::duration<long_long,std::ratio<1ll,1ll>>::count` | 返回表达式 \*(undefined8 \*)this 的值。 | 已注释 | — |
 | [0xbe2f6](0xbe2f6.c) | `std::chrono::duration<long_long,std::ratio<1ll,1ll>>::duration<long,void>` | 构造 duration 对象。 | 已注释 | — |
 | [0xbe31e](0xbe31e.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>::time_point` | 构造 time\_point 对象。 | 已注释 | — |
-| [0xbe342](0xbe342.c) | `std::chrono::time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>` | 功能未能确认；可见对 time\_since\_epoch、time\_point 的调用。 | 待确认 | — |
+| [0xbe342](0xbe342.c) | `std::chrono::time_point_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>` | 将秒级 system\_clock time\_point 强制转换为纳秒级 time\_point。 | 已确认（静态）、重点复核 | — |
 | [0xbe37c](0xbe37c.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xbe3ac](0xbe3ac.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator--` | \_\_normal\_iterator：执行递减操作。 | 已注释 | — |
 | [0xbe3cc](0xbe3cc.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xbe3e4](0xbe3e4.c) | `__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>::__normal_iterator<char*>` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xbe406](0xbe406.c) | `std::unique_ptr<std::__cxx11::stringstream,std::default_delete<std::__cxx11::stringstream>>::unique_ptr<std::default_delete<std::__cxx11::stringstream>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xbe424](0xbe424.c) | `std::__atomic_base<int>::__atomic_base` | 构造 \_\_atomic\_base 对象。 | 已注释 | — |
-| [0xbe442](0xbe442.c) | `std::map<std::__cxx11::string,testing::internal::CodeLocation,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::count` | 功能未能确认；可见对 find、end 的调用。 | 待确认 | — |
+| [0xbe442](0xbe442.c) | `std::map<std::__cxx11::string,testing::internal::CodeLocation,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::count` | 在 map&lt;string, CodeLocation&gt; 中判断某字符串键是否存在（find 结果不等于 end）。 | 已确认（静态）、重点复核 | — |
 | [0xbe48a](0xbe48a.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xbe4b2](0xbe4b2.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::operator->` | \_Rb\_tree\_const\_iterator：提供指针式成员访问。 | 已注释 | — |
 | [0xbe4ce](0xbe4ce.c) | `std::__cxx11::string::string<char_const*,void>` | 构造 string 对象。 | 已注释 | — |
-| [0xbe504](0xbe504.c) | `testing::PrintToString<char_const*>` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、Print 的调用。 | 待确认 | — |
-| [0xbe54c](0xbe54c.c) | `testing::PrintToString<wchar_t_const*>` | 功能未能确认；可见对 std::\_\_cxx11::stringstream::stringstream、Print 的调用。 | 待确认 | — |
+| [0xbe504](0xbe504.c) | `testing::PrintToString<char_const*>` | 用 UniversalTersePrinter&lt;char const\*&gt; 把 C 字符串写入 stringstream，返回其 str() 结果。 | 已确认（静态）、重点复核 | — |
+| [0xbe54c](0xbe54c.c) | `testing::PrintToString<wchar_t_const*>` | 用 UniversalTersePrinter&lt;wchar\_t const\*&gt; 把宽字符串写入 stringstream，返回其 str() 结果。 | 已确认（静态）、重点复核 | — |
 | [0xbe594](0xbe594.c) | `testing::internal::ImplicitCast_<void_const*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xbe5aa](0xbe5aa.c) | `testing::internal::UniversalPrint<std::__cxx11::string>` | 功能未能确认；可见对 Print 的调用。 | 待确认 | — |
-| [0xbe5c4](0xbe5c4.c) | `testing::internal::UniversalPrint<std::__cxx11::wstring>` | 功能未能确认；可见对 Print 的调用。 | 待确认 | — |
+| [0xbe5aa](0xbe5aa.c) | `testing::internal::UniversalPrint<std::__cxx11::string>` | 将 std::string 交由 UniversalPrinter&lt;std::string&gt;::Print 输出到给定 ostream。 | 已确认（静态）、重点复核 | — |
+| [0xbe5c4](0xbe5c4.c) | `testing::internal::UniversalPrint<std::__cxx11::wstring>` | 将 std::wstring 交由 UniversalPrinter&lt;std::wstring&gt;::Print 输出到给定 ostream。 | 已确认（静态）、重点复核 | — |
 | [0xbe5e0](0xbe5e0.c) | `testing::MatcherDescriberInterface::MatcherDescriberInterface` | 构造 MatcherDescriberInterface 对象。 | 已注释 | — |
 | [0xbe610](0xbe610.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::MatcherBase` | 构造 MatcherBase 对象。 | 已注释 | — |
 | [0xbe654](0xbe654.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::~MatcherBase` | 析构 MatcherBase 对象。 | 已注释 | — |
@@ -4616,47 +4616,47 @@
 | [0xbea24](0xbea24.c) | `std::swap<bool>` | 交换两个值。 | 已注释 | — |
 | [0xbea62](0xbea62.c) | `std::swap<std::__cxx11::string,std::default_delete<std::__cxx11::string>>` | 交换两个值。 | 已注释 | — |
 | [0xbea7c](0xbea7c.c) | `testing::AssertionResult::AssertionResult<bool>` | 构造 AssertionResult 对象。 | 已注释 | — |
-| [0xbeaa4](0xbeaa4.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
+| [0xbeaa4](0xbeaa4.c) | `testing::AssertionResult::operator<<` | AssertionResult 的消息流重载：把传入 Message 追加到内部 Message 并附到结果说明。 | 已确认（静态）、重点复核 | — |
 | [0xbeae2](0xbeae2.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xbeb08](0xbeb08.c) | `testing::internal::GetElementOr<int>` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xbeb08](0xbeb08.c) | `testing::internal::GetElementOr<int>` | 读取 vector&lt;int&gt; 指定下标的元素，越界时返回调用方提供的默认值。 | 已确认（静态）、重点复核 | — |
 | [0xbeb46](0xbeb46.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xbeb66](0xbeb66.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
-| [0xbeb86](0xbeb86.c) | `testing::internal::ForEach<std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>,void(*)(testing::TestSuite*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xbeb86](0xbeb86.c) | `testing::internal::ForEach<std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>,void(*)(testing::TestSuite*)>` | 对 vector&lt;TestSuite\*&gt; 从 begin 到 end 执行 std::for\_each，逐个调用给定回调。 | 已确认（静态）、重点复核 | — |
 | [0xbebb2](0xbebb2.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::pointer` | 调用 GetOrCreateValue 并返回其结果。 | 已注释 | — |
-| [0xbebca](0xbebca.c) | `std::unique_ptr<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::reset` | 功能未能确认；可见对 \_M\_ptr、get\_deleter 的调用。 | 待确认 | — |
+| [0xbebca](0xbebca.c) | `std::unique_ptr<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::reset` | std::unique\_ptr&lt;InternalRunDeathTestFlag&gt; 的 reset：交换新指针并在旧指针非空时用 default\_delete 释放。 | 已确认（静态）、重点复核 | — |
 | [0xbec12](0xbec12.c) | `std::unique_ptr<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::get` | 返回 unique\_ptr 持有的指针。 | 已注释 | — |
 | [0xbec2c](0xbec2c.c) | `std::unique_ptr<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::get` | 返回 unique\_ptr 持有的指针。 | 已注释 | — |
 | [0xbec46](0xbec46.c) | `std::unique_ptr<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::unique_ptr<std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xbec64](0xbec64.c) | `std::unique_ptr<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0xbeca8](0xbeca8.c) | `std::unique_ptr<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::operator->` | unique\_ptr：提供指针式成员访问。 | 已注释 | — |
-| [0xbecc0](0xbecc0.c) | `testing::internal::StreamableToString<int>` | 功能未能确认；可见对 Message::Message、Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xbed00](0xbed00.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::append、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0xbed2e](0xbed2e.c) | `testing::internal::StreamableToString<long_long>` | 功能未能确认；可见对 Message::Message、Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
+| [0xbecc0](0xbecc0.c) | `testing::internal::StreamableToString<int>` | 通过 testing::Message 流式格式化 int 并返回得到的字符串。 | 已确认（静态）、重点复核 | — |
+| [0xbed00](0xbed00.c) | `std::operator+` | std::string 左值与 const char\* 拼接的移动重载：append 后移动构造返回。 | 已确认（静态）、重点复核 | — |
+| [0xbed2e](0xbed2e.c) | `testing::internal::StreamableToString<long_long>` | 通过 testing::Message 流式格式化 long long 并返回得到的字符串。 | 已确认（静态）、重点复核 | — |
 | [0xbed6e](0xbed6e.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xbed94](0xbed94.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbedbc](0xbedbc.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbedea](0xbedea.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbee12](0xbee12.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbee3a](0xbee3a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbee62](0xbee62.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbee8a](0xbee8a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbeeb2](0xbeeb2.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbeeda](0xbeeda.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbef02](0xbef02.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbef30](0xbef30.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbef58](0xbef58.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbef80](0xbef80.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbefa8](0xbefa8.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xbed94](0xbed94.c) | `testing::Message::operator<<` | testing::Message 对 25 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbedbc](0xbedbc.c) | `testing::Message::operator<<` | testing::Message 对 int 的左值输出重载，将整数值写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbedea](0xbedea.c) | `testing::Message::operator<<` | testing::Message 对 22 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbee12](0xbee12.c) | `testing::Message::operator<<` | testing::Message 对 15 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbee3a](0xbee3a.c) | `testing::Message::operator<<` | testing::Message 对 53 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbee62](0xbee62.c) | `testing::Message::operator<<` | testing::Message 对 40 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbee8a](0xbee8a.c) | `testing::Message::operator<<` | testing::Message 对 2 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbeeb2](0xbeeb2.c) | `testing::Message::operator<<` | testing::Message 对 39 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbeeda](0xbeeda.c) | `testing::Message::operator<<` | testing::Message 对 10 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbef02](0xbef02.c) | `testing::Message::operator<<` | testing::Message 对 unsigned int 的左值输出重载，将整数值写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbef30](0xbef30.c) | `testing::Message::operator<<` | testing::Message 对 95 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbef58](0xbef58.c) | `testing::Message::operator<<` | testing::Message 对 61 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbef80](0xbef80.c) | `testing::Message::operator<<` | testing::Message 对 62 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbefa8](0xbefa8.c) | `testing::Message::operator<<` | testing::Message 对 256 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xbefd0](0xbefd0.c) | `std::move<testing::Matcher<std::__cxx11::string_const&>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xbefe6](0xbefe6.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf00e](0xbf00e.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf036](0xbf036.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf05e](0xbf05e.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xbefe6](0xbefe6.c) | `testing::Message::operator<<` | testing::Message 对 13 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf00e](0xbf00e.c) | `testing::Message::operator<<` | testing::Message 对 28 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf036](0xbf036.c) | `testing::Message::operator<<` | testing::Message 对 33 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf05e](0xbf05e.c) | `testing::Message::operator<<` | testing::Message 对 47 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xbf088](0xbf088.c) | `testing::internal::DummyMatchResultListener::~DummyMatchResultListener` | 析构 DummyMatchResultListener 对象。 | 已注释 | — |
 | [0xbf0bc](0xbf0bc.c) | `testing::internal::DummyMatchResultListener::~DummyMatchResultListener` | 析构 DummyMatchResultListener 对象。 | 已注释 | — |
-| [0xbf0da](0xbf0da.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Matches` | 功能未能确认；可见对 DummyMatchResultListener::DummyMatchResultListener、MatchAndExplain 的调用。 | 待确认 | — |
-| [0xbf114](0xbf114.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeTo` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xbf18c](0xbf18c.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xbf0da](0xbf0da.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Matches` | 构造 DummyMatchResultListener 并调用 MatchAndExplain 判断输入字符串是否匹配，丢弃解释信息。 | 已确认（静态）、重点复核 | — |
+| [0xbf114](0xbf114.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeTo` | 校验匹配器 vtable\_ 非空（不满足则用 GTestLog 报错），再经虚表第二槽调用描述函数输出 matcher 说明。 | 已确认（静态）、重点复核 | — |
+| [0xbf18c](0xbf18c.c) | `testing::Message::operator<<` | testing::Message 对 51 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xbf1b4](0xbf1b4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~vector` | 析构 vector 对象。 | 已注释 | — |
 | [0xbf1ea](0xbf1ea.c) | `std::allocator<std::__cxx11::string>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xbf202](0xbf202.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
@@ -4670,48 +4670,48 @@
 | [0xbf344](0xbf344.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xbf374](0xbf374.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xbf394](0xbf394.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
-| [0xbf3ac](0xbf3ac.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator-` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
+| [0xbf3ac](0xbf3ac.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator-` | 迭代器减法：返回 char\*\* 向量迭代器向前移动 param\_1 个元素的副本。 | 已确认（静态）、重点复核 | — |
 | [0xbf3de](0xbf3de.c) | `__gnu_cxx::__normal_iterator<char*const*,std::vector<char*,std::allocator<char*>>>::__normal_iterator<char**>` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xbf400](0xbf400.c) | `std::vector<char*,std::allocator<char*>>::insert` | vector：插入元素。 | 已注释 | — |
 | [0xbf428](0xbf428.c) | `std::vector<char*,std::allocator<char*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xbf448](0xbf448.c) | `std::less<void_const*>::operator()` | less：执行函数调用运算。 | 已注释 | — |
-| [0xbf46e](0xbf46e.c) | `testing::internal::Arguments::AddArguments<std::__cxx11::string>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xbf510](0xbf510.c) | `std::operator+` | 功能未能确认；可见对 length、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xbf46e](0xbf46e.c) | `testing::internal::Arguments::AddArguments<std::__cxx11::string>` | 把 vector&lt;string&gt; 中每个字符串经 posix::StrDup 复制后逐一插入 Arguments 的 char\* 向量。 | 已确认（静态）、重点复核 | — |
+| [0xbf510](0xbf510.c) | `std::operator+` | const char\* 与 std::string 的拼接重载：测长、reserve 后追加两段内容返回新字符串。 | 已确认（静态）、重点复核 | — |
 | [0xbf55a](0xbf55a.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xbf57a](0xbf57a.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xbf5a6](0xbf5a6.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
-| [0xbf5cc](0xbf5cc.c) | `testing::internal::ParseNaturalNumber<int>` | 功能未能确认；可见对 std::\_\_cxx11::string::empty、IsDigit 的调用。 | 待确认 | — |
-| [0xbf6c4](0xbf6c4.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::append 的调用。 | 待确认 | — |
-| [0xbf6f0](0xbf6f0.c) | `std::operator+` | 功能未能确认；可见对 std::\_\_cxx11::string::append、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0xbf5cc](0xbf5cc.c) | `testing::internal::ParseNaturalNumber<int>` | 解析十进制自然数字符串到 int：要求非空且首字符为数字，用 strtoull 并检查完全消费、errno 及 int 范围。 | 已确认（静态）、重点复核 | — |
+| [0xbf6c4](0xbf6c4.c) | `std::operator+` | std::string 与单个字符的拼接重载（右值+char），构造后 append 字符返回结果。 | 已确认（静态）、重点复核 | — |
+| [0xbf6f0](0xbf6f0.c) | `std::operator+` | std::string 右值与 const std::string&amp; 的拼接重载：append 后移动构造返回。 | 已确认（静态）、重点复核 | — |
 | [0xbf71e](0xbf71e.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xbf73e](0xbf73e.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xbf76e](0xbf76e.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
-| [0xbf79e](0xbf79e.c) | `std::prev<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0xbf79e](0xbf79e.c) | `std::prev<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>` | std::prev 对 string::iterator 的实现：复制迭代器后调用 advance 前进 -param\_2 步并返回。 | 已确认（静态）、重点复核 | — |
 | [0xbf7c0](0xbf7c0.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::ComparisonBase` | 构造 ComparisonBase 对象。 | 已注释 | — |
 | [0xbf7e0](0xbf7e0.c) | `testing::internal::EqMatcher<std::__cxx11::string>::EqMatcher` | 构造 EqMatcher 对象。 | 已注释 | — |
-| [0xbf800](0xbf800.c) | `testing::Eq<std::__cxx11::string>` | 功能未能确认；可见对 EqMatcher 的调用。 | 待确认 | — |
+| [0xbf800](0xbf800.c) | `testing::Eq<std::__cxx11::string>` | 构造并返回 std::string 的相等匹配器 EqMatcher&lt;std::string&gt;。 | 已确认（静态）、重点复核 | — |
 | [0xbf81c](0xbf81c.c) | `testing::Matcher<std::__cxx11::string_const&>::Matcher<testing::internal::EqMatcher<std::__cxx11::string>,void>` | 构造 Matcher 对象。 | 已注释 | — |
 | [0xbf85c](0xbf85c.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::operator=` | MatcherBase：执行赋值操作。 | 已注释 | — |
 | [0xbf89c](0xbf89c.c) | `testing::Matcher<std::__cxx11::string>::Matcher<testing::internal::EqMatcher<std::__cxx11::string>,void>` | 构造 Matcher 对象。 | 已注释 | — |
 | [0xbf8dc](0xbf8dc.c) | `testing::internal::MatcherBase<std::__cxx11::string>::operator=` | MatcherBase：执行赋值操作。 | 已注释 | — |
-| [0xbf91c](0xbf91c.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf944](0xbf944.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf96c](0xbf96c.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbf994](0xbf994.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xbf91c](0xbf91c.c) | `testing::Message::operator<<` | testing::Message 对 7 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf944](0xbf944.c) | `testing::Message::operator<<` | testing::Message 对 6 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf96c](0xbf96c.c) | `testing::Message::operator<<` | testing::Message 对 21 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbf994](0xbf994.c) | `testing::Message::operator<<` | testing::Message 对 52 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xbf9bc](0xbf9bc.c) | `std::move<std::__cxx11::string&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xbf9d2](0xbf9d2.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0xbfa4c](0xbfa4c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xbfa74](0xbfa74.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xbfa9c](0xbfa9c.c) | `std::allocator<std::__cxx11::string>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xbfab4](0xbfab4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,void>` | 构造 vector 对象。 | 已注释 | — |
-| [0xbfaec](0xbfaec.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbfb1a](0xbfb1a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbfb42](0xbfb42.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbfb6a](0xbfb6a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbfb92](0xbfb92.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xbfbbc](0xbfbbc.c) | `testing::internal::PrintCharAndCodeTo<unsigned_char>` | 功能未能确认；可见对 String::FormatHexInt\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0xbfc8c](0xbfc8c.c) | `testing::internal::PrintCharAndCodeTo<signed_char>` | 功能未能确认；可见对 String::FormatHexInt\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0xbfd6c](0xbfd6c.c) | `testing::internal::PrintCharAndCodeTo<wchar_t>` | 功能未能确认；可见对 String::FormatHexInt\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
+| [0xbfaec](0xbfaec.c) | `testing::Message::operator<<` | testing::Message 对单个 char 的左值输出重载，把该字符写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbfb1a](0xbfb1a.c) | `testing::Message::operator<<` | testing::Message 对另一 Message 的输出重载，将后者的文本写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbfb42](0xbfb42.c) | `testing::Message::operator<<` | testing::Message 对 50 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbfb6a](0xbfb6a.c) | `testing::Message::operator<<` | testing::Message 对 4 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbfb92](0xbfb92.c) | `testing::Message::operator<<` | testing::Message 对 20 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xbfbbc](0xbfbbc.c) | `testing::internal::PrintCharAndCodeTo<unsigned_char>` | 把 unsigned char 以转义字符加单引号形式输出到 ostream，非空值时附十进制码与（必要时）两位十六进制码。 | 已确认（静态）、重点复核 | — |
+| [0xbfc8c](0xbfc8c.c) | `testing::internal::PrintCharAndCodeTo<signed_char>` | 把 signed char 以转义字符加单引号形式输出到 ostream，非空值时附十进制码与（必要时）十六进制码。 | 已确认（静态）、重点复核 | — |
+| [0xbfd6c](0xbfd6c.c) | `testing::internal::PrintCharAndCodeTo<wchar_t>` | 把 wchar\_t 以转义字符加单引号形式输出到 ostream，非空值时附十进制码与（必要时）十六进制码。 | 已确认（静态）、重点复核 | — |
 | [0xbfe38](0xbfe38.c) | `std::setfill<char>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xbfe50](0xbfe50.c) | `std::__cxx11::u16string::size` | u16string：返回元素数量。 | 已注释 | — |
 | [0xbfe68](0xbfe68.c) | `std::__cxx11::u32string::size` | u32string：返回元素数量。 | 已注释 | — |
@@ -4728,9 +4728,9 @@
 | [0xc000e](0xc000e.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xc003e](0xc003e.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xc0060](0xc0060.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
-| [0xc0078](0xc0078.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::count` | 功能未能确认；可见对 find、end 的调用。 | 待确认 | — |
+| [0xc0078](0xc0078.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::count` | 在 set&lt;string&gt; 红黑树中判断某字符串是否存在（find 与 end 比较后取反）。 | 已确认（静态）、重点复核 | — |
 | [0xc00c0](0xc00c0.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::insert` | set：插入元素。 | 已注释 | — |
-| [0xc00f4](0xc00f4.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc00f4](0xc00f4.c) | `testing::Message::operator<<` | testing::Message 对 35 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc011c](0xc011c.c) | `std::map<std::__cxx11::string,testing::internal::CodeLocation,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::begin` | map：返回起始迭代器。 | 已注释 | — |
 | [0xc0136](0xc0136.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_Rb_tree_const_iterator` | 构造 \_Rb\_tree\_const\_iterator 对象。 | 已注释 | — |
 | [0xc0156](0xc0156.c) | `std::map<std::__cxx11::string,testing::internal::CodeLocation,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::end` | map：返回尾后迭代器。 | 已注释 | — |
@@ -4742,7 +4742,7 @@
 | [0xc0226](0xc0226.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::find` | set：查找指定内容。 | 已注释 | — |
 | [0xc0244](0xc0244.c) | `std::set<std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::end` | set：返回尾后迭代器。 | 已注释 | — |
 | [0xc025e](0xc025e.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
-| [0xc0286](0xc0286.c) | `std::map<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::emplace<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 功能未能确认。 | 待确认 | — |
+| [0xc0286](0xc0286.c) | `std::map<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::emplace<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::emplace：转发键值参数并调用红黑树 \_M\_emplace\_unique 插入元素。 | 已确认（静态）、重点复核 | — |
 | [0xc02b8](0xc02b8.c) | `std::map<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::find` | map：查找指定内容。 | 已注释 | — |
 | [0xc02d6](0xc02d6.c) | `std::map<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::end` | map：返回尾后迭代器。 | 已注释 | — |
 | [0xc02f0](0xc02f0.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
@@ -4753,34 +4753,34 @@
 | [0xc038c](0xc038c.c) | `std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc03a4](0xc03a4.c) | `std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xc03bc](0xc03bc.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::~_Hashtable` | 析构 \_Hashtable 对象。 | 已注释 | — |
-| [0xc03e0](0xc03e0.c) | `std::partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>` | 功能未能确认。 | 待确认 | — |
+| [0xc03e0](0xc03e0.c) | `std::partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>` | std::partition 对 string 迭代器区间按给定谓词重排分区的包装。 | 已确认（静态）、重点复核 | — |
 | [0xc040c](0xc040c.c) | `std::distance<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 计算两个迭代器之间的距离。 | 已注释 | — |
 | [0xc0432](0xc0432.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc0448](0xc0448.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc0460](0xc0460.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::reserve` | vector：预留存储容量。 | 已注释 | — |
-| [0xc0578](0xc0578.c) | `std::inserter<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认；可见对 insert\_iterator 的调用。 | 待确认 | — |
+| [0xc0578](0xc0578.c) | `std::inserter<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 构造并返回指向 vector&lt;string&gt; 指定位置的 insert\_iterator。 | 已确认（静态）、重点复核 | — |
 | [0xc0596](0xc0596.c) | `std::move<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc05d4](0xc05d4.c) | `std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::begin` | unordered\_set：返回起始迭代器。 | 已注释 | — |
-| [0xc05ee](0xc05ee.c) | `std::inserter<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>,std::__detail::_Node_iterator<std::__cxx11::string,true,true>>` | 功能未能确认；可见对 insert\_iterator 的调用。 | 待确认 | — |
+| [0xc05ee](0xc05ee.c) | `std::inserter<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>,std::__detail::_Node_iterator<std::__cxx11::string,true,true>>` | 构造并返回指向 unordered\_set&lt;string&gt; 指定位置的 insert\_iterator。 | 已确认（静态）、重点复核 | — |
 | [0xc060c](0xc060c.c) | `std::move<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc064a](0xc064a.c) | `std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::count` | 功能未能确认；可见对 count 的调用。 | 待确认 | — |
+| [0xc064a](0xc064a.c) | `std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::count` | unordered\_set&lt;string&gt;::count：委托 \_Hashtable::count 返回集合中该字符串的个数。 | 已确认（静态）、重点复核 | — |
 | [0xc0668](0xc0668.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::front` | vector：访问首元素。 | 已注释 | — |
 | [0xc068e](0xc068e.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::operator=` | vector：执行赋值操作。 | 已注释 | — |
 | [0xc06b8](0xc06b8.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::operator=` | \_Hashtable：执行赋值操作。 | 已注释 | — |
-| [0xc06e4](0xc06e4.c) | `testing::internal::GetTypeId<testing::Test>` | 功能未能确认。 | 待确认 | — |
-| [0xc0704](0xc0704.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc072c](0xc072c.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc0754](0xc0754.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc0792](0xc0792.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc07d0](0xc07d0.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc080e](0xc080e.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
+| [0xc06e4](0xc06e4.c) | `testing::internal::GetTypeId<testing::Test>` | 返回 TypeIdHelper&lt;testing::Test&gt;::dummy\_ 的地址，作为 testing::Test 类型的运行时标识。 | 已确认（静态）、重点复核 | — |
+| [0xc0704](0xc0704.c) | `testing::Message::operator<<` | testing::Message 对 11 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc072c](0xc072c.c) | `testing::Message::operator<<` | testing::Message 对 TestPartResult 的输出重载，把测试结果格式化写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc0754](0xc0754.c) | `testing::AssertionResult::operator<<` | 把 11 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc0792](0xc0792.c) | `testing::AssertionResult::operator<<` | 把 2 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc07d0](0xc07d0.c) | `testing::AssertionResult::operator<<` | 把 TestPartResult 格式化后附加到 AssertionResult 的失败消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc080e](0xc080e.c) | `testing::AssertionResult::operator<<` | 把 14 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
 | [0xc084c](0xc084c.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::get` | 调用 pointer 并返回其结果。 | 已注释 | — |
-| [0xc0864](0xc0864.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::set` | 功能未能确认；可见对 pointer 的调用。 | 待确认 | — |
-| [0xc0884](0xc0884.c) | `testing::internal::CountIf<std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>,bool(*)(testing::TestSuite_const*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xc08f2](0xc08f2.c) | `std::chrono::operator-` | 功能未能确认；可见对 time\_since\_epoch 的调用。 | 待确认 | — |
-| [0xc0930](0xc0930.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,long_long,std::ratio<1ll,1000000000ll>>` | 功能未能确认。 | 待确认 | — |
+| [0xc0864](0xc0864.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::set` | ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::set：取得线程局部存储指针并写入新的报告器指针。 | 已确认（静态）、重点复核 | — |
+| [0xc0884](0xc0884.c) | `testing::internal::CountIf<std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>,bool(*)(testing::TestSuite_const*)>` | 统计 vector&lt;TestSuite\*&gt; 中满足给定谓词的 TestSuite 数量。 | 已确认（静态）、重点复核 | — |
+| [0xc08f2](0xc08f2.c) | `std::chrono::operator-` | 计算两个 steady\_clock 纳秒 time\_point 的时间差并返回 duration。 | 已确认（静态）、重点复核 | — |
+| [0xc0930](0xc0930.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,long_long,std::ratio<1ll,1000000000ll>>` | duration\_cast&lt;milliseconds,nanoseconds&gt;：把纳秒计数经 \_\_duration\_cast\_impl 的 ratio&lt;1,1000000&gt; 转为毫秒。 | 已确认（静态）、重点复核 | — |
 | [0xc094e](0xc094e.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000ll>>::count` | 返回表达式 \*(undefined8 \*)this 的值。 | 已注释 | — |
-| [0xc096a](0xc096a.c) | `std::chrono::operator-` | 功能未能确认；可见对 time\_since\_epoch 的调用。 | 待确认 | — |
+| [0xc096a](0xc096a.c) | `std::chrono::operator-` | 计算两个 system\_clock 纳秒 time\_point 的时间差并返回 duration。 | 已确认（静态）、重点复核 | — |
 | [0xc09a8](0xc09a8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::swap` | vector：交换对象内容。 | 已注释 | — |
 | [0xc09e2](0xc09e2.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc0a02](0xc0a02.c) | `std::allocator<double>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -4811,7 +4811,7 @@
 | [0xc0db8](0xc0db8.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc0e02](0xc0e02.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xc0e22](0xc0e22.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
-| [0xc0e44](0xc0e44.c) | `std::reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xc0e44](0xc0e44.c) | `std::reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | std::reverse 对 vector&lt;EditType&gt; 迭代器区间的包装，转调 \_\_reverse 原地反转。 | 已确认（静态）、重点复核 | — |
 | [0xc0e68](0xc0e68.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::find` | map：查找指定内容。 | 已注释 | — |
 | [0xc0e86](0xc0e86.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::end` | map：返回尾后迭代器。 | 已注释 | — |
 | [0xc0ea0](0xc0ea0.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
@@ -4838,33 +4838,33 @@
 | [0xc1222](0xc1222.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xc124a](0xc124a.c) | `std::_List_const_iterator<std::pair<char,char_const*>>::operator++` | \_List\_const\_iterator：执行递增操作。 | 已注释 | — |
 | [0xc126a](0xc126a.c) | `std::_List_const_iterator<std::pair<char,char_const*>>::operator->` | \_List\_const\_iterator：提供指针式成员访问。 | 已注释 | — |
-| [0xc1286](0xc1286.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::splice` | 功能未能确认；可见对 splice 的调用。 | 待确认 | — |
+| [0xc1286](0xc1286.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::splice` | list&lt;pair&lt;char,char const\*&gt;&gt;::splice：把参数列表 move 后转调三参数 splice 拼接链表片段。 | 已确认（静态）、重点复核 | — |
 | [0xc12ac](0xc12ac.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc12cc](0xc12cc.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xc12ec](0xc12ec.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xc1314](0xc1314.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator+` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
+| [0xc1314](0xc1314.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator+` | const EditType 迭代器的 operator+(int)：返回地址加 param\_1\*4 的偏移后构造新迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc1344](0xc1344.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc136c](0xc136c.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xc139c](0xc139c.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc13b4](0xc13b4.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xc13d4](0xc13d4.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
-| [0xc1404](0xc1404.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
-| [0xc142e](0xc142e.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc1404](0xc1404.c) | `__gnu_cxx::operator-` | 计算两个 EditType const 迭代器的距离，返回指针差除以 4 的元素个数。 | 已确认（静态）、重点复核 | — |
+| [0xc142e](0xc142e.c) | `testing::Message::operator<<` | testing::Message 对 16 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc1456](0xc1456.c) | `std::min<double>` | 选取较小的值。 | 已注释 | — |
-| [0xc1488](0xc1488.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc14c6](0xc14c6.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc1504](0xc1504.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc1542](0xc1542.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc1580](0xc1580.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc15be](0xc15be.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc15fc](0xc15fc.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc163a](0xc163a.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc1678](0xc1678.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc16b6](0xc16b6.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc16f4](0xc16f4.c) | `testing::internal::FloatingPointLE<float>` | 功能未能确认；可见对 AssertionSuccess、FloatingPoint 的调用。 | 待确认 | — |
-| [0xc1900](0xc1900.c) | `testing::internal::FloatingPointLE<double>` | 功能未能确认；可见对 AssertionSuccess、FloatingPoint 的调用。 | 待确认 | — |
-| [0xc1b10](0xc1b10.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc1b4e](0xc1b4e.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
+| [0xc1488](0xc1488.c) | `testing::AssertionResult::operator<<` | 把 24 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc14c6](0xc14c6.c) | `testing::AssertionResult::operator<<` | 把 6 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc1504](0xc1504.c) | `testing::AssertionResult::operator<<` | 把 double 数值格式化后附加到 AssertionResult 的失败消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc1542](0xc1542.c) | `testing::AssertionResult::operator<<` | 把 9 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc1580](0xc1580.c) | `testing::AssertionResult::operator<<` | 把 15 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc15be](0xc15be.c) | `testing::AssertionResult::operator<<` | 把 27 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc15fc](0xc15fc.c) | `testing::AssertionResult::operator<<` | 把 100 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc163a](0xc163a.c) | `testing::AssertionResult::operator<<` | 把 106 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc1678](0xc1678.c) | `testing::AssertionResult::operator<<` | 把 17 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc16b6](0xc16b6.c) | `testing::AssertionResult::operator<<` | 把 7 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc16f4](0xc16f4.c) | `testing::internal::FloatingPointLE<float>` | 实现 EXPECT\_FLOAT\_LE 断言：若 a&lt;=b 直接成功，否则用 FloatingPoint&lt;float&gt;::AlmostEquals 做容差比较，失败时构造含 Expected/Actual 的 AssertionResult。 | 已确认（静态）、重点复核 | — |
+| [0xc1900](0xc1900.c) | `testing::internal::FloatingPointLE<double>` | 实现 EXPECT\_DOUBLE\_LE 断言：若 a&lt;=b 直接成功，否则用 FloatingPoint&lt;double&gt;::AlmostEquals 做容差比较，失败时构造含 Expected/Actual 的 AssertionResult。 | 已确认（静态）、重点复核 | — |
+| [0xc1b10](0xc1b10.c) | `testing::AssertionResult::operator<<` | 把 13 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc1b4e](0xc1b4e.c) | `testing::AssertionResult::operator<<` | 把 29 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
 | [0xc1b8c](0xc1b8c.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc1bac](0xc1bac.c) | `std::allocator<testing::TestProperty>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xc1bc4](0xc1bc4.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
@@ -4880,29 +4880,29 @@
 | [0xc1d70](0xc1d70.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xc1da0](0xc1da0.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc1dec](0xc1dec.c) | `__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>::operator->` | \_\_normal\_iterator：提供指针式成员访问。 | 已注释 | — |
-| [0xc1e04](0xc1e04.c) | `testing::ArrayAsVector<8u>` | 功能未能确认；可见对 allocator 的调用。 | 待确认 | — |
-| [0xc1e40](0xc1e40.c) | `testing::ArrayAsVector<10u>` | 功能未能确认；可见对 allocator 的调用。 | 待确认 | — |
+| [0xc1e04](0xc1e04.c) | `testing::ArrayAsVector<8u>` | 把 8 个元素的 char const\* 静态数组按区间构造为 vector&lt;string&gt; 并返回。 | 已确认（静态）、重点复核 | — |
+| [0xc1e40](0xc1e40.c) | `testing::ArrayAsVector<10u>` | 把 10 个元素的 char const\* 静态数组按区间构造为 vector&lt;string&gt; 并返回。 | 已确认（静态）、重点复核 | — |
 | [0xc1e7c](0xc1e7c.c) | `std::find<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string>` | 查找区间内第一个匹配指定值的元素。 | 已注释 | — |
 | [0xc1ea4](0xc1ea4.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
-| [0xc1ed4](0xc1ed4.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc1ed4](0xc1ed4.c) | `testing::Message::operator<<` | testing::Message 对 18 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc1efc](0xc1efc.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::clear` | vector：清除内容。 | 已注释 | — |
-| [0xc1f18](0xc1f18.c) | `testing::internal::CountIf<std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>,bool(*)(testing::TestPartResult_const&)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xc1f18](0xc1f18.c) | `testing::internal::CountIf<std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>,bool(*)(testing::TestPartResult_const&)>` | 统计 vector&lt;TestPartResult&gt; 中满足给定谓词的断言结果数量。 | 已确认（静态）、重点复核 | — |
 | [0xc1f84](0xc1f84.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc1fb0](0xc1fb0.c) | `std::unique_ptr<testing::internal::GTestFlagSaver,std::default_delete<testing::internal::GTestFlagSaver>>::unique_ptr<std::default_delete<testing::internal::GTestFlagSaver>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xc1fce](0xc1fce.c) | `std::unique_ptr<testing::internal::GTestFlagSaver,std::default_delete<testing::internal::GTestFlagSaver>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0xc2012](0xc2012.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
-| [0xc2032](0xc2032.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc205a](0xc205a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc2082](0xc2082.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc20aa](0xc20aa.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc20d2](0xc20d2.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc20fa](0xc20fa.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::Test,void>` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch\_exceptions 的调用。 | 待确认 | — |
+| [0xc2032](0xc2032.c) | `testing::Message::operator<<` | testing::Message 对 65 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc205a](0xc205a.c) | `testing::Message::operator<<` | testing::Message 对 60 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc2082](0xc2082.c) | `testing::Message::operator<<` | testing::Message 对 30 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc20aa](0xc20aa.c) | `testing::Message::operator<<` | testing::Message 对 32 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc20d2](0xc20d2.c) | `testing::Message::operator<<` | testing::Message 对 63 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc20fa](0xc20fa.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::Test,void>` | 在 catch\_exceptions 控制下调用测试对象的无参成员函数（void 返回），异常路径转交 SEH 版本。 | 已确认（静态）、重点复核 | — |
 | [0xc2160](0xc2160.c) | `std::unique_ptr<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::unique_ptr<std::default_delete<std::__cxx11::string_const>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xc217e](0xc217e.c) | `std::unique_ptr<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
-| [0xc21c2](0xc21c2.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc21ea](0xc21ea.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc2212](0xc2212.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch\_exceptions 的调用。 | 待确认 | — |
-| [0xc227e](0xc227e.c) | `testing::internal::CountIf<std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>,bool(*)(testing::TestInfo_const*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xc21c2](0xc21c2.c) | `testing::Message::operator<<` | testing::Message 对 38 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc21ea](0xc21ea.c) | `testing::Message::operator<<` | testing::Message 对 68 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc2212](0xc2212.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>` | 在 catch\_exceptions 控制下经成员函数指针调用 TestFactoryBase 的工厂方法并返回新建的 Test\*。 | 已确认（静态）、重点复核 | — |
+| [0xc227e](0xc227e.c) | `testing::internal::CountIf<std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>,bool(*)(testing::TestInfo_const*)>` | 统计 vector&lt;TestInfo\*&gt; 中满足给定谓词的测试用例信息数量。 | 已确认（静态）、重点复核 | — |
 | [0xc22ec](0xc22ec.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc230c](0xc230c.c) | `std::_Vector_base<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc232c](0xc232c.c) | `std::allocator<testing::TestInfo*>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
@@ -4912,24 +4912,24 @@
 | [0xc23cc](0xc23cc.c) | `std::allocator<int>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xc23e4](0xc23e4.c) | `std::_Vector_base<int,std::allocator<int>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc2416](0xc2416.c) | `std::vector<int,std::allocator<int>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0xc244c](0xc244c.c) | `testing::internal::ForEach<std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>,void(*)(testing::TestInfo*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xc244c](0xc244c.c) | `testing::internal::ForEach<std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>,void(*)(testing::TestInfo*)>` | 对 vector&lt;TestInfo\*&gt; 区间执行 std::for\_each，逐个调用给定回调。 | 已确认（静态）、重点复核 | — |
 | [0xc2478](0xc2478.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xc2498](0xc2498.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc24e2](0xc24e2.c) | `std::vector<int,std::allocator<int>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc2502](0xc2502.c) | `std::vector<int,std::allocator<int>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
-| [0xc2524](0xc2524.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite,void>` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch\_exceptions 的调用。 | 待确认 | — |
-| [0xc258a](0xc258a.c) | `testing::internal::Shuffle<int>` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
+| [0xc2524](0xc2524.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite,void>` | 在 catch\_exceptions 控制下调用 TestSuite 的无参成员函数，异常路径转交 SEH 版本。 | 已确认（静态）、重点复核 | — |
+| [0xc258a](0xc258a.c) | `testing::internal::Shuffle<int>` | 以 vector&lt;int&gt; 的大小作为范围 \[0,size) 调用 ShuffleRange 随机打乱整个数组。 | 已确认（静态）、重点复核 | — |
 | [0xc25b0](0xc25b0.c) | `std::vector<int,std::allocator<int>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xc25d0](0xc25d0.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc25f0](0xc25f0.c) | `std::allocator<testing::TestEventListener*>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xc2608](0xc2608.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc263a](0xc263a.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0xc2670](0xc2670.c) | `testing::internal::ForEach<std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>,void(*)(testing::TestEventListener*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0xc2670](0xc2670.c) | `testing::internal::ForEach<std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>,void(*)(testing::TestEventListener*)>` | 对 vector&lt;TestEventListener\*&gt; 区间执行 std::for\_each，逐个调用给定回调。 | 已确认（静态）、重点复核 | — |
 | [0xc269c](0xc269c.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc26e6](0xc26e6.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xc2706](0xc2706.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
 | [0xc2726](0xc2726.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xc2746](0xc2746.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::operator+` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
+| [0xc2746](0xc2746.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::operator+` | TestEventListener\* 向量迭代器的 operator+(int)：返回地址加 param\_1\*4 的偏移迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc2776](0xc2776.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::__normal_iterator<testing::TestEventListener**>` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc2798](0xc2798.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::erase` | vector：移除指定元素。 | 已注释 | — |
 | [0xc27e6](0xc27e6.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
@@ -4942,9 +4942,9 @@
 | [0xc28ee](0xc28ee.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc2906](0xc2906.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc2950](0xc2950.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::size` | vector：返回元素数量。 | 已注释 | — |
-| [0xc2970](0xc2970.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc2970](0xc2970.c) | `testing::Message::operator<<` | testing::Message 对 8 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc2998](0xc2998.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
-| [0xc29b8](0xc29b8.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>` | 功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch\_exceptions 的调用。 | 待确认 | — |
+| [0xc29b8](0xc29b8.c) | `testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>` | 在 catch\_exceptions 控制下调用 UnitTestImpl 的布尔成员函数并返回其结果，异常路径转交 SEH 版本。 | 已确认（静态）、重点复核 | — |
 | [0xc2a24](0xc2a24.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0xc2a70](0xc2a70.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::pop_back` | vector：移除末尾元素。 | 已注释 | — |
 | [0xc2a9a](0xc2a9a.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ThreadLocal` | 构造 ThreadLocal 对象。 | 已注释 | — |
@@ -4968,9 +4968,9 @@
 | [0xc2dd2](0xc2dd2.c) | `std::unique_ptr<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0xc2e16](0xc2e16.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ThreadLocal` | 构造 ThreadLocal 对象。 | 已注释 | — |
 | [0xc2e50](0xc2e50.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::~ThreadLocal` | 析构 ThreadLocal 对象。 | 已注释 | — |
-| [0xc2ee8](0xc2ee8.c) | `testing::internal::ForEach<std::vector<testing::Environment*,std::allocator<testing::Environment*>>,void(*)(testing::Environment*)>` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0xc2f14](0xc2f14.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::rbegin` | 功能未能确认；可见对 end、reverse\_iterator 的调用。 | 待确认 | — |
-| [0xc2f36](0xc2f36.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::rend` | 功能未能确认；可见对 begin、reverse\_iterator 的调用。 | 待确认 | — |
+| [0xc2ee8](0xc2ee8.c) | `testing::internal::ForEach<std::vector<testing::Environment*,std::allocator<testing::Environment*>>,void(*)(testing::Environment*)>` | 对 vector&lt;Environment\*&gt; 区间执行 std::for\_each，逐个调用给定回调。 | 已确认（静态）、重点复核 | — |
+| [0xc2f14](0xc2f14.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::rbegin` | 以 vector&lt;TestSuite\*&gt; 的 end() 迭代器构造 reverse\_iterator，实现 rbegin()。 | 已确认（静态）、重点复核 | — |
+| [0xc2f36](0xc2f36.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::rend` | 以 vector&lt;TestSuite\*&gt; 的 begin() 迭代器构造 reverse\_iterator，实现 rend()。 | 已确认（静态）、重点复核 | — |
 | [0xc2f58](0xc2f58.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>::reverse_iterator` | 构造 reverse\_iterator 对象。 | 已注释 | — |
 | [0xc2f78](0xc2f78.c) | `testing::internal::TestSuiteNameIs::TestSuiteNameIs` | 构造 TestSuiteNameIs 对象。 | 已注释 | — |
 | [0xc2f98](0xc2f98.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>::~_Iter_pred` | 析构 \_Iter\_pred 对象。 | 已注释 | — |
@@ -4978,33 +4978,33 @@
 | [0xc3024](0xc3024.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xc3046](0xc3046.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>::operator*` | 解引用 reverse\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc3070](0xc3070.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xc3090](0xc3090.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator+` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
+| [0xc3090](0xc3090.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator+` | TestSuite\* 向量迭代器的 operator+(int)：返回地址加 param\_1\*4 的偏移迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc30c0](0xc30c0.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::__normal_iterator<testing::TestSuite**>` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc30e2](0xc30e2.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::insert` | vector：插入元素。 | 已注释 | — |
 | [0xc3224](0xc3224.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
-| [0xc326e](0xc326e.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::rbegin` | 功能未能确认；可见对 end、reverse\_iterator 的调用。 | 待确认 | — |
-| [0xc3290](0xc3290.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::rend` | 功能未能确认；可见对 begin、reverse\_iterator 的调用。 | 待确认 | — |
-| [0xc32b2](0xc32b2.c) | `(*std::for_each<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)>(std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)))` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xc32ee](0xc32ee.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc3316](0xc3316.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc333e](0xc333e.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc3366](0xc3366.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc338e](0xc338e.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc326e](0xc326e.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::rbegin` | 以 vector&lt;Environment\*&gt; 的 end() 迭代器构造 reverse\_iterator，实现 rbegin()。 | 已确认（静态）、重点复核 | — |
+| [0xc3290](0xc3290.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::rend` | 以 vector&lt;Environment\*&gt; 的 begin() 迭代器构造 reverse\_iterator，实现 rend()。 | 已确认（静态）、重点复核 | — |
+| [0xc32b2](0xc32b2.c) | `(*std::for_each<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)>(std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>,void(*)(testing::Environment*)))` | std::for\_each 对 Environment\* 反向迭代器区间的实现：循环比较迭代器并逐个逆序调用回调。 | 已确认（静态）、重点复核 | — |
+| [0xc32ee](0xc32ee.c) | `testing::Message::operator<<` | testing::Message 对 41 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc3316](0xc3316.c) | `testing::Message::operator<<` | testing::Message 对 17 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc333e](0xc333e.c) | `testing::Message::operator<<` | testing::Message 对 19 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc3366](0xc3366.c) | `testing::Message::operator<<` | testing::Message 对 9 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc338e](0xc338e.c) | `testing::Message::operator<<` | testing::Message 对 48 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc33b6](0xc33b6.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc33d8](0xc33d8.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xc3408](0xc3408.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xc3428](0xc3428.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
-| [0xc3440](0xc3440.c) | `testing::internal::ShuffleRange<int>` | 功能未能确认；可见对 size、IsTrue 的调用。 | 待确认 | — |
-| [0xc3620](0xc3620.c) | `testing::internal::ParseGoogleTestFlagsOnlyImpl<char>` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xc3784](0xc3784.c) | `testing::internal::ParseGoogleTestFlagsOnlyImpl<wchar_t>` | 功能未能确认；可见对 std::\_\_cxx11::string::string、std::\_\_cxx11::string::c\_str 的调用。 | 待确认 | — |
-| [0xc38e8](0xc38e8.c) | `testing::internal::InitGoogleTestImpl<char>` | 功能未能确认；可见对 clear、push\_back 的调用。 | 待确认 | — |
-| [0xc397c](0xc397c.c) | `testing::internal::InitGoogleTestImpl<wchar_t>` | 功能未能确认；可见对 clear、push\_back 的调用。 | 待确认 | — |
+| [0xc3440](0xc3440.c) | `testing::internal::ShuffleRange<int>` | 校验区间 \[begin,end) 在 vector 大小内（否则 GTestLog 报错），再从尾到前用 Random::Generate 选下标与当前位置 swap，实现 Fisher-Yates 洗牌。 | 已确认（静态）、重点复核 | — |
+| [0xc3620](0xc3620.c) | `testing::internal::ParseGoogleTestFlagsOnlyImpl<char>` | 初始化测试框架的 char 版 main 参数解析：逐项识别并消费 gtest 标志、处理 --help 与 flagfile，处理 flagfile 参数，help 时输出 GoogleTest 用法说明。 | 已确认（静态）、重点复核 | — |
+| [0xc3784](0xc3784.c) | `testing::internal::ParseGoogleTestFlagsOnlyImpl<wchar_t>` | 初始化测试框架的 wchar\_t 版 main 参数解析：逐项识别并消费 gtest 标志、处理 --help 与 flagfile，help 时输出 GoogleTest 用法说明。 | 已确认（静态）、重点复核 | — |
+| [0xc38e8](0xc38e8.c) | `testing::internal::InitGoogleTestImpl<char>` | InitGoogleTestImpl&lt;char&gt;：首次初始化时把 argv 逐项转为 string 存入全局向量，再解析 gtest 标志并调用 PostFlagParsingInit。 | 已确认（静态）、重点复核 | — |
+| [0xc397c](0xc397c.c) | `testing::internal::InitGoogleTestImpl<wchar_t>` | InitGoogleTestImpl&lt;wchar\_t&gt;：首次初始化时把宽字符 argv 逐项转为 string 存入全局向量，再解析 gtest 标志并调用 PostFlagParsingInit。 | 已确认（静态）、重点复核 | — |
 | [0xc3a10](0xc3a10.c) | `std::initializer_list<char_const*>::begin` | initializer\_list：返回起始迭代器。 | 已注释 | — |
 | [0xc3a28](0xc3a28.c) | `std::initializer_list<char_const*>::end` | initializer\_list：返回尾后迭代器。 | 已注释 | — |
 | [0xc3a4c](0xc3a4c.c) | `std::__cxx11::u16string::_M_data` | u16string：访问内部数据指针。 | 已注释 | — |
 | [0xc3a64](0xc3a64.c) | `std::__cxx11::u32string::_M_data` | u32string：访问内部数据指针。 | 已注释 | — |
-| [0xc3a7c](0xc3a7c.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>::time_since_epoch` | 功能未能确认。 | 待确认 | — |
-| [0xc3a9e](0xc3a9e.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1ll>>` | 功能未能确认。 | 待确认 | — |
+| [0xc3a7c](0xc3a7c.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1ll>>>::time_since_epoch` | 读取秒级 time\_point&lt;system\_clock&gt; 的 time\_since\_epoch，把内部 8 字节 duration 拷贝返回。 | 已确认（静态）、重点复核 | — |
+| [0xc3a9e](0xc3a9e.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1ll>>` | duration\_cast&lt;nanoseconds,seconds&gt;：把秒级 duration 按 ratio&lt;1000000000,1&gt; 乘 1e9 转成纳秒 duration。 | 已确认（静态）、重点复核 | — |
 | [0xc3abc](0xc3abc.c) | `std::chrono::time_point<std::chrono::_V2::system_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>::time_point` | 构造 time\_point 对象。 | 已注释 | — |
 | [0xc3ae0](0xc3ae0.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc3b00](0xc3b00.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::base` | 原样返回传入的 this。 | 已注释 | — |
@@ -5014,22 +5014,22 @@
 | [0xc3b72](0xc3b72.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0xc3bea](0xc3bea.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::end` | \_Rb\_tree：返回尾后迭代器。 | 已注释 | — |
 | [0xc3c0c](0xc3c0c.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xc3c34](0xc3c34.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xc3c34](0xc3c34.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_M_valptr` | 返回红黑树节点偏移 0x10 处 \_\_aligned\_membuf 的存储指针，用于访问节点保存的 pair&lt;string,CodeLocation&gt;。 | 已确认（静态）、重点复核 | — |
 | [0xc3c50](0xc3c50.c) | `testing::internal::UniversalPrinter<std::__cxx11::wstring>::Print` | 将调用转交给 PrintTo。 | 已注释 | — |
-| [0xc3c6a](0xc3c6a.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Destroy` | 功能未能确认；可见对 IsShared、SharedPayloadBase::Unref 的调用。 | 待确认 | — |
-| [0xc3cae](0xc3cae.c) | `testing::internal::MatcherBase<std::__cxx11::string>::Destroy` | 功能未能确认；可见对 IsShared、SharedPayloadBase::Unref 的调用。 | 待确认 | — |
+| [0xc3c6a](0xc3c6a.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Destroy` | MatcherBase&lt;string const&amp;&gt;::Destroy：非共享负载直接跳过，共享负载 Unref 计数归零时经虚表偏移 0xc 销毁负载。 | 已确认（静态）、重点复核 | — |
+| [0xc3cae](0xc3cae.c) | `testing::internal::MatcherBase<std::__cxx11::string>::Destroy` | MatcherBase&lt;string&gt;::Destroy：非共享负载直接跳过，共享负载 Unref 计数归零时经虚表偏移 0xc 销毁负载。 | 已确认（静态）、重点复核 | — |
 | [0xc3cf2](0xc3cf2.c) | `std::allocator<testing::TestPartResult>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc3d0a](0xc3d0a.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc3d32](0xc3d32.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc3d48](0xc3d48.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc3d6e](0xc3d6e.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc3d84](0xc3d84.c) | `std::_Destroy<testing::TestPartResult*,testing::TestPartResult>` | 功能未能确认。 | 待确认 | — |
+| [0xc3d84](0xc3d84.c) | `std::_Destroy<testing::TestPartResult*,testing::TestPartResult>` | 销毁 \[first,last) 区间内 TestPartResult 对象的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc3da0](0xc3da0.c) | `std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc3db8](0xc3db8.c) | `std::_Vector_base<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc3de0](0xc3de0.c) | `__gnu_cxx::new_allocator<testing::internal::ParameterizedTestSuiteInfoBase*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc3df6](0xc3df6.c) | `std::_Vector_base<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc3e1c](0xc3e1c.c) | `std::_Vector_base<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc3e32](0xc3e32.c) | `std::_Destroy<testing::internal::ParameterizedTestSuiteInfoBase**,testing::internal::ParameterizedTestSuiteInfoBase*>` | 功能未能确认。 | 待确认 | — |
+| [0xc3e32](0xc3e32.c) | `std::_Destroy<testing::internal::ParameterizedTestSuiteInfoBase**,testing::internal::ParameterizedTestSuiteInfoBase*>` | 销毁 \[first,last) 区间内 ParameterizedTestSuiteInfoBase\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc3e4e](0xc3e4e.c) | `__gnu_cxx::__normal_iterator<testing::internal::ParameterizedTestSuiteInfoBase**,std::vector<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc3e6e](0xc3e6e.c) | `__gnu_cxx::__normal_iterator<testing::internal::ParameterizedTestSuiteInfoBase**,std::vector<testing::internal::ParameterizedTestSuiteInfoBase*,std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xc3e84](0xc3e84.c) | `std::__uniq_ptr_impl<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
@@ -5041,8 +5041,8 @@
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0xc3f06](0xc3f06.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)>(__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)))` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xc3f54](0xc3f54.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::GetOrCreateValue` | 功能未能确认；可见对 pthread\_getspecific、pthread\_setspecific 的调用。 | 待确认 | — |
+| [0xc3f06](0xc3f06.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)>(__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>,void(*)(testing::TestSuite*)))` | std::for\_each 对 TestSuite\* const\* 迭代器区间的实现：循环比较迭代器并逐个调用回调。 | 已确认（静态）、重点复核 | — |
+| [0xc3f54](0xc3f54.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::GetOrCreateValue` | 获取线程局部 vector&lt;TraceInfo&gt; 的值：pthread\_getspecific 未命中时通过 ValueHolderFactory 创建并 pthread\_setspecific 绑定。 | 已确认（静态）、重点复核 | — |
 | [0xc4018](0xc4018.c) | `std::__uniq_ptr_impl<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
 | [0xc4032](0xc4032.c) | `std::move<testing::internal::InternalRunDeathTestFlag*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc4048](0xc4048.c) | `std::swap<testing::internal::InternalRunDeathTestFlag*>` | 交换两个值。 | 已注释 | — |
@@ -5056,10 +5056,10 @@
 | [0xc4158](0xc4158.c) | `std::move<testing::internal::StreamingListener::AbstractSocketWriter*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc416e](0xc416e.c) | `std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>::operator()` | default\_delete：执行函数调用运算。 | 已注释 | — |
 | [0xc4190](0xc4190.c) | `std::unique_ptr<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::get` | 返回 unique\_ptr 持有的指针。 | 已注释 | — |
-| [0xc41aa](0xc41aa.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc41d8](0xc41d8.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::MatchAndExplain` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xc41aa](0xc41aa.c) | `testing::Message::operator<<` | testing::Message 对 long long 的左值输出重载，将整数值写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc41d8](0xc41d8.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::MatchAndExplain` | MatcherBase&lt;string const&amp;&gt;::MatchAndExplain：校验 vtable\_ 非空后经虚表首槽调用匹配实现并返回匹配结果。 | 已确认（静态）、重点复核 | — |
 | [0xc4254](0xc4254.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc426a](0xc426a.c) | `std::_Destroy<std::__cxx11::string*,std::__cxx11::string>` | 功能未能确认。 | 待确认 | — |
+| [0xc426a](0xc426a.c) | `std::_Destroy<std::__cxx11::string*,std::__cxx11::string>` | 销毁 \[first,last) 区间内 std::string 对象的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc4286](0xc4286.c) | `std::allocator<std::__cxx11::string>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc42a2](0xc42a2.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc42b8](0xc42b8.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
@@ -5068,29 +5068,29 @@
 | [0xc431e](0xc431e.c) | `__gnu_cxx::new_allocator<char*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc4334](0xc4334.c) | `std::_Vector_base<char*,std::allocator<char*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc435a](0xc435a.c) | `std::_Vector_base<char*,std::allocator<char*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc4370](0xc4370.c) | `std::_Destroy<char**,char*>` | 功能未能确认。 | 待确认 | — |
+| [0xc4370](0xc4370.c) | `std::_Destroy<char**,char*>` | 销毁 \[first,last) 区间内 char\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc438c](0xc438c.c) | `std::move<char*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc43a2](0xc43a2.c) | `std::vector<char*,std::allocator<char*>>::emplace_back<char*>` | vector：在末尾就地构造元素。 | 已注释 | — |
 | [0xc43fe](0xc43fe.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc441e](0xc441e.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xc4434](0xc4434.c) | `std::vector<char*,std::allocator<char*>>::_M_insert_rval` | 功能未能确认；可见对 cbegin、begin 的调用。 | 待确认 | — |
+| [0xc4434](0xc4434.c) | `std::vector<char*,std::allocator<char*>>::_M_insert_rval` | vector&lt;char\*&gt;::\_M\_insert\_rval：按容量/末尾/中间三种情况选择 realloc、构造插入或 \_M\_insert\_aux，并返回新元素迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc4528](0xc4528.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator->` | \_\_normal\_iterator：提供指针式成员访问。 | 已注释 | — |
 | [0xc4540](0xc4540.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc4568](0xc4568.c) | `std::advance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,int>` | 按给定距离移动迭代器。 | 已注释 | — |
-| [0xc458e](0xc458e.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc458e](0xc458e.c) | `__gnu_cxx::operator-` | 计算两个 string 常量迭代器（char const\*）的距离，返回指针差。 | 已确认（静态）、重点复核 | — |
 | [0xc45b6](0xc45b6.c) | `testing::internal::EqMatcher<std::__cxx11::string>::EqMatcher` | 构造 EqMatcher 对象。 | 已注释 | — |
 | [0xc45d4](0xc45d4.c) | `std::forward<testing::internal::EqMatcher<std::__cxx11::string>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc45ec](0xc45ec.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::MatcherBase<testing::internal::EqMatcher<std::__cxx11::string>,void>` | 构造 MatcherBase 对象。 | 已注释 | — |
 | [0xc4640](0xc4640.c) | `testing::internal::MatcherBase<std::__cxx11::string>::MatcherBase<testing::internal::EqMatcher<std::__cxx11::string>,void>` | 构造 MatcherBase 对象。 | 已注释 | — |
-| [0xc4694](0xc4694.c) | `__gnu_cxx::__alloc_traits<std::allocator<std::__cxx11::string>,std::__cxx11::string>::_S_select_on_copy` | 功能未能确认；可见对 select\_on\_container\_copy\_construction 的调用。 | 待确认 | — |
+| [0xc4694](0xc4694.c) | `__gnu_cxx::__alloc_traits<std::allocator<std::__cxx11::string>,std::__cxx11::string>::_S_select_on_copy` | allocator\_traits&lt;allocator&lt;string&gt;&gt;::\_S\_select\_on\_copy：调用 select\_on\_container\_copy\_construction 并返回分配器指针。 | 已确认（静态）、重点复核 | — |
 | [0xc46b0](0xc46b0.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xc46c6](0xc46c6.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
-| [0xc46ee](0xc46ee.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*,std::__cxx11::string>` | 功能未能确认。 | 待确认 | — |
+| [0xc46ee](0xc46ee.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*,std::__cxx11::string>` | 在未初始化内存上用 std::string 拷贝构造区间元素，是 \_\_uninitialized\_copy\_a 的 string 版本。 | 已确认（静态）、重点复核 | — |
 | [0xc4710](0xc4710.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc4730](0xc4730.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc4746](0xc4746.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc4764](0xc4764.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc4778](0xc4778.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_range_initialize<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator、\_S\_check\_init\_len 的调用。 | 待确认 | — |
+| [0xc4778](0xc4778.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_range_initialize<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | vector&lt;string&gt;::\_M\_range\_initialize：按迭代器区间距离检查容量并分配内存，再未初始化拷贝构造各元素。 | 已确认（静态）、重点复核 | — |
 | [0xc47ee](0xc47ee.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::construct<testing::TestPartResult,testing::TestPartResult_const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc4814](0xc4814.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc4836](0xc4836.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
@@ -5099,7 +5099,7 @@
 | [0xc49f4](0xc49f4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::emplace_back<std::__cxx11::string>` | vector：在末尾就地构造元素。 | 已注释 | — |
 | [0xc4a52](0xc4a52.c) | `std::allocator<std::_Rb_tree_node<std::__cxx11::string>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc4a6a](0xc4a6a.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc4a80](0xc4a80.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_erase` | 功能未能确认；可见对 \_S\_right、\_M\_erase 的调用。 | 待确认 | — |
+| [0xc4a80](0xc4a80.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_erase` | 递归销毁以给定节点为根的 set&lt;string&gt; 红黑树：先右子树、再释放当前节点、再处理左子树。 | 已确认（静态）、重点复核 | — |
 | [0xc4abe](0xc4abe.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xc4ad6](0xc4ad6.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc4af6](0xc4af6.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::base` | 原样返回传入的 this。 | 已注释 | — |
@@ -5107,87 +5107,87 @@
 | [0xc4b22](0xc4b22.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0xc4b9a](0xc4b9a.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::end` | \_Rb\_tree：返回尾后迭代器。 | 已注释 | — |
 | [0xc4bbc](0xc4bbc.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xc4be4](0xc4be4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_unique<std::__cxx11::string_const&>` | 功能未能确认；可见对 \_M\_get\_insert\_unique\_pos、\_Rb\_tree\_iterator 的调用。 | 待确认 | — |
+| [0xc4be4](0xc4be4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_unique<std::__cxx11::string_const&>` | set&lt;string&gt;::\_M\_insert\_unique(const string&amp;)：查找唯一插入位置，存在则返回 (it,false)，否则分配节点插入并返回 (it,true)。 | 已确认（静态）、重点复核 | — |
 | [0xc4c82](0xc4c82.c) | `std::pair<std::_Rb_tree_const_iterator<std::__cxx11::string>,bool>::pair<std::_Rb_tree_iterator<std::__cxx11::string>&,bool&,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xc4cb8](0xc4cb8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::begin` | \_Rb\_tree：返回起始迭代器。 | 已注释 | — |
 | [0xc4cda](0xc4cda.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::end` | \_Rb\_tree：返回尾后迭代器。 | 已注释 | — |
 | [0xc4cfc](0xc4cfc.c) | `std::forward<bool>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc4d12](0xc4d12.c) | `std::forward<unsigned_int>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xc4d28](0xc4d28.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_unique<std::__cxx11::string>` | 功能未能确认；可见对 \_M\_get\_insert\_unique\_pos、\_Rb\_tree\_iterator 的调用。 | 待确认 | — |
+| [0xc4d28](0xc4d28.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_unique<std::__cxx11::string>` | set&lt;string&gt;::\_M\_insert\_unique(string&amp;&amp;)：按右值键查找唯一位置并插入，返回 (it,是否插入)。 | 已确认（静态）、重点复核 | — |
 | [0xc4dc6](0xc4dc6.c) | `std::forward<std::__cxx11::string>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc4ddc](0xc4ddc.c) | `std::forward<testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xc4df2](0xc4df2.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_emplace_unique<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 功能未能确认；可见对 \_S\_key、\_M\_get\_insert\_unique\_pos 的调用。 | 待确认 | — |
+| [0xc4df2](0xc4df2.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_emplace_unique<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::\_M\_emplace\_unique：先建节点再查唯一插入位置，重复则丢弃节点，成功则 \_M\_insert\_node。 | 已确认（静态）、重点复核 | — |
 | [0xc4e92](0xc4e92.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0xc4f0a](0xc4f0a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::end` | \_Rb\_tree：返回尾后迭代器。 | 已注释 | — |
-| [0xc4f2c](0xc4f2c.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xc4f2c](0xc4f2c.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_valptr` | 返回红黑树节点偏移 0x10 处 \_\_aligned\_membuf 的存储指针，用于访问 pair&lt;string,TypeParameterizedTestSuiteInfo&gt;。 | 已确认（静态）、重点复核 | — |
 | [0xc4f48](0xc4f48.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::begin` | \_Rb\_tree：返回起始迭代器。 | 已注释 | — |
 | [0xc4f6a](0xc4f6a.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc4f80](0xc4f80.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc4f96](0xc4f96.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::clear` | \_Hashtable：清除内容。 | 已注释 | — |
 | [0xc4fd6](0xc4fd6.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_deallocate_buckets` | 将调用转交给 \_M\_deallocate\_buckets。 | 已注释 | — |
 | [0xc4ff6](0xc4ff6.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc500a](0xc500a.c) | `std::__partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>` | 功能未能确认。 | 待确认 | — |
-| [0xc50c4](0xc50c4.c) | `std::__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xc500a](0xc500a.c) | `std::__partition<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,bool(*)(std::__cxx11::string_const&)>` | 双向迭代器版 std::\_\_partition：双指针相向移动按谓词交换元素，返回分界迭代器。 | 已确认（静态）、重点复核 | — |
+| [0xc50c4](0xc50c4.c) | `std::__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 随机访问迭代器版 std::\_\_distance：返回两 string 迭代器之差。 | 已确认（静态）、重点复核 | — |
 | [0xc50ea](0xc50ea.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xc510c](0xc510c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::capacity` | vector：返回当前容量。 | 已注释 | — |
 | [0xc5138](0xc5138.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xc5160](0xc5160.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
-| [0xc5188](0xc5188.c) | `std::__make_move_if_noexcept_iterator<std::__cxx11::string,std::move_iterator<std::__cxx11::string*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xc51a6](0xc51a6.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_allocate_and_copy<std::move_iterator<std::__cxx11::string*>>` | 功能未能确认；可见对 \_M\_allocate、\_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc5188](0xc5188.c) | `std::__make_move_if_noexcept_iterator<std::__cxx11::string,std::move_iterator<std::__cxx11::string*>>` | 把 string\* 包装为 move\_iterator&lt;string\*&gt;，供移动语义拷贝使用。 | 已确认（静态）、重点复核 | — |
+| [0xc51a6](0xc51a6.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_allocate_and_copy<std::move_iterator<std::__cxx11::string*>>` | vector&lt;string&gt;::\_M\_allocate\_and\_copy：分配 n 个元素内存并用移动迭代器未初始化拷贝到新内存。 | 已确认（静态）、重点复核 | — |
 | [0xc51de](0xc51de.c) | `std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::insert_iterator` | 构造 insert\_iterator 对象。 | 已注释 | — |
 | [0xc5206](0xc5206.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xc521c](0xc521c.c) | `std::__copy_move_a2<true,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xc527e](0xc527e.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::begin` | \_Hashtable：返回起始迭代器。 | 已注释 | — |
 | [0xc52a4](0xc52a4.c) | `std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>::insert_iterator` | 构造 insert\_iterator 对象。 | 已注释 | — |
 | [0xc52cc](0xc52cc.c) | `std::__copy_move_a2<true,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xc532e](0xc532e.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::count` | 功能未能确认；可见对 \_M\_hash\_code、\_M\_bucket\_index 的调用。 | 待确认 | — |
+| [0xc532e](0xc532e.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::count` | \_Hashtable&lt;string,...&gt;::count：按哈希定位桶并逐节点比对，统计等于该字符串的元素个数。 | 已确认（静态）、重点复核 | — |
 | [0xc53ca](0xc53ca.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc53e2](0xc53e2.c) | `std::move<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc53f8](0xc53f8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_move_assign` | 功能未能确认；可见对 get\_allocator、vector 的调用。 | 待确认 | — |
+| [0xc53f8](0xc53f8.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_move_assign` | vector&lt;string&gt;::\_M\_move\_assign：通过 \_M\_swap\_data 交换目标与源的三个指针，把源置为临时空向量并处理分配器传播。 | 已确认（静态）、重点复核 | — |
 | [0xc5474](0xc5474.c) | `std::move<std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc548a](0xc548a.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_move_assign` | 功能未能确认；可见对 \_M\_begin、\_M\_deallocate\_nodes 的调用。 | 待确认 | — |
-| [0xc5564](0xc5564.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc548a](0xc548a.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_move_assign` | \_Hashtable&lt;string,...&gt;::\_M\_move\_assign：释放目标节点与桶，接管源表的节点、桶指针、哈希策略字段与大小，并对源调用 \_M\_reset。 | 已确认（静态）、重点复核 | — |
+| [0xc5564](0xc5564.c) | `testing::Message::operator<<` | testing::Message 对 14 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc558c](0xc558c.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::pointer` | 调用 GetOrCreateValue 并返回其结果。 | 已注释 | — |
 | [0xc55a4](0xc55a4.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::pointer` | 调用 GetOrCreateValue 并返回其结果。 | 已注释 | — |
-| [0xc55bc](0xc55bc.c) | `std::chrono::time_point<std::chrono::_V2::steady_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>::time_since_epoch` | 功能未能确认。 | 待确认 | — |
-| [0xc55de](0xc55de.c) | `std::chrono::operator-` | 功能未能确认；可见对 count 的调用。 | 待确认 | — |
-| [0xc5638](0xc5638.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,std::ratio<1ll,1000000ll>,long_long,true,false>::__cast<long_long,std::ratio<1ll,1000000000ll>>` | 功能未能确认；可见对 count、\_\_aeabi\_ldivmod 的调用。 | 待确认 | — |
-| [0xc5674](0xc5674.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl_data::_M_swap_data` | 功能未能确认；可见对 \_Vector\_impl\_data、\_M\_copy\_data 的调用。 | 待确认 | — |
-| [0xc56b0](0xc56b0.c) | `__gnu_cxx::__alloc_traits<std::allocator<std::__cxx11::string>,std::__cxx11::string>::_S_on_swap` | 功能未能确认。 | 待确认 | — |
+| [0xc55bc](0xc55bc.c) | `std::chrono::time_point<std::chrono::_V2::steady_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>::time_since_epoch` | 读取纳秒级 steady\_clock time\_point 的 time\_since\_epoch，把内部 8 字节 duration 拷贝返回。 | 已确认（静态）、重点复核 | — |
+| [0xc55de](0xc55de.c) | `std::chrono::operator-` | 计算两个纳秒 duration 的差：分别取 count 相减后构造 duration 返回。 | 已确认（静态）、重点复核 | — |
+| [0xc5638](0xc5638.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,std::ratio<1ll,1000000ll>,long_long,true,false>::__cast<long_long,std::ratio<1ll,1000000000ll>>` | \_\_duration\_cast\_impl 的 \_\_cast：把纳秒 duration 的 count 用 \_\_aeabi\_ldivmod 除以 1000000，得到毫秒 duration。 | 已确认（静态）、重点复核 | — |
+| [0xc5674](0xc5674.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl_data::_M_swap_data` | \_Vector\_impl\_data::\_M\_swap\_data：借临时对象用 \_M\_copy\_data 三次交换 this 与参数的三指针数据。 | 已确认（静态）、重点复核 | — |
+| [0xc56b0](0xc56b0.c) | `__gnu_cxx::__alloc_traits<std::allocator<std::__cxx11::string>,std::__cxx11::string>::_S_on_swap` | string 分配器的 \_S\_on\_swap：转调 \_\_alloc\_on\_swap&lt;string&gt; 交换两分配器状态。 | 已确认（静态）、重点复核 | — |
 | [0xc56ca](0xc56ca.c) | `__gnu_cxx::new_allocator<double>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc56e0](0xc56e0.c) | `__gnu_cxx::new_allocator<double>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc56f8](0xc56f8.c) | `std::vector<double,std::allocator<double>>::_S_check_init_len` | 功能未能确认；可见对 allocator、\_S\_max\_size 的调用。 | 待确认 | — |
+| [0xc56f8](0xc56f8.c) | `std::vector<double,std::allocator<double>>::_S_check_init_len` | vector&lt;double&gt;::\_S\_check\_init\_len：用 \_S\_max\_size 校验请求长度不超过上限，否则抛出 length\_error("cannot create std::vector larger than max\_size()")。 | 已确认（静态）、重点复核 | — |
 | [0xc574c](0xc574c.c) | `std::_Vector_base<double,std::allocator<double>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc5764](0xc5764.c) | `std::_Vector_base<double,std::allocator<double>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc578c](0xc578c.c) | `std::_Vector_base<double,std::allocator<double>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
-| [0xc57be](0xc57be.c) | `std::vector<double,std::allocator<double>>::_M_default_initialize` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc57be](0xc57be.c) | `std::vector<double,std::allocator<double>>::_M_default_initialize` | vector&lt;double&gt;::\_M\_default\_initialize：对已分配首地址调用 \_\_uninitialized\_default\_n\_a 默认构造 n 个 double，并把 finish 设为返回指针。 | 已确认（静态）、重点复核 | — |
 | [0xc57ee](0xc57ee.c) | `std::_Vector_base<double,std::allocator<double>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc5804](0xc5804.c) | `std::_Destroy<double*,double>` | 功能未能确认。 | 待确认 | — |
+| [0xc5804](0xc5804.c) | `std::_Destroy<double*,double>` | 销毁 \[first,last) 区间内的 double 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc5820](0xc5820.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc5836](0xc5836.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc584c](0xc584c.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_S_check_init_len` | 功能未能确认；可见对 allocator、\_S\_max\_size 的调用。 | 待确认 | — |
+| [0xc584c](0xc584c.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_S_check_init_len` | vector&lt;vector&lt;double&gt;&gt;::\_S\_check\_init\_len：用 \_S\_max\_size 校验长度上限，超限时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xc58a0](0xc58a0.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc58b8](0xc58b8.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc58e0](0xc58e0.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
-| [0xc591e](0xc591e.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_fill_initialize` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc591e](0xc591e.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_fill_initialize` | vector&lt;vector&lt;double&gt;&gt;::\_M\_fill\_initialize：以 \_\_uninitialized\_fill\_n\_a 把给定 vector&lt;double&gt; 拷贝填充 n 个元素并设置 finish。 | 已确认（静态）、重点复核 | — |
 | [0xc5950](0xc5950.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc5966](0xc5966.c) | `std::_Destroy<std::vector<double,std::allocator<double>>*,std::vector<double,std::allocator<double>>>` | 功能未能确认。 | 待确认 | — |
+| [0xc5966](0xc5966.c) | `std::_Destroy<std::vector<double,std::allocator<double>>*,std::vector<double,std::allocator<double>>>` | 销毁 \[first,last) 区间内 vector&lt;double&gt; 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc5982](0xc5982.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc5998](0xc5998.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc59b0](0xc59b0.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_check_init_len` | 功能未能确认；可见对 allocator、\_S\_max\_size 的调用。 | 待确认 | — |
+| [0xc59b0](0xc59b0.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_check_init_len` | vector&lt;EditType&gt;::\_S\_check\_init\_len：用 \_S\_max\_size 校验长度上限，超限时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xc5a04](0xc5a04.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
-| [0xc5a2c](0xc5a2c.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_default_initialize` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc5a2c](0xc5a2c.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_default_initialize` | vector&lt;EditType&gt;::\_M\_default\_initialize：对已分配内存调用 \_\_uninitialized\_default\_n\_a 默认构造 n 个 EditType 并设置 finish。 | 已确认（静态）、重点复核 | — |
 | [0xc5a5c](0xc5a5c.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc5a72](0xc5a72.c) | `std::_Destroy<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
+| [0xc5a72](0xc5a72.c) | `std::_Destroy<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 销毁 \[first,last) 区间内 EditType 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc5a8e](0xc5a8e.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc5aa4](0xc5aa4.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc5abc](0xc5abc.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_S_check_init_len` | 功能未能确认；可见对 allocator、\_S\_max\_size 的调用。 | 待确认 | — |
+| [0xc5abc](0xc5abc.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_S_check_init_len` | vector&lt;vector&lt;EditType&gt;&gt;::\_S\_check\_init\_len：用 \_S\_max\_size 校验长度上限，超限时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xc5b10](0xc5b10.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc5b28](0xc5b28.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
 | [0xc5b50](0xc5b50.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
-| [0xc5b8e](0xc5b8e.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_fill_initialize` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc5b8e](0xc5b8e.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_fill_initialize` | vector&lt;vector&lt;EditType&gt;&gt;::\_M\_fill\_initialize：以 \_\_uninitialized\_fill\_n\_a 把给定 vector&lt;EditType&gt; 拷贝填充 n 个元素。 | 已确认（静态）、重点复核 | — |
 | [0xc5bc0](0xc5bc0.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc5bd6](0xc5bd6.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认。 | 待确认 | — |
+| [0xc5bd6](0xc5bd6.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 销毁 \[first,last) 区间内 vector&lt;EditType&gt; 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc5bf2](0xc5bf2.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc5c1a](0xc5c1a.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc5c40](0xc5c40.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::construct<testing::internal::edit_distance::EditType,testing::internal::edit_distance::EditType_const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
@@ -5196,81 +5196,81 @@
 | [0xc5c94](0xc5c94.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_realloc_insert<testing::internal::edit_distance::EditType_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc5e10](0xc5e10.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc5e30](0xc5e30.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc5e44](0xc5e44.c) | `std::__reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xc5e44](0xc5e44.c) | `std::__reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 随机访问迭代器版 std::\_\_reverse：先自减尾迭代器，再在首&lt;尾时 iter\_swap 两元素并向中间收缩，原地反转区间。 | 已确认（静态）、重点复核 | — |
 | [0xc5eac](0xc5eac.c) | `std::allocator<testing::internal::edit_distance::EditType>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc5ec8](0xc5ec8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0xc5f40](0xc5f40.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::end` | \_Rb\_tree：返回尾后迭代器。 | 已注释 | — |
-| [0xc5f62](0xc5f62.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xc5f62](0xc5f62.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_valptr` | 返回红黑树节点偏移 0x10 处 \_\_aligned\_membuf 的存储指针，用于访问 pair&lt;string,uint&gt; 键值。 | 已确认（静态）、重点复核 | — |
 | [0xc5f7e](0xc5f7e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::size` | \_Rb\_tree：返回元素数量。 | 已注释 | — |
-| [0xc5f96](0xc5f96.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::lower_bound` | 功能未能确认；可见对 lower\_bound 的调用。 | 待确认 | — |
+| [0xc5f96](0xc5f96.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::lower_bound` | map&lt;string,uint&gt;::lower\_bound：转调红黑树 lower\_bound，返回第一个不小于给定字符串键的迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc5fb4](0xc5fb4.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xc5fdc](0xc5fdc.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::key_comp` | 功能未能确认；可见对 key\_comp 的调用。 | 待确认 | — |
+| [0xc5fdc](0xc5fdc.c) | `std::map<std::__cxx11::string,unsigned_int,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::key_comp` | map&lt;string,uint&gt;::key\_comp：转调红黑树 key\_comp 返回键比较器对象。 | 已确认（静态）、重点复核 | — |
 | [0xc5ff6](0xc5ff6.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::operator*` | 解引用 \_Rb\_tree\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc6012](0xc6012.c) | `std::less<std::__cxx11::string>::operator()` | less：执行函数调用运算。 | 已注释 | — |
 | [0xc6030](0xc6030.c) | `std::tuple<std::__cxx11::string_const&>::tuple<void,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xc604e](0xc604e.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::_Rb_tree_const_iterator` | 构造 \_Rb\_tree\_const\_iterator 对象。 | 已注释 | — |
-| [0xc606e](0xc606e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | 功能未能确认；可见对 \_S\_key、\_M\_get\_insert\_hint\_unique\_pos 的调用。 | 待确认 | — |
+| [0xc606e](0xc606e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | \_Rb\_tree \_M\_emplace\_hint\_unique：按 piecewise\_construct 构造节点，按提示位置查唯一插入点，重复则丢弃节点，否则 \_M\_insert\_node。 | 已确认（静态）、重点复核 | — |
 | [0xc60ea](0xc60ea.c) | `std::allocator<unsigned_int>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc6102](0xc6102.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc612a](0xc612a.c) | `__gnu_cxx::new_allocator<unsigned_int>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc6140](0xc6140.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc6166](0xc6166.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc617c](0xc617c.c) | `std::_Destroy<unsigned_int*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xc617c](0xc617c.c) | `std::_Destroy<unsigned_int*,unsigned_int>` | 销毁 \[first,last) 区间内 unsigned int 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc6198](0xc6198.c) | `std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc61b0](0xc61b0.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc61c6](0xc61c6.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_erase` | 功能未能确认；可见对 \_S\_right、\_M\_erase 的调用。 | 待确认 | — |
+| [0xc61c6](0xc61c6.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_erase` | 递归销毁以给定节点为根的 map&lt;string,uint&gt; 红黑树：先右子树、再释放当前节点、再处理左子树。 | 已确认（静态）、重点复核 | — |
 | [0xc6204](0xc6204.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xc621c](0xc621c.c) | `std::move<unsigned_int&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc6232](0xc6232.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::emplace_back<unsigned_int>` | vector：在末尾就地构造元素。 | 已注释 | — |
 | [0xc628e](0xc628e.c) | `std::allocator<std::_List_node<std::pair<char,char_const*>>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc62a6](0xc62a6.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc62bc](0xc62bc.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_clear` | 功能未能确认；可见对 \_M\_valptr、\_M\_get\_Node\_allocator 的调用。 | 待确认 | — |
+| [0xc62bc](0xc62bc.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_clear` | \_List\_base&lt;pair&lt;char,const char\*&gt;&gt;::\_M\_clear：遍历链表节点，用 allocator\_traits::destroy 析构值并 \_M\_put\_node 回收节点。 | 已确认（静态）、重点复核 | — |
 | [0xc6306](0xc6306.c) | `std::forward<char>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc631c](0xc631c.c) | `std::pair<char,char_const*>::pair<char,char_const*&,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xc634e](0xc634e.c) | `std::move<std::pair<char,char_const*>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc6364](0xc6364.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_insert<std::pair<char,char_const*>>` | 功能未能确认；可见对 std::\_\_detail::\_List\_node\_base::\_M\_hook、\_M\_inc\_size 的调用。 | 待确认 | — |
+| [0xc6364](0xc6364.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_insert<std::pair<char,char_const*>>` | list&lt;pair&lt;char,const char\*&gt;&gt;::\_M\_insert：转发 pair 调用 \_M\_create\_node，再 \_List\_node\_base::\_M\_hook 挂入指定位置并增加 size。 | 已确认（静态）、重点复核 | — |
 | [0xc63a0](0xc63a0.c) | `std::_List_iterator<std::pair<char,char_const*>>::_List_iterator` | 构造 \_List\_iterator 对象。 | 已注释 | — |
-| [0xc63be](0xc63be.c) | `std::_List_node<std::pair<char,char_const*>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xc63be](0xc63be.c) | `std::_List_node<std::pair<char,char_const*>>::_M_valptr` | 返回链表节点偏移 8 处 \_\_aligned\_membuf 的存储指针，用于访问 pair&lt;char,const char\*&gt; 元素。 | 已确认（静态）、重点复核 | — |
 | [0xc63da](0xc63da.c) | `std::move<std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc63f0](0xc63f0.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::splice` | 功能未能确认；可见对 empty、\_M\_check\_equal\_allocators 的调用。 | 待确认 | — |
+| [0xc63f0](0xc63f0.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::splice` | list&lt;pair&lt;char,const char\*&gt;&gt;::splice：源非空时校验分配器相等，把源 begin..end 经 \_M\_transfer 挂到目标位置，并累加 size、清零源 size。 | 已确认（静态）、重点复核 | — |
 | [0xc6462](0xc6462.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc6482](0xc6482.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xc6498](0xc6498.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc64c0](0xc64c0.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc64f2](0xc64f2.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc651a](0xc651a.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc6542](0xc6542.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
+| [0xc6498](0xc6498.c) | `testing::Message::operator<<` | testing::Message 对 24 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc64c0](0xc64c0.c) | `testing::Message::operator<<` | testing::Message 对 double 的左值输出重载，将浮点值写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc64f2](0xc64f2.c) | `testing::Message::operator<<` | testing::Message 对 27 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc651a](0xc651a.c) | `testing::Message::operator<<` | testing::Message 对 100 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc6542](0xc6542.c) | `testing::Message::operator<<` | testing::Message 对 106 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
 | [0xc656a](0xc656a.c) | `testing::internal::FloatingPoint<float>::FloatingPoint` | 构造 FloatingPoint 对象。 | 已注释 | — |
-| [0xc658a](0xc658a.c) | `testing::internal::FloatingPoint<float>::AlmostEquals` | 功能未能确认；可见对 is\_nan、DistanceBetweenSignAndMagnitudeNumbers 的调用。 | 待确认 | — |
+| [0xc658a](0xc658a.c) | `testing::internal::FloatingPoint<float>::AlmostEquals` | FloatingPoint&lt;float&gt;::AlmostEquals：双方均非 NaN 时用 DistanceBetweenSignAndMagnitudeNumbers 求距离，小于 5 个 ULP 视为相等。 | 已确认（静态）、重点复核 | — |
 | [0xc65da](0xc65da.c) | `testing::internal::FloatingPoint<double>::FloatingPoint` | 构造 FloatingPoint 对象。 | 已注释 | — |
-| [0xc65fe](0xc65fe.c) | `testing::internal::FloatingPoint<double>::AlmostEquals` | 功能未能确认；可见对 is\_nan、DistanceBetweenSignAndMagnitudeNumbers 的调用。 | 待确认 | — |
-| [0xc6654](0xc6654.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xc667c](0xc667c.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc66ba](0xc66ba.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
-| [0xc66fc](0xc66fc.c) | `testing::AssertionResult::operator<<` | 功能未能确认；可见对 Message::Message、AppendMessage 的调用。 | 待确认 | — |
+| [0xc65fe](0xc65fe.c) | `testing::internal::FloatingPoint<double>::AlmostEquals` | FloatingPoint&lt;double&gt;::AlmostEquals：双方均非 NaN 时用 DistanceBetweenSignAndMagnitudeNumbers 求距离，小于 5 个 ULP 视为相等。 | 已确认（静态）、重点复核 | — |
+| [0xc6654](0xc6654.c) | `testing::Message::operator<<` | testing::Message 对 29 字节字符串字面量的输出重载，把字面量写入内部 stringstream。 | 已确认（静态）、重点复核 | — |
+| [0xc667c](0xc667c.c) | `testing::AssertionResult::operator<<` | 把 16 字节字符串字面量经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc66ba](0xc66ba.c) | `testing::AssertionResult::operator<<` | 把 wchar\_t const\* 字符串经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
+| [0xc66fc](0xc66fc.c) | `testing::AssertionResult::operator<<` | 把 std::wstring 经临时 Message 格式化后附加到 AssertionResult 的消息中。 | 已确认（静态）、重点复核 | — |
 | [0xc673a](0xc673a.c) | `std::allocator<testing::TestProperty>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc6752](0xc6752.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc677a](0xc677a.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc6790](0xc6790.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc67b6](0xc67b6.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc67cc](0xc67cc.c) | `std::_Destroy<testing::TestProperty*,testing::TestProperty>` | 功能未能确认。 | 待确认 | — |
-| [0xc67e8](0xc67e8.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_range_check` | 功能未能确认；可见对 size、std::\_\_throw\_out\_of\_range\_fmt 的调用。 | 待确认 | — |
-| [0xc682c](0xc682c.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_range_check` | 功能未能确认；可见对 size、std::\_\_throw\_out\_of\_range\_fmt 的调用。 | 待确认 | — |
+| [0xc67cc](0xc67cc.c) | `std::_Destroy<testing::TestProperty*,testing::TestProperty>` | 销毁 \[first,last) 区间内 TestProperty 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
+| [0xc67e8](0xc67e8.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_range_check` | vector&lt;TestPartResult&gt;::\_M\_range\_check：索引 &gt;= size 时调用 \_\_throw\_out\_of\_range\_fmt 抛出越界异常。 | 已确认（静态）、重点复核 | — |
+| [0xc682c](0xc682c.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_range_check` | vector&lt;TestProperty&gt;::\_M\_range\_check：索引 &gt;= size 时调用 \_\_throw\_out\_of\_range\_fmt 抛出越界异常。 | 已确认（静态）、重点复核 | — |
 | [0xc6870](0xc6870.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::operator[]` | vector：按下标访问元素。 | 已注释 | — |
-| [0xc6894](0xc6894.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_erase_at_end` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc6894](0xc6894.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_erase_at_end` | vector&lt;TestPartResult&gt;::\_M\_erase\_at\_end：尾指针与 param\_1 不同时调用 \_Destroy 析构 param\_1 到 end 的元素，并把 finish 设为 param\_1。 | 已确认（静态）、重点复核 | — |
 | [0xc68e2](0xc68e2.c) | `__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xc6902](0xc6902.c) | `__gnu_cxx::__ops::__pred_iter<testing::internal::TestPropertyKeyIs>` | 功能未能确认；可见对 testing::internal::TestPropertyKeyIs::TestPropertyKeyIs、\_Iter\_pred 的调用。 | 待确认 | — |
+| [0xc6902](0xc6902.c) | `__gnu_cxx::__ops::__pred_iter<testing::internal::TestPropertyKeyIs>` | 把 TestPropertyKeyIs 谓词移动构造并包装为 \_Iter\_pred 迭代谓词返回。 | 已确认（静态）、重点复核 | — |
 | [0xc6940](0xc6940.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>::_Iter_pred` | 构造 \_Iter\_pred 对象。 | 已注释 | — |
-| [0xc6960](0xc6960.c) | `std::__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>` | 功能未能确认；可见对 \_Iter\_pred 的调用。 | 待确认 | — |
+| [0xc6960](0xc6960.c) | `std::__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>` | 按迭代器类别分派，转调 TestProperty 随机访问版 \_\_find\_if 查找第一个满足 TestPropertyKeyIs 谓词的元素。 | 已确认（静态）、重点复核 | — |
 | [0xc69a8](0xc69a8.c) | `__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xc69be](0xc69be.c) | `std::allocator_traits<std::allocator<testing::TestProperty>>::construct<testing::TestProperty,testing::TestProperty_const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc69e4](0xc69e4.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc69fa](0xc69fa.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc6a10](0xc6a10.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_realloc_insert<testing::TestProperty_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc6ba0](0xc6ba0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector<char_const*const*,void>` | 构造 vector 对象。 | 已注释 | — |
-| [0xc6bda](0xc6bda.c) | `__gnu_cxx::__ops::__iter_equals_val<std::__cxx11::string_const>` | 功能未能确认；可见对 \_Iter\_equals\_val 的调用。 | 待确认 | — |
-| [0xc6bf8](0xc6bf8.c) | `std::__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>` | 功能未能确认。 | 待确认 | — |
-| [0xc6c24](0xc6c24.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_erase_at_end` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xc6bda](0xc6bda.c) | `__gnu_cxx::__ops::__iter_equals_val<std::__cxx11::string_const>` | 把 string const 引用包装成 \_Iter\_equals\_val&lt;string const&gt; 比较谓词返回。 | 已确认（静态）、重点复核 | — |
+| [0xc6bf8](0xc6bf8.c) | `std::__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>` | 按迭代器类别分派，转调 string const 迭代器版 \_\_find\_if 查找第一个等于目标值的元素。 | 已确认（静态）、重点复核 | — |
+| [0xc6c24](0xc6c24.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_erase_at_end` | vector&lt;TestProperty&gt;::\_M\_erase\_at\_end：尾指针与 param\_1 不同时析构 param\_1 到 end 的元素并把 finish 设为 param\_1。 | 已确认（静态）、重点复核 | — |
 | [0xc6c72](0xc6c72.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xc6c9a](0xc6c9a.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc6cc2](0xc6cc2.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
@@ -5281,13 +5281,13 @@
 | [0xc6d6e](0xc6d6e.c) | `std::unique_ptr<testing::internal::GTestFlagSaver,std::default_delete<testing::internal::GTestFlagSaver>>::get_deleter` | unique\_ptr：读取 deleter。 | 已注释 | — |
 | [0xc6d88](0xc6d88.c) | `std::move<testing::internal::GTestFlagSaver*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc6d9e](0xc6d9e.c) | `std::default_delete<testing::internal::GTestFlagSaver>::operator()` | default\_delete：执行函数调用运算。 | 已注释 | — |
-| [0xc6dc2](0xc6dc2.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test,void>` | 功能未能确认。 | 待确认 | — |
+| [0xc6dc2](0xc6dc2.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::Test,void>` | 按成员函数指针（虚函数经 vtable 调整）直接调用 testing::Test 的无参成员函数。 | 已确认（静态）、重点复核 | — |
 | [0xc6e08](0xc6e08.c) | `std::__uniq_ptr_impl<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::__uniq_ptr_impl` | 构造 \_\_uniq\_ptr\_impl 对象。 | 已注释 | — |
 | [0xc6e30](0xc6e30.c) | `std::__uniq_ptr_impl<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
 | [0xc6e4a](0xc6e4a.c) | `std::unique_ptr<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::get_deleter` | unique\_ptr：读取 deleter。 | 已注释 | — |
 | [0xc6e64](0xc6e64.c) | `std::move<std::__cxx11::string_const*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc6e7a](0xc6e7a.c) | `std::default_delete<std::__cxx11::string_const>::operator()` | default\_delete：执行函数调用运算。 | 已注释 | — |
-| [0xc6e9e](0xc6e9e.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>` | 功能未能确认。 | 待确认 | — |
+| [0xc6e9e](0xc6e9e.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>` | 按成员函数指针（虚函数查表）调用 TestFactoryBase 的工厂方法并返回新建 Test\*。 | 已确认（静态）、重点复核 | — |
 | [0xc6ee6](0xc6ee6.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xc6f0e](0xc6f0e.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc6f36](0xc6f36.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
@@ -5298,14 +5298,14 @@
 | [0xc6fde](0xc6fde.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc6ff4](0xc6ff4.c) | `std::_Vector_base<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc701a](0xc701a.c) | `std::_Vector_base<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc7030](0xc7030.c) | `std::_Destroy<testing::TestInfo**,testing::TestInfo*>` | 功能未能确认。 | 待确认 | — |
+| [0xc7030](0xc7030.c) | `std::_Destroy<testing::TestInfo**,testing::TestInfo*>` | 销毁 \[first,last) 区间内 TestInfo\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc704c](0xc704c.c) | `std::allocator<int>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc7064](0xc7064.c) | `std::_Vector_base<int,std::allocator<int>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc708c](0xc708c.c) | `__gnu_cxx::new_allocator<int>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc70a2](0xc70a2.c) | `std::_Vector_base<int,std::allocator<int>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc70c8](0xc70c8.c) | `std::_Vector_base<int,std::allocator<int>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc70de](0xc70de.c) | `std::_Destroy<int*,int>` | 功能未能确认。 | 待确认 | — |
-| [0xc70fa](0xc70fa.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)>(__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)))` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xc70de](0xc70de.c) | `std::_Destroy<int*,int>` | 销毁 \[first,last) 区间内 int 元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
+| [0xc70fa](0xc70fa.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)>(__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>,void(*)(testing::TestInfo*)))` | std::for\_each 对 TestInfo\* const\* 迭代器区间的实现：循环比较迭代器并逐个调用回调。 | 已确认（静态）、重点复核 | — |
 | [0xc7146](0xc7146.c) | `std::allocator_traits<std::allocator<testing::TestInfo*>>::construct<testing::TestInfo*,testing::TestInfo*const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc716c](0xc716c.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc718e](0xc718e.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
@@ -5313,16 +5313,16 @@
 | [0xc71bc](0xc71bc.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_realloc_insert<testing::TestInfo*const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc7338](0xc7338.c) | `std::move<int&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc734e](0xc734e.c) | `std::vector<int,std::allocator<int>>::emplace_back<int>` | vector：在末尾就地构造元素。 | 已注释 | — |
-| [0xc73aa](0xc73aa.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::TestSuite,void>` | 功能未能确认。 | 待确认 | — |
+| [0xc73aa](0xc73aa.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::TestSuite,void>` | 按成员函数指针（虚函数经 vtable 调整）直接调用 testing::TestSuite 的无参成员函数。 | 已确认（静态）、重点复核 | — |
 | [0xc73f0](0xc73f0.c) | `std::allocator<testing::TestEventListener*>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc7408](0xc7408.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc7430](0xc7430.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc7446](0xc7446.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc746c](0xc746c.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc7482](0xc7482.c) | `std::_Destroy<testing::TestEventListener**,testing::TestEventListener*>` | 功能未能确认。 | 待确认 | — |
+| [0xc7482](0xc7482.c) | `std::_Destroy<testing::TestEventListener**,testing::TestEventListener*>` | 销毁 \[first,last) 区间内 TestEventListener\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc749e](0xc749e.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xc74c6](0xc74c6.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
-| [0xc74ee](0xc74ee.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)>(__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)))` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xc74ee](0xc74ee.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)>(__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,void(*)(testing::TestEventListener*)))` | std::for\_each 对 TestEventListener\* const\* 迭代器区间的实现：循环比较迭代器并逐个调用回调。 | 已确认（静态）、重点复核 | — |
 | [0xc753a](0xc753a.c) | `std::allocator_traits<std::allocator<testing::TestEventListener*>>::construct<testing::TestEventListener*,testing::TestEventListener*const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc7560](0xc7560.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc7582](0xc7582.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
@@ -5331,8 +5331,8 @@
 | [0xc772c](0xc772c.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc774c](0xc774c.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xc7762](0xc7762.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::cbegin` | vector：返回只读起始迭代器。 | 已注释 | — |
-| [0xc778a](0xc778a.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
-| [0xc77b4](0xc77b4.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_erase` | 功能未能确认；可见对 end 的调用。 | 待确认 | — |
+| [0xc778a](0xc778a.c) | `__gnu_cxx::operator-` | 计算两个 TestEventListener 常量迭代器的距离，返回指针差除以 4。 | 已确认（静态）、重点复核 | — |
+| [0xc77b4](0xc77b4.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_erase` | vector&lt;TestEventListener\*&gt;::\_M\_erase：把删除位置后的元素前移一位，尾指针减 4 并销毁末尾槽位，返回删除位置迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc782c](0xc782c.c) | `__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xc7842](0xc7842.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc7862](0xc7862.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite*const*,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
@@ -5341,14 +5341,14 @@
 | [0xc78c0](0xc78c0.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc78d6](0xc78d6.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc78ec](0xc78ec.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_M_realloc_insert<testing::Environment*const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0xc7a68](0xc7a68.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>` | 功能未能确认。 | 待确认 | — |
+| [0xc7a68](0xc7a68.c) | `testing::internal::HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>` | 按成员函数指针（虚函数经 vtable 调整）调用 UnitTestImpl 的布尔成员函数并返回其结果。 | 已确认（静态）、重点复核 | — |
 | [0xc7ab0](0xc7ab0.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::construct<testing::internal::TraceInfo,testing::internal::TraceInfo_const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc7ad6](0xc7ad6.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xc7af8](0xc7af8.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc7b0e](0xc7b0e.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc7b24](0xc7b24.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_realloc_insert<testing::internal::TraceInfo_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc7ca0](0xc7ca0.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::destroy<testing::internal::TraceInfo>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0xc7cbc](0xc7cbc.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::CreateKey` | 功能未能确认；可见对 pthread\_key\_create、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xc7cbc](0xc7cbc.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::CreateKey` | 调用 pthread\_key\_create 创建线程局部键并注册 DeleteThreadLocalValue 析构函数，失败时通过 GTestLog 输出错误码。 | 已确认（静态）、重点复核 | — |
 | [0xc7d44](0xc7d44.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::InstanceValueHolderFactory::InstanceValueHolderFactory` | 构造 InstanceValueHolderFactory 对象。 | 已注释 | — |
 | [0xc7d80](0xc7d80.c) | `std::unique_ptr<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::unique_ptr<std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xc7d9e](0xc7d9e.c) | `std::unique_ptr<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
@@ -5357,16 +5357,16 @@
 | [0xc7e22](0xc7e22.c) | `__gnu_cxx::new_allocator<testing::Environment*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc7e38](0xc7e38.c) | `std::_Vector_base<testing::Environment*,std::allocator<testing::Environment*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc7e5e](0xc7e5e.c) | `std::_Vector_base<testing::Environment*,std::allocator<testing::Environment*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc7e74](0xc7e74.c) | `std::_Destroy<testing::Environment**,testing::Environment*>` | 功能未能确认。 | 待确认 | — |
+| [0xc7e74](0xc7e74.c) | `std::_Destroy<testing::Environment**,testing::Environment*>` | 销毁 \[first,last) 区间内 Environment\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc7e90](0xc7e90.c) | `std::allocator<testing::TestSuite*>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc7ea8](0xc7ea8.c) | `std::_Vector_base<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xc7ed0](0xc7ed0.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xc7ee6](0xc7ee6.c) | `std::_Vector_base<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xc7f0c](0xc7f0c.c) | `std::_Vector_base<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xc7f22](0xc7f22.c) | `std::_Destroy<testing::TestSuite**,testing::TestSuite*>` | 功能未能确认。 | 待确认 | — |
+| [0xc7f22](0xc7f22.c) | `std::_Destroy<testing::TestSuite**,testing::TestSuite*>` | 销毁 \[first,last) 区间内 TestSuite\* 指针元素的 std::\_Destroy 包装。 | 已确认（静态）、重点复核 | — |
 | [0xc7f3e](0xc7f3e.c) | `std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xc7f56](0xc7f56.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0xc7f6c](0xc7f6c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_erase` | 功能未能确认；可见对 \_S\_right、\_M\_erase 的调用。 | 待确认 | — |
+| [0xc7f6c](0xc7f6c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_erase` | 递归销毁以给定节点为根的 map&lt;string,TypeParameterizedTestSuiteInfo&gt; 红黑树：先右子树、再释放当前节点、再处理左子树。 | 已确认（静态）、重点复核 | — |
 | [0xc7faa](0xc7faa.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xc7fc2](0xc7fc2.c) | `std::_Tuple_impl<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xc7fe2](0xc7fe2.c) | `std::__uniq_ptr_impl<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::__uniq_ptr_impl` | 构造 \_\_uniq\_ptr\_impl 对象。 | 已注释 | — |
@@ -5374,31 +5374,31 @@
 | [0xc8024](0xc8024.c) | `std::unique_ptr<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::get_deleter` | unique\_ptr：读取 deleter。 | 已注释 | — |
 | [0xc803e](0xc803e.c) | `std::move<testing::internal::DeathTestFactory*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xc8054](0xc8054.c) | `std::default_delete<testing::internal::DeathTestFactory>::operator()` | default\_delete：执行函数调用运算。 | 已注释 | — |
-| [0xc8078](0xc8078.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::CreateKey` | 功能未能确认；可见对 pthread\_key\_create、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xc8078](0xc8078.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::CreateKey` | 调用 pthread\_key\_create 为 ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt; 创建线程局部键并注册 DeleteThreadLocalValue 析构，失败时输出 GTestLog 错误。 | 已确认（静态）、重点复核 | — |
 | [0xc8100](0xc8100.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::DefaultValueHolderFactory::DefaultValueHolderFactory` | 构造 DefaultValueHolderFactory 对象。 | 已注释 | — |
 | [0xc8134](0xc8134.c) | `std::unique_ptr<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::unique_ptr<std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>,void>` | 构造 unique\_ptr 对象。 | 已注释 | — |
 | [0xc8152](0xc8152.c) | `std::unique_ptr<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::~unique_ptr` | 析构 unique\_ptr 对象。 | 已注释 | — |
 | [0xc8196](0xc8196.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xc81be](0xc81be.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
-| [0xc81e6](0xc81e6.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)>(__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)))` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xc81e6](0xc81e6.c) | `(*std::for_each<__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)>(__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>,void(*)(testing::Environment*)))` | std::for\_each 对 Environment\* const\* 迭代器区间的实现：循环比较迭代器并逐个调用回调。 | 已确认（静态）、重点复核 | — |
 | [0xc8232](0xc8232.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>::reverse_iterator` | 构造 reverse\_iterator 对象。 | 已注释 | — |
-| [0xc8250](0xc8250.c) | `__gnu_cxx::__ops::__pred_iter<testing::internal::TestSuiteNameIs>` | 功能未能确认；可见对 testing::internal::TestSuiteNameIs::TestSuiteNameIs、\_Iter\_pred 的调用。 | 待确认 | — |
+| [0xc8250](0xc8250.c) | `__gnu_cxx::__ops::__pred_iter<testing::internal::TestSuiteNameIs>` | 把 TestSuiteNameIs 谓词移动构造并包装为 \_Iter\_pred 迭代谓词返回。 | 已确认（静态）、重点复核 | — |
 | [0xc828e](0xc828e.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>::_Iter_pred` | 构造 \_Iter\_pred 对象。 | 已注释 | — |
-| [0xc82ae](0xc82ae.c) | `std::__find_if<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>>` | 功能未能确认；可见对 reverse\_iterator、\_Iter\_pred 的调用。 | 待确认 | — |
+| [0xc82ae](0xc82ae.c) | `std::__find_if<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>>` | 按迭代器类别分派，在 TestSuite\* 反向迭代器区间查找第一个名字满足 TestSuiteNameIs 的元素。 | 已确认（静态）、重点复核 | — |
 | [0xc8310](0xc8310.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0xc8348](0xc8348.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::operator--` | \_\_normal\_iterator：执行递减操作。 | 已注释 | — |
 | [0xc8368](0xc8368.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xc8388](0xc8388.c) | `__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xc839e](0xc839e.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc839e](0xc839e.c) | `__gnu_cxx::operator-` | 计算 const 与非 const TestSuite 迭代器的距离，返回指针差除以 4。 | 已确认（静态）、重点复核 | — |
 | [0xc83c8](0xc83c8.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xc83f8](0xc83f8.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::construct<testing::TestSuite*,testing::TestSuite*const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc841e](0xc841e.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::cbegin` | vector：返回只读起始迭代器。 | 已注释 | — |
-| [0xc8446](0xc8446.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc8446](0xc8446.c) | `__gnu_cxx::operator-` | 计算两个 TestSuite 常量迭代器的距离，返回指针差除以 4。 | 已确认（静态）、重点复核 | — |
 | [0xc8470](0xc8470.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_Temporary_value::_Temporary_value<testing::TestSuite*const&>` | 构造 \_Temporary\_value 对象。 | 已注释 | — |
 | [0xc84ac](0xc84ac.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_Temporary_value::~_Temporary_value` | 析构 \_Temporary\_value 对象。 | 已注释 | — |
 | [0xc84d4](0xc84d4.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_Temporary_value::_M_val` | 调用 \_M\_ptr 并返回其结果。 | 已注释 | — |
 | [0xc84ec](0xc84ec.c) | `std::move<testing::TestSuite*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xc8502](0xc8502.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_insert_aux<testing::TestSuite*>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc8502](0xc8502.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_insert_aux<testing::TestSuite*>` | vector&lt;TestSuite\*&gt;::\_M\_insert\_aux：复制构造末尾元素并右移插入点后的元素，再把新元素写入插入位置。 | 已确认（静态）、重点复核 | — |
 | [0xc8578](0xc8578.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc858e](0xc858e.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc85a4](0xc85a4.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_realloc_insert<testing::TestSuite*const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
@@ -5408,29 +5408,29 @@
 | [0xc8780](0xc8780.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>::operator++` | reverse\_iterator：执行递增操作。 | 已注释 | — |
 | [0xc879a](0xc879a.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>::operator*` | 解引用 reverse\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xc87c4](0xc87c4.c) | `std::swap<int>` | 交换两个值。 | 已注释 | — |
-| [0xc8802](0xc8802.c) | `testing::internal::StreamableToString<char*>` | 功能未能确认；可见对 Message::Message、Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0xc8842](0xc8842.c) | `testing::internal::StreamableToString<wchar_t*>` | 功能未能确认；可见对 Message::Message、Message::GetString\_abi\_cxx11\_ 的调用。 | 待确认 | — |
+| [0xc8802](0xc8802.c) | `testing::internal::StreamableToString<char*>` | 通过 testing::Message 流式格式化 char\* 参数并返回得到的字符串。 | 已确认（静态）、重点复核 | — |
+| [0xc8842](0xc8842.c) | `testing::internal::StreamableToString<wchar_t*>` | 通过 testing::Message 流式格式化 wchar\_t\* 参数并返回得到的字符串。 | 已确认（静态）、重点复核 | — |
 | [0xc8886](0xc8886.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::clear` | vector：清除内容。 | 已注释 | — |
 | [0xc88a2](0xc88a2.c) | `std::initializer_list<char_const*>::size` | initializer\_list：返回元素数量。 | 已注释 | — |
-| [0xc88ba](0xc88ba.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>` | 功能未能确认；可见对 count 的调用。 | 待确认 | — |
+| [0xc88ba](0xc88ba.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>` | 把秒级 duration 的 count 乘以 1000000000，转成纳秒 duration。 | 已确认（静态）、重点复核 | — |
 | [0xc890a](0xc890a.c) | `std::tuple<std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>::tuple<std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>,true>` | 构造 tuple 对象。 | 已注释 | — |
-| [0xc8924](0xc8924.c) | `std::__cxx11::string::_M_construct_aux<char_const*>` | 功能未能确认。 | 待确认 | — |
-| [0xc8946](0xc8946.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_S_key` | 功能未能确认；可见对 \_M\_valptr 的调用。 | 待确认 | — |
+| [0xc8924](0xc8924.c) | `std::__cxx11::string::_M_construct_aux<char_const*>` | string::\_M\_construct\_aux&lt;char const\*&gt;：转调 \_M\_construct 用 \[first,last) 字符区间构造字符串内容。 | 已确认（静态）、重点复核 | — |
+| [0xc8946](0xc8946.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_S_key` | \_Rb\_tree \_S\_key：取节点保存的 pair&lt;string,CodeLocation&gt; 并用 \_Select1st 提取 string 键。 | 已确认（静态）、重点复核 | — |
 | [0xc896c](0xc896c.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_Rb_tree_iterator` | 构造 \_Rb\_tree\_iterator 对象。 | 已注释 | — |
 | [0xc898a](0xc898a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xc89a2](0xc89a2.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_M_end` | 返回表达式 this + 4 的值。 | 已注释 | — |
-| [0xc89ba](0xc89ba.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_M_lower_bound` | 功能未能确认；可见对 \_S\_key、\_S\_right 的调用。 | 待确认 | — |
+| [0xc89ba](0xc89ba.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_M_lower_bound` | map&lt;string,CodeLocation&gt;::\_M\_lower\_bound：按 less&lt;string&gt; 比较向下查找第一个键不小于目标字符串的节点并返回常量迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc8a1c](0xc8a1c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>>::_S_key` | 调用 \_S\_key 并返回其结果。 | 已注释 | — |
 | [0xc8a34](0xc8a34.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_Rb_tree_const_iterator` | 构造 \_Rb\_tree\_const\_iterator 对象。 | 已注释 | — |
 | [0xc8a52](0xc8a52.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
-| [0xc8a6a](0xc8a6a.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::IsShared` | 功能未能确认。 | 待确认 | — |
-| [0xc8a96](0xc8a96.c) | `testing::internal::MatcherBase<std::__cxx11::string>::IsShared` | 功能未能确认。 | 待确认 | — |
+| [0xc8a6a](0xc8a6a.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::IsShared` | MatcherBase&lt;string const&amp;&gt;::IsShared：vtable\_ 非空且负载引用计数非 0 时返回 true。 | 已确认（静态）、重点复核 | — |
+| [0xc8a96](0xc8a96.c) | `testing::internal::MatcherBase<std::__cxx11::string>::IsShared` | MatcherBase&lt;string&gt;::IsShared：vtable\_ 非空且负载引用计数非 0 时返回 true。 | 已确认（静态）、重点复核 | — |
 | [0xc8ac2](0xc8ac2.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc8ad8](0xc8ad8.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xc8af6](0xc8af6.c) | `std::_Destroy<testing::TestPartResult*>` | 功能未能确认。 | 待确认 | — |
+| [0xc8af6](0xc8af6.c) | `std::_Destroy<testing::TestPartResult*>` | 调用 \_Destroy\_aux&lt;false&gt;::\_\_destroy 逐个析构 \[first,last) 区间内的 TestPartResult。 | 已确认（静态）、重点复核 | — |
 | [0xc8b10](0xc8b10.c) | `__gnu_cxx::new_allocator<testing::internal::ParameterizedTestSuiteInfoBase*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc8b26](0xc8b26.c) | `std::allocator_traits<std::allocator<testing::internal::ParameterizedTestSuiteInfoBase*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xc8b44](0xc8b44.c) | `std::_Destroy<testing::internal::ParameterizedTestSuiteInfoBase**>` | 功能未能确认。 | 待确认 | — |
+| [0xc8b44](0xc8b44.c) | `std::_Destroy<testing::internal::ParameterizedTestSuiteInfoBase**>` | 调用 \_Destroy\_aux&lt;true&gt;::\_\_destroy（平凡析构指针元素）处理 \[first,last) 区间。 | 已确认（静态）、重点复核 | — |
 | [0xc8b5e](0xc8b5e.c) | `std::get<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xc8b78](0xc8b78.c) | `std::tuple<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::tuple` | 构造 tuple 对象。 | 已注释 | — |
 | [0xc8b98](0xc8b98.c) | `std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::__uniq_ptr_impl` | 构造 \_\_uniq\_ptr\_impl 对象。 | 已注释 | — |
@@ -5443,195 +5443,195 @@
 | [0xc8c86](0xc8c86.c) | `std::forward<std::default_delete<std::__cxx11::string>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc8c9c](0xc8c9c.c) | `std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>::operator=` | \_\_uniq\_ptr\_impl：执行赋值操作。 | 已注释 | — |
 | [0xc8cbc](0xc8cbc.c) | `std::swap<std::__uniq_ptr_impl<std::__cxx11::string,std::default_delete<std::__cxx11::string>>>` | 交换两个值。 | 已注释 | — |
-| [0xc8d08](0xc8d08.c) | `testing::internal::CheckedDowncastToActualType<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xc8d08](0xc8d08.c) | `testing::internal::CheckedDowncastToActualType<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>` | 校验对象 typeid 等于目标 ValueHolder 类型（否则 GTestLog 报错），再用 \_\_dynamic\_cast 转换为 ValueHolder\*。 | 已确认（静态）、重点复核 | — |
 | [0xc8dac](0xc8dac.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolder::pointer` | 返回表达式 this + 4 的值。 | 已注释 | — |
 | [0xc8dc4](0xc8dc4.c) | `std::unique_ptr<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::operator->` | unique\_ptr：提供指针式成员访问。 | 已注释 | — |
 | [0xc8ddc](0xc8ddc.c) | `std::get<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xc8df6](0xc8df6.c) | `std::__uniq_ptr_impl<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xc8df6](0xc8df6.c) | `std::__uniq_ptr_impl<testing::internal::InternalRunDeathTestFlag,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_deleter` | \_\_uniq\_ptr\_impl::\_M\_deleter：调用 std::get&lt;1&gt; 从 tuple 中取出 unique\_ptr 的 deleter 返回。 | 已确认（静态）、重点复核 | — |
 | [0xc8e10](0xc8e10.c) | `std::get<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xc8e2a](0xc8e2a.c) | `std::get<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xc8e44](0xc8e44.c) | `std::tuple<testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::tuple<testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xc8e5e](0xc8e5e.c) | `std::get<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xc8e78](0xc8e78.c) | `std::__uniq_ptr_impl<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xc8e78](0xc8e78.c) | `std::__uniq_ptr_impl<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_deleter` | \_\_uniq\_ptr\_impl&lt;AbstractSocketWriter&gt;::\_M\_deleter：调用 std::get&lt;1&gt; 从 tuple 取出 unique\_ptr 的 deleter 返回。 | 已确认（静态）、重点复核 | — |
 | [0xc8e92](0xc8e92.c) | `std::__uniq_ptr_impl<testing::internal::StreamingListener::AbstractSocketWriter,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
-| [0xc8eae](0xc8eae.c) | `std::_Destroy<std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xc8eae](0xc8eae.c) | `std::_Destroy<std::__cxx11::string*>` | 调用 \_Destroy\_aux&lt;false&gt;::\_\_destroy 逐个析构 \[first,last) 区间内的 std::string。 | 已确认（静态）、重点复核 | — |
 | [0xc8ec8](0xc8ec8.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc8ee0](0xc8ee0.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xc8efe](0xc8efe.c) | `__gnu_cxx::new_allocator<char*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc8f14](0xc8f14.c) | `std::allocator_traits<std::allocator<char*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xc8f32](0xc8f32.c) | `std::_Destroy<char**>` | 功能未能确认。 | 待确认 | — |
+| [0xc8f32](0xc8f32.c) | `std::_Destroy<char**>` | 调用 \_Destroy\_aux&lt;true&gt;::\_\_destroy（平凡析构）处理 \[first,last) 区间内的 char\* 指针。 | 已确认（静态）、重点复核 | — |
 | [0xc8f4c](0xc8f4c.c) | `std::forward<char*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc8f62](0xc8f62.c) | `std::allocator_traits<std::allocator<char*>>::construct<char*,char*>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc8f88](0xc8f88.c) | `std::vector<char*,std::allocator<char*>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc8f9e](0xc8f9e.c) | `std::vector<char*,std::allocator<char*>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xc8fb4](0xc8fb4.c) | `std::vector<char*,std::allocator<char*>>::_M_realloc_insert<char*>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc9130](0xc9130.c) | `std::vector<char*,std::allocator<char*>>::cbegin` | vector：返回只读起始迭代器。 | 已注释 | — |
-| [0xc9158](0xc9158.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc9158](0xc9158.c) | `__gnu_cxx::operator-` | 计算两个 char\* 元素常量迭代器的距离，返回指针差除以 4。 | 已确认（静态）、重点复核 | — |
 | [0xc9182](0xc9182.c) | `std::vector<char*,std::allocator<char*>>::cend` | vector：返回只读尾后迭代器。 | 已注释 | — |
 | [0xc91aa](0xc91aa.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
-| [0xc91da](0xc91da.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator+` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
-| [0xc920a](0xc920a.c) | `std::vector<char*,std::allocator<char*>>::_M_insert_aux<char*>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc91da](0xc91da.c) | `__gnu_cxx::__normal_iterator<char**,std::vector<char*,std::allocator<char*>>>::operator+` | \_\_normal\_iterator&lt;char\*\*&gt;::operator+(int)：返回地址加 param\_1\*4 的偏移迭代器。 | 已确认（静态）、重点复核 | — |
+| [0xc920a](0xc920a.c) | `std::vector<char*,std::allocator<char*>>::_M_insert_aux<char*>` | vector&lt;char\*&gt;::\_M\_insert\_aux：复制构造末尾元素并右移插入点后元素，再把新元素写入插入位置。 | 已确认（静态）、重点复核 | — |
 | [0xc9280](0xc9280.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xc9294](0xc9294.c) | `std::__advance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,int>` | 功能未能确认。 | 待确认 | — |
+| [0xc9294](0xc9294.c) | `std::__advance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,int>` | std::\_\_advance 对 string::iterator 的随机访问版：调用迭代器 operator+= 前进 param\_2 位。 | 已确认（静态）、重点复核 | — |
 | [0xc92b0](0xc92b0.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::ComparisonBase` | 构造 ComparisonBase 对象。 | 已注释 | — |
-| [0xc92ce](0xc92ce.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
-| [0xc92fc](0xc92fc.c) | `testing::internal::MatcherBase<std::__cxx11::string>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
-| [0xc932a](0xc932a.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::select_on_container_copy_construction` | 功能未能确认；可见对 allocator 的调用。 | 待确认 | — |
+| [0xc92ce](0xc92ce.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | MatcherBase&lt;string const&amp;&gt;::Init&lt;EqMatcher&lt;string&gt;&gt;：设置 vtable\_ 为对应 ValuePolicy 虚表并把匹配器转发给 ValuePolicy::Init。 | 已确认（静态）、重点复核 | — |
+| [0xc92fc](0xc92fc.c) | `testing::internal::MatcherBase<std::__cxx11::string>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | MatcherBase&lt;string&gt;::Init&lt;EqMatcher&lt;string&gt;&gt;：设置 vtable\_ 为对应 ValuePolicy 虚表并把匹配器转发给 ValuePolicy::Init。 | 已确认（静态）、重点复核 | — |
+| [0xc932a](0xc932a.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::select_on_container_copy_construction` | allocator\_traits&lt;allocator&lt;string&gt;&gt;::select\_on\_container\_copy\_construction：在输出地址构造默认分配器并返回其指针。 | 已确认（静态）、重点复核 | — |
 | [0xc9344](0xc9344.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xc9368](0xc9368.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
-| [0xc93a2](0xc93a2.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xc93a2](0xc93a2.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>` | 在未初始化内存上从 string 常量迭代器区间拷贝构造元素（uninitialized\_copy 包装）。 | 已确认（静态）、重点复核 | — |
 | [0xc93c6](0xc93c6.c) | `std::distance<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 计算两个迭代器之间的距离。 | 已注释 | — |
-| [0xc93ec](0xc93ec.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_check_init_len` | 功能未能确认；可见对 allocator、\_S\_max\_size 的调用。 | 待确认 | — |
+| [0xc93ec](0xc93ec.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_check_init_len` | vector&lt;string&gt;::\_S\_check\_init\_len：用 \_S\_max\_size 校验长度上限，超限时抛出 length\_error("cannot create std::vector larger than max\_size()")。 | 已确认（静态）、重点复核 | — |
 | [0xc9440](0xc9440.c) | `std::forward<testing::TestPartResult_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc9456](0xc9456.c) | `testing::TestPartResult::TestPartResult` | 构造 TestPartResult 对象。 | 已注释 | — |
 | [0xc94ae](0xc94ae.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::construct<testing::TestPartResult,testing::TestPartResult_const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xc94de](0xc94de.c) | `__gnu_cxx::__normal_iterator<testing::TestPartResult*,std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xc94fe](0xc94fe.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0xc94fe](0xc94fe.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_check_len` | vector&lt;TestPartResult&gt;::\_M\_check\_len：校验 max\_size-size 足够，否则按 param\_2 抛 length\_error；返回 max(size,n)+size 并上限截断到 max\_size。 | 已确认（静态）、重点复核 | — |
 | [0xc958c](0xc958c.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xc95ac](0xc95ac.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xc95ac](0xc95ac.c) | `__gnu_cxx::operator-` | 计算两个 TestPartResult 迭代器的元素个数距离，按元素大小换算指针差。 | 已确认（静态）、重点复核 | — |
 | [0xc95e2](0xc95e2.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xc960a](0xc960a.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xc9632](0xc9632.c) | `__gnu_cxx::__normal_iterator<testing::TestPartResult*,std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xc9648](0xc9648.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | 功能未能确认。 | 待确认 | — |
+| [0xc9648](0xc9648.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | \_\_uninitialized\_move\_if\_noexcept\_a&lt;TestPartResult\*&gt;：把区间包装为 move\_iterator 后用 \_\_uninitialized\_copy\_a 搬迁构造到目标内存。 | 已确认（静态）、重点复核 | — |
 | [0xc967a](0xc967a.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::destroy<testing::TestPartResult>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xc9694](0xc9694.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::construct<std::__cxx11::string,std::__cxx11::string>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xc96bc](0xc96bc.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_realloc_insert<std::__cxx11::string>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xc984c](0xc984c.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xc9862](0xc9862.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_right` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0xc987a](0xc987a.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_left` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
-| [0xc9892](0xc9892.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_drop_node` | 功能未能确认；可见对 \_M\_destroy\_node、\_M\_put\_node 的调用。 | 待确认 | — |
+| [0xc9892](0xc9892.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_drop_node` | set&lt;string&gt; 红黑树的 \_M\_drop\_node：先 \_M\_destroy\_node 销毁节点值，再 \_M\_put\_node 释放节点内存。 | 已确认（静态）、重点复核 | — |
 | [0xc98b4](0xc98b4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xc98cc](0xc98cc.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_end` | 返回表达式 this + 4 的值。 | 已注释 | — |
-| [0xc98e4](0xc98e4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_lower_bound` | 功能未能确认；可见对 \_S\_key、\_S\_right 的调用。 | 待确认 | — |
+| [0xc98e4](0xc98e4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_lower_bound` | set&lt;string&gt;::\_M\_lower\_bound：按 less&lt;string&gt; 向下二分查找第一个键不小于目标字符串的节点并返回 const 迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc9946](0xc9946.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_key` | 调用 \_S\_key 并返回其结果。 | 已注释 | — |
 | [0xc995e](0xc995e.c) | `std::_Rb_tree_const_iterator<std::__cxx11::string>::_Rb_tree_const_iterator` | 构造 \_Rb\_tree\_const\_iterator 对象。 | 已注释 | — |
-| [0xc997c](0xc997c.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 \_M\_begin、\_M\_end 的调用。 | 待确认 | — |
+| [0xc997c](0xc997c.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_get_insert_unique_pos` | set&lt;string&gt;::\_M\_get\_insert\_unique\_pos：从根开始按 less&lt;string&gt; 查找插入点，键已存在返回 (it,空)，否则返回 (父节点,插入点)。 | 已确认（静态）、重点复核 | — |
 | [0xc9a86](0xc9a86.c) | `std::_Identity<std::__cxx11::string>::operator()` | \_Identity：执行函数调用运算。 | 已注释 | — |
 | [0xc9a9e](0xc9a9e.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node::_Alloc_node` | 构造 \_Alloc\_node 对象。 | 已注释 | — |
 | [0xc9abc](0xc9abc.c) | `std::forward<std::__cxx11::string_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xc9ad2](0xc9ad2.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_<std::__cxx11::string_const&,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>` | 功能未能确认；可见对 \_M\_end、\_S\_key 的调用。 | 待确认 | — |
+| [0xc9ad2](0xc9ad2.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_<std::__cxx11::string_const&,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>` | set&lt;string&gt;::\_M\_insert\_&lt;string const&amp;&gt;：判断插入方向，用 Alloc\_node 分配节点并 \_Rb\_tree\_insert\_and\_rebalance 平衡，size 加一后返回迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc9b64](0xc9b64.c) | `std::pair<std::_Rb_tree_iterator<std::__cxx11::string>,bool>::pair<std::_Rb_tree_iterator<std::__cxx11::string>,bool,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xc9b96](0xc9b96.c) | `std::_Rb_tree_iterator<std::__cxx11::string>::_Rb_tree_iterator` | 构造 \_Rb\_tree\_iterator 对象。 | 已注释 | — |
 | [0xc9bb4](0xc9bb4.c) | `std::forward<std::_Rb_tree_iterator<std::__cxx11::string>&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc9bca](0xc9bca.c) | `std::forward<bool&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xc9be0](0xc9be0.c) | `std::_Rb_tree_const_iterator<std::__cxx11::string>::_Rb_tree_const_iterator` | 构造 \_Rb\_tree\_const\_iterator 对象。 | 已注释 | — |
 | [0xc9c00](0xc9c00.c) | `std::_Identity<std::__cxx11::string>::operator()` | \_Identity：执行函数调用运算。 | 已注释 | — |
-| [0xc9c18](0xc9c18.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_<std::__cxx11::string,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>` | 功能未能确认；可见对 \_M\_end、\_S\_key 的调用。 | 待确认 | — |
-| [0xc9caa](0xc9caa.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_create_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 功能未能确认；可见对 \_M\_get\_node 的调用。 | 待确认 | — |
-| [0xc9ce2](0xc9ce2.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 \_M\_begin、\_M\_end 的调用。 | 待确认 | — |
-| [0xc9dec](0xc9dec.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_key` | 功能未能确认；可见对 \_M\_valptr 的调用。 | 待确认 | — |
-| [0xc9e12](0xc9e12.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_insert_node` | 功能未能确认；可见对 \_M\_end、\_S\_key 的调用。 | 待确认 | — |
+| [0xc9c18](0xc9c18.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_insert_<std::__cxx11::string,std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node>` | set&lt;string&gt;::\_M\_insert\_&lt;string&gt;：判断插入方向，用 Alloc\_node 分配节点并 \_Rb\_tree\_insert\_and\_rebalance 平衡，size 加一后返回迭代器。 | 已确认（静态）、重点复核 | — |
+| [0xc9caa](0xc9caa.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_create_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::\_M\_create\_node：调用 \_M\_get\_node 分配节点并转发键值构造到 \_M\_construct\_node，返回新节点。 | 已确认（静态）、重点复核 | — |
+| [0xc9ce2](0xc9ce2.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_get_insert_unique_pos` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::\_M\_get\_insert\_unique\_pos：二分查找唯一插入点，重复返回 (it,空)，否则返回 (父节点,插入点)。 | 已确认（静态）、重点复核 | — |
+| [0xc9dec](0xc9dec.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_key` | 取 map&lt;string,TypeParameterizedTestSuiteInfo&gt; 节点保存的 pair 并用 \_Select1st 提取 string 键。 | 已确认（静态）、重点复核 | — |
+| [0xc9e12](0xc9e12.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_insert_node` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::\_M\_insert\_node：用已有节点判断插入方向，调用 \_Rb\_tree\_insert\_and\_rebalance 并增加 size 后返回迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc9e8c](0xc9e8c.c) | `std::pair<std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,bool>::pair<std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,bool,true>` | 构造 pair 对象。 | 已注释 | — |
-| [0xc9ebe](0xc9ebe.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_drop_node` | 功能未能确认；可见对 \_M\_destroy\_node、\_M\_put\_node 的调用。 | 待确认 | — |
+| [0xc9ebe](0xc9ebe.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_drop_node` | map&lt;string,TypeParameterizedTestSuiteInfo&gt; 红黑树的 \_M\_drop\_node：\_M\_destroy\_node 析构后 \_M\_put\_node 释放节点。 | 已确认（静态）、重点复核 | — |
 | [0xc9ee0](0xc9ee0.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_Rb_tree_iterator` | 构造 \_Rb\_tree\_iterator 对象。 | 已注释 | — |
 | [0xc9efe](0xc9efe.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_end` | 返回表达式 this + 4 的值。 | 已注释 | — |
-| [0xc9f16](0xc9f16.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_lower_bound` | 功能未能确认；可见对 \_S\_key、\_S\_right 的调用。 | 待确认 | — |
+| [0xc9f16](0xc9f16.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_lower_bound` | map&lt;string,TypeParameterizedTestSuiteInfo&gt;::\_M\_lower\_bound：按 less&lt;string&gt; 二分查找第一个键不小于目标字符串的节点并返回迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xc9f78](0xc9f78.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0xc9fa0](0xc9fa0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_key` | 调用 \_S\_key 并返回其结果。 | 已注释 | — |
 | [0xc9fb8](0xc9fb8.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
 | [0xc9fd0](0xc9fd0.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xca000](0xca000.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_begin` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
-| [0xca018](0xca018.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_nodes` | 功能未能确认；可见对 \_M\_next、\_M\_deallocate\_node 的调用。 | 待确认 | — |
-| [0xca046](0xca046.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_deallocate_buckets` | 功能未能确认；可见对 \_M\_uses\_single\_bucket、\_M\_deallocate\_buckets 的调用。 | 待确认 | — |
+| [0xca018](0xca018.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_nodes` | \_Hashtable\_alloc&lt;string&gt;::\_M\_deallocate\_nodes：沿哈希节点链表遍历，逐个 \_M\_deallocate\_node 释放并前进到 \_M\_next。 | 已确认（静态）、重点复核 | — |
+| [0xca046](0xca046.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_deallocate_buckets` | \_Hashtable&lt;string,...&gt;::\_M\_deallocate\_buckets：非 single\_bucket 模式时转调 \_Hashtable\_alloc::\_M\_deallocate\_buckets 释放桶数组。 | 已确认（静态）、重点复核 | — |
 | [0xca074](0xca074.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xca0a4](0xca0a4.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xca0c6](0xca0c6.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator--` | \_\_normal\_iterator：执行递减操作。 | 已注释 | — |
-| [0xca0e8](0xca0e8.c) | `std::iter_swap<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
-| [0xca116](0xca116.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
-| [0xca14c](0xca14c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xca0e8](0xca0e8.c) | `std::iter_swap<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | iter\_swap 对 string 迭代器区间：解引用两个迭代器并调用 swap 交换两个字符串内容。 | 已确认（静态）、重点复核 | — |
+| [0xca116](0xca116.c) | `__gnu_cxx::operator-` | 计算两个 string 迭代器的元素距离，按 sizeof(string)=0x18 换算指针差。 | 已确认（静态）、重点复核 | — |
+| [0xca14c](0xca14c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_max_size` | vector&lt;string&gt;::\_S\_max\_size：返回 allocator\_traits::max\_size 与常量 0x5555555 的较小值作为最大元素数。 | 已确认（静态）、重点复核 | — |
 | [0xca184](0xca184.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xca1a2](0xca1a2.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
+| [0xca1a2](0xca1a2.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_S_do_relocate` | vector&lt;string&gt;::\_S\_do\_relocate：调用 \_\_relocate\_a 把 string 区间搬迁到新内存并返回目标尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xca1c6](0xca1c6.c) | `std::move_iterator<std::__cxx11::string*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xca1e4](0xca1e4.c) | `std::__uninitialized_copy_a<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*,std::__cxx11::string>` | 功能未能确认。 | 待确认 | — |
+| [0xca1e4](0xca1e4.c) | `std::__uninitialized_copy_a<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*,std::__cxx11::string>` | 把 move\_iterator 包装的 string 区间转发给 uninitialized\_copy，在未初始化内存中移动构造元素并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xca206](0xca206.c) | `std::__addressof<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>` | 取得对象地址。 | 已注释 | — |
-| [0xca21c](0xca21c.c) | `std::__niter_base<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
-| [0xca238](0xca238.c) | `std::__niter_base<std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xca21c](0xca21c.c) | `std::__niter_base<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>` | \_\_niter\_base 对 string 迭代器：调用 normal\_iterator&lt;string\*&gt;::base 取出底层 string\* 指针。 | 已确认（静态）、重点复核 | — |
+| [0xca238](0xca238.c) | `std::__niter_base<std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | \_\_niter\_base 对 insert\_iterator&lt;vector&lt;string&gt;&gt;：把容器指针与迭代器两个字段拷贝到输出对象并返回。 | 已确认（静态）、重点复核 | — |
 | [0xca260](0xca260.c) | `std::__copy_move_a<true,std::__cxx11::string*,std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xca294](0xca294.c) | `std::__niter_wrap<std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xca294](0xca294.c) | `std::__niter_wrap<std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | \_\_niter\_wrap 对 insert\_iterator&lt;vector&lt;string&gt;&gt;：把容器指针与迭代器字段写入输出对象并返回该迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xca2be](0xca2be.c) | `std::__detail::_Node_iterator<std::__cxx11::string,true,true>::_Node_iterator` | 构造 \_Node\_iterator 对象。 | 已注释 | — |
 | [0xca2dc](0xca2dc.c) | `std::__addressof<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>` | 取得对象地址。 | 已注释 | — |
-| [0xca2f2](0xca2f2.c) | `std::__niter_base<std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xca2f2](0xca2f2.c) | `std::__niter_base<std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | \_\_niter\_base 对 insert\_iterator&lt;unordered\_set&lt;string&gt;&gt;：把容器指针与迭代器两个字段拷贝到输出对象并返回。 | 已确认（静态）、重点复核 | — |
 | [0xca31a](0xca31a.c) | `std::__copy_move_a<true,std::__cxx11::string*,std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xca34e](0xca34e.c) | `std::__niter_wrap<std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
-| [0xca378](0xca378.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_hash_code` | 功能未能确认；可见对 \_M\_h1 的调用。 | 待确认 | — |
+| [0xca34e](0xca34e.c) | `std::__niter_wrap<std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | \_\_niter\_wrap 对 insert\_iterator&lt;unordered\_set&lt;string&gt;&gt;：把容器指针与迭代器字段写入输出对象并返回该迭代器。 | 已确认（静态）、重点复核 | — |
+| [0xca378](0xca378.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_hash_code` | 通过 \_M\_h1 取得 hash&lt;string&gt; 对象并调用其 operator() 计算字符串哈希值。 | 已确认（静态）、重点复核 | — |
 | [0xca39c](0xca39c.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_bucket_index` | \_Hashtable：计算哈希桶索引。 | 已注释 | — |
-| [0xca3c0](0xca3c0.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_bucket_begin` | 功能未能确认。 | 待确认 | — |
+| [0xca3c0](0xca3c0.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_bucket_begin` | 取 buckets 数组第 param\_1 个桶头指针：桶为空时返回空，否则返回头节点的 next 指针。 | 已确认（静态）、重点复核 | — |
 | [0xca3f2](0xca3f2.c) | `std::__detail::_Hash_node<std::__cxx11::string,true>::_M_next` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
-| [0xca40a](0xca40a.c) | `std::__detail::_Hashtable_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<true,true,true>>::_M_equals` | 功能未能确认；可见对 \_M\_eq、\_M\_extract 的调用。 | 待确认 | — |
+| [0xca40a](0xca40a.c) | `std::__detail::_Hashtable_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<true,true,true>>::_M_equals` | 通过 \_Equal\_helper::\_S\_equals 比较给定字符串、哈希码与哈希节点键是否相等。 | 已确认（静态）、重点复核 | — |
 | [0xca440](0xca440.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_bucket_index` | \_Hashtable：计算哈希桶索引。 | 已注释 | — |
 | [0xca462](0xca462.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xca492](0xca492.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::get_allocator` | \_Vector\_base：返回容器使用的分配器。 | 已注释 | — |
 | [0xca4b4](0xca4b4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::vector` | 构造 vector 对象。 | 已注释 | — |
-| [0xca4d2](0xca4d2.c) | `std::__alloc_on_move<std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0xca4d2](0xca4d2.c) | `std::__alloc_on_move<std::allocator<std::__cxx11::string>>` | \_\_alloc\_on\_move&lt;allocator&lt;string&gt;&gt;：转调 \_\_do\_alloc\_on\_move 处理容器移动时分配器传递。 | 已确认（静态）、重点复核 | — |
 | [0xca4ee](0xca4ee.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_uses_single_bucket` | 调用 \_M\_uses\_single\_bucket 并返回其结果。 | 已注释 | — |
-| [0xca50c](0xca50c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_node_allocator` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
-| [0xca524](0xca524.c) | `std::__alloc_on_move<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>` | 功能未能确认。 | 待确认 | — |
-| [0xca540](0xca540.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_reset` | 功能未能确认；可见对 \_\_detail::\_Prime\_rehash\_policy::\_M\_reset 的调用。 | 待确认 | — |
-| [0xca57c](0xca57c.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::GetOrCreateValue` | 功能未能确认；可见对 pthread\_getspecific、pthread\_setspecific 的调用。 | 待确认 | — |
+| [0xca50c](0xca50c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_node_allocator` | 调用 \_Hashtable\_ebo\_helper::\_S\_get 返回哈希节点分配器的引用。 | 已确认（静态）、重点复核 | — |
+| [0xca524](0xca524.c) | `std::__alloc_on_move<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>` | \_\_alloc\_on\_move&lt;allocator&lt;Hash\_node&lt;string&gt;&gt;&gt;：转调 \_\_do\_alloc\_on\_move 处理哈希节点分配器的移动传递。 | 已确认（静态）、重点复核 | — |
+| [0xca540](0xca540.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_reset` | \_Hashtable::\_M\_reset：重置 rehash 策略，桶数置 1、元素数清 0，并把 bucket 指针指回内嵌单桶。 | 已确认（静态）、重点复核 | — |
+| [0xca57c](0xca57c.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::GetOrCreateValue` | ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::GetOrCreateValue：读 pthread\_getspecific，若无值则经工厂创建并 pthread\_setspecific（失败 GTestLog 报错），再向下转型返回 ValueHolder::pointer。 | 已确认（静态）、重点复核 | — |
 | [0xca640](0xca640.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000ll>>::duration<long_long,void>` | 构造 duration 对象。 | 已注释 | — |
-| [0xca664](0xca664.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl_data::_M_copy_data` | 功能未能确认。 | 待确认 | — |
-| [0xca692](0xca692.c) | `std::__alloc_on_swap<std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
-| [0xca6ae](0xca6ae.c) | `std::vector<double,std::allocator<double>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xca664](0xca664.c) | `std::_Vector_base<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_Vector_impl_data::_M_copy_data` | 逐字段复制 \_Vector\_impl\_data 的三个指针（start、finish、end\_of\_storage）。 | 已确认（静态）、重点复核 | — |
+| [0xca692](0xca692.c) | `std::__alloc_on_swap<std::allocator<std::__cxx11::string>>` | \_\_alloc\_on\_swap&lt;allocator&lt;string&gt;&gt;：转调 \_\_do\_alloc\_on\_swap 处理交换时分配器交换。 | 已确认（静态）、重点复核 | — |
+| [0xca6ae](0xca6ae.c) | `std::vector<double,std::allocator<double>>::_S_max_size` | vector&lt;double&gt;::\_S\_max\_size：返回 allocator max\_size 与常量 0xfffffff 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xca6e2](0xca6e2.c) | `std::allocator<double>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xca6fe](0xca6fe.c) | `std::_Vector_base<double,std::allocator<double>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xca722](0xca722.c) | `std::_Vector_base<double,std::allocator<double>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0xca758](0xca758.c) | `std::_Vector_base<double,std::allocator<double>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
-| [0xca77e](0xca77e.c) | `std::__uninitialized_default_n_a<double*,unsigned_int,double>` | 功能未能确认。 | 待确认 | — |
-| [0xca79c](0xca79c.c) | `std::_Destroy<double*>` | 功能未能确认。 | 待确认 | — |
-| [0xca7b6](0xca7b6.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xca77e](0xca77e.c) | `std::__uninitialized_default_n_a<double*,unsigned_int,double>` | 在未初始化内存上默认构造 param\_2 个 double 并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xca79c](0xca79c.c) | `std::_Destroy<double*>` | 调用 \_Destroy\_aux&lt;true&gt;::\_\_destroy 处理 double 区间（平凡析构）。 | 已确认（静态）、重点复核 | — |
+| [0xca7b6](0xca7b6.c) | `std::vector<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_S_max_size` | vector&lt;vector&lt;double&gt;&gt;::\_S\_max\_size：返回 allocator max\_size 与常量 0xaaaaaaa 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xca7ee](0xca7ee.c) | `std::allocator<std::vector<double,std::allocator<double>>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xca80a](0xca80a.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xca82e](0xca82e.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0xca868](0xca868.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
-| [0xca88e](0xca88e.c) | `std::__uninitialized_fill_n_a<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>,std::vector<double,std::allocator<double>>>` | 功能未能确认。 | 待确认 | — |
-| [0xca8b0](0xca8b0.c) | `std::_Destroy<std::vector<double,std::allocator<double>>*>` | 功能未能确认。 | 待确认 | — |
-| [0xca8ca](0xca8ca.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xca88e](0xca88e.c) | `std::__uninitialized_fill_n_a<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>,std::vector<double,std::allocator<double>>>` | 转调 uninitialized\_fill\_n 在未初始化内存中填充 param\_2 个 vector&lt;double&gt; 副本并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xca8b0](0xca8b0.c) | `std::_Destroy<std::vector<double,std::allocator<double>>*>` | 调用 \_Destroy\_aux&lt;false&gt;::\_\_destroy 逐个析构 vector&lt;double&gt; 元素。 | 已确认（静态）、重点复核 | — |
+| [0xca8ca](0xca8ca.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_max_size` | vector&lt;EditType&gt;::\_S\_max\_size：返回 allocator max\_size 与常量 0x1fffffff 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xca8fe](0xca8fe.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xca922](0xca922.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
-| [0xca958](0xca958.c) | `std::__uninitialized_default_n_a<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
-| [0xca976](0xca976.c) | `std::_Destroy<testing::internal::edit_distance::EditType*>` | 功能未能确认。 | 待确认 | — |
-| [0xca990](0xca990.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xca958](0xca958.c) | `std::__uninitialized_default_n_a<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 在未初始化内存上默认构造 param\_2 个 EditType 元素并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xca976](0xca976.c) | `std::_Destroy<testing::internal::edit_distance::EditType*>` | 调用 \_Destroy\_aux&lt;true&gt;::\_\_destroy 处理 EditType 区间（平凡析构）。 | 已确认（静态）、重点复核 | — |
+| [0xca990](0xca990.c) | `std::vector<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_S_max_size` | vector&lt;vector&lt;EditType&gt;&gt;::\_S\_max\_size：返回 allocator max\_size 与常量 0xaaaaaaa 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xca9c8](0xca9c8.c) | `std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0xca9e4](0xca9e4.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_Vector_impl::_Vector_impl` | 构造 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xcaa08](0xcaa08.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
 | [0xcaa42](0xcaa42.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
-| [0xcaa68](0xcaa68.c) | `std::__uninitialized_fill_n_a<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认。 | 待确认 | — |
-| [0xcaa8a](0xcaa8a.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*>` | 功能未能确认。 | 待确认 | — |
+| [0xcaa68](0xcaa68.c) | `std::__uninitialized_fill_n_a<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 转调 uninitialized\_fill\_n 在未初始化内存中填充 param\_2 个 vector&lt;EditType&gt; 副本并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcaa8a](0xcaa8a.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*>` | 调用 \_Destroy\_aux&lt;false&gt;::\_\_destroy 逐个析构 vector&lt;EditType&gt; 元素。 | 已确认（静态）、重点复核 | — |
 | [0xcaaa4](0xcaaa4.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xcaac2](0xcaac2.c) | `std::forward<testing::internal::edit_distance::EditType_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcaad8](0xcaad8.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::construct<testing::internal::edit_distance::EditType,testing::internal::edit_distance::EditType_const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xcab04](0xcab04.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcab92](0xcab92.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcab04](0xcab04.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_check_len` | vector&lt;EditType&gt;::\_M\_check\_len：校验 max\_size-size 足够否则按 param\_2 抛 length\_error；返回 max(size,n)+size 并截断到 max\_size。 | 已确认（静态）、重点复核 | — |
+| [0xcab92](0xcab92.c) | `__gnu_cxx::operator-` | 计算两个 EditType 迭代器的元素距离，返回指针差除以 4。 | 已确认（静态）、重点复核 | — |
 | [0xcabbc](0xcabbc.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcabe4](0xcabe4.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcac0c](0xcac0c.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcac22](0xcac22.c) | `std::__uninitialized_move_if_noexcept_a<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*,std::allocator<testing::internal::edit_distance::EditType>>` | 功能未能确认。 | 待确认 | — |
+| [0xcac22](0xcac22.c) | `std::__uninitialized_move_if_noexcept_a<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*,std::allocator<testing::internal::edit_distance::EditType>>` | \_\_uninitialized\_move\_if\_noexcept\_a&lt;EditType\*&gt;：把区间包装为 move\_iterator，经 \_\_uninitialized\_copy\_a 搬迁构造后返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcac54](0xcac54.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xcac84](0xcac84.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator--` | \_\_normal\_iterator：执行递减操作。 | 已注释 | — |
 | [0xcaca4](0xcaca4.c) | `__gnu_cxx::operator<` | \_\_gnu\_cxx：比较两个值的先后次序。 | 已注释 | — |
-| [0xcacd4](0xcacd4.c) | `std::iter_swap<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xcacd4](0xcacd4.c) | `std::iter_swap<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | iter\_swap 对 EditType 迭代器区间：解引用两个迭代器并调用 swap&lt;EditType&gt; 交换两个元素值。 | 已确认（静态）、重点复核 | — |
 | [0xcad02](0xcad02.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xcad22](0xcad22.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcad3a](0xcad3a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_end` | 返回表达式 this + 4 的值。 | 已注释 | — |
-| [0xcad52](0xcad52.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_lower_bound` | 功能未能确认；可见对 \_S\_key、\_S\_right 的调用。 | 待确认 | — |
+| [0xcad52](0xcad52.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_lower_bound` | 在 map&lt;string,unsigned int&gt; 的红黑树中从指定子树根向下按 string 键查找首个不小于给定键的结点并返回其迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xcadb4](0xcadb4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_S_key` | 调用 \_S\_key 并返回其结果。 | 已注释 | — |
 | [0xcadcc](0xcadcc.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::_Rb_tree_iterator` | 构造 \_Rb\_tree\_iterator 对象。 | 已注释 | — |
 | [0xcadea](0xcadea.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
-| [0xcae02](0xcae02.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::lower_bound` | 功能未能确认；可见对 \_M\_begin、\_M\_end 的调用。 | 待确认 | — |
+| [0xcae02](0xcae02.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::lower_bound` | 为 map&lt;string,unsigned int&gt; 执行红黑树下界查找，返回首个不小于给定 string 键的结点迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xcae30](0xcae30.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::key_comp` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcae44](0xcae44.c) | `std::operator<` | std：比较两个值的先后次序。 | 已注释 | — |
 | [0xcae64](0xcae64.c) | `std::_Tuple_impl<0u,std::__cxx11::string_const&>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xcae82](0xcae82.c) | `std::forward<std::piecewise_construct_t_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcae98](0xcae98.c) | `std::forward<std::tuple<std::__cxx11::string_const&>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcaeae](0xcaeae.c) | `std::forward<std::tuple<>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xcaec4](0xcaec4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_create_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | 功能未能确认；可见对 \_M\_get\_node 的调用。 | 待确认 | — |
-| [0xcaf0a](0xcaf0a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_insert_hint_unique_pos` | 功能未能确认；可见对 \_M\_const\_cast、\_M\_end 的调用。 | 待确认 | — |
-| [0xcb150](0xcb150.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_S_key` | 功能未能确认；可见对 \_M\_valptr 的调用。 | 待确认 | — |
-| [0xcb176](0xcb176.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_insert_node` | 功能未能确认；可见对 \_M\_end、\_S\_key 的调用。 | 待确认 | — |
-| [0xcb1f0](0xcb1f0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_drop_node` | 功能未能确认；可见对 \_M\_destroy\_node、\_M\_put\_node 的调用。 | 待确认 | — |
+| [0xcaec4](0xcaec4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_create_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | 以 piecewise\_construct 方式为 map&lt;string,unsigned int&gt; 分配红黑树结点，并用转发来的键元组构造 pair&lt;const string,unsigned int&gt;。 | 已确认（静态）、重点复核 | — |
+| [0xcaf0a](0xcaf0a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_insert_hint_unique_pos` | 为 map&lt;string,unsigned int&gt; 的带提示插入定位唯一插入位置，处理提示正确、重复键和边界修正后返回可插入结点与父结点。 | 已确认（静态）、重点复核 | — |
+| [0xcb150](0xcb150.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_S_key` | 从 map&lt;string,unsigned int&gt; 红黑树结点取出 pair 的 const string 键引用。 | 已确认（静态）、重点复核 | — |
+| [0xcb176](0xcb176.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_insert_node` | 把已构造的 map&lt;string,unsigned int&gt; 结点按给定父结点和插入位置链接到红黑树，必要时旋转重平衡并递增结点计数。 | 已确认（静态）、重点复核 | — |
+| [0xcb1f0](0xcb1f0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_drop_node` | 销毁并归还 map&lt;string,unsigned int&gt; 红黑树结点，先析构结点值再释放存储。 | 已确认（静态）、重点复核 | — |
 | [0xcb212](0xcb212.c) | `__gnu_cxx::new_allocator<unsigned_int>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcb228](0xcb228.c) | `std::allocator_traits<std::allocator<unsigned_int>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xcb246](0xcb246.c) | `std::_Destroy<unsigned_int*>` | 功能未能确认。 | 待确认 | — |
+| [0xcb246](0xcb246.c) | `std::_Destroy<unsigned_int*>` | 对 \[first,last) 区间内的平凡析构元素执行空操作（unsigned int 无需逐个析构）。 | 已确认（静态）、重点复核 | — |
 | [0xcb260](0xcb260.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcb276](0xcb276.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_S_right` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0xcb28e](0xcb28e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_S_left` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
@@ -5641,70 +5641,70 @@
 | [0xcb304](0xcb304.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_nothrow_relocate` | 直接返回常量 1。 | 已注释 | — |
 | [0xcb31c](0xcb31c.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_realloc_insert<unsigned_int>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xcb498](0xcb498.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
-| [0xcb4ae](0xcb4ae.c) | `std::_List_node<std::pair<char,char_const*>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xcb4ae](0xcb4ae.c) | `std::_List_node<std::pair<char,char_const*>>::_M_valptr` | 返回 list&lt;pair&lt;char,const char\*&gt;&gt; 结点中存储的 pair 值指针。 | 已确认（静态）、重点复核 | — |
 | [0xcb4ca](0xcb4ca.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_get_Node_allocator` | 原样返回传入的 this。 | 已注释 | — |
 | [0xcb4e0](0xcb4e0.c) | `std::allocator_traits<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::destroy<std::pair<char,char_const*>>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0xcb4fa](0xcb4fa.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_put_node` | 功能未能确认；可见对 deallocate 的调用。 | 待确认 | — |
+| [0xcb4fa](0xcb4fa.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_put_node` | 通过节点分配器释放 list&lt;pair&lt;char,const char\*&gt;&gt; 的一个结点存储。 | 已确认（静态）、重点复核 | — |
 | [0xcb518](0xcb518.c) | `std::forward<std::pair<char,char_const*>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xcb52e](0xcb52e.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_create_node<std::pair<char,char_const*>>` | 功能未能确认；可见对 \_M\_get\_node、\_M\_get\_Node\_allocator 的调用。 | 待确认 | — |
-| [0xcb596](0xcb596.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_inc_size` | 功能未能确认。 | 待确认 | — |
+| [0xcb52e](0xcb52e.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_create_node<std::pair<char,char_const*>>` | 为 list&lt;pair&lt;char,const char\*&gt;&gt; 分配结点并在结点值区构造 pair&lt;char,const char\*&gt;。 | 已确认（静态）、重点复核 | — |
+| [0xcb596](0xcb596.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_inc_size` | 把 list 的元素计数增加给定增量 n。 | 已确认（静态）、重点复核 | — |
 | [0xcb5b8](0xcb5b8.c) | `__gnu_cxx::__aligned_membuf<std::pair<char,char_const*>>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
 | [0xcb5d0](0xcb5d0.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::empty` | list：判断是否为空。 | 已注释 | — |
-| [0xcb5f4](0xcb5f4.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_check_equal_allocators` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_S\_do\_it 的调用。 | 待确认 | — |
+| [0xcb5f4](0xcb5f4.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_check_equal_allocators` | 比较两个 list 的节点分配器是否相等，不等时调用 \_S\_do\_it 处理分配器不等价。 | 已确认（静态）、重点复核 | — |
 | [0xcb62c](0xcb62c.c) | `std::__cxx11::list<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_transfer` | 将调用转交给 std::\_\_detail::\_List\_node\_base::\_M\_transfer。 | 已注释 | — |
-| [0xcb64e](0xcb64e.c) | `std::_List_const_iterator<std::pair<char,char_const*>>::_M_const_cast` | 功能未能确认；可见对 \_List\_iterator 的调用。 | 待确认 | — |
+| [0xcb64e](0xcb64e.c) | `std::_List_const_iterator<std::pair<char,char_const*>>::_M_const_cast` | 将 list 的 const\_iterator 通过其结点指针转换为普通迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xcb670](0xcb670.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_get_size` | 读取并返回 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xcb688](0xcb688.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_set_size` | 将 param\_1 写入 this 偏移 8 处的字段。 | 已注释 | — |
 | [0xcb6a4](0xcb6a4.c) | `testing::internal::FloatingPoint<float>::is_nan` | FloatingPoint：判断是否为 nan。 | 已注释 | — |
-| [0xcb6d4](0xcb6d4.c) | `testing::internal::FloatingPoint<float>::DistanceBetweenSignAndMagnitudeNumbers` | 功能未能确认；可见对 SignAndMagnitudeToBiased 的调用。 | 待确认 | — |
+| [0xcb6d4](0xcb6d4.c) | `testing::internal::FloatingPoint<float>::DistanceBetweenSignAndMagnitudeNumbers` | 计算两个 float 的符号-幅值编码之间的偏置调整距离，用于浮点近似比较。 | 已确认（静态）、重点复核 | — |
 | [0xcb70c](0xcb70c.c) | `testing::internal::FloatingPoint<double>::is_nan` | FloatingPoint：判断是否为 nan。 | 已注释 | — |
-| [0xcb74e](0xcb74e.c) | `testing::internal::FloatingPoint<double>::DistanceBetweenSignAndMagnitudeNumbers` | 功能未能确认；可见对 SignAndMagnitudeToBiased 的调用。 | 待确认 | — |
+| [0xcb74e](0xcb74e.c) | `testing::internal::FloatingPoint<double>::DistanceBetweenSignAndMagnitudeNumbers` | 计算两个 double 的符号-幅值编码之间的偏置调整距离，用于浮点近似比较。 | 已确认（静态）、重点复核 | — |
 | [0xcb7a4](0xcb7a4.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcb7ba](0xcb7ba.c) | `std::allocator_traits<std::allocator<testing::TestProperty>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xcb7d8](0xcb7d8.c) | `std::_Destroy<testing::TestProperty*>` | 功能未能确认。 | 待确认 | — |
+| [0xcb7d8](0xcb7d8.c) | `std::_Destroy<testing::TestProperty*>` | 转发到 \_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;testing::TestProperty\*&gt;，逐个析构 vector&lt;TestProperty&gt; 区间内的元素。 | 已确认（静态）、重点复核 | — |
 | [0xcb7f2](0xcb7f2.c) | `std::move<testing::internal::TestPropertyKeyIs&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xcb808](0xcb808.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>::_Iter_pred` | 构造 \_Iter\_pred 对象。 | 已注释 | — |
 | [0xcb82e](0xcb82e.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xcb842](0xcb842.c) | `std::__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>` | 功能未能确认。 | 待确认 | — |
+| [0xcb842](0xcb842.c) | `std::__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>` | 在 vector&lt;testing::TestProperty&gt; 中按 TestPropertyKeyIs 谓词线性查找首个匹配元素并返回该位置的迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xcb966](0xcb966.c) | `std::forward<testing::TestProperty_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcb97c](0xcb97c.c) | `testing::TestProperty::TestProperty` | 构造 TestProperty 对象。 | 已注释 | — |
 | [0xcb9ae](0xcb9ae.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::construct<testing::TestProperty,testing::TestProperty_const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xcb9de](0xcb9de.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcba6c](0xcba6c.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcb9de](0xcb9de.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_check_len` | vector&lt;testing::TestProperty&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcba6c](0xcba6c.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::TestProperty&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::TestProperty)）。 | 已确认（静态）、重点复核 | — |
 | [0xcbaa2](0xcbaa2.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcbaca](0xcbaca.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
-| [0xcbaf2](0xcbaf2.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 功能未能确认。 | 待确认 | — |
+| [0xcbaf2](0xcbaf2.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 把 vector&lt;testing::TestProperty&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcbb24](0xcbb24.c) | `std::allocator_traits<std::allocator<testing::TestProperty>>::destroy<testing::TestProperty>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xcbb3e](0xcbb3e.c) | `std::__iterator_category<char_const*const*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xcbb52](0xcbb52.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_range_initialize<char_const*const*>` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator、\_S\_check\_init\_len 的调用。 | 待确认 | — |
+| [0xcbb52](0xcbb52.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_range_initialize<char_const*const*>` | 根据输入 C 字符串区间的长度一次性分配 vector&lt;string&gt; 的缓冲，再用 \_\_uninitialized\_copy\_a 把每个 const char\* 构造为 string。 | 已确认（静态）、重点复核 | — |
 | [0xcbbc8](0xcbbc8.c) | `__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>::_Iter_equals_val` | 构造 \_Iter\_equals\_val 对象。 | 已注释 | — |
-| [0xcbbe6](0xcbbe6.c) | `std::__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>` | 功能未能确认。 | 待确认 | — |
+| [0xcbbe6](0xcbbe6.c) | `std::__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>` | 在 vector&lt;string&gt; 中线性查找首个等于给定 string 值的元素并返回其 const\_iterator。 | 已确认（静态）、重点复核 | — |
 | [0xcbd18](0xcbd18.c) | `__gnu_cxx::__normal_iterator<testing::TestPartResult_const*,std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xcbd38](0xcbd38.c) | `__gnu_cxx::__normal_iterator<testing::TestPartResult_const*,std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xcbd4e](0xcbd4e.c) | `std::tuple<testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>::tuple<testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xcbd68](0xcbd68.c) | `std::get<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcbd82](0xcbd82.c) | `std::__uniq_ptr_impl<testing::internal::GTestFlagSaver,std::default_delete<testing::internal::GTestFlagSaver>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xcbd82](0xcbd82.c) | `std::__uniq_ptr_impl<testing::internal::GTestFlagSaver,std::default_delete<testing::internal::GTestFlagSaver>>::_M_deleter` | 从 unique\_ptr&lt;testing::internal::GTestFlagSaver&gt; 的内部元组取出第二项删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xcbd9c](0xcbd9c.c) | `std::tuple<std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>::tuple<std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xcbdb6](0xcbdb6.c) | `std::get<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcbdd0](0xcbdd0.c) | `std::__uniq_ptr_impl<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xcbdd0](0xcbdd0.c) | `std::__uniq_ptr_impl<std::__cxx11::string_const,std::default_delete<std::__cxx11::string_const>>::_M_deleter` | 从 unique\_ptr&lt;const string&gt; 的内部元组取出第二项删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xcbdea](0xcbdea.c) | `__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xcbe0a](0xcbe0a.c) | `__gnu_cxx::__normal_iterator<testing::TestInfo*const*,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xcbe20](0xcbe20.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcbe36](0xcbe36.c) | `std::allocator_traits<std::allocator<testing::TestInfo*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xcbe54](0xcbe54.c) | `std::_Destroy<testing::TestInfo**>` | 功能未能确认。 | 待确认 | — |
+| [0xcbe54](0xcbe54.c) | `std::_Destroy<testing::TestInfo**>` | 对 \[first,last) 区间内平凡析构的 TestInfo\* 元素执行空操作。 | 已确认（静态）、重点复核 | — |
 | [0xcbe6e](0xcbe6e.c) | `__gnu_cxx::new_allocator<int>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcbe84](0xcbe84.c) | `std::allocator_traits<std::allocator<int>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xcbea2](0xcbea2.c) | `std::_Destroy<int*>` | 功能未能确认。 | 待确认 | — |
+| [0xcbea2](0xcbea2.c) | `std::_Destroy<int*>` | 对 \[first,last) 区间内平凡析构的 int 元素执行空操作。 | 已确认（静态）、重点复核 | — |
 | [0xcbebc](0xcbebc.c) | `std::forward<testing::TestInfo*const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcbed2](0xcbed2.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::construct<testing::TestInfo*,testing::TestInfo*const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xcbefe](0xcbefe.c) | `__gnu_cxx::__normal_iterator<testing::TestInfo**,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xcbf1e](0xcbf1e.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0xcbf1e](0xcbf1e.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_check_len` | vector&lt;testing::TestInfo\*&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xcbfac](0xcbfac.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xcbfcc](0xcbfcc.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcbfcc](0xcbfcc.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::TestInfo\*&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::TestInfo\*)）。 | 已确认（静态）、重点复核 | — |
 | [0xcbff6](0xcbff6.c) | `std::_Vector_base<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcc01e](0xcc01e.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcc046](0xcc046.c) | `__gnu_cxx::__normal_iterator<testing::TestInfo**,std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcc05c](0xcc05c.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestInfo**,testing::TestInfo**,std::allocator<testing::TestInfo*>>` | 功能未能确认。 | 待确认 | — |
+| [0xcc05c](0xcc05c.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestInfo**,testing::TestInfo**,std::allocator<testing::TestInfo*>>` | 把 vector&lt;testing::TestInfo\*&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcc08e](0xcc08e.c) | `std::allocator_traits<std::allocator<int>>::construct<int,int>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xcc0b4](0xcc0b4.c) | `std::vector<int,std::allocator<int>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
 | [0xcc0d6](0xcc0d6.c) | `std::vector<int,std::allocator<int>>::_S_use_relocate` | 调用 \_S\_nothrow\_relocate 并返回其结果。 | 已注释 | — |
@@ -5712,18 +5712,18 @@
 | [0xcc104](0xcc104.c) | `std::vector<int,std::allocator<int>>::_M_realloc_insert<int>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0xcc280](0xcc280.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xcc296](0xcc296.c) | `std::allocator_traits<std::allocator<testing::TestEventListener*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xcc2b4](0xcc2b4.c) | `std::_Destroy<testing::TestEventListener**>` | 功能未能确认。 | 待确认 | — |
+| [0xcc2b4](0xcc2b4.c) | `std::_Destroy<testing::TestEventListener**>` | 对 \[first,last) 区间内平凡析构的 TestEventListener\* 元素执行空操作。 | 已确认（静态）、重点复核 | — |
 | [0xcc2ce](0xcc2ce.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xcc2ee](0xcc2ee.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
 | [0xcc31e](0xcc31e.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xcc33e](0xcc33e.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xcc356](0xcc356.c) | `std::forward<testing::TestEventListener*const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcc36c](0xcc36c.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::construct<testing::TestEventListener*,testing::TestEventListener*const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xcc398](0xcc398.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcc426](0xcc426.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcc398](0xcc398.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_check_len` | vector&lt;testing::TestEventListener\*&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcc426](0xcc426.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::TestEventListener\*&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::TestEventListener\*)）。 | 已确认（静态）、重点复核 | — |
 | [0xcc450](0xcc450.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcc478](0xcc478.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
-| [0xcc4a0](0xcc4a0.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestEventListener**,testing::TestEventListener**,std::allocator<testing::TestEventListener*>>` | 功能未能确认。 | 待确认 | — |
+| [0xcc4a0](0xcc4a0.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestEventListener**,testing::TestEventListener**,std::allocator<testing::TestEventListener*>>` | 把 vector&lt;testing::TestEventListener\*&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcc4d2](0xcc4d2.c) | `std::allocator_traits<std::allocator<testing::TestEventListener*>>::destroy<testing::TestEventListener*>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xcc4ec](0xcc4ec.c) | `__gnu_cxx::__normal_iterator<testing::TestEventListener*const*,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xcc502](0xcc502.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
@@ -5731,25 +5731,25 @@
 | [0xcc562](0xcc562.c) | `std::forward<testing::Environment*const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcc578](0xcc578.c) | `__gnu_cxx::new_allocator<testing::Environment*>::construct<testing::Environment*,testing::Environment*const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xcc5a4](0xcc5a4.c) | `__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xcc5c4](0xcc5c4.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcc652](0xcc652.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcc5c4](0xcc5c4.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_M_check_len` | vector&lt;testing::Environment\*&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcc652](0xcc652.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::Environment\*&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::Environment\*)）。 | 已确认（静态）、重点复核 | — |
 | [0xcc67c](0xcc67c.c) | `std::_Vector_base<testing::Environment*,std::allocator<testing::Environment*>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcc6a4](0xcc6a4.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcc6cc](0xcc6cc.c) | `__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcc6e2](0xcc6e2.c) | `std::__uninitialized_move_if_noexcept_a<testing::Environment**,testing::Environment**,std::allocator<testing::Environment*>>` | 功能未能确认。 | 待确认 | — |
+| [0xcc6e2](0xcc6e2.c) | `std::__uninitialized_move_if_noexcept_a<testing::Environment**,testing::Environment**,std::allocator<testing::Environment*>>` | 把 vector&lt;testing::Environment\*&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcc714](0xcc714.c) | `std::forward<testing::internal::TraceInfo_const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcc72a](0xcc72a.c) | `testing::internal::TraceInfo::TraceInfo` | 构造 TraceInfo 对象。 | 已注释 | — |
 | [0xcc760](0xcc760.c) | `__gnu_cxx::new_allocator<testing::internal::TraceInfo>::construct<testing::internal::TraceInfo,testing::internal::TraceInfo_const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xcc790](0xcc790.c) | `__gnu_cxx::__normal_iterator<testing::internal::TraceInfo*,std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xcc7b0](0xcc7b0.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0xcc7b0](0xcc7b0.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_check_len` | vector&lt;testing::internal::TraceInfo&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xcc83e](0xcc83e.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xcc85e](0xcc85e.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcc85e](0xcc85e.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::internal::TraceInfo&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::internal::TraceInfo)）。 | 已确认（静态）、重点复核 | — |
 | [0xcc888](0xcc888.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcc8b0](0xcc8b0.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcc8d8](0xcc8d8.c) | `__gnu_cxx::__normal_iterator<testing::internal::TraceInfo*,std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xcc8ee](0xcc8ee.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0xcc904](0xcc904.c) | `std::__uninitialized_move_if_noexcept_a<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 功能未能确认。 | 待确认 | — |
-| [0xcc936](0xcc936.c) | `std::_Destroy<testing::internal::TraceInfo*,testing::internal::TraceInfo>` | 功能未能确认。 | 待确认 | — |
+| [0xcc904](0xcc904.c) | `std::__uninitialized_move_if_noexcept_a<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 把 vector&lt;testing::internal::TraceInfo&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcc936](0xcc936.c) | `std::_Destroy<testing::internal::TraceInfo*,testing::internal::TraceInfo>` | 带分配器的区间销毁转发：调用 \_Destroy&lt;TraceInfo\*&gt; 析构 vector&lt;TraceInfo&gt; 的 \[first,last) 元素。 | 已确认（静态）、重点复核 | — |
 | [0xcc952](0xcc952.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0xcc978](0xcc978.c) | `__gnu_cxx::new_allocator<testing::internal::TraceInfo>::destroy<testing::internal::TraceInfo>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xcc990](0xcc990.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory::ValueHolderFactory` | 构造 ValueHolderFactory 对象。 | 已注释 | — |
@@ -5762,10 +5762,10 @@
 | [0xcca80](0xcca80.c) | `std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>::operator()` | default\_delete：执行函数调用运算。 | 已注释 | — |
 | [0xccaa2](0xccaa2.c) | `__gnu_cxx::new_allocator<testing::Environment*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xccab8](0xccab8.c) | `std::allocator_traits<std::allocator<testing::Environment*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xccad6](0xccad6.c) | `std::_Destroy<testing::Environment**>` | 功能未能确认。 | 待确认 | — |
+| [0xccad6](0xccad6.c) | `std::_Destroy<testing::Environment**>` | 对 \[first,last) 区间内平凡析构的 Environment\* 元素执行空操作。 | 已确认（静态）、重点复核 | — |
 | [0xccaf0](0xccaf0.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xccb06](0xccb06.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xccb24](0xccb24.c) | `std::_Destroy<testing::TestSuite**>` | 功能未能确认。 | 待确认 | — |
+| [0xccb24](0xccb24.c) | `std::_Destroy<testing::TestSuite**>` | 对 \[first,last) 区间内平凡析构的 TestSuite\* 元素执行空操作。 | 已确认（静态）、重点复核 | — |
 | [0xccb3e](0xccb3e.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xccb54](0xccb54.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_right` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0xccb6c](0xccb6c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_S_left` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
@@ -5773,7 +5773,7 @@
 | [0xccb9c](0xccb9c.c) | `std::_Head_base<0u,testing::internal::InternalRunDeathTestFlag*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xccbb8](0xccbb8.c) | `std::tuple<testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>::tuple<testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xccbd2](0xccbd2.c) | `std::get<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xccbec](0xccbec.c) | `std::__uniq_ptr_impl<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xccbec](0xccbec.c) | `std::__uniq_ptr_impl<testing::internal::DeathTestFactory,std::default_delete<testing::internal::DeathTestFactory>>::_M_deleter` | 从 unique\_ptr&lt;testing::internal::DeathTestFactory&gt; 的内部元组取出第二项删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xccc08](0xccc08.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory::ValueHolderFactory` | 构造 ValueHolderFactory 对象。 | 已注释 | — |
 | [0xccc38](0xccc38.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory::~ValueHolderFactory` | 析构 ValueHolderFactory 对象。 | 已注释 | — |
 | [0xccc68](0xccc68.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory::~ValueHolderFactory` | 析构 ValueHolderFactory 对象。 | 已注释 | — |
@@ -5789,7 +5789,7 @@
 | [0xccda2](0xccda2.c) | `std::move<testing::internal::TestSuiteNameIs&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xccdb8](0xccdb8.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>::_Iter_pred` | 构造 \_Iter\_pred 对象。 | 已注释 | — |
 | [0xccdde](0xccdde.c) | `std::__iterator_category<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xccdf2](0xccdf2.c) | `std::__find_if<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>>` | 功能未能确认；可见对 reverse\_iterator 的调用。 | 待确认 | — |
+| [0xccdf2](0xccdf2.c) | `std::__find_if<std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>>` | 在 vector&lt;TestSuite\*&gt; 上从后向前用 reverse\_iterator 按 TestSuiteNameIs 谓词查找首个匹配测试套件，返回该反向迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xccf8a](0xccf8a.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xccfa2](0xccfa2.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xccfd2](0xccfd2.c) | `std::forward<testing::TestSuite*const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
@@ -5797,18 +5797,18 @@
 | [0xcd014](0xcd014.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_Temporary_value::_M_ptr` | \_Temporary\_value：取得内部存储指针。 | 已注释 | — |
 | [0xcd02c](0xcd02c.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::destroy<testing::TestSuite*>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xcd046](0xcd046.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::construct<testing::TestSuite*,testing::TestSuite*>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
-| [0xcd06c](0xcd06c.c) | `std::move_backward<testing::TestSuite**,testing::TestSuite**>` | 功能未能确认。 | 待确认 | — |
+| [0xcd06c](0xcd06c.c) | `std::move_backward<testing::TestSuite**,testing::TestSuite**>` | 将 vector&lt;testing::TestSuite\*&gt; 的 \[first,last) 从尾部向前移动构造/赋值到以 result 结尾的目标区间。 | 已确认（静态）、重点复核 | — |
 | [0xcd09c](0xcd09c.c) | `std::forward<testing::TestSuite*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xcd0b2](0xcd0b2.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcd140](0xcd140.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcd0b2](0xcd0b2.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_check_len` | vector&lt;testing::TestSuite\*&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcd140](0xcd140.c) | `__gnu_cxx::operator-` | 计算 vector&lt;testing::TestSuite\*&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(testing::TestSuite\*)）。 | 已确认（静态）、重点复核 | — |
 | [0xcd16a](0xcd16a.c) | `std::_Vector_base<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcd192](0xcd192.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
-| [0xcd1ba](0xcd1ba.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestSuite**,testing::TestSuite**,std::allocator<testing::TestSuite*>>` | 功能未能确认。 | 待确认 | — |
+| [0xcd1ba](0xcd1ba.c) | `std::__uninitialized_move_if_noexcept_a<testing::TestSuite**,testing::TestSuite**,std::allocator<testing::TestSuite*>>` | 把 vector&lt;testing::TestSuite\*&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcd1ec](0xcd1ec.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0xcd224](0xcd224.c) | `__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::operator--` | \_\_normal\_iterator：执行递减操作。 | 已注释 | — |
 | [0xcd244](0xcd244.c) | `__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
-| [0xcd25c](0xcd25c.c) | `testing::Message::operator<<` | 功能未能确认。 | 待确认 | — |
-| [0xcd2b0](0xcd2b0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_erase_at_end` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0xcd25c](0xcd25c.c) | `testing::Message::operator<<` | testing::Message 的流插入操作：空指针写入 "(null)"，否则把 C 字符串写入内部 stringstream 并返回当前 Message 引用。 | 已确认（静态）、重点复核 | — |
+| [0xcd2b0](0xcd2b0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_erase_at_end` | 析构 vector&lt;string&gt; 从 pos 到 finish 的元素，并把 finish 指针更新为 pos，从而缩短容器。 | 已确认（静态）、重点复核 | — |
 | [0xcd2fe](0xcd2fe.c) | `std::_Tuple_impl<0u,std::__cxx11::stringstream*,std::default_delete<std::__cxx11::stringstream>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xcd320](0xcd320.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
 | [0xcd3b4](0xcd3b4.c) | `std::pair<std::_Rb_tree_node_base*,std::_Rb_tree_node_base*>::pair<std::_Rb_tree_node_base*&,true>` | 构造 pair 对象。 | 已注释 | — |
@@ -5818,55 +5818,55 @@
 | [0xcd428](0xcd428.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,testing::internal::CodeLocation>>::_M_addr` | \_\_aligned\_membuf：取得内部存储地址。 | 已注释 | — |
 | [0xcd43e](0xcd43e.c) | `testing::internal::SharedPayloadBase::SharedPayloadBase` | 构造 SharedPayloadBase 对象。 | 已注释 | — |
 | [0xcd45a](0xcd45a.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xcd474](0xcd474.c) | `std::_Destroy_aux<false>::__destroy<testing::TestPartResult*>` | 功能未能确认。 | 待确认 | — |
+| [0xcd474](0xcd474.c) | `std::_Destroy_aux<false>::__destroy<testing::TestPartResult*>` | 循环遍历 \[first,last) 内每个 TestPartResult 对象，调用 \_Destroy&lt;TestPartResult&gt; 逐个析构。 | 已确认（静态）、重点复核 | — |
 | [0xcd4a4](0xcd4a4.c) | `__gnu_cxx::new_allocator<testing::internal::ParameterizedTestSuiteInfoBase*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcd4be](0xcd4be.c) | `std::_Destroy_aux<true>::__destroy<testing::internal::ParameterizedTestSuiteInfoBase**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xcd4d4](0xcd4d4.c) | `std::__get_helper<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcd4d4](0xcd4d4.c) | `std::__get_helper<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 从 unique\_ptr&lt;const string&gt; 的内部元组第 0 项取出 const string\* 指针并返回 const 引用。 | 已确认（静态）、重点复核 | — |
 | [0xcd4ec](0xcd4ec.c) | `std::forward<std::__cxx11::string*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcd502](0xcd502.c) | `std::_Head_base<0u,std::__cxx11::string*,false>::_Head_base<std::__cxx11::string*>` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xcd524](0xcd524.c) | `std::tuple<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::operator=` | tuple：执行赋值操作。 | 已注释 | — |
 | [0xcd54a](0xcd54a.c) | `std::unique_ptr<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::get` | 返回 unique\_ptr 持有的指针。 | 已注释 | — |
-| [0xcd564](0xcd564.c) | `std::__get_helper<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcd564](0xcd564.c) | `std::__get_helper<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 从 unique\_ptr&lt;InternalRunDeathTestFlag&gt; 的内部元组第 0 项取出指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xcd57c](0xcd57c.c) | `std::get<1u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcd594](0xcd594.c) | `std::__get_helper<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0xcd5ac](0xcd5ac.c) | `std::__get_helper<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcd594](0xcd594.c) | `std::__get_helper<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 从 unique\_ptr&lt;InternalRunDeathTestFlag&gt; 的内部元组第 0 项取出指针并返回 const 引用。 | 已确认（静态）、重点复核 | — |
+| [0xcd5ac](0xcd5ac.c) | `std::__get_helper<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 从 unique\_ptr&lt;DeathTestFactory&gt; 的内部元组第 0 项取出指针并返回 const 引用。 | 已确认（静态）、重点复核 | — |
 | [0xcd5c4](0xcd5c4.c) | `std::_Tuple_impl<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xcd5e4](0xcd5e4.c) | `std::__get_helper<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcd5e4](0xcd5e4.c) | `std::__get_helper<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 从 unique\_ptr&lt;StreamingListener::AbstractSocketWriter&gt; 的内部元组第 0 项取出指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xcd5fc](0xcd5fc.c) | `std::get<1u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xcd614](0xcd614.c) | `std::get<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcd62e](0xcd62e.c) | `std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xcd62e](0xcd62e.c) | `std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>` | 循环遍历 \[first,last) 内每个 string 对象，调用 \_Destroy&lt;string&gt; 逐个析构。 | 已确认（静态）、重点复核 | — |
 | [0xcd65e](0xcd65e.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcd678](0xcd678.c) | `__gnu_cxx::new_allocator<char*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcd692](0xcd692.c) | `std::_Destroy_aux<true>::__destroy<char**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcd6a8](0xcd6a8.c) | `__gnu_cxx::new_allocator<char*>::construct<char*,char*>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xcd6d4](0xcd6d4.c) | `std::vector<char*,std::allocator<char*>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcd762](0xcd762.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcd6d4](0xcd6d4.c) | `std::vector<char*,std::allocator<char*>>::_M_check_len` | vector&lt;char\*&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcd762](0xcd762.c) | `__gnu_cxx::operator-` | 计算 vector&lt;char\*&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(char\*)）。 | 已确认（静态）、重点复核 | — |
 | [0xcd78c](0xcd78c.c) | `std::_Vector_base<char*,std::allocator<char*>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcd7b4](0xcd7b4.c) | `std::vector<char*,std::allocator<char*>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
-| [0xcd7dc](0xcd7dc.c) | `std::__uninitialized_move_if_noexcept_a<char**,char**,std::allocator<char*>>` | 功能未能确认。 | 待确认 | — |
+| [0xcd7dc](0xcd7dc.c) | `std::__uninitialized_move_if_noexcept_a<char**,char**,std::allocator<char*>>` | 把 vector&lt;char\*&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcd80e](0xcd80e.c) | `__gnu_cxx::__normal_iterator<char*const*,std::vector<char*,std::allocator<char*>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
 | [0xcd82e](0xcd82e.c) | `__gnu_cxx::__normal_iterator<char*const*,std::vector<char*,std::allocator<char*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcd844](0xcd844.c) | `std::move_backward<char**,char**>` | 功能未能确认。 | 待确认 | — |
-| [0xcd874](0xcd874.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator+=` | 功能未能确认。 | 待确认 | — |
-| [0xcd898](0xcd898.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::GetVTable<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认。 | 待确认 | — |
+| [0xcd844](0xcd844.c) | `std::move_backward<char**,char**>` | 将 vector&lt;char\*&gt; 的 \[first,last) 从尾部向前移动构造/赋值到以 result 结尾的目标区间。 | 已确认（静态）、重点复核 | — |
+| [0xcd874](0xcd874.c) | `__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>::operator+=` | 把包装 char\* 的 \_\_normal\_iterator 前进 n 个字符并返回自身引用，用于 string 迭代器运算。 | 已确认（静态）、重点复核 | — |
+| [0xcd898](0xcd898.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::GetVTable<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 返回 MatcherBase&lt;const string&amp;&gt;::ValuePolicy&lt;EqMatcher&lt;string&gt;,false&gt; 的静态 VTable 指针。 | 已确认（静态）、重点复核 | — |
 | [0xcd8bc](0xcd8bc.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0xcd8ec](0xcd8ec.c) | `testing::internal::MatcherBase<std::__cxx11::string>::GetVTable<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认。 | 待确认 | — |
+| [0xcd8ec](0xcd8ec.c) | `testing::internal::MatcherBase<std::__cxx11::string>::GetVTable<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 返回 MatcherBase&lt;string&gt;::ValuePolicy&lt;EqMatcher&lt;string&gt;,false&gt; 的静态 VTable 指针。 | 已确认（静态）、重点复核 | — |
 | [0xcd910](0xcd910.c) | `testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>::Init<testing::internal::EqMatcher<std::__cxx11::string>>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0xcd940](0xcd940.c) | `std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xcd99e](0xcd99e.c) | `std::__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 功能未能确认。 | 待确认 | — |
+| [0xcd940](0xcd940.c) | `std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>` | 循环构造：从 vector&lt;string&gt; 的 const\_iterator 区间逐个用 \_Construct 拷贝构造未初始化 string，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcd99e](0xcd99e.c) | `std::__distance<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 计算 vector&lt;string&gt; 两个 const\_iterator 之间的元素距离（底层指针差 / 0x18）。 | 已确认（静态）、重点复核 | — |
 | [0xcd9c4](0xcd9c4.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcd9e6](0xcd9e6.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcda04](0xcda04.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcda28](0xcda28.c) | `std::__make_move_if_noexcept_iterator<testing::TestPartResult,std::move_iterator<testing::TestPartResult*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcda46](0xcda46.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*,testing::TestPartResult>` | 功能未能确认。 | 待确认 | — |
+| [0xcda04](0xcda04.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::TestPartResult&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcda28](0xcda28.c) | `std::__make_move_if_noexcept_iterator<testing::TestPartResult,std::move_iterator<testing::TestPartResult*>>` | 用给定 testing::TestPartResult\* 构造 move\_iterator 并返回，供 vector&lt;testing::TestPartResult&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcda46](0xcda46.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*,testing::TestPartResult>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::TestPartResult 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcda68](0xcda68.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::destroy<testing::TestPartResult>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xcda80](0xcda80.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::construct<std::__cxx11::string,std::__cxx11::string>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xcdab0](0xcdab0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
-| [0xcdb3e](0xcdb3e.c) | `std::__uninitialized_move_if_noexcept_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0xcdab0](0xcdab0.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_check_len` | vector&lt;std::string&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
+| [0xcdb3e](0xcdb3e.c) | `std::__uninitialized_move_if_noexcept_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 把 vector&lt;std::string&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcdb70](0xcdb70.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::destroy<std::__cxx11::string>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0xcdb8a](0xcdb8a.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_destroy_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xcdbb4](0xcdbb4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_put_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、deallocate 的调用。 | 待确认 | — |
-| [0xcdbd8](0xcdbd8.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_key` | 功能未能确认；可见对 \_M\_valptr 的调用。 | 待确认 | — |
+| [0xcdb8a](0xcdb8a.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_destroy_node` | 析构 std::set&lt;string&gt; 红黑树结点中存储的 string 值。 | 已确认（静态）、重点复核 | — |
+| [0xcdbb4](0xcdbb4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_put_node` | 释放 std::set&lt;string&gt; 红黑树结点的存储空间。 | 已确认（静态）、重点复核 | — |
+| [0xcdbd8](0xcdbd8.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_key` | 返回 std::set&lt;string&gt; 红黑树结点中 string 键的引用（\_Identity 取值）。 | 已确认（静态）、重点复核 | — |
 | [0xcdbfe](0xcdbfe.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_left` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0xcdc16](0xcdc16.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_S_right` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
 | [0xcdc2e](0xcdc2e.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_end` | 返回表达式 this + 4 的值。 | 已注释 | — |
@@ -5877,37 +5877,37 @@
 | [0xcdce4](0xcdce4.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node::operator()` | \_Alloc\_node：执行函数调用运算。 | 已注释 | — |
 | [0xcdd0c](0xcdd0c.c) | `std::forward<std::_Rb_tree_iterator<std::__cxx11::string>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcdd22](0xcdd22.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_Alloc_node::operator()` | \_Alloc\_node：执行函数调用运算。 | 已注释 | — |
-| [0xcdd4a](0xcdd4a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_get_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、allocate 的调用。 | 待确认 | — |
-| [0xcdd6c](0xcdd6c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_construct_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
+| [0xcdd4a](0xcdd4a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_get_node` | 为类型参数化测试套件注册表的 map&lt;string,TypeParameterizedTestSuiteInfo&gt; 红黑树分配结点。 | 已确认（静态）、重点复核 | — |
+| [0xcdd6c](0xcdd6c.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_construct_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | 在已分配结点上用给定 string 键和 TypeParameterizedTestSuiteInfo 值分段构造红黑树结点中的 pair。 | 已确认（静态）、重点复核 | — |
 | [0xcddb6](0xcddb6.c) | `std::pair<std::_Rb_tree_node_base*,std::_Rb_tree_node_base*>::pair<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>*&,std::_Rb_tree_node_base*&,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xcdde8](0xcdde8.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::operator--` | \_Rb\_tree\_iterator：执行递减操作。 | 已注释 | — |
-| [0xcde0a](0xcde0a.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xcde0a](0xcde0a.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_valptr` | 返回类型参数化测试套件注册表红黑树结点中 pair&lt;const string,TypeParameterizedTestSuiteInfo&gt; 值的指针。 | 已确认（静态）、重点复核 | — |
 | [0xcde26](0xcde26.c) | `std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::operator()` | \_Select1st：执行函数调用运算。 | 已注释 | — |
 | [0xcde3e](0xcde3e.c) | `std::forward<std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xcde54](0xcde54.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_destroy_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xcde7e](0xcde7e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_put_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、deallocate 的调用。 | 待确认 | — |
+| [0xcde54](0xcde54.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_destroy_node` | 析构类型参数化测试套件注册表红黑树结点内的 pair 值。 | 已确认（静态）、重点复核 | — |
+| [0xcde7e](0xcde7e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_put_node` | 释放类型参数化测试套件注册表红黑树结点的存储。 | 已确认（静态）、重点复核 | — |
 | [0xcdea2](0xcdea2.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_addr` | \_\_aligned\_membuf：取得内部存储地址。 | 已注释 | — |
-| [0xcdeb8](0xcdeb8.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_node` | 功能未能确认；可见对 \_M\_node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xcdeec](0xcdeec.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_uses_single_bucket` | 功能未能确认。 | 待确认 | — |
-| [0xcdf1c](0xcdf1c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_buckets` | 功能未能确认；可见对 pointer\_to、\_M\_node\_allocator 的调用。 | 待确认 | — |
+| [0xcdeb8](0xcdeb8.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_node` | 析构并释放 unordered\_set&lt;string&gt; 的一个哈希结点：先销毁结点内 string，再调用 \_M\_deallocate\_node\_ptr。 | 已确认（静态）、重点复核 | — |
+| [0xcdeec](0xcdeec.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_uses_single_bucket` | 判断 unordered\_set&lt;string&gt; 的桶指针数组是否等于内嵌的 \_M\_single\_bucket，以决定是否可免释放。 | 已确认（静态）、重点复核 | — |
+| [0xcdf1c](0xcdf1c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_buckets` | 按桶数为 unordered\_set&lt;string&gt; 释放桶指针数组，先转换节点分配器再 deallocate。 | 已确认（静态）、重点复核 | — |
 | [0xcdf64](0xcdf64.c) | `std::swap<char,std::char_traits<char>,std::allocator<char>>` | 交换两个值。 | 已注释 | — |
 | [0xcdf7e](0xcdf7e.c) | `std::allocator_traits<std::allocator<std::__cxx11::string>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcdf96](0xcdf96.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xcdfd6](0xcdfd6.c) | `std::__relocate_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
-| [0xce010](0xce010.c) | `std::uninitialized_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xcdfd6](0xcdfd6.c) | `std::__relocate_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 取 vector&lt;string&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1&lt;string&gt; 重定位区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xce010](0xce010.c) | `std::uninitialized_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>` | 转发到 \_\_uninitialized\_copy&lt;false&gt;::\_\_uninit\_copy，把 move\_iterator&lt;string\*&gt; 区间逐个构造到未初始化 string 存储。 | 已确认（静态）、重点复核 | — |
 | [0xce034](0xce034.c) | `std::__copy_move<true,false,std::random_access_iterator_tag>::__copy_m<std::__cxx11::string*,std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xce0b2](0xce0b2.c) | `std::__detail::_Node_iterator_base<std::__cxx11::string,true>::_Node_iterator_base` | 构造 \_Node\_iterator\_base 对象。 | 已注释 | — |
 | [0xce0d0](0xce0d0.c) | `std::__copy_move<true,false,std::random_access_iterator_tag>::__copy_m<std::__cxx11::string*,std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xce14e](0xce14e.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h1` | 功能未能确认；可见对 \_S\_cget 的调用。 | 待确认 | — |
+| [0xce14e](0xce14e.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h1` | 读取 unordered\_set&lt;string&gt; 的 hash&lt;string&gt; 仿函数（通过 EBO 基类 const 取值）。 | 已确认（静态）、重点复核 | — |
 | [0xce166](0xce166.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_bucket_index` | \_Hash\_code\_base：计算哈希桶索引。 | 已注释 | — |
-| [0xce190](0xce190.c) | `std::__detail::_Equal_helper<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,unsigned_int,true>::_S_equals` | 功能未能确认；可见对 \_M\_v、\_Identity::operator 的调用。 | 待确认 | — |
-| [0xce1da](0xce1da.c) | `std::__detail::_Hashtable_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<true,true,true>>::_M_eq` | 功能未能确认；可见对 \_S\_cget 的调用。 | 待确认 | — |
-| [0xce1f2](0xce1f2.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_extract` | 功能未能确认；可见对 \_S\_cget 的调用。 | 待确认 | — |
+| [0xce190](0xce190.c) | `std::__detail::_Equal_helper<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,unsigned_int,true>::_S_equals` | 在哈希码相等时从结点取出 string 键并与查询键用 equal\_to&lt;string&gt; 比较，返回是否相等。 | 已确认（静态）、重点复核 | — |
+| [0xce1da](0xce1da.c) | `std::__detail::_Hashtable_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Hashtable_traits<true,true,true>>::_M_eq` | 读取 unordered\_set&lt;string&gt; 的 equal\_to&lt;string&gt; 比较器（通过 EBO 基类 const 取值）。 | 已确认（静态）、重点复核 | — |
+| [0xce1f2](0xce1f2.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_extract` | 读取 unordered\_set&lt;string&gt; 的 \_Identity 键提取器（const 版本）。 | 已确认（静态）、重点复核 | — |
 | [0xce20a](0xce20a.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_bucket_index` | \_Hash\_code\_base：计算哈希桶索引。 | 已注释 | — |
-| [0xce232](0xce232.c) | `std::__do_alloc_on_move<std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0xce232](0xce232.c) | `std::__do_alloc_on_move<std::allocator<std::__cxx11::string>>` | 执行 allocator&lt;string&gt; 的移动赋值（可传播分配器分支，本特化无状态仅转发）。 | 已确认（静态）、重点复核 | — |
 | [0xce24c](0xce24c.c) | `std::__detail::_Hashtable_ebo_helper<0,std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xce262](0xce262.c) | `std::__do_alloc_on_move<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>` | 功能未能确认。 | 待确认 | — |
-| [0xce27c](0xce27c.c) | `testing::internal::CheckedDowncastToActualType<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xce262](0xce262.c) | `std::__do_alloc_on_move<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>` | 执行 allocator&lt;\_Hash\_node&lt;string,true&gt;&gt; 的移动赋值（可传播分配器分支）。 | 已确认（静态）、重点复核 | — |
+| [0xce27c](0xce27c.c) | `testing::internal::CheckedDowncastToActualType<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>` | 把 ThreadLocalValueHolderBase\* 用 typeid 校验后向下转换为 ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolder\*，失败记录 GTest 日志。 | 已确认（静态）、重点复核 | — |
 | [0xce320](0xce320.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolder::pointer` | 返回表达式 this + 4 的值。 | 已注释 | — |
 | [0xce338](0xce338.c) | `std::unique_ptr<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::operator->` | unique\_ptr：提供指针式成员访问。 | 已注释 | — |
 | [0xce350](0xce350.c) | `std::__do_alloc_on_swap<std::allocator<std::__cxx11::string>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -5916,65 +5916,65 @@
 | [0xce398](0xce398.c) | `std::_Vector_base<double,std::allocator<double>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xce3c0](0xce3c0.c) | `std::_Vector_base<double,std::allocator<double>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xce3e8](0xce3e8.c) | `std::allocator_traits<std::allocator<double>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xce406](0xce406.c) | `std::__uninitialized_default_n<double*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xce406](0xce406.c) | `std::__uninitialized_default_n<double*,unsigned_int>` | 转发到 \_\_uninitialized\_default\_n\_1&lt;true&gt;::\_\_uninit\_default\_n，对 n 个 double 默认初始化并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xce426](0xce426.c) | `std::_Destroy_aux<true>::__destroy<double*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xce43c](0xce43c.c) | `std::allocator_traits<std::allocator<std::vector<double,std::allocator<double>>>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xce454](0xce454.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xce46c](0xce46c.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xce494](0xce494.c) | `std::_Vector_base<std::vector<double,std::allocator<double>>,std::allocator<std::vector<double,std::allocator<double>>>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xce4bc](0xce4bc.c) | `std::allocator_traits<std::allocator<std::vector<double,std::allocator<double>>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xce4da](0xce4da.c) | `std::uninitialized_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>` | 功能未能确认。 | 待确认 | — |
-| [0xce4fe](0xce4fe.c) | `std::_Destroy_aux<false>::__destroy<std::vector<double,std::allocator<double>>*>` | 功能未能确认。 | 待确认 | — |
+| [0xce4da](0xce4da.c) | `std::uninitialized_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>` | 转发到 \_\_uninitialized\_fill\_n&lt;false&gt;::\_\_uninit\_fill\_n，用给定 vector&lt;double&gt; 值在未初始化区间构造 n 个元素。 | 已确认（静态）、重点复核 | — |
+| [0xce4fe](0xce4fe.c) | `std::_Destroy_aux<false>::__destroy<std::vector<double,std::allocator<double>>*>` | 循环遍历 \[first,last) 内每个 vector&lt;double&gt; 对象，调用 \_Destroy&lt;vector&lt;double&gt;&gt; 析构。 | 已确认（静态）、重点复核 | — |
 | [0xce52e](0xce52e.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xce546](0xce546.c) | `std::__uninitialized_default_n<testing::internal::edit_distance::EditType*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xce546](0xce546.c) | `std::__uninitialized_default_n<testing::internal::edit_distance::EditType*,unsigned_int>` | 转发到 \_\_uninitialized\_default\_n\_1&lt;true&gt;::\_\_uninit\_default\_n，对 n 个 EditType 默认初始化并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xce566](0xce566.c) | `std::_Destroy_aux<true>::__destroy<testing::internal::edit_distance::EditType*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xce57c](0xce57c.c) | `std::allocator_traits<std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xce594](0xce594.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xce5ac](0xce5ac.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_Vector_impl_data::_Vector_impl_data` | 构造 \_Vector\_impl\_data 对象。 | 已注释 | — |
 | [0xce5d4](0xce5d4.c) | `std::_Vector_base<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xce5fc](0xce5fc.c) | `std::allocator_traits<std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xce61a](0xce61a.c) | `std::uninitialized_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认。 | 待确认 | — |
-| [0xce63e](0xce63e.c) | `std::_Destroy_aux<false>::__destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*>` | 功能未能确认。 | 待确认 | — |
+| [0xce61a](0xce61a.c) | `std::uninitialized_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 转发到 \_\_uninitialized\_fill\_n&lt;false&gt;::\_\_uninit\_fill\_n，用给定 vector&lt;EditType&gt; 值在未初始化区间构造 n 个元素。 | 已确认（静态）、重点复核 | — |
+| [0xce63e](0xce63e.c) | `std::_Destroy_aux<false>::__destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*>` | 循环遍历 \[first,last) 内每个 vector&lt;EditType&gt; 对象，调用 \_Destroy 析构。 | 已确认（静态）、重点复核 | — |
 | [0xce66e](0xce66e.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xce688](0xce688.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xce6aa](0xce6aa.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xce6c8](0xce6c8.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xce6ec](0xce6ec.c) | `std::__make_move_if_noexcept_iterator<testing::internal::edit_distance::EditType,std::move_iterator<testing::internal::edit_distance::EditType*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xce70a](0xce70a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
+| [0xce6c8](0xce6c8.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::internal::edit\_distance::EditType&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xce6ec](0xce6ec.c) | `std::__make_move_if_noexcept_iterator<testing::internal::edit_distance::EditType,std::move_iterator<testing::internal::edit_distance::EditType*>>` | 用给定 testing::internal::edit\_distance::EditType\* 构造 move\_iterator 并返回，供 vector&lt;testing::internal::edit\_distance::EditType&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xce70a](0xce70a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::internal::edit\_distance::EditType 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xce72c](0xce72c.c) | `__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xce744](0xce744.c) | `std::move<testing::internal::edit_distance::EditType&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xce75a](0xce75a.c) | `std::swap<testing::internal::edit_distance::EditType>` | 交换两个值。 | 已注释 | — |
 | [0xce798](0xce798.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_addr` | \_\_aligned\_membuf：取得内部存储地址。 | 已注释 | — |
 | [0xce7ae](0xce7ae.c) | `std::_Head_base<0u,std::__cxx11::string_const&,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
-| [0xce7cc](0xce7cc.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、allocate 的调用。 | 待确认 | — |
-| [0xce7ee](0xce7ee.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_construct_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xce848](0xce848.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_const_cast` | 功能未能确认；可见对 \_Rb\_tree\_iterator 的调用。 | 待确认 | — |
+| [0xce7cc](0xce7cc.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_node` | 为 map&lt;string,unsigned int&gt; 的红黑树分配一个结点。 | 已确认（静态）、重点复核 | — |
+| [0xce7ee](0xce7ee.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_construct_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | 在已分配的 map&lt;string,unsigned int&gt; 红黑树结点上以 piecewise\_construct 方式构造 pair&lt;const string,unsigned int&gt;。 | 已确认（静态）、重点复核 | — |
+| [0xce848](0xce848.c) | `std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_const_cast` | 把 map&lt;string,unsigned int&gt; 红黑树的 const\_iterator 通过其结点指针转换为普通 iterator。 | 已确认（静态）、重点复核 | — |
 | [0xce86a](0xce86a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_rightmost` | 返回表达式 this + 0x10 的值。 | 已注释 | — |
 | [0xce882](0xce882.c) | `std::pair<std::_Rb_tree_node_base*,std::_Rb_tree_node_base*>::pair<std::_Rb_tree_node_base*&,true>` | 构造 pair 对象。 | 已注释 | — |
-| [0xce8ae](0xce8ae.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 \_M\_begin、\_M\_end 的调用。 | 待确认 | — |
+| [0xce8ae](0xce8ae.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_insert_unique_pos` | 在 map&lt;string,unsigned int&gt; 红黑树中按 string 键查找唯一插入位置：已存在时返回结点与空父指针，否则返回空结点与最后访问的父结点。 | 已确认（静态）、重点复核 | — |
 | [0xce9b8](0xce9b8.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_leftmost` | 返回表达式 this + 0xc 的值。 | 已注释 | — |
 | [0xce9d0](0xce9d0.c) | `std::pair<std::_Rb_tree_node_base*,std::_Rb_tree_node_base*>::pair<std::_Rb_tree_node_base*&,std::_Rb_tree_node_base*&,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xcea02](0xcea02.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::operator--` | \_Rb\_tree\_iterator：执行递减操作。 | 已注释 | — |
 | [0xcea24](0xcea24.c) | `std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,unsigned_int>>::operator++` | \_Rb\_tree\_iterator：执行递增操作。 | 已注释 | — |
-| [0xcea46](0xcea46.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xcea46](0xcea46.c) | `std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>::_M_valptr` | 返回 map&lt;string,unsigned int&gt; 红黑树结点中 pair&lt;const string,unsigned int&gt; 值的指针。 | 已确认（静态）、重点复核 | — |
 | [0xcea62](0xcea62.c) | `std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>::operator()` | \_Select1st：执行函数调用运算。 | 已注释 | — |
-| [0xcea7a](0xcea7a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_destroy_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xceaa4](0xceaa4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_put_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、deallocate 的调用。 | 待确认 | — |
+| [0xcea7a](0xcea7a.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_destroy_node` | 析构 map&lt;string,unsigned int&gt; 红黑树结点中存储的 pair&lt;const string,unsigned int&gt; 值。 | 已确认（静态）、重点复核 | — |
+| [0xceaa4](0xceaa4.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_put_node` | 释放 map&lt;string,unsigned int&gt; 红黑树结点的存储空间。 | 已确认（静态）、重点复核 | — |
 | [0xceac8](0xceac8.c) | `__gnu_cxx::new_allocator<unsigned_int>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xceae2](0xceae2.c) | `std::_Destroy_aux<true>::__destroy<unsigned_int*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xceaf8](0xceaf8.c) | `__gnu_cxx::new_allocator<unsigned_int>::construct<unsigned_int,unsigned_int>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xceb24](0xceb24.c) | `__gnu_cxx::__normal_iterator<unsigned_int*,std::vector<unsigned_int,std::allocator<unsigned_int>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xceb44](0xceb44.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0xceb44](0xceb44.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_check_len` | vector&lt;unsigned int&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xcebd2](0xcebd2.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xcebf2](0xcebf2.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcebf2](0xcebf2.c) | `__gnu_cxx::operator-` | 计算 vector&lt;unsigned int&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(unsigned int)）。 | 已确认（静态）、重点复核 | — |
 | [0xcec1c](0xcec1c.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcec44](0xcec44.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcec6c](0xcec6c.c) | `__gnu_cxx::__normal_iterator<unsigned_int*,std::vector<unsigned_int,std::allocator<unsigned_int>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcec82](0xcec82.c) | `std::__uninitialized_move_if_noexcept_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>` | 功能未能确认。 | 待确认 | — |
+| [0xcec82](0xcec82.c) | `std::__uninitialized_move_if_noexcept_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>` | 把 vector&lt;unsigned int&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcecb4](0xcecb4.c) | `__gnu_cxx::__aligned_membuf<std::pair<char,char_const*>>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
 | [0xceccc](0xceccc.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::destroy<std::pair<char,char_const*>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcece2](0xcece2.c) | `std::allocator_traits<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xced00](0xced00.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_get_node` | 功能未能确认；可见对 allocate 的调用。 | 待确认 | — |
+| [0xced00](0xced00.c) | `std::__cxx11::_List_base<std::pair<char,char_const*>,std::allocator<std::pair<char,char_const*>>>::_M_get_node` | 为 list&lt;pair&lt;char,const char\*&gt;&gt; 分配一个链表结点。 | 已确认（静态）、重点复核 | — |
 | [0xced1c](0xced1c.c) | `std::__allocated_ptr<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::__allocated_ptr` | 构造 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0xced44](0xced44.c) | `std::__allocated_ptr<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0xced6e](0xced6e.c) | `std::allocator_traits<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::construct<std::pair<char,char_const*>,std::pair<char,char_const*>>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
@@ -5983,29 +5983,29 @@
 | [0xcedc8](0xcedc8.c) | `std::__alloc_neq<std::allocator<std::_List_node<std::pair<char,char_const*>>>,true>::_S_do_it` | 直接返回常量 0。 | 已注释 | — |
 | [0xcede0](0xcede0.c) | `testing::internal::FloatingPoint<float>::exponent_bits` | 返回表达式 \*(uint \*)this &amp; 0x7f800000 的值。 | 已注释 | — |
 | [0xcedfc](0xcedfc.c) | `testing::internal::FloatingPoint<float>::fraction_bits` | 返回表达式 \*(uint \*)this &amp; 0x7fffff 的值。 | 已注释 | — |
-| [0xcee18](0xcee18.c) | `testing::internal::FloatingPoint<float>::SignAndMagnitudeToBiased` | 功能未能确认。 | 待确认 | — |
+| [0xcee18](0xcee18.c) | `testing::internal::FloatingPoint<float>::SignAndMagnitudeToBiased` | 把 float 的符号-幅值编码转换为偏置补码表示（负数取二进制负值，非负设置最高位），用于浮点距离比较。 | 已确认（静态）、重点复核 | — |
 | [0xcee44](0xcee44.c) | `testing::internal::FloatingPoint<double>::exponent_bits` | 返回表达式 (ulonglong)(\*(uint \*)(this + 4) &amp; 0x7ff00000) &lt;&lt; 0x20 的值。 | 已注释 | — |
 | [0xcee74](0xcee74.c) | `testing::internal::FloatingPoint<double>::fraction_bits` | 返回表达式 \*(ulonglong \*)this &amp; 0xfffffffffffff 的值。 | 已注释 | — |
-| [0xceea4](0xceea4.c) | `testing::internal::FloatingPoint<double>::SignAndMagnitudeToBiased` | 功能未能确认。 | 待确认 | — |
+| [0xceea4](0xceea4.c) | `testing::internal::FloatingPoint<double>::SignAndMagnitudeToBiased` | 把 double 的符号-幅值编码转换为偏置补码表示（负数取二进制负值，非负设置最高位），用于浮点距离比较。 | 已确认（静态）、重点复核 | — |
 | [0xceeec](0xceeec.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xcef06](0xcef06.c) | `std::_Destroy_aux<false>::__destroy<testing::TestProperty*>` | 功能未能确认。 | 待确认 | — |
+| [0xcef06](0xcef06.c) | `std::_Destroy_aux<false>::__destroy<testing::TestProperty*>` | 循环遍历 \[first,last) 内每个 testing::TestProperty 对象，调用 \_Destroy&lt;testing::TestProperty&gt; 逐个析构。 | 已确认（静态）、重点复核 | — |
 | [0xcef36](0xcef36.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>::operator()` | \_Iter\_pred：执行函数调用运算。 | 已注释 | — |
 | [0xcef5e](0xcef5e.c) | `__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>::operator++` | \_\_normal\_iterator：执行递增操作。 | 已注释 | — |
 | [0xcef80](0xcef80.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcefa2](0xcefa2.c) | `std::allocator_traits<std::allocator<testing::TestProperty>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcefc0](0xcefc0.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcefe4](0xcefe4.c) | `std::__make_move_if_noexcept_iterator<testing::TestProperty,std::move_iterator<testing::TestProperty*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcf002](0xcf002.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestProperty*>,testing::TestProperty*,testing::TestProperty>` | 功能未能确认。 | 待确认 | — |
+| [0xcefc0](0xcefc0.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::TestProperty&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcefe4](0xcefe4.c) | `std::__make_move_if_noexcept_iterator<testing::TestProperty,std::move_iterator<testing::TestProperty*>>` | 用给定 testing::TestProperty\* 构造 move\_iterator 并返回，供 vector&lt;testing::TestProperty&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcf002](0xcf002.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestProperty*>,testing::TestProperty*,testing::TestProperty>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::TestProperty 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcf024](0xcf024.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::destroy<testing::TestProperty>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xcf03c](0xcf03c.c) | `std::distance<char_const*const*>` | 计算两个迭代器之间的距离。 | 已注释 | — |
-| [0xcf064](0xcf064.c) | `std::__uninitialized_copy_a<char_const*const*,std::__cxx11::string*,std::__cxx11::string>` | 功能未能确认。 | 待确认 | — |
-| [0xcf086](0xcf086.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcf064](0xcf064.c) | `std::__uninitialized_copy_a<char_const*const*,std::__cxx11::string*,std::__cxx11::string>` | 调用 uninitialized\_copy&lt;const char\* const\*,string\*&gt;，把 C 字符串区间逐个构造为未初始化 string 并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf086](0xcf086.c) | `__gnu_cxx::operator-` | 计算 vector&lt;std::string&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(std::string)）。 | 已确认（静态）、重点复核 | — |
 | [0xcf0bc](0xcf0bc.c) | `__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>::operator()` | \_Iter\_equals\_val：执行函数调用运算。 | 已注释 | — |
 | [0xcf0e6](0xcf0e6.c) | `std::_Tuple_impl<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xcf106](0xcf106.c) | `std::__get_helper<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcf106](0xcf106.c) | `std::__get_helper<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>` | 从 unique\_ptr&lt;testing::internal::GTestFlagSaver&gt; 的内部元组第 0 项取出 GTestFlagSaver\* 指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xcf11e](0xcf11e.c) | `std::get<1u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xcf136](0xcf136.c) | `std::_Tuple_impl<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xcf156](0xcf156.c) | `std::__get_helper<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcf156](0xcf156.c) | `std::__get_helper<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 从 unique\_ptr&lt;const string&gt; 的内部元组第 0 项取出 const string\* 指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xcf16e](0xcf16e.c) | `std::get<1u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xcf186](0xcf186.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcf1a0](0xcf1a0.c) | `std::_Destroy_aux<true>::__destroy<testing::TestInfo**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -6013,34 +6013,34 @@
 | [0xcf1d0](0xcf1d0.c) | `std::_Destroy_aux<true>::__destroy<int*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcf1e6](0xcf1e6.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcf208](0xcf208.c) | `std::allocator_traits<std::allocator<testing::TestInfo*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcf226](0xcf226.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcf24a](0xcf24a.c) | `std::__make_move_if_noexcept_iterator<testing::TestInfo*,std::move_iterator<testing::TestInfo**>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcf268](0xcf268.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestInfo**>,testing::TestInfo**,testing::TestInfo*>` | 功能未能确认。 | 待确认 | — |
+| [0xcf226](0xcf226.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::TestInfo\*&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf24a](0xcf24a.c) | `std::__make_move_if_noexcept_iterator<testing::TestInfo*,std::move_iterator<testing::TestInfo**>>` | 用给定 testing::TestInfo\*\* 构造 move\_iterator 并返回，供 vector&lt;testing::TestInfo\*&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcf268](0xcf268.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestInfo**>,testing::TestInfo**,testing::TestInfo*>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::TestInfo\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcf28a](0xcf28a.c) | `__gnu_cxx::new_allocator<int>::construct<int,int>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xcf2b6](0xcf2b6.c) | `__gnu_cxx::__normal_iterator<int*,std::vector<int,std::allocator<int>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xcf2d6](0xcf2d6.c) | `std::vector<int,std::allocator<int>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0xcf2d6](0xcf2d6.c) | `std::vector<int,std::allocator<int>>::_M_check_len` | vector&lt;int&gt; 的容量检查：按当前长度与追加元素数 n 及 max\_size 计算扩容后的新容量，超长时抛出 length\_error。 | 已确认（静态）、重点复核 | — |
 | [0xcf364](0xcf364.c) | `std::vector<int,std::allocator<int>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0xcf384](0xcf384.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcf384](0xcf384.c) | `__gnu_cxx::operator-` | 计算 vector&lt;int&gt; 两个迭代器之间的元素个数（底层指针差除以 sizeof(int)）。 | 已确认（静态）、重点复核 | — |
 | [0xcf3ae](0xcf3ae.c) | `std::_Vector_base<int,std::allocator<int>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0xcf3d6](0xcf3d6.c) | `std::vector<int,std::allocator<int>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0xcf3fe](0xcf3fe.c) | `__gnu_cxx::__normal_iterator<int*,std::vector<int,std::allocator<int>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcf414](0xcf414.c) | `std::__uninitialized_move_if_noexcept_a<int*,int*,std::allocator<int>>` | 功能未能确认。 | 待确认 | — |
+| [0xcf414](0xcf414.c) | `std::__uninitialized_move_if_noexcept_a<int*,int*,std::allocator<int>>` | 把 vector&lt;int&gt; 的 \[first,last) 元素以 move\_if\_noexcept 语义搬到未初始化目标区间，返回搬完后的尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcf446](0xcf446.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcf460](0xcf460.c) | `std::_Destroy_aux<true>::__destroy<testing::TestEventListener**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcf476](0xcf476.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcf498](0xcf498.c) | `std::allocator_traits<std::allocator<testing::TestEventListener*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcf4b6](0xcf4b6.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcf4da](0xcf4da.c) | `std::__make_move_if_noexcept_iterator<testing::TestEventListener*,std::move_iterator<testing::TestEventListener**>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcf4f8](0xcf4f8.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**,testing::TestEventListener*>` | 功能未能确认。 | 待确认 | — |
+| [0xcf4b6](0xcf4b6.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::TestEventListener\*&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf4da](0xcf4da.c) | `std::__make_move_if_noexcept_iterator<testing::TestEventListener*,std::move_iterator<testing::TestEventListener**>>` | 用给定 testing::TestEventListener\*\* 构造 move\_iterator 并返回，供 vector&lt;testing::TestEventListener\*&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcf4f8](0xcf4f8.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**,testing::TestEventListener*>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::TestEventListener\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcf51a](0xcf51a.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::destroy<testing::TestEventListener*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcf530](0xcf530.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xcf546](0xcf546.c) | `std::__copy_move_a2<true,__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xcf588](0xcf588.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcf5aa](0xcf5aa.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xcf5ca](0xcf5ca.c) | `std::allocator_traits<std::allocator<testing::Environment*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcf5e8](0xcf5e8.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcf60c](0xcf60c.c) | `std::__make_move_if_noexcept_iterator<testing::Environment*,std::move_iterator<testing::Environment**>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcf62a](0xcf62a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::Environment**>,testing::Environment**,testing::Environment*>` | 功能未能确认。 | 待确认 | — |
+| [0xcf5e8](0xcf5e8.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::Environment\*&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf60c](0xcf60c.c) | `std::__make_move_if_noexcept_iterator<testing::Environment*,std::move_iterator<testing::Environment**>>` | 用给定 testing::Environment\*\* 构造 move\_iterator 并返回，供 vector&lt;testing::Environment\*&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcf62a](0xcf62a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::Environment**>,testing::Environment**,testing::Environment*>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::Environment\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 
 <a id="range-6000"></a>
 
@@ -6048,27 +6048,27 @@
 | --- | --- | --- | --- | --- |
 | [0xcf64c](0xcf64c.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcf66e](0xcf66e.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcf68c](0xcf68c.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcf6b0](0xcf6b0.c) | `std::__make_move_if_noexcept_iterator<testing::internal::TraceInfo,std::move_iterator<testing::internal::TraceInfo*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcf6ce](0xcf6ce.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*,testing::internal::TraceInfo>` | 功能未能确认。 | 待确认 | — |
-| [0xcf6f0](0xcf6f0.c) | `std::_Destroy<testing::internal::TraceInfo*>` | 功能未能确认。 | 待确认 | — |
+| [0xcf68c](0xcf68c.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::internal::TraceInfo&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf6b0](0xcf6b0.c) | `std::__make_move_if_noexcept_iterator<testing::internal::TraceInfo,std::move_iterator<testing::internal::TraceInfo*>>` | 用给定 testing::internal::TraceInfo\* 构造 move\_iterator 并返回，供 vector&lt;testing::internal::TraceInfo&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcf6ce](0xcf6ce.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*,testing::internal::TraceInfo>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::internal::TraceInfo 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcf6f0](0xcf6f0.c) | `std::_Destroy<testing::internal::TraceInfo*>` | 转发到 \_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;TraceInfo\*&gt;，逐个析构 \[first,last) 的 TraceInfo 对象。 | 已确认（静态）、重点复核 | — |
 | [0xcf70a](0xcf70a.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xcf728](0xcf728.c) | `std::tuple<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::tuple<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xcf742](0xcf742.c) | `std::get<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcf75c](0xcf75c.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xcf75c](0xcf75c.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_M_deleter` | 从 unique\_ptr&lt;ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolderFactory&gt; 的内部元组取出第二项删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xcf776](0xcf776.c) | `__gnu_cxx::new_allocator<testing::Environment*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcf790](0xcf790.c) | `std::_Destroy_aux<true>::__destroy<testing::Environment**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcf7a6](0xcf7a6.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xcf7c0](0xcf7c0.c) | `std::_Destroy_aux<true>::__destroy<testing::TestSuite**>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xcf7d6](0xcf7d6.c) | `std::_Head_base<1u,std::default_delete<testing::internal::InternalRunDeathTestFlag>,true>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xcf7ec](0xcf7ec.c) | `std::_Tuple_impl<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xcf80c](0xcf80c.c) | `std::__get_helper<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcf80c](0xcf80c.c) | `std::__get_helper<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 从 unique\_ptr&lt;testing::internal::DeathTestFactory&gt; 的内部元组第 0 项取出 DeathTestFactory\* 指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xcf824](0xcf824.c) | `std::get<1u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xcf83c](0xcf83c.c) | `std::tuple<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::tuple<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xcf856](0xcf856.c) | `std::get<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xcf870](0xcf870.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_M_deleter` | 功能未能确认。 | 待确认 | — |
+| [0xcf870](0xcf870.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_M_deleter` | 从 unique\_ptr&lt;ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt;::ValueHolderFactory&gt; 的内部元组取出第二项删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xcf88a](0xcf88a.c) | `__gnu_cxx::__normal_iterator<testing::Environment*const*,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0xcf8a0](0xcf8a0.c) | `std::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xcf8a0](0xcf8a0.c) | `std::operator-` | 计算 vector&lt;TestSuite\*&gt; 两个 reverse\_iterator 之间的距离（先取各自 base 再相减）。 | 已确认（静态）、重点复核 | — |
 | [0xcf8d8](0xcf8d8.c) | `__gnu_cxx::__ops::_Iter_pred<testing::internal::TestSuiteNameIs>::operator()` | \_Iter\_pred：执行函数调用运算。 | 已注释 | — |
 | [0xcf900](0xcf900.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::TestSuite**,std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>>>::operator++` | reverse\_iterator：执行递增操作。 | 已注释 | — |
 | [0xcf91a](0xcf91a.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::destroy<testing::TestSuite*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -6077,9 +6077,9 @@
 | [0xcf972](0xcf972.c) | `std::__copy_move_backward_a2<true,testing::TestSuite**,testing::TestSuite**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xcf9b8](0xcf9b8.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcf9da](0xcf9da.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcf9f8](0xcf9f8.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcfa1c](0xcfa1c.c) | `std::__make_move_if_noexcept_iterator<testing::TestSuite*,std::move_iterator<testing::TestSuite**>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcfa3a](0xcfa3a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestSuite**>,testing::TestSuite**,testing::TestSuite*>` | 功能未能确认。 | 待确认 | — |
+| [0xcf9f8](0xcf9f8.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;testing::TestSuite\*&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcfa1c](0xcfa1c.c) | `std::__make_move_if_noexcept_iterator<testing::TestSuite*,std::move_iterator<testing::TestSuite**>>` | 用给定 testing::TestSuite\*\* 构造 move\_iterator 并返回，供 vector&lt;testing::TestSuite\*&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcfa3a](0xcfa3a.c) | `std::__uninitialized_copy_a<std::move_iterator<testing::TestSuite**>,testing::TestSuite**,testing::TestSuite*>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 testing::TestSuite\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcfa5c](0xcfa5c.c) | `std::reverse_iterator<__gnu_cxx::__normal_iterator<testing::Environment**,std::vector<testing::Environment*,std::allocator<testing::Environment*>>>>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xcfa74](0xcfa74.c) | `__gnu_cxx::operator==` | \_\_gnu\_cxx：比较两个值是否相等。 | 已注释 | — |
 | [0xcfaa4](0xcfaa4.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::stringstream>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
@@ -6088,55 +6088,55 @@
 | [0xcfaf8](0xcfaf8.c) | `std::distance<char_const*>` | 计算两个迭代器之间的距离。 | 已注释 | — |
 | [0xcfb20](0xcfb20.c) | `std::forward<std::_Rb_tree_node_base*&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xcfb36](0xcfb36.c) | `std::__addressof<testing::TestPartResult>` | 取得对象地址。 | 已注释 | — |
-| [0xcfb4c](0xcfb4c.c) | `std::_Destroy<testing::TestPartResult>` | 功能未能确认；可见对 TestPartResult 的调用。 | 待确认 | — |
+| [0xcfb4c](0xcfb4c.c) | `std::_Destroy<testing::TestPartResult>` | 调用 testing::TestPartResult 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xcfb62](0xcfb62.c) | `std::_Tuple_impl<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xcfb7c](0xcfb7c.c) | `std::move<std::tuple<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
-| [0xcfb92](0xcfb92.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_M_assign<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 功能未能确认；可见对 \_M\_head、\_M\_tail 的调用。 | 待确认 | — |
+| [0xcfb92](0xcfb92.c) | `std::_Tuple_impl<0u,std::__cxx11::string*,std::default_delete<std::__cxx11::string>>::_M_assign<std::__cxx11::string*,std::default_delete<std::__cxx11::string>>` | 把右值元组中保存的 string\* 指针与 default\_delete&lt;string&gt; 删除器移动赋值到当前 unique\_ptr 元组。 | 已确认（静态）、重点复核 | — |
 | [0xcfbe0](0xcfbe0.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
 | [0xcfbfc](0xcfbfc.c) | `std::_Tuple_impl<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xcfc16](0xcfc16.c) | `std::__get_helper<1u,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcfc16](0xcfc16.c) | `std::__get_helper<1u,std::default_delete<testing::internal::InternalRunDeathTestFlag>>` | 从 unique\_ptr&lt;testing::internal::InternalRunDeathTestFlag&gt; 的内部元组第 1 项取出 default\_delete&lt;testing::internal::InternalRunDeathTestFlag&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xcfc2e](0xcfc2e.c) | `std::_Tuple_impl<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xcfc48](0xcfc48.c) | `std::_Tuple_impl<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xcfc62](0xcfc62.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xcfc7a](0xcfc7a.c) | `std::_Head_base<0u,testing::internal::StreamingListener::AbstractSocketWriter*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xcfc96](0xcfc96.c) | `std::_Tuple_impl<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xcfcb0](0xcfcb0.c) | `std::__get_helper<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0xcfcc8](0xcfcc8.c) | `std::__get_helper<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xcfcb0](0xcfcb0.c) | `std::__get_helper<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 从 unique\_ptr&lt;testing::internal::StreamingListener::AbstractSocketWriter&gt; 的内部元组第 1 项取出 default\_delete&lt;testing::internal::StreamingListener::AbstractSocketWriter&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
+| [0xcfcc8](0xcfcc8.c) | `std::__get_helper<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>` | 从 unique\_ptr&lt;StreamingListener::AbstractSocketWriter&gt; 的内部元组第 0 项取出 AbstractSocketWriter\* 指针并返回只读引用。 | 已确认（静态）、重点复核 | — |
 | [0xcfce0](0xcfce0.c) | `std::__addressof<std::__cxx11::string>` | 取得对象地址。 | 已注释 | — |
-| [0xcfcf6](0xcfcf6.c) | `std::_Destroy<std::__cxx11::string>` | 功能未能确认；可见对 string 的调用。 | 待确认 | — |
+| [0xcfcf6](0xcfcf6.c) | `std::_Destroy<std::__cxx11::string>` | 调用 std::string 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xcfd0c](0xcfd0c.c) | `std::vector<char*,std::allocator<char*>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xcfd2e](0xcfd2e.c) | `std::vector<char*,std::allocator<char*>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0xcfd4e](0xcfd4e.c) | `std::allocator_traits<std::allocator<char*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xcfd6c](0xcfd6c.c) | `std::vector<char*,std::allocator<char*>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xcfd90](0xcfd90.c) | `std::__make_move_if_noexcept_iterator<char*,std::move_iterator<char**>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xcfdae](0xcfdae.c) | `std::__uninitialized_copy_a<std::move_iterator<char**>,char**,char*>` | 功能未能确认。 | 待确认 | — |
+| [0xcfd6c](0xcfd6c.c) | `std::vector<char*,std::allocator<char*>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;char\*&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xcfd90](0xcfd90.c) | `std::__make_move_if_noexcept_iterator<char*,std::move_iterator<char**>>` | 用给定 char\*\* 构造 move\_iterator 并返回，供 vector&lt;char\*&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xcfdae](0xcfdae.c) | `std::__uninitialized_copy_a<std::move_iterator<char**>,char**,char*>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 char\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xcfdd0](0xcfdd0.c) | `std::__miter_base<char**>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xcfde6](0xcfde6.c) | `std::__copy_move_backward_a2<true,char**,char**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xcfe2c](0xcfe2c.c) | `testing::internal::SharedPayload<testing::internal::EqMatcher<std::__cxx11::string>>::~SharedPayload` | 析构 SharedPayload 对象。 | 已注释 | — |
-| [0xcfe48](0xcfe48.c) | `testing::internal::SharedPayload<testing::internal::EqMatcher<std::__cxx11::string>>::Destroy` | 功能未能确认；可见对 SharedPayload 的调用。 | 待确认 | — |
-| [0xcfe6a](0xcfe6a.c) | `_ZN7testing8internal11MatcherBaseIRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE19MatchAndExplainImplINSA_11ValuePolicyINS0_9EqMatcherIS7_EELb0EEEEEDTcldtclsrT_3Getfp_E15MatchAndExplainfp0_clptfp1_L_ZNS_19MatchResultListener6streamEvEEEERKSA_S9_PSH_` | 功能未能确认；可见对 Get、testing::MatchResultListener::stream 的调用。 | 待确认 | — |
-| [0xcfe9c](0xcfe9c.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认；可见对 Get、DescribeNegationTo 的调用。 | 待确认 | — |
-| [0xcfeda](0xcfeda.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::GetDescriberImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认；可见对 Get 的调用。 | 待确认 | — |
+| [0xcfe48](0xcfe48.c) | `testing::internal::SharedPayload<testing::internal::EqMatcher<std::__cxx11::string>>::Destroy` | 销毁并释放 SharedPayload&lt;EqMatcher&lt;string&gt;&gt; 对象：非空时调用其析构函数再 operator delete。 | 已确认（静态）、重点复核 | — |
+| [0xcfe6a](0xcfe6a.c) | `_ZN7testing8internal11MatcherBaseIRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE19MatchAndExplainImplINSA_11ValuePolicyINS0_9EqMatcherIS7_EELb0EEEEEDTcldtclsrT_3Getfp_E15MatchAndExplainfp0_clptfp1_L_ZNS_19MatchResultListener6streamEvEEEERKSA_S9_PSH_` | MatcherBase&lt;const string&amp;&gt;::MatchAndExplainImpl：从 ValuePolicy 取出 EqMatcher，调用其 MatchAndExplain&lt;string&gt; 并返回匹配结果。 | 已确认（静态）、重点复核 | — |
+| [0xcfe9c](0xcfe9c.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | MatcherBase&lt;const string&amp;&gt;::DescribeImpl：根据 bool 选择调用 EqMatcher 的 DescribeNegationTo 或 DescribeTo，写入 ostream。 | 已确认（静态）、重点复核 | — |
+| [0xcfeda](0xcfeda.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::GetDescriberImpl<testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | MatcherBase&lt;const string&amp;&gt;::GetDescriberImpl：构造 (this, value) 二元组并取出第 0 项作为 MatcherDescriberInterface\* 返回。 | 已确认（静态）、重点复核 | — |
 | [0xcff18](0xcff18.c) | `testing::internal::SharedPayload<testing::internal::EqMatcher<std::__cxx11::string>>::SharedPayload` | 构造 SharedPayload 对象。 | 已注释 | — |
-| [0xcff48](0xcff48.c) | `_ZN7testing8internal11MatcherBaseINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE19MatchAndExplainImplINS8_11ValuePolicyINS0_9EqMatcherIS7_EELb0EEEEEDTcldtclsrT_3Getfp_E15MatchAndExplainfp0_clptfp1_L_ZNS_19MatchResultListener6streamEvEEEERKS8_RKS7_PSF_` | 功能未能确认；可见对 Get、testing::MatchResultListener::stream 的调用。 | 待确认 | — |
-| [0xcff7a](0xcff7a.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeImpl<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认；可见对 Get、DescribeNegationTo 的调用。 | 待确认 | — |
-| [0xcffb8](0xcffb8.c) | `testing::internal::MatcherBase<std::__cxx11::string>::GetDescriberImpl<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | 功能未能确认；可见对 Get 的调用。 | 待确认 | — |
+| [0xcff48](0xcff48.c) | `_ZN7testing8internal11MatcherBaseINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEE19MatchAndExplainImplINS8_11ValuePolicyINS0_9EqMatcherIS7_EELb0EEEEEDTcldtclsrT_3Getfp_E15MatchAndExplainfp0_clptfp1_L_ZNS_19MatchResultListener6streamEvEEEERKS8_RKS7_PSF_` | MatcherBase&lt;string&gt;::MatchAndExplainImpl：从 ValuePolicy 取出 EqMatcher，调用其 MatchAndExplain&lt;string&gt; 并返回匹配结果。 | 已确认（静态）、重点复核 | — |
+| [0xcff7a](0xcff7a.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeImpl<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | MatcherBase&lt;string&gt;::DescribeImpl：根据 bool 选择调用 EqMatcher 的 DescribeNegationTo 或 DescribeTo，写入 ostream。 | 已确认（静态）、重点复核 | — |
+| [0xcffb8](0xcffb8.c) | `testing::internal::MatcherBase<std::__cxx11::string>::GetDescriberImpl<testing::internal::MatcherBase<std::__cxx11::string>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>>` | MatcherBase&lt;string&gt;::GetDescriberImpl：构造 (this, value) 二元组并取出第 0 项作为 MatcherDescriberInterface\* 返回。 | 已确认（静态）、重点复核 | — |
 | [0xcfff6](0xcfff6.c) | `std::_Construct<std::__cxx11::string,std::__cxx11::string_const&>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0xd0024](0xd0024.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd0024](0xd0024.c) | `std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_S_max_size` | 返回 vector&lt;testing::TestPartResult&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::TestPartResult) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd005c](0xd005c.c) | `std::_Vector_base<testing::TestPartResult,std::allocator<testing::TestPartResult>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd0072](0xd0072.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd00b2](0xd00b2.c) | `std::__relocate_a<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | 功能未能确认。 | 待确认 | — |
+| [0xd00b2](0xd00b2.c) | `std::__relocate_a<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | 取 vector&lt;testing::TestPartResult&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd00ec](0xd00ec.c) | `std::move_iterator<testing::TestPartResult*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd010a](0xd010a.c) | `std::uninitialized_copy<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*>` | 功能未能确认。 | 待确认 | — |
+| [0xd010a](0xd010a.c) | `std::uninitialized_copy<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*>` | 转发到 \_\_uninitialized\_copy&lt;false&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::TestPartResult 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd012e](0xd012e.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::destroy<std::__cxx11::string>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xd0146](0xd0146.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_get_Node_allocator` | 原样返回传入的 this。 | 已注释 | — |
-| [0xd015c](0xd015c.c) | `std::_Rb_tree_node<std::__cxx11::string>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xd015c](0xd015c.c) | `std::_Rb_tree_node<std::__cxx11::string>::_M_valptr` | 返回 std::set&lt;string&gt; 红黑树结点中存储的 string 值指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0178](0xd0178.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::__cxx11::string>>>::destroy<std::__cxx11::string>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xd0192](0xd0192.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::__cxx11::string>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0xd01b0](0xd01b0.c) | `std::_Rb_tree_node<std::__cxx11::string>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xd01b0](0xd01b0.c) | `std::_Rb_tree_node<std::__cxx11::string>::_M_valptr` | 返回 std::set&lt;string&gt; 红黑树结点的 const string 值指针。 | 已确认（静态）、重点复核 | — |
 | [0xd01cc](0xd01cc.c) | `std::forward<std::_Rb_tree_node<std::__cxx11::string>*&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xd01e2](0xd01e2.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_create_node<std::__cxx11::string_const&>` | 功能未能确认；可见对 \_M\_get\_node 的调用。 | 待确认 | — |
-| [0xd0210](0xd0210.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_create_node<std::__cxx11::string>` | 功能未能确认；可见对 \_M\_get\_node 的调用。 | 待确认 | — |
+| [0xd01e2](0xd01e2.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_create_node<std::__cxx11::string_const&>` | 为 std::set&lt;string&gt; 分配红黑树结点并用 const string&amp; 拷贝构造结点值。 | 已确认（静态）、重点复核 | — |
+| [0xd0210](0xd0210.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_create_node<std::__cxx11::string>` | 为 std::set&lt;string&gt; 分配红黑树结点并移动构造 string 结点值。 | 已确认（静态）、重点复核 | — |
 | [0xd023e](0xd023e.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::_Select1st<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::_M_get_Node_allocator` | 原样返回传入的 this。 | 已注释 | — |
 | [0xd0254](0xd0254.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd0272](0xd0272.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>>::construct<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
@@ -6145,17 +6145,17 @@
 | [0xd02d0](0xd02d0.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>>::destroy<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0xd02ea](0xd02ea.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xd0308](0xd0308.c) | `std::__iterator_category<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0xd031c](0xd031c.c) | `std::__detail::_Hash_node_value_base<std::__cxx11::string>::_M_valptr` | 功能未能确认；可见对 \_M\_ptr 的调用。 | 待确认 | — |
+| [0xd031c](0xd031c.c) | `std::__detail::_Hash_node_value_base<std::__cxx11::string>::_M_valptr` | 返回 unordered\_set&lt;string&gt; 哈希结点值基类中 string 的指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0338](0xd0338.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::destroy<std::__cxx11::string>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0xd0352](0xd0352.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_node_ptr` | 功能未能确认；可见对 pointer\_to、\_M\_node\_allocator 的调用。 | 待确认 | — |
-| [0xd037e](0xd037e.c) | `std::pointer_traits<std::__detail::_Hash_node_base**>::pointer_to` | 功能未能确认。 | 待确认 | — |
+| [0xd0352](0xd0352.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_deallocate_node_ptr` | 释放 unordered\_set&lt;string&gt; 单个哈希结点占用的内存（deallocate 一个结点）。 | 已确认（静态）、重点复核 | — |
+| [0xd037e](0xd037e.c) | `std::pointer_traits<std::__detail::_Hash_node_base**>::pointer_to` | 对 \_Hash\_node\_base\* 指针做 std::addressof 并返回其地址（pointer\_traits 的 pointer\_to）。 | 已确认（静态）、重点复核 | — |
 | [0xd0396](0xd0396.c) | `std::allocator<std::__detail::_Hash_node_base*>::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>` | 构造 allocator 对象。 | 已注释 | — |
 | [0xd03b0](0xd03b0.c) | `std::allocator<std::__detail::_Hash_node_base*>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0xd03c8](0xd03c8.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node_base*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xd03e6](0xd03e6.c) | `__gnu_cxx::new_allocator<std::__cxx11::string>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd0402](0xd0402.c) | `std::__niter_base<std::__cxx11::string*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd0418](0xd0418.c) | `std::__relocate_a_1<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
-| [0xd0464](0xd0464.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xd0418](0xd0418.c) | `std::__relocate_a_1<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>` | 循环对 \[first,last) 内每个 string 调用 \_\_relocate\_object\_a&lt;string&gt; 搬到目标位置，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd0464](0xd0464.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>` | 循环构造：从 move\_iterator&lt;string\*&gt; 区间逐个用 \_Construct 移动构造未初始化 string，返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd04c2](0xd04c2.c) | `std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator*` | 解引用 insert\_iterator 以访问所指对象。 | 已注释 | — |
 | [0xd04d8](0xd04d8.c) | `std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator=` | insert\_iterator：执行赋值操作。 | 已注释 | — |
 | [0xd0520](0xd0520.c) | `std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator++` | insert\_iterator：执行递增操作。 | 已注释 | — |
@@ -6163,7 +6163,7 @@
 | [0xd054c](0xd054c.c) | `std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>::operator=` | insert\_iterator：执行赋值操作。 | 已注释 | — |
 | [0xd0594](0xd0594.c) | `std::insert_iterator<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>>::operator++` | insert\_iterator：执行递增操作。 | 已注释 | — |
 | [0xd05aa](0xd05aa.c) | `std::__detail::_Hashtable_ebo_helper<1,std::hash<std::__cxx11::string>,true>::_S_cget` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd05c0](0xd05c0.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h2` | 功能未能确认；可见对 \_S\_cget 的调用。 | 待确认 | — |
+| [0xd05c0](0xd05c0.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_h2` | 读取 unordered\_set&lt;string&gt; 的 \_Mod\_range\_hashing 取模哈希函数（const 版本）。 | 已确认（静态）、重点复核 | — |
 | [0xd05d8](0xd05d8.c) | `std::__detail::_Hash_node_value_base<std::__cxx11::string>::_M_v` | 调用 \_M\_valptr 并返回其结果。 | 已注释 | — |
 | [0xd05f0](0xd05f0.c) | `std::__detail::_Identity::operator()` | \_Identity：执行函数调用运算。 | 已注释 | — |
 | [0xd060a](0xd060a.c) | `std::equal_to<std::__cxx11::string>::operator()` | equal\_to：执行函数调用运算。 | 已注释 | — |
@@ -6175,26 +6175,26 @@
 | [0xd069a](0xd069a.c) | `__gnu_cxx::new_allocator<double>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd06b2](0xd06b2.c) | `std::allocator_traits<std::allocator<double>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd06d0](0xd06d0.c) | `__gnu_cxx::new_allocator<double>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xd06ea](0xd06ea.c) | `std::__uninitialized_default_n_1<true>::__uninit_default_n<double*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xd06ea](0xd06ea.c) | `std::__uninitialized_default_n_1<true>::__uninit_default_n<double*,unsigned_int>` | 把 n 个 double 值初始化为 0.0 并返回尾指针（\_\_uninitialized\_default\_n\_1 的优化实现）。 | 已确认（静态）、重点复核 | — |
 | [0xd0718](0xd0718.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd0734](0xd0734.c) | `std::allocator_traits<std::allocator<std::vector<double,std::allocator<double>>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd0752](0xd0752.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xd076c](0xd076c.c) | `std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>` | 功能未能确认。 | 待确认 | — |
+| [0xd076c](0xd076c.c) | `std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<double,std::allocator<double>>*,unsigned_int,std::vector<double,std::allocator<double>>>` | 循环调用 \_Construct&lt;vector&lt;double&gt;,const vector&lt;double&gt;&amp;&gt; 在未初始化区间构造 n 个 vector&lt;double&gt; 并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd07aa](0xd07aa.c) | `std::__addressof<std::vector<double,std::allocator<double>>>` | 取得对象地址。 | 已注释 | — |
-| [0xd07c0](0xd07c0.c) | `std::_Destroy<std::vector<double,std::allocator<double>>>` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
+| [0xd07c0](0xd07c0.c) | `std::_Destroy<std::vector<double,std::allocator<double>>>` | 调用 vector&lt;double&gt; 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xd07d6](0xd07d6.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd07ee](0xd07ee.c) | `std::__uninitialized_default_n_1<true>::__uninit_default_n<testing::internal::edit_distance::EditType*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xd07ee](0xd07ee.c) | `std::__uninitialized_default_n_1<true>::__uninit_default_n<testing::internal::edit_distance::EditType*,unsigned_int>` | 把 n 个 EditType 值初始化为 0 并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0814](0xd0814.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd0830](0xd0830.c) | `std::allocator_traits<std::allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd084e](0xd084e.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xd0868](0xd0868.c) | `std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认。 | 待确认 | — |
+| [0xd0868](0xd0868.c) | `std::__uninitialized_fill_n<false>::__uninit_fill_n<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*,unsigned_int,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 循环调用 \_Construct&lt;vector&lt;EditType&gt;,const vector&lt;EditType&gt;&amp;&gt; 在未初始化区间构造 n 个 vector&lt;EditType&gt; 并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd08a6](0xd08a6.c) | `std::__addressof<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 取得对象地址。 | 已注释 | — |
-| [0xd08bc](0xd08bc.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
+| [0xd08bc](0xd08bc.c) | `std::_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 调用 vector&lt;EditType&gt; 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xd08d2](0xd08d2.c) | `std::_Vector_base<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd08e8](0xd08e8.c) | `__gnu_cxx::new_allocator<testing::internal::edit_distance::EditType>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd0924](0xd0924.c) | `std::__relocate_a<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*,std::allocator<testing::internal::edit_distance::EditType>>` | 功能未能确认。 | 待确认 | — |
+| [0xd0924](0xd0924.c) | `std::__relocate_a<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*,std::allocator<testing::internal::edit_distance::EditType>>` | 取 vector&lt;testing::internal::edit\_distance::EditType&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd095e](0xd095e.c) | `std::move_iterator<testing::internal::edit_distance::EditType*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd097c](0xd097c.c) | `std::uninitialized_copy<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*>` | 功能未能确认。 | 待确认 | — |
+| [0xd097c](0xd097c.c) | `std::uninitialized_copy<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::internal::edit\_distance::EditType 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd09a0](0xd09a0.c) | `std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,unsigned_int>,std::_Select1st<std::pair<std::__cxx11::string_const,unsigned_int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,unsigned_int>>>::_M_get_Node_allocator` | 原样返回传入的 this。 | 已注释 | — |
 | [0xd09b6](0xd09b6.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd09d4](0xd09d4.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>>::construct<std::pair<std::__cxx11::string_const,unsigned_int>,std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
@@ -6205,94 +6205,94 @@
 | [0xd0a96](0xd0a96.c) | `std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xd0ab4](0xd0ab4.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd0ad6](0xd0ad6.c) | `std::allocator_traits<std::allocator<unsigned_int>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xd0af4](0xd0af4.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xd0b18](0xd0b18.c) | `std::__make_move_if_noexcept_iterator<unsigned_int,std::move_iterator<unsigned_int*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xd0b36](0xd0b36.c) | `std::__uninitialized_copy_a<std::move_iterator<unsigned_int*>,unsigned_int*,unsigned_int>` | 功能未能确认。 | 待确认 | — |
+| [0xd0af4](0xd0af4.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;unsigned int&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd0b18](0xd0b18.c) | `std::__make_move_if_noexcept_iterator<unsigned_int,std::move_iterator<unsigned_int*>>` | 用给定 unsigned int\* 构造 move\_iterator 并返回，供 vector&lt;unsigned int&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xd0b36](0xd0b36.c) | `std::__uninitialized_copy_a<std::move_iterator<unsigned_int*>,unsigned_int*,unsigned_int>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 unsigned int 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0b58](0xd0b58.c) | `__gnu_cxx::__aligned_membuf<std::pair<char,char_const*>>::_M_addr` | \_\_aligned\_membuf：取得内部存储地址。 | 已注释 | — |
 | [0xd0b6e](0xd0b6e.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xd0b88](0xd0b88.c) | `std::allocator_traits<std::allocator<std::_List_node<std::pair<char,char_const*>>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd0ba6](0xd0ba6.c) | `std::__addressof<std::allocator<std::_List_node<std::pair<char,char_const*>>>>` | 取得对象地址。 | 已注释 | — |
 | [0xd0bbc](0xd0bbc.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::construct<std::pair<char,char_const*>,std::pair<char,char_const*>>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xd0bee](0xd0bee.c) | `std::__addressof<testing::TestProperty>` | 取得对象地址。 | 已注释 | — |
-| [0xd0c04](0xd0c04.c) | `std::_Destroy<testing::TestProperty>` | 功能未能确认；可见对 TestProperty 的调用。 | 待确认 | — |
+| [0xd0c04](0xd0c04.c) | `std::_Destroy<testing::TestProperty>` | 调用 testing::TestProperty 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xd0c1a](0xd0c1a.c) | `__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>::operator*` | 解引用 \_\_normal\_iterator 以访问所指对象。 | 已注释 | — |
-| [0xd0c32](0xd0c32.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd0c32](0xd0c32.c) | `std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>::_S_max_size` | 返回 vector&lt;testing::TestProperty&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::TestProperty) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd0c6a](0xd0c6a.c) | `std::_Vector_base<testing::TestProperty,std::allocator<testing::TestProperty>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd0c80](0xd0c80.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd0cc0](0xd0cc0.c) | `std::__relocate_a<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 功能未能确认。 | 待确认 | — |
+| [0xd0cc0](0xd0cc0.c) | `std::__relocate_a<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 取 vector&lt;testing::TestProperty&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0cfa](0xd0cfa.c) | `std::move_iterator<testing::TestProperty*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd0d18](0xd0d18.c) | `std::uninitialized_copy<std::move_iterator<testing::TestProperty*>,testing::TestProperty*>` | 功能未能确认。 | 待确认 | — |
+| [0xd0d18](0xd0d18.c) | `std::uninitialized_copy<std::move_iterator<testing::TestProperty*>,testing::TestProperty*>` | 转发到 \_\_uninitialized\_copy&lt;false&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::TestProperty 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0d3c](0xd0d3c.c) | `std::__distance<char_const*const*>` | 返回表达式 param\_2 - param\_1 &gt;&gt; 2 的值。 | 已注释 | — |
-| [0xd0d5c](0xd0d5c.c) | `std::uninitialized_copy<char_const*const*,std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xd0d5c](0xd0d5c.c) | `std::uninitialized_copy<char_const*const*,std::__cxx11::string*>` | 转发到 \_\_uninitialized\_copy&lt;false&gt;::\_\_uninit\_copy，把 C 字符串区间 \[first,last) 逐个构造为未初始化 string。 | 已确认（静态）、重点复核 | — |
 | [0xd0d80](0xd0d80.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0xd0dd4](0xd0dd4.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::GTestFlagSaver>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd0dec](0xd0dec.c) | `std::_Head_base<0u,testing::internal::GTestFlagSaver*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd0e08](0xd0e08.c) | `std::_Tuple_impl<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd0e22](0xd0e22.c) | `std::__get_helper<1u,std::default_delete<testing::internal::GTestFlagSaver>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd0e22](0xd0e22.c) | `std::__get_helper<1u,std::default_delete<testing::internal::GTestFlagSaver>>` | 从 unique\_ptr&lt;testing::internal::GTestFlagSaver&gt; 的内部元组第 1 项取出 default\_delete&lt;testing::internal::GTestFlagSaver&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd0e3a](0xd0e3a.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::string_const>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd0e52](0xd0e52.c) | `std::_Head_base<0u,std::__cxx11::string_const*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd0e6e](0xd0e6e.c) | `std::_Tuple_impl<0u,std::__cxx11::string_const*,std::default_delete<std::__cxx11::string_const>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd0e88](0xd0e88.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::string_const>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0xd0ea0](0xd0ea0.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd0e88](0xd0e88.c) | `std::__get_helper<1u,std::default_delete<std::__cxx11::string_const>>` | 从 unique\_ptr&lt;const string&gt; 的内部元组第 1 项取出 default\_delete&lt;const string&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
+| [0xd0ea0](0xd0ea0.c) | `std::vector<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_S_max_size` | 返回 vector&lt;testing::TestInfo\*&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::TestInfo\*) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd0ed4](0xd0ed4.c) | `std::_Vector_base<testing::TestInfo*,std::allocator<testing::TestInfo*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd0eea](0xd0eea.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd0f26](0xd0f26.c) | `std::__relocate_a<testing::TestInfo**,testing::TestInfo**,std::allocator<testing::TestInfo*>>` | 功能未能确认。 | 待确认 | — |
+| [0xd0f26](0xd0f26.c) | `std::__relocate_a<testing::TestInfo**,testing::TestInfo**,std::allocator<testing::TestInfo*>>` | 取 vector&lt;testing::TestInfo\*&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0f60](0xd0f60.c) | `std::move_iterator<testing::TestInfo**>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd0f7e](0xd0f7e.c) | `std::uninitialized_copy<std::move_iterator<testing::TestInfo**>,testing::TestInfo**>` | 功能未能确认。 | 待确认 | — |
+| [0xd0f7e](0xd0f7e.c) | `std::uninitialized_copy<std::move_iterator<testing::TestInfo**>,testing::TestInfo**>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::TestInfo\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd0fa2](0xd0fa2.c) | `std::vector<int,std::allocator<int>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd0fc4](0xd0fc4.c) | `std::allocator_traits<std::allocator<int>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0xd0fe2](0xd0fe2.c) | `std::vector<int,std::allocator<int>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0xd1006](0xd1006.c) | `std::__make_move_if_noexcept_iterator<int,std::move_iterator<int*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0xd1024](0xd1024.c) | `std::__uninitialized_copy_a<std::move_iterator<int*>,int*,int>` | 功能未能确认。 | 待确认 | — |
-| [0xd1046](0xd1046.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd0fe2](0xd0fe2.c) | `std::vector<int,std::allocator<int>>::_S_do_relocate` | 调用 \_\_relocate\_a 将 vector&lt;int&gt; 的 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd1006](0xd1006.c) | `std::__make_move_if_noexcept_iterator<int,std::move_iterator<int*>>` | 用给定 int\* 构造 move\_iterator 并返回，供 vector&lt;int&gt; 搬迁元素时使用。 | 已确认（静态）、重点复核 | — |
+| [0xd1024](0xd1024.c) | `std::__uninitialized_copy_a<std::move_iterator<int*>,int*,int>` | 调用 uninitialized\_copy，把 move\_iterator/const\_iterator 源区间搬到未初始化 int 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd1046](0xd1046.c) | `std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_S_max_size` | 返回 vector&lt;testing::TestEventListener\*&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::TestEventListener\*) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd107a](0xd107a.c) | `std::_Vector_base<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd1090](0xd1090.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd10cc](0xd10cc.c) | `std::__relocate_a<testing::TestEventListener**,testing::TestEventListener**,std::allocator<testing::TestEventListener*>>` | 功能未能确认。 | 待确认 | — |
+| [0xd10cc](0xd10cc.c) | `std::__relocate_a<testing::TestEventListener**,testing::TestEventListener**,std::allocator<testing::TestEventListener*>>` | 取 vector&lt;testing::TestEventListener\*&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd1106](0xd1106.c) | `std::move_iterator<testing::TestEventListener**>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd1124](0xd1124.c) | `std::uninitialized_copy<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**>` | 功能未能确认。 | 待确认 | — |
-| [0xd1148](0xd1148.c) | `std::__niter_base<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd1124](0xd1124.c) | `std::uninitialized_copy<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::TestEventListener\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd1148](0xd1148.c) | `std::__niter_base<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>` | 通过 \_\_normal\_iterator&lt;TestEventListener\*\*&gt;::base 取出 vector&lt;TestEventListener\*&gt; 迭代器的底层裸指针。 | 已确认（静态）、重点复核 | — |
 | [0xd1164](0xd1164.c) | `std::__copy_move_a<true,testing::TestEventListener**,testing::TestEventListener**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xd1188](0xd1188.c) | `std::__niter_wrap<__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,testing::TestEventListener**>` | 功能未能确认。 | 待确认 | — |
-| [0xd11b6](0xd11b6.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd1188](0xd1188.c) | `std::__niter_wrap<__gnu_cxx::__normal_iterator<testing::TestEventListener**,std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>>,testing::TestEventListener**>` | 以给定迭代器为基准，把裸指针偏移包装回 vector&lt;TestEventListener\*&gt; 的 \_\_normal\_iterator。 | 已确认（静态）、重点复核 | — |
+| [0xd11b6](0xd11b6.c) | `std::vector<testing::Environment*,std::allocator<testing::Environment*>>::_S_max_size` | 返回 vector&lt;testing::Environment\*&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::Environment\*) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd11ea](0xd11ea.c) | `std::_Vector_base<testing::Environment*,std::allocator<testing::Environment*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd1200](0xd1200.c) | `__gnu_cxx::new_allocator<testing::Environment*>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd123c](0xd123c.c) | `std::__relocate_a<testing::Environment**,testing::Environment**,std::allocator<testing::Environment*>>` | 功能未能确认。 | 待确认 | — |
+| [0xd123c](0xd123c.c) | `std::__relocate_a<testing::Environment**,testing::Environment**,std::allocator<testing::Environment*>>` | 取 vector&lt;testing::Environment\*&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd1276](0xd1276.c) | `std::move_iterator<testing::Environment**>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd1294](0xd1294.c) | `std::uninitialized_copy<std::move_iterator<testing::Environment**>,testing::Environment**>` | 功能未能确认。 | 待确认 | — |
-| [0xd12b8](0xd12b8.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd1294](0xd1294.c) | `std::uninitialized_copy<std::move_iterator<testing::Environment**>,testing::Environment**>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::Environment\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd12b8](0xd12b8.c) | `std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_S_max_size` | 返回 vector&lt;testing::internal::TraceInfo&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::internal::TraceInfo) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd12ec](0xd12ec.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd1302](0xd1302.c) | `__gnu_cxx::new_allocator<testing::internal::TraceInfo>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd133e](0xd133e.c) | `std::__relocate_a<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 功能未能确认。 | 待确认 | — |
+| [0xd133e](0xd133e.c) | `std::__relocate_a<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 取 vector&lt;testing::internal::TraceInfo&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd1378](0xd1378.c) | `std::move_iterator<testing::internal::TraceInfo*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd1396](0xd1396.c) | `std::uninitialized_copy<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*>` | 功能未能确认。 | 待确认 | — |
-| [0xd13ba](0xd13ba.c) | `std::_Destroy_aux<false>::__destroy<testing::internal::TraceInfo*>` | 功能未能确认。 | 待确认 | — |
+| [0xd1396](0xd1396.c) | `std::uninitialized_copy<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*>` | 转发到 \_\_uninitialized\_copy&lt;false&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::internal::TraceInfo 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd13ba](0xd13ba.c) | `std::_Destroy_aux<false>::__destroy<testing::internal::TraceInfo*>` | 循环遍历 \[first,last) 内每个 TraceInfo 对象，调用 \_Destroy&lt;TraceInfo&gt; 逐个析构。 | 已确认（静态）、重点复核 | — |
 | [0xd13ea](0xd13ea.c) | `__gnu_cxx::new_allocator<testing::internal::TraceInfo>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xd1404](0xd1404.c) | `std::_Tuple_impl<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xd1424](0xd1424.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd1424](0xd1424.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolderFactory&gt; 的内部元组第 0 项取出工厂指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xd143c](0xd143c.c) | `std::get<1u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd1454](0xd1454.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::DeathTestFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd146c](0xd146c.c) | `std::_Head_base<0u,testing::internal::DeathTestFactory*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd1488](0xd1488.c) | `std::_Tuple_impl<0u,testing::internal::DeathTestFactory*,std::default_delete<testing::internal::DeathTestFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd14a2](0xd14a2.c) | `std::__get_helper<1u,std::default_delete<testing::internal::DeathTestFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd14a2](0xd14a2.c) | `std::__get_helper<1u,std::default_delete<testing::internal::DeathTestFactory>>` | 从 unique\_ptr&lt;testing::internal::DeathTestFactory&gt; 的内部元组第 1 项取出 default\_delete&lt;testing::internal::DeathTestFactory&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd14ba](0xd14ba.c) | `std::_Tuple_impl<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
-| [0xd14da](0xd14da.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd14da](0xd14da.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt;::ValueHolderFactory&gt; 的内部元组第 0 项取出工厂指针并返回可修改引用。 | 已确认（静态）、重点复核 | — |
 | [0xd14f2](0xd14f2.c) | `std::get<1u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd150a](0xd150a.c) | `std::__niter_base<testing::TestSuite**>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd1520](0xd1520.c) | `std::__copy_move_backward_a<true,testing::TestSuite**,testing::TestSuite**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd1544](0xd1544.c) | `std::__niter_wrap<testing::TestSuite**>` | 原样返回传入的 param\_2。 | 已注释 | — |
-| [0xd155c](0xd155c.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd155c](0xd155c.c) | `std::vector<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_S_max_size` | 返回 vector&lt;testing::TestSuite\*&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(testing::TestSuite\*) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd1590](0xd1590.c) | `std::_Vector_base<testing::TestSuite*,std::allocator<testing::TestSuite*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd15a6](0xd15a6.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd15e2](0xd15e2.c) | `std::__relocate_a<testing::TestSuite**,testing::TestSuite**,std::allocator<testing::TestSuite*>>` | 功能未能确认。 | 待确认 | — |
+| [0xd15e2](0xd15e2.c) | `std::__relocate_a<testing::TestSuite**,testing::TestSuite**,std::allocator<testing::TestSuite*>>` | 取 vector&lt;testing::TestSuite\*&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd161c](0xd161c.c) | `std::move_iterator<testing::TestSuite**>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd163a](0xd163a.c) | `std::uninitialized_copy<std::move_iterator<testing::TestSuite**>,testing::TestSuite**>` | 功能未能确认。 | 待确认 | — |
+| [0xd163a](0xd163a.c) | `std::uninitialized_copy<std::move_iterator<testing::TestSuite**>,testing::TestSuite**>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 testing::TestSuite\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd165e](0xd165e.c) | `std::_Head_base<1u,std::default_delete<std::__cxx11::stringstream>,true>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd1674](0xd1674.c) | `std::__iterator_category<char_const*>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xd1688](0xd1688.c) | `std::__distance<char_const*>` | 返回表达式 param\_2 - param\_1 的值。 | 已注释 | — |
 | [0xd16a6](0xd16a6.c) | `std::forward<testing::internal::MatcherBase<std::__cxx11::string_const&>const*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd16bc](0xd16bc.c) | `std::forward<testing::internal::MatcherBase<std::__cxx11::string>const*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd16d2](0xd16d2.c) | `std::_Head_base<0u,std::__cxx11::string_const*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
-| [0xd16e8](0xd16e8.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::string>>::_M_assign<std::default_delete<std::__cxx11::string>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd16e8](0xd16e8.c) | `std::_Tuple_impl<1u,std::default_delete<std::__cxx11::string>>::_M_assign<std::default_delete<std::__cxx11::string>>` | 对 unique\_ptr&lt;string&gt; 元组第 1 项删除器槽执行移动赋值（空删除器，仅调用 forward 后返回）。 | 已确认（静态）、重点复核 | — |
 | [0xd170e](0xd170e.c) | `std::get<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd1728](0xd1728.c) | `std::_Head_base<0u,testing::internal::InternalRunDeathTestFlag*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd173e](0xd173e.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::InternalRunDeathTestFlag>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
@@ -6302,19 +6302,19 @@
 | [0xd1798](0xd1798.c) | `std::_Head_base<0u,testing::internal::StreamingListener::AbstractSocketWriter*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd17ae](0xd17ae.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xd17c6](0xd17c6.c) | `std::_Tuple_impl<0u,testing::internal::StreamingListener::AbstractSocketWriter*,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd17e0](0xd17e0.c) | `std::vector<char*,std::allocator<char*>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd17e0](0xd17e0.c) | `std::vector<char*,std::allocator<char*>>::_S_max_size` | 返回 vector&lt;char\*&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(char\*) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd1814](0xd1814.c) | `std::_Vector_base<char*,std::allocator<char*>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd182a](0xd182a.c) | `__gnu_cxx::new_allocator<char*>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd1866](0xd1866.c) | `std::__relocate_a<char**,char**,std::allocator<char*>>` | 功能未能确认。 | 待确认 | — |
+| [0xd1866](0xd1866.c) | `std::__relocate_a<char**,char**,std::allocator<char*>>` | 取 vector&lt;char\*&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd18a0](0xd18a0.c) | `std::move_iterator<char**>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd18be](0xd18be.c) | `std::uninitialized_copy<std::move_iterator<char**>,char**>` | 功能未能确认。 | 待确认 | — |
+| [0xd18be](0xd18be.c) | `std::uninitialized_copy<std::move_iterator<char**>,char**>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 char\* 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd18e2](0xd18e2.c) | `std::__niter_base<char**>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd18f8](0xd18f8.c) | `std::__copy_move_backward_a<true,char**,char**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd191c](0xd191c.c) | `std::__niter_wrap<char**>` | 原样返回传入的 param\_2。 | 已注释 | — |
 | [0xd1934](0xd1934.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::ValuePolicy<testing::internal::EqMatcher<std::__cxx11::string>,false>::Get` | 返回表达式 \*(int \*)(param\_1 + 8) + 4 的值。 | 已注释 | — |
-| [0xd194e](0xd194e.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::MatchAndExplain<std::__cxx11::string>` | 功能未能确认；可见对 AnyEq::operator 的调用。 | 待确认 | — |
-| [0xd197c](0xd197c.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::DescribeNegationTo` | 功能未能确认；可见对 NegatedDesc 的调用。 | 待确认 | — |
-| [0xd19c0](0xd19c0.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::DescribeTo` | 功能未能确认；可见对 Desc 的调用。 | 待确认 | — |
+| [0xd194e](0xd194e.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::MatchAndExplain<std::__cxx11::string>` | 用 AnyEq 比较目标 string 与 EqMatcher 保存的期望 string，返回匹配结果。 | 已确认（静态）、重点复核 | — |
+| [0xd197c](0xd197c.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::DescribeNegationTo` | 向 ostream 输出否定描述：先写 "isn't equal to "，再通用打印期望 string 值。 | 已确认（静态）、重点复核 | — |
+| [0xd19c0](0xd19c0.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::DescribeTo` | 向 ostream 输出肯定描述：先写 "is equal to "，再通用打印期望 string 值。 | 已确认（静态）、重点复核 | — |
 | [0xd1a04](0xd1a04.c) | `std::make_tuple<testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 由实参构造元组。 | 已注释 | — |
 | [0xd1a32](0xd1a32.c) | `std::get<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd1a52](0xd1a52.c) | `std::move<testing::internal::EqMatcher<std::__cxx11::string>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
@@ -6324,15 +6324,15 @@
 | [0xd1ad0](0xd1ad0.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd1ae8](0xd1ae8.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd1b04](0xd1b04.c) | `std::__niter_base<testing::TestPartResult*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd1b1a](0xd1b1a.c) | `std::__relocate_a_1<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | 功能未能确认。 | 待确认 | — |
-| [0xd1b66](0xd1b66.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xd1b1a](0xd1b1a.c) | `std::__relocate_a_1<testing::TestPartResult*,testing::TestPartResult*,std::allocator<testing::TestPartResult>>` | 循环对 \[first,last) 内每个 TestPartResult 调用 \_\_relocate\_object\_a&lt;TestPartResult&gt; 搬到目标位置，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd1b66](0xd1b66.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*>` | 循环构造：从 move\_iterator&lt;TestPartResult\*&gt; 区间逐个 \_Construct 移动构造未初始化 TestPartResult，返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd1bc4](0xd1bc4.c) | `__gnu_cxx::__aligned_membuf<std::__cxx11::string>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
 | [0xd1bdc](0xd1bdc.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::destroy<std::__cxx11::string>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xd1bf4](0xd1bf4.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xd1c0e](0xd1c0e.c) | `__gnu_cxx::__aligned_membuf<std::__cxx11::string>::_M_ptr` | \_\_aligned\_membuf：取得内部存储指针。 | 已注释 | — |
-| [0xd1c26](0xd1c26.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_get_node` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、allocate 的调用。 | 待确认 | — |
-| [0xd1c48](0xd1c48.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_construct_node<std::__cxx11::string_const&>` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
-| [0xd1c88](0xd1c88.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_construct_node<std::__cxx11::string>` | 功能未能确认；可见对 \_M\_get\_Node\_allocator、\_M\_valptr 的调用。 | 待确认 | — |
+| [0xd1c26](0xd1c26.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_get_node` | 为 std::set&lt;string&gt; 红黑树分配一个结点。 | 已确认（静态）、重点复核 | — |
+| [0xd1c48](0xd1c48.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_construct_node<std::__cxx11::string_const&>` | 在已分配的红黑树结点上用 const string&amp; 拷贝构造 std::set&lt;string&gt; 的结点值。 | 已确认（静态）、重点复核 | — |
+| [0xd1c88](0xd1c88.c) | `std::_Rb_tree<std::__cxx11::string,std::__cxx11::string,std::_Identity<std::__cxx11::string>,std::less<std::__cxx11::string>,std::allocator<std::__cxx11::string>>::_M_construct_node<std::__cxx11::string>` | 在已分配的红黑树结点上移动构造 std::set&lt;string&gt; 的结点值。 | 已确认（静态）、重点复核 | — |
 | [0xd1cc8](0xd1cc8.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0xd1d08](0xd1d08.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::construct<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>,std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xd1d44](0xd1d44.c) | `__gnu_cxx::__aligned_membuf<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>::_M_addr` | \_\_aligned\_membuf：取得内部存储地址。 | 已注释 | — |
@@ -6340,13 +6340,13 @@
 | [0xd1d72](0xd1d72.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xd1d8c](0xd1d8c.c) | `__gnu_cxx::__aligned_buffer<std::__cxx11::string>::_M_ptr` | \_\_aligned\_buffer：取得内部存储指针。 | 已注释 | — |
 | [0xd1da4](0xd1da4.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::destroy<std::__cxx11::string>` | new\_allocator：销毁指定对象。 | 已注释 | — |
-| [0xd1dbc](0xd1dbc.c) | `std::pointer_traits<std::__detail::_Hash_node<std::__cxx11::string,true>*>::pointer_to` | 功能未能确认。 | 待确认 | — |
+| [0xd1dbc](0xd1dbc.c) | `std::pointer_traits<std::__detail::_Hash_node<std::__cxx11::string,true>*>::pointer_to` | 对 \_Hash\_node&lt;string,true&gt; 对象做 std::addressof 并返回地址（pointer\_traits 的 pointer\_to）。 | 已确认（静态）、重点复核 | — |
 | [0xd1dd4](0xd1dd4.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0xd1df2](0xd1df2.c) | `std::addressof<std::__detail::_Hash_node_base*>` | 获取对象的实际地址。 | 已注释 | — |
 | [0xd1e0a](0xd1e0a.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0xd1e20](0xd1e20.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0xd1e36](0xd1e36.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xd1e50](0xd1e50.c) | `std::__relocate_object_a<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>>` | 功能未能确认。 | 待确认 | — |
+| [0xd1e50](0xd1e50.c) | `std::__relocate_object_a<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>>` | 对单个 string 对象执行重定位：在目标位置移动构造 string，再析构源 string。 | 已确认（静态）、重点复核 | — |
 | [0xd1e86](0xd1e86.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xd1ea8](0xd1ea8.c) | `std::move_iterator<std::__cxx11::string*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0xd1eca](0xd1eca.c) | `std::move_iterator<std::__cxx11::string*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -6359,15 +6359,15 @@
 | [0xd1fb4](0xd1fb4.c) | `std::forward<std::__cxx11::string&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd1fca](0xd1fca.c) | `std::__uniq_ptr_impl<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_M_ptr` | \_\_uniq\_ptr\_impl：取得内部存储指针。 | 已注释 | — |
 | [0xd1fe6](0xd1fe6.c) | `__gnu_cxx::new_allocator<double>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd2022](0xd2022.c) | `std::fill_n<double*,unsigned_int,double>` | 功能未能确认。 | 待确认 | — |
+| [0xd2022](0xd2022.c) | `std::fill_n<double*,unsigned_int,double>` | 对 double 区间执行 fill\_n：取底层裸指针调用 \_\_fill\_n\_a，再用 \_\_niter\_wrap 返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd205a](0xd205a.c) | `__gnu_cxx::new_allocator<std::vector<double,std::allocator<double>>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0xd209a](0xd209a.c) | `std::_Construct<std::vector<double,std::allocator<double>>,std::vector<double,std::allocator<double>>const&>` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0xd20c8](0xd20c8.c) | `std::fill_n<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
+| [0xd20c8](0xd20c8.c) | `std::fill_n<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 对 EditType 区间执行 fill\_n：取底层裸指针调用 \_\_fill\_n\_a，再用 \_\_niter\_wrap 返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd2100](0xd2100.c) | `__gnu_cxx::new_allocator<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd2140](0xd2140.c) | `std::_Construct<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>const&>` | 功能未能确认；可见对 vector 的调用。 | 待确认 | — |
+| [0xd2140](0xd2140.c) | `std::_Construct<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>const&>` | 在目标内存用拷贝构造创建 vector&lt;EditType&gt; 对象（operator new 分配并调用其拷贝构造函数）。 | 已确认（静态）、重点复核 | — |
 | [0xd216e](0xd216e.c) | `std::__niter_base<testing::internal::edit_distance::EditType*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd2184](0xd2184.c) | `std::__relocate_a_1<testing::internal::edit_distance::EditType,testing::internal::edit_distance::EditType>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd21c0](0xd21c0.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*>` | 功能未能确认。 | 待确认 | — |
+| [0xd2184](0xd2184.c) | `std::__relocate_a_1<testing::internal::edit_distance::EditType,testing::internal::edit_distance::EditType>` | 按元素字节数用 memmove 把 EditType 区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd21c0](0xd21c0.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::internal::edit_distance::EditType*>,testing::internal::edit_distance::EditType*>` | 对可平凡拷贝的 EditType 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;EditType\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd21e0](0xd21e0.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0xd2220](0xd2220.c) | `std::tuple<std::__cxx11::string_const&>::tuple` | 构造 tuple 对象。 | 已注释 | — |
 | [0xd2240](0xd2240.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::construct<std::pair<std::__cxx11::string_const,unsigned_int>,std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
@@ -6376,19 +6376,19 @@
 | [0xd22ba](0xd22ba.c) | `std::pair<std::__cxx11::string_const,unsigned_int>::~pair` | 析构 pair 对象。 | 已注释 | — |
 | [0xd22d4](0xd22d4.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::destroy<std::pair<std::__cxx11::string_const,unsigned_int>>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0xd22ec](0xd22ec.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,unsigned_int>>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0xd2306](0xd2306.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd2306](0xd2306.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_S_max_size` | 返回 vector&lt;unsigned int&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(unsigned int) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd233a](0xd233a.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd2350](0xd2350.c) | `__gnu_cxx::new_allocator<unsigned_int>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd238c](0xd238c.c) | `std::__relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>` | 功能未能确认。 | 待确认 | — |
+| [0xd238c](0xd238c.c) | `std::__relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>` | 取 vector&lt;unsigned int&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd23c6](0xd23c6.c) | `std::move_iterator<unsigned_int*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd23e4](0xd23e4.c) | `std::uninitialized_copy<std::move_iterator<unsigned_int*>,unsigned_int*>` | 功能未能确认。 | 待确认 | — |
+| [0xd23e4](0xd23e4.c) | `std::uninitialized_copy<std::move_iterator<unsigned_int*>,unsigned_int*>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 unsigned int 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd2408](0xd2408.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0xd2444](0xd2444.c) | `std::allocator_traits<std::allocator<testing::TestProperty>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd245c](0xd245c.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2478](0xd2478.c) | `std::__niter_base<testing::TestProperty*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd248e](0xd248e.c) | `std::__relocate_a_1<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 功能未能确认。 | 待确认 | — |
-| [0xd24da](0xd24da.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::TestProperty*>,testing::TestProperty*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xd2538](0xd2538.c) | `std::__uninitialized_copy<false>::__uninit_copy<char_const*const*,std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
+| [0xd248e](0xd248e.c) | `std::__relocate_a_1<testing::TestProperty*,testing::TestProperty*,std::allocator<testing::TestProperty>>` | 循环对 \[first,last) 内每个 TestProperty 调用 \_\_relocate\_object\_a&lt;TestProperty&gt; 搬到目标位置，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd24da](0xd24da.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::TestProperty*>,testing::TestProperty*>` | 循环构造：用 move\_iterator&lt;TestProperty\*&gt; 逐个 \_Construct 移动构造未初始化 TestProperty，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2538](0xd2538.c) | `std::__uninitialized_copy<false>::__uninit_copy<char_const*const*,std::__cxx11::string*>` | 循环调用 \_Construct&lt;string,const char\* const&amp;&gt; 把 C 字符串逐个构造为未初始化 string，返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd2578](0xd2578.c) | `std::_Head_base<1u,std::default_delete<testing::internal::GTestFlagSaver>,true>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd258e](0xd258e.c) | `std::_Head_base<0u,testing::internal::GTestFlagSaver*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd25a4](0xd25a4.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::GTestFlagSaver>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
@@ -6398,63 +6398,63 @@
 | [0xd2600](0xd2600.c) | `std::allocator_traits<std::allocator<testing::TestInfo*>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2618](0xd2618.c) | `__gnu_cxx::new_allocator<testing::TestInfo*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2630](0xd2630.c) | `std::__niter_base<testing::TestInfo**>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd2646](0xd2646.c) | `std::__relocate_a_1<testing::TestInfo*,testing::TestInfo*>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd2682](0xd2682.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestInfo**>,testing::TestInfo**>` | 功能未能确认。 | 待确认 | — |
-| [0xd26a2](0xd26a2.c) | `std::vector<int,std::allocator<int>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0xd2646](0xd2646.c) | `std::__relocate_a_1<testing::TestInfo*,testing::TestInfo*>` | 按元素字节数用 memmove 把 \[first,last) 内 TestInfo\* 元素按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2682](0xd2682.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestInfo**>,testing::TestInfo**>` | 对可平凡拷贝的 TestInfo\* 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;TestInfo\*\*&gt;）。 | 已确认（静态）、重点复核 | — |
+| [0xd26a2](0xd26a2.c) | `std::vector<int,std::allocator<int>>::_S_max_size` | 返回 vector&lt;int&gt; 的最大元素数：取 allocator max\_size 与 PTRDIFF\_MAX/sizeof(int) 的较小值。 | 已确认（静态）、重点复核 | — |
 | [0xd26d6](0xd26d6.c) | `std::_Vector_base<int,std::allocator<int>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd26ec](0xd26ec.c) | `__gnu_cxx::new_allocator<int>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0xd2728](0xd2728.c) | `std::__relocate_a<int*,int*,std::allocator<int>>` | 功能未能确认。 | 待确认 | — |
+| [0xd2728](0xd2728.c) | `std::__relocate_a<int*,int*,std::allocator<int>>` | 取 vector&lt;int&gt; 源/目标底层指针后调用 \_\_relocate\_a\_1，把 \[first,last) 重定位到目标区间并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd2762](0xd2762.c) | `std::move_iterator<int*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0xd2780](0xd2780.c) | `std::uninitialized_copy<std::move_iterator<int*>,int*>` | 功能未能确认。 | 待确认 | — |
+| [0xd2780](0xd2780.c) | `std::uninitialized_copy<std::move_iterator<int*>,int*>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把源迭代器区间搬到未初始化 int 存储并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd27a4](0xd27a4.c) | `std::allocator_traits<std::allocator<testing::TestEventListener*>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd27bc](0xd27bc.c) | `__gnu_cxx::new_allocator<testing::TestEventListener*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd27d4](0xd27d4.c) | `std::__niter_base<testing::TestEventListener**>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd27ea](0xd27ea.c) | `std::__relocate_a_1<testing::TestEventListener*,testing::TestEventListener*>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd2826](0xd2826.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**>` | 功能未能确认。 | 待确认 | — |
+| [0xd27ea](0xd27ea.c) | `std::__relocate_a_1<testing::TestEventListener*,testing::TestEventListener*>` | 按元素字节数用 memmove 把 TestEventListener\* 元素区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2826](0xd2826.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**>` | 对可平凡拷贝的 TestEventListener\* 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;TestEventListener\*\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd2846](0xd2846.c) | `std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<testing::TestEventListener*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd2880](0xd2880.c) | `std::allocator_traits<std::allocator<testing::Environment*>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2898](0xd2898.c) | `__gnu_cxx::new_allocator<testing::Environment*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd28b0](0xd28b0.c) | `std::__niter_base<testing::Environment**>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd28c6](0xd28c6.c) | `std::__relocate_a_1<testing::Environment*,testing::Environment*>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd2902](0xd2902.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::Environment**>,testing::Environment**>` | 功能未能确认。 | 待确认 | — |
+| [0xd28c6](0xd28c6.c) | `std::__relocate_a_1<testing::Environment*,testing::Environment*>` | 按元素字节数用 memmove 把 Environment\* 元素区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2902](0xd2902.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::Environment**>,testing::Environment**>` | 对可平凡拷贝的 Environment\* 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;Environment\*\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd2922](0xd2922.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd293a](0xd293a.c) | `__gnu_cxx::new_allocator<testing::internal::TraceInfo>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2952](0xd2952.c) | `std::__niter_base<testing::internal::TraceInfo*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd2968](0xd2968.c) | `std::__relocate_a_1<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 功能未能确认。 | 待确认 | — |
-| [0xd29b4](0xd29b4.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0xd2968](0xd2968.c) | `std::__relocate_a_1<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>` | 循环对 \[first,last) 内每个 TraceInfo 调用 \_\_relocate\_object\_a&lt;TraceInfo&gt; 搬到目标位置，返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd29b4](0xd29b4.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<testing::internal::TraceInfo*>,testing::internal::TraceInfo*>` | 循环构造：从 move\_iterator&lt;TraceInfo\*&gt; 区间逐个 \_Construct 移动构造未初始化 TraceInfo，返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd2a12](0xd2a12.c) | `std::__addressof<testing::internal::TraceInfo>` | 取得对象地址。 | 已注释 | — |
-| [0xd2a28](0xd2a28.c) | `std::_Destroy<testing::internal::TraceInfo>` | 功能未能确认；可见对 TraceInfo 的调用。 | 待确认 | — |
+| [0xd2a28](0xd2a28.c) | `std::_Destroy<testing::internal::TraceInfo>` | 调用 testing::internal::TraceInfo 的析构函数销毁单个对象。 | 已确认（静态）、重点复核 | — |
 | [0xd2a3e](0xd2a3e.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd2a56](0xd2a56.c) | `std::_Head_base<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd2a72](0xd2a72.c) | `std::_Tuple_impl<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd2a8c](0xd2a8c.c) | `std::__get_helper<1u,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd2a8c](0xd2a8c.c) | `std::__get_helper<1u,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolderFactory&gt; 的内部元组第 1 项取出 default\_delete&lt;ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolderFactory&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd2aa4](0xd2aa4.c) | `std::_Head_base<1u,std::default_delete<testing::internal::DeathTestFactory>,true>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd2aba](0xd2aba.c) | `std::_Head_base<0u,testing::internal::DeathTestFactory*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd2ad0](0xd2ad0.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::DeathTestFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xd2ae8](0xd2ae8.c) | `std::_Tuple_impl<1u,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_Tuple_impl` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd2b00](0xd2b00.c) | `std::_Head_base<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,false>::_Head_base` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd2b1c](0xd2b1c.c) | `std::_Tuple_impl<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd2b36](0xd2b36.c) | `std::__get_helper<1u,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd2b36](0xd2b36.c) | `std::__get_helper<1u,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt;::ValueHolderFactory&gt; 的内部元组第 1 项取出 default\_delete&lt;ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt;::ValueHolderFactory&gt; 删除器并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd2b4e](0xd2b4e.c) | `std::__copy_move_backward<true,true,std::random_access_iterator_tag>::__copy_move_b<testing::TestSuite*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd2b92](0xd2b92.c) | `std::allocator_traits<std::allocator<testing::TestSuite*>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2baa](0xd2baa.c) | `__gnu_cxx::new_allocator<testing::TestSuite*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd2bc2](0xd2bc2.c) | `std::__relocate_a_1<testing::TestSuite*,testing::TestSuite*>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd2bfe](0xd2bfe.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestSuite**>,testing::TestSuite**>` | 功能未能确认。 | 待确认 | — |
+| [0xd2bc2](0xd2bc2.c) | `std::__relocate_a_1<testing::TestSuite*,testing::TestSuite*>` | 按元素字节数用 memmove 把 TestSuite\* 元素区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2bfe](0xd2bfe.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<testing::TestSuite**>,testing::TestSuite**>` | 对可平凡拷贝的 TestSuite\* 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;TestSuite\*\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd2c1e](0xd2c1e.c) | `std::_Head_base<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,false>::_Head_base<testing::internal::MatcherBase<std::__cxx11::string_const&>const*>` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd2c40](0xd2c40.c) | `std::_Head_base<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,false>::_Head_base<testing::internal::MatcherBase<std::__cxx11::string>const*>` | 构造 \_Head\_base 对象。 | 已注释 | — |
-| [0xd2c62](0xd2c62.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd2c62](0xd2c62.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;vector&lt;TraceInfo&gt;&gt;::ValueHolderFactory&gt; 的内部元组第 0 项取出工厂指针并返回只读引用。 | 已确认（静态）、重点复核 | — |
 | [0xd2c7a](0xd2c7a.c) | `std::_Head_base<1u,std::default_delete<testing::internal::InternalRunDeathTestFlag>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd2c90](0xd2c90.c) | `std::_Head_base<1u,std::default_delete<testing::internal::StreamingListener::AbstractSocketWriter>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd2ca6](0xd2ca6.c) | `std::_Head_base<0u,testing::internal::StreamingListener::AbstractSocketWriter*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd2cbc](0xd2cbc.c) | `std::allocator_traits<std::allocator<char*>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd2cd4](0xd2cd4.c) | `__gnu_cxx::new_allocator<char*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd2cec](0xd2cec.c) | `std::__relocate_a_1<char*,char*>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd2d28](0xd2d28.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<char**>,char**>` | 功能未能确认。 | 待确认 | — |
+| [0xd2cec](0xd2cec.c) | `std::__relocate_a_1<char*,char*>` | 按元素字节数用 memmove 把 char\* 元素区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd2d28](0xd2d28.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<char**>,char**>` | 对可平凡拷贝的 char\* 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;char\*\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd2d48](0xd2d48.c) | `std::__copy_move_backward<true,true,std::random_access_iterator_tag>::__copy_move_b<char*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd2d8c](0xd2d8c.c) | `testing::internal::ComparisonBase<testing::internal::EqMatcher<std::__cxx11::string>,std::__cxx11::string,testing::internal::AnyEq>::Unwrap<std::__cxx11::string>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd2da2](0xd2da2.c) | `testing::internal::AnyEq::operator()` | AnyEq：执行函数调用运算。 | 已注释 | — |
-| [0xd2dc0](0xd2dc0.c) | `testing::internal::EqMatcher<std::__cxx11::string>::NegatedDesc` | 功能未能确认。 | 待确认 | — |
-| [0xd2dd8](0xd2dd8.c) | `testing::internal::EqMatcher<std::__cxx11::string>::Desc` | 功能未能确认。 | 待确认 | — |
+| [0xd2dc0](0xd2dc0.c) | `testing::internal::EqMatcher<std::__cxx11::string>::NegatedDesc` | 返回 EqMatcher&lt;string&gt; 的否定描述字符串 "isn't equal to"。 | 已确认（静态）、重点复核 | — |
+| [0xd2dd8](0xd2dd8.c) | `testing::internal::EqMatcher<std::__cxx11::string>::Desc` | 返回 EqMatcher&lt;string&gt; 的肯定描述字符串 "is equal to"。 | 已确认（静态）、重点复核 | — |
 | [0xd2df0](0xd2df0.c) | `std::forward<testing::internal::EqMatcher<std::__cxx11::string>const*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd2e06](0xd2e06.c) | `std::tuple<testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::tuple<testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xd2e38](0xd2e38.c) | `std::get<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
@@ -6462,7 +6462,7 @@
 | [0xd2e68](0xd2e68.c) | `std::tuple<testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::tuple<testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*,true>` | 构造 tuple 对象。 | 已注释 | — |
 | [0xd2e9a](0xd2e9a.c) | `std::get<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd2eb4](0xd2eb4.c) | `std::forward<testing::internal::MatcherBase<std::__cxx11::string>const*&&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xd2eca](0xd2eca.c) | `std::__relocate_object_a<testing::TestPartResult,testing::TestPartResult,std::allocator<testing::TestPartResult>>` | 功能未能确认。 | 待确认 | — |
+| [0xd2eca](0xd2eca.c) | `std::__relocate_object_a<testing::TestPartResult,testing::TestPartResult,std::allocator<testing::TestPartResult>>` | 对单个 TestPartResult 对象执行重定位：目标位置移动构造，再析构源对象。 | 已确认（静态）、重点复核 | — |
 | [0xd2f00](0xd2f00.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xd2f22](0xd2f22.c) | `std::move_iterator<testing::TestPartResult*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0xd2f44](0xd2f44.c) | `std::move_iterator<testing::TestPartResult*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -6480,16 +6480,16 @@
 | [0xd30d0](0xd30d0.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0xd30ea](0xd30ea.c) | `std::__addressof<std::__detail::_Hash_node_base*>` | 取得对象地址。 | 已注释 | — |
 | [0xd3100](0xd3100.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
-| [0xd312c](0xd312c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_insert_rval` | 功能未能确认；可见对 cbegin、begin 的调用。 | 待确认 | — |
+| [0xd312c](0xd312c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_insert_rval` | 在 vector&lt;string&gt; 指定位置插入右值 string：按位置决定是否扩容，或后移尾元素并 move\_backward 后在插入点赋值。 | 已确认（静态）、重点复核 | — |
 | [0xd3226](0xd3226.c) | `std::__detail::_Insert<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>,true>::insert` | \_Insert：插入元素。 | 已注释 | — |
-| [0xd3268](0xd3268.c) | `std::__detail::_Node_iterator_base<std::__cxx11::string,true>::_M_incr` | 功能未能确认；可见对 \_M\_next 的调用。 | 待确认 | — |
+| [0xd3268](0xd3268.c) | `std::__detail::_Node_iterator_base<std::__cxx11::string,true>::_M_incr` | 将 unordered\_set&lt;string&gt; 的结点迭代器前进到当前结点的下一个结点（更新结点指针）。 | 已确认（静态）、重点复核 | — |
 | [0xd3288](0xd3288.c) | `std::get<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
 | [0xd32a2](0xd32a2.c) | `std::__niter_base<double*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd32b8](0xd32b8.c) | `std::__fill_n_a<double*,unsigned_int,double>` | 功能未能确认。 | 待确认 | — |
+| [0xd32b8](0xd32b8.c) | `std::__fill_n_a<double*,unsigned_int,double>` | 循环把 double 区间 \[first, first+n) 赋值为给定值并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd32fe](0xd32fe.c) | `std::__niter_wrap<double*>` | 原样返回传入的 param\_2。 | 已注释 | — |
 | [0xd3316](0xd3316.c) | `std::forward<std::vector<double,std::allocator<double>>const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd332c](0xd332c.c) | `std::vector<double,std::allocator<double>>::vector` | 构造 vector 对象。 | 已注释 | — |
-| [0xd33a6](0xd33a6.c) | `std::__fill_n_a<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
+| [0xd33a6](0xd33a6.c) | `std::__fill_n_a<testing::internal::edit_distance::EditType*,unsigned_int,testing::internal::edit_distance::EditType>` | 循环把 EditType 区间 \[first, first+n) 赋值为给定值并返回尾指针。 | 已确认（静态）、重点复核 | — |
 | [0xd33e0](0xd33e0.c) | `std::__niter_wrap<testing::internal::edit_distance::EditType*>` | 原样返回传入的 param\_2。 | 已注释 | — |
 | [0xd33f8](0xd33f8.c) | `std::forward<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd340e](0xd340e.c) | `std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>::vector` | 构造 vector 对象。 | 已注释 | — |
@@ -6500,10 +6500,10 @@
 | [0xd352a](0xd352a.c) | `std::allocator_traits<std::allocator<unsigned_int>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd3542](0xd3542.c) | `__gnu_cxx::new_allocator<unsigned_int>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd355a](0xd355a.c) | `std::__niter_base<unsigned_int*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd3570](0xd3570.c) | `std::__relocate_a_1<unsigned_int,unsigned_int>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd35ac](0xd35ac.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<unsigned_int*>,unsigned_int*>` | 功能未能确认。 | 待确认 | — |
+| [0xd3570](0xd3570.c) | `std::__relocate_a_1<unsigned_int,unsigned_int>` | 按元素字节数用 memmove 把 unsigned int 区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd35ac](0xd35ac.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<unsigned_int*>,unsigned_int*>` | 对可平凡拷贝的 unsigned int 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;unsigned int\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd35cc](0xd35cc.c) | `__gnu_cxx::new_allocator<std::_List_node<std::pair<char,char_const*>>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd35e4](0xd35e4.c) | `std::__relocate_object_a<testing::TestProperty,testing::TestProperty,std::allocator<testing::TestProperty>>` | 功能未能确认。 | 待确认 | — |
+| [0xd35e4](0xd35e4.c) | `std::__relocate_object_a<testing::TestProperty,testing::TestProperty,std::allocator<testing::TestProperty>>` | 对单个 TestProperty 对象执行重定位：目标位置移动构造，再析构源对象。 | 已确认（静态）、重点复核 | — |
 | [0xd361a](0xd361a.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xd363c](0xd363c.c) | `std::move_iterator<testing::TestProperty*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0xd365e](0xd365e.c) | `std::move_iterator<testing::TestProperty*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -6516,11 +6516,11 @@
 | [0xd377c](0xd377c.c) | `std::allocator_traits<std::allocator<int>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd3794](0xd3794.c) | `__gnu_cxx::new_allocator<int>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0xd37ac](0xd37ac.c) | `std::__niter_base<int*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd37c2](0xd37c2.c) | `std::__relocate_a_1<int,int>` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0xd37fe](0xd37fe.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<int*>,int*>` | 功能未能确认。 | 待确认 | — |
+| [0xd37c2](0xd37c2.c) | `std::__relocate_a_1<int,int>` | 按元素字节数用 memmove 把 int 区间按位重定位到目标并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd37fe](0xd37fe.c) | `std::__uninitialized_copy<true>::__uninit_copy<std::move_iterator<int*>,int*>` | 对可平凡拷贝的 int 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 move\_iterator&lt;int\*&gt;）。 | 已确认（静态）、重点复核 | — |
 | [0xd381e](0xd381e.c) | `std::copy<std::move_iterator<testing::TestEventListener**>,testing::TestEventListener**>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
 | [0xd384e](0xd384e.c) | `std::copy<std::move_iterator<testing::Environment**>,testing::Environment**>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
-| [0xd387e](0xd387e.c) | `std::__relocate_object_a<testing::internal::TraceInfo,testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>` | 功能未能确认。 | 待确认 | — |
+| [0xd387e](0xd387e.c) | `std::__relocate_object_a<testing::internal::TraceInfo,testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>` | 对单个 TraceInfo 对象执行重定位：目标位置移动构造，再析构源对象。 | 已确认（静态）、重点复核 | — |
 | [0xd38b4](0xd38b4.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0xd38d6](0xd38d6.c) | `std::move_iterator<testing::internal::TraceInfo*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0xd38f8](0xd38f8.c) | `std::move_iterator<testing::internal::TraceInfo*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -6540,10 +6540,10 @@
 | [0xd3a88](0xd3a88.c) | `std::copy<std::move_iterator<char**>,char**>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
 | [0xd3ab8](0xd3ab8.c) | `std::_Tuple_impl<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::_Tuple_impl<testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*,void>` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd3af4](0xd3af4.c) | `std::_Tuple_impl<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd3b10](0xd3b10.c) | `std::__get_helper<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd3b10](0xd3b10.c) | `std::__get_helper<0u,testing::internal::MatcherBase<std::__cxx11::string_const&>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 从描述器二元组中取出第 0 项 MatcherBase&lt;const string&amp;&gt; const\* 指针并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd3b28](0xd3b28.c) | `std::_Tuple_impl<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::_Tuple_impl<testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*,void>` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd3b64](0xd3b64.c) | `std::_Tuple_impl<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd3b80](0xd3b80.c) | `std::__get_helper<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd3b80](0xd3b80.c) | `std::__get_helper<0u,testing::internal::MatcherBase<std::__cxx11::string>const*,testing::internal::EqMatcher<std::__cxx11::string>const*>` | 从描述器二元组中取出第 0 项 MatcherBase&lt;string&gt; const\* 指针并返回其引用。 | 已确认（静态）、重点复核 | — |
 | [0xd3b98](0xd3b98.c) | `std::move<testing::TestPartResult&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xd3bae](0xd3bae.c) | `std::allocator_traits<std::allocator<testing::TestPartResult>>::construct<testing::TestPartResult,testing::TestPartResult>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0xd3bd4](0xd3bd4.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
@@ -6555,20 +6555,20 @@
 | [0xd3ccc](0xd3ccc.c) | `std::move_iterator<std::__cxx11::string*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xd3ce4](0xd3ce4.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::cbegin` | vector：返回只读起始迭代器。 | 已注释 | — |
 | [0xd3d0c](0xd3d0c.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::cend` | vector：返回只读尾后迭代器。 | 已注释 | — |
-| [0xd3d34](0xd3d34.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator+` | 功能未能确认；可见对 \_\_normal\_iterator 的调用。 | 待确认 | — |
-| [0xd3d68](0xd3d68.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_insert_aux<std::__cxx11::string>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd3d34](0xd3d34.c) | `__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>::operator+` | 返回 vector&lt;string&gt; 迭代器前进 n 个元素后的新迭代器（底层 string\* 指针加 n\*0x18）。 | 已确认（静态）、重点复核 | — |
+| [0xd3d68](0xd3d68.c) | `std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>::_M_insert_aux<std::__cxx11::string>` | 在 vector&lt;string&gt; 非尾位置插入 string：先移动构造尾元素并扩展 finish，再 move\_backward 后移区间并赋值插入值。 | 已确认（静态）、重点复核 | — |
 | [0xd3de4](0xd3de4.c) | `std::__detail::_Insert_base<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_conjure_hashtable` | 原样返回传入的 this。 | 已注释 | — |
 | [0xd3dfa](0xd3dfa.c) | `std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_AllocNode` | 构造 \_AllocNode 对象。 | 已注释 | — |
-| [0xd3e18](0xd3e18.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>` | 功能未能确认。 | 待确认 | — |
-| [0xd3e4c](0xd3e4c.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
-| [0xd3e64](0xd3e64.c) | `__gnu_cxx::__alloc_traits<std::allocator<double>,double>::_S_select_on_copy` | 功能未能确认；可见对 select\_on\_container\_copy\_construction 的调用。 | 待确认 | — |
+| [0xd3e18](0xd3e18.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>` | 在 unordered\_set&lt;string&gt; 的迭代器提示处插入右值 string，转发到带提示的哈希表插入实现并返回结点迭代器。 | 已确认（静态）、重点复核 | — |
+| [0xd3e4c](0xd3e4c.c) | `std::__get_helper<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>` | 从 unique\_ptr&lt;ThreadLocal&lt;TestPartResultReporterInterface\*&gt;::ValueHolderFactory&gt; 的内部元组第 0 项取出工厂指针并返回只读引用。 | 已确认（静态）、重点复核 | — |
+| [0xd3e64](0xd3e64.c) | `__gnu_cxx::__alloc_traits<std::allocator<double>,double>::_S_select_on_copy` | 返回 allocator&lt;double&gt; 的副本（\_\_gnu\_cxx::\_\_alloc\_traits 的 select\_on\_copy 包装）。 | 已确认（静态）、重点复核 | — |
 | [0xd3e80](0xd3e80.c) | `std::_Vector_base<double,std::allocator<double>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0xd3e96](0xd3e96.c) | `std::vector<double,std::allocator<double>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
 | [0xd3ebe](0xd3ebe.c) | `std::vector<double,std::allocator<double>>::end` | vector：返回尾后迭代器。 | 已注释 | — |
-| [0xd3ee6](0xd3ee6.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*,double>` | 功能未能确认。 | 待确认 | — |
-| [0xd3f08](0xd3f08.c) | `__gnu_cxx::__alloc_traits<std::allocator<testing::internal::edit_distance::EditType>,testing::internal::edit_distance::EditType>::_S_select_on_copy` | 功能未能确认；可见对 select\_on\_container\_copy\_construction 的调用。 | 待确认 | — |
-| [0xd3f24](0xd3f24.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 功能未能确认。 | 待确认 | — |
-| [0xd3f46](0xd3f46.c) | `std::__miter_base<testing::internal::edit_distance::EditType*>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd3ee6](0xd3ee6.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*,double>` | 调用 uninitialized\_copy，把 vector&lt;double&gt; 的 const\_iterator 区间拷贝到未初始化 double 数组并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd3f08](0xd3f08.c) | `__gnu_cxx::__alloc_traits<std::allocator<testing::internal::edit_distance::EditType>,testing::internal::edit_distance::EditType>::_S_select_on_copy` | 返回 allocator&lt;EditType&gt; 的副本（\_\_gnu\_cxx::\_\_alloc\_traits 的 select\_on\_copy 包装）。 | 已确认（静态）、重点复核 | — |
+| [0xd3f24](0xd3f24.c) | `std::__uninitialized_copy_a<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>` | 调用 uninitialized\_copy，把 vector&lt;EditType&gt; 的 const\_iterator 区间拷贝到未初始化 EditType 数组并返回尾指针。 | 已确认（静态）、重点复核 | — |
+| [0xd3f46](0xd3f46.c) | `std::__miter_base<testing::internal::edit_distance::EditType*>` | 从 move\_iterator&lt;testing::internal::edit\_distance::EditType\*&gt; 取出底层 testing::internal::edit\_distance::EditType\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd3f68](0xd3f68.c) | `std::__copy_move_a2<true,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd3fae](0xd3fae.c) | `std::_Tuple_impl<0u,std::__cxx11::string_const&>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
 | [0xd3fc8](0xd3fc8.c) | `std::pair<std::__cxx11::string_const,unsigned_int>::pair<std::__cxx11::string_const&,0u>` | 构造 pair 对象。 | 已注释 | — |
@@ -6578,12 +6578,12 @@
 | [0xd406c](0xd406c.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0xd4098](0xd4098.c) | `std::forward<testing::TestProperty>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd40ae](0xd40ae.c) | `std::forward<char_const*const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0xd40c4](0xd40c4.c) | `std::__miter_base<testing::TestInfo**>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd40c4](0xd40c4.c) | `std::__miter_base<testing::TestInfo**>` | 从 move\_iterator&lt;testing::TestInfo\*\*&gt; 取出底层 testing::TestInfo\*\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd40e6](0xd40e6.c) | `std::__copy_move_a2<true,testing::TestInfo**,testing::TestInfo**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd412c](0xd412c.c) | `std::copy<std::move_iterator<int*>,int*>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
-| [0xd415c](0xd415c.c) | `std::__miter_base<testing::TestEventListener**>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd415c](0xd415c.c) | `std::__miter_base<testing::TestEventListener**>` | 从 move\_iterator&lt;testing::TestEventListener\*\*&gt; 取出底层 testing::TestEventListener\*\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd417e](0xd417e.c) | `std::__copy_move_a2<true,testing::TestEventListener**,testing::TestEventListener**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xd41c4](0xd41c4.c) | `std::__miter_base<testing::Environment**>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd41c4](0xd41c4.c) | `std::__miter_base<testing::Environment**>` | 从 move\_iterator&lt;testing::Environment\*\*&gt; 取出底层 testing::Environment\*\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd41e6](0xd41e6.c) | `std::__copy_move_a2<true,testing::Environment**,testing::Environment**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd422c](0xd422c.c) | `std::move<testing::internal::TraceInfo&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0xd4242](0xd4242.c) | `std::allocator_traits<std::allocator<testing::internal::TraceInfo>>::construct<testing::internal::TraceInfo,testing::internal::TraceInfo>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
@@ -6591,30 +6591,30 @@
 | [0xd4294](0xd4294.c) | `std::forward<testing::internal::TraceInfo>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd42aa](0xd42aa.c) | `std::_Head_base<1u,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd42c0](0xd42c0.c) | `std::_Head_base<1u,std::default_delete<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory>,true>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
-| [0xd42d6](0xd42d6.c) | `std::__miter_base<testing::TestSuite**>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd42d6](0xd42d6.c) | `std::__miter_base<testing::TestSuite**>` | 从 move\_iterator&lt;testing::TestSuite\*\*&gt; 取出底层 testing::TestSuite\*\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd42f8](0xd42f8.c) | `std::__copy_move_a2<true,testing::TestSuite**,testing::TestSuite**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd433e](0xd433e.c) | `std::_Head_base<0u,testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolderFactory*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
-| [0xd4354](0xd4354.c) | `std::__miter_base<char**>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd4354](0xd4354.c) | `std::__miter_base<char**>` | 从 move\_iterator&lt;char\*\*&gt; 取出底层 char\*\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd4376](0xd4376.c) | `std::__copy_move_a2<true,char**,char**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd43bc](0xd43bc.c) | `std::_Tuple_impl<1u,testing::internal::EqMatcher<std::__cxx11::string>const*>::_Tuple_impl<testing::internal::EqMatcher<std::__cxx11::string>const*>` | 构造 \_Tuple\_impl 对象。 | 已注释 | — |
 | [0xd43e2](0xd43e2.c) | `std::_Head_base<1u,testing::internal::EqMatcher<std::__cxx11::string>const*,false>::_Head_base<testing::internal::EqMatcher<std::__cxx11::string>const*>` | 构造 \_Head\_base 对象。 | 已注释 | — |
 | [0xd4404](0xd4404.c) | `__gnu_cxx::new_allocator<testing::TestPartResult>::construct<testing::TestPartResult,testing::TestPartResult>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xd4434](0xd4434.c) | `std::move_iterator<testing::TestPartResult*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xd444c](0xd444c.c) | `__gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::string>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd4468](0xd4468.c) | `std::move_backward<std::__cxx11::string*,std::__cxx11::string*>` | 功能未能确认。 | 待确认 | — |
-| [0xd4498](0xd4498.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>` | 功能未能确认；可见对 \_M\_extract、\_\_detail::\_Identity::operator 的调用。 | 待确认 | — |
+| [0xd4468](0xd4468.c) | `std::move_backward<std::__cxx11::string*,std::__cxx11::string*>` | 将 string 区间 \[first,last) 从尾部向前移动构造/赋值到以 result 结尾的目标区间。 | 已确认（静态）、重点复核 | — |
+| [0xd4498](0xd4498.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>` | 尝试向 unordered\_set&lt;string&gt; 插入右值 string：先计算哈希码和桶索引并查找已有键，不存在时分配结点插入，返回 pair(迭代器,是否插入)。 | 已确认（静态）、重点复核 | — |
 | [0xd4546](0xd4546.c) | `std::_Tuple_impl<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,std::default_delete<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory>>::_M_head` | \_Tuple\_impl：访问内部首部成员。 | 已注释 | — |
-| [0xd4560](0xd4560.c) | `std::allocator_traits<std::allocator<double>>::select_on_container_copy_construction` | 功能未能确认；可见对 allocator 的调用。 | 待确认 | — |
+| [0xd4560](0xd4560.c) | `std::allocator_traits<std::allocator<double>>::select_on_container_copy_construction` | 构造并返回 allocator&lt;double&gt; 的副本（allocator\_traits 的默认复制构造实现）。 | 已确认（静态）、重点复核 | — |
 | [0xd457a](0xd457a.c) | `__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0xd459a](0xd459a.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 功能未能确认。 | 待确认 | — |
-| [0xd45be](0xd45be.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::select_on_container_copy_construction` | 功能未能确认；可见对 allocator 的调用。 | 待确认 | — |
-| [0xd45d8](0xd45d8.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 功能未能确认。 | 待确认 | — |
+| [0xd459a](0xd459a.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把 vector&lt;double&gt; 的 const\_iterator 区间拷贝到未初始化 double 存储。 | 已确认（静态）、重点复核 | — |
+| [0xd45be](0xd45be.c) | `std::allocator_traits<std::allocator<testing::internal::edit_distance::EditType>>::select_on_container_copy_construction` | 构造并返回 allocator&lt;EditType&gt; 的副本（allocator\_traits 的默认复制构造实现）。 | 已确认（静态）、重点复核 | — |
+| [0xd45d8](0xd45d8.c) | `std::uninitialized_copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 转发到 \_\_uninitialized\_copy&lt;true&gt;::\_\_uninit\_copy，把 vector&lt;EditType&gt; 的 const\_iterator 区间拷贝到未初始化 EditType 存储。 | 已确认（静态）、重点复核 | — |
 | [0xd45fc](0xd45fc.c) | `std::move_iterator<testing::internal::edit_distance::EditType*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xd4614](0xd4614.c) | `std::__miter_base<testing::internal::edit_distance::EditType*>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd462a](0xd462a.c) | `std::__copy_move_a<true,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd464e](0xd464e.c) | `std::_Head_base<0u,std::__cxx11::string_const&,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
 | [0xd4666](0xd4666.c) | `std::get<0u,std::__cxx11::string_const&>` | 访问元组或类似对象中的指定元素。 | 已注释 | — |
-| [0xd4680](0xd4680.c) | `std::__miter_base<unsigned_int*>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd4680](0xd4680.c) | `std::__miter_base<unsigned_int*>` | 从 move\_iterator&lt;unsigned int\*&gt; 取出底层 unsigned int\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd46a2](0xd46a2.c) | `std::__copy_move_a2<true,unsigned_int*,unsigned_int*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd46e8](0xd46e8.c) | `__gnu_cxx::new_allocator<testing::TestProperty>::construct<testing::TestProperty,testing::TestProperty>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0xd4718](0xd4718.c) | `std::move_iterator<testing::TestProperty*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
@@ -6622,7 +6622,7 @@
 | [0xd4748](0xd4748.c) | `std::__miter_base<testing::TestInfo**>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd475e](0xd475e.c) | `std::__copy_move_a<true,testing::TestInfo**,testing::TestInfo**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd4782](0xd4782.c) | `std::__niter_wrap<testing::TestInfo**>` | 原样返回传入的 param\_2。 | 已注释 | — |
-| [0xd479a](0xd479a.c) | `std::__miter_base<int*>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd479a](0xd479a.c) | `std::__miter_base<int*>` | 从 move\_iterator&lt;int\*&gt; 取出底层 int\* 指针并再次调用 \_\_miter\_base，返回用于迭代器分派的基础指针。 | 已确认（静态）、重点复核 | — |
 | [0xd47bc](0xd47bc.c) | `std::__copy_move_a2<true,int*,int*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd4802](0xd4802.c) | `std::move_iterator<testing::TestEventListener**>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xd481a](0xd481a.c) | `std::__miter_base<testing::TestEventListener**>` | 原样返回传入的 param\_1。 | 已注释 | — |
@@ -6639,17 +6639,17 @@
 | [0xd494e](0xd494e.c) | `std::__copy_move_a<true,char**,char**>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd4972](0xd4972.c) | `std::__miter_base<std::__cxx11::string*>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd4988](0xd4988.c) | `std::__copy_move_backward_a2<true,std::__cxx11::string*,std::__cxx11::string*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xd49ce](0xd49ce.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_extract` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
-| [0xd49e6](0xd49e6.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_find_node` | 功能未能确认；可见对 \_M\_find\_before\_node 的调用。 | 待确认 | — |
+| [0xd49ce](0xd49ce.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_extract` | 读取 unordered\_set&lt;string&gt; 的 \_Identity 键提取器（非 const 版本）。 | 已确认（静态）、重点复核 | — |
+| [0xd49e6](0xd49e6.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_find_node` | 在 unordered\_set&lt;string&gt; 中按哈希码与桶索引查找目标键结点：调用 \_M\_find\_before\_node 找到前驱后返回其后继结点。 | 已确认（静态）、重点复核 | — |
 | [0xd4a18](0xd4a18.c) | `std::make_pair<std::__detail::_Node_iterator<std::__cxx11::string,true,true>,bool>` | 由两个实参构造 pair 对象。 | 已注释 | — |
 | [0xd4a46](0xd4a46.c) | `std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::operator()` | \_AllocNode：执行函数调用运算。 | 已注释 | — |
-| [0xd4a6e](0xd4a6e.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert_unique_node` | 功能未能确认；可见对 \_\_detail::\_Prime\_rehash\_policy::\_M\_state、std::\_\_detail::\_Prime\_rehash\_policy::\_M\_need\_rehash 的调用。 | 待确认 | — |
+| [0xd4a6e](0xd4a6e.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert_unique_node` | 向 unordered\_set&lt;string&gt; 插入唯一结点：按需重哈希、更新结点哈希码、挂入对应桶并递增元素计数，返回结点迭代器。 | 已确认（静态）、重点复核 | — |
 | [0xd4b1a](0xd4b1a.c) | `std::pair<std::__detail::_Node_iterator<std::__cxx11::string,true,true>,bool>::pair<std::__detail::_Node_iterator<std::__cxx11::string,true,true>,bool,true>` | 构造 pair 对象。 | 已注释 | — |
 | [0xd4b4c](0xd4b4c.c) | `std::_Head_base<0u,testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolderFactory*,false>::_M_head` | \_Head\_base：访问内部首部成员。 | 已注释 | — |
-| [0xd4b62](0xd4b62.c) | `std::__uninitialized_copy<true>::__uninit_copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 功能未能确认。 | 待确认 | — |
-| [0xd4b82](0xd4b82.c) | `std::__uninitialized_copy<true>::__uninit_copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 功能未能确认。 | 待确认 | — |
+| [0xd4b62](0xd4b62.c) | `std::__uninitialized_copy<true>::__uninit_copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 对可平凡拷贝的 double 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 vector&lt;double&gt; 的 const\_iterator）。 | 已确认（静态）、重点复核 | — |
+| [0xd4b82](0xd4b82.c) | `std::__uninitialized_copy<true>::__uninit_copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 对可平凡拷贝的 EditType 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 vector&lt;EditType&gt; 的 const\_iterator）。 | 已确认（静态）、重点复核 | — |
 | [0xd4ba2](0xd4ba2.c) | `std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<testing::internal::edit_distance::EditType>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xd4bdc](0xd4bdc.c) | `std::__get_helper<0u,std::__cxx11::string_const&>` | 功能未能确认；可见对 \_M\_head 的调用。 | 待确认 | — |
+| [0xd4bdc](0xd4bdc.c) | `std::__get_helper<0u,std::__cxx11::string_const&>` | 从 std::tuple 的第 0 项取出 const string 引用并返回。 | 已确认（静态）、重点复核 | — |
 | [0xd4bf4](0xd4bf4.c) | `std::move_iterator<unsigned_int*>::base` | 返回表达式 \*(undefined4 \*)this 的值。 | 已注释 | — |
 | [0xd4c0c](0xd4c0c.c) | `std::__miter_base<unsigned_int*>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd4c22](0xd4c22.c) | `std::__copy_move_a<true,unsigned_int*,unsigned_int*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
@@ -6665,14 +6665,14 @@
 | [0xd4db0](0xd4db0.c) | `std::__copy_move_backward_a<true,std::__cxx11::string*,std::__cxx11::string*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd4dd4](0xd4dd4.c) | `std::__niter_wrap<std::__cxx11::string*>` | 原样返回传入的 param\_2。 | 已注释 | — |
 | [0xd4dec](0xd4dec.c) | `std::__detail::_Hashtable_ebo_helper<0,std::__detail::_Identity,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0xd4e02](0xd4e02.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_find_before_node` | 功能未能确认；可见对 \_M\_equals、\_M\_next 的调用。 | 待确认 | — |
+| [0xd4e02](0xd4e02.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_find_before_node` | 在 unordered\_set&lt;string&gt; 指定桶中按哈希码和键比较查找目标结点的前驱结点，桶为空时返回空指针。 | 已确认（静态）、重点复核 | — |
 | [0xd4e88](0xd4e88.c) | `std::forward<std::__detail::_Node_iterator<std::__cxx11::string,true,true>>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0xd4e9e](0xd4e9e.c) | `std::__detail::_Hash_node_value_base<std::__cxx11::string>::_Hash_node_value_base` | 构造 \_Hash\_node\_value\_base 对象。 | 已注释 | — |
 | [0xd4eb8](0xd4eb8.c) | `std::__detail::_Hash_node<std::__cxx11::string,true>::_Hash_node` | 构造 \_Hash\_node 对象。 | 已注释 | — |
-| [0xd4ed2](0xd4ed2.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_allocate_node<std::__cxx11::string>` | 功能未能确认；可见对 \_M\_node\_allocator、allocate 的调用。 | 待确认 | — |
+| [0xd4ed2](0xd4ed2.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_allocate_node<std::__cxx11::string>` | 为 unordered\_set&lt;string&gt; 分配一个哈希结点并在结点值区移动构造 string。 | 已确认（静态）、重点复核 | — |
 | [0xd4f36](0xd4f36.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_rehash` | 将调用转交给 \_M\_rehash\_aux。 | 已注释 | — |
 | [0xd4f54](0xd4f54.c) | `std::__detail::_Hash_code_base<std::__cxx11::string,std::__cxx11::string,std::__detail::_Identity,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,true>::_M_store_code` | 将 param\_2 写入 param\_1 偏移 0x1c 处的字段。 | 已注释 | — |
-| [0xd4f72](0xd4f72.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert_bucket_begin` | 功能未能确认；可见对 \_M\_next、\_M\_bucket\_index 的调用。 | 待确认 | — |
+| [0xd4f72](0xd4f72.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_insert_bucket_begin` | 把新结点挂入 unordered\_set&lt;string&gt; 的指定桶：处理桶为空的头插与桶非空时插入桶首结点之前，并更新首结点指针与桶指针。 | 已确认（静态）、重点复核 | — |
 | [0xd4ffe](0xd4ffe.c) | `std::copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
 | [0xd502e](0xd502e.c) | `std::copy<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
 | [0xd505e](0xd505e.c) | `std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<unsigned_int>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
@@ -6681,20 +6681,20 @@
 | [0xd5128](0xd5128.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0xd5146](0xd5146.c) | `std::__to_address<std::__detail::_Hash_node<std::__cxx11::string,true>>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd515c](0xd515c.c) | `std::allocator_traits<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::construct<std::__cxx11::string,std::__cxx11::string>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
-| [0xd5182](0xd5182.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_rehash_aux` | 功能未能确认；可见对 \_M\_allocate\_buckets、\_M\_begin 的调用。 | 待确认 | — |
+| [0xd5182](0xd5182.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_rehash_aux` | 重建 unordered\_set&lt;string&gt; 的桶数组：先分配新桶并清零，再遍历现有结点按新桶数重新计算桶索引并重建链表头。 | 已确认（静态）、重点复核 | — |
 | [0xd5246](0xd5246.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd525c](0xd525c.c) | `std::__copy_move_a2<false,__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd52a2](0xd52a2.c) | `std::__miter_base<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0xd52b8](0xd52b8.c) | `std::__copy_move_a2<false,__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd52fe](0xd52fe.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0xd533a](0xd533a.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::construct<std::__cxx11::string,std::__cxx11::string>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
-| [0xd536a](0xd536a.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_allocate_buckets` | 功能未能确认；可见对 \_M\_allocate\_buckets 的调用。 | 待确认 | — |
-| [0xd53a4](0xd53a4.c) | `std::__niter_base<double_const*,std::vector<double,std::allocator<double>>>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd536a](0xd536a.c) | `std::_Hashtable<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>,std::__detail::_Identity,std::equal_to<std::__cxx11::string>,std::hash<std::__cxx11::string>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,true,true>>::_M_allocate_buckets` | 为 unordered\_set&lt;string&gt; 准备桶数组：桶数为 1 时使用内嵌的 \_M\_single\_bucket，否则调用 Hashtable\_alloc::\_M\_allocate\_buckets，并写回 \_M\_buckets 指针。 | 已确认（静态）、重点复核 | — |
+| [0xd53a4](0xd53a4.c) | `std::__niter_base<double_const*,std::vector<double,std::allocator<double>>>` | 通过 \_\_normal\_iterator&lt;const double\*&gt;::base 取出 vector&lt;double&gt; 的 const\_iterator 底层裸指针。 | 已确认（静态）、重点复核 | — |
 | [0xd53c0](0xd53c0.c) | `std::__copy_move_a<false,double_const*,double*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
-| [0xd53e4](0xd53e4.c) | `std::__niter_base<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0xd53e4](0xd53e4.c) | `std::__niter_base<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>` | 通过 \_\_normal\_iterator&lt;const EditType\*&gt;::base 取出 vector&lt;EditType&gt; 的 const\_iterator 底层裸指针。 | 已确认（静态）、重点复核 | — |
 | [0xd5400](0xd5400.c) | `std::__copy_move_a<false,testing::internal::edit_distance::EditType_const*,testing::internal::edit_distance::EditType*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd5424](0xd5424.c) | `__gnu_cxx::new_allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
-| [0xd543c](0xd543c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_allocate_buckets` | 功能未能确认；可见对 \_M\_node\_allocator、allocate 的调用。 | 待确认 | — |
+| [0xd543c](0xd543c.c) | `std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>::_M_allocate_buckets` | 按桶数分配并清零 unordered\_set&lt;string&gt; 的桶指针数组：allocator 分配后 memset 0 并返回首地址。 | 已确认（静态）、重点复核 | — |
 | [0xd5496](0xd5496.c) | `__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>::base` | 原样返回传入的 this。 | 已注释 | — |
 | [0xd54ac](0xd54ac.c) | `std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<double>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0xd54e6](0xd54e6.c) | `std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<testing::internal::edit_distance::EditType>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
@@ -6734,9 +6734,9 @@
 | [0xd5a8c](0xd5a8c.c) | `testing::Matcher<std::__cxx11::string_const&>::~Matcher` | 析构 Matcher 对象。 | 已注释 | — |
 | [0xd5aaa](0xd5aaa.c) | `testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::DefaultValueHolderFactory::MakeNewHolder` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0xd5acc](0xd5acc.c) | `testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::InstanceValueHolderFactory::MakeNewHolder` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0xd5af4](0xd5af4.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeTo` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xd5b6c](0xd5b6c.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeNegationTo` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
-| [0xd5be4](0xd5be4.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeNegationTo` | 功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。 | 待确认 | — |
+| [0xd5af4](0xd5af4.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeTo` | MatcherBase&lt;string&gt; 的肯定描述分发：检查 vtable\_ 非空（否则记 GTest 日志），再调用虚表描述函数输出到 ostream。 | 已确认（静态）、重点复核 | — |
+| [0xd5b6c](0xd5b6c.c) | `testing::internal::MatcherBase<std::__cxx11::string>::DescribeNegationTo` | MatcherBase&lt;string&gt; 的否定描述分发：检查 vtable\_ 非空（否则记 GTest 日志），再以否定标志调用虚表描述函数。 | 已确认（静态）、重点复核 | — |
+| [0xd5be4](0xd5be4.c) | `testing::internal::MatcherBase<std::__cxx11::string_const&>::DescribeNegationTo` | MatcherBase&lt;const string&amp;&gt; 的否定描述分发：检查 vtable\_ 非空后以否定标志调用虚表描述函数。 | 已确认（静态）、重点复核 | — |
 | [0xd5c5c](0xd5c5c.c) | `testing::internal::ThreadLocalValueHolderBase::ThreadLocalValueHolderBase` | 构造 ThreadLocalValueHolderBase 对象。 | 已注释 | — |
 | [0xd5c8c](0xd5c8c.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_Vector_impl::~_Vector_impl` | 析构 \_Vector\_impl 对象。 | 已注释 | — |
 | [0xd5ca4](0xd5ca4.c) | `std::_Vector_base<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>::_Vector_base` | 构造 \_Vector\_base 对象。 | 已注释 | — |
@@ -6760,7 +6760,7 @@
 | [0xd5f58](0xd5f58.c) | `Aws::Testing::InitPlatformTest` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xd5f6c](0xd5f6c.c) | `Aws::Testing::ShutdownPlatformTest` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xd5f80](0xd5f80.c) | `Aws::Testing::GetDefaultWriteFolder` | 返回表达式 &amp;DAT\_000db334 的值。 | 已注释 | — |
-| [0xd5f98](0xd5f98.c) | `FUN_000d5f98` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0xd5f98](0xd5f98.c) | `FUN_000d5f98` | 全局 iostream 初始化构造函数：校验参数为 (1,0xffff) 后构造 ios\_base::Init 对象并注册 \_\_aeabi\_atexit 析构回调。 | 已确认（静态）、重点复核 | — |
 | [0xd5ff4](0xd5ff4.c) | `_INIT_5` | 将调用转交给 FUN\_000d5f98。 | 已注释 | — |
-| [0xd6004](0xd6004.c) | `FUN_000d6004` | 功能未能确认；可见调用方 testing::internal::posix::Stat。 | 待确认 | — |
+| [0xd6004](0xd6004.c) | `FUN_000d6004` | \_\_xstat 的 Thumb 跳板包装：把参数重排为 r0=3、r1=原 r0、r2=原 r1 后跳到 0x86d60 的 PLT 项。 | 已确认（静态）、重点复核 | — |
 | [0xd6010](0xd6010.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

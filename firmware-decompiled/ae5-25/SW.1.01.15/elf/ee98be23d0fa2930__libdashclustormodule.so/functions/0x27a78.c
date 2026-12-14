@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 std::vector<int> 适配为 Qt 顺序可迭代对象：填充 0x38 字节 QSequentialIterableImpl 的类型信息与函数指针表。
 // 名称：convert
 // 地址：0x27a78
 // 组件：libdashclustormodule.so

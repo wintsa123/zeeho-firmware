@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bt_tags_for_each_part_0 的调用。
+// 功能：遍历 tag set 中所有忙碌请求：对每个硬件队列的 tags 调用 bt_tags_for_each，把请求交给回调函数处理。
 // 名称：blk_mq_tagset_busy_iter
 // 地址：0xc052295c
 // 组件：Linux

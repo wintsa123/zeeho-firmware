@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0x1f 按位与的结果是否为零。
+// 功能：实现 _txgapk_txgap_compenstion_8821c：处理相关业务逻辑；操作全局量 LAB_000fe3fc、LAB_000fe40e，根据条件分支处理，读写参数对象字段，使用常量 0xffffc。
 // 名称：_txgapk_txgap_compenstion_8821c
 // 地址：0xfe3e0
 // 组件：8821cs.ko

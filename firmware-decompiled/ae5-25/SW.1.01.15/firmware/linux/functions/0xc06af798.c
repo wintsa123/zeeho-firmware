@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_mc_check 的调用。
+// 功能：查找匹配的 RAWv6 socket：按协议、本地/远端地址、设备与组播条件遍历 raw 哈希链表。
 // 名称：__raw_v6_lookup.constprop.0
 // 地址：0xc06af798
 // 组件：Linux

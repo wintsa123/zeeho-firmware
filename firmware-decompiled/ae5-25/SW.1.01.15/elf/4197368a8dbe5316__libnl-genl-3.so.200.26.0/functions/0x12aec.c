@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、genlmsg_valid_hdr 的调用。
+// 功能：实现 genl_handle_msg：解析输入并执行相应处理流程；调用 nlmsg_hdr、genlmsg_valid_hdr、nlmsg_get_src、FUN_0001282c，操作全局量 DAT_000242f8，根据条件分支处理，包含循环遍历。
 // 名称：genl_handle_msg
 // 地址：0x12aec
 // 组件：libnl-genl-3.so.200.26.0

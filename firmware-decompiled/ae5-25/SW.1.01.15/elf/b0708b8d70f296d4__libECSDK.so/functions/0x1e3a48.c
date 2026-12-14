@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_value、ASN1_INTEGER_get 的调用。
+// 功能：实现 X509_chain_check_suiteb：检查条件或比较数据并返回判断结果；调用 sk_value、ASN1_INTEGER_get、X509_get_pubkey、EC_KEY_get0_group、EVP_PKEY_free，操作全局量 LAB_001e3a76、LAB_001e3b68，根据条件分支处理，包含循环遍历。
 // 名称：X509_chain_check_suiteb
 // 地址：0x1e3a48
 // 组件：libECSDK.so

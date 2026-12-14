@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 _M_assign：设置、写入或发送数据；调用 std::string::_M_assign、memset，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_assign
 // 地址：0x287904
 // 组件：libECSDK.so

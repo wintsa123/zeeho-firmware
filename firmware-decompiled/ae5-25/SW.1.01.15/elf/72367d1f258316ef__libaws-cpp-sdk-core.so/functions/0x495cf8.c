@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：加载系统根证书到配置的信任库
 // 名称：s2n_config_load_system_certs
 // 地址：0x495cf8
 // 组件：libaws-cpp-sdk-core.so

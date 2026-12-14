@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：将ping socket加入ping哈希表：按地址/端口计算hash并插入对应hlist。
 // 名称：ping_hash
 // 地址：0xc0681dc0
 // 组件：Linux

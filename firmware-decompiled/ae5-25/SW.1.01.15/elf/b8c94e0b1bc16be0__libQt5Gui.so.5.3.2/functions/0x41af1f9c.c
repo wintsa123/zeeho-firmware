@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、QByteArray::QByteArray 的调用。
+// 功能：实现 save：设置、写入或发送数据；调用 QImage::save、isNull、QByteArray::QByteArray、QImageWriter::QImageWriter、FUN_41adc2cc，根据条件分支处理，返回处理结果。
 // 名称：save
 // 地址：0x41af1f9c
 // 组件：libQt5Gui.so.5.3.2

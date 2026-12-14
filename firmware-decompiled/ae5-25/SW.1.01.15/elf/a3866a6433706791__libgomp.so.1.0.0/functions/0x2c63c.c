@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_00019d80、pthread_setspecific、ExclusiveAccess、hasExclusiveAccess，使用字符串 "cached_base_dev"，并访问全局量 DAT_00042408，根据条件分支处理。
 // 名称：FUN_0002c63c
 // 地址：0x2c63c
 // 组件：libgomp.so.1.0.0

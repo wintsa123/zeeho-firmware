@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、AEvent::AEvent 的调用。
+// 功能：构造 0x500 统计事件，将两段字符串作为 key/value 写入并发送。
 // 名称：uploadStatistics
 // 地址：0x4dfc0
 // 组件：libECSDKFramework.so

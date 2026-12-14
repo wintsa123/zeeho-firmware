@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：QWeakPointer<QObject>::assign：为空时置空，否则通过 QtSharedPointer::ExternalRefCountData::getAndRef 取得带引用的控制块；与当前不同则对旧控制块解引用（归零释放）并写入新的控制块与指针。
 // 名称：assign<QObject>
 // 地址：0x3f4c2
 // 组件：libdashclustormodule.so

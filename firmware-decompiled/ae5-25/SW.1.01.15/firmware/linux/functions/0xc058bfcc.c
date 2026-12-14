@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、LZCOUNT 的调用。
+// 功能：为物理连续页面创建 vmalloc 映射：构造 page 指针数组后调用 dma_common_pages_remap。
 // 名称：dma_common_contiguous_remap
 // 地址：0xc058bfcc
 // 组件：Linux

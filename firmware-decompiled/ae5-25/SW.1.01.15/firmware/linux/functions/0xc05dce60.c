@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：IAP 字符设备读：打印 iap_read 日志并关中断，若完成请求链表为空则检查非阻塞标志 0x800 返回 -EAGAIN，否则在等待队列上睡眠等待完成请求；取完成请求把数据 arm_copy_to_user 给调用者，重新 usb_ep_queue 提交接收请求并唤醒写等待。
 // 名称：iap_read
 // 地址：0xc05dce60
 // 组件：Linux

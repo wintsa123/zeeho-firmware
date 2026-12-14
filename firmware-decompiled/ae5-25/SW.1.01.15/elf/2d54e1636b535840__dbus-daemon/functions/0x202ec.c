@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002f4dc、FUN_0002f9b4、FUN_0002b244、FUN_000305a8，使用字符串 "dbus_connection_free_preallocated_send"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_000202ec
 // 地址：0x202ec
 // 组件：dbus-daemon

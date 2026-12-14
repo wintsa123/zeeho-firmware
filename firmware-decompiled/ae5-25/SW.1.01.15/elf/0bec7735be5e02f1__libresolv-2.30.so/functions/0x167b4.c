@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ns_msg_getflag：处理相关业务逻辑；操作全局量 DAT_0001accc、DAT_0001acd0，返回处理结果。
 // 名称：ns_msg_getflag
 // 地址：0x167b4
 // 组件：libresolv-2.30.so

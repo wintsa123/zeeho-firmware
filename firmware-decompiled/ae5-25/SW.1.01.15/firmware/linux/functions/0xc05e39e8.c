@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示绑定模式：manual_bind 为真返回 "manual"，否则返回 "auto"。
 // 名称：bind_mode_show
 // 地址：0xc05e39e8
 // 组件：Linux

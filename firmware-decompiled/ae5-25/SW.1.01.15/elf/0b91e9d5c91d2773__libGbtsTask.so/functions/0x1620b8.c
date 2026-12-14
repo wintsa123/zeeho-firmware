@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilUpdateDescriptionHeader：设置、写入或发送数据；调用 CsrPmemFree、__stack_chk_fail、FUN_0015c830，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ObexUtilUpdateDescriptionHeader
 // 地址：0x1620b8
 // 组件：libGbtsTask.so

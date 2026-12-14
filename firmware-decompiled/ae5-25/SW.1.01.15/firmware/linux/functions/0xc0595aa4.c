@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的附加路径（scsi_attach_vpd），调用 __kmalloc、scsi_vpd_inquiry、mutex_lock。
+// 功能：读取并缓存设备 VPD 页（如设备标识、块限制、字符集等），分配/替换 sdev 的 VPD 缓冲。
 // 名称：scsi_attach_vpd
 // 地址：0xc0595aa4
 // 组件：Linux

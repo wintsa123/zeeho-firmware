@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：QSharedPointer<ImplicitSource>::reset：为传入对象新建 0x10 字节控制块（强/弱计数 1，注册 deleter），替换当前指针并释放旧共享指针。
 // 名称：reset
 // 地址：0x2c108
 // 组件：libbluetoothmodule.so

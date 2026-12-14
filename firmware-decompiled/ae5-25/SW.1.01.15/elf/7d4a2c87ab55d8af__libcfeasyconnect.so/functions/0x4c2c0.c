@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::callOutgoing：输出调试日志后，选取非空号码字符串调用 ShowPhone(this,4,号码,"") 显示去电界面。
 // 名称：callOutgoing
 // 地址：0x4c2c0
 // 组件：libcfeasyconnect.so

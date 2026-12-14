@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoi 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 atoi、FUN_000c3f24、FUN_000204c8、channel，使用字符串 "DPP: URI channel-list: opclass=%d channel=%d …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002c048
 // 地址：0x2c048
 // 组件：wpa_supplicant

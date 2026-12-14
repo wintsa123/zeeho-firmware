@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::supportedDropActions 的调用。
+// 功能：实现 supportedDropActions：处理相关业务逻辑；调用 QListWidget::supportedDropActions、FUN_4194af5c、QAbstractItemModel::supportedDropActions，返回处理结果。
 // 名称：supportedDropActions
 // 地址：0x4194ae0c
 // 组件：libQt5Widgets.so.5.3.2

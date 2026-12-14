@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：带分配器的未初始化拷贝：把源区间（元素 Aws::Endpoint::EndpointParameter，可能是 move_iterator）逐元素用 Aws::Endpoint::EndpointParameter 构造到目标 Aws::Endpoint::EndpointParameter* 指向的存储，返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::Endpoint::EndpointParameter*>,Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter>
 // 地址：0x3cddce
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_copy、av_opt_set_dict 的调用。
+// 功能：实现 avformat_write_header：设置、写入或发送数据；调用 av_dict_copy、av_opt_set_dict、av_opt_set_dict2、av_log、avpriv_set_pts_info，使用字符串 "Using AVStream.codec.time_base as a timebase …"，并访问全局量 LAB_000684c8，根据条件分支处理。
 // 名称：avformat_write_header
 // 地址：0x68218
 // 组件：libavformat.so.56.15.102

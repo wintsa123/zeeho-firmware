@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_find_obj、kobject_put 的调用。
+// 功能：为驱动模块建立 sysfs 关联：在 module/drivers 下创建 kobject 并建立驱动到模块的符号链接。
 // 名称：module_add_driver
 // 地址：0xc058c338
 // 组件：Linux

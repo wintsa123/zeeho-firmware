@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _NFA_base::_M_sub_count、_M_resize 的调用。
+// 功能：实现 __regex_algo_impl<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::allocator<s…：处理相关业务逻辑；调用 _NFA_base::_M_sub_count、_M_resize、begin、end、flags，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__regex_algo_impl<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>,char,std::__cxx11::regex_traits<char>,(std::__detail::_RegexExecutorPolicy)0,true>
 // 地址：0x23060c
 // 组件：libalibabacloud-oss-cpp-sdk.so

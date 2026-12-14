@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_close_input、avformat_alloc_context 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_close_input、avformat_alloc_context、FUN_0009d068、avformat_open_input、avformat_find_stream_info，使用字符串 "Impossible to open \'%s\' "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033f8c
 // 地址：0x33f8c
 // 组件：libavformat.so.56.15.102

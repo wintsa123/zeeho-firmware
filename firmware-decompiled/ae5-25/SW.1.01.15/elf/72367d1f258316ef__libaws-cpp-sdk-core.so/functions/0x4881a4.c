@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用 IANA 查表函数把扩展编号转换为内部 ID，未知编号时记录错误并失败
 // 名称：FUN_004881a4
 // 地址：0x4881a4
 // 组件：libaws-cpp-sdk-core.so

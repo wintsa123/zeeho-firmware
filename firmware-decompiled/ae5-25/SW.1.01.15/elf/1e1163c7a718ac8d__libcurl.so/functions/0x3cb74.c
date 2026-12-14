@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003caec、FUN_00020dc4、FUN_0001ce28、FUN_0003ff0c、FUN_0003e6d8，使用字符串 "server response timeout"，并访问全局量 LAB_0003cc00，根据条件分支处理。
 // 名称：FUN_0003cb74
 // 地址：0x3cb74
 // 组件：libcurl.so

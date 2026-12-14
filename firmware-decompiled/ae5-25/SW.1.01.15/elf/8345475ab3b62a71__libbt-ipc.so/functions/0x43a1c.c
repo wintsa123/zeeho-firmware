@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：替换 cJSON 数组中指定索引的元素：更新链表指针、摘除旧节点并释放。
 // 名称：cJSON_ReplaceItemInArray
 // 地址：0x43a1c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、disableIRQinterrupts 的调用。
+// 功能：关闭 hidraw 文件：从 hidraw_dev 打开链表移除并释放 hidraw_list，递减打开计数，归零后调用 drop_ref。
 // 名称：hidraw_release
 // 地址：0xc060ce54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mark_buffer_dirty_inode 的调用。
+// 功能：写回 FAT16 表项：把簇值写入缓冲并 mark_buffer_dirty_inode。
 // 名称：fat16_ent_put
 // 地址：0xc04d821c
 // 组件：Linux

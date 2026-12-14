@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_usual_ignore_device、usb_stor_probe1 的调用。
+// 功能：usb-storage 驱动 probe：检查 usb_usual_ignore_device 忽略表，选择协议/quirks 模板后调用 usb_stor_probe1/probe2，被忽略时返回 -ENODEV。
 // 名称：storage_probe
 // 地址：0xc05ce1c0
 // 组件：Linux

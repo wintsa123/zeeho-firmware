@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_null 的调用。
+// 功能：释放 IRQ 的入口：描述符不存在时告警，否则调用 __free_irq 释放 handler 并清理 action
 // 名称：free_irq
 // 地址：0xc043f55c
 // 组件：Linux

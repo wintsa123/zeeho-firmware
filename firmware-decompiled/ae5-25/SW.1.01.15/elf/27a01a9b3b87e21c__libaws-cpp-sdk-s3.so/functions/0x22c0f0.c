@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 CopyObject：复制、移动或整理数据；调用 Aws::S3::S3Client::CopyObject、Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用字符串 "Unexpected …
 // 名称：CopyObject
 // 地址：0x22c0f0
 // 组件：libaws-cpp-sdk-s3.so

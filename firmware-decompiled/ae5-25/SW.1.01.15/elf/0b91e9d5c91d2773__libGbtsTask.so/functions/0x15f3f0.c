@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilPutRequestEx：设置、写入或发送数据；调用 FUN_0015c464、CsrPmemFree、FUN_0015b81c、FUN_0015a2bc、FUN_0015c830，操作全局量 LAB_0015f574、LAB_0015f53a，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilPutRequestEx
 // 地址：0x15f3f0
 // 组件：libGbtsTask.so

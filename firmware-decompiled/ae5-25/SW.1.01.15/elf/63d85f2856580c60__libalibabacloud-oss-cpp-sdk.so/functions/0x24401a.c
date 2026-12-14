@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、data 的调用。
+// 功能：实现 transform_primary<char_const*>：转换、编码或序列化数据；调用 std::__cxx11::regex_traits<char>::transform_primary<char const*>、std::__cxx11::regex_traits<char>::transform_primary<char_const*>、std::use_facet<std::ctype<char>>、allocator、vector<char,std::allocator<char>>::…
 // 名称：transform_primary<char_const*>
 // 地址：0x24401a
 // 组件：libalibabacloud-oss-cpp-sdk.so

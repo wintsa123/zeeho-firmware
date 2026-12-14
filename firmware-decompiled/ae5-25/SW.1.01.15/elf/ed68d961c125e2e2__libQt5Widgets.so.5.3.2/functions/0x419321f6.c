@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rectForIndex 的调用。
+// 功能：实现 visualRect：处理相关业务逻辑；调用 QListView::visualRect、rectForIndex、FUN_41930adc，返回处理结果。
 // 名称：visualRect
 // 地址：0x419321f6
 // 组件：libQt5Widgets.so.5.3.2

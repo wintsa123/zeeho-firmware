@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 dfb_layer_suspend：处理相关业务逻辑；调用 fusion_skirmish_prevail、fusion_skirmish_dismiss、dfb_layer_context_deactivate、DirectFBErrorString、direct_messages_error，使用字符串 "DirectFB/Core/layer: Could not deactivate cur…"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_layer_suspend
 // 地址：0x527c4
 // 组件：libdirectfb-1.6.so.0.3.0

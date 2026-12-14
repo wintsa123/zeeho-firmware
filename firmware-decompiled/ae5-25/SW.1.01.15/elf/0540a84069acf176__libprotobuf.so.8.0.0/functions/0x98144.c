@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::__cxx11::string::find 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::compare、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::find、operator_delete、std::__cxx11::string::_M_assign，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，并访问全局量 LAB_0009815c，根据条件分支处理。
 // 名称：FUN_00098144
 // 地址：0x98144
 // 组件：libprotobuf.so.8.0.0

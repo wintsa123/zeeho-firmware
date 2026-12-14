@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__icmp_send 的调用。
+// 功能：IPv6-in-IPv4 tunnel接收：处理协议41报文，交给tunnel64 handler，失败发送ICMP不可达。
 // 名称：tunnel64_rcv
 // 地址：0xc0686b48
 // 组件：Linux

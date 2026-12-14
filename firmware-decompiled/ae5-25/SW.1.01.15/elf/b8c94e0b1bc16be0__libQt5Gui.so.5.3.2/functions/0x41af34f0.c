@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、detach 的调用。
+// 功能：实现 rgbSwapped_inplace：处理相关业务逻辑；调用 QImage::rgbSwapped_inplace、isNull、detach、FUN_41af5520、scanLine，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：rgbSwapped_inplace
 // 地址：0x41af34f0
 // 组件：libQt5Gui.so.5.3.2

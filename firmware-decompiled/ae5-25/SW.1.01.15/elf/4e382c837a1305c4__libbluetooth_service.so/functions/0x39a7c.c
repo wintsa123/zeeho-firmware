@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 bleGattMgr_SetAdvertiseStop：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleGattMgr_SetAdvertiseStop、__android_log_print，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：bleGattMgr_SetAdvertiseStop
 // 地址：0x39a7c
 // 组件：libbluetooth_service.so

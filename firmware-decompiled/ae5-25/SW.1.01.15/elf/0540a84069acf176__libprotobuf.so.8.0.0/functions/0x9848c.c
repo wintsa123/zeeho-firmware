@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Tokenizer、Parser::Parser 的调用。
+// 功能：实现 FindFileByName：查询、读取或获取所需数据；调用 google::protobuf::compiler::SourceTreeDescriptorDatabase::FindFileByName、std::__cxx11::string::_M_construct<char_const*>、operator_delete、std::__cxx11::string::_M_construct<char*>、io::Tokenizer::Tokenizer，使用字符串 "File not fou…
 // 名称：FindFileByName
 // 地址：0x9848c
 // 组件：libprotobuf.so.8.0.0

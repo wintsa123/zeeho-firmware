@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FilePath::IsEmpty、FilePath::GetCurrentDir 的调用。
+// 功能：记录当前工作目录，按套件名/类型参数获取或创建 TestSuite 并加入 TestInfo。
 // 名称：AddTestInfo
 // 地址：0xbbc60
 // 组件：libtesting-resources.so

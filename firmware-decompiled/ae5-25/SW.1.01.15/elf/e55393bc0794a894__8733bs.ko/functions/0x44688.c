@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、LeaveAllPowerSaveMode 的调用。
+// 功能：实现 _rtw_pwr_wakeup：处理相关业务逻辑；调用 _rtw_get_current_time、LeaveAllPowerSaveMode、_rtw_ms_to_systime、_rtw_time_after、printk，使用字符串 "%s%sRTW: %s wait ps_processing... "，并访问全局量 LAB_000446de，根据条件分支处理。
 // 名称：_rtw_pwr_wakeup
 // 地址：0x44688
 // 组件：8733bs.ko

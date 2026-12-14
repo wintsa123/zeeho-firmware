@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SHA224_Init、SHA256_Update 的调用。
+// 功能：实现 SHA224：处理相关业务逻辑；调用 SHA224_Init、SHA256_Update、SHA256_Final、OPENSSL_cleanse，操作全局量 DAT_00372c60，根据条件分支处理，返回处理结果。
 // 名称：SHA224
 // 地址：0x1f64c8
 // 组件：libECSDK.so

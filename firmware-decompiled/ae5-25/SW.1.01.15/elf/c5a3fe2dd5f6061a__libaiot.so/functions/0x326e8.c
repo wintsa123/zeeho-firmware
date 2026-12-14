@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha512_init、mbedtls_sha512_starts_ret 的调用。
+// 功能：实现 mbedtls_sha512_ret：处理相关业务逻辑；调用 mbedtls_sha512_init、mbedtls_sha512_starts_ret、mbedtls_sha512_update_ret、mbedtls_sha512_finish_ret、mbedtls_sha512_free，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_sha512_ret
 // 地址：0x326e8
 // 组件：libaiot.so

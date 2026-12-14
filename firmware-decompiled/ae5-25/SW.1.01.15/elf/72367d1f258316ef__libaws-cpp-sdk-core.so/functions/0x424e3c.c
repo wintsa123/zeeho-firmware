@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验节点的 next 指针有效：node 非空、node->next 非空且 node->next->prev 指回 node。
 // 名称：FUN_00424e3c
 // 地址：0x424e3c
 // 组件：libaws-cpp-sdk-core.so

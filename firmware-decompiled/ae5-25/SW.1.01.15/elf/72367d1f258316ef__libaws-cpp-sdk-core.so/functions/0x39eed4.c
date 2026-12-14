@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Http::Standard::StandardHttpRequest::GetSize。
+// 功能：遍历头 map 的 [begin,end) 区间，对每个 pair 调用 38a6e8 将键值长度累加到 param_3 计数并返回。
 // 名称：FUN_0039eed4
 // 地址：0x39eed4
 // 组件：libaws-cpp-sdk-core.so

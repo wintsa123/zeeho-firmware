@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getcwd 的调用。
+// 功能：实现 gcoOS_GetCwd：查询、读取或获取所需数据；调用 getcwd，返回处理结果。
 // 名称：gcoOS_GetCwd
 // 地址：0x36030
 // 组件：libGAL.so

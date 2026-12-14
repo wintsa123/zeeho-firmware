@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gatt_client_write_without_response 的调用。
+// 功能：BLE Central 发送接口：校验连接状态与写句柄，限制长度后调用 lib_gatt_client_write_without_response。
 // 名称：btAPI_Central_Send_Data
 // 地址：0x4cacc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 domain_dirty_limits、wb_calc_thresh 的调用。
+// 功能：判断 wb 脏页是否超过背景阈值：先用 domain_dirty_limits 算全局阈值，再经 wb_calc_thresh 计算并比较。
 // 名称：wb_over_bg_thresh
 // 地址：0xc046a4a8
 // 组件：Linux

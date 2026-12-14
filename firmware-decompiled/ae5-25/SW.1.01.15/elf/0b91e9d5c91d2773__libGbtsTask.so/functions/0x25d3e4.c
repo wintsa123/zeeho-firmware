@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtBdAddrEq 的调用。
+// 功能：实现 Bcm_Send_HCI_High_priority_Connection：设置、写入或发送数据；调用 ap_get_module、CsrBtBdAddrEq、dm_acl_find_by_bd_addr、ap_is_log_enable、get_log_level，使用字符串 "not find acl handle by addr:%04x:%02x:%06x"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：Bcm_Send_HCI_High_priority_Connection
 // 地址：0x25d3e4
 // 组件：libGbtsTask.so

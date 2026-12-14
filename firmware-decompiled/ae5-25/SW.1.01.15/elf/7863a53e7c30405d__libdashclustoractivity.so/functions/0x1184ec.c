@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MainMenu::MainMenu、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：Menu::InitWidget：创建 MainMenu 并包成 QSharedPointer 追加到菜单控件列表、写入 "MainMenu" 映射并设为当前页；随后查询并调试打印 Alibaba PuHuiTi 与 Alibaba Sans 的字体族、样式和 Bold/Regular/Medium 各磅值。
 // 名称：InitWidget
 // 地址：0x1184ec
 // 组件：libdashclustoractivity.so

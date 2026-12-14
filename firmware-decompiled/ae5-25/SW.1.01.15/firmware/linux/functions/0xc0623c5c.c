@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算设备的用户可见标志：合并 dev->flags 与 gflags 中的 PROMISC/ALLMULTI 位，若设备运行则根据 operstate 设置 IFF_RUNNING，并按 carrier/dormant 状态补充 IFF_LOWER_UP、IFF_DORMANT。
 // 名称：dev_get_flags
 // 地址：0xc0623c5c
 // 组件：Linux

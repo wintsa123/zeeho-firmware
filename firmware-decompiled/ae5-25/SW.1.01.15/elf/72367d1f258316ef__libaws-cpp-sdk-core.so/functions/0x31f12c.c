@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：输出清理日志，在配置启用 Curl 时调用 CurlHttpClient::CleanupGlobalState
 // 名称：CleanupStaticState
 // 地址：0x31f12c
 // 组件：libaws-cpp-sdk-core.so

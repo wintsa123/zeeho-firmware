@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QReadWriteLock::lockForRead、QDBusMessage::createMethodCall 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QReadWriteLock::lockForRead、FUN_0002ac92、FUN_0002ab2c、FUN_0002421c、FUN_00024232，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 LAB_0002a736，根据条件分支处理。
 // 名称：FUN_0002a5c0
 // 地址：0x2a5c0
 // 组件：libQt5DBus.so.5.3.2

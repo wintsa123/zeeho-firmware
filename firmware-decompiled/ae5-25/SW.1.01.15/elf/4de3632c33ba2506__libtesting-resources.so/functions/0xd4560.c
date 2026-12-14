@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：构造并返回 allocator<double> 的副本（allocator_traits 的默认复制构造实现）。
 // 名称：select_on_container_copy_construction
 // 地址：0xd4560
 // 组件：libtesting-resources.so

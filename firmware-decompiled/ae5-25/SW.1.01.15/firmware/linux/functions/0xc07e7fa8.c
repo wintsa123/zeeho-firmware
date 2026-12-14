@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_mount_data、panic 的调用。
+// 功能：初始化 nsfs：通过 kern_mount_data 挂载命名空间文件系统，失败时 panic 并提示 can't set nsfs up。
 // 名称：nsfs_init
 // 地址：0xc07e7fa8
 // 组件：Linux

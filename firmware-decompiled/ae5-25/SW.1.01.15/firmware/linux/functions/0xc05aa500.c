@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_files、printk 的调用。
+// 功能：创建分区 sysfs 属性：调用 sysfs_create_files 注册分区属性文件，失败时打印错误。
 // 名称：mtd_add_partition_attrs
 // 地址：0xc05aa500
 // 组件：Linux

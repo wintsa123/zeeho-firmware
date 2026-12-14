@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_mq_update_nr_hw_queues），调用 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait、blk_mq_realloc_hw_ctxs。
+// 功能：更新 mq 队列的硬件队列数量：冻结队列、调用 blk_mq_realloc_hw_ctxs 调整 hctx 数组、更新 make_request 钩子并重建软硬队列映射，最后解冻。
 // 名称：blk_mq_update_nr_hw_queues
 // 地址：0xc0521e90
 // 组件：Linux

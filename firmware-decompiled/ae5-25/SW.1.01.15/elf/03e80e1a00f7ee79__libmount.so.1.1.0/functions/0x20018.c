@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、getpid 的调用。
+// 功能：实现 mnt_new_tabdiff：初始化、分配或创建对象并建立所需关联；调用 calloc、getpid、fprintf、FUN_0001feb0，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_new_tabdiff
 // 地址：0x20018
 // 组件：libmount.so.1.1.0

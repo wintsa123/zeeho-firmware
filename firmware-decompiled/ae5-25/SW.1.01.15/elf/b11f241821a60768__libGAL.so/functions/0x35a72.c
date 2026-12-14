@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print、__sysv_signal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoOS_Print、signal、__sysv_signal、raise，使用字符串 "Process got signal (%d). To further debug the…"。
 // 名称：FUN_00035a72
 // 地址：0x35a72
 // 组件：libGAL.so

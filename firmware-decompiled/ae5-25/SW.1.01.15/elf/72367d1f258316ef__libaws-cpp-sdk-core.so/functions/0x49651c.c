@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00495558、FUN_004f7fdc。
+// 功能：释放 s2n_config 内部全部资源并销毁配置对象
 // 名称：s2n_config_free
 // 地址：0x49651c
 // 组件：libaws-cpp-sdk-core.so

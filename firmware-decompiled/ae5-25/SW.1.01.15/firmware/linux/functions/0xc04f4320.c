@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的刷新路径（yaffs_flush_whole_cache），调用 yaffs_flush_file_cache。
+// 功能：刷写整个 chunk 缓存：在缓存数组中找出仍带脏数据的项，循环调用 yaffs_flush_file_cache 按对象回写，直到全部刷完。
 // 名称：yaffs_flush_whole_cache
 // 地址：0xc04f4320
 // 组件：Linux

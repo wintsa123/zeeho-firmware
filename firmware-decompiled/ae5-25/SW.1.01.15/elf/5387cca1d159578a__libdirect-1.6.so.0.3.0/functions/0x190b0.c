@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_strcasecmp 的调用。
+// 功能：实现 direct_log_domain_configure：输出日志或调试信息；调用 direct_mutex_lock、direct_strcasecmp、direct_mutex_unlock、direct_calloc、direct_strdup，使用字符串 "direct_log_domain_configure"，并访问全局量 DAT_000356bc，根据条件分支处理。
 // 名称：direct_log_domain_configure
 // 地址：0x190b0
 // 组件：libdirect-1.6.so.0.3.0

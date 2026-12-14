@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的分配路径（__tty_alloc_driver），调用 kmem_cache_alloc、__kmalloc。
+// 功能：分配 tty_driver 结构：校验 lines 与 flags，kmem_cache_alloc 分配并初始化 magic 0x5402、引用计数、name/ops，按需分配 ttys/termios/ports 数组
 // 名称：__tty_alloc_driver
 // 地址：0xc0552424
 // 组件：Linux

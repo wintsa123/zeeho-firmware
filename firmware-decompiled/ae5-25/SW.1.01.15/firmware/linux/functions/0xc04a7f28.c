@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：为 seq_file 分配输出缓冲区：请求 4KB 以内用 __kmalloc 常规分配，更大时先尝试带域标志的 kmalloc，失败再退回 vmalloc
 // 名称：seq_buf_alloc
 // 地址：0xc04a7f28
 // 组件：Linux

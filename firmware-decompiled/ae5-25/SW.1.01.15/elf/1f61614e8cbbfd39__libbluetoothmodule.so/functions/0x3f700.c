@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：请求切换到上一播放分组。
 // 名称：BTAudioIMPL_doPreviousGroup
 // 地址：0x3f700
 // 组件：libbluetoothmodule.so

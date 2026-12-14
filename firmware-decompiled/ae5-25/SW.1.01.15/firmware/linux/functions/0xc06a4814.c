@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、fib6_run_gc 的调用。
+// 功能：处理 IPv6 路由缓存刷新 sysctl，调用 fib6_run_gc 强制回收 FIB6 路由缓存。
 // 名称：ipv6_sysctl_rtcache_flush
 // 地址：0xc06a4814
 // 组件：Linux

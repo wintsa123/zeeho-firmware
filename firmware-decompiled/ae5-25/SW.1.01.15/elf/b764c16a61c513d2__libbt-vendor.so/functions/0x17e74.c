@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、poll、__errno_location、read、FUN_00017454，使用字符串 "host stack: userial error "，并访问全局量 DAT_0003b418，根据条件分支处理。
 // 名称：FUN_00017e74
 // 地址：0x17e74
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_peek_request），调用 blk_start_request、__blk_end_request_all。
+// 功能：查看并准备下一个可处理请求但不启动：检查队列死亡与排空状态，从调度器取出请求、初始化 tag、调用驱动 prep_rq_fn；准备失败则重试，成功后返回请求。
 // 名称：blk_peek_request
 // 地址：0xc051c0c8
 // 组件：Linux

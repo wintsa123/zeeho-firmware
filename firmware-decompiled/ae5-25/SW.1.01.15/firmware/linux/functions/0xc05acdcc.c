@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vmalloc、__aeabi_uidivmod 的调用。
+// 功能：mtdblock 写扇区：分配页缓冲并计算偏移，读取旧数据合并后通过 erase_write 或 write_cached_data 写入 MTD。
 // 名称：mtdblock_writesect
 // 地址：0xc05acdcc
 // 组件：Linux

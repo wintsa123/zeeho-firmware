@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、inet_frags_init 的调用。
+// 功能：初始化 IPv4 分片核心：初始化 ip4-frags 分片管理器、注册 sysctl 表和 pernet 子系统，失败时触发 panic。
 // 名称：ipfrag_init
 // 地址：0xc07ef21e
 // 组件：Linux

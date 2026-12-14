@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BTAudioMgr_regAudioCallback：处理相关业务逻辑；调用 block，操作全局量 DAT_00048fa0，根据条件分支处理。
 // 名称：BTAudioMgr_regAudioCallback
 // 地址：0x17b94
 // 组件：libbt-ipc.so

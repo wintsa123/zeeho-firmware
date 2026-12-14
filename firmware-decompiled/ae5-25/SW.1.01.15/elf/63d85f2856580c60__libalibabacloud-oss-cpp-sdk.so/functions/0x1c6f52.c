@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 local_c - iVar1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c93ae、FUN_001c6e1e、FUN_001c50ec、FUN_001c949a，返回处理结果。
 // 名称：FUN_001c6f52
 // 地址：0x1c6f52
 // 组件：libalibabacloud-oss-cpp-sdk.so

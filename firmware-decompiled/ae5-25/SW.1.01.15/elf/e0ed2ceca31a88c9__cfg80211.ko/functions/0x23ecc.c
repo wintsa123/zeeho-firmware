@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nla_parse、nla_memcpy、__dev_get_by_index、software_udf，操作全局量 DAT_000353fc、DAT_000353cc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023ecc
 // 地址：0x23ecc
 // 组件：cfg80211.ko

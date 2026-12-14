@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flex_array_get 的调用。
+// 功能：读取 flex_array 指定下标元素内保存的指针值：调用 flex_array_get 取元素地址，元素不存在时返回 0。
 // 名称：flex_array_get_ptr
 // 地址：0xc05388c0
 // 组件：Linux

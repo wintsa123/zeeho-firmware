@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：__fd_install：把 file 安装到指定 fd：必要时等待 files resize 完成（rcu 发布），将 file 写入 fdt->fd[fd]，不修改位图（调用者已分配）。
 // 名称：__fd_install
 // 地址：0xc04a4880
 // 组件：Linux

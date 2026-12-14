@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_calculate_frame_length、__aeabi_idiv 的调用。
+// 功能：实现 sbc_encoder_init：初始化、分配或创建对象并建立所需关联；调用 sbc_calculate_frame_length、__aeabi_idiv、memset、__stack_chk_fail，操作全局量 LAB_002f7550、LAB_002f7644，按多分支选择处理路径，读写参数对象字段。
 // 名称：sbc_encoder_init
 // 地址：0x2f7530
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、full_name_hash 的调用。
+// 功能：readdir 时填充 sysctl 目录项缓存：计算名字哈希后用 d_lookup 查找，未命中则 d_alloc_parallel 分配并行 dentry 并调用 proc_sys_make_inode(head,table) 创建 inode，设置 dentry ops DAT_c06d6500 并 d_add；读取 inode 号与 mode，dput 后用 dir_emit（param_2 回调）输出；dir_emit 返回 0 时返回 true。
 // 名称：proc_sys_fill_cache
 // 地址：0xc04ca74c
 // 组件：Linux

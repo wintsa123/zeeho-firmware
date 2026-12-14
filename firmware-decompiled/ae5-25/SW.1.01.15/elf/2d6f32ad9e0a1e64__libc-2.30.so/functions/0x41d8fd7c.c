@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、_dl_mcount_wrapper_check 的调用。
+// 功能：实现 __gconv_transliterate：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41e2f064、_dl_mcount_wrapper_check，操作全局量 LAB_41d8ffae、LAB_41d8fe7c，根据条件分支处理，包含循环遍历。
 // 名称：__gconv_transliterate
 // 地址：0x41d8fd7c
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dn_expand、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __dn_expand、coprocessor_movefromRt、FUN_000174d0、FUN_00017524，操作全局量 LAB_00017724、LAB_0001770a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001767c
 // 地址：0x1767c
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：分配失败时的限速告警函数，经 ___ratelimit 限流后调用 printk、dump_stack、show_mem 输出内存与调用栈信息。
 // 名称：warn_alloc
 // 地址：0xc04674dc
 // 组件：Linux

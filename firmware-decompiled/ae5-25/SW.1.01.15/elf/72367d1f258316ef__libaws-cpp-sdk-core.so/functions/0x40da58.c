@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_cursor_from_buf 的调用。
+// 功能：构建预签名 URL 的查询串参数：算法、凭证、日期、已签名头、可选过期时间/安全令牌/区域集，并追加到查询列表。
 // 名称：FUN_0040da58
 // 地址：0x40da58
 // 组件：libaws-cpp-sdk-core.so

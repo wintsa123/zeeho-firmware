@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCB_FindProtocol 的调用。
+// 功能：实现 MCB_GetPhandle：查询、读取或获取所需数据；调用 MCB_FindProtocol、__stack_chk_fail，根据条件分支处理。
 // 名称：MCB_GetPhandle
 // 地址：0x26f1d0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_rwsem、disableIRQinterrupts 的调用。
+// 功能：初始化 inode 的通用字段：清零结构体、初始化 i_rwsem、i_mapping 与 a_ops、i_op/i_fop、i_state、i_flags、i_ino、i_uid/i_gid、fsnotify 结构、i_devices 等，返回 0 或错误。
 // 名称：inode_init_always
 // 地址：0xc04a22ec
 // 组件：Linux

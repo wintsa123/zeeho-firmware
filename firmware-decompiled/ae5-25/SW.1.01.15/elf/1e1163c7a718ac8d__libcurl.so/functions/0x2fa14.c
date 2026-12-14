@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_maprintf、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000495b4、curl_maprintf、CARRY4，使用字符串 "Range"，并访问全局量 DAT_00075874，根据条件分支处理。
 // 名称：FUN_0002fa14
 // 地址：0x2fa14
 // 组件：libcurl.so

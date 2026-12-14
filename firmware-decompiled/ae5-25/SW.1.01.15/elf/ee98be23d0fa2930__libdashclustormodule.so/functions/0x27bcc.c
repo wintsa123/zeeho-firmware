@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放 vector<unsigned char> 常量迭代器所有者持有的 4 字节堆节点。
 // 名称：destroy
 // 地址：0x27bcc
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_next_error_library、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ERR_get_next_error_library、ERR_put_error、BN_num_bits、bn_expand2、BN_mod_exp，使用字符串 "e_ubsec.c"，并访问全局量 DAT_0001b768，根据条件分支处理。
 // 名称：FUN_00011bbc
 // 地址：0x11bbc
 // 组件：libubsec.so

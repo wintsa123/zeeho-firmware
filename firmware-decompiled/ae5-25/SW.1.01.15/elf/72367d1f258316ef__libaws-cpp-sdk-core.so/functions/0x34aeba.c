@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：_List_node<Array<uchar>>::_M_valptr：返回链表节点中 Array<uchar> 值部分的地址。
 // 名称：_M_valptr
 // 地址：0x34aeba
 // 组件：libaws-cpp-sdk-core.so

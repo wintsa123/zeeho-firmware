@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 deallocate：处理相关业务逻辑；调用 QArrayData::deallocate、free，操作全局量 DAT_415e07f8，根据条件分支处理，返回处理结果。
 // 名称：deallocate
 // 地址：0x414e2388
 // 组件：libQt5Core.so.5.3.2

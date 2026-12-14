@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、returnAclConnectionElement 的调用。
+// 功能：实现 CsrBtCmReturnNumOfConnectionToPeerDeviceFlags：处理相关业务逻辑；调用 CsrBtBdAddrEq、__stack_chk_fail，操作全局量 LAB_001adce2、LAB_001adc76，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmReturnNumOfConnectionToPeerDeviceFlags
 // 地址：0x1adbe0
 // 组件：libGbtsTask.so

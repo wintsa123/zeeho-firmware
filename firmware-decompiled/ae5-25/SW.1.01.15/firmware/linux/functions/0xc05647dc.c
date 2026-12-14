@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的刷新路径（uart_flush_chars），调用 __uart_start、__wake_up。
+// 功能：刷新串口输出：加锁取端口并调用 __uart_start 启动剩余数据发送。
 // 名称：uart_flush_chars
 // 地址：0xc05647dc
 // 组件：Linux

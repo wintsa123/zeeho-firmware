@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 regmap 单个寄存器值占用的字节数（format.val_bytes）；使用自定义值格式（无固定宽度）时返回 -EINVAL。
 // 名称：regmap_get_val_bytes
 // 地址：0xc058c534
 // 组件：Linux

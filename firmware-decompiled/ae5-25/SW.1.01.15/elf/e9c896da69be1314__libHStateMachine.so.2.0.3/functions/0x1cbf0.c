@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、atomic::add 的调用。
+// 功能：实现 queueWork：处理相关业务逻辑；调用 HierarchicalStateMachine::WorkQueue::queueWork、Autolock::Autolock、HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>、atomic::add、Autolock::~Autolock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：queueWork
 // 地址：0x1cbf0
 // 组件：libHStateMachine.so.2.0.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_try_dataFromMCU、MCUCOMModule::mcucom_get_vehicle_info1 的调用。
+// 功能：ipc_get_dataFromMCU：先补发缺失项，再从 MCUCOMModule 取车辆信息/设置/指示灯数据，驱动 Api_VeData 逻辑并发出温度、灯光等信号。
 // 名称：ipc_get_dataFromMCU
 // 地址：0x1e158
 // 组件：libnipcmodule.so

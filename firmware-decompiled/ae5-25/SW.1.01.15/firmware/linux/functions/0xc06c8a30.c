@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：skb 一致性检查失败时的崩溃报告：从 skb 取各长度/指针字段(dev 为空显示<NULL>)用 printk 打印诊断格式串，然后调用 software_udf(2,...) 触发未定义指令使内核崩溃，不返回。
 // 名称：skb_panic
 // 地址：0xc06c8a30
 // 组件：Linux

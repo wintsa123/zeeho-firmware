@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hcd_bus_suspend、usb_port_suspend 的调用。
+// 功能：USB 设备 suspend 回调：根 hub 调用 hcd_bus_suspend，其他设备对 autosuspend 检查速度后调用 usb_port_suspend。
 // 名称：generic_suspend
 // 地址：0xc05ca544
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QArrayData::allocate 的调用。
+// 功能：重分配 QVector<QString> 存储：按尺寸/容量原地调整或新建 QArrayData，复制或增加 QString 引用计数，析构越界元素并释放旧数据块。
 // 名称：reallocData
 // 地址：0x41f9e914
 // 组件：libappframework.so.1.0.0

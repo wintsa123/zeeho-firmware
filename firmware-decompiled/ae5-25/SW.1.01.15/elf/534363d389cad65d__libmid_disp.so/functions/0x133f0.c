@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 MID_DISP_Dump_Vpp_Buf：输出日志或调试信息；调用 IPC_FunctionCall、__android_log_print，使用字符串 "DispMiddleware"，根据条件分支处理，返回处理结果。
 // 名称：MID_DISP_Dump_Vpp_Buf
 // 地址：0x133f0
 // 组件：libmid_disp.so

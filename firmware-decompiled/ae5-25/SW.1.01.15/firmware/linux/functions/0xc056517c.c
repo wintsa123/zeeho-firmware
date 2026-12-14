@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的生成输出路径（uart_proc_show），调用 seq_printf、mutex_lock、seq_puts。
+// 功能：输出串口驱动调试信息：遍历各端口，打印驱动名、版本、端口类型、IO/MMIO 基址、IRQ、标志与 TX/RX 计数。
 // 名称：uart_proc_show
 // 地址：0xc056517c
 // 组件：Linux

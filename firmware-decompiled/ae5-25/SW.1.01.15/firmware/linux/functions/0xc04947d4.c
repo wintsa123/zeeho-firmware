@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkdev_get_by_path、mutex_lock 的调用。
+// 功能：挂载块设备文件系统：按路径打开块设备，sget 查找/创建超级块，新 sb 调用 fill_super，处理现有 sb 的冻结，成功返回根 dentry 并持设备引用，失败回滚
 // 名称：mount_bdev
 // 地址：0xc04947d4
 // 组件：Linux

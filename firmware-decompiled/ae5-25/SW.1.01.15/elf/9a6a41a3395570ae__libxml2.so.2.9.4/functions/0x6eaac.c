@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathNodeSetMerge 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0006f1ac、FUN_0006854c、valuePop、xmlXPathNodeSetMerge、valuePush，操作全局量 LAB_0006ec1c、LAB_0006ed22，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006eaac
 // 地址：0x6eaac
 // 组件：libxml2.so.2.9.4

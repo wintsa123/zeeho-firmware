@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sprintf 的调用。
+// 功能：读取平台设备 driver_override：在设备锁下以 %s\n 格式写入 sysfs 缓冲区并返回长度。
 // 名称：driver_override_show
 // 地址：0xc05869d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：连接 USB Gadget：检查 pullup 回调存在，若已标记禁用则直接置位连接标志，否则调用 pullup(gadget,1) 成功后同步状态位。
 // 名称：usb_gadget_connect
 // 地址：0xc05d276c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_dir_set_ready 的调用。
+// 功能：清除 configfs dirent 的未就绪标志位 0x400，并递归对子目录 dirent 调用自身使其全部就绪。
 // 名称：configfs_dir_set_ready
 // 地址：0xc04cfca4
 // 组件：Linux

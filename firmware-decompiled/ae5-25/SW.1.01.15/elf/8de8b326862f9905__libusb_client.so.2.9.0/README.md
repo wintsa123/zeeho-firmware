@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 163 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
+正文 163 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 31 · 已解释 0 · 剩余疑点 31
 
 原件路径 `filesystems/spsdk/lib/libusb_client.so.2.9.0`
 
@@ -16,9 +16,9 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x14074](functions/0x14074.c) 通过表中偏移 0x10 处的函数指针转发调用。
-- [0x14084](functions/0x14084.c) 将调用转交给 startup，不传入参数。
-- [0x14098](functions/0x14098.c) 通过表中偏移 0x14 处的函数指针转发调用。
+- [0x142f0](functions/0x142f0.c) 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 usb::UsbManager::requestHiCarNcmSwitch，返回处理结果。
+- [0x14304](functions/0x14304.c) 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 usb::UsbManager::getUsbSerialNumber\_abi\_cxx11\_，操作全局量 DAT\_00026140，返回处理结果，反编译提示：通过 \*DAT\_00026140 + 0x68 处的函数指针间接调用。
+- [0x14654](functions/0x14654.c) 实现 binderDied：处理相关业务逻辑；调用 usb::UsbManagerDeathNotifier::binderDied、\_\_android\_log\_print、exit，使用字符串 "UsbManager"，返回处理结果。
 
 ## 调用线索
 

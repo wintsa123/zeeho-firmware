@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrusage、CARRY4 的调用。
+// 功能：实现 gcoOS_GetCPUTime：查询、读取或获取所需数据；调用 getrusage、CARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：gcoOS_GetCPUTime
 // 地址：0x37128
 // 组件：libGAL.so

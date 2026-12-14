@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、irq_enable 的调用。
+// 功能：启用 IRQ 的检查路径：校验 enable_depth 是否平衡，必要时重发挂起中断或执行 irq_enable 并输出 WARN
 // 名称：__enable_irq
 // 地址：0xc043f8f4
 // 组件：Linux

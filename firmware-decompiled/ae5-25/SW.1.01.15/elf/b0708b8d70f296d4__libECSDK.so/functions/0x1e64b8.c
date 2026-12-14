@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_ENTRY_new、X509_NAME_ENTRY_set_object 的调用。
+// 功能：实现 X509_NAME_ENTRY_create_by_OBJ：初始化、分配或创建对象并建立所需关联；调用 X509_NAME_ENTRY_new、X509_NAME_ENTRY_set_object、X509_NAME_ENTRY_set_data、X509_NAME_ENTRY_free，操作全局量 LAB_001e6518，根据条件分支处理。
 // 名称：X509_NAME_ENTRY_create_by_OBJ
 // 地址：0x1e64b8
 // 组件：libECSDK.so

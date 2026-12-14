@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_zalloc 的调用。
+// 功能：实现 BN_generate_prime_ex：处理相关业务逻辑；调用 ERR_put_error、CRYPTO_zalloc、CRYPTO_free、BN_CTX_new、BN_CTX_start，使用字符串 "crypto/bn/bn_prime.c"，并访问全局量 LAB_00094172，根据条件分支处理。
 // 名称：BN_generate_prime_ex
 // 地址：0x94124
 // 组件：libcrypto.so.1.1

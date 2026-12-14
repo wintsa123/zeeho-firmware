@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_time、direct_thread_self 的调用。
+// 功能：实现 direct_log_domain_log：输出日志或调试信息；调用 FUN_00018f88、direct_clock_get_time、direct_thread_self、direct_trace_debug_indent、direct_vsnprintf，使用字符串 "NO NAME"，根据条件分支处理，读写参数对象字段。
 // 名称：direct_log_domain_log
 // 地址：0x1938c
 // 组件：libdirect-1.6.so.0.3.0

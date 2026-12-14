@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__libc_fatal 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_42202c58、coprocessor_movefromRt、free、FUN_42203790、__libc_fatal，使用字符串 "The futex facility returned an unexpected err…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_42202cd4
 // 地址：0x42202cd4
 // 组件：librt-2.30.so

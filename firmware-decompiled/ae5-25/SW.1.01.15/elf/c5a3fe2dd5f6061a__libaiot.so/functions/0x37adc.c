@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_close_notify、mbedtls_x509_crt_free 的调用。
+// 功能：实现 adapter_network_deinit：清理、释放相关资源或注销对象；调用 mbedtls_ssl_close_notify、mbedtls_x509_crt_free、mbedtls_pk_free、mbedtls_ssl_free、mbedtls_ssl_config_free，使用字符串 "adapter_network_deinit\r "，并访问全局量 DAT_000559d4，根据条件分支处理。
 // 名称：adapter_network_deinit
 // 地址：0x37adc
 // 组件：libaiot.so

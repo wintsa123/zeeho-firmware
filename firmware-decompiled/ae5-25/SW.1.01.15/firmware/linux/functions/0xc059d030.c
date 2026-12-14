@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、disableIRQinterrupts 的调用。
+// 功能：写 host 的 EH deadline：支持 off 与秒值，需 host 支持且不在 EH 中，否则返回 -EINVAL/-EBUSY。
 // 名称：store_shost_eh_deadline
 // 地址：0xc059d030
 // 组件：Linux

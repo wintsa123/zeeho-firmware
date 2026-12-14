@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、module_put 的调用。
+// 功能：清除重复的 serio 事件：关中断遍历事件链表，删除与指定端口、事件类型相同的旧事件并释放。
 // 名称：serio_remove_duplicate_events
 // 地址：0xc05e377c
 // 组件：Linux

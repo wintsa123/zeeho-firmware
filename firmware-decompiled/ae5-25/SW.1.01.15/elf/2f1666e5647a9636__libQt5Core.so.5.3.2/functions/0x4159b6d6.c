@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::erase 的调用。
+// 功能：实现 qt_call_post_routines：设置、写入或发送数据；调用 FUN_415996b0、FUN_4159c1ec、QListData::erase，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：qt_call_post_routines
 // 地址：0x4159b6d6
 // 组件：libQt5Core.so.5.3.2

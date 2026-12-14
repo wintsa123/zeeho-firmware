@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 _Sp_counted_ptr_inplace<Aws::Client::AWSAuthBearerSigner, allocator<Aws::Client::AWSAuthBearerSigner>> 的 _Impl 中保存的 allocator<Aws::Client::AWSAuthBearerSigner> 分配器引用，供控制块构造/销毁时按该分配器管理对象内存。
 // 名称：_M_alloc
 // 地址：0x3e60aa
 // 组件：libaws-cpp-sdk-core.so

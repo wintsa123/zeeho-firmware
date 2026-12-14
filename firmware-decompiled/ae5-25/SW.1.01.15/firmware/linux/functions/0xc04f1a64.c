@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的创建路径（yaffs_create_fake_dir），调用 yaffs_new_obj。
+// 功能：创建伪目录对象（挂载初始化用）：yaffs_new_obj 以给定对象号创建目录，写入 mode，清零名称与时间字段并置伪目录标志位。
 // 名称：yaffs_create_fake_dir
 // 地址：0xc04f1a64
 // 组件：Linux

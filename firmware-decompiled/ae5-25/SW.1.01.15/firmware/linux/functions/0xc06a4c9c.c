@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、__ip6_del_rt 的调用。
+// 功能：处理 ICMP 负向建议：若目的项为缓存路由则删除并从 FIB 摘除，随后释放 dst 引用。
 // 名称：ip6_negative_advice
 // 地址：0xc06a4c9c
 // 组件：Linux

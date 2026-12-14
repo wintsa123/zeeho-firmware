@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseURI、xmlStrEqual 的调用。
+// 功能：实现 __xmlOutputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 FUN_00050734、xmlParseURI、xmlStrEqual、xmlURIUnescapeString、xmlFreeURI，操作全局量 DAT_000f70c4、DAT_000c78d0，根据条件分支处理，包含循环遍历。
 // 名称：__xmlOutputBufferCreateFilename
 // 地址：0x51570
 // 组件：libxml2.so.2.9.4

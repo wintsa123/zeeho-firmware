@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 2,209 · 未确认 334 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
+正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
 
 原件路径 `filesystems/spsdk/lib/libGbtsDriver.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · get\_check\_suc、set\_check\_type、is\_goodocom\_dev。以下功能依据静态注释推断。
+共享库 · driver\_onHciEvt、download\_patch、FACTORY\_ADDR\_MD5。以下功能依据静态注释推断。
 
-- [0x1708c](functions/0x1708c.c) 读取 check\_suc。
-- [0x17098](functions/0x17098.c) 设置 check\_type。
-- [0x17e40](functions/0x17e40.c) 判断是否为 goodocom\_dev。
+- [0x170ac](functions/0x170ac.c) 实现 driver\_onHciEvt：处理相关业务逻辑；调用 driver\_get\_module、onHciEvtBrcm、driver\_onHciEvtBtVendor、onHciEvtQcom、onHciEvtRtl，操作全局量 LAB\_00017236、LAB\_00017256，根据条件分支处理。
+- [0x176d8](functions/0x176d8.c) 实现 download\_patch：处理相关业务逻辑；调用 driver\_get\_module、download\_patch\_brcm、driver\_get\_log\_level、fprintf、download\_patch\_qcom，使用字符串 "\[GOC-D\] download for Goc BA%s"，并访问全局量 LAB\_000178ba，根据条件分支处理。
+- [0x17d84](functions/0x17d84.c) 实现 FACTORY\_ADDR\_MD5：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。
 
 ## 调用线索
 

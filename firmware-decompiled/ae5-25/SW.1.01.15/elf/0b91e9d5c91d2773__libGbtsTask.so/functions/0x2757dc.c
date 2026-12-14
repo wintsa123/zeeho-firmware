@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CIDME_RegistrationContext 的调用。
+// 功能：实现 L2CA_TimeoutInd：执行同步、等待或加解锁操作；调用 CsrPmemAlloc、CIDME_RegistrationContext、__stack_chk_fail、L2CA_PutMessage，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_TimeoutInd
 // 地址：0x2757dc
 // 组件：libGbtsTask.so

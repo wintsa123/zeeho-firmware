@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Impl::_Impl 的调用。
+// 功能：实现 _S_initialize_once：初始化、分配或创建对象并建立所需关联；调用 std::locale::_S_initialize_once、_Impl::_Impl，操作全局量 DAT_003749ec，返回处理结果。
 // 名称：_S_initialize_once
 // 地址：0x239c30
 // 组件：libECSDK.so

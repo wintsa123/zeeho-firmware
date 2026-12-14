@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、ip_rt_get_source 的调用。
+// 功能：根据 ip_options 结构为出站 IPv4 报文构造选项区：复制源路由、记录路由/时间戳选项并填入时间戳或源地址，最后设置 IHL。
 // 名称：ip_options_build
 // 地址：0xc0654640
 // 组件：Linux

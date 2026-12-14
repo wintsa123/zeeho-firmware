@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiStaInfo 的调用。
+// 功能：销毁 WifiStaInfo 指针数组：从尾到头对每个非空指针调用 WifiStaInfo 析构并 operator delete。
 // 名称：FUN_0005043e
 // 地址：0x5043e
 // 组件：libapis.so.1.0.0

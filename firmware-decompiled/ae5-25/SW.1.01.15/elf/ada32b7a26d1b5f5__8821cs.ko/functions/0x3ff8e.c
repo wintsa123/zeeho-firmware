@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_capability、_rtw_memcmp 的调用。
+// 功能：实现 should_forbid_n_rate：检查条件或比较数据并返回判断结果；调用 rtw_get_capability、_rtw_memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：should_forbid_n_rate
 // 地址：0x3ff8e
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、printk 的调用。
+// 功能：读取 NAND chunk 数据及标签：递增读取统计，调用 dev 的读回调，若返回标签错误计数大于 1 则按块号调用 yaffs_handle_chunk_error 标记块错误。
 // 名称：yaffs_rd_chunk_tags_nand
 // 地址：0xc04f6290
 // 组件：Linux

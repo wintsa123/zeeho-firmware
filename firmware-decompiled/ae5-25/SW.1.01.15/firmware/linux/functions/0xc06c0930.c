@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：填充TPACKET环形缓冲当前块：建立块描述与帧头，记录时间戳和所需长度并调用__skb_get_hash。
 // 名称：prb_fill_curr_block
 // 地址：0xc06c0930
 // 组件：Linux

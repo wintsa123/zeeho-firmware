@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 string 常量迭代器（char const*）的距离，返回指针差。
 // 名称：operator-
 // 地址：0xc458e
 // 组件：libtesting-resources.so

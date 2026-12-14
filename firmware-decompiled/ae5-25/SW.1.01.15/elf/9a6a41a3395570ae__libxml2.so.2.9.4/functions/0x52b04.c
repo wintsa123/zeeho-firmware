@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、xmlInitMemory 的调用。
+// 功能：实现 xmlMemStrdupLoc：处理相关业务逻辑；调用 strlen、xmlInitMemory、malloc、xmlMutexLock、xmlMutexUnlock，使用字符串 "%p : Strdup() Ok "，并访问全局量 DAT_000f70e0，根据条件分支处理。
 // 名称：xmlMemStrdupLoc
 // 地址：0x52b04
 // 组件：libxml2.so.2.9.4

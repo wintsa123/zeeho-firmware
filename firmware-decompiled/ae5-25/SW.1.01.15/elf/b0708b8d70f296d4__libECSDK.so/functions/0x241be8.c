@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_group_int、_M_pad 的调用。
+// 功能：实现 _M_insert_int<unsigned_long_long>：设置、写入或发送数据；调用 std::char_traits<char> > >::_M_insert_int<unsigned long long>、std::char_traits<char>>>:: _M_insert_int<unsigned_long_long>、operator、__int_to_char<char,unsigned_long_long>、_M_group_int，根据条件分支处理，读写参数对象字段。
 // 名称：_M_insert_int<unsigned_long_long>
 // 地址：0x241be8
 // 组件：libECSDK.so

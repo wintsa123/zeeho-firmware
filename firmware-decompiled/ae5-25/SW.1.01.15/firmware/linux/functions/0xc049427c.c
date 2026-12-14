@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up_read、__put_super_part_0 的调用。
+// 功能：释放 grab_super 取得的超级块：up_read s_umount 并递减 s_count，归零时销毁超级块
 // 名称：drop_super
 // 地址：0xc049427c
 // 组件：Linux

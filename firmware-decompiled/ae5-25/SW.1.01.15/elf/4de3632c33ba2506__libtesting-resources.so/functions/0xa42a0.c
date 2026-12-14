@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regexec 的调用。
+// 功能：RE::FullMatch：若正则有效则用 regexec 对整串（^(...)$ 编译版）做完全匹配。
 // 名称：FullMatch
 // 地址：0xa42a0
 // 组件：libtesting-resources.so

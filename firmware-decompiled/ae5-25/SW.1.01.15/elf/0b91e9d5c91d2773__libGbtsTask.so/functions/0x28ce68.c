@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetServiceUuid128 的调用。
+// 功能：实现 CsrBtUtilSdrGetIndexForServiceUuid128：查询、读取或获取所需数据；调用 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetServiceUuid128、memcmp、__stack_chk_fail，操作全局量 LAB_0028ceca，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtUtilSdrGetIndexForServiceUuid128
 // 地址：0x28ce68
 // 组件：libGbtsTask.so

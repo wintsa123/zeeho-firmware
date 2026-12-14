@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_blob、sqlite3_value_int 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_value_blob、sqlite3_value_int，操作全局量 LAB_0002fc5e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002fc08
 // 地址：0x2fc08
 // 组件：libsqlite3.so.0.8.6

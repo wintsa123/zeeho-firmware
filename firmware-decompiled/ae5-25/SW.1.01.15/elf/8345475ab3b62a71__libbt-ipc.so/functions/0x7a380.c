@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 QCA 芯片专用操作接口/虚表指针。
 // 名称：hci_get_btchipset_qca_instance
 // 地址：0x7a380
 // 组件：libbt-ipc.so

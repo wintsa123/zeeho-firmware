@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、queue_work_on 的调用。
+// 功能：实现 cfg80211_sme_rx_auth：处理相关业务逻辑；调用 software_udf、queue_work_on、__cfg80211_connect_result，操作全局量 LAB_00029d40、LAB_00029d0a，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_sme_rx_auth
 // 地址：0x29ccc
 // 组件：cfg80211.ko

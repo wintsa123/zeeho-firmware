@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的处理路径（uart_handle_dcd_change），调用 tty_ldisc_ref、tty_ldisc_deref、__wake_up。
+// 功能：处理载波检测变化：更新状态并通知 tty ldisc，载波丢失时触发 tty_hangup，唤醒 modem 等待者。
 // 名称：uart_handle_dcd_change
 // 地址：0xc0566300
 // 组件：Linux

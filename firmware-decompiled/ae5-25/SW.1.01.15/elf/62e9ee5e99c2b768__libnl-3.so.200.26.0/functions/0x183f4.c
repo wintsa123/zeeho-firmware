@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cache_get_ops、nl_cache_alloc 的调用。
+// 功能：实现 nl_cache_clone：复制、移动或整理数据；调用 nl_cache_get_ops、nl_cache_alloc、__errno_location、fprintf、nl_cache_add，使用字符串 "DBG<2>%20s:%-4u %s: Cloning %p into %p "，根据条件分支处理，包含循环遍历。
 // 名称：nl_cache_clone
 // 地址：0x183f4
 // 组件：libnl-3.so.200.26.0

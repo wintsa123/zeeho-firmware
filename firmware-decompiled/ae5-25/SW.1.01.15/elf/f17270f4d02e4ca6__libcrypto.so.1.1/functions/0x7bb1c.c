@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 accept、BIO_sock_should_retry 的调用。
+// 功能：实现 BIO_accept_ex：处理相关业务逻辑；调用 FUN_0007879c、accept、BIO_sock_should_retry、__errno_location、ERR_put_error，使用字符串 "crypto/bio/b_sock2.c"，根据条件分支处理，返回处理结果。
 // 名称：BIO_accept_ex
 // 地址：0x7bb1c
 // 组件：libcrypto.so.1.1

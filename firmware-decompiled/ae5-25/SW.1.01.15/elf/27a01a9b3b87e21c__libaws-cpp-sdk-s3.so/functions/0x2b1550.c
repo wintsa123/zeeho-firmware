@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr::operator_cast_to_bool、future_error::future_error 的调用。
+// 功能：实现 _M_break_promise：处理相关业务逻辑；调用 std::__future_base::_State_baseV2::_M_break_promise、unique_ptr::operator_cast_to_bool、future_error::future_error、make_exception_ptr<std::future_error>、std::__exception_ptr::exception_ptr::~exception_ptr，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_break_promise
 // 地址：0x2b1550
 // 组件：libaws-cpp-sdk-s3.so

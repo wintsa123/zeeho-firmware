@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、coprocessor_movefromRt 的调用。
+// 功能：实现 _nss_files_setnetgrent：处理相关业务逻辑；调用 fopen、coprocessor_movefromRt、strlen、__getdelim、strncmp，使用字符串 "/etc/netgroup"，并访问全局量 LAB_000145f0，根据条件分支处理。
 // 名称：_nss_files_setnetgrent
 // 地址：0x144f8
 // 组件：libnss_files-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar2 与掩码 2 按位与的结果是否为零。
+// 功能：实现 __do_find_public_src：查询、读取或获取所需数据；调用 __cxxabiv1::__vmi_class_type_info::__do_find_public_src，操作全局量 LAB_00236006，根据条件分支处理，包含循环遍历。
 // 名称：__do_find_public_src
 // 地址：0x235fb4
 // 组件：libECSDK.so

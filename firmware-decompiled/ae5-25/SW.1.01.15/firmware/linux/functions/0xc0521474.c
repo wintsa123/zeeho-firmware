@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（__blk_mq_complete_request），调用 blk_mq_end_request，控制流仍需复核。
+// 功能：mq 请求软中断完成路径：队列存在 softirq_done_fn 时按标志调用该回调，否则以 rq->errors 调用 blk_mq_end_request 直接结束请求。
 // 名称：__blk_mq_complete_request
 // 地址：0xc0521474
 // 组件：Linux

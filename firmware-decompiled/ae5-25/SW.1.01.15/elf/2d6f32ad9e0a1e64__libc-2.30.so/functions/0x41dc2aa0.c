@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41dc2a48。
+// 功能：实现 _IO_str_init_readonly：初始化、分配或创建对象并建立所需关联；调用 FUN_41dc2a48，读写参数对象字段。
 // 名称：_IO_str_init_readonly
 // 地址：0x41dc2aa0
 // 组件：libc-2.30.so

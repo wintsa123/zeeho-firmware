@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：启动或停止 LE 广播：更新广播使能标志并通过 HCI 栈标志位 0xe800/0x1000 通知状态机配置或关闭广播，同时打印 start/stop advertising 调试信息。
 // 名称：lib_gap_le_advertising_control
 // 地址：0x59478
 // 组件：libbt-ipc.so

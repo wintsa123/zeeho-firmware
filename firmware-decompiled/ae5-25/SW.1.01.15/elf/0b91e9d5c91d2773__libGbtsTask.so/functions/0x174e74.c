@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSlcEstablished、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfSendBtInputCfm：设置、写入或发送数据；调用 IsSlcEstablished、CsrPmemAlloc、strlen、CsrStrNCpyZero、CsrSchedMessagePut，操作全局量 LAB_00174eea、LAB_00174f22，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfSendBtInputCfm
 // 地址：0x174e74
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、class_dev_iter_init 的调用。
+// 功能：磁盘序列迭代器起始：分配迭代器结构并调用 class_dev_iter_init/next 定位第一个块设备。
 // 名称：disk_seqf_start
 // 地址：0xc05248a8
 // 组件：Linux

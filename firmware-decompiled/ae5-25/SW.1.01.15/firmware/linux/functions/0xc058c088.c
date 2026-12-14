@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memunmap、iounmap 的调用。
+// 功能：释放设备声明的 DMA 一致内存结构：解除 ioremap/memremap 映射并释放位图和描述符。
 // 名称：dma_release_coherent_memory
 // 地址：0xc058c088
 // 组件：Linux

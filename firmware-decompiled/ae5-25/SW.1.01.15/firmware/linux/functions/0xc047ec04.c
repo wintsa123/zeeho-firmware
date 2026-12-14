@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：自底向上查找空闲区间：利用 mm_rb 的 subtree gap 搜索满足 length/align 与 low/high 限制的最大 gap，在 VMA 间找到并返回起始地址，找不到返回 -ENOMEM。
 // 名称：unmapped_area
 // 地址：0xc047ec04
 // 组件：Linux

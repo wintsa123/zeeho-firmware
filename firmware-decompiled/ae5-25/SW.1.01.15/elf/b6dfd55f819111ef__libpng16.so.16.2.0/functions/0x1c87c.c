@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1ac 处的操作。
+// 功能：实现 png_set_read_user_transform_fn：转换、编码或序列化数据；读写参数对象字段，使用常量 0x1ac、0x1c4、0x100000。
 // 名称：png_set_read_user_transform_fn
 // 地址：0x1c87c
 // 组件：libpng16.so.16.2.0

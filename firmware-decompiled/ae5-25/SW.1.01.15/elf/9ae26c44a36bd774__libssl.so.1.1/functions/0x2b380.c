@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、EVP_DigestUpdate 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00042048、BIO_write、EVP_DigestUpdate，使用字符串 "ssl/s3_enc.c"，并访问全局量 LAB_0002b3d6，根据条件分支处理。
 // 名称：FUN_0002b380
 // 地址：0x2b380
 // 组件：libssl.so.1.1

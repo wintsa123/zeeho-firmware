@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从握手输入读取消息类型和 3 字节长度，校验分片并保存消息头信息
 // 名称：FUN_004ab29c
 // 地址：0x4ab29c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 i2c_ASN1_BIT_STRING：处理相关业务逻辑；调用 memcpy，操作全局量 LAB_001d6a70、LAB_001d6a8c，根据条件分支处理，包含循环遍历。
 // 名称：i2c_ASN1_BIT_STRING
 // 地址：0x1d6a20
 // 组件：libECSDK.so

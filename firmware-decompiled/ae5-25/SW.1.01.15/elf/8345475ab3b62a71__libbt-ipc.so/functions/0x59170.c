@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：设置或清除可发现模式：更新 hci_stack+0x350 的 bit0 并在变化时置位待处理标志 0x10 后运行 HCI 状态机。
 // 名称：lib_gap_discoverable_control
 // 地址：0x59170
 // 组件：libbt-ipc.so

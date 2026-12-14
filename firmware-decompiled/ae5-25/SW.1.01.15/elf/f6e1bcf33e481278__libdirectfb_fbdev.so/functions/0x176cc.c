@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、__errno_location 的调用。
+// 功能：实现 dfb_vt_switch：处理相关业务逻辑；调用 ioctl、__errno_location、direct_messages_perror，使用字符串 "DirectFB/fbdev/vt: VT_ACTIVATE failed "，并访问全局量 DAT_0002a334，根据条件分支处理。
 // 名称：dfb_vt_switch
 // 地址：0x176cc
 // 组件：libdirectfb_fbdev.so

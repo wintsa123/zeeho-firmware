@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、OpenDirectory 的调用。
+// 功能：获取全部文件路径时的遍历回调：仅当目录项类型为 File 时把其路径 push_back 到捕获的 vector<string>，返回 true 继续遍历。
 // 名称：Descend
 // 地址：0x342028
 // 组件：libaws-cpp-sdk-core.so

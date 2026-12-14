@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、fopen 的调用。
+// 功能：实现 uploadFile：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::uploadFile、ecLog、fopen、fseek、ftell，使用字符串 "DEBUG"，并访问全局量 DAT_002d0464，根据条件分支处理。
 // 名称：uploadFile
 // 地址：0x13e85c
 // 组件：libECSDK.so

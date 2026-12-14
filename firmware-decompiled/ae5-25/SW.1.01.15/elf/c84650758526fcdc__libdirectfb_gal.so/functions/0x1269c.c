@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gco2D_SetColorSource、gco2D_SetTarget 的调用。
+// 功能：实现 galStretchBlitDstNoAlpha：处理相关业务逻辑；调用 gco2D_SetColorSource、gco2D_SetTarget、gco2D_DisableAlphaBlend、gco2D_BatchBlit、gco2D_EnableAlphaBlend，使用字符串 "galStretchBlitDstNoAlpha"，并访问全局量 LAB_000126d8，根据条件分支处理。
 // 名称：galStretchBlitDstNoAlpha
 // 地址：0x1269c
 // 组件：libdirectfb_gal.so

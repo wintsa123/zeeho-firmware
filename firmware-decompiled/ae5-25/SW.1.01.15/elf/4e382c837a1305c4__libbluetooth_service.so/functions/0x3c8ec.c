@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、memcmp 的调用。
+// 功能：实现 btSrv_removeBond：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv_removeBond、__android_log_print、pstBtAddr、AnyBtAddr、memcmp，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。
 // 名称：btSrv_removeBond
 // 地址：0x3c8ec
 // 组件：libbluetooth_service.so

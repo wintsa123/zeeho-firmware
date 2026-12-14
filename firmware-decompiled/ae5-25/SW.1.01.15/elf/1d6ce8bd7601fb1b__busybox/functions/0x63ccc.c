@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0x11。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000974c8、FUN_0008b8ec、FUN_0008b864、FUN_00060fe8、FUN_00096e28，使用字符串 ""%s" may be inet %s, but it is not allowed in…"，并访问全局量 LAB_000b2204，根据条件分支处理。
 // 名称：FUN_00063ccc
 // 地址：0x63ccc
 // 组件：busybox

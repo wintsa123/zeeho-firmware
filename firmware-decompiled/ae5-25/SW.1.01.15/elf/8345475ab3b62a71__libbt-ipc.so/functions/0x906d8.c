@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcSpl_Energy 的调用。
+// 功能：计算一段 16 位帧的对数能量并更新两组 VAD 特征输出。
 // 名称：FUN_000906d8
 // 地址：0x906d8
 // 组件：libbt-ipc.so

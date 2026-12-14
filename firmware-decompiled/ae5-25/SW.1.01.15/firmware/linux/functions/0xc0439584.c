@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、resched_curr 的调用。
+// 功能：任务切换到 DL 类：检查并更新 DL 参数，若任务在运行队列上则 resched_curr 触发抢占。
 // 名称：switched_to_dl
 // 地址：0xc0439584
 // 组件：Linux

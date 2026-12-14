@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、OALWorkQueueThread::OALWorkQueueThread 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 OALWorkQueue::start、operator_new__、OALWorkQueueThread::OALWorkQueueThread、setName、OALThread::setPriority，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：start
 // 地址：0x58372
 // 组件：libECSink.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、getxattr 的调用。
+// 功能：按路径获取 xattr：user_path_at_empty 解析路径后调用 getxattr 读取属性值，遇 -ENOENT 时置 LOOKUP_REVAL 重试一次，返回读取长度或错误
 // 名称：path_getxattr
 // 地址：0xc04a9170
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_fd、posix::Write 的调用。
+// 功能：中止当前死亡测试：按 AbortReason 生成 'R'/'T'/'L' 字节写入 write_fd，写失败时致命退出。
 // 名称：Abort
 // 地址：0xa0faa
 // 组件：libtesting-resources.so

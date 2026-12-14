@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_mgd_wext_siwfreq：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、cfg80211_wext_freq、mutex_lock、__ieee80211_get_channel，使用字符串 "net/wireless/wext-sme.c"，并访问全局量 LAB_0002ca4e，根据条件分支处理。
 // 名称：cfg80211_mgd_wext_siwfreq
 // 地址：0x2ca10
 // 组件：cfg80211.ko

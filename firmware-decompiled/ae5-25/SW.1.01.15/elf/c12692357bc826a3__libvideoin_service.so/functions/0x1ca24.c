@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 videoin::InstantReverseCallbackThread::threadLoop、__android_log_print，使用字符串 "VideoInImpl"，并访问全局量 DAT_00031218，根据条件分支处理。
 // 名称：threadLoop
 // 地址：0x1ca24
 // 组件：libvideoin_service.so

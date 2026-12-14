@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、cpufreq_init_governor 的调用。
+// 功能：设置 policy 新参数：校验 min<=max，切换 governor（exit 旧/init 新）、更新频率限制并调用驱动 verify、通知策略变化后启动调速器。
 // 名称：cpufreq_set_policy
 // 地址：0xc05f2148
 // 组件：Linux

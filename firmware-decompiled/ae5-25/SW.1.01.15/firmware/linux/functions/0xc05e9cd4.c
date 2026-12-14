@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的更新路径（rtc_update_irq），调用 queue_work_on。
+// 功能：调度 RTC 中断处理：把 rtc->irqwork 工作项提交到系统工作队列，供工作函数处理更新/周期中断。
 // 名称：rtc_update_irq
 // 地址：0xc05e9cd4
 // 组件：Linux

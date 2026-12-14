@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x11c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e03616、FUN_ram_02e6869e、end，使用字符串 "Error status, adjust goto time:%d[%d] "，并访问全局量 LAB_ram_02e0380a，根据条件分支处理。
 // 名称：FUN_ram_02e036f6
 // 地址：0x2e036f6
 // 组件：eCos

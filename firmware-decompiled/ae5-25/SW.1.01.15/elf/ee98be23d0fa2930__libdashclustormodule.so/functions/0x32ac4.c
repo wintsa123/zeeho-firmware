@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：get_btphone_stateComing，仅输出来电状态事件调试日志，不执行其他业务动作。
 // 名称：get_btphone_stateComing
 // 地址：0x32ac4
 // 组件：libdashclustormodule.so

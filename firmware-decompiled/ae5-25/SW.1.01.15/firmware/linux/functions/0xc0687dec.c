@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、software_udf 的调用。
+// 功能：填充未包装sock的diag消息：公共字段后转调inet_sk_diag_fill填充inet字段。
 // 名称：sk_diag_fill
 // 地址：0xc0687dec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch_exceptions 的调用。
+// 功能：在 catch_exceptions 控制下经成员函数指针调用 TestFactoryBase 的工厂方法并返回新建的 Test*。
 // 名称：HandleExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>
 // 地址：0xc2212
 // 组件：libtesting-resources.so

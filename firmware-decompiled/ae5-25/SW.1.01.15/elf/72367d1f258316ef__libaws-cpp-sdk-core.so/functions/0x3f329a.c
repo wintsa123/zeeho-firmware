@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_resolved_endpoint_get_url、ByteCursorToStringView 的调用。
+// 功能：读取端点解析结果中的 URL：若结果类型匹配则调用 aws_endpoints_resolved_endpoint_get_url，把 ByteCursor 转 string_view 后返回 Optional。
 // 名称：GetUrl
 // 地址：0x3f329a
 // 组件：libaws-cpp-sdk-core.so

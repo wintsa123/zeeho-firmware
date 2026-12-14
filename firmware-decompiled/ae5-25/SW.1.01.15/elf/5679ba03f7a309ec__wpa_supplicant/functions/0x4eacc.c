@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_0005a098、FUN_00054846、FUN_0005a078，使用字符串 "Disassociation notification BSSID %02x:%02x:%…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004eacc
 // 地址：0x4eacc
 // 组件：wpa_supplicant

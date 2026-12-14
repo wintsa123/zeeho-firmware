@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、PutObjectRequest 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 shared_ptr、FUN_0017c240、AlibabaCloud::OSS::PutObjectRequest::~PutObjectRequest，读写参数对象字段，返回处理结果。
 // 名称：FUN_001addf2
 // 地址：0x1addf2
 // 组件：libalibabacloud-oss-cpp-sdk.so

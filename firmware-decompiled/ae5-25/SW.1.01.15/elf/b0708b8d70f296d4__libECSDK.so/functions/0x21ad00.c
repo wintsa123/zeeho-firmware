@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_get0_enveloped、X509_ALGOR_new 的调用。
+// 功能：实现 CMS_add0_recipient_password：设置、写入或发送数据；调用 cms_get0_enveloped、X509_ALGOR_new、ERR_put_error、EVP_CIPHER_CTX_cleanup、EVP_CIPHER_CTX_init，使用字符串 "cms_pwri.c"，并访问全局量 LAB_0021ad2a，根据条件分支处理。
 // 名称：CMS_add0_recipient_password
 // 地址：0x21ad00
 // 组件：libECSDK.so

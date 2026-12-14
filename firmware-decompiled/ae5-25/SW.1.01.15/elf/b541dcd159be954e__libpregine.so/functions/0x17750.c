@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 IPC_MwCallBk_SetQueryVFSPathFunc_Handler：查询、读取或获取所需数据；调用 __android_log_print，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_MwCallBk_SetQueryVFSPathFunc_Handler
 // 地址：0x17750
 // 组件：libpregine.so

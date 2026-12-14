@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_delay_queue），调用 __msecs_to_jiffies、kblockd_schedule_delayed_work_on。
+// 功能：延迟调度指定 hw 队列的派发工作：把 hctx 的 delay_work 在指定 CPU 的 kblockd 上按毫秒延迟运行。
 // 名称：blk_mq_delay_queue
 // 地址：0xc0520ac4
 // 组件：Linux

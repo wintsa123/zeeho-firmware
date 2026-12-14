@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_anon_bdev 的调用。
+// 功能：设置超级块的用户命名空间并分配匿名块设备号：写入 s_user_ns 并调用 get_anon_bdev
 // 名称：ns_set_super
 // 地址：0xc0493ef0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PEM_read_PrivateKey、EVP_PKEY_get1_RSA 的调用。
+// 功能：实现 PEM_read_RSAPrivateKey：查询、读取或获取所需数据；调用 PEM_read_PrivateKey、EVP_PKEY_get1_RSA、EVP_PKEY_free、RSA_free，根据条件分支处理，返回处理结果。
 // 名称：PEM_read_RSAPrivateKey
 // 地址：0x1ba468
 // 组件：libECSDK.so

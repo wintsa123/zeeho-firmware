@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
+// 功能：QString::toLocal8Bit 右值重载：以字符串数据指针与结尾地址调用 QString::toLocal8Bit_helper 转成本地 8 位编码 QByteArray。
 // 名称：toLocal8Bit
 // 地址：0x177112
 // 组件：libdashclustoractivity.so

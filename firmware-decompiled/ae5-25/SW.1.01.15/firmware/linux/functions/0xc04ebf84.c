@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、lookup_one_len 的调用。
+// 功能：清理 whiteout 文件：持父目录写锁遍历条目链表，对标记为 whiteout 的名字在 upper 中 lookup_one_len 并调用 ovl_cleanup 删除，lookup 失败时打印告警，最后解锁。
 // 名称：ovl_cleanup_whiteouts
 // 地址：0xc04ebf84
 // 组件：Linux

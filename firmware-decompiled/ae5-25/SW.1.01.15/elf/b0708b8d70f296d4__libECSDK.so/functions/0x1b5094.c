@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData 的调用。
+// 功能：实现 AES_encrypt：转换、编码或序列化数据；调用 HintPreloadData，操作全局量 DAT_002d259c、DAT_002d319c，根据条件分支处理，包含循环遍历。
 // 名称：AES_encrypt
 // 地址：0x1b5094
 // 组件：libECSDK.so

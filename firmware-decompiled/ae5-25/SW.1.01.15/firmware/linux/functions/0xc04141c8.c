@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：ARM 对齐异常总处理：取指令、解析 Thumb/ARM 编码并分派到 ldr/ldm/ldrh/ldrd 模拟器，更新 PC 与结果，或按策略发送信号
 // 名称：do_alignment
 // 地址：0xc04141c8
 // 组件：Linux

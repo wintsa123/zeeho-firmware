@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、FT_Stream_ReadUShort 的调用。
+// 功能：实现 FT_Face_CheckTrueTypePatents：检查条件或比较数据并返回判断结果；调用 FUN_0001ecf4、FT_Stream_Seek、FT_Stream_ReadUShort、FT_Stream_Skip、FUN_0001ec58，使用字符串 "tt-glyf"，并访问全局量 LAB_0001ee0e，根据条件分支处理。
 // 名称：FT_Face_CheckTrueTypePatents
 // 地址：0x1ed7c
 // 组件：libfreetype.so.6.11.1

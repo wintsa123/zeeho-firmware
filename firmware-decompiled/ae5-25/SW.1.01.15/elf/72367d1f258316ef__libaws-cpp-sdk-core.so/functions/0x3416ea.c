@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：system_clock time_point 的 operator-=：把给定 nanoseconds duration 从保存的 epoch 时长中减去并返回自身。
 // 名称：operator-=
 // 地址：0x3416ea
 // 组件：libaws-cpp-sdk-core.so

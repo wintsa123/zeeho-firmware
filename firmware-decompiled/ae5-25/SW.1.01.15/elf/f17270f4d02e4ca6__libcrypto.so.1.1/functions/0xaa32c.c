@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_set_key_unchecked、DES_set_key_checked 的调用。
+// 功能：实现 DES_key_sched：处理相关业务逻辑；调用 DES_set_key_unchecked、DES_set_key_checked，根据条件分支处理，返回处理结果。
 // 名称：DES_key_sched
 // 地址：0xaa32c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_0005c8c4 的操作。
+// 功能：实现 SetLevelFilter：设置、写入或发送数据；调用 webrtc::Trace::SetLevelFilter，操作全局量 DAT_0005c8c4，返回处理结果。
 // 名称：SetLevelFilter
 // 地址：0x427e4
 // 组件：libwapm.so

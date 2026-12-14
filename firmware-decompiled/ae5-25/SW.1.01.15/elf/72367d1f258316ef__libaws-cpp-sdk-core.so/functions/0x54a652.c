@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_string_new_from_array 的调用。
+// 功能：新建配置文件段：复制段名并初始化属性哈希表；入参 param_1、param_2、param_3，主要调用 aws_mem_acquire、aws_string_new_from_array、aws_hash_table_init、aws_profile_destroy，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_new
 // 地址：0x54a652
 // 组件：libaws-cpp-sdk-core.so

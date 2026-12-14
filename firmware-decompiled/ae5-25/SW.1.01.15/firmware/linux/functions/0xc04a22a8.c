@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 inode 是否需要同步写：若 IS_SYNC(inode) 或目录带 IS_DIRSYNC 则返回 1，否则返回 0；用于 writeback 决定是否同步落盘。
 // 名称：inode_needs_sync
 // 地址：0xc04a22a8
 // 组件：Linux

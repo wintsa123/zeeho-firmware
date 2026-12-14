@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：fork 子进程执行 /bin/tar 将日志文件打包成 /media/flash/userdata/log_service.tar，父进程 waitpid 等待并输出 fork/wait 失败日志。
 // 名称：tarLog
 // 地址：0x3360c
 // 组件：libvehiclesignalmodule.so

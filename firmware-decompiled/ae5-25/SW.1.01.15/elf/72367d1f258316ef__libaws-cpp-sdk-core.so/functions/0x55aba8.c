@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：交换数组列表中两个下标的元素：断言下标都在长度内，下标相同直接返回，否则按元素大小用临时缓冲区交换内容。
 // 名称：aws_array_list_swap
 // 地址：0x55aba8
 // 组件：libaws-cpp-sdk-core.so

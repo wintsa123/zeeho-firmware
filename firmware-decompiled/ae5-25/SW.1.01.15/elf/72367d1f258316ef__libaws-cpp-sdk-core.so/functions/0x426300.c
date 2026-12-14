@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：销毁连接管理器：断言各类挂起/内部引用计数与链表为空，释放目标字符串、H2 设置列表、TLS 连接选项、代理配置、附加数据，清理互斥量、释放 client bootstrap、调用关停回调并释放内存。
 // 名称：FUN_00426300
 // 地址：0x426300
 // 组件：libaws-cpp-sdk-core.so

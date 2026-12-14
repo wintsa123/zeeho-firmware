@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：设置 bdi 的最大脏页比例，校验上限 100 且不低于 min_ratio，并更新域保留比例。
 // 名称：bdi_set_max_ratio
 // 地址：0xc0468adc
 // 组件：Linux

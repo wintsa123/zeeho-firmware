@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：静态初始化 DataDefaultPrivate 的默认配置容器：gDefSetting 指向 QHashData::shared_null 作为空 QHash<QString,QVariant>，gDisableSettings 指向 QListData::shared_null 作为空 QStringList，并注册其析构函数。
 // 名称：_INIT_3
 // 地址：0x4212ade8
 // 组件：libsysset.so.1.0.0

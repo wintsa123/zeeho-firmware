@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogicError::LogicError 的调用。
+// 功能：实现 throwLogicError：构造异常对象并抛出异常；调用 Json::throwLogicError、__cxa_allocate_exception、LogicError::LogicError、__cxa_throw，返回处理结果。
 // 名称：throwLogicError
 // 地址：0x178f7c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __seq_open_private 的调用。
+// 功能：打开与网络命名空间关联的 seq_file：检查 file 路径对应的 net->proc_net（或 sysctl 目录）非空，否则返回 -ENXIO(-6)；通过 __seq_open_private 分配 seq_file 及私有数据，失败返回 -ENOMEM(-12)。
 // 名称：seq_open_net
 // 地址：0xc04cb8cc
 // 组件：Linux

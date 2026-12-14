@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：重协商时把保存的 verify_data 及其长度写入 renegotiation_info 扩展
 // 名称：FUN_0048eb70
 // 地址：0x48eb70
 // 组件：libaws-cpp-sdk-core.so

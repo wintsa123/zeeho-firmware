@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁 qdisc：原子递减引用计数，归零时从散列表摘除、释放 stab 与 estimator、调用 ops->reset/destroy 回调并释放模块引用，递减设备引用计数，释放队列 skb 并用 call_rcu_sched 延迟释放 qdisc。
 // 名称：qdisc_destroy
 // 地址：0xc063d5e0
 // 组件：Linux

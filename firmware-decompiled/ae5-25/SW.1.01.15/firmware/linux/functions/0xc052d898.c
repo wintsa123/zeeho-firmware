@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData 的调用。
+// 功能：面向 MMIO 的优化内存拷贝：按源/目标对齐情况分块搬运，并使用 HintPreloadData 预取
 // 名称：mmiocpy
 // 地址：0xc052d898
 // 组件：Linux

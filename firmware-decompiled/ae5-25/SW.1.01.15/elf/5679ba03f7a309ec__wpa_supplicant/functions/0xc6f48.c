@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cbf84、FUN_000204c8、memcmp、FUN_000c6a84、FUN_00020fe8，使用字符串 "GAS: Drop unexpected protected GAS frame when…"，并访问全局量 LAB_000c6f8a，根据条件分支处理。
 // 名称：FUN_000c6f48
 // 地址：0xc6f48
 // 组件：wpa_supplicant

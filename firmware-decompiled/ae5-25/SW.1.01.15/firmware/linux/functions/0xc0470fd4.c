@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ilookup5、d_find_alias 的调用。
+// 功能：由 file handle 还原 shmem dentry：用 ilookup5 查 inode 后返回 d_find_alias 结果。
 // 名称：shmem_fh_to_dentry
 // 地址：0xc0470fd4
 // 组件：Linux

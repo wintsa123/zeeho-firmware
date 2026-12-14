@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 87 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 87 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libwork_queue.so.2.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · AccSemaphore、\~AccSemaphore。以下功能依据静态注释推断。
+共享库 · down、up、callback。以下功能依据静态注释推断。
 
-- [0x11cdc](functions/0x11cdc.c) 构造 AccSemaphore 对象。
-- [0x11cec](functions/0x11cec.c) 构造 AccSemaphore 对象。
-- [0x11cfc](functions/0x11cfc.c) 析构 AccSemaphore 对象。
+- [0x11d08](functions/0x11d08.c) 实现 down：处理相关业务逻辑；调用 service\_utils::AccSemaphore::down、sem\_wait，返回处理结果。
+- [0x11d16](functions/0x11d16.c) 实现 up：处理相关业务逻辑；调用 service\_utils::AccSemaphore::up、sem\_post，返回处理结果。
+- [0x11d24](functions/0x11d24.c) 实现 callback：处理相关业务逻辑；调用 service\_utils::AccThread::callback，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

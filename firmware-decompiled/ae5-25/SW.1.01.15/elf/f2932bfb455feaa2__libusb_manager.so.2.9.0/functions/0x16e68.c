@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__throw_logic_error、strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 DAT_00029bbc，根据条件分支处理。
 // 名称：FUN_00016e68
 // 地址：0x16e68
 // 组件：libusb_manager.so.2.9.0

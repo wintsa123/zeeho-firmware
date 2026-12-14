@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41d92bc8。
+// 功能：实现 bind_textdomain_codeset：初始化、分配或创建对象并建立所需关联；调用 FUN_41d92bc8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：bind_textdomain_codeset
 // 地址：0x41d92ef8
 // 组件：libc-2.30.so

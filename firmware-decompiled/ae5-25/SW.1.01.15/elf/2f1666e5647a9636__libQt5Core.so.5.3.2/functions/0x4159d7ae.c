@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::static_metacall 的调用。
+// 功能：实现 fromSignalImpl：执行同步、等待或加解锁操作；调用 QMetaMethod::fromSignalImpl、QMetaObject::static_metacall，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fromSignalImpl
 // 地址：0x4159d7ae
 // 组件：libQt5Core.so.5.3.2

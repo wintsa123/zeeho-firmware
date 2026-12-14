@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 客户端密钥 exchange 获取 RSA 客户端版本；入参 param_1、param_2、param_3、param_4、param_5，主要调用 FUN_004fbab4、FUN_004f789c、FUN_00481d3c、FUN_004837d6，并写入 p1+0xb4、p1+0x60c、p1+0x344 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00532c28
 // 地址：0x532c28
 // 组件：libaws-cpp-sdk-core.so

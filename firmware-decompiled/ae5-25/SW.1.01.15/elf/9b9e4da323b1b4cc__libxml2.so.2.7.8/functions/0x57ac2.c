@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlDebugDumpNode：输出日志或调试信息；调用 FUN_0005672c、FUN_0005705c，根据条件分支处理。
 // 名称：xmlDebugDumpNode
 // 地址：0x57ac2
 // 组件：libxml2.so.2.7.8

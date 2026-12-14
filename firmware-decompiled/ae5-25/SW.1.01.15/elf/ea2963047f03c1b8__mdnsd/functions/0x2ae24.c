@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x7fe0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033132、FUN_000348dc、FUN_00030fde、FUN_00030ea2、FUN_0001584c，使用字符串 "recvRefreshReply: received error %d from serv…"，并访问全局量 LAB_0002aed8，根据条件分支处理。
 // 名称：FUN_0002ae24
 // 地址：0x2ae24
 // 组件：mdnsd

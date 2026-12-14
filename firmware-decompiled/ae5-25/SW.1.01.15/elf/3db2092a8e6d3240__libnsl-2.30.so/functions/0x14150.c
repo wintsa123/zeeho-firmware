@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yp_master、host2netname 的调用。
+// 功能：实现 yp_update：设置、写入或发送数据；调用 yp_master、host2netname、__dcgettext、fputs、free，使用字符串 "yp_update: cannot convert host to netname "，并访问全局量 LAB_0001418c，根据条件分支处理。
 // 名称：yp_update
 // 地址：0x14150
 // 组件：libnsl-2.30.so

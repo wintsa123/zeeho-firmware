@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：调用 C_Decrypt 用 PKCS#11 私钥解密输入并分配输出缓冲
 // 名称：aws_pkcs11_lib_decrypt
 // 地址：0x473f44
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的读取路径（squashfs_read_id_index_table），调用 squashfs_read_table。
+// 功能：读取 SquashFS id 索引表：根据 id 数量计算长度，squashfs_read_table 读取并校验，失败释放。
 // 名称：squashfs_read_id_index_table
 // 地址：0xc04d38f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QChar::toUpper 的调用。
+// 功能：实现 codeToCountry：处理相关业务逻辑；调用 QLocalePrivate::codeToCountry、FUN_414fcef2、QChar::toUpper，操作全局量 DAT_415e2c9f，根据条件分支处理，包含循环遍历。
 // 名称：codeToCountry
 // 地址：0x414fd124
 // 组件：libQt5Core.so.5.3.2

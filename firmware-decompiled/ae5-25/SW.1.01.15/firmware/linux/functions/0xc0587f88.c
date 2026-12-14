@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_print_to_pagebuf 的调用。
+// 功能：导出 CPU thread_siblings 位图（十六进制格式），按 cpu_topology 中 thread sibling mask 输出到 sysfs 页。
 // 名称：thread_siblings_show
 // 地址：0xc0587f88
 // 组件：Linux

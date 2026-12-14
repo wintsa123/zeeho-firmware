@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ktime_get_real_seconds、SBORROW4 的调用。
+// 功能：执行 adjtimex 的核心状态机：按 timex.mode 更新频率、偏移、PPS、状态与 TAI 等字段，计算 PLL/FLL 修正并返回当前 time_state。
 // 名称：__do_adjtimex
 // 地址：0xc044b838
 // 组件：Linux

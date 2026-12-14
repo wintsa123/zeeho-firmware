@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetAddr、CsrBtCmLogicalChannelTypeReq_struct 的调用。
+// 功能：实现 CsrBtAvrcpCmL2caConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrCmnListSearchOffsetAddr、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、CsrBtAvrcpUtilConnAdd、ap_is_log_enable，使用字符串 "%04X%02X%06X"，并访问全局量 PTR_0046c7b8，根据条件分支处理。
 // 名称：CsrBtAvrcpCmL2caConnectAcceptCfmHandler
 // 地址：0x16b750
 // 组件：libGbtsTask.so

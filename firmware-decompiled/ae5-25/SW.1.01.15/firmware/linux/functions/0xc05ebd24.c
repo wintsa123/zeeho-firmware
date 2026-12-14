@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的获取路径（i2c_get_adapter），调用 mutex_lock、idr_find_slowpath、try_module_get。
+// 功能：按总线编号获取 I2C 适配器：持总线互斥锁用 idr_find 查找，找到后 try_module_get 增加模块引用并增加设备引用，返回适配器指针。
 // 名称：i2c_get_adapter
 // 地址：0xc05ebd24
 // 组件：Linux

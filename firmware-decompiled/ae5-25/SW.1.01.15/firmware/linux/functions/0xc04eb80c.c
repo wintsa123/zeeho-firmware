@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ovl_path_real 的调用。
+// 功能：overlay 目录打开：分配目录文件私有结构，选择真实路径打开底层目录，记录真实 file 与路径类型标志（upper/merge），打开失败则释放私有结构返回错误。
 // 名称：ovl_dir_open
 // 地址：0xc04eb80c
 // 组件：Linux

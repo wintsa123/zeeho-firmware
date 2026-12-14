@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::ObjectPart,Aws::S3::Model::ObjectPart,std::allocator<Aws::S3:…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::ObjectPart> >、std::allocator<Aws::S3::Model::ObjectPart>>、move<Aws::S3::Model::ObjectPart&>、construct<Aws::S3::M…
 // 名称：__relocate_object_a<Aws::S3::Model::ObjectPart,Aws::S3::Model::ObjectPart,std::allocator<Aws::S3::Model::ObjectPart>>
 // 地址：0x30244c
 // 组件：libaws-cpp-sdk-s3.so

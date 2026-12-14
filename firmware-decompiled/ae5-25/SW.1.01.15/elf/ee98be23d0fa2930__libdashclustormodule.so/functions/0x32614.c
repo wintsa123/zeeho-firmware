@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__aeabi_idiv 的调用。
+// 功能：api_getCalltime，从蓝牙模块通话事件节点读取通话时长并按 hh:mm:ss 格式化返回，非通话中事件返回 00:00:00。
 // 名称：api_getCalltime
 // 地址：0x32614
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::atomic::add 的调用。
+// 功能：释放引用计数句柄的弱引用计数，并在强、弱计数都归零时释放其 8 字节控制块（不销毁所指对象）。
 // 名称：FUN_00012c24
 // 地址：0x12c24
 // 组件：ec_manager_service

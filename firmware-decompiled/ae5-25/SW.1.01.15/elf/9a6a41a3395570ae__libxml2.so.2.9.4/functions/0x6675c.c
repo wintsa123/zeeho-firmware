@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNextDescendant 的调用。
+// 功能：实现 xmlXPathNextDescendantOrSelf：处理相关业务逻辑；调用 xmlXPathNextDescendant，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlXPathNextDescendantOrSelf
 // 地址：0x6675c
 // 组件：libxml2.so.2.9.4

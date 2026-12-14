@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、printk 的调用。
+// 功能：请求 IPC 交换显示缓冲区：在队列空闲块数满足需求时发送命令 6。
 // 名称：_ipc_swapbuf
 // 地址：0xc058102c
 // 组件：Linux

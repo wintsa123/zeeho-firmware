@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_unregister_match 的调用。
+// 功能：批量注销 xt matches 数组：从末元素向前逐个调用 xt_unregister_match。
 // 名称：xt_unregister_matches
 // 地址：0xc064d314
 // 组件：Linux

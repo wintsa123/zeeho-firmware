@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：mmap 页写时复制准备：锁页并确认页属于文件的 i_size 范围内，按 EOF 截取写入长度，经 __block_write_begin_int 与 __block_commit_write 建立/提交缓冲区，置脏并等待稳定页
 // 名称：block_page_mkwrite
 // 地址：0xc04b192c
 // 组件：Linux

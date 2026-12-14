@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_setsize、fput 的调用。
+// 功能：释放 AIO 环的 backing 文件：若 ctx+0xc4 非空，先 truncate_setsize(*(ring+0x10), 0) 截断环文件长度以释放页缓存，把 ring 关联对象 +0x20 的 +0x40 指针清零（解除 inode 映射持有的环信息），清 ctx+0xc4 并 fput 释放该文件
 // 名称：put_aio_ring_file
 // 地址：0xc04bd018
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SIG_SignalCreate、CsrMblkMap 的调用。
+// 功能：实现 SIG_SignalCreateGetInfoRsp：初始化、分配或创建对象并建立所需关联；调用 SIG_SignalCreate、CsrMblkMap、write_uint32、write_uint16、CsrMblkUnmap，操作全局量 LAB_0026e246、LAB_0026e220，根据条件分支处理，包含循环遍历。
 // 名称：SIG_SignalCreateGetInfoRsp
 // 地址：0x26e140
 // 组件：libGbtsTask.so

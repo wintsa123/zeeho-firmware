@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmemdup 的调用。
+// 功能：打开并解析 HID 报告描述符：按类型解析项并建立字段表，随后调用驱动 report_fixup 修正，首次解析失败则释放已分配结构。
 // 名称：hid_open_report
 // 地址：0xc0604f24
 // 组件：Linux

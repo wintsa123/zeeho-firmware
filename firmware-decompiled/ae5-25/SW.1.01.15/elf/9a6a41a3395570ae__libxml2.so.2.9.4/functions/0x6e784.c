@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathMultValues：处理相关业务逻辑；调用 valuePop、xmlXPathErr、xmlXPathCastToNumber、FUN_0006ab20、xmlXPathNumberFunction，操作全局量 LAB_0006e7d2，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathMultValues
 // 地址：0x6e784
 // 组件：libxml2.so.2.9.4

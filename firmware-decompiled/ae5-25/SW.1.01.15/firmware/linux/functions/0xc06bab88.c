@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、ipv6_proxy_select_ident 的调用。
+// 功能：UDPv6分片卸载：计算UDP校验和，按gso_size构造IPv6分片头并使用skb_segment切分报文，兼容隧道场景。
 // 名称：udp6_ufo_fragment
 // 地址：0xc06bab88
 // 组件：Linux

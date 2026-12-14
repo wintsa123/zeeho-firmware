@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecOutLevel 的调用。
+// 功能：实现 HsHfSecurityOutReqHandler：处理相关业务逻辑；调用 ap_get_module、CsrBtScSetSecOutLevel、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "@@ hf secOutgoing=0x%x,secout=0x%04x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：HsHfSecurityOutReqHandler
 // 地址：0x17871c
 // 组件：libGbtsTask.so

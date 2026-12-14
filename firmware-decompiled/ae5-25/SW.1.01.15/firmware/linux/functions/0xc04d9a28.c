@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_write_end、fat_write_failed 的调用。
+// 功能：写结束回调：generic_write_end 写入数据，失败时 fat_write_failed，成功则更新 inode 时间并置脏。
 // 名称：fat_write_end
 // 地址：0xc04d9a28
 // 组件：Linux

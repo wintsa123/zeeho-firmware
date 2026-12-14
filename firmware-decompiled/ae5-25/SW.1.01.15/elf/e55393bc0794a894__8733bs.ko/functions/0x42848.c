@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_ips_pwr_up 的调用。
+// 功能：实现 _ips_leave：处理相关业务逻辑；调用 printk、rtw_ips_pwr_up、_rtw_read32、LED，使用字符串 "%s%sRTW: ==>ips_leave cnts:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：_ips_leave
 // 地址：0x42848
 // 组件：8733bs.ko

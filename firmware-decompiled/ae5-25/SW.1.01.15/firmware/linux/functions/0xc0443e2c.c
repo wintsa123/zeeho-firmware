@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：绝对 jiffies 整秒向上对齐的封装
 // 名称：round_jiffies_up
 // 地址：0xc0443e2c
 // 组件：Linux

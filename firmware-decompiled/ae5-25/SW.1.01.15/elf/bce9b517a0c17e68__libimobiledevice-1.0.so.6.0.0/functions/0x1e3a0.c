@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strcmp 的调用。
+// 功能：实现 mobilesync_actions_add：设置、写入或发送数据；调用 strdup、strcmp、plist_new_array、plist_new_string、plist_array_append_item，使用字符串 "SyncDeviceLinkEntityNamesKey"，根据条件分支处理，包含循环遍历。
 // 名称：mobilesync_actions_add
 // 地址：0x1e3a0
 // 组件：libimobiledevice-1.0.so.6.0.0

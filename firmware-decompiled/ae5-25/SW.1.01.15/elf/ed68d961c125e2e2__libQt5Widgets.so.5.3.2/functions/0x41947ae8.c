@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isReadOnly、filePath 的调用。
+// 功能：实现 dropMimeData：处理相关业务逻辑；调用 QDirModel::dropMimeData、FUN_41947fe2、isReadOnly、filePath、QDir::separator，操作全局量 LAB_41947d68，根据条件分支处理，包含循环遍历。
 // 名称：dropMimeData
 // 地址：0x41947ae8
 // 组件：libQt5Widgets.so.5.3.2

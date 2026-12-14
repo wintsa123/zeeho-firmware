@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::to_string 的调用。
+// 功能：实现 payload[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::RestoreObjectRequest::payload_abi_cxx11_、std::__cxx11::stringstream::stringstream、std::__cxx11::to_string、std::__cxx11::string::~string、FUN_0022cff4，使用字符串 "<?xml version="1.0" encoding="UTF-8"?>"，根据条件分支处理…
 // 名称：payload[abi:cxx11]
 // 地址：0x208d60
 // 组件：libalibabacloud-oss-cpp-sdk.so

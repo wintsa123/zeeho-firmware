@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key 的调用。
+// 功能：为连接套接字注册重传、延迟确认与保活三个定时器回调。
 // 名称：inet_csk_init_xmit_timers
 // 地址：0xc065ad58
 // 组件：Linux

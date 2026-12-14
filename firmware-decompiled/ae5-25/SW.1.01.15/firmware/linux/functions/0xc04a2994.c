@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mark_inode_dirty 的调用。
+// 功能：通用时间戳更新：根据 flags（ATIME/MTIME/CTIME）把当前时间写入 inode 对应时间字段，并调用 __mark_inode_dirty 标记脏；处理时间相等无需更新。
 // 名称：generic_update_time
 // 地址：0xc04a2994
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：_Rb_tree 的 _M_create_node(piecewise...)：分配红色树节点并在值区用 piecewise 参数构造键值对。
 // 名称：_M_create_node<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // 地址：0x344380
 // 组件：libaws-cpp-sdk-core.so

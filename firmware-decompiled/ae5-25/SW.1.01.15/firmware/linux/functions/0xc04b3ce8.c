@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_super、filemap_write_and_wait 的调用。
+// 功能：同步块设备：若设备已挂载则 get_super 取得超级块、sync_filesystem 同步后 drop_super；未挂载时直接对 bdev inode 的地址空间调用 filemap_write_and_wait 写回并等待，返回错误码
 // 名称：fsync_bdev
 // 地址：0xc04b3ce8
 // 组件：Linux

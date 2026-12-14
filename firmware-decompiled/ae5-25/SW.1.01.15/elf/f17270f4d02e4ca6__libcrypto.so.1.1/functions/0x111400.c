@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OPENSSL_sk_num 的调用。
+// 功能：实现 CRYPTO_set_ex_data：设置、写入或发送数据；调用 OPENSSL_sk_new_null、OPENSSL_sk_num、OPENSSL_sk_set、OPENSSL_sk_push、ERR_put_error，使用字符串 "crypto/ex_data.c"，并访问全局量 LAB_00111448，根据条件分支处理。
 // 名称：CRYPTO_set_ex_data
 // 地址：0x111400
 // 组件：libcrypto.so.1.1

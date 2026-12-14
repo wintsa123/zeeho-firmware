@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：实现 aboutToFinish：处理相关业务逻辑；调用 MSPCBK_NavQueue::aboutToFinish、QMessageLogger::debug、QDebug::~QDebug，使用字符串 "qfunnyplayersession.cpp"，返回处理结果。
 // 名称：aboutToFinish
 // 地址：0x1cc50
 // 组件：libfunnyutil.so.1.0.0

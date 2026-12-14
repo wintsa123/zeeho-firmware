@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 ListDirectoryBuckets：处理相关业务逻辑；调用 Aws::S3::S3Client::ListDirectoryBuckets、Aws::Utils::Outcome<Aws::S3::Model::ListDirectoryBucketsResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RA…
 // 名称：ListDirectoryBuckets
 // 地址：0x265404
 // 组件：libaws-cpp-sdk-s3.so

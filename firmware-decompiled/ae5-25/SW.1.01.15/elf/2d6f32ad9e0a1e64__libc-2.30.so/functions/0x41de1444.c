@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 adjtimex 的调用。
+// 功能：实现 ntp_gettime：处理相关业务逻辑；调用 adjtimex，读写参数对象字段，返回处理结果。
 // 名称：ntp_gettime
 // 地址：0x41de1444
 // 组件：libc-2.30.so

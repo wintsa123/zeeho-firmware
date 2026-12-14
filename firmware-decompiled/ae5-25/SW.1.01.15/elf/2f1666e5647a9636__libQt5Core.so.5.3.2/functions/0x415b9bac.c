@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::insert 的调用。
+// 功能：实现 timerInsert：设置、写入或发送数据；调用 QTimerInfoList::timerInsert、FUN_415ba036、QListData::insert、FUN_415ba0c0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：timerInsert
 // 地址：0x415b9bac
 // 组件：libQt5Core.so.5.3.2

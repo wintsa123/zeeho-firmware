@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_run_queues、raise_softirq 的调用。
+// 功能：本地 CPU 定时器入口：运行高精度定时器队列并触发 TIMER_SOFTIRQ
 // 名称：run_local_timers
 // 地址：0xc0444950
 // 组件：Linux

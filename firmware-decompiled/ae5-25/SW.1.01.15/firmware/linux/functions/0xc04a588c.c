@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、save_mount_options_part_0 的调用。
+// 功能：put_mountpoint：递减 mountpoint 引用计数，归零时清 dentry 的 DCACHE_MOUNTED 标志、从 mountpoint 哈希表摘除并 kfree 释放；计数非零直接返回。
 // 名称：put_mountpoint
 // 地址：0xc04a588c
 // 组件：Linux

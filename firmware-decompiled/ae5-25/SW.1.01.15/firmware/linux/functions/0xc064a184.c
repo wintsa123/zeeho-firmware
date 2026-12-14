@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：按协议族与可选 logger 名称输出报文日志：选定 net->nf_loggers[pf] 或按名称查表找到 logger 后，vsnprintf 格式化 128 字节消息并调用 logger->log 回调。
 // 名称：nf_log_packet
 // 地址：0xc064a184
 // 组件：Linux

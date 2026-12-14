@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：实现 __gnu_usdivuha3：处理相关业务逻辑；调用 block、__aeabi_uidiv、FUN_420d3c3c，返回处理结果。
 // 名称：__gnu_usdivuha3
 // 地址：0x420d4458
 // 组件：libgcc_s.so.1

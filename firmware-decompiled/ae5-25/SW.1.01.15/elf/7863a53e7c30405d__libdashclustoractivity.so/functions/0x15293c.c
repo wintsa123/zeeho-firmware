@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
+// 功能：连接蓝牙电话：把目标地址转 hex 打印日志后调用 Api_BtPhone::api_btphone_setconnect 发起连接。
 // 名称：ConnectBTPhone
 // 地址：0x15293c
 // 组件：libdashclustoractivity.so

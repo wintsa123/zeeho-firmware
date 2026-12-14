@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usecs_to_jiffies、sk_reset_timer 的调用。
+// 功能：快速重传/恢复状态机核心：根据 ACK 和 SACK 信息判断是否需要进入恢复、撤销恢复、标记丢失、调整 cwnd 并发起重传。
 // 名称：tcp_fastretrans_alert
 // 地址：0xc0662bd4
 // 组件：Linux

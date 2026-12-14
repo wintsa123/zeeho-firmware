@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、dst_release 的调用。
+// 功能：释放 IPv6 cork 发送缓存：释放 frag 列表、dst 引用和 options。
 // 名称：ip6_cork_release
 // 地址：0xc0699250
 // 组件：Linux

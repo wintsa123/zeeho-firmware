@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：关闭中断后读取全局当前 tick 设备的名称，用 snprintf 写入 sysfs 缓冲区，随后恢复中断。
 // 名称：sysfs_show_current_tick_dev
 // 地址：0xc044e428
 // 组件：Linux

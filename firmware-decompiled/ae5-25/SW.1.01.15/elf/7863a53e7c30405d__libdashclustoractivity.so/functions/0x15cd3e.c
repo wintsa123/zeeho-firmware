@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLabel::setText 的调用。
+// 功能：设置文本标签辅助：对象非空时调用 QLabel::setText 更新文本。
 // 名称：FUN_0015cd3e
 // 地址：0x15cd3e
 // 组件：libdashclustoractivity.so

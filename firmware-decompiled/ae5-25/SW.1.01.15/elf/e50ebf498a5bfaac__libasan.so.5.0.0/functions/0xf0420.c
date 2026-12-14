@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e79b0、FUN_000eeb84、FUN_000ec004、FUN_000ec2e4、FUN_000eb328，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00115ac8，根据条件分支处理。
 // 名称：FUN_000f0420
 // 地址：0xf0420
 // 组件：libasan.so.5.0.0

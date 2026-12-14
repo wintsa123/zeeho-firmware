@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_CODEC_SBC_Alloc、OI_SBC_ExpandFrameFields 的调用。
+// 功能：重置 SBC 解码器上下文：清零 0x58 结构、按声道/子带分配缓冲、展开帧参数并初始化位流状态。
 // 名称：internal_DecoderReset
 // 地址：0x7d450
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTAudioCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTAudioCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] write payload error "，并访问全局量 LAB_0003fe2c，…
 // 名称：BTAudioCbk
 // 地址：0x3fd50
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_check_replacement、try_module_get 的调用。
+// 功能：在本地 CPU 解除时钟事件设备绑定：若它是当前 tick 设备，先查找可替代设备并安装，再摘除原设备；无可用替代时返回 -EBUSY。
 // 名称：__clockevents_unbind
 // 地址：0xc044e5b0
 // 组件：Linux

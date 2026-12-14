@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、CARRY4 的调用。
+// 功能：读取高分辨率单调时钟：调用 clock_gettime(CLOCK_MONOTONIC_RAW) 获取秒/纳秒，换算为 64 位纳秒时间并写入输出双字，系统调用失败时上报错误 0x18 并返回 -1。
 // 名称：aws_high_res_clock_get_ticks
 // 地址：0x56a662
 // 组件：libaws-cpp-sdk-core.so

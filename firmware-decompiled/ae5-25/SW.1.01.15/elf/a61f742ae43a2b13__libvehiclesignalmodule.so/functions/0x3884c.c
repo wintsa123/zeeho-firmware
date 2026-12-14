@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：TransferManager::AbortMultipartUpload：取消指定句柄、加入任务队列，并向执行器提交中止分片上传的异步任务。
 // 名称：AbortMultipartUpload
 // 地址：0x3884c
 // 组件：libvehiclesignalmodule.so

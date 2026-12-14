@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造标准重试策略，把整数最大重试次数转发给构造函数。
 // 名称：MakeShared<Aws::Client::StandardRetryStrategy,int&>
 // 地址：0x3b12fc
 // 组件：libaws-cpp-sdk-core.so

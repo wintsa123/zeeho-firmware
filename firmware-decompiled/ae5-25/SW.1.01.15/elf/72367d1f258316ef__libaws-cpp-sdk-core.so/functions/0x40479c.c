@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按游标添加 string header：断言 headers 非空，构造 type=7 的 header 描述，调用 FUN_00403f94 拷贝 name/value 并 push_back。
 // 名称：aws_event_stream_add_string_header_by_cursor
 // 地址：0x40479c
 // 组件：libaws-cpp-sdk-core.so

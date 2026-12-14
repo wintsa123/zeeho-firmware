@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorUnzip 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、SUB168、VectorUnzip、VectorCopyLong、VectorSub，读写参数对象字段。
 // 名称：FUN_00030bf8
 // 地址：0x30bf8
 // 组件：libturbojpeg.so.0.1.0

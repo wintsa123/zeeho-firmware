@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、__fxstat64 的调用。
+// 功能：实现 _gfortran_fstat_i8_sub：处理相关业务逻辑；调用 _gfortran_runtime_error、FUN_00098f1c、__fxstat64、__errno_location、VectorShiftRight，使用字符串 "Array rank of SARRAY is not 1."，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_fstat_i8_sub
 // 地址：0xa4a54
 // 组件：libgfortran.so.5.0.0

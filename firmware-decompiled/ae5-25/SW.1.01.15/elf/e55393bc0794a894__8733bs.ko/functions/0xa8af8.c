@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btc_ex_specific_packet_notify 的调用。
+// 功能：实现 EXhalbtcoutsrc_specific_packet_notify：处理相关业务逻辑；调用 FUN_000a651c、rtw_btc_ex_specific_packet_notify，根据条件分支处理，读写参数对象字段。
 // 名称：EXhalbtcoutsrc_specific_packet_notify
 // 地址：0xa8af8
 // 组件：8733bs.ko

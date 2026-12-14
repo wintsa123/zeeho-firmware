@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strcpy 的调用。
+// 功能：响应 NDISC 相关 sysctl 变化：解析新旧参数（retrans_time、base_reachable_time 等），更新邻居参数并通知接口信息。
 // 名称：ndisc_ifinfo_sysctl_change
 // 地址：0xc06aaa2c
 // 组件：Linux

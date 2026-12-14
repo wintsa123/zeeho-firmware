@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00012670、__android_log_print、FUN_000128ac、FUN_00012754，使用字符串 "network_control"，根据条件分支处理。
 // 名称：FUN_00012afc
 // 地址：0x12afc
 // 组件：nw_control

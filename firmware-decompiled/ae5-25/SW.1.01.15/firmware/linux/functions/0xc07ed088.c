@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、printk 的调用。
+// 功能：建立看门狗子系统基础：创建工作队列 watchdogd、注册 watchdog 设备类和字符设备号，失败时清理已创建对象。
 // 名称：watchdog_dev_init
 // 地址：0xc07ed088
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_v、_Identity::operator 的调用。
+// 功能：在哈希码相等时从结点取出 string 键并与查询键用 equal_to<string> 比较，返回是否相等。
 // 名称：_S_equals
 // 地址：0xce190
 // 组件：libtesting-resources.so

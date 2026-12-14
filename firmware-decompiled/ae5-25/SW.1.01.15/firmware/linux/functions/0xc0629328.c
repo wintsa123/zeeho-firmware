@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：根据 IFF_PROMISC/IFF_ALLMULTI 标志和设备多播地址数量决定接收过滤模式，并调用网卡驱动的 ndo_set_rx_mode 下发给硬件。
 // 名称：__dev_set_rx_mode
 // 地址：0xc0629328
 // 组件：Linux

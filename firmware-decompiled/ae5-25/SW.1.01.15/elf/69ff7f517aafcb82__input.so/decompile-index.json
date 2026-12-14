@@ -9,7 +9,7 @@
     "external": 15,
     "entries": 39,
     "functions": 24,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -197,9 +197,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106e8.c",
-      "sha256": "5fc6b7572fa1bc59ed1f7c429d44d45d2e371ed7b8458de0af7eb0a40d30d737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75a0cec8a36a4fd942ac127fda897438e0eda0740bc04c2bd2c240df44ea9165",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、tslib_parse_vars、free；操作全局量 PTR_FUN_00011378_1_00021ee8、DAT_00021ef4；根据条件分支处理"
     },
     {
       "address": "0x10788",
@@ -207,9 +208,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10788.c",
-      "sha256": "f1543b18c3c042245d1c9257c51c85c50843bd0a865c6d6e97dbc677bbf2b894",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb294032281d4ec76769c01c27f2988aadf89f0027f6e3d78c1f107bbd33b8ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、fwrite、free；使用字符串 \"tslib: Unable to un-grab selected input devic…\"；根据条件分支处理"
     },
     {
       "address": "0x107fc",
@@ -217,9 +219,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107fc.c",
-      "sha256": "5708ba516c16699f242e01a501a1f77cb36fd547d93d7fc99beb3c1dfb0875a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4f1f7e2f2f018000c5e39ab7663cce92334799e46888ad3c27aa9d8037c9023",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、fwrite、touchscreen；使用字符串 \"tslib: Selected device is not a Linux input e…\"；并访问全局量 LAB_000108da"
     },
     {
       "address": "0x10a9c",
@@ -227,9 +230,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a9c.c",
-      "sha256": "b21d03c0712310162a69de5f9e3a6cb3ef2e6afd87086d1582650d6ed558e41a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd50e84ac1b41699b8df5e0dedf3dd3117becf85b59551e6bdd6922f27bbbe33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 free、malloc、calloc、FUN_000107fc、read；使用字符串 \"tslib: dropped y = 0 \"；并访问全局量 LAB_00010ad0"
     },
     {
       "address": "0x11378",
@@ -237,9 +241,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11378.c",
-      "sha256": "891676295decffd9a24c3f9c7d854411e4feea5d253f1728b884aa9374ba9045",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "205a3fcd5af33aac265f67911078671bf5db8e5d2da79f741dc7e940518354b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000107fc、read、__errno_location、fwrite、fprintf；使用字符串 \"tslib: dropped y = 0 \"；并访问全局量 LAB_000116f6"
     },
     {
       "address": "0x11730",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_client_query 的调用。
+// 功能：按服务类型发起远端 SDP 查询：仅接受 UUID 0x110c(AVRCP)，调用 SDP 客户端查询并传入解析回调。
 // 名称：avrcp_query_remote_sdp
 // 地址：0x6401c
 // 组件：libbt-ipc.so

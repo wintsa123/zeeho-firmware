@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_gen_loop、nmea_info2GPGGA 的调用。
+// 功能：实现 nmea_generate_from：处理相关业务逻辑；调用 nmea_gen_loop、nmea_info2GPGGA、nmea_gen_GPGGA、nmea_gsv_npack、nmea_info2GPGSV，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：nmea_generate_from
 // 地址：0x12e18
 // 组件：libnmea.so.0.5.3

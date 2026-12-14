@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、__errno_location 的调用。
+// 功能：实现 BIO_sock_info：处理相关业务逻辑；调用 FUN_0007879c、getsockname、__errno_location、ERR_put_error，使用字符串 "crypto/bio/b_sock.c"，根据条件分支处理，返回处理结果。
 // 名称：BIO_sock_info
 // 地址：0x7b66c
 // 组件：libcrypto.so.1.1

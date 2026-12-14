@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_chandef_create：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null，使用字符串 "net/wireless/chan.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_chandef_create
 // 地址：0x2a8c4
 // 组件：cfg80211.ko

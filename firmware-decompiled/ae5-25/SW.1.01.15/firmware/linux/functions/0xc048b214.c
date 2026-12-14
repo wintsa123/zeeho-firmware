@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_block_constprop_0、slabs_destroy 的调用。
+// 功能：释放单个 pfmemalloc 缓存对象：调用 free_block 归还该对象并销毁变空的 slab
 // 名称：cache_free_pfmemalloc.constprop.0
 // 地址：0xc048b214
 // 组件：Linux

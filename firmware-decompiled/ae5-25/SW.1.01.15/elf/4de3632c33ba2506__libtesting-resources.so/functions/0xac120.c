@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::set_current_test_suite 的调用。
+// 功能：跳过整个测试套件：为套件内每条测试记录跳过结果并触发相应监听器事件。
 // 名称：Skip
 // 地址：0xac120
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、PKCS5_PBKDF2_HMAC_SHA1 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、PKCS5_PBKDF2_HMAC_SHA1，根据条件分支处理。
 // 名称：FUN_000752ca
 // 地址：0x752ca
 // 组件：hostapd

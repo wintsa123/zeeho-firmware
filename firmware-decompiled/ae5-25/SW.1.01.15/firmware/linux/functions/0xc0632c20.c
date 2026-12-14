@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、tcp_ca_get_name_by_key 的调用。
+// 功能：填充路由度量属性 RTA_METRICS：在 skb 中开启嵌套属性，逐位输出 rta_multipath、rta_mtu、rta_cc_algo 等度量值，TCP 拥塞算法通过 tcp_ca_get_name_by_key 转名称，出错时裁剪 skb。
 // 名称：rtnetlink_put_metrics
 // 地址：0xc0632c20
 // 组件：Linux

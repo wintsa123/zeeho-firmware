@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_destroy 的调用。
+// 功能：批量销毁链表中的 slab：逐项摘链、重置链表项后交给 slab_destroy 释放
 // 名称：slabs_destroy
 // 地址：0xc048b170
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABuffer 的调用。
+// 功能：实现 releaseQueue：清理、释放相关资源或注销对象；调用 CarbitECSDK::DataService::releaseQueue、operator_delete、ABuffer::~ABuffer，操作全局量 LAB_000faea2，根据条件分支处理，包含循环遍历。
 // 名称：releaseQueue
 // 地址：0xfae60
 // 组件：libECSDK.so

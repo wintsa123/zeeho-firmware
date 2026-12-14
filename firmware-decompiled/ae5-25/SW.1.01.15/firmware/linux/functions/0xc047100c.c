@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __insert_inode_hash 的调用。
+// 功能：生成 shmem inode 的 file handle：校验目录/连接数条件，把 ino 与生成号写入 handle。
 // 名称：shmem_encode_fh
 // 地址：0xc047100c
 // 组件：Linux

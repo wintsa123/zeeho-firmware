@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 stop_ap_mode、_rtw_spinlock_free 的调用。
+// 功能：实现 free_mlme_ap_info：清理、释放相关资源或注销对象；调用 stop_ap_mode、_rtw_spinlock_free，读写参数对象字段。
 // 名称：free_mlme_ap_info
 // 地址：0x52aa4
 // 组件：8733bs.ko

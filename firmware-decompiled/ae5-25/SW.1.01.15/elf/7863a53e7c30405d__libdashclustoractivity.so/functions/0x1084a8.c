@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_changing：转向灯变化槽；param_1 为 0 时调用 vtable+0x1fc，否则调用 vtable+0x1f8(host,param_1)。
 // 名称：slots_lamp_changing
 // 地址：0x1084a8
 // 组件：libdashclustoractivity.so

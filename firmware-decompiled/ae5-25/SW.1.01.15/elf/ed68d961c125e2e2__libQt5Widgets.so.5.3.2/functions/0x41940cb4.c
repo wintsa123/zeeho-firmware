@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeViewPrivate::updateScrollBars、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 scrollTo：处理相关业务逻辑；调用 QTreeView::scrollTo、FUN_4193c71c、FUN_419296cc、QTreeViewPrivate::updateScrollBars、FUN_418cd89c，操作全局量 LAB_41940e56、LAB_41940d9e，根据条件分支处理，包含循环遍历。
 // 名称：scrollTo
 // 地址：0x41940cb4
 // 组件：libQt5Widgets.so.5.3.2

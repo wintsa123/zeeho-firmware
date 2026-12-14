@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_right_trim_pred、aws_logger_get 的调用。
+// 功能：解析 profile 段头行：校验 [profile ...] 括号、config/credentials 文件规则与 sso-session 限制；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054aea8
 // 地址：0x54aea8
 // 组件：libaws-cpp-sdk-core.so

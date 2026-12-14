@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：Defaults::SetLegacyClientConfiguration 为客户端应用 legacy 默认配置：仅把重试策略初始化为 "default" 并赋给配置对象。
 // 名称：SetLegacyClientConfiguration
 // 地址：0x3830b8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 UploadPart：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssEncryptionClient::UploadPart、FUN_001a5f4c、FUN_001b5be2、FUN_001a6bd8、FUN_001b5a3e，使用字符串 "ValidateError"，根据条件分支处理，读写参数对象字段。
 // 名称：UploadPart
 // 地址：0x1ad38c
 // 组件：libalibabacloud-oss-cpp-sdk.so

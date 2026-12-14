@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：扫描超时槽：若 +0xc2 的 6 字节地址为全零（尚未连接设备），先调 StopScan 再调 ScanBTPhone 重启扫描。
 // 名称：slot_searchTimeOut
 // 地址：0x168a7c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、abort 的调用。
+// 功能：对齐分配器的 calloc：按 num*size 申请对齐内存并清零，分配失败输出错误并 abort。
 // 名称：FUN_005598ac
 // 地址：0x5598ac
 // 组件：libaws-cpp-sdk-core.so

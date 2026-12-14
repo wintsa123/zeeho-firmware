@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_ConfigRspCs 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 L2CA_ConfigRspCs、__stack_chk_fail，根据条件分支处理。
 // 名称：FUN_002705fc
 // 地址：0x2705fc
 // 组件：libGbtsTask.so

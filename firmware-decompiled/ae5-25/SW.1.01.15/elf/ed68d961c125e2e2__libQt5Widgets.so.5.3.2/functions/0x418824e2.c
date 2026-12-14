@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4186dff2。
+// 功能：实现 styleSheet：处理相关业务逻辑；调用 QWidget::styleSheet、FUN_4186dff2，根据条件分支处理，返回处理结果。
 // 名称：styleSheet
 // 地址：0x418824e2
 // 组件：libQt5Widgets.so.5.3.2

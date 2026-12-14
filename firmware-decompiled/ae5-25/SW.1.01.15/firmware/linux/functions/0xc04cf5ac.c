@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、configfs_get_name 的调用。
+// 功能：从父 configfs 目录的 dirent 链表中按名称摘除条目：写锁保护，configfs_get_name 与 strcmp 匹配，摘链后 configfs_drop_dentry 并递减 dirent 引用，必要时释放名称、fragment 和 dirent 缓存。
 // 名称：configfs_hash_and_remove
 // 地址：0xc04cf5ac
 // 组件：Linux

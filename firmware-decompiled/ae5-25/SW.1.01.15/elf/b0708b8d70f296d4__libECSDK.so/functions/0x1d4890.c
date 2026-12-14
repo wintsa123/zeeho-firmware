@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、EVP_PBE_find 的调用。
+// 功能：实现 EVP_PBE_CipherInit：初始化、分配或创建对象并建立所需关联；调用 OBJ_obj2nid、EVP_PBE_find、ERR_put_error、BUF_strlcpy、i2t_ASN1_OBJECT，使用字符串 "evp_pbe.c"，并访问全局量 DAT_002df960，根据条件分支处理。
 // 名称：EVP_PBE_CipherInit
 // 地址：0x1d4890
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_acl_unlock 的调用。
+// 功能：实现 sm_unlock_acl：执行同步、等待或加解锁操作；调用 dm_acl_find_by_tbdaddr_acl_type、dm_acl_unlock、dm_acl_close、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_unlock_acl
 // 地址：0x269ed4
 // 组件：libGbtsTask.so

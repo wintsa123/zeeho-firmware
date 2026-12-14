@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_search_long 的调用。
+// 功能：VFAT 按长名查找目录项：调用 fat_search_long 返回匹配信息。
 // 名称：vfat_find
 // 地址：0xc04dc320
 // 组件：Linux

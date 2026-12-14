@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::min<unsigned_int>、__assert_fail、memcmp，使用字符串 "this->cstr_ && other.cstr_"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001bc304
 // 地址：0x1bc304
 // 组件：libalibabacloud-oss-cpp-sdk.so

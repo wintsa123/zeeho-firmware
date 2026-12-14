@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：实现 GetNodeKey[abi:cxx11]：查询、读取或获取所需数据；调用 PList::Dictionary::GetNodeKey_abi_cxx11_、std::_Rb_tree_increment、std::__cxx11::string::_M_construct<char*>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GetNodeKey[abi:cxx11]
 // 地址：0x172f8
 // 组件：libplist++-2.0.so.3.3.0

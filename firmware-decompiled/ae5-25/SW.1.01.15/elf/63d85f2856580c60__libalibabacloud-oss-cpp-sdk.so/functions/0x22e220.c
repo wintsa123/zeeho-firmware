@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 __throw_regex_error：中止执行流程或报告断言失败；调用 std::__throw_regex_error、abort，返回处理结果。
 // 名称：__throw_regex_error
 // 地址：0x22e220
 // 组件：libalibabacloud-oss-cpp-sdk.so

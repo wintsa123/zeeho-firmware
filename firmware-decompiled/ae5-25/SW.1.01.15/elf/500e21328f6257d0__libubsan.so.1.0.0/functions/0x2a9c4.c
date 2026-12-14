@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 piVar1 偏移 0x1a 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00020828、FUN_00023d54、limit、FUN_0002a4d0、FUN_0002a528，使用字符串 "%s: Thread limit (%u threads) exceeded. Dying…"，并访问全局量 DAT_00055380，根据条件分支处理。
 // 名称：FUN_0002a9c4
 // 地址：0x2a9c4
 // 组件：libubsan.so.1.0.0

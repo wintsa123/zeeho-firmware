@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、proc_put_char_part_0 的调用。
+// 功能：unsigned long 向量 proc 处理核心：读时输出向量值，写时解析空格分隔的整数并按 min/max 校验，支持比例因子换算。
 // 名称：__do_proc_doulongvec_minmax
 // 地址：0xc0422a18
 // 组件：Linux

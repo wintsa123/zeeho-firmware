@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_der_decoder_new、aws_der_decoder_load_ecc_key_pair 的调用。
+// 功能：AWS ECC 密钥对新建从 asn1；入参 param_1、param_2，主要调用 aws_der_decoder_new、aws_der_decoder_load_ecc_key_pair、aws_ecc_key_pair_new_from_public_key、aws_mem_calloc，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_key_pair_new_from_asn1
 // 地址：0x547688
 // 组件：libaws-cpp-sdk-core.so

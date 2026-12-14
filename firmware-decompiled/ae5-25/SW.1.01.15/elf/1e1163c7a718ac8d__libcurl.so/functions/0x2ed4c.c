@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_url_dup、curl_url_set 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_url_dup、curl_url_set、curl_strequal、curl_url_get、curl_url_cleanup，使用字符串 ";type="，并访问全局量 DAT_0005bc3c，根据条件分支处理。
 // 名称：FUN_0002ed4c
 // 地址：0x2ed4c
 // 组件：libcurl.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 221 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 221 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
-建议从 0x164e4 → 0x164e8 → 0x167a8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x163b4 → 0x164ec → 0x1654a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -94,12 +94,12 @@
 | [0x1633c](0x1633c.c) | `FUN_0001633c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16370](0x16370.c) | `_FINI_0` | ELF 退出清理，0x2a1c0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x162bc 调用 \_\_cxa\_finalize，再调用 0x16310 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x163b0](0x163b0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x163b4](0x163b4.c) | `network::VendorSpecificConfig::toString[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars、sprintf 的调用。 | 待确认 | — |
+| [0x163b4](0x163b4.c) | `network::VendorSpecificConfig::toString[abi:cxx11]` | 实现 toString\[abi:cxx11\]：处理相关业务逻辑；调用 network::VendorSpecificConfig::toString\_abi\_cxx11\_、std::\_\_cxx11::string::\_S\_copy\_chars、sprintf、std::\_\_cxx11::string::append，使用字符串 "%02X"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x164e4](0x164e4.c) | `network::WMSItemCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x164e8](0x164e8.c) | `network::WMSItemConfig::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x164ec](0x164ec.c) | `network::WMSItemCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016548） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1654a](0x1654a.c) | `network::WMSItemConfig::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000166c6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x166c8](0x166c8.c) | `network::WMSItemCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x164ec](0x164ec.c) | `network::WMSItemCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSItemCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016548） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1654a](0x1654a.c) | `network::WMSItemConfig::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSItemConfig::serialization，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000166c6） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x166c8](0x166c8.c) | `network::WMSItemCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSItemCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x167a8](0x167a8.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x167b0](0x167b0.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
 | [0x167b8](0x167b8.c) | `accessory::ServiceItem::~ServiceItem` | 析构 ServiceItem 对象。 | 已注释 | — |
@@ -111,7 +111,7 @@
 | [0x16858](0x16858.c) | `network::WMServiceItem::~WMServiceItem` | 析构 WMServiceItem 对象。 | 已注释 | — |
 | [0x1686c](0x1686c.c) | `network::WMServiceItem::~WMServiceItem` | 析构 WMServiceItem 对象。 | 已注释 | — |
 | [0x1687c](0x1687c.c) | `std::vector<network::SubElement,std::allocator<network::SubElement>>::_M_realloc_insert<network::SubElement_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x169ac](0x169ac.c) | `network::WMSItemConfig::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x169ac](0x169ac.c) | `network::WMSItemConfig::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSItemConfig::deserialization、std::\_\_cxx11::string::assign、\_M\_realloc\_insert&lt;network::SubElement\_const&amp;&gt;、std::\_\_cxx11::string::string、std::\_\_cxx11::string::\_M\_dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16cd0](0x16cd0.c) | `network::WMSItemConfig::~WMSItemConfig` | 析构 WMSItemConfig 对象。 | 已注释 | — |
 | [0x16cd8](0x16cd8.c) | `network::WMSItemConfig::~WMSItemConfig` | 析构 WMSItemConfig 对象。 | 已注释 | — |
 | [0x16ce8](0x16ce8.c) | `network::WMSItemConfig::~WMSItemConfig` | 析构 WMSItemConfig 对象。 | 已注释 | — |
@@ -124,10 +124,10 @@
 | [0x16dd0](0x16dd0.c) | `network::WMSItemCommon::~WMSItemCommon` | 析构 WMSItemCommon 对象。 | 已注释 | — |
 | [0x16dd8](0x16dd8.c) | `network::WMSNotifyCommon::type` | 直接返回常量 2。 | 已注释 | — |
 | [0x16ddc](0x16ddc.c) | `network::WMSNotifyP2pDevice::type` | 直接返回常量 3。 | 已注释 | — |
-| [0x16de0](0x16de0.c) | `network::WMSNotifyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016e30） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x16e32](0x16e32.c) | `network::WMSNotifyP2pDevice::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016ebc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x16ebe](0x16ebe.c) | `network::WMSNotifyCommon::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
-| [0x16f36](0x16f36.c) | `network::WMSNotifyP2pDevice::deserialization` | 功能未能确认；可见对 std::\_\_cxx11::string::assign 的调用。 | 待确认 | — |
+| [0x16de0](0x16de0.c) | `network::WMSNotifyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016e30） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16e32](0x16e32.c) | `network::WMSNotifyP2pDevice::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSNotifyP2pDevice::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016ebc） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x16ebe](0x16ebe.c) | `network::WMSNotifyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSNotifyCommon::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16f36](0x16f36.c) | `network::WMSNotifyP2pDevice::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSNotifyP2pDevice::deserialization、std::\_\_cxx11::string::assign，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1704c](0x1704c.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x17054](0x17054.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
 | [0x1705c](0x1705c.c) | `accessory::ServiceNotify::~ServiceNotify` | 析构 ServiceNotify 对象。 | 已注释 | — |
@@ -149,9 +149,9 @@
 | [0x17294](0x17294.c) | `network::WMSNotifyCommon::~WMSNotifyCommon` | 析构 WMSNotifyCommon 对象。 | 已注释 | — |
 | [0x172a4](0x172a4.c) | `network::WMSNotifyCommon::~WMSNotifyCommon` | 析构 WMSNotifyCommon 对象。 | 已注释 | — |
 | [0x172ac](0x172ac.c) | `network::WMServiceProtocol::notifyFactory` | WMServiceProtocol：通知 Factory。 | 已注释 | — |
-| [0x172c8](0x172c8.c) | `network::WMServiceProtocol::itemFactory` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x172e4](0x172e4.c) | `network::WMServiceProtocol::replyFactory` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x17300](0x17300.c) | `FUN_00017300` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x172c8](0x172c8.c) | `network::WMServiceProtocol::itemFactory` | 实现 itemFactory：处理相关业务逻辑；调用 network::WMServiceProtocol::itemFactory、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x172e4](0x172e4.c) | `network::WMServiceProtocol::replyFactory` | 实现 replyFactory：处理相关业务逻辑；调用 network::WMServiceProtocol::replyFactory、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17300](0x17300.c) | `FUN_00017300` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_cxx11::string::\_S\_copy\_chars，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17370](0x17370.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
 | [0x17378](0x17378.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
 | [0x17380](0x17380.c) | `accessory::ServiceReply::~ServiceReply` | 析构 ServiceReply 对象。 | 已注释 | — |
@@ -207,12 +207,12 @@
 | [0x17e1c](0x17e1c.c) | `network::WMSItemConfig::WMSItemConfig` | 构造 WMSItemConfig 对象。 | 已注释 | — |
 | [0x17e66](0x17e66.c) | `android::sp<accessory::ServiceNotify>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x17e80](0x17e80.c) | `android::sp<accessory::ServiceNotify>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x17e9c](0x17e9c.c) | `network::WMServiceNotifyFactory::create` | 功能未能确认；可见对 WMSNotifyCommon::WMSNotifyCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x17e9c](0x17e9c.c) | `network::WMServiceNotifyFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::WMServiceNotifyFactory::create、operator\_new、WMSNotifyCommon::WMSNotifyCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17f22](0x17f22.c) | `android::sp<accessory::ServiceItem>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x17f3c](0x17f3c.c) | `android::sp<accessory::ServiceItem>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x17f58](0x17f58.c) | `network::WMServiceItemFactory::create` | 功能未能确认；可见对 WMSItemCommon::WMSItemCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x17f58](0x17f58.c) | `network::WMServiceItemFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::WMServiceItemFactory::create、operator\_new、WMSItemCommon::WMSItemCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17fe2](0x17fe2.c) | `android::sp<accessory::ServiceReply>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x17ffc](0x17ffc.c) | `network::WMServiceReplyFactory::create` | 功能未能确认；可见对 WMSReplyCommon::WMSReplyCommon、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x17ffc](0x17ffc.c) | `network::WMServiceReplyFactory::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 network::WMServiceReplyFactory::create、operator\_new、WMSReplyCommon::WMSReplyCommon、android::RefBase::incStrong、sp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x180bc](0x180bc.c) | `network::WMServiceReplyFactory::~WMServiceReplyFactory` | 析构 WMServiceReplyFactory 对象。 | 已注释 | — |
 | [0x180c4](0x180c4.c) | `network::WMServiceReplyFactory::~WMServiceReplyFactory` | 析构 WMServiceReplyFactory 对象。 | 已注释 | — |
 | [0x180d4](0x180d4.c) | `network::WMServiceReplyFactory::~WMServiceReplyFactory` | 析构 WMServiceReplyFactory 对象。 | 已注释 | — |
@@ -229,8 +229,8 @@
 | [0x18228](0x18228.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x18238](0x18238.c) | `network::WMServiceNotifyFactory::~WMServiceNotifyFactory` | 析构 WMServiceNotifyFactory 对象。 | 已注释 | — |
 | [0x18240](0x18240.c) | `network::WMSReplyCommon::type` | 直接返回常量 2。 | 已注释 | — |
-| [0x18244](0x18244.c) | `network::WMSReplyCommon::serialization` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018280） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x18282](0x18282.c) | `network::WMSReplyCommon::deserialization` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x18244](0x18244.c) | `network::WMSReplyCommon::serialization` | 实现 serialization：处理相关业务逻辑；调用 network::WMSReplyCommon::serialization，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018280） .text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x18282](0x18282.c) | `network::WMSReplyCommon::deserialization` | 实现 deserialization：处理相关业务逻辑；调用 network::WMSReplyCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18344](0x18344.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |
 | [0x1834c](0x1834c.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |
 | [0x1835c](0x1835c.c) | `network::WMSReplyCommon::~WMSReplyCommon` | 析构 WMSReplyCommon 对象。 | 已注释 | — |

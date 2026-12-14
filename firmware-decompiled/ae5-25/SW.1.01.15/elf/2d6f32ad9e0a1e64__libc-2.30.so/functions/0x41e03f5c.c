@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uname、strlen 的调用。
+// 功能：实现 gethostname：处理相关业务逻辑；调用 uname、strlen、memcpy、coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：gethostname
 // 地址：0x41e03f5c
 // 组件：libc-2.30.so

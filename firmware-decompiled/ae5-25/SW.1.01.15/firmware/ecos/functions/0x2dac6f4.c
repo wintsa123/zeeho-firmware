@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *piVar8 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dac4bc、FUN_ram_02dab6a6、FUN_ram_02da8e76、FUN_ram_02e6869e、FUN_ram_02da8e94，使用字符串 "ERROR, %s:%d\t%s "，并访问全局量 LAB_ram_02dad4a6，按多分支选择处理路径。
 // 名称：FUN_ram_02dac6f4
 // 地址：0x2dac6f4
 // 组件：eCos

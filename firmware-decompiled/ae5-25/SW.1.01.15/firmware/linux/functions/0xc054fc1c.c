@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_fixed_factor），调用 kmem_cache_alloc、clk_hw_register。
+// 功能：注册固定倍频器时钟 hw：分配结构写入 mult/div，设置 clk_fixed_factor_ops，调用 clk_hw_register，失败释放并返回错误码
 // 名称：clk_hw_register_fixed_factor
 // 地址：0xc054fc1c
 // 组件：Linux

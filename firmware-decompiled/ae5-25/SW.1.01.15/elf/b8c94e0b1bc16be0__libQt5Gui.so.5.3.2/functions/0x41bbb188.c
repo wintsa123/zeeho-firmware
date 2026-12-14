@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 4 处的操作。
+// 功能：实现 indexFromItem：处理相关业务逻辑；调用 QStandardItemModel::indexFromItem、FUN_41bbb118，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：indexFromItem
 // 地址：0x41bbb188
 // 组件：libQt5Gui.so.5.3.2

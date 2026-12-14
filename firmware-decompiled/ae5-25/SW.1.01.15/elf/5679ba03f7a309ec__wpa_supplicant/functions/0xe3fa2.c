@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、FUN_000dc3d4、FUN_000204c8、FUN_000e3930、FUN_000d9f20，使用字符串 "nl80211: Update ifindex for a removed interfa…"，并访问全局量 LAB_000e3fe6，根据条件分支处理。
 // 名称：FUN_000e3fa2
 // 地址：0xe3fa2
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_equals、_M_next 的调用。
+// 功能：在指定桶的链表中查找键的前驱节点：遍历直到匹配节点，返回前驱以便删除/插入。
 // 名称：_M_find_before_node
 // 地址：0x3f527c
 // 组件：libaws-cpp-sdk-core.so

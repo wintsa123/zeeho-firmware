@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001ebb0、__isoc99_sscanf、av_log、avio_seek、avformat_new_stream，使用字符串 "%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ebde
 // 地址：0x1ebde
 // 组件：libavformat.so.56.15.102

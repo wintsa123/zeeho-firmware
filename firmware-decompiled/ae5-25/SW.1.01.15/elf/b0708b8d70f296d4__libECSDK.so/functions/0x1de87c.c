@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 asn1_get_field_ptr：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：asn1_get_field_ptr
 // 地址：0x1de87c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：fork 时为子任务继承 freezer 状态：若父任务所在 freezer css 已冻结，则对子任务调用 freeze_task 使其一起冻结。
 // 名称：freezer_fork
 // 地址：0xc045b950
 // 组件：Linux

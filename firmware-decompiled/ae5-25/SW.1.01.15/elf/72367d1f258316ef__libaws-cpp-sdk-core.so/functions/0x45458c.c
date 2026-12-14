@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：断言处于通道所属线程，并调用各处理程序的可选通知回调
 // 名称：FUN_0045458c
 // 地址：0x45458c
 // 组件：libaws-cpp-sdk-core.so

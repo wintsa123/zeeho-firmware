@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_calloc、av_asprintf 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_calloc、av_asprintf、av_log、abort、FUN_000387a8，使用字符串 "input%d"，并访问全局量 LAB_0002209a，根据条件分支处理。
 // 名称：FUN_00021fca
 // 地址：0x21fca
 // 组件：libavfilter.so.5.2.103

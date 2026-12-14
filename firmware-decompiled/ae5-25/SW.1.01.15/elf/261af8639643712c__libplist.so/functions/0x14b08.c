@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_destroy 的调用。
+// 功能：实现 plist_free_data：清理、释放相关资源或注销对象；调用 free、hash_table_destroy，按多分支选择处理路径。
 // 名称：plist_free_data
 // 地址：0x14b08
 // 组件：libplist.so

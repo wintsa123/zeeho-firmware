@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_free_tags），调用 free_percpu。
+// 功能：释放 mq 标签集合：释放 per-cpu 等待队列数据并 kfree tags 结构。
 // 名称：blk_mq_free_tags
 // 地址：0xc0522e20
 // 组件：Linux

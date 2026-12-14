@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：初始化 FSM 文本搜索算法：校验 flags 与字符集范围，__kmalloc 分配配置结构并 mmiocpy 复制模式、构建状态转移表，失败返回 -EINVAL/-ENOMEM。
 // 名称：fsm_init
 // 地址：0xc05430f8
 // 组件：Linux

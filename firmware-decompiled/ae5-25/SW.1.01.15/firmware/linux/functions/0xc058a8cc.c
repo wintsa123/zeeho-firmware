@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：runtime resume 主流程：递增使用计数、处理 idle/suspend 竞争、准备并调用 resume 回调、更新状态并唤醒等待者。
 // 名称：rpm_resume
 // 地址：0xc058a8cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、size 的调用。
+// 功能：DefaultLogSystem 输出：将格式化语句加换行写入其 std::ostream 日志流。
 // 名称：ProcessFormattedStatement
 // 地址：0x3900e6
 // 组件：libaws-cpp-sdk-core.so

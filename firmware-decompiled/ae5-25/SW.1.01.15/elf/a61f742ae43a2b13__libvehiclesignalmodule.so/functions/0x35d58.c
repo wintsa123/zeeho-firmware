@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、std::chrono::_V2::steady_clock::now 的调用。
+// 功能：TransferManager::WaitUntilAllFinished：在任务计数归零前循环条件等待，等待超时返回 2，任务全部结束返回 5。
 // 名称：WaitUntilAllFinished
 // 地址：0x35d58
 // 组件：libvehiclesignalmodule.so

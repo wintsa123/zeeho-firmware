@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_StrNCmp 的调用。
+// 功能：实现 Match：检查条件或比较数据并返回判断结果；调用 ECSDK_MARKUP::TokenPos::Match、x_StrNCmp，操作全局量 DAT_002ca5a0，根据条件分支处理，返回处理结果。
 // 名称：Match
 // 地址：0x192434
 // 组件：libECSDK.so

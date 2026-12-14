@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::locale、QLocale::toString 的调用。
+// 功能：实现 textFromDateTime：处理相关业务逻辑；调用 QDateTimeEdit::textFromDateTime、QWidget::locale、QLocale::toString、QLocale::~QLocale，返回处理结果。
 // 名称：textFromDateTime
 // 地址：0x418cecc0
 // 组件：libQt5Widgets.so.5.3.2

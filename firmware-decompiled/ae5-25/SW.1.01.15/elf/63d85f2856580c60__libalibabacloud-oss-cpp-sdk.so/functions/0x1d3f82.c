@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator_new、memset、FUN_001d4566，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001d3f82
 // 地址：0x1d3f82
 // 组件：libalibabacloud-oss-cpp-sdk.so

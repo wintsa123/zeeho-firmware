@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 GetCurrentOutputField：查询、读取或获取所需数据；调用 DirectFB::ILayer_Requestor::GetCurrentOutputField、fusion_call_execute3、direct_messages_derror、CoreLayer_Call，使用字符串 "%s: CoreLayer_Call( CoreLayer_GetCurrentOutpu…"，根据条件分支处理，读写参数对象字段。
 // 名称：GetCurrentOutputField
 // 地址：0x3cfec
 // 组件：libdirectfb-1.6.so.0.3.0

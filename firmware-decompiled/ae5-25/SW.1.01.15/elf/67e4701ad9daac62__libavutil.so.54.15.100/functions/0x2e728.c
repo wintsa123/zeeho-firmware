@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 10。
+// 功能：实现 av_sample_fmt_is_planar：检查条件或比较数据并返回判断结果；操作全局量 DAT_0004556c，根据条件分支处理，返回处理结果。
 // 名称：av_sample_fmt_is_planar
 // 地址：0x2e728
 // 组件：libavutil.so.54.15.100

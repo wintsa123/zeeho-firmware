@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x3400。
+// 功能：实现 decompositionTag：处理相关业务逻辑；调用 QChar::decompositionTag，操作全局量 DAT_4162a8e4、DAT_416238b4，根据条件分支处理，返回处理结果。
 // 名称：decompositionTag
 // 地址：0x4150ccb4
 // 组件：libQt5Core.so.5.3.2

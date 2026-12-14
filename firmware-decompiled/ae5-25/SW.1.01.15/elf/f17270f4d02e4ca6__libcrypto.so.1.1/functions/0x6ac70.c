@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free 的调用。
+// 功能：实现 ASN1_STRING_TABLE_cleanup：清理、释放相关资源或注销对象；调用 OPENSSL_sk_pop_free，操作全局量 DAT_001dc924、LAB_0006a9e0_1，根据条件分支处理。
 // 名称：ASN1_STRING_TABLE_cleanup
 // 地址：0x6ac70
 // 组件：libcrypto.so.1.1

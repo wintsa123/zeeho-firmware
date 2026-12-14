@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：签名算法协商：校验本地是否允许接受指定签名方案；先检查 param_2、param_1 是否为空；主要调用 FUN_004e12e4、FUN_004fbab4；失败返回 -1。
 // 名称：FUN_004e16b8
 // 地址：0x4e16b8
 // 组件：libaws-cpp-sdk-core.so

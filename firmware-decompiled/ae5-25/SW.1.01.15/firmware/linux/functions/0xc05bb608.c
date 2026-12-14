@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复位路径（usb_reset_and_verify_device），调用 usb_disable_usb2_hardware_lpm、usb_unlocked_disable_lpm、usb_disable_ltm。
+// 功能：复位并校验 USB 设备：保存配置状态，复位设备、重新读取描述符并恢复接口/配置以及 LPM 设置。
 // 名称：usb_reset_and_verify_device
 // 地址：0xc05bb608
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::add 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::String8::String8、FUN_0001d782、android::SortedVectorImpl::add、FUN_0001d688，返回处理结果。
 // 名称：FUN_0001d79e
 // 地址：0x1d79e
 // 组件：resourcemanager

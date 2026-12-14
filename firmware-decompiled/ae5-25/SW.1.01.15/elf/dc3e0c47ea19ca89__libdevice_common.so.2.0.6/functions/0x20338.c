@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::writeString8、android::Parcel::writeInt32 的调用。
+// 功能：实现 serializeDevice：转换、编码或序列化数据；调用 device::serializeDevice、android::Parcel::writeString8、android::Parcel::writeInt32，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：serializeDevice
 // 地址：0x20338
 // 组件：libdevice_common.so.2.0.6

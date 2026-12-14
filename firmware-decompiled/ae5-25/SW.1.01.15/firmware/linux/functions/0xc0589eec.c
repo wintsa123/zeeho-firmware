@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pm_runtime_resume、mutex_lock 的调用。
+// 功能：更新设备 PM QoS flags 请求：先 resume 设备，互斥下更新请求值，再 idle。
 // 名称：dev_pm_qos_update_flags
 // 地址：0xc0589eec
 // 组件：Linux

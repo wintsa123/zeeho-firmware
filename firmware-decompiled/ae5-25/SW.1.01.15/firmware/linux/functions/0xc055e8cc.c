@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：构建 Unicode 反查表：按 unimap 各页重新分配 512 项数组并填入对应字形码，供选择区反查使用。
 // 名称：set_inverse_trans_unicode.constprop.0
 // 地址：0xc055e8cc
 // 组件：Linux

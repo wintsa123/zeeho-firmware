@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、snprintf 的调用。
+// 功能：实现 CsrBtHfInitInstanceData：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__tls_get_addr、snprintf、__android_log_print，使用字符串 "%04X%02X%06X"，并访问全局量 PTR_0046c7b8，根据条件分支处理。
 // 名称：CsrBtHfInitInstanceData
 // 地址：0x17e80c
 // 组件：libGbtsTask.so

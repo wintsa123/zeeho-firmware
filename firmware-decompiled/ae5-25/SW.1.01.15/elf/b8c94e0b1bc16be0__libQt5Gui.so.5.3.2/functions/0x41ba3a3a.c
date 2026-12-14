@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar6 分派处理分支。
+// 功能：实现 type：处理相关业务逻辑；调用 QTransform::type、FUN_41ba31c0，操作全局量 LAB_41ba3aa0，按多分支选择处理路径，读写参数对象字段。
 // 名称：type
 // 地址：0x41ba3a3a
 // 组件：libQt5Gui.so.5.3.2

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 97 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 97 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libdevice_client.so.2.0.6`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · startup、shutdown。以下功能依据静态注释推断。
+共享库 · query、parents、HWControllerPath。以下功能依据静态注释推断。
 
-- [0x12950](functions/0x12950.c) 通过表中偏移 0x10 处的函数指针转发调用。
-- [0x12960](functions/0x12960.c) 将调用转交给 startup，不传入参数。
-- [0x12974](functions/0x12974.c) 通过表中偏移 0x14 处的函数指针转发调用。
+- [0x12998](functions/0x12998.c) 实现 query：查询、读取或获取所需数据；调用 device::DeviceManager::query，操作全局量 DAT\_00024114，返回处理结果，反编译提示：通过 \*DAT\_00024114 + 0x20 处的函数指针间接调用。
+- [0x129c4](functions/0x129c4.c) 实现 parents：处理相关业务逻辑；调用 device::DeviceManager::parents，操作全局量 DAT\_00024114，返回处理结果，反编译提示：通过 \*DAT\_00024114 + 0x24 处的函数指针间接调用。
+- [0x129f0](functions/0x129f0.c) 实现 HWControllerPath：处理相关业务逻辑；调用 device::DeviceManager::HWControllerPath，操作全局量 DAT\_00024114，返回处理结果，反编译提示：通过 \*DAT\_00024114 + 0x28 处的函数指针间接调用。
 
 ## 调用线索
 

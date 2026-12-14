@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：在 /proc/crypto 输出 skcipher 算法信息：类型、async、blocksize、ivsize、min/max keysize。
 // 名称：crypto_skcipher_show
 // 地址：0xc0508130
 // 组件：Linux

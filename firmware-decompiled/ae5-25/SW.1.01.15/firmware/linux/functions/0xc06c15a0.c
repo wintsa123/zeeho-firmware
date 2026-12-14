@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_partial_csum_set 的调用。
+// 功能：解析发送skb的GSO/校验和元数据：调用skb_partial_csum_set设置csum_start与csum_offset。
 // 名称：packet_snd_vnet_gso
 // 地址：0xc06c15a0
 // 组件：Linux

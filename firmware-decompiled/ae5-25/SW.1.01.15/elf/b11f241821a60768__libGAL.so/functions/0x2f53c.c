@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoOS_Print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoHAL_GetHardwareType、gcoOS_Print、FUN_00029818、gcoOS_DebugStatus2Name，使用字符串 "WARN: Skip set shared register!"，并访问全局量 DAT_00055550，按多分支选择处理路径。
 // 名称：FUN_0002f53c
 // 地址：0x2f53c
 // 组件：libGAL.so

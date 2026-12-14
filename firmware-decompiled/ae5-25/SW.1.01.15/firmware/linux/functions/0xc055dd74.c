@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、capable 的调用。
+// 功能：处理键盘表与键串 ioctl（KB_ENTRIES 等）：校验 manage 权限，拷贝用户数据，按表项读写键码并遍历 input handler 更新扫描码映射。
 // 名称：vt_do_kdsk_ioctl
 // 地址：0xc055dd74
 // 组件：Linux

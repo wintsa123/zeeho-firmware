@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：对称 SigV4 签名器对 CRT HTTP 请求的签名后处理：按错误码设置成功标志并记录 Asymmetric 签名异常日志；成功时按签名类型 0/1 分别遍历请求头或路径/查询串执行相应写入，其它类型记录无操作日志。
 // 名称：FUN_0037573c
 // 地址：0x37573c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_stainfo 的调用。
+// 功能：实现 rtw_csa_sta_update_cap_hdl：设置、写入或发送数据；调用 printk、s、rtw_get_stainfo、rtw_update_mlme、update_wireless_mode，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_csa_sta_update_cap_hdl
 // 地址：0x3bd10
 // 组件：8733bs.ko

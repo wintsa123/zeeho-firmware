@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_string_new_from_cursor 的调用。
+// 功能：IMDS 实例类型查询回调：成功时把结果保存为字符串，失败时保存错误码，并唤醒等待的条件变量。
 // 名称：FUN_0040699e
 // 地址：0x40699e
 // 组件：libaws-cpp-sdk-core.so

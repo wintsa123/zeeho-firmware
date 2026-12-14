@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_size 的调用。
+// 功能：实现 PKCS1_MGF1：处理相关业务逻辑；调用 EVP_MD_CTX_init、EVP_MD_size、EVP_MD_CTX_cleanup、EVP_DigestInit_ex、EVP_DigestUpdate，操作全局量 LAB_001cabdc，根据条件分支处理，包含循环遍历。
 // 名称：PKCS1_MGF1
 // 地址：0x1cab20
 // 组件：libECSDK.so

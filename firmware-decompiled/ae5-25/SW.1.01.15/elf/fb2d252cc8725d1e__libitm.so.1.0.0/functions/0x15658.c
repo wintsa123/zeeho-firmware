@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_setspecific 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00016fac、FUN_00016dbc、FUN_00016994、FUN_00016c6c、FUN_000161a0，使用字符串 "Initializing thread release TLS key failed."，并访问全局量 DAT_000301c0，根据条件分支处理。
 // 名称：FUN_00015658
 // 地址：0x15658
 // 组件：libitm.so.1.0.0

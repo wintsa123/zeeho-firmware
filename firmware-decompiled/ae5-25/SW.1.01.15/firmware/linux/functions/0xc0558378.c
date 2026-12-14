@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的解锁路径（tty_buffer_unlock_exclusive），调用 mutex_unlock、queue_work_on。
+// 功能：解除 tty buffer 独占：原子减引用计数并解锁 mutex，若 head 与 tail 不同则调度 flush_to_ldisc 工作
 // 名称：tty_buffer_unlock_exclusive
 // 地址：0xc0558378
 // 组件：Linux

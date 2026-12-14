@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node、klist_next 的调用。
+// 功能：在驱动已绑定设备中按匹配回调查找设备：命中后 get_device 并返回。
 // 名称：driver_find_device
 // 地址：0xc0585d90
 // 组件：Linux

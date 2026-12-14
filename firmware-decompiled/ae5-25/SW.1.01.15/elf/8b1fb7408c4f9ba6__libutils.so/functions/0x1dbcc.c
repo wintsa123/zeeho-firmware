@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001d8bc。
+// 功能：实现 utf16_to_utf8_length：检查条件或比较数据并返回判断结果；调用 FUN_0001d8bc，操作全局量 LAB_0001dc00，根据条件分支处理，包含循环遍历。
 // 名称：utf16_to_utf8_length
 // 地址：0x1dbcc
 // 组件：libutils.so

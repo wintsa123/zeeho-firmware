@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：生成指定掩膜号的 QR 帧副本：分配缓冲、调用对应掩膜函数并写入格式信息；非法掩膜置 errno=22。
 // 名称：Mask_makeMask
 // 地址：0x41ea7d02
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 SOBJ_Get_FileSize：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffa、0x22dc、0x22d8，返回处理结果。
 // 名称：SOBJ_Get_FileSize
 // 地址：0x1db84
 // 组件：libpregine.so

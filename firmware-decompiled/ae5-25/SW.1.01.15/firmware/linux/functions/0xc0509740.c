@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：向 netlink 上报 kpp 类型：属性编号 10，内容为 "kpp" 字符串。
 // 名称：crypto_kpp_report
 // 地址：0xc0509740
 // 组件：Linux

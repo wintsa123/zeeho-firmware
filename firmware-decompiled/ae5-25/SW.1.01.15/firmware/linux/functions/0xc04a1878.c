@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_alloc、lockref_get 的调用。
+// 功能：分配游标 dentry（用于目录遍历 offset 游标）：__d_alloc 分配后置 DCACHE_CANT_MOUNT|DCACHE_DISCONNECTED 等标志（0x20000080），并给指定父目录加引用、填写 d_parent。
 // 名称：d_alloc_cursor
 // 地址：0xc04a1878
 // 组件：Linux

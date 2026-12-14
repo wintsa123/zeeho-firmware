@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_palette_create、dfb_palette_generate_rgb332_map 的调用。
+// 功能：实现 dfb_surface_init_palette：初始化、分配或创建对象并建立所需关联；调用 dfb_palette_create、dfb_palette_generate_rgb332_map、dfb_palette_generate_rgb121_map、dfb_surface_set_palette、fusion_ref_down，使用字符串 "Core/Surface: Error creating palette! "，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_init_palette
 // 地址：0x58938
 // 组件：libdirectfb-1.6.so.0.3.0

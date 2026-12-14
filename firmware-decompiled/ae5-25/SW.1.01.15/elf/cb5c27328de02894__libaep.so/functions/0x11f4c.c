@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_lock 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_num_bits、FUN_000116c8、CRYPTO_lock、ERR_get_next_error_library、ERR_put_error，使用字符串 "e_aep.c"，并访问全局量 DAT_0001b588，根据条件分支处理。
 // 名称：FUN_00011f4c
 // 地址：0x11f4c
 // 组件：libaep.so

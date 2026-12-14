@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：IpcModulePlugin::getIpcModule：按值返回 IpcModule 的 QSharedPointer（复制指针并对控制块加引用计数）。
 // 名称：getIpcModule
 // 地址：0x1885e
 // 组件：libnipcmodule.so

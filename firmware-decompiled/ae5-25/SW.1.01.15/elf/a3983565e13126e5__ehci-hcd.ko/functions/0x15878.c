@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、dev_warn 的调用。
+// 功能：实现 ehci_handle_controller_death：解析输入并执行相应处理流程；调用 DataSynchronizationBarrier、FUN_00010bd4、dev_warn、FUN_00015270、end_unlink_async，使用字符串 "Waited too long for the controller to stop, g…"，根据条件分支处理，读写参数对象字段。
 // 名称：ehci_handle_controller_death
 // 地址：0x15878
 // 组件：ehci-hcd.ko

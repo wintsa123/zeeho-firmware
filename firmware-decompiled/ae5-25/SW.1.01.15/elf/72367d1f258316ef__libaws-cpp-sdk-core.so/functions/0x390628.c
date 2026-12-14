@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::str、std::__cxx11::string::size 的调用。
+// 功能：LogStream：接收已格式化的 std::ostringstream 内容并按级别输出到日志系统。
 // 名称：LogStream
 // 地址：0x390628
 // 组件：libaws-cpp-sdk-core.so

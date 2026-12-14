@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000179da、FUN_0001ba7c、std::__cxx11::string::string、FUN_000170b4、operator_new，操作全局量 DAT_0002e088、PTR_FUN_00018060_1_0002e040，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00018d28
 // 地址：0x18d28
 // 组件：libservice_framework_2_0.so.1.0.4

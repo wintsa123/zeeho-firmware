@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、Core_PopIdentity 的调用。
+// 功能：实现 CoreDFBDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreDFBDispatch__Dispatch、Core_PushIdentity、FUN_0003789c、Core_PopIdentity，返回处理结果。
 // 名称：CoreDFBDispatch__Dispatch
 // 地址：0x381e0
 // 组件：libdirectfb-1.6.so.0.3.0

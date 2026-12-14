@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：关闭 /dev/kmsg：释放 devkmsg 用户结构、清理缓冲，并打印关闭时仍有未读日志的提示信息。
 // 名称：devkmsg_release
 // 地址：0xc043c5c8
 // 组件：Linux

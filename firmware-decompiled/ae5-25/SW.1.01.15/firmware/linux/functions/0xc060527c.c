@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_register_report、dev_err 的调用。
+// 功能：为报告添加字段：分配 hid_field 与 usage/value 数组，设置 report ID、类型与标志并挂入 report 的字段链表，失败打印错误。
 // 名称：hid_add_field
 // 地址：0xc060527c
 // 组件：Linux

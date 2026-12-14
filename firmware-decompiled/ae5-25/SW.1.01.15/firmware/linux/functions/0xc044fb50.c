@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、timekeeping_valid_for_hres 的调用。
+// 功能：检查是否可以切换到 nohz/oneshot：校验高分辨率时间保持与设备单次能力，必要时切换处理函数、初始化高精度定时器并编程下一次 tick。
 // 名称：tick_check_oneshot_change
 // 地址：0xc044fb50
 // 组件：Linux

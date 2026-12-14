@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUcs2ByteStrLen 的调用。
+// 功能：实现 obexUtilHeaderLength：检查条件或比较数据并返回判断结果；调用 CsrUcs2ByteStrLen、__stack_chk_fail，操作全局量 LAB_0015c7b2、LAB_0015c820，按多分支选择处理路径，读写参数对象字段。
 // 名称：obexUtilHeaderLength
 // 地址：0x15c758
 // 组件：libGbtsTask.so

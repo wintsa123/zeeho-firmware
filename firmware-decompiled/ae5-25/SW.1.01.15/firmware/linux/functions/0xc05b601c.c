@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：切换 CD 块大小：构造模式页修改块长度并向驱动器发送 MODE SELECT。
 // 名称：cdrom_switch_blocksize
 // 地址：0xc05b601c
 // 组件：Linux

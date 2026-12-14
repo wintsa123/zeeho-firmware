@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::viewport、QGraphicsViewPrivate::translateTouchEvent 的调用。
+// 功能：实现 viewportEvent：处理相关业务逻辑；调用 QGraphicsView::viewportEvent、FUN_4186e0fe、FUN_418739be、QAbstractScrollArea::viewport、QGraphicsViewPrivate::translateTouchEvent，使用字符串 "2changed(QList<QRectF>)"，并访问全局量 LAB_4197bdbc，按多分支选择处理路径。
 // 名称：viewportEvent
 // 地址：0x4197bb32
 // 组件：libQt5Widgets.so.5.3.2

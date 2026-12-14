@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造 NoopMeter 共享对象，返回其 shared_ptr。
 // 名称：MakeShared<smithy::components::tracing::NoopMeter>
 // 地址：0x3ae5ec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr、update_cfs_shares 的调用。
+// 功能：fair 调度 tick：update_curr 更新当前实体运行时间并向 cfs_rq 累计，检查带宽/抢占条件，必要时 resched_curr 或 requeue，并处理 hrtick 与任务组 shares。
 // 名称：task_tick_fair
 // 地址：0xc04375ec
 // 组件：Linux

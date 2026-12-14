@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TlsContextOptions、TlsContextPkcs11Options::GetUnderlyingHandle 的调用。
+// 功能：通过 PKCS#11 初始化 mTLS 客户端 TLS 选项：取 TlsContextPkcs11Options 的原生句柄调用 aws_tls_ctx_options_init_client_mtls_with_pkcs11。
 // 名称：InitClientWithMtlsPkcs11
 // 地址：0x3fff14
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::anchorPosition、QAbstractSlider::maximum 的调用。
+// 功能：实现 scrollToAnchor：处理相关业务逻辑；调用 QTextEdit::scrollToAnchor、FUN_418739be、QWidgetTextControl::anchorPosition、FUN_4187385a、QAbstractSlider::maximum，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：scrollToAnchor
 // 地址：0x418fd97c
 // 组件：libQt5Widgets.so.5.3.2

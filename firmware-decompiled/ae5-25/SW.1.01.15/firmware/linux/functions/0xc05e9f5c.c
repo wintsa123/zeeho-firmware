@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的启用路径（rtc_alarm_irq_enable），调用 mutex_lock_interruptible、rtc_timer_remove、rtc_timer_enqueue。
+// 功能：启用或禁用 RTC 闹钟中断：持 ops 互斥锁，启用时把 rtc->aie_timer 重新入队，禁用时从 timerqueue 移除。
 // 名称：rtc_alarm_irq_enable
 // 地址：0xc05e9f5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmdGetParameterLen、cmdGetSubParameter 的调用。
+// 功能：解析 PBAP 电话本下载命令参数（类型、条数、两个选项），按全局最大下载条数修正条数后调用 btAPI_PBAPC_Download 发起下载，非法参数返回 0x52。
 // 名称：FUN_0003b0c4
 // 地址：0x3b0c4
 // 组件：libbt-ipc.so

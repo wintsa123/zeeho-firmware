@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 webrtc::intelligibility::VarianceArray::InfiniteStep。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block，读写参数对象字段。
 // 名称：FUN_00088518
 // 地址：0x88518
 // 组件：gocsdk

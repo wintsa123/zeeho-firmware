@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_current_clock_time、aws_http_stream_get_id 的调用。
+// 功能：更新 H1 流统计：读取当前通道时钟，分别累计出站流 +0xe0 与入站流 +0xe4 的活跃时长到 +0x140/+0x148，并记录当前流 id 到 +0x150/+0x154
 // 名称：FUN_0042d82c
 // 地址：0x42d82c
 // 组件：libaws-cpp-sdk-core.so

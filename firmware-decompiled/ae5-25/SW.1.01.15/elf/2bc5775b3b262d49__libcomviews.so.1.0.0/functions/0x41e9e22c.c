@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：GridWidget 翻页动画：设置动画终值矩形与缓动，启动动画并同步当前页和页面按钮状态。
 // 名称：changePage
 // 地址：0x41e9e22c
 // 组件：libcomviews.so.1.0.0

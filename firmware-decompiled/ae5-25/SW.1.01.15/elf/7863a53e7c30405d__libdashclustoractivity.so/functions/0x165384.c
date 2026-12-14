@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btnClicked、IpcModule::getInstance 的调用。
+// 功能：取消按钮槽：先按 +0xd0 标志回调 btnClicked(1)，未处于嵌套提示状态时调用 IpcModule::get_ipc_setItem4 并在结果为真时播放 MCU 按键音，最后 deleteLater 关闭弹窗。
 // 名称：slot_Cancle
 // 地址：0x165384
 // 组件：libdashclustoractivity.so

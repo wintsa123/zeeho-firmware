@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：发起可靠长特征值写：从偏移 0 保存值句柄、长度和数据，置状态 0x1b 并驱动 Prepare/Execute Write 流程。
 // 名称：gatt_client_reliable_write_long_value_of_characteristic
 // 地址：0x74ab8
 // 组件：libbt-ipc.so

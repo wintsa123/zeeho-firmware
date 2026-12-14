@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000251a8 是否为空。
+// 功能：实现 _nss_compat_endgrent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_00010d7c、__pthread_mutex_unlock，操作全局量 DAT_000251ac、DAT_000251a8，根据条件分支处理，返回处理结果。
 // 名称：_nss_compat_endgrent
 // 地址：0x1108c
 // 组件：libnss_compat-2.30.so

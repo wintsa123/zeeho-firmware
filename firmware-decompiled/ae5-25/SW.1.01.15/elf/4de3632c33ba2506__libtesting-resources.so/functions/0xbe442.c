@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：在 map<string, CodeLocation> 中判断某字符串键是否存在（find 结果不等于 end）。
 // 名称：count
 // 地址：0xbe442
 // 组件：libtesting-resources.so

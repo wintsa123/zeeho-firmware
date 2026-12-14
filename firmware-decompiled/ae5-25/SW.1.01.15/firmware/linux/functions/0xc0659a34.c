@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_ehashfn、HintPreloadData 的调用。
+// 功能：在 ehash 中按本地/远端地址与端口查找已建立连接，同时计算端口哈希并遍历桶；命中时递增引用计数，TIME_WAIT 则不返回。
 // 名称：__inet_lookup_established
 // 地址：0xc0659a34
 // 组件：Linux

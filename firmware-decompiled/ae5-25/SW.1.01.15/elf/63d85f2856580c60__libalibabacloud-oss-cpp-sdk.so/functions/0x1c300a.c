@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::__cxx11::string::size、__assert_fail、size、AlibabaCloud::OSS::Json::BuiltStyledStreamWriter::unindent、std::__cxx11::string::resize，使用字符串 "indentString_.size() >= indentation_.size()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001c300a
 // 地址：0x1c300a
 // 组件：libalibabacloud-oss-cpp-sdk.so

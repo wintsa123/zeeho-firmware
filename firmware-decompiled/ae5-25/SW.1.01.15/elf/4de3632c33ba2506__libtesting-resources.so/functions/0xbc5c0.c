@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：发送 "event=TestCaseStart&name=..." 行（测试套件开始）。
 // 名称：OnTestSuiteStart
 // 地址：0xbc5c0
 // 组件：libtesting-resources.so

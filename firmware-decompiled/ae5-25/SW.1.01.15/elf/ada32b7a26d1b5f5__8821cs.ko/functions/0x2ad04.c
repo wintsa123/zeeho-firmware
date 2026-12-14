@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mlme_reset_auto_scan_int、is_client_associated_to_ap 的调用。
+// 功能：实现 rtw_iface_dynamic_check_timer_handlder：检查条件或比较数据并返回判断结果；调用 rtw_mlme_reset_auto_scan_int、is_client_associated_to_ap、_rtw_get_passing_time_ms、printk、rtw_drv_scan_by_self，使用字符串 "%s%sRTW: signal_strength_data.avg_val = %d "，并访问全局量 LAB_0002ad2e，根据条件分支处理。
 // 名称：rtw_iface_dynamic_check_timer_handlder
 // 地址：0x2ad04
 // 组件：8821cs.ko

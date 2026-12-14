@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_ioCapability、ap_get_module 的调用。
+// 功能：实现 HsHfSecurityInReqHandler：处理相关业务逻辑；调用 ap_get_ioCapability、ap_get_module、CsrBtScSetSecInLevel、ap_is_log_enable、get_log_level，使用字符串 "@@ hf secIncoming=0x%x,secIn=0x%04x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：HsHfSecurityInReqHandler
 // 地址：0x178630
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0xffff。
+// 功能：实现 CsrBtAvGetServiceCap：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 LAB_001645aa，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvGetServiceCap
 // 地址：0x164568
 // 组件：libGbtsTask.so

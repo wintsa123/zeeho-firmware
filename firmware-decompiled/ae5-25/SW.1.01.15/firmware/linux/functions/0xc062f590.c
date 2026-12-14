@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、__memzero 的调用。
+// 功能：为指定邻居表注册 sysctl：复制默认参数模板、按协议族命名 ctl 表，绑定到表 net 命名空间并完成 register_net_sysctl 注册。
 // 名称：neigh_sysctl_register
 // 地址：0xc062f590
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __miter_base<unsigned_int*>：处理相关业务逻辑；调用 decltype、__miter_base、std::__miter_base<unsigned int*>、std::__miter_base<unsigned_int*>、base，返回处理结果。
 // 名称：__miter_base<unsigned_int*>
 // 地址：0x243322
 // 组件：libalibabacloud-oss-cpp-sdk.so

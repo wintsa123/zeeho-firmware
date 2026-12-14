@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 VCD_Get_OgtCurrentNum：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::VCD_Get_OgtCurrentNum，操作全局量 LAB_000290fc，返回处理结果。
 // 名称：VCD_Get_OgtCurrentNum
 // 地址：0x375f2
 // 组件：libdiscplayer_service.so

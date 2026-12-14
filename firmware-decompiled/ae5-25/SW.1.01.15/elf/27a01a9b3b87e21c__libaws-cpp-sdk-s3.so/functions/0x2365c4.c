@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 DeleteBucketLifecycle：清理、释放相关资源或注销对象；调用 Aws::S3::S3Client::DeleteBucketLifecycle、function<Aws::Utils::Outcome<Aws::NoResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter，使用…
 // 名称：DeleteBucketLifecycle
 // 地址：0x2365c4
 // 组件：libaws-cpp-sdk-s3.so

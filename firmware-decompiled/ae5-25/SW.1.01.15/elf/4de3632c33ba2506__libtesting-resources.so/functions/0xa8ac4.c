@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、_List_const_iterator 的调用。
+// 功能：输出当前 diff 块：先写块头，刷新行列表，再输出所有删除/添加行的字符与文本。
 // 名称：FUN_000a8ac4
 // 地址：0xa8ac4
 // 组件：libtesting-resources.so

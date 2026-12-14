@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、fwrite 的调用。
+// 功能：实现 HandleSigQuit：中止执行流程或报告断言失败；调用 __assert_fail、fwrite、mDNS_StartExit、mDNS_FinalExit、exit，使用字符串 "sigraised == SIGQUIT"，并访问全局量 DAT_003635dc，根据条件分支处理。
 // 名称：HandleSigQuit
 // 地址：0x1466e8
 // 组件：libECSDK.so

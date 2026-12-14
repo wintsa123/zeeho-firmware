@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0004f404、FUN_00050840、av_log、n、FUN_0004ef58，使用字符串 "EBML header using unsupported features (EBML …"，并访问全局量 LAB_00051caa，根据条件分支处理。
 // 名称：FUN_00051470
 // 地址：0x51470
 // 组件：libavformat.so.56.15.102

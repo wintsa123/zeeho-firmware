@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScBondReqCancelHandlerAllowReset、CsrBtScNotifyUpperBondCfm 的调用。
+// 功能：实现 CsrBtScSmBondingCfmOobBondingS：处理相关业务逻辑；调用 block、CsrBtScBondReqCancelHandlerAllowReset、CsrBtScNotifyUpperBondCfm、__stack_chk_fail、CsrBtScPairingSuccessUpdateDeviceReset，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScSmBondingCfmOobBondingS
 // 地址：0x1849d8
 // 组件：libGbtsTask.so

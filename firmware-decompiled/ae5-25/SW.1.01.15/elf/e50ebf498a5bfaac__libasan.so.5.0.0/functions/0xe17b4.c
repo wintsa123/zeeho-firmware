@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __sanitizer_set_report_path：设置、写入或发送数据；调用 FUN_000e2c34、FUN_000e6f10、FUN_000ed68c、ExclusiveAccess、hasExclusiveAccess，使用字符串 "ERROR: Path is too long: %c%c%c%c%c%c%c%c... "，并访问全局量 DAT_0012f95c，根据条件分支处理。
 // 名称：__sanitizer_set_report_path
 // 地址：0xe17b4
 // 组件：libasan.so.5.0.0

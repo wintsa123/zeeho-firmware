@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从全局 GPIO lookup 链表移除表项：加锁 DAT_c081d2a4 后把 param_1 从其前后节点摘除（prev->next=next；next->prev=prev），解锁并返回；并无其他副作用。
 // 名称：gpiod_remove_lookup_table
 // 地址：0xc05482b4
 // 组件：Linux

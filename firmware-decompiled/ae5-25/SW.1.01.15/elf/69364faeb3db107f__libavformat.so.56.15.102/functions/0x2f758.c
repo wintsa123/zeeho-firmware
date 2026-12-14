@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 av_convert_lang_to：转换、编码或序列化数据；调用 strcmp，操作全局量 LAB_0002f784、DAT_000afbd2，根据条件分支处理，包含循环遍历。
 // 名称：av_convert_lang_to
 // 地址：0x2f758
 // 组件：libavformat.so.56.15.102

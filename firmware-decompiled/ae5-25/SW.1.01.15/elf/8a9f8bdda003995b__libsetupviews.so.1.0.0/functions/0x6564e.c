@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：QHash<QString,QVariant>::duplicateNode：复制哈希节点，含哈希值、键引用计数与 QVariant 值。
 // 名称：duplicateNode
 // 地址：0x6564e
 // 组件：libsetupviews.so.1.0.0

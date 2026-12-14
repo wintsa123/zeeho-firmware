@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_write_chunk_data、png_write_chunk_end 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42068928、png_write_chunk_data、png_write_chunk_end，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_42069488
 // 地址：0x42069488
 // 组件：libpng16.so.16.37.0

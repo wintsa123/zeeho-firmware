@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：创建 cJSON 数字节点：分配节点，设置类型 8，并饱和转换整数视图、保存双精度值
 // 名称：cJSON_CreateNumber
 // 地址：0x576428
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：写信号量获取快路径(down_write)：原子给计数减 0xffff(设置写占用位)，结果恰为 -0xffff(无竞争)直接返回；否则调用 rwsem_down_write_failed 慢路径排队等待。
 // 名称：down_write
 // 地址：0xc06cdf10
 // 组件：Linux

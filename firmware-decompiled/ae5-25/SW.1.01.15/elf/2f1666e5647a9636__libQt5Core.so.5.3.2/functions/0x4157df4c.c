@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapNodeBase::previousNode 的调用。
+// 功能：实现 encodeData：转换、编码或序列化数据；调用 QAbstractItemModel::encodeData、QMapNodeBase::previousNode、FUN_4158082c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：encodeData
 // 地址：0x4157df4c
 // 组件：libQt5Core.so.5.3.2

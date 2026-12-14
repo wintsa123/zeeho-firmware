@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、BN_MONT_CTX_new 的调用。
+// 功能：实现 BN_MONT_CTX_set_locked：设置、写入或发送数据；调用 CRYPTO_lock、BN_MONT_CTX_new、BN_MONT_CTX_set、BN_MONT_CTX_free，使用字符串 "bn_mont.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_MONT_CTX_set_locked
 // 地址：0x1c6c04
 // 组件：libECSDK.so

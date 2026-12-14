@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownField::Delete 的调用。
+// 功能：实现 ClearFallback：清理、释放相关资源或注销对象；调用 google::protobuf::UnknownFieldSet::ClearFallback、UnknownField::Delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：ClearFallback
 // 地址：0x915d8
 // 组件：libprotobuf.so.8.0.0

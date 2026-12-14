@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、full_name_hash 的调用。
+// 功能：按名称在指定网络命名空间的 dev_name_head 哈希表中查找设备：用 full_name_hash 定位哈希桶，strncmp/strnlen 比较名称，返回未取引用的 dev 指针，未找到返回 NULL。
 // 名称：__dev_get_by_name
 // 地址：0xc06240b4
 // 组件：Linux

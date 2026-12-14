@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：初始化随机数子系统及 OpenSSL 随机 ENGINE；主要调用 RAND_set_rand_engine、ENGINE_new、ENGINE_set_id、ENGINE_set_name；返回计算结果或状态码。
 // 名称：FUN_004faa9c
 // 地址：0x4faa9c
 // 组件：libaws-cpp-sdk-core.so

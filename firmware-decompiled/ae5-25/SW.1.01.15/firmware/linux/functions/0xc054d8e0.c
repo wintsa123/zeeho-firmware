@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的变更路径（clk_propagate_rate_change），调用 __clk_notify。
+// 功能：向时钟子树传播 PRE_RATE_CHANGE 事件：当 core->rate 与 new_rate 不同且存在 notifier 时调用 __clk_notify，通知失败返回该 core 指针；同时递归遍历子时钟（仅考虑父为当前 core 或无父的节点）与孤儿继承者，传播到整棵受影响子树，返回首个不接受的时钟或 0。
 // 名称：clk_propagate_rate_change
 // 地址：0xc054d8e0
 // 组件：Linux

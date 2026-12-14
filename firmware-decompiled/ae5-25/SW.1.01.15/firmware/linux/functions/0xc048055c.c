@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、software_udf 的调用。
+// 功能：为页表修改/迁移获取全局锁：mutex_lock 后遍历所有 VMA 获取 anon_vma 与 i_mmap 的写锁，并处理 VMAs；失败时调用 mm_drop_all_locks 回滚，反编译中保留 down_read_trylock 断言与 software_udf 陷阱。
 // 名称：mm_take_all_locks
 // 地址：0xc048055c
 // 组件：Linux

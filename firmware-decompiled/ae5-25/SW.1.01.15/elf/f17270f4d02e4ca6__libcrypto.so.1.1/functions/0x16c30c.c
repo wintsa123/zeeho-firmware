@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 i2s_ASN1_IA5STRING：处理相关业务逻辑；调用 CRYPTO_malloc、ERR_put_error、memcpy，使用字符串 "crypto/x509v3/v3_ia5.c"，根据条件分支处理，读写参数对象字段。
 // 名称：i2s_ASN1_IA5STRING
 // 地址：0x16c30c
 // 组件：libcrypto.so.1.1

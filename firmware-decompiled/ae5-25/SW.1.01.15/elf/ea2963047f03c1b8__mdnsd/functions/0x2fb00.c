@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar6 偏移 0xc4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0002f7d0、FUN_00028d60、FUN_0002c884、FUN_0002df54、FUN_0003cd9c，使用字符串 "handle_unanswered_query: setting req_DO false…"，并访问全局量 LAB_0002fb42，根据条件分支处理。
 // 名称：FUN_0002fb00
 // 地址：0x2fb00
 // 组件：mdnsd

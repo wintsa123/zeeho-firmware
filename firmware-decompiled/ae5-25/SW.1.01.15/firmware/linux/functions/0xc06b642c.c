@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_conn_request、tcp_conn_request 的调用。
+// 功能：IPv6 TCP监听套接字收到SYN：IPv4映射地址走tcp_v4_conn_request，其余调用tcp_conn_request建立请求块。
 // 名称：tcp_v6_conn_request
 // 地址：0xc06b642c
 // 组件：Linux

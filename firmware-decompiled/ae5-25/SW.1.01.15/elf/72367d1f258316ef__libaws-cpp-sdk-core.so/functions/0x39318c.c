@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、DataMemoryBarrier 的调用。
+// 功能：LockWriter：获取独占写锁，等待所有读者退出后进入临界区。
 // 名称：LockWriter
 // 地址：0x39318c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/filesystems 表项，展示已注册的文件系统类型。
 // 名称：proc_filesystems_init
 // 地址：0xc07e7cfe
 // 组件：Linux

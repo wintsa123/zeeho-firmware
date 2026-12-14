@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的写入路径（tty_write），调用 tty_paranoia_check、tty_ldisc_ref_wait、tty_write_lock。
+// 功能：tty 写入口：校验 tty、驱动写方法与 hung 标志，取 ldisc 引用后按 ldisc write/write_iter 回调写出用户数据并更新时间戳
 // 名称：tty_write
 // 地址：0xc055224c
 // 组件：Linux

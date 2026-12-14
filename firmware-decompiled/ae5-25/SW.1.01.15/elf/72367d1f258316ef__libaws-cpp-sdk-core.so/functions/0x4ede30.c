@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：按主机名验证证书 SAN 和 Common Name；主要调用 FUN_004ed0b0、FUN_004ed55c；返回计算结果或状态码。
 // 名称：FUN_004ede30
 // 地址：0x4ede30
 // 组件：libaws-cpp-sdk-core.so

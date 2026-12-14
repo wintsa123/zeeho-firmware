@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41e1700c、FUN_41e1709c。
+// 功能：实现 __internal_endnetgrent：处理相关业务逻辑；调用 FUN_41e1700c、FUN_41e1709c，读写参数对象字段。
 // 名称：__internal_endnetgrent
 // 地址：0x41e17344
 // 组件：libc-2.30.so

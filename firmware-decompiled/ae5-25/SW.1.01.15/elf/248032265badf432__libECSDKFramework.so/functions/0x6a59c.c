@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、ecLog 的调用。
+// 功能：ECSDKTouchKeyManagerImpl::callECSDKEvent，分发按键与触摸事件到底层 SDK。
 // 名称：callECSDKEvent
 // 地址：0x6a59c
 // 组件：libECSDKFramework.so

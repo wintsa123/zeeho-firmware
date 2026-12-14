@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出完整测试套件的 JSON testsuite 对象（含 testcase 列表、汇总计数与耗时）。
 // 名称：PrintJsonTestSuite
 // 地址：0xb2a80
 // 组件：libtesting-resources.so

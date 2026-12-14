@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar3 偏移 0xdc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02da4aa4、FUN_ram_02da4afe、FUN_ram_02da410e、FUN_ram_02da4f2a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_ram_02dcf50c
 // 地址：0x2dcf50c
 // 组件：eCos

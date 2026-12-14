@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的打开路径（tty_port_open），调用 tty_port_tty_set、mutex_lock、mutex_unlock。
+// 功能：打开 tty_port：递增 open 计数，绑定 tty，持 mutex 首次打开时清 hung、调用 ops->activate、置 ACTIVE，然后调用 block_til_ready 等待就绪
 // 名称：tty_port_open
 // 地址：0xc0558a70
 // 组件：Linux

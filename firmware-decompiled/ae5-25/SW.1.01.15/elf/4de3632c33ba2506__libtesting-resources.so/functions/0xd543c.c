@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：按桶数分配并清零 unordered_set<string> 的桶指针数组：allocator 分配后 memset 0 并返回首地址。
 // 名称：_M_allocate_buckets
 // 地址：0xd543c
 // 组件：libtesting-resources.so

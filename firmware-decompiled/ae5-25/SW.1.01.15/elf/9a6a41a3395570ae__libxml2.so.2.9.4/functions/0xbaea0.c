@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterStartCDATA：初始化、分配或创建对象并建立所需关联；调用 xmlListFront、xmlLinkGetData、xmlTextWriterEndAttribute、FUN_000b9558、FUN_000b9f38，使用字符串 "xmlTextWriterStartCDATA : CDATA not allowed i…"，并访问全局量 DAT_000cf9e0，按多分支选择处理路径。
 // 名称：xmlTextWriterStartCDATA
 // 地址：0xbaea0
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理取消 OTA 请求：清除 this+0xb0 接收状态与 this[0xb2] 应答标志，停止校验/自动关机定时器，发出取消信号并回复 code JSON（类型 0x80000007）。
 // 名称：otaCancelOtaReqMessage
 // 地址：0x4e578
 // 组件：libapis.so.1.0.0

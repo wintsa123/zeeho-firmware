@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、copy_page_to_iter 的调用。
+// 功能：管道读路径：加锁后从缓冲区环经 copy_page_to_iter 拷贝数据到用户态，更新缓冲区 offset/len 并在耗尽时释放，唤醒等待的写端；空管道时按阻塞标志进入 pipe_wait 或返回 -EAGAIN，并更新文件访问时间。
 // 名称：pipe_read
 // 地址：0xc0497b60
 // 组件：Linux

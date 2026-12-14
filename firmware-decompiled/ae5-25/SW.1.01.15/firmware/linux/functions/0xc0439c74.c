@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、HintPreloadData 的调用。
+// 功能：DL 类 put_prev_task：若当前 DL 实体仍在队列则 __dequeue_dl_entity 并启动 dl 定时器，随后重新 enqueue_task_dl 并累计运行时间与 cpuacct。
 // 名称：put_prev_task_dl
 // 地址：0xc0439c74
 // 组件：Linux

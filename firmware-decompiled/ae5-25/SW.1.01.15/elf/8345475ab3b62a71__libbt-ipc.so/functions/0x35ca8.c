@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：蓝牙模式管理测试数据模式设置的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTModeMgr_setDataPattern
 // 地址：0x35ca8
 // 组件：libbt-ipc.so

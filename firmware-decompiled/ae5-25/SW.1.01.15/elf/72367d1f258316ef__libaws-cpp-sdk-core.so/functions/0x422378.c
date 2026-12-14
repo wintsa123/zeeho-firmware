@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：停止 HTTP 连接接受新请求：断言连接非空后调用 vtable 槽 +0x3c。
 // 名称：aws_http_connection_stop_new_requests
 // 地址：0x422378
 // 组件：libaws-cpp-sdk-core.so

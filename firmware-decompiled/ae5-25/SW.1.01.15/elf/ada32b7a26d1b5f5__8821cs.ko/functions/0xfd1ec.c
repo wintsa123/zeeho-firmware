@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_write_1byte 的调用。
+// 功能：实现 _iqk_rxk2setting_by_toneindex_8821c：处理相关业务逻辑；调用 odm_write_4byte、odm_write_1byte、odm_set_rf_reg、odm_read_4byte，操作全局量 DAT_001b6274、DAT_00051060，根据条件分支处理，读写参数对象字段。
 // 名称：_iqk_rxk2setting_by_toneindex_8821c
 // 地址：0xfd1ec
 // 组件：8821cs.ko

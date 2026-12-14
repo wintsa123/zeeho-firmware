@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的设置路径（blk_set_queue_dying），调用 blk_mq_wake_waiters、__blk_queue_next_rl、__wake_up。
+// 功能：把队列标记为死亡并唤醒等待者：设置 QUEUE_FLAG_DYING，MQ 队列唤醒 mq_freeze_wq，legacy 队列唤醒请求等待队列。
 // 名称：blk_set_queue_dying
 // 地址：0xc051a72c
 // 组件：Linux

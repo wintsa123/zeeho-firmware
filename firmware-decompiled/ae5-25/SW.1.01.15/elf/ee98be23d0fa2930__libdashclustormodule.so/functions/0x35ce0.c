@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：get_btphone_bookdown，处理电话簿分块下载回调：把模块缓冲区中的新记录追加到 this+0x4c8；下载完成(status==1)时重试下载或启动 SortAThread 排序线程并标记完成。
 // 名称：get_btphone_bookdown
 // 地址：0x35ce0
 // 组件：libdashclustormodule.so

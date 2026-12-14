@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、fwrite、exit、printf、nCopyright，使用字符串 "--help"，并访问全局量 LAB_0001179a，根据条件分支处理。
 // 名称：FUN_00010d34
 // 地址：0x10d34
 // 组件：dbus-launch

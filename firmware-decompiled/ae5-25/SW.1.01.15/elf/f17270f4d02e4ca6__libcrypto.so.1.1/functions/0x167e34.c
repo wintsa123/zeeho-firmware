@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_REQ_get_subject_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、X509_REQ_get_subject_name、X509_NAME_get_index_by_NID、X509_NAME_get_entry、X509_NAME_ENTRY_get_data，使用字符串 "crypto/x509v3/v3_alt.c"，并访问全局量 LAB_00167f4a，根据条件分支处理。
 // 名称：FUN_00167e34
 // 地址：0x167e34
 // 组件：libcrypto.so.1.1

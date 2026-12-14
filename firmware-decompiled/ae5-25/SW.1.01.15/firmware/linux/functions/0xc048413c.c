@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range 的调用。
+// 功能：分配物理地址位于低 32 位可访问的 vmalloc 内存：调用 __vmalloc_node_range 时限制物理地址范围（GFP_DMA32 或 32 位 mask），返回虚拟地址。
 // 名称：vmalloc_32
 // 地址：0xc048413c
 // 组件：Linux

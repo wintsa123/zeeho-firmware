@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inode_permission 的调用。
+// 功能：对外 inode 权限入口：先检查 MAY_EXEC 对非目录/符号链接的适用性（执行位只在需要时要求），再调用 __inode_permission；用于各 VFS 操作前的统一权限校验。
 // 名称：inode_permission
 // 地址：0xc0499990
 // 组件：Linux

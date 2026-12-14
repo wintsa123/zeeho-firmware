@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：向 QDebug 输出流写入 UTF-8 C 字符串并补分隔空格。
 // 名称：operator<<
 // 地址：0x1741e
 // 组件：libotamodule.so

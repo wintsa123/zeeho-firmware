@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、kfree 的调用。
+// 功能：销毁文本搜索配置对象：递减所绑定算法模块引用计数（module_put）并 kfree 配置结构。
 // 名称：textsearch_destroy
 // 地址：0xc0542814
 // 组件：Linux

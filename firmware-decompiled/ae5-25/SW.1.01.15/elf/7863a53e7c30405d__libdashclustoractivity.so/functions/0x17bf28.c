@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：encode_rs_char：Reed-Solomon 校验码计算：清零输出，对信息字节逐位与生成多项式做 GF 乘法查表迭代，输出纠错码字节序列。
 // 名称：encode_rs_char
 // 地址：0x17bf28
 // 组件：libdashclustoractivity.so

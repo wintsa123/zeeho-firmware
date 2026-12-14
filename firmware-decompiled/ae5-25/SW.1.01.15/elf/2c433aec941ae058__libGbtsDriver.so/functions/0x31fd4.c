@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspBcspTimedEvent 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspBcspTimedEvent，操作全局量 DAT_00145b94。
 // 名称：FUN_00031fd4
 // 地址：0x31fd4
 // 组件：libGbtsDriver.so

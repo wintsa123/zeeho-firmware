@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_alloc 的调用。
+// 功能：分配带 RCU 头的 IPC 对象：调用 ipc_alloc 分配 in-use/rcu 结构区，把引用计数初始化为 1 后返回对象主体指针。
 // 名称：ipc_rcu_alloc
 // 地址：0xc04fb304
 // 组件：Linux

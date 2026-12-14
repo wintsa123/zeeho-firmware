@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar17 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1bfe2、FUN_ram_02d1c010、FUN_ram_02d9d62c、FUN_ram_02dc9ddc、FUN_ram_02da2fda，使用字符串 "get dec anchor fail "，并访问全局量 LAB_ram_02d9e086，根据条件分支处理。
 // 名称：FUN_ram_02d9de1a
 // 地址：0x2d9de1a
 // 组件：eCos

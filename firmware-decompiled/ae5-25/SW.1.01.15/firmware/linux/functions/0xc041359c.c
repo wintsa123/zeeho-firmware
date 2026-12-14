@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma、unmapped_area_topdown 的调用。
+// 功能：自顶向下查找未映射地址区：校验 hint 与长度，优先 topdown 分配，失败时退回自底向上
 // 名称：arch_get_unmapped_area_topdown
 // 地址：0xc041359c
 // 组件：Linux

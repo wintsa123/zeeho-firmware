@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_ref_device 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、libusb_ref_device，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00012d88
 // 地址：0x12d88
 // 组件：libusb-1.0.so.0.1.0

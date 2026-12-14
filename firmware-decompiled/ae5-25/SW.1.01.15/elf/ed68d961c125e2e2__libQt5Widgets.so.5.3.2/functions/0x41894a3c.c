@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QSurfaceFormat::QSurfaceFormat 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、memset、QObjectPrivate::QObjectPrivate、QSurfaceFormat::QSurfaceFormat、QIcon::QIcon，使用字符串 "2screenChanged(QScreen*)"，并访问全局量 PTR_FUN_418959cc_1_41a27314，根据条件分支处理。
 // 名称：FUN_41894a3c
 // 地址：0x41894a3c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、_M_valptr 的调用。
+// 功能：析构并释放 unordered_set<string> 的一个哈希结点：先销毁结点内 string，再调用 _M_deallocate_node_ptr。
 // 名称：_M_deallocate_node
 // 地址：0xcdeb8
 // 组件：libtesting-resources.so

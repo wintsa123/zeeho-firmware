@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 leaf_walk_rcu、fib_dump_info 的调用。
+// 功能：导出FIB表内容：遍历trie叶子调用fib_dump_info把路由写入netlink消息，按剩余空间/游标继续，返回dump状态。
 // 名称：fib_table_dump
 // 地址：0xc0680d08
 // 组件：Linux

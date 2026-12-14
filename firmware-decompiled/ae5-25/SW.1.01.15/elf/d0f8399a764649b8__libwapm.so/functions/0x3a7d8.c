@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DestroyHandle：清理、释放相关资源或注销对象；调用 webrtc::NoiseSuppressionImpl::DestroyHandle，操作全局量 LAB_00025820，返回处理结果。
 // 名称：DestroyHandle
 // 地址：0x3a7d8
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：初始化 DashTheme04 回调列表：打印调试日志后向 +0x1e8 列表追加唯一回调 NewSoundView。
 // 名称：InitConfigList
 // 地址：0x16bc28
 // 组件：libdashclustoractivity.so

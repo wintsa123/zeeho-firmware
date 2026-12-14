@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BBinder、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::BBinder::~BBinder、FUN_00021b14、android::RefBase::~RefBase，操作全局量 PTR_FUN_00021c3c_1_0003f7b0、PTR_LAB_00021c44_1_0003f830，读写参数对象字段，返回处理结果。
 // 名称：FUN_00021c3c
 // 地址：0x21c3c
 // 组件：resourcemanager

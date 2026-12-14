@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、getenv 的调用。
+// 功能：从 C 字符串构造 std::__cxx11::string：长度超过 15 时动态分配，拷贝内容并置结束符；空指针走 logic_error 异常路径。
 // 名称：FUN_0004a700
 // 地址：0x4a700
 // 组件：libapis.so.1.0.0

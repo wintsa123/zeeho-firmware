@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ch2freq、__ieee80211_get_channel 的调用。
+// 功能：实现 rtw_chset_hook_os_channels：处理相关业务逻辑；调用 rtw_ch2freq、__ieee80211_get_channel、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/wi…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_chset_hook_os_channels
 // 地址：0x82b78
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__dn_expand 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__dn_expand、strlen、ns_get16、__res_dnok，操作全局量 DAT_0002c6ec、LAB_0001951c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019370
 // 地址：0x19370
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：析构 Aws::Endpoint::EndpointParameter 数组区间内的元素（释放各 EndpointParameter 内部字符串/容器），用于 vector 缩容或销毁。
 // 名称：_Destroy<Aws::Endpoint::EndpointParameter*>
 // 地址：0x3c7574
 // 组件：libaws-cpp-sdk-core.so

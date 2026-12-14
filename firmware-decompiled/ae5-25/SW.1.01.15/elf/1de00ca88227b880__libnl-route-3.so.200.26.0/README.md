@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,910 · 未确认 1,212 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 1,910 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libnl-route-3.so.200.26.0`
 
@@ -16,9 +16,9 @@
 
 Netlink 通信。以下功能依据静态注释推断。
 
-- [0x26c9c](functions/0x26c9c.c) 将调用转交给 nl\_object\_alloc。
-- [0x26ca8](functions/0x26ca8.c) 将调用转交给 nl\_object\_put，不传入参数。
-- [0x26d60](functions/0x26d60.c) 将调用转交给 nl\_cache\_alloc。
+- [0x26d70](functions/0x26d70.c) 实现 flnl\_lookup\_build\_request：查询、读取或获取所需数据；调用 flnl\_request\_get\_fwmark、flnl\_request\_get\_tos、flnl\_request\_get\_scope、flnl\_request\_get\_table、flnl\_request\_get\_addr，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x26e24](functions/0x26e24.c) 实现 flnl\_lookup：查询、读取或获取所需数据；调用 flnl\_lookup\_build\_request、nl\_send\_auto\_complete、nlmsg\_free、nl\_cache\_pickup\_checkdup，根据条件分支处理，返回处理结果。
+- [0x27030](functions/0x27030.c) 实现 flnl\_request\_set\_fwmark：设置、写入或发送数据；读写参数对象字段。
 
 ## 调用线索
 

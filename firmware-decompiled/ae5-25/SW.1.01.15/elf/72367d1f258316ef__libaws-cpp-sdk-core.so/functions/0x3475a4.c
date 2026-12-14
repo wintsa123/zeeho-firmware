@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、cJSON_AS4CPP_IsNull 的调用。
+// 功能：DocumentView::AsObject() const：断言当前节点为对象或 null，构造并返回指向当前 m_json 的 DocumentView。
 // 名称：AsObject
 // 地址：0x3475a4
 // 组件：libaws-cpp-sdk-core.so

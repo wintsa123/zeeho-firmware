@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、gpiod_direction_output 的调用。
+// 功能：按 GPIO 获取标志配置描述符属性（低有效 0x40、开漏 0x80、开源 0x100），再按 as-is 方向标志调用 gpiod_direction_input 或 gpiod_direction_output 应用方向与初值。
 // 名称：gpiod_configure_flags.constprop.0
 // 地址：0xc0547478
 // 组件：Linux

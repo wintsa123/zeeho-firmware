@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_handle_queue_ramp_up、scsi_check_sense 的调用。
+// 功能：根据命令结果与 sense 决定处置：成功、失败、需要重试或重新加入队列，并做队列深度调整。
 // 名称：scsi_decide_disposition
 // 地址：0xc059844c
 // 组件：Linux

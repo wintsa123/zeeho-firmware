@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_ematch_data、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_ematch_data、nl_dump、pattern，使用字符串 "pattern(%u:["，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002b840
 // 地址：0x2b840
 // 组件：libnl-route-3.so.200.26.0

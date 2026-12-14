@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 argv_split、call_usermodehelper 的调用。
+// 功能：执行用户态命令：用 argv_split 拆分命令字符串，调用 call_usermodehelper 以等待进程结束模式执行，最后 argv_free 释放参数。
 // 名称：run_cmd
 // 地址：0xc0431234
 // 组件：Linux

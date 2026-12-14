@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_maybe_pull_tail、skb_checksum_setup_ip 的调用。
+// 功能：解析接收 skb 的 L2/L3 协议并配置传输层部分校验和：识别 VLAN、IPv4/IPv6（含扩展头）与 TCP/UDP，调用 skb_checksum_setup_ip 设置校验和，并按需用 __csum_ipv6_magic 重算 IP 首部校验和。
 // 名称：skb_checksum_setup
 // 地址：0xc061e1f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _ota_prase_topic、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 _ota_prase_topic、strlen、core_json_value、FUN_0001c09a、strcmp，使用字符串 "params"，并访问全局量 LAB_0001c95a，根据条件分支处理。
 // 名称：FUN_0001c770
 // 地址：0x1c770
 // 组件：libaiot.so

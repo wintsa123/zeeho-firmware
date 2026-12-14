@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 string 区间 [first,last) 从尾部向前移动构造/赋值到以 result 结尾的目标区间。
 // 名称：move_backward<std::__cxx11::string*,std::__cxx11::string*>
 // 地址：0xd4468
 // 组件：libtesting-resources.so

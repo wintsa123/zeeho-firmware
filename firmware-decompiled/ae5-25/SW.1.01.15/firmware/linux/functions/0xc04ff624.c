@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调整密钥 payload 配额：检查 key_user 的 qnbytes 加上变化量后是否超出限制，超出返回 -EDQUOT，否则更新 qnbytes 与 key->datalen。
 // 名称：key_payload_reserve
 // 地址：0xc04ff624
 // 组件：Linux

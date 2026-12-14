@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Print 的调用。
+// 功能：PrintToString<unsigned int>：通过 stringstream 与 UniversalTersePrinter 把无符号整型转为字符串。
 // 名称：PrintToString<unsigned_int>
 // 地址：0x9f0fc
 // 组件：libtesting-resources.so

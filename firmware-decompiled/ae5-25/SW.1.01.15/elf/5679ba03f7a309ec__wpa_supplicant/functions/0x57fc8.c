@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar21 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、callback、FUN_00054886、FUN_00053b46、FUN_00060990，使用字符串 "Action frame TX callback (state=%d freq=%u ds…"，并访问全局量 DAT_0010f6bc，按多分支选择处理路径。
 // 名称：FUN_00057fc8
 // 地址：0x57fc8
 // 组件：wpa_supplicant

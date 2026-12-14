@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x34 处的函数指针间接调用。
+// 功能：获取 TX 队列所属网络命名空间：从队列对象取 net_device 与 netns，存在命名空间获取回调时调用返回结果。
 // 名称：netdev_queue_namespace
 // 地址：0xc063acec
 // 组件：Linux

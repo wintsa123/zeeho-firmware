@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：把以 param_3 为起始的若干元素逐个拷贝到 [param_1,param_2) 目标区间，并逐个调用 QtPrivate::RefCount::ref 递增引用计数。
 // 名称：FUN_00040a20
 // 地址：0x40a20
 // 组件：libapis.so.1.0.0

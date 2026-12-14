@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_zero_bit_le 的调用。
+// 功能：检查 sbitmap 是否仍有空闲位：在有效位范围内调用 _find_first_zero_bit_le 查找并返回布尔值。
 // 名称：sbitmap_any_bit_clear
 // 地址：0xc0544ea4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：实现 getsockname/getpeername：填充 sockaddr_in 的 family、地址与端口；getsockname 优先本地地址或绑定地址，getpeername 要求已连接且非未连接状态，否则返回 -ENOTCONN，长度固定 16。
 // 名称：inet_getname
 // 地址：0xc067a718
 // 组件：Linux

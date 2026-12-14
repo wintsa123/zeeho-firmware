@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LocateAuthorities、skipResourceRecord 的调用。
+// 功能：实现 LocateAdditionals：处理相关业务逻辑；调用 LocateAuthorities、skipResourceRecord，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：LocateAdditionals
 // 地址：0x153bc0
 // 组件：libECSDK.so

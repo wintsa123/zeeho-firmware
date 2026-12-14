@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_Print、DataSynchronizationBarrier 的调用。
+// 功能：检查 galcore 硬件模块访问许可：模块外部时钟关闭时打印 External clock off 并返回 0；需要时执行数据同步屏障并检查内部时钟状态，允许则返回 1。
 // 名称：_AllowAccess
 // 地址：0xc056b27c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回 aws_array_list 当前长度，并校验长度与数据指针组合的一致性
 // 名称：FUN_0046fd18
 // 地址：0x46fd18
 // 组件：libaws-cpp-sdk-core.so

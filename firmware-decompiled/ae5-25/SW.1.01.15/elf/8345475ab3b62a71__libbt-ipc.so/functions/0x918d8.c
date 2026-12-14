@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memmove 的调用。
+// 功能：更新 VAD 各通道的最小能量统计：保存当前值、滑动历史窗口并递推最小跟踪值。
 // 名称：WebRtcVad_FindMinimum
 // 地址：0x918d8
 // 组件：libbt-ipc.so

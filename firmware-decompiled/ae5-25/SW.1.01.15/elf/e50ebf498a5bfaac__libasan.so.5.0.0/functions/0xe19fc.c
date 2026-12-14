@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000de524、FUN_000ed6e4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000de524、FUN_000ed6e4、FUN_000e3af4，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 LAB_000e1ac6，根据条件分支处理。
 // 名称：FUN_000e19fc
 // 地址：0xe19fc
 // 组件：libasan.so.5.0.0

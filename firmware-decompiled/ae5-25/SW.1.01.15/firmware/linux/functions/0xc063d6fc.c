@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：网络设备看门狗定时器处理：遍历发送队列检查停滞情况，对超时的队列打印 watchdog 告警、递增 tx_timeout 计数并调用 ndo_tx_timeout 回调，随后重新调度队列并重置每个队列的 watchdog 时间戳，最后按 watchdog_timeo 重新 arm 定时器。
 // 名称：dev_watchdog
 // 地址：0xc063d6fc
 // 组件：Linux

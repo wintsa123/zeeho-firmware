@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、wq_sysfs_prep_attrs 的调用。
+// 功能：sysfs 写工作队列 numa 策略：解析整数，持锁准备属性副本并修改 numa 字段，调用 apply_workqueue_attrs_locked 生效，最后释放副本。
 // 名称：wq_numa_store
 // 地址：0xc042d004
 // 组件：Linux

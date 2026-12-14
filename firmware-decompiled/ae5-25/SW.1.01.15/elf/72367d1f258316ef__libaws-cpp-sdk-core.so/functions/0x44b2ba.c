@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_mem_release 的调用。
+// 功能：销毁基本认证协商器：释放内部用户名和密码字符串，并归还协商器上下文内存
 // 名称：FUN_0044b2ba
 // 地址：0x44b2ba
 // 组件：libaws-cpp-sdk-core.so

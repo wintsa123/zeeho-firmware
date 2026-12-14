@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析对端 ALPN 协议列表，按本地偏好选出共同协议并保存协商结果
 // 名称：FUN_0048a314
 // 地址：0x48a314
 // 组件：libaws-cpp-sdk-core.so

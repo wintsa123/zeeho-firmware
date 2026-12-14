@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：输出 blkcg 统计（blkio.stat 语义）：遍历 cgroup 下各 blkg，汇总 rbytes/wbytes/rios/wios 并以固定格式打印。
 // 名称：blkcg_print_stat
 // 地址：0xc052a170
 // 组件：Linux

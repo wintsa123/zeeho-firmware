@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QWidget::isVisible 的调用。
+// 功能：版本检查槽：界面可见时调用 StartOTA 启动 OTA 版本检查流程。
 // 名称：slots_checkVersion
 // 地址：0x15c350
 // 组件：libdashclustoractivity.so

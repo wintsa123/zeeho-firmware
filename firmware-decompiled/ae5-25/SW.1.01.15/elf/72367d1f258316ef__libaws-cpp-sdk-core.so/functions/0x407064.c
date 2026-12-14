@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_system_environment_get_virtualization_vendor、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：读取系统环境的虚拟化厂商并忽略大小写与 "amazon ec2" 比较，判断是否运行在 EC2 Nitro。
 // 名称：aws_s3_is_running_on_ec2_nitro
 // 地址：0x407064
 // 组件：libaws-cpp-sdk-core.so

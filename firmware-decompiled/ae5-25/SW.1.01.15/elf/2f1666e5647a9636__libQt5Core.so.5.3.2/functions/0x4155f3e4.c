@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale、QLocale::negativeSign 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4155fa50、QLocale::~QLocale、FUN_4150212e、FUN_414fe754、FUN_414d7bdc，操作全局量 LAB_4155f468、LAB_4155f494，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4155f3e4
 // 地址：0x4155f3e4
 // 组件：libQt5Core.so.5.3.2

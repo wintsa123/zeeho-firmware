@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 localtime_r、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 localtime_r、snprintf、FUN_00022a7c、memset，使用字符串 "%3.3s %3.3s%3d %.2d:%.2d:%.2d %d"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000a3418
 // 地址：0xa3418
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、mempcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、mempcpy、FUN_41dd7aa0、FUN_41d8a068、free，使用字符串 "TRANSLIT"，并访问全局量 DAT_41e6467c，根据条件分支处理。
 // 名称：FUN_41dd7ad8
 // 地址：0x41dd7ad8
 // 组件：libc-2.30.so

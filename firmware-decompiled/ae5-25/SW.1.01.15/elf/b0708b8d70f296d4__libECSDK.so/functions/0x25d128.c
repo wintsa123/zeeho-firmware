@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::string::resize、_M_widen_init 的调用。
+// 功能：实现 do_get：查询、读取或获取所需数据；调用 use_facet<std::ctype<char>>、_M_extract<false>、_M_extract<true>、__cxx11::string::resize、_M_widen_init，操作全局量 LAB_0025d18c，根据条件分支处理，读写参数对象字段。
 // 名称：do_get
 // 地址：0x25d128
 // 组件：libECSDK.so

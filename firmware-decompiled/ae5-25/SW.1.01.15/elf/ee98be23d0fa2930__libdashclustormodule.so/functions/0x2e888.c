@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：返回蓝牙设备状态结构 _sTypeInfo_BtDevice：拷贝连接/电量字节、三个 std::string 设备名/地址各版本与三个 QString 指针（增加引用计数）。
 // 名称：get_dashclutorModule_btdeviceInfo
 // 地址：0x2e888
 // 组件：libdashclustormodule.so

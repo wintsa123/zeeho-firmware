@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcAec_Free 的调用。
+// 功能：实现 DestroyHandle：中止执行流程或报告断言失败；调用 webrtc::EchoCancellationImpl::DestroyHandle、__assert_fail、WebRtcAec_Free，使用字符串 "handle != NULL"，根据条件分支处理，返回处理结果。
 // 名称：DestroyHandle
 // 地址：0x38c3e
 // 组件：libwapm.so

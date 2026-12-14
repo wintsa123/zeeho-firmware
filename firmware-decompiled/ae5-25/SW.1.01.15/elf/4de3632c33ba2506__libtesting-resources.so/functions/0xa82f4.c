@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、allocator 的调用。
+// 功能：edit_distance::CalculateOptimalEdits(vector<unsigned int>,vector<unsigned int>)：用动态规划计算两整数序列的编辑距离并回溯生成编辑操作序列。
 // 名称：CalculateOptimalEdits
 // 地址：0xa82f4
 // 组件：libtesting-resources.so

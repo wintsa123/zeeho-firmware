@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionSlider::QStyleOptionSlider、initStyleOption 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QScrollBar::mouseMoveEvent、QStyleOptionSlider::QStyleOptionSlider、initStyleOption、QWidget::style、FUN_4187399e，操作全局量 LAB_418f214a，根据条件分支处理，读写参数对象字段。
 // 名称：mouseMoveEvent
 // 地址：0x418f2076
 // 组件：libQt5Widgets.so.5.3.2

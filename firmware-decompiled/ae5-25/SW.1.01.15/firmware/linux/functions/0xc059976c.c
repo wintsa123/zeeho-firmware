@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_start_queue 的调用。
+// 功能：内部分离阻塞：把 sdev 从 blocked 恢复为 running 并重新启动队列。
 // 名称：scsi_internal_device_unblock
 // 地址：0xc059976c
 // 组件：Linux

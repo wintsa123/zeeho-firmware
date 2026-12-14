@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 lzo1z_decompress_dict_safe：处理相关业务逻辑；调用 memcpy，操作全局量 LAB_000218e0、LAB_0002183c，根据条件分支处理，包含循环遍历。
 // 名称：lzo1z_decompress_dict_safe
 // 地址：0x21758
 // 组件：liblzo2.so

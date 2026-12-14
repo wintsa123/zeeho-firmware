@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memblock_free_late、free_pages 的调用。
+// 功能：释放 SWIOTLB 缓冲池：根据初始化来源选择 __memblock_free_late 或 free_pages 释放槽位数组、原始地址表与映射位图，并把槽位计数清零。
 // 名称：swiotlb_free
 // 地址：0xc07e9b38
 // 组件：Linux

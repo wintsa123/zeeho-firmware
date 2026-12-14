@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_ok、nla_type 的调用。
+// 功能：实现 nla_parse：解析输入并执行相应处理流程；调用 memset、nla_ok、nla_type、FUN_00017328、__errno_location，使用字符串 "DBG<1>%20s:%-4u %s: Attribute of type %#x fou…"，根据条件分支处理，包含循环遍历。
 // 名称：nla_parse
 // 地址：0x1743c
 // 组件：libnl-3.so.200.26.0

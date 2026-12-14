@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlDriver::lastError 的调用。
+// 功能：实现 lastError：输出日志或调试信息；调用 QSqlDatabase::lastError、QSqlDriver::lastError，返回处理结果。
 // 名称：lastError
 // 地址：0x1fa94
 // 组件：libQt5Sql.so.5.3.2

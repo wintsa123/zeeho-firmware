@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、skb_network_protocol 的调用。
+// 功能：计算 skb 发送时可用特性：从设备 features/vlan_features 取基础集合，再结合协议类型、VLAN/隧道封装和硬件能力逐层收窄掩码，作为分段和校验和 offload 的依据。
 // 名称：netif_skb_features
 // 地址：0xc0628654
 // 组件：Linux

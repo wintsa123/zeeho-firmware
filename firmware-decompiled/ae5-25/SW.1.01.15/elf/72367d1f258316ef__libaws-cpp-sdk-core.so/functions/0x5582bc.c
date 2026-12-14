@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：销毁端点正则对象：释放其元素内字符串、销毁节点列表，再按对象保存的分配器释放对象本身。
 // 名称：aws_endpoints_regex_destroy
 // 地址：0x5582bc
 // 组件：libaws-cpp-sdk-core.so

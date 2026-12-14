@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skipDomainName、debugf_ 的调用。
+// 功能：实现 skipResourceRecord：处理相关业务逻辑；调用 skipDomainName、debugf_，使用字符串 "skipResourceRecord: Malformed RR name"，根据条件分支处理，返回处理结果。
 // 名称：skipResourceRecord
 // 地址：0x153a54
 // 组件：libECSDK.so

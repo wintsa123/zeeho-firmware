@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6a76。
+// 功能：实现 description：处理相关业务逻辑；调用 QImageWriter::description、FUN_41ad6a76，返回处理结果。
 // 名称：description
 // 地址：0x41af9ee8
 // 组件：libQt5Gui.so.5.3.2

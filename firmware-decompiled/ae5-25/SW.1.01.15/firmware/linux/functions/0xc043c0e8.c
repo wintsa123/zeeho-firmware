@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：为待写入日志腾出环形缓冲空间：扫描 log ring 的空闲区，空间不足时推进 log_first_seq/log_first_idx 丢弃最旧记录，空间仍不足返回 -ENOMEM（-12）。
 // 名称：log_make_free_space
 // 地址：0xc043c0e8
 // 组件：Linux

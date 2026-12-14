@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_mcs_rate_by_mask、printk 的调用。
+// 功能：实现 HT_caps_handler：处理相关业务逻辑；调用 set_mcs_rate_by_mask、printk，使用字符串 "%s%sRTW: WARN rf_type:%d or rx_nss:%u is not …"，按多分支选择处理路径，包含循环遍历。
 // 名称：HT_caps_handler
 // 地址：0x3f29a
 // 组件：8733bs.ko

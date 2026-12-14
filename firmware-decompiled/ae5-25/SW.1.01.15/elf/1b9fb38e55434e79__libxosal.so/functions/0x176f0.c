@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、ioctl 的调用。
+// 功能：实现 hwmem_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc、puts、ioctl、printf、mem，使用字符串 "alloc info structure failed"，并访问全局量 DAT_0002a210，根据条件分支处理。
 // 名称：hwmem_alloc
 // 地址：0x176f0
 // 组件：libxosal.so

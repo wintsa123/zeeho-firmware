@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、operator_delete 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QXmlNamespaceSupport::reset、operator_new、FUN_0002a258、FUN_0002a0e6、FUN_0002a0fc，根据条件分支处理，返回处理结果。
 // 名称：reset
 // 地址：0x240e0
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b62e40。
+// 功能：实现 colorNames：处理相关业务逻辑；调用 QColor::colorNames、FUN_41b62e40，返回处理结果。
 // 名称：colorNames
 // 地址：0x41b5fec8
 // 组件：libQt5Gui.so.5.3.2

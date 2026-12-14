@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NetworkLicense::sendDownloadCarUuidLicense、ecLog 的调用。
+// 功能：实现 downloadUuidLicense：处理相关业务逻辑；调用 CarbitECSDK::LicenseManager::downloadUuidLicense、NetworkLicense::sendDownloadCarUuidLicense、ecLog、PXC::sendDownloadCarUuidLicense，使用字符串 "ERROR"，根据条件分支处理，读写参数对象字段。
 // 名称：downloadUuidLicense
 // 地址：0x12e290
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::arguments、QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QCoreApplication::arguments、FUN_414e7c44、FUN_414d5462、FUN_414dac86、FUN_414e76c0，使用字符串 "[options]"，并访问全局量 DAT_415e1064，根据条件分支处理。
 // 名称：FUN_414e6f7c
 // 地址：0x414e6f7c
 // 组件：libQt5Core.so.5.3.2

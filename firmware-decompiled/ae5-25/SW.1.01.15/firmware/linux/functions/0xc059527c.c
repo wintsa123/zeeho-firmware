@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags 的调用。
+// 功能：发送 INQUIRY 读取指定 VPD 页，校验返回页码和长度后返回成功。
 // 名称：scsi_vpd_inquiry
 // 地址：0xc059527c
 // 组件：Linux

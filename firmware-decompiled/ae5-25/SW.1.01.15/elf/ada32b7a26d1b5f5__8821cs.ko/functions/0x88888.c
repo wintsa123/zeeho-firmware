@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_btreg_read、printk 的调用。
+// 功能：实现 proc_get_btreg_write：设置、写入或发送数据；调用 rtw_btcoex_btreg_read、printk、seq_printf，使用字符串 "%s%sRTW: BTREG read: (%s)0x%04X = 0x%08x "，并访问全局量 DAT_001c7544，根据条件分支处理。
 // 名称：proc_get_btreg_write
 // 地址：0x88888
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_client_bootstrap_new_socket_channel。
+// 功能：校验连接回调结果码仅为 0 或 1
 // 名称：FUN_00455930
 // 地址：0x455930
 // 组件：libaws-cpp-sdk-core.so

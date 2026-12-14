@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::geometry 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::primaryScreen、QScreen::geometry、QGuiApplication::focusWindow、QWindow::geometry、QListData::detach，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00012d52
 // 地址：0x12d52
 // 组件：libqevdevtouchplugin.so

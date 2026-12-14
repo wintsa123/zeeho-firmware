@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 121 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 121 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libspvendordata.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · vendor\_data\_release\_lock。以下功能依据静态注释推断。
+共享库 · vendor\_data\_msync、vendor\_data\_read\_and\_compare、vendor\_data\_count\_crc。以下功能依据静态注释推断。
 
-- [0x13a7c](functions/0x13a7c.c) 调用 pthread\_mutex\_unlock 释放互斥锁。
-- [0x11884](functions/0x11884.c) 直接返回，伪代码中未见其他操作。
-- [0x118b0](functions/0x118b0.c) 直接返回，伪代码中未见其他操作。
+- [0x11b84](functions/0x11b84.c) 实现 vendor\_data\_msync：处理相关业务逻辑；调用 msync，根据条件分支处理。
+- [0x11ba8](functions/0x11ba8.c) 实现 vendor\_data\_read\_and\_compare：检查条件或比较数据并返回判断结果；调用 malloc、\_\_android\_log\_print、memset、lseek64、\_\_errno\_location，使用字符串 "VENDORDATA"，并访问全局量 LAB\_00011c2e，根据条件分支处理。
+- [0x11cbc](functions/0x11cbc.c) 实现 vendor\_data\_count\_crc：检查条件或比较数据并返回判断结果；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x8000、0x1021、0xfffffffe。
 
 ## 调用线索
 

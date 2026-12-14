@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc068b595 写入 iVar2 偏移 0xc 处的操作。
+// 功能：注册xfrm策略地址族信息：将afinfo写入afinfo数组对应family，检查重复并设置ops。
 // 名称：xfrm_policy_register_afinfo
 // 地址：0xc0689f60
 // 组件：Linux

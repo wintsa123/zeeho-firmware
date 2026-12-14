@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 time、strlen、memcpy、SBORROW4、curl_strequal，操作全局量 LAB_0002cc12、DAT_00075874，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002cb5c
 // 地址：0x2cb5c
 // 组件：libcurl.so

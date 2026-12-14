@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_is_zero、BTAddr_t_to_str 的调用。
+// 功能：实现 BTSrv_startAutoConnectionAddr：初始化、分配或创建对象并建立所需关联；调用 addr_is_zero、BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print，使用字符串 "goc-ipc"，根据条件分支处理。
 // 名称：BTSrv_startAutoConnectionAddr
 // 地址：0x1dae4
 // 组件：libbt-ipc.so

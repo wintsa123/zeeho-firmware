@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00015694、FUN_000154b4，使用字符串 "%0 integer overflow: %1 %2 %3 cannot be repre…"，并访问全局量 LAB_00016aa8，根据条件分支处理。
 // 名称：FUN_00016a38
 // 地址：0x16a38
 // 组件：libubsan.so.1.0.0

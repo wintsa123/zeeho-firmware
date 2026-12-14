@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_malloc 的调用。
+// 功能：实现 avpriv_mpegts_parse_open：解析输入并执行相应处理流程；调用 av_mallocz、av_malloc、av_free，操作全局量 LAB_00063b0c_1，根据条件分支处理，读写参数对象字段。
 // 名称：avpriv_mpegts_parse_open
 // 地址：0x668d4
 // 组件：libavformat.so.56.15.102

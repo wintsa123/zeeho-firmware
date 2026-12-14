@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_rf_reg、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_mp_set_single_tone_jgr3：设置、写入或发送数据；调用 odm_get_rf_reg、odm_set_bb_reg、odm_set_rf_reg，操作全局量 LAB_000ef292、LAB_000ef26c，根据条件分支处理，包含循环遍历。
 // 名称：phydm_mp_set_single_tone_jgr3
 // 地址：0xeeff0
 // 组件：8733bs.ko

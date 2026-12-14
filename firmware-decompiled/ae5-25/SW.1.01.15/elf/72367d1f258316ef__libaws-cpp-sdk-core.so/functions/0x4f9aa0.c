@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0050dd28、FUN_004f990c。
+// 功能：配置随机数熵源：调用 FUN_0050dd28 判断 FIPS/运行模式，模式 0 时调用 FUN_004f990c(param_1,param_2)，否则调用 FUN_004f9830(param_1)，经结果判定后返回 0 或 -1。
 // 名称：FUN_004f9aa0
 // 地址：0x4f9aa0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：输出 zram 设备配置的磁盘容量（字节）。
 // 名称：disksize_show
 // 地址：0xc05934fc
 // 组件：Linux

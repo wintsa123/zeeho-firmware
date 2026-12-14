@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 369 · 未确认 169 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 369 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libdisp_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · SetOSDWindowScaling、SetColortemp、SetSharpness。以下功能依据静态注释推断。
 
-- [0x1b4c8](functions/0x1b4c8.c) IDispControl：读取 InterfaceDescriptor。
-- [0x1b4e4](functions/0x1b4e4.c) BpInterface：处理 AsBinder 事件。
-- [0x1b4e8](functions/0x1b4e8.c) BnInterface：处理 AsBinder 事件。
+- [0x1b4f6](functions/0x1b4f6.c) 实现 SetOSDWindowScaling：设置、写入或发送数据；调用 BpDispControl::SetOSDWindowScaling、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
+- [0x1b58c](functions/0x1b58c.c) 实现 SetColortemp：设置、写入或发送数据；调用 BpDispControl::SetColortemp、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
+- [0x1b632](functions/0x1b632.c) 实现 SetSharpness：设置、写入或发送数据；调用 BpDispControl::SetSharpness、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

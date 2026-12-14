@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
+// 功能：实现 CsrBtAvClearStreamSignaling：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、__stack_chk_fail、CsrMessageQueuePush、CsrPmemFree，操作全局量 LAB_001696bc、LAB_00169720，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtAvClearStreamSignaling
 // 地址：0x169690
 // 组件：libGbtsTask.so

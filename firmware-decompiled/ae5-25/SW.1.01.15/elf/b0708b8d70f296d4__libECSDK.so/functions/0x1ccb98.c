@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 engine_set_all_null：设置、写入或发送数据；读写参数对象字段。
 // 名称：engine_set_all_null
 // 地址：0x1ccb98
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：实现 now：处理相关业务逻辑；调用 std::chrono::_V2::steady_clock::now、clock_gettime，返回处理结果。
 // 名称：now
 // 地址：0x251d90
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<AlibabaCloud::OSS::InventoryConfiguration,std::move_iterator<Ali…：复制、移动或整理数据；调用 std::move_iterator<AlibabaCloud::OSS::InventoryConfiguration*> >、std::move_iterator<AlibabaCloud::OSS::InventoryConfiguration*>>、move_iterator。
 // 名称：__make_move_if_noexcept_iterator<AlibabaCloud::OSS::InventoryConfiguration,std::move_iterator<AlibabaCloud::OSS::InventoryConfiguration*>>
 // 地址：0x1fa206
 // 组件：libalibabacloud-oss-cpp-sdk.so

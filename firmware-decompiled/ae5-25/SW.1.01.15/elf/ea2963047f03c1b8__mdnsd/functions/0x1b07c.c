@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x2170 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c、FUN_00031c48、FUN_00030fde、FUN_0001af44，使用字符串 "ClearIdenticalProxyRecords ERROR m->CurrentRe…"，并访问全局量 LAB_0001b0b4，根据条件分支处理。
 // 名称：FUN_0001b07c
 // 地址：0x1b07c
 // 组件：mdnsd

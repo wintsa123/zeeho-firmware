@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMemDup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemAlloc、CsrMemDup、send_dm_sm_common、__stack_chk_fail、DM_SendMessage，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00267174
 // 地址：0x267174
 // 组件：libGbtsTask.so

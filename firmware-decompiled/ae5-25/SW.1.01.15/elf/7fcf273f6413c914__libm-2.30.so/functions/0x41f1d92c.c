@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、ABS 的调用。
+// 功能：实现 __atan2_finite：处理相关业务逻辑；调用 FUN_41f1d7a8、ABS、NAN、FUN_41f1d848，操作全局量 LAB_41f1d98a、LAB_41f1d9cc，根据条件分支处理，返回处理结果。
 // 名称：__atan2_finite
 // 地址：0x41f1d92c
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 jinit_c_main_controller：处理相关业务逻辑；操作全局量 LAB_0001deb0_1，根据条件分支处理，包含循环遍历，使用常量 0x0001dffe。
 // 名称：jinit_c_main_controller
 // 地址：0x1df9c
 // 组件：libjpeg.so.62.2.0

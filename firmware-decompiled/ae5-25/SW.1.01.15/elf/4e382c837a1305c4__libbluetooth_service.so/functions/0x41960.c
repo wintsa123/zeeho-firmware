@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__android_log_print 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memcmp、__android_log_print、abort，使用字符串 "BtRemoveBond"，并访问全局量 DAT_0006ba70，根据条件分支处理。
 // 名称：FUN_00041960
 // 地址：0x41960
 // 组件：libbluetooth_service.so

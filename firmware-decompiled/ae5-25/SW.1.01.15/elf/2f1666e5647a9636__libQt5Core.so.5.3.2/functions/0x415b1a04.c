@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_d2lz、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_d2lz、__aeabi_l2d、__aeabi_f2lz、__aeabi_l2f、QJsonValue::toDouble，操作全局量 LAB_415b1a80、LAB_415b1b08，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_415b1a04
 // 地址：0x415b1a04
 // 组件：libQt5Core.so.5.3.2

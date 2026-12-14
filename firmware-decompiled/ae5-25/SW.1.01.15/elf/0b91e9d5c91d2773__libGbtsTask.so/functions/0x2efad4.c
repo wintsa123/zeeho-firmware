@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PatternMatch、AmplitudeMatch 的调用。
+// 功能：实现 Msbc_PLC_bad_frame：处理相关业务逻辑；调用 PatternMatch、AmplitudeMatch、VectorSignedToFloat、NAN、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Msbc_PLC_bad_frame
 // 地址：0x2efad4
 // 组件：libGbtsTask.so

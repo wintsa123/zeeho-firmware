@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcasecmp、strcmp，操作全局量 DAT_0006ee5c、UNK_0006f15c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00031aa8
 // 地址：0x31aa8
 // 组件：libssl.so.1.1

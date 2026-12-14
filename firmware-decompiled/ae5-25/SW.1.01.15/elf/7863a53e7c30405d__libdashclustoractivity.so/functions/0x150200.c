@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListDelegate::DeviceListDelegate、DeviceListView::DeviceListView 的调用。
+// 功能：连接页列表视图初始化：创建设备列表代理与视图，设置模型、委托和几何位置。
 // 名称：InitListView
 // 地址：0x150200
 // 组件：libdashclustoractivity.so

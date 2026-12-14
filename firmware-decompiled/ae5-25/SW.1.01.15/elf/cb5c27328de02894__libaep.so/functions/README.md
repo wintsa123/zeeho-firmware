@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 60 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 60 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10de0 → 0x11028 → 0x12e70 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12b98 → 0x12ba8 → 0x11140 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -62,17 +62,17 @@
 | [0x11004](0x11004.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11028](0x11028.c) | `FUN_00011028` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x110d8](0x110d8.c) | `_FINI_0` | ELF 退出清理，0x1b578 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10fec 调用 \_\_cxa\_finalize，再调用 0x11028 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x11140](0x11140.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x1131c](0x1131c.c) | `FUN_0001131c` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11464](0x11464.c) | `FUN_00011464` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x116c8](0x116c8.c) | `FUN_000116c8` | 功能未能确认；可见对 CRYPTO\_lock、getpid 的调用。 | 待确认 | — |
-| [0x119bc](0x119bc.c) | `FUN_000119bc` | 功能未能确认；可见对 BN\_num\_bits、CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x11c24](0x11c24.c) | `FUN_00011c24` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11f4c](0x11f4c.c) | `FUN_00011f4c` | 功能未能确认；可见对 BN\_num\_bits、CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x121b4](0x121b4.c) | `FUN_000121b4` | 功能未能确认；可见对 BN\_num\_bits、CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x1241c](0x1241c.c) | `FUN_0001241c` | 功能未能确认；可见对 BN\_num\_bits、CRYPTO\_lock 的调用。 | 待确认 | — |
-| [0x12684](0x12684.c) | `FUN_00012684` | 功能未能确认；可见对 BN\_init、BN\_num\_bits 的调用。 | 待确认 | — |
-| [0x1294c](0x1294c.c) | `FUN_0001294c` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x12b98](0x12b98.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x12ba8](0x12ba8.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x11140](0x11140.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001b214，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1131c](0x1131c.c) | `FUN_0001131c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_free、BUF\_strdup，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b580，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11464](0x11464.c) | `FUN_00011464` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DSO\_load、ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_bind\_func、DSO\_free，使用字符串 "aep"，并访问全局量 DAT\_0001b584，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x116c8](0x116c8.c) | `FUN_000116c8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_lock、getpid、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b5a4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x119bc](0x119bc.c) | `FUN_000119bc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、FUN\_000116c8、CRYPTO\_lock、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b588，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11c24](0x11c24.c) | `FUN_00011c24` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、FUN\_000116c8、CRYPTO\_lock、RSA\_PKCS1\_SSLeay，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b584，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11f4c](0x11f4c.c) | `FUN_00011f4c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、FUN\_000116c8、CRYPTO\_lock、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b588，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x121b4](0x121b4.c) | `FUN_000121b4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、FUN\_000116c8、CRYPTO\_lock、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b588，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1241c](0x1241c.c) | `FUN_0001241c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、FUN\_000116c8、CRYPTO\_lock、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b588，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12684](0x12684.c) | `FUN_00012684` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_init、BN\_num\_bits、FUN\_000116c8、ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b580，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1294c](0x1294c.c) | `FUN_0001294c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、DSO\_free，使用字符串 "e\_aep.c"，并访问全局量 DAT\_0001b584，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12b98](0x12b98.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12ba8](0x12ba8.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "aep"，并访问全局量 DAT\_0001b4ec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12e70](0x12e70.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

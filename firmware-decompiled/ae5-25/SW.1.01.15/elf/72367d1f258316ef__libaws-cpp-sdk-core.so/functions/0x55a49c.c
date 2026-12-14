@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：把数组列表容量收缩到当前长度：计算所需字节数，若小于现有容量则新分配并拷贝数据后释放旧块，再更新容量。
 // 名称：aws_array_list_shrink_to_fit
 // 地址：0x55a49c
 // 组件：libaws-cpp-sdk-core.so

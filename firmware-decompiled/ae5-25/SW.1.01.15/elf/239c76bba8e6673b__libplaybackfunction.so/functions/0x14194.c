@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、av_dict_get 的调用。
+// 功能：实现 videoAttr：处理相关业务逻辑；调用 playback::FFmpegMetaData::videoAttr、LogPrint、av_dict_get、avcodec_get_name、VsnPrinter::printf，使用字符串 "<3>[ playback ][%s %s %s %d] ERR:"，根据条件分支处理，包含循环遍历。
 // 名称：videoAttr
 // 地址：0x14194
 // 组件：libplaybackfunction.so

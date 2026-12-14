@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：_Rb_tree 的 _M_drop_node：先经 _M_destroy_node 析构节点的 value，再经 _M_put_node 归还节点内存。
 // 名称：_M_drop_node
 // 地址：0x3442b6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_get_dst、nlmsg_get_creds 的调用。
+// 功能：实现 nl_send_iovec：设置、写入或发送数据；调用 nlmsg_get_dst、nlmsg_get_creds、nl_sendmsg，根据条件分支处理，读写参数对象字段。
 // 名称：nl_send_iovec
 // 地址：0x1cc68
 // 组件：libnl-3.so.200.26.0

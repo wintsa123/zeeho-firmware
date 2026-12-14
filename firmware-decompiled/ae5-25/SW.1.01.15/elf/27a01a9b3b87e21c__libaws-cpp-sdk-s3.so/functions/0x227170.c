@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：实现 GetRequestSpecificHeaders[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::WriteGetObjectResponseRequest::GetRequestSpecificHeaders_abi_cxx11_、map、std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str、char_const，使用字符串 "x-amz-meta-"，根据条件分支处理，…
 // 名称：GetRequestSpecificHeaders[abi:cxx11]
 // 地址：0x227170
 // 组件：libaws-cpp-sdk-s3.so

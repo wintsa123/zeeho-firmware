@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e578c、FUN_000e6f10，使用字符串 "WARNING: Can\'t write to symbolizer at fd %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ec720
 // 地址：0xec720
 // 组件：libasan.so.5.0.0

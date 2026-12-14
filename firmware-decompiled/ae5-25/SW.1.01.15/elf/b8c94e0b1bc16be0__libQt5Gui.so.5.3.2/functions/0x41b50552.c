@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRawFont::QRawFont 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QGlyphRun::detach、operator_new、FUN_41af53a2、FUN_41ad9c76、QRawFont::QRawFont，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x41b50552
 // 组件：libQt5Gui.so.5.3.2

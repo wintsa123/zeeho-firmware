@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：将 SsoSession 映射新节点插入红黑树指定位置并重平衡，递增0x14处节点计数，返回节点迭代器。
 // 名称：_M_insert_node
 // 地址：0x3c6f26
 // 组件：libaws-cpp-sdk-core.so

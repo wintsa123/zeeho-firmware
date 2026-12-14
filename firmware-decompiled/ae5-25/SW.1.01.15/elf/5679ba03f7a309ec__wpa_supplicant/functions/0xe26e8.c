@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000dc644、FUN_000e2664、FUN_000dd280、FUN_000204c8、FUN_000dd394，使用字符串 "nl80211: Interface already in requested mode …"，并访问全局量 LAB_000e279e，根据条件分支处理。
 // 名称：FUN_000e26e8
 // 地址：0xe26e8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_efuse_88xx、eeprom_mask_parser_88xx 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 read_efuse_88xx、eeprom_mask_parser_88xx、FUN_000bfa80、FUN_000bfc40，使用字符串 "[ERR]local map "，并访问全局量 LAB_000c1c30，根据条件分支处理。
 // 名称：FUN_000c1a3a
 // 地址：0xc1a3a
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal_CalculateFramelen 的调用。
+// 功能：计算 SBC 帧的头部/辅助长度并调用 internal_CalculateFramelen 获知完整帧长。
 // 名称：OI_SBC_CalculateFrameAndHeaderlen
 // 地址：0x7cdac
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(char *)(param_1 + 0x19) 分派处理分支。
+// 功能：实现 rtl8821c_fill_txdesc_sectype：处理相关业务逻辑；按多分支选择处理路径，读写参数对象字段，使用常量 0xff3fffff、0x400000、0xc00000。
 // 名称：rtl8821c_fill_txdesc_sectype
 // 地址：0xb37b0
 // 组件：8821cs.ko

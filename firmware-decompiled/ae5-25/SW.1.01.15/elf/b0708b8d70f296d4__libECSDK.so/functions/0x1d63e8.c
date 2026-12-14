@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、ERR_put_error 的调用。
+// 功能：实现 a2d_ASN1_OBJECT：处理相关业务逻辑；调用 strlen、ERR_put_error、BN_new、CRYPTO_free、BN_set_word，使用字符串 "a_object.c"，并访问全局量 LAB_001d64be，根据条件分支处理。
 // 名称：a2d_ASN1_OBJECT
 // 地址：0x1d63e8
 // 组件：libECSDK.so

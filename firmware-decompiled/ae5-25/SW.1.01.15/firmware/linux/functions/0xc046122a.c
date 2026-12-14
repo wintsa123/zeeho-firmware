@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：处理 noirqdebug 启动参数：设置全局 no_irq_debug 标记并打印配置确认信息。
 // 名称：noirqdebug_setup
 // 地址：0xc046122a
 // 组件：Linux

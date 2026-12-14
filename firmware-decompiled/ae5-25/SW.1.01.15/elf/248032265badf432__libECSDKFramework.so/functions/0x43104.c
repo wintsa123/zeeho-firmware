@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：由字符区间构造 std::string：短串使用 SSO，长串按容量分配堆内存并复制。
 // 名称：FUN_00043104
 // 地址：0x43104
 // 组件：libECSDKFramework.so

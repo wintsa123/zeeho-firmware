@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::__cxx11::string::size 的调用。
+// 功能：通配符匹配实现：以 '*'（任意串）和 '?'（单字符）匹配模式与字符串，支持星号回溯。
 // 名称：FUN_000a6ff8
 // 地址：0xa6ff8
 // 组件：libtesting-resources.so

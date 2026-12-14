@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_setupres 的调用。
+// 功能：Qt 资源清理辅助：调用 qCleanupResources_setupres 并返回入参（用于静态对象析构时的清理包装）。
 // 名称：FUN_000a3c34
 // 地址：0xa3c34
 // 组件：libsetupviews.so.1.0.0

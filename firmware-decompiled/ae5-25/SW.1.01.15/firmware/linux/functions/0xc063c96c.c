@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、dump_rules 的调用。
+// 功能：处理 RTM_GETRULE 转储：未指定地址族时遍历全部 fib 规则操作集（逐个 try_module_get 后 dump_rules），指定时查找单个操作集并转储，返回 skb 末尾长度或 -EAFNOSUPPORT。
 // 名称：fib_nl_dumprule
 // 地址：0xc063c96c
 // 组件：Linux

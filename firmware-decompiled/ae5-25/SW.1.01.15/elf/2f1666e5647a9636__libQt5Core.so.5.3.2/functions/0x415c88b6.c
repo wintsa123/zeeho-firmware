@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast 的调用。
+// 功能：实现 parentState：处理相关业务逻辑；调用 QAbstractState::parentState、QMetaObject::cast，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：parentState
 // 地址：0x415c88b6
 // 组件：libQt5Core.so.5.3.2

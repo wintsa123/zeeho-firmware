@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 RSA_PKCS1_SSLeay：处理相关业务逻辑；操作全局量 PTR_s_Eric_Young_s_PKCS_1_RSA_00362850，返回处理结果。
 // 名称：RSA_PKCS1_SSLeay
 // 地址：0x1ca1e0
 // 组件：libECSDK.so

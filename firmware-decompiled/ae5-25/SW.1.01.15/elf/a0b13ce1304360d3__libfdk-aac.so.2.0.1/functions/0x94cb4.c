@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、SignedSaturate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a4688、LZCOUNT、SignedSaturate、SignedDoesSaturate、iVar9 < iVar4 >>，使用字符串 "17:34:29"，并访问全局量 DAT_000c7470，根据条件分支处理。
 // 名称：FUN_00094cb4
 // 地址：0x94cb4
 // 组件：libfdk-aac.so.2.0.1

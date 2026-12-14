@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BaseBar 按钮点击分发：根据按钮 ID 与能力位掩码决定发出互联入口信号或向 BaseControl 发送用户事件。
 // 名称：btnClicked
 // 地址：0x41e95b40
 // 组件：libcomviews.so.1.0.0

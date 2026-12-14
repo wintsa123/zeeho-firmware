@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001a580。
+// 功能：实现 GOMP_sections_next：处理相关业务逻辑；调用 FUN_0001a580，根据条件分支处理，返回处理结果。
 // 名称：GOMP_sections_next
 // 地址：0x1eb28
 // 组件：libgomp.so.1.0.0

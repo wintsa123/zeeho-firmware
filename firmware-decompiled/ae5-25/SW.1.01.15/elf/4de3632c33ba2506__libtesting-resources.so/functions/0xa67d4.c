@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：TypeParameterizedTestSuiteRegistry::RegisterInstantiation：在套件表中查找并记录其实例化标志，未知套件时写日志。
 // 名称：RegisterInstantiation
 // 地址：0xa67d4
 // 组件：libtesting-resources.so

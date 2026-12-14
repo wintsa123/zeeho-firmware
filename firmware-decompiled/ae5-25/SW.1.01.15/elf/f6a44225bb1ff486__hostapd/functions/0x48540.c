@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、nla_put_u16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033848、nla_put、FUN_000337a0、nla_put_u16、rRK，使用字符串 "* FILS ERP EMSKname/username"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00048540
 // 地址：0x48540
 // 组件：hostapd

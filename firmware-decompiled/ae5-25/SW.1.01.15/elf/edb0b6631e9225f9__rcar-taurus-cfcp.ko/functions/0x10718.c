@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、memcpy 的调用。
+// 功能：实现 cfcp_netlink_write：设置、写入或发送数据；调用 mutex_lock、memcpy、cfcp_uio_send_msg、mutex_unlock、printk，使用字符串 "cfcp_netlink_write"，并访问全局量 DAT_00018ec0，根据条件分支处理。
 // 名称：cfcp_netlink_write
 // 地址：0x10718
 // 组件：rcar-taurus-cfcp.ko

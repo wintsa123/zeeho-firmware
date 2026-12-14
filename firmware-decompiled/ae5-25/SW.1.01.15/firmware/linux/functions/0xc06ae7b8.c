@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、lock_sock_nested 的调用。
+// 功能：绑定 raw IPv6 socket 到本地地址与设备：校验地址类型和设备，设置源地址并更新 raw 哈希链。
 // 名称：rawv6_bind
 // 地址：0xc06ae7b8
 // 组件：Linux

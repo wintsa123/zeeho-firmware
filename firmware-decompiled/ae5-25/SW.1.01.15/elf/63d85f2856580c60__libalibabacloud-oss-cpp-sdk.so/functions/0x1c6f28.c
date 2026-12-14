@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_header::_M_reset 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c6d74、FUN_001c6d36、std::_Rb_tree_header::_M_reset，读写参数对象字段。
 // 名称：FUN_001c6f28
 // 地址：0x1c6f28
 // 组件：libalibabacloud-oss-cpp-sdk.so

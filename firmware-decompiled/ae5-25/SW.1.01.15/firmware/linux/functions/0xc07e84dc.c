@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/interrupts 表项，输出中断控制器与各中断计数。
 // 名称：proc_interrupts_init
 // 地址：0xc07e84dc
 // 组件：Linux

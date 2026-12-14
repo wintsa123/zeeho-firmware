@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。
+// 功能：按行取设备标识：行号有效时从 DeviceListModel 列表项取出 QString 并 ref 返回，越界则返回空串。
 // 名称：GetIdByRow
 // 地址：0x14ea48
 // 组件：libdashclustoractivity.so

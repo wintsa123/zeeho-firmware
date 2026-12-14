@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 CDDA_RipCancel_DevRemove：清理、释放相关资源或注销对象；调用 BpDiscPlayer::CDDA_RipCancel_DevRemove、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，…
 // 名称：CDDA_RipCancel_DevRemove
 // 地址：0x2cd28
 // 组件：libdiscplayer_service.so

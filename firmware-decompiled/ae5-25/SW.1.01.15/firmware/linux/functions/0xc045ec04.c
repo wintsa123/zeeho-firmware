@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、prandom_seed_full_state 的调用。
+// 功能：一次性初始化 BPF 用户随机数生成器的种子：用 __do_once_start/done 保护，调用 prandom_seed_full_state 播种。
 // 名称：bpf_user_rnd_init_once
 // 地址：0xc045ec04
 // 组件：Linux

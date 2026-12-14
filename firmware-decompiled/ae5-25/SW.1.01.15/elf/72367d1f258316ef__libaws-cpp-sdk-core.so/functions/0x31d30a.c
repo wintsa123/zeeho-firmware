@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete、cJSON_AS4CPP_Duplicate 的调用。
+// 功能：深拷贝 cJSON 节点及整棵子树：复制类型/数值/字符串/键名并递归克隆子节点链
 // 名称：cJSON_AS4CPP_Duplicate
 // 地址：0x31d30a
 // 组件：libaws-cpp-sdk-core.so

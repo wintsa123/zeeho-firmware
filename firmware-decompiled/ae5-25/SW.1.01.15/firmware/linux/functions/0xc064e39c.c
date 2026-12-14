@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0xfc 按位与的结果是否为零。
+// 功能：udp match 的 checkentry：检查参数 invflags 保留位（高 6 位）是否为 0，非 0 返回 -EINVAL。
 // 名称：udp_mt_check
 // 地址：0xc064e39c
 // 组件：Linux

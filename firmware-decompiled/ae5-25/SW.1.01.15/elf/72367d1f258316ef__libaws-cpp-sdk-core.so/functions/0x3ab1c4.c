@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsWhiteSpace 的调用。
+// 功能：跳过 XML 文本中的空白字符，返回首个非空白位置；遇到换行时按需累加行号。
 // 名称：SkipWhiteSpace
 // 地址：0x3ab1c4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_num_bits 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ERR_put_error、BN_num_bits、BN_init、BN_CTX_new、BN_ucmp，使用字符串 "dsa_ossl.c"，并访问全局量 LAB_001cc13e，根据条件分支处理。
 // 名称：FUN_001cc0c0
 // 地址：0x1cc0c0
 // 组件：libECSDK.so

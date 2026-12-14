@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 私有节点析构辅助：反向析构区间内各 QString 并调用 QListData::dispose 释放节点，供 SetMessageBox 相关列表析构使用。
 // 名称：FUN_00173b20
 // 地址：0x173b20
 // 组件：libdashclustoractivity.so

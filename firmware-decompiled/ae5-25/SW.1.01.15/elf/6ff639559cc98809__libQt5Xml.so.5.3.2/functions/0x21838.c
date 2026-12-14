@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QXmlParseException::message、QXmlParseException::lineNumber 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QXmlParseException::message、FUN_00021dbe、QXmlParseException::lineNumber、QXmlParseException::columnNumber、QXmlDefaultHandler::fatalError，读写参数对象字段。
 // 名称：FUN_00021838
 // 地址：0x21838
 // 组件：libQt5Xml.so.5.3.2

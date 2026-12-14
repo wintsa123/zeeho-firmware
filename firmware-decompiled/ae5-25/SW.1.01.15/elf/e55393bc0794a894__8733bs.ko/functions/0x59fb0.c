@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_sctx_done_err 的调用。
+// 功能：实现 rtw_free_xmitbuf：清理、释放相关资源或注销对象；调用 printk、rtw_sctx_done_err、rtw_free_xmitbuf_ext、disableIRQinterrupts、rtw_list_insert_tail，使用字符串 "%s%sRTW: %s pxmitbuf->sctx is not NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_free_xmitbuf
 // 地址：0x59fb0
 // 组件：8733bs.ko

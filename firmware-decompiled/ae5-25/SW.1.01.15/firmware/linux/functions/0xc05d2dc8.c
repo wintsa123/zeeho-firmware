@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_uevent、dev_err 的调用。
+// 功能：将 Gadget 驱动绑定到 UDC：设置驱动指针，调用 UDC 起停回调启动驱动，成功后发送 KOBJ_CHANGE uevent，失败时调用清理并报错。
 // 名称：udc_bind_to_driver
 // 地址：0xc05d2dc8
 // 组件：Linux

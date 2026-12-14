@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、coprocessor_movefromRt 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 malloc、__assert_fail、free、coprocessor_movefromRt，使用字符串 "category == LC_CTYPE"，并访问全局量 DAT_41e30738，按多分支选择处理路径。
 // 名称：FUN_41d913bc
 // 地址：0x41d913bc
 // 组件：libc-2.30.so

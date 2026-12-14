@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_initialize_numpunct、DataMemoryBarrier 的调用。
+// 功能：实现 _M_init_extra：初始化、分配或创建对象并建立所需关联；调用 block、std::locale::_Impl::_M_init_extra、_M_initialize_numpunct、DataMemoryBarrier、ExclusiveAccess，操作全局量 DAT_41d6ae84、DAT_41d6ae80，包含循环遍历，读写参数对象字段。
 // 名称：_M_init_extra
 // 地址：0x41cbb558
 // 组件：libstdc++.so.6.0.28

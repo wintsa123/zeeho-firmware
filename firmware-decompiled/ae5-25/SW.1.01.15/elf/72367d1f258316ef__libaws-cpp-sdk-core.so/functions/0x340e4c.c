@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Now、GetHour 的调用。
+// 功能：DateTime::CalculateCurrentHour：调用 Now 取得当前 DateTime，再返回其 GetHour 小时值。
 // 名称：CalculateCurrentHour
 // 地址：0x340e4c
 // 组件：libaws-cpp-sdk-core.so

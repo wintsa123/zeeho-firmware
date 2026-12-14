@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 allocator、std::__cxx11::string::string、FUN_001ba6bc、std::__cxx11::string::~string、memcpy，使用字符串 "Unable to parse token length"，并访问全局量 DAT_0024ffd0，根据条件分支处理。
 // 名称：FUN_001b9f32
 // 地址：0x1b9f32
 // 组件：libalibabacloud-oss-cpp-sdk.so

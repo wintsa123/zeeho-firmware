@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、get_fifo_instance 的调用。
+// 功能：从 FIFO 槽9发送 HFP SCO 音频数据：读取 PCM、写入 HFP HF 的 SCO 包缓冲并调用 lib_hfp_hf_send_sco_data。
 // 名称：hfp_sink_send_sco
 // 地址：0x492ac
 // 组件：libbt-ipc.so

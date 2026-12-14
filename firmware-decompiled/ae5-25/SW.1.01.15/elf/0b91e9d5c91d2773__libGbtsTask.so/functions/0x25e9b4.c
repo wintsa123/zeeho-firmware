@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrPmemAlloc 的调用。
+// 功能：实现 dm_acl_lp_write_roleswitch_policy_req：设置、写入或发送数据；调用 CsrPmemFree、CsrPmemAlloc、__stack_chk_fail、DM_SendMessageAMphandle，操作全局量 LAB_0025ea1a、LAB_0025ea06，根据条件分支处理，包含循环遍历。
 // 名称：dm_acl_lp_write_roleswitch_policy_req
 // 地址：0x25e9b4
 // 组件：libGbtsTask.so

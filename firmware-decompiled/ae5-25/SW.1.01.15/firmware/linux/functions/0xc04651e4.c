@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：向任意地址安全写入内核数据：设置 addr_limit 为 KERNEL_DS，调用 arm_copy_to_user 尝试拷贝，恢复后返回 0 或 -EFAULT。
 // 名称：probe_kernel_write
 // 地址：0xc04651e4
 // 组件：Linux

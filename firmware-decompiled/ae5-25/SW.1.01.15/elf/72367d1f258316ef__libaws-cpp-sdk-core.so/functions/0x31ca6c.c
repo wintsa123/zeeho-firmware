@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_DetachItemFromObjectCaseSensitive、cJSON_AS4CPP_Delete 的调用。
+// 功能：按名称区分大小写删除对象成员并递归释放节点
 // 名称：cJSON_AS4CPP_DeleteItemFromObjectCaseSensitive
 // 地址：0x31ca6c
 // 组件：libaws-cpp-sdk-core.so

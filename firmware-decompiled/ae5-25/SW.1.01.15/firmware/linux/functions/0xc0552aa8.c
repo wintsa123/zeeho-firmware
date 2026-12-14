@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_SAK_part_0 的调用。
+// 功能：SAK 工作队列回调：从 work 地址定位 tty 并调用 __do_SAK_part_0 执行挂断与杀进程
 // 名称：do_SAK_work
 // 地址：0xc0552aa8
 // 组件：Linux

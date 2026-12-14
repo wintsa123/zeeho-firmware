@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：统计 vector<TestPartResult> 中满足给定谓词的断言结果数量。
 // 名称：CountIf<std::vector<testing::TestPartResult,std::allocator<testing::TestPartResult>>,bool(*)(testing::TestPartResult_const&)>
 // 地址：0xc1f18
 // 组件：libtesting-resources.so

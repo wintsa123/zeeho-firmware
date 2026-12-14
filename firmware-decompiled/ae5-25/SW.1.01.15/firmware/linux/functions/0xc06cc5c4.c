@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release、free_percpu 的调用。
+// 功能：释放 per-net ICMP 控制套接字：取 net+0x158 的 per-cpu 数组，首元素存在则 sock_release 其 sk_socket，free_percpu 释放数组，并把该字段清零。
 // 名称：icmp_sk_exit
 // 地址：0xc06cc5c4
 // 组件：Linux

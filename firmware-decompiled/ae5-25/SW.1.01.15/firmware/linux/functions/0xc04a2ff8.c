@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、_atomic_dec_and_lock 的调用。
+// 功能：释放 inode 引用：引用归零时若 inode 未脏则放入 LRU 或直接 evict；处理 I_WILL_FREE、I_FREEING 状态，必要时 __mark_inode_dirty、inode_lru_list_add、write_inode_now，最后 evict；含 WARN。
 // 名称：iput
 // 地址：0xc04a2ff8
 // 组件：Linux

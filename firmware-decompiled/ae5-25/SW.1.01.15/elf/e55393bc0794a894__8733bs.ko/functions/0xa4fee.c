@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_cfg_phy_para 的调用。
+// 功能：实现 rtw_phydm_cfg_phy_para：处理相关业务逻辑；调用 rtw_halmac_cfg_phy_para，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_phydm_cfg_phy_para
 // 地址：0xa4fee
 // 组件：8733bs.ko

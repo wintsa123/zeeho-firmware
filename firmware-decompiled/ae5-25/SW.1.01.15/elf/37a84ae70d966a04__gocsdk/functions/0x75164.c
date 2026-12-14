@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、std::__throw_length_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_00074924、FUN_00074d84、operator_delete、FUN_00079f58，使用字符串 "converters_.size() >= 2u"，并访问全局量 PTR_LAB_000af960，根据条件分支处理。
 // 名称：FUN_00075164
 // 地址：0x75164
 // 组件：gocsdk

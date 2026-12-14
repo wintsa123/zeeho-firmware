@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QIcon::operator_cast_to_QVariant 的调用。
+// 功能：实现 myComputer：处理相关业务逻辑；调用 QFileSystemModel::myComputer、FUN_4191fd94、QVariant::QVariant、FUN_4186e0ca、FUN_41921c36，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：myComputer
 // 地址：0x4191c364
 // 组件：libQt5Widgets.so.5.3.2

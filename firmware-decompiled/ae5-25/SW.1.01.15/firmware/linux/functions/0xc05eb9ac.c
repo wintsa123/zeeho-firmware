@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_do_del_adapter 的调用。
+// 功能：驱动移除回调：若设备是 I2C client，则调用 i2c_do_del_adapter 清理该适配器上由该驱动管理的客户端。
 // 名称：__process_removed_driver
 // 地址：0xc05eb9ac
 // 组件：Linux

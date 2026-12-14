@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::GetStatus、TransferHandle::GetVersionId_abi_cxx11_ 的调用。
+// 功能：TransferManager::RetryDownload：状态为失败/取消(6)时按原版本与目标重建下载句柄，否则重置状态为进行中并重新排队下载。
 // 名称：RetryDownload
 // 地址：0x38ee4
 // 组件：libvehiclesignalmodule.so

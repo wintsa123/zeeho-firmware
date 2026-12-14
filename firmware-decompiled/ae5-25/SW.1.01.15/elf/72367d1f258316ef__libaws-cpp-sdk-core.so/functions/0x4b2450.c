@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用对端 KEM 公钥执行 encapsulate，生成共享密钥与密文
 // 名称：FUN_004b2450
 // 地址：0x4b2450
 // 组件：libaws-cpp-sdk-core.so

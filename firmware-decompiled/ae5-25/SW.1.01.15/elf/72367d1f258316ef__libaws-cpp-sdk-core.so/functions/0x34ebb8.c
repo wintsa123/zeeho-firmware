@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __calc 的调用。
+// 功能：64 位取模 312 包装：转调 _Mod<ull,312,1,0,true,true>::__calc，通过 __aeabi_uldivmod 求输入对 312 的余数。
 // 名称：__mod<unsigned_long_long,312ull,1ull,0ull>
 // 地址：0x34ebb8
 // 组件：libaws-cpp-sdk-core.so

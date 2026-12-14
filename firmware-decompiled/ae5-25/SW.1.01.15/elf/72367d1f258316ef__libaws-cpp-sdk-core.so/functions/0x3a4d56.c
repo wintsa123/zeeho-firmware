@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetSsoSession：将给定 SsoSession 对象赋值到 profile 的 ssoSession 成员。
 // 名称：SetSsoSession
 // 地址：0x3a4d56
 // 组件：libaws-cpp-sdk-core.so

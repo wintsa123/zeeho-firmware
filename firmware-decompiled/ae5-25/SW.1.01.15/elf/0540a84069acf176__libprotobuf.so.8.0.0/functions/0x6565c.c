@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_M_find_before_node 的调用。
+// 功能：实现 RollbackToLastCheckpoint：处理相关业务逻辑；调用 google::protobuf::DescriptorPool::Tables::RollbackToLastCheckpoint、__aeabi_uidivmod、FUN_0005ee34、operator_delete、_M_find_before_node，操作全局量 LAB_000656f6、LAB_000657b0，根据条件分支处理，包含循环遍历。
 // 名称：RollbackToLastCheckpoint
 // 地址：0x6565c
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_mem_release 的调用。
+// 功能：销毁 H1 解码器：非空时释放其内部 aws_byte_buf 行缓冲，再按记录的内存分配器释放解码器本体
 // 名称：aws_h1_decoder_destroy
 // 地址：0x42f35c
 // 组件：libaws-cpp-sdk-core.so

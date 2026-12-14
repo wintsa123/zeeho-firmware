@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_calloc 的调用。
+// 功能：实现 _fusion_event_dispatcher_process_reactor_free：解析输入并执行相应处理流程；调用 direct_mutex_lock、direct_calloc、software_udf、pthread_cond_signal、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_fusion_event_dispatcher_process_reactor_free
 // 地址：0x143cc
 // 组件：libfusion-1.6.so.0.3.0

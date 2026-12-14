@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、cms_DigestAlgorithm_find_ctx 的调用。
+// 功能：实现 cms_DigestedData_do_final：处理相关业务逻辑；调用 EVP_MD_CTX_init、cms_DigestAlgorithm_find_ctx、EVP_DigestFinal_ex、ASN1_STRING_set、ERR_put_error，使用字符串 "cms_dd.c"，并访问全局量 LAB_00226f26，根据条件分支处理。
 // 名称：cms_DigestedData_do_final
 // 地址：0x226f04
 // 组件：libECSDK.so

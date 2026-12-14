@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEventDispatcherUNIX 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QEventDispatcherUNIX::~QEventDispatcherUNIX，操作全局量 PTR_LAB_0001f0da_1_0002fe6c，返回处理结果。
 // 名称：FUN_0001f058
 // 地址：0x1f058
 // 组件：libqoffscreen.so

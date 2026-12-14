@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_shmpool、direct_messages_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_core_shmpool、direct_messages_error、StopHotplug、CoreInputDevice_Deinit_Dispatch、fusion_skirmish_destroy，使用字符串 "DirectFB/Input: StopHotplug() failed with %s "，并访问全局量 DAT_000c0c54，根据条件分支处理。
 // 名称：FUN_0004e948
 // 地址：0x4e948
 // 组件：libdirectfb-1.6.so.0.3.0

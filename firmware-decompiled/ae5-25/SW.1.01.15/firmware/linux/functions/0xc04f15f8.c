@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的添加路径（yaffs_add_find_tnode_0），调用 yaffs_get_tnode、yaffs_free_raw_tnode。
+// 功能：为 chunkId 在对象 tnode 树中建立路径：需要时扩充树高并分配新 tnode，返回叶子节点；若传入已有 tnode 则替换该槽并释放旧 tnode 存储。
 // 名称：yaffs_add_find_tnode_0
 // 地址：0xc04f15f8
 // 组件：Linux

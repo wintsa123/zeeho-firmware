@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_un_link、_IO_file_close_it 的调用。
+// 功能：实现 pclose：处理相关业务逻辑；调用 _IO_un_link、_IO_file_close_it、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_41db7c46、LAB_41db7c7c，根据条件分支处理，包含循环遍历。
 // 名称：pclose
 // 地址：0x41dbdd34
 // 组件：libc-2.30.so

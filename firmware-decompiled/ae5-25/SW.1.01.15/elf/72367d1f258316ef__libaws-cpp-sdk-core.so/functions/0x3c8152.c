@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：删除 tinyxml2 MemPoolT<52>::Block* 动态数组：逐个释放块对象并回收数组内存。
 // 名称：DeleteArray<Aws::External::tinyxml2::MemPoolT<52>::Block*>
 // 地址：0x3c8152
 // 组件：libaws-cpp-sdk-core.so

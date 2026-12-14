@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic_dec_and_mutex_lock、warn_slowpath_fmt 的调用。
+// 功能：递减 static key 计数并在归零时关闭跳转点：支持 deferred 参数调度延迟工作，负数计数时打印负计数告警。
 // 名称：__static_key_slow_dec
 // 地址：0xc04602ec
 // 组件：Linux

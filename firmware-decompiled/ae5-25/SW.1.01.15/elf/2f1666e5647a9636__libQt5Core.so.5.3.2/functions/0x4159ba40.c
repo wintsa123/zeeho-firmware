@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplicationPrivate::checkInstance、QListData::prepend 的调用。
+// 功能：实现 installTranslator：处理相关业务逻辑；调用 QCoreApplication::installTranslator、QCoreApplicationPrivate::checkInstance、QListData::prepend、FUN_4159be26、QEvent::QEvent，使用字符串 "installTranslator"，根据条件分支处理，读写参数对象字段。
 // 名称：installTranslator
 // 地址：0x4159ba40
 // 组件：libQt5Core.so.5.3.2

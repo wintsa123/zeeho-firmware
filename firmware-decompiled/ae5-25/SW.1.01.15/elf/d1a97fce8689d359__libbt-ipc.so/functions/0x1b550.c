@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00048fec 的操作。
+// 功能：实现 BTSppMgr_unregSppCallback：清理、释放相关资源或注销对象；调用 block，操作全局量 DAT_00048fec，根据条件分支处理。
 // 名称：BTSppMgr_unregSppCallback
 // 地址：0x1b550
 // 组件：libbt-ipc.so

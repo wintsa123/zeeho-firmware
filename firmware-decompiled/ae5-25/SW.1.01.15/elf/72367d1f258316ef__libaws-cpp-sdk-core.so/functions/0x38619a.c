@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Reset 的调用。
+// 功能：StrPair 的 TransferTo 实现：把 StrPair 的三字段状态/指针转移给目标 StrPair，先重置目标并清空来源，避免重复释放。
 // 名称：TransferTo
 // 地址：0x38619a
 // 组件：libaws-cpp-sdk-core.so

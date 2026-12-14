@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_hfp_hf_general_operations 的调用。
+// 功能：处理 HFP 音频转移：根据转移方向标志与 SCO 句柄状态调用 general_operations(1/2) 切换音频通路。
 // 名称：hfp_sink_audio_transfer
 // 地址：0x4979c
 // 组件：libbt-ipc.so

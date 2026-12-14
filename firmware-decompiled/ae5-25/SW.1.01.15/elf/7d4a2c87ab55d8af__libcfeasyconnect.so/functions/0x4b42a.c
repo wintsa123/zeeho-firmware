@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme01,void>>::node_copy：为区间内每个 12 字节回调适配器元素新分配节点并复制三字字段。
 // 名称：node_copy
 // 地址：0x4b42a
 // 组件：libcfeasyconnect.so

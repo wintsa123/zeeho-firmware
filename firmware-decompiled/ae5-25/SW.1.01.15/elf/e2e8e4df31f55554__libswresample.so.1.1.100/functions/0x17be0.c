@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_alloc、av_opt_set_int 的调用。
+// 功能：实现 swr_alloc_set_opts：初始化、分配或创建对象并建立所需关联；调用 swr_alloc、av_opt_set_int、av_get_channel_layout_nb_channels、av_log、swr_free，使用字符串 "Failed to set option "，并访问全局量 DAT_0001aa28，根据条件分支处理。
 // 名称：swr_alloc_set_opts
 // 地址：0x17be0
 // 组件：libswresample.so.1.1.100

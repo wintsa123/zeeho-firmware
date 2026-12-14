@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、feraiseexcept 的调用。
+// 功能：实现 acosf32：处理相关业务逻辑；调用 ABS、feraiseexcept、FUN_41f1b7b4、__acosf_finite，根据条件分支处理，返回处理结果。
 // 名称：acosf32
 // 地址：0x41f1a8b0
 // 组件：libm-2.30.so

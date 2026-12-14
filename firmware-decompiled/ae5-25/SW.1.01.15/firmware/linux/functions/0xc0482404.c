@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、HintPreloadData 的调用。
+// 功能：获取匿名页的 anon_vma 引用：由 page->mapping 去除 PAGE_MAPPING_ANON 低位得到 anon_vma，atomic_inc_not_zero 增加引用并二次确认页仍映射，非匿名/未映射返回 NULL。
 // 名称：page_get_anon_vma
 // 地址：0xc0482404
 // 组件：Linux

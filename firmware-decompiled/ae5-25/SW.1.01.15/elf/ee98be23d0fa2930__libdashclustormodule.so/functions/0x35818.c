@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：printPhoneHistory，遍历 this+0x4c0 的通话历史列表，逐条打印号码、姓名(+0xa4)、时长(+0x124)与时间(+0x12c)调试信息。
 // 名称：printPhoneHistory
 // 地址：0x35818
 // 组件：libdashclustormodule.so

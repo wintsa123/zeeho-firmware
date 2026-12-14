@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeCatalog 的调用。
+// 功能：实现 xmlLoadSGMLSuperCatalog：查询、读取或获取所需数据；调用 FUN_0007b4e0、FUN_0007b720、FUN_0007c554、xmlFreeCatalog，操作全局量 DAT_000f65c8，根据条件分支处理。
 // 名称：xmlLoadSGMLSuperCatalog
 // 地址：0x7da64
 // 组件：libxml2.so.2.9.4

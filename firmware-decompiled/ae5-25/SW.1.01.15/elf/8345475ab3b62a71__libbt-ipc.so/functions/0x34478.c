@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_global_config、bw_debug 的调用。
+// 功能：初始化全局配置并注册蓝牙服务回调函数指针。
 // 名称：BTSrv_regBTServiceCallback
 // 地址：0x34478
 // 组件：libbt-ipc.so

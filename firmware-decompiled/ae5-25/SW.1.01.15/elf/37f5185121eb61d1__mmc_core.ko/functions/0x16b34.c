@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 mmc_attach_sd：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、mmc_send_app_op_cond、mmc_attach_bus、mmc_go_idle，使用字符串 "drivers/mmc/core/sd.c"，并访问全局量 DAT_0001aa00，根据条件分支处理。
 // 名称：mmc_attach_sd
 // 地址：0x16b34
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_default_allocator 的调用。
+// 功能：打开文件辅助：路径或模式为空时通过日志记录原因并分别抛出错误码0x2c或0x22后返回空；否则把路径与模式转为 aws_string，调用 aws_fopen_safe 打开并销毁临时字符串。
 // 名称：aws_fopen
 // 地址：0x563fd4
 // 组件：libaws-cpp-sdk-core.so

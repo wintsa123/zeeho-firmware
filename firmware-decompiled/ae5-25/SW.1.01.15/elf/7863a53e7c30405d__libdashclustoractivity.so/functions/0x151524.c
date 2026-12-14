@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLocal8Bit、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：添加蓝牙设备项并插入指定行：构造 DeviceListItemData 后调用 DeviceListModel::InsertRow。
 // 名称：AddDevice
 // 地址：0x151524
 // 组件：libdashclustoractivity.so

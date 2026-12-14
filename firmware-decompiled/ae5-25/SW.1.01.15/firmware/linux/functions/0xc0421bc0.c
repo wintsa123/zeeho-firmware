@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配 resource_list_entry 结构并初始化链表头，保存资源指针。
 // 名称：resource_list_create_entry
 // 地址：0xc0421bc0
 // 组件：Linux

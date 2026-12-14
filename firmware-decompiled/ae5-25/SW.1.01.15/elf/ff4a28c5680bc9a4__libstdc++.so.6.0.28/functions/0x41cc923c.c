@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::wstring、std::wstring::reserve 的调用。
+// 功能：实现 overflow：处理相关业务逻辑；调用 block、std::wstringbuf::overflow、std::wstring::wstring、std::wstring::reserve、std::wstring::assign，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：overflow
 // 地址：0x41cc923c
 // 组件：libstdc++.so.6.0.28

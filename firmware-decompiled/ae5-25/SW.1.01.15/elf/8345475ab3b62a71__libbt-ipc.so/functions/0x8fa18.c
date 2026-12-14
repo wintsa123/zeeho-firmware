@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0008f4a8。
+// 功能：把 32 kHz 整数样本重采样到 22 kHz 整数样本，每 16 点输入产生 11 点输出。
 // 名称：WebRtcSpl_32khzTo22khzIntToInt
 // 地址：0x8fa18
 // 组件：libbt-ipc.so

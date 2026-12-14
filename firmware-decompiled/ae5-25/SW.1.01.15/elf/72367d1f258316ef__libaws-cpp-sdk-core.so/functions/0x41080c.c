@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：错误返回辅助：调用 aws_raise_error_private 设置错误码并固定返回 -1。
 // 名称：FUN_0041080c
 // 地址：0x41080c
 // 组件：libaws-cpp-sdk-core.so

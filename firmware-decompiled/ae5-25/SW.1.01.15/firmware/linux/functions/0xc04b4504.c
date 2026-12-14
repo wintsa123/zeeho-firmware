@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、mmioset 的调用。
+// 功能：块设备直接 IO 主流程：校验请求并与文件系统块对齐/结束回调配合，写操作前写回并等待缓存，按 iov_iter 的页构造 DIO bio（bio_alloc_bioset/bio_add_page）提交块设备，管理同步等待与异步完成计数，最终经 dio_complete 返回字节数或错误（异步返回 -EIOCBQUEUED=0xfffffdef）
 // 名称：__blockdev_direct_IO
 // 地址：0xc04b4504
 // 组件：Linux

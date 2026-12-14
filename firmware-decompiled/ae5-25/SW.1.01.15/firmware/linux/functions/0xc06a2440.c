@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、inet6_fill_ifinfo 的调用。
+// 功能：构造并发送接口 IPv6 信息变更的 rtnetlink 通知，供 RTM_NEWLINK/DELLINK 订阅方获知配置变化。
 // 名称：inet6_ifinfo_notify
 // 地址：0xc06a2440
 // 组件：Linux

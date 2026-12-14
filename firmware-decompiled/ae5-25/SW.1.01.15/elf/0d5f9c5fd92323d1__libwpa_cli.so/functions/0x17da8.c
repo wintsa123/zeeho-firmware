@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_cmd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 puts、arguments、write_cmd、FUN_00016d58，使用字符串 "Command needs one or two arguments (dst mac a…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00017da8
 // 地址：0x17da8
 // 组件：libwpa_cli.so

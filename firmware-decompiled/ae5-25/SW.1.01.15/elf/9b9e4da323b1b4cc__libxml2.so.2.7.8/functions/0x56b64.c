@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、FUN_0005676c、FUN_000567e8，使用字符串 "Reference to namespace \'%s\' not on ancestor…"，并访问全局量 LAB_00056bae，根据条件分支处理。
 // 名称：FUN_00056b64
 // 地址：0x56b64
 // 组件：libxml2.so.2.7.8

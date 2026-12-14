@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtCallIdleStatus::handle：若传入模块为空则只打点记录，否则清空通话号码列表与通话计时信息。
 // 名称：handle
 // 地址：0x35634
 // 组件：libbluetoothmodule.so

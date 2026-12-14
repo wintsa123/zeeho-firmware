@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageIOHandler::QImageIOHandler 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImageIOHandler::QImageIOHandler、operator_new，操作全局量 PTR_FUN_00013888_1_00025e28、DAT_00026220，读写参数对象字段，返回处理结果。
 // 名称：FUN_00013748
 // 地址：0x13748
 // 组件：libqjpeg.so

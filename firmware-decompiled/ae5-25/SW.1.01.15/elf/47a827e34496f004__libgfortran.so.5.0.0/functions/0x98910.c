@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 VectorShiftRight、memcpy、CARRY4、SBORROW4、FUN_000984e4，操作全局量 LAB_00098944、LAB_0009894c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00098910
 // 地址：0x98910
 // 组件：libgfortran.so.5.0.0

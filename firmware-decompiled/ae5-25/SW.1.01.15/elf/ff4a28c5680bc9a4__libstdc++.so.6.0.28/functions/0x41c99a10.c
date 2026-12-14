@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __throw_bad_typeid：构造异常对象并抛出异常；调用 std::__throw_bad_typeid、__cxa_allocate_exception、__cxa_throw，操作全局量 PTR__bad_typeid_41d63278，返回处理结果。
 // 名称：__throw_bad_typeid
 // 地址：0x41c99a10
 // 组件：libstdc++.so.6.0.28

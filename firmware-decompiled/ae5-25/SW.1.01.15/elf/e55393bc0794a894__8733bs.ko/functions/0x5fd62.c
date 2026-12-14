@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_pull、memcmp 的调用。
+// 功能：实现 nat25_handle_frame：解析输入并执行相应处理流程；调用 skb_pull、memcmp、__local_bh_enable_ip、nat25_db_handle、skb_push，操作全局量 LAB_0005fdcc，根据条件分支处理，包含循环遍历。
 // 名称：nat25_handle_frame
 // 地址：0x5fd62
 // 组件：8733bs.ko

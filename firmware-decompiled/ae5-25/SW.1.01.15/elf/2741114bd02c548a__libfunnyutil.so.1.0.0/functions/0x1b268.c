@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::toInt 的调用。
+// 功能：实现 metadataInvoke：解析输入并执行相应处理流程；调用 QFunnyPlayerSession::metadataInvoke、QMessageLogger::debug、s、QVariant::toInt、QFunnyPlayerSessionPrivate::getAudioAttribute，使用字符串 "qfunnyplayersession.cpp"，根据条件分支处理，读写参数对象字段。
 // 名称：metadataInvoke
 // 地址：0x1b268
 // 组件：libfunnyutil.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：建立 ptrace 关系：把 tracer 加入被追踪者的 ptraced 链表，设置 tracer 相关指针，并增加 tracer cred 引用。
 // 名称：__ptrace_link
 // 地址：0xc0423e78
 // 组件：Linux

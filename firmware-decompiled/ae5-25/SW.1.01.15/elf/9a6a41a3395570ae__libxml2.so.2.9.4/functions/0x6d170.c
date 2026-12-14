@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePush、xmlNodeGetContent 的调用。
+// 功能：实现 xmlXPathNumberFunction：处理相关业务逻辑；调用 FUN_0006b70c、valuePush、xmlNodeGetContent、FUN_00067d5c、xmlXPathErr，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathNumberFunction
 // 地址：0x6d170
 // 组件：libxml2.so.2.9.4

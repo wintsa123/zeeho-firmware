@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_get_pkey_meth_engine、EVP_PKEY_meth_find 的调用。
+// 功能：实现 EVP_PKEY_CTX_new_id：初始化、分配或创建对象并建立所需关联；调用 ENGINE_get_pkey_meth_engine、EVP_PKEY_meth_find、ENGINE_init、ERR_put_error、ENGINE_get_pkey_meth，使用字符串 "pmeth_lib.c"，并访问全局量 LAB_001d5550，根据条件分支处理。
 // 名称：EVP_PKEY_CTX_new_id
 // 地址：0x1d5528
 // 组件：libECSDK.so

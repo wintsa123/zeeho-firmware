@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::RefBase::incStrong 的调用。
+// 功能：实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp_device::SPDeviceManagerImpl::RegisterCallback、__assert_fail、operator_new、SPDeviceManagerCallbackWapper::SPDeviceManagerCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。
 // 名称：RegisterCallback
 // 地址：0x148a4
 // 组件：libdevice_manager.so.2.0.6

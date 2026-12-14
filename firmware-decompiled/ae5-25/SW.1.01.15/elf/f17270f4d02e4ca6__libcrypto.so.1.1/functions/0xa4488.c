@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：实现 SCT_LIST_print：输出日志或调试信息；调用 OPENSSL_sk_num、OPENSSL_sk_value、SCT_print、BIO_printf，使用字符串 "%s"，根据条件分支处理，包含循环遍历。
 // 名称：SCT_LIST_print
 // 地址：0xa4488
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlEncodeSpecialChars、xmlStrcat 的调用。
+// 功能：实现 xmlNodeListGetRawString：查询、读取或获取所需数据；调用 xmlEncodeSpecialChars、xmlStrcat、xmlGetDocEntity、xmlStrncat，操作全局量 LAB_0004916e，根据条件分支处理，包含循环遍历。
 // 名称：xmlNodeListGetRawString
 // 地址：0x4910c
 // 组件：libxml2.so.2.9.4

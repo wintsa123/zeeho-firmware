@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QList<int>,true>::Destruct：调用 QList<int>::~QList 析构 param_1 指向的列表。
 // 名称：Destruct
 // 地址：0x41fee884
 // 组件：libcomwidgets.so.1.0.0

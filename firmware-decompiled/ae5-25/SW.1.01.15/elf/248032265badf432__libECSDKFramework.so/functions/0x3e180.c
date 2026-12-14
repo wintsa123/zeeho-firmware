@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
+// 功能：以 C 字符串构造 std::string：计算长度，短串使用 SSO，长串分配堆缓冲后复制。
 // 名称：FUN_0003e180
 // 地址：0x3e180
 // 组件：libECSDKFramework.so

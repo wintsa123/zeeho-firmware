@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、Autolock 的调用。
+// 功能：实现 exitPending：处理相关业务逻辑；调用 android::Thread::exitPending、Mutex::lock、Mutex::Autolock::~Autolock，返回处理结果。
 // 名称：exitPending
 // 地址：0x1d35a
 // 组件：libutils.so

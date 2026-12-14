@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：从不可信内核地址按字节拷贝字符串：设置 addr_limit 后循环 __get_user_1 读取直到遇到 NUL 或达到最大长度，返回长度或 -EFAULT。
 // 名称：strncpy_from_unsafe
 // 地址：0xc0465258
 // 组件：Linux

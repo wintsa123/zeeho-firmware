@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_sync_multiple、__dev_set_rx_mode 的调用。
+// 功能：把设备的多播地址列表多目标同步到一组设备，调用 __hw_addr_sync_multiple。
 // 名称：dev_mc_sync_multiple
 // 地址：0xc062e2d0
 // 组件：Linux

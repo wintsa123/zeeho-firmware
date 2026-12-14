@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：处理主机解析结果，创建 socket 并进入连接流程
 // 名称：FUN_00455dfc
 // 地址：0x455dfc
 // 组件：libaws-cpp-sdk-core.so

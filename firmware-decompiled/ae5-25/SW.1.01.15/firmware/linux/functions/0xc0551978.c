@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmem_cache_alloc 的调用。
+// 功能：释放 tty 实例：调用 driver->ops->cleanup，处理 termios 表项，释放 tty 的 ldisc/termios/write_buf 等并最终 kfree
 // 名称：release_tty
 // 地址：0xc0551978
 // 组件：Linux

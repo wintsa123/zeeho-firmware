@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_packet_copy_props、av_buffer_realloc 的调用。
+// 功能：实现 av_packet_ref：处理相关业务逻辑；调用 av_packet_copy_props、av_buffer_realloc、memcpy、av_packet_free_side_data、av_buffer_ref，操作全局量 LAB_0009a414，根据条件分支处理，读写参数对象字段。
 // 名称：av_packet_ref
 // 地址：0x9a3fc
 // 组件：libavcodec.so.56.13.100

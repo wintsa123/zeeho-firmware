@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 spp_Profile_get_channel_by_handle：解析输入并执行相应处理流程；调用 block，操作全局量 DAT_0047f270、DAT_0047f274，根据条件分支处理，包含循环遍历。
 // 名称：spp_Profile_get_channel_by_handle
 // 地址：0x17f9cc
 // 组件：libGbtsTask.so

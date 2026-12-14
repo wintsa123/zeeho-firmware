@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_CTX_sess_set_remove_cb：清理、释放相关资源或注销对象；对传入参数执行基本运算并返回结果。
 // 名称：SSL_CTX_sess_set_remove_cb
 // 地址：0x3a844
 // 组件：libssl.so.1.1

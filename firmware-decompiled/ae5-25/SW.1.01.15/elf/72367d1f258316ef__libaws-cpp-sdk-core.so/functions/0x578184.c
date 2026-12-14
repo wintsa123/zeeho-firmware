@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：清理日志通道：断言 vtable 的 clean_up 回调存在后转调
 // 名称：aws_log_channel_clean_up
 // 地址：0x578184
 // 组件：libaws-cpp-sdk-core.so

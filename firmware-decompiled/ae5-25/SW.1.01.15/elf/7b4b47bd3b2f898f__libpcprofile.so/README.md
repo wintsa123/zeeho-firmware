@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 16 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 16 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libpcprofile.so`
 
@@ -16,9 +16,9 @@
 
 共享库。以下功能依据静态注释推断。
 
+- [0x10438](functions/0x10438.c) 实现 \_INIT\_1：初始化、分配或创建对象并建立所需关联；调用 getenv、open、write、\_\_errno\_location、close，使用字符串 "PCPROFILE\_OUTPUT"，并访问全局量 DAT\_00021040，根据条件分支处理。
+- [0x1057c](functions/0x1057c.c) 实现 \_\_cyg\_profile\_func\_exit：处理相关业务逻辑；调用 write，操作全局量 DAT\_00021044、DAT\_00021040，根据条件分支处理。
 - [0x104b4](functions/0x104b4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x104d8](functions/0x104d8.c) 直接返回，伪代码中未见其他操作。
-- [0x10504](functions/0x10504.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

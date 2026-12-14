@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<QString>::detach：当共享计数>1 时调用 QListData::detach 创建独立数据，再用 FUN_421e5302 把全部 QString 指针 ref 复制到新数据，最后 deref 旧数据、归零时析构释放。
 // 名称：detach
 // 地址：0x421e5ba8
 // 组件：libexesvc.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CHME_GetConHandle 的调用。
+// 功能：实现 L2CA_AclReassemble：处理相关业务逻辑；调用 CsrMblkGetLength、CHME_GetConHandle、CsrGeneralWarningWithInfo、CsrMblkDestroy、CsrMblkJoinChain，使用字符串 "BLUESTACK_WARNING"，并访问全局量 LAB_0026fc86，根据条件分支处理。
 // 名称：L2CA_AclReassemble
 // 地址：0x26fb08
 // 组件：libGbtsTask.so

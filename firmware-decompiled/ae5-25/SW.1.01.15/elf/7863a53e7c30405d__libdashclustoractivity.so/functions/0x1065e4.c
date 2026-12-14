@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_phone_callcomming：来电通知槽；置 this+0x23c=1，将两个 QString 参数（号码/名称）以标志 0 经宿主 vtable+0x43c 传入界面。
 // 名称：slots_phone_callcomming
 // 地址：0x1065e4
 // 组件：libdashclustoractivity.so

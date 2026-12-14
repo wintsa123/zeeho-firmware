@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_revoke 的调用。
+// 功能：KEYCTL_REVOKE 实现：查找具有写权限的密钥并调用 key_revoke 将其吊销，随后释放 key 引用并返回结果。
 // 名称：keyctl_revoke_key
 // 地址：0xc05014c0
 // 组件：Linux

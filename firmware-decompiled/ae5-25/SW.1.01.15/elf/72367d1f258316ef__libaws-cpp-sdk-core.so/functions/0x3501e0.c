@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::tellg、fpos 的调用。
+// 功能：SymmetricCryptoBufSrc::seekoff：仅接受 openmode=8 的请求，取当前流位置并用 ComputeAbsSeekPosition 换算目标；回退时重置 cipher 与底层流、丢弃输入缓冲后重新解密前进，成功返回目标 fpos，失败返回 -1。
 // 名称：seekoff
 // 地址：0x3501e0
 // 组件：libaws-cpp-sdk-core.so

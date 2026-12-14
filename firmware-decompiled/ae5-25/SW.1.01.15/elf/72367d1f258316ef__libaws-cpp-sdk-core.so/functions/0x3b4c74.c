@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zero、count 的调用。
+// 功能：让当前线程睡眠指定毫秒数：非正时长直接返回，否则拆成整秒和纳秒 timespec 执行 nanosleep 循环，EINTR 时重试。
 // 名称：sleep_for<long_long,std::ratio<1ll,1000ll>>
 // 地址：0x3b4c74
 // 组件：libaws-cpp-sdk-core.so

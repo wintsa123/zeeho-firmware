@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr 元组中读取第 1 个元素（ArrayDeleter<JsonView> 删除器）引用。
 // 名称：__get_helper<1u,Aws::ArrayDeleter<Aws::Utils::Json::JsonView>>
 // 地址：0x36b07e
 // 组件：libaws-cpp-sdk-core.so

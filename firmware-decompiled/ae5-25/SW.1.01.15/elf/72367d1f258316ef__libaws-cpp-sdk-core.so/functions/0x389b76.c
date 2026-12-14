@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::ToStr、PushAttribute 的调用。
+// 功能：将  bool 属性值经 XMLUtil::ToStr 格式化后调用字符串版 PushAttribute 输出。
 // 名称：PushAttribute
 // 地址：0x389b76
 // 组件：libaws-cpp-sdk-core.so

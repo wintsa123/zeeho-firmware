@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QueryUnsignedAttribute 的调用。
+// 功能：读取指定名称属性并转换为 Unsigned 值，属性缺失或解析失败时返回调用方给定的默认值。
 // 名称：UnsignedAttribute
 // 地址：0x3881ca
 // 组件：libaws-cpp-sdk-core.so

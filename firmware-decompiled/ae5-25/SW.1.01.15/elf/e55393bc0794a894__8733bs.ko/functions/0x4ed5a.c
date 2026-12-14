@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _rtw_zmalloc、_rtw_mfree、_rtw_memset、_rtw_memcpy、_rtw_init_listhead，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：FUN_0004ed5a
 // 地址：0x4ed5a
 // 组件：8733bs.ko

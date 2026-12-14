@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 iVar7 偏移 0xe88 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d85de8、FUN_ram_02d8070e、FUN_ram_02d7e35e、FUN_ram_02d7e3a0，使用字符串 "[Aud_Parser] ES_PARSER_BREAK Line:%d "，并访问全局量 LAB_ram_02d8604c，根据条件分支处理。
 // 名称：FUN_ram_02d85f94
 // 地址：0x2d85f94
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
+// 功能：实现 BIO_new_NDEF：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、CRYPTO_malloc、BIO_f_asn1、BIO_new、BIO_push，使用字符串 "bio_ndef.c"，并访问全局量 LAB_00224b38_1，根据条件分支处理。
 // 名称：BIO_new_NDEF
 // 地址：0x224b8c
 // 组件：libECSDK.so

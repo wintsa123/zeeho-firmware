@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：Hyp stub 陷入处理：参数为 -1 时读取 CP15 c4 寄存器的当前值，否则写入新值并返回
 // 名称：__hyp_stub_do_trap
 // 地址：0xc0411970
 // 组件：Linux

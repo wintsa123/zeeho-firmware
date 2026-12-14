@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_LOOKUP_file、X509_STORE_add_lookup 的调用。
+// 功能：实现 SSL_CTX_set_default_verify_file：检查条件或比较数据并返回判断结果；调用 X509_LOOKUP_file、X509_STORE_add_lookup、X509_LOOKUP_ctrl、ERR_clear_error，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SSL_CTX_set_default_verify_file
 // 地址：0x35a14
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::setPosition、QTextCursor::charFormat 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextCursor::setPosition、QTextCursor::charFormat、QTextCursor::blockFormat、QTextCharFormat::QTextCharFormat、QTextBlockFormat::QTextBlockFormat，使用字符串 "font-family"，并访问全局量 DAT_00024d85，按多分支选择处理路径。
 // 名称：FUN_0001fe2c
 // 地址：0x1fe2c
 // 组件：libqtaccessiblewidgets.so

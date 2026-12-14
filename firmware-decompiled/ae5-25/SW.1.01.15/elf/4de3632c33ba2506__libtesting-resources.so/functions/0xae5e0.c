@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：向输出流写出过滤非法字符并转义后的 XML 属性 name="value"。
 // 名称：OutputXmlAttribute
 // 地址：0xae5e0
 // 组件：libtesting-resources.so

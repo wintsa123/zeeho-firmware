@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、SUB168 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003a94c、software_udf、SUB168、undefined1、VectorAdd，操作全局量 DAT_00050900、DAT_00050958，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003b7a0
 // 地址：0x3b7a0
 // 组件：libturbojpeg.so.0.1.0

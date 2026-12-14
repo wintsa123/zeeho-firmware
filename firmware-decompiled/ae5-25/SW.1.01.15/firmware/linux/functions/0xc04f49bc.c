@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_update_parent、yaffs_generic_obj_del 的调用。
+// 功能：对象解链工作函数：更新父目录后按对象类型与引用情况处理——硬链接直接删除，无 inode 引用时按类型释放，仍有 inode 引用时改名为 unlinked 移入 unlinked 目录（文件/目录），并处理目录中并存链接节点的情况。
 // 名称：yaffs_unlink_worker
 // 地址：0xc04f49bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::quit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QCoreApplication::quit、FUN_000134f6，操作全局量 LAB_00013656、LAB_0001365c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00013568
 // 地址：0x13568
 // 组件：libqevdevkeyboardplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_wm_set_cursor_position 的调用。
+// 功能：实现 SetCursorPosition：设置、写入或发送数据；调用 DirectFB::IWindow_Real::SetCursorPosition、dfb_windowstack_lock、dfb_wm_set_cursor_position、dfb_windowstack_unlock，返回处理结果。
 // 名称：SetCursorPosition
 // 地址：0x441b8
 // 组件：libdirectfb-1.6.so.0.3.0

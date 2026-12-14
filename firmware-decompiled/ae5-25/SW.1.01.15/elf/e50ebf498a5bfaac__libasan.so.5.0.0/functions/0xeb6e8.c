@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __sanitizer_symbolize_global。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e2a6c，返回处理结果。
 // 名称：FUN_000eb6e8
 // 地址：0xeb6e8
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、ValueIterator::ValueIterator 的调用。
+// 功能：Json::Value::begin()：可变版本，对数组/对象用树首节点构造 ValueIterator，其他类型返回空迭代器。
 // 名称：begin
 // 地址：0x75d2c
 // 组件：libECSDKFramework.so

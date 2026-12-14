@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_irq、gpiod_free 的调用。
+// 功能：释放 line event：free_irq 注销中断，gpiod_free 释放 GPIO，kfree 释放 label 与事件结构，put_device 释放芯片引用。
 // 名称：lineevent_release
 // 地址：0xc0547cd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、__issignalingf 的调用。
+// 功能：实现 fminmagf：处理相关业务逻辑；调用 ABS、__issignalingf、NAN，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fminmagf
 // 地址：0x41f3c724
 // 组件：libm-2.30.so

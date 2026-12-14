@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、vfs_statfs 的调用。
+// 功能：statfs/fstatfs 路径解析：以 AT_FDCWD(-100) 和 LOOKUP_FOLLOW 调 user_path_at_empty 解析路径，调用 vfs_statfs，path_put 释放；遇 -ESTALE(-0x74) 则带 LOOKUP_REVAL(0x25) 重试一次，仍失败就返回该错误，其他错误直接返回。
 // 名称：user_statfs
 // 地址：0xc04aeb98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BtUart_devInit 的调用。
+// 功能：实现 BtTransport_open：初始化、分配或创建对象并建立所需关联；调用 logsystem_get_level、printf、BtUart_devInit、BT_GL_Malloc、puts，使用字符串 "[Bt_Stack][bt_transport]%s:%d "，并访问全局量 DAT_00022080，根据条件分支处理。
 // 名称：BtTransport_open
 // 地址：0x10dd0
 // 组件：libbt_transport.so

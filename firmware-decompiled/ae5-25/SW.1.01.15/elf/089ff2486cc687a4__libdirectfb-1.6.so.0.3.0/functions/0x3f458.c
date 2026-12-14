@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IPalette_Real::SetEntries 的调用。
+// 功能：实现 CorePaletteDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CorePaletteDispatch__Dispatch、Core_PushIdentity、IPalette_Real::SetEntries、IPalette_Real::SetEntriesYUV、Core_PopIdentity，操作全局量 PTR_SetEntries_000bda40、LAB_0003f4ac，根据条件分支处理，读写参数对象字段。
 // 名称：CorePaletteDispatch__Dispatch
 // 地址：0x3f458
 // 组件：libdirectfb-1.6.so.0.3.0

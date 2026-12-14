@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、pm_qos_sysfs_remove_latency_tolerance 的调用。
+// 功能：隐藏 latency_tolerance sysfs 并把用户延迟容忍度恢复为自动。
 // 名称：dev_pm_qos_hide_latency_tolerance
 // 地址：0xc058a018
 // 组件：Linux

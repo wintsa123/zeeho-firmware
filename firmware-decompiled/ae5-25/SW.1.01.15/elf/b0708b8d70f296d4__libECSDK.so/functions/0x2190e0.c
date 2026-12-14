@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、sk_num 的调用。
+// 功能：实现 cms_SignedData_init_bio：初始化、分配或创建对象并建立所需关联；调用 OBJ_obj2nid、sk_num、sk_value、cms_DigestAlgorithm_init_bio、BIO_free_all，使用字符串 "cms_sd.c"，根据条件分支处理，包含循环遍历。
 // 名称：cms_SignedData_init_bio
 // 地址：0x2190e0
 // 组件：libECSDK.so

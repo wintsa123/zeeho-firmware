@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、strlen、getpid、snprintf、__open_nocancel，使用字符串 "GMON_OUT_PREFIX"，并访问全局量 LAB_41e09b04，根据条件分支处理。
 // 名称：FUN_41e09ac8
 // 地址：0x41e09ac8
 // 组件：libc-2.30.so

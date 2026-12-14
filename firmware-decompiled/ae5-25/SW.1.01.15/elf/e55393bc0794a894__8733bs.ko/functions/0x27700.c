@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_process_beacon_hint、_rtw_memcmp 的调用。
+// 功能：实现 rtw_survey_event_callback：处理相关业务逻辑；调用 rtw_process_beacon_hint、_rtw_memcmp、_rtw_memcpy、_rtw_find_network、__local_bh_enable_ip，操作全局量 LAB_0002774e，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_survey_event_callback
 // 地址：0x27700
 // 组件：8733bs.ko

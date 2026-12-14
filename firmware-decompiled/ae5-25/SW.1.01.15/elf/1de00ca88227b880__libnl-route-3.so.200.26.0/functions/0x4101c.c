@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_cmp、nl_object_get 的调用。
+// 功能：实现 rtnl_neigh_get_by_vlan：查询、读取或获取所需数据；调用 nl_addr_cmp、nl_object_get，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtnl_neigh_get_by_vlan
 // 地址：0x4101c
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：实现 _INIT_3：初始化全局对象并登记析构回调；调用 __aeabi_atexit，操作全局量 DAT_0006ba88、DAT_0006ba8c。
 // 名称：_INIT_3
 // 地址：0x37070
 // 组件：libbluetooth_service.so

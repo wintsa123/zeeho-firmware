@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EVP_PKEY_get0_EC_KEY：查询、读取或获取所需数据；调用 ERR_put_error，使用字符串 "crypto/evp/p_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_get0_EC_KEY
 // 地址：0x10e7c0
 // 组件：libcrypto.so.1.1

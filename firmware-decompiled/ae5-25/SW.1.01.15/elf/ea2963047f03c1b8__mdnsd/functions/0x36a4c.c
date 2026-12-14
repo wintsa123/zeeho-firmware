@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000361e8、FUN_0003ce4c、FUN_0003cd9c、DNSServiceGetProperty、strcmp，使用字符串 "%3d: DNSServiceGetProperty(%s)"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00036a4c
 // 地址：0x36a4c
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_gpiod_get_array），调用 devres_alloc_node、gpiod_get_array、devres_add。
+// 功能：设备资源管理版 GPIO 数组获取：分配 devres 记录（失败返回 -ENOMEM），调用 gpiod_get_array 按 con_id 与标志获取 gpio_desc 数组，成功则保存数组指针并 devres_add，失败释放记录并返回错误码。
 // 名称：devm_gpiod_get_array
 // 地址：0xc0545910
 // 组件：Linux

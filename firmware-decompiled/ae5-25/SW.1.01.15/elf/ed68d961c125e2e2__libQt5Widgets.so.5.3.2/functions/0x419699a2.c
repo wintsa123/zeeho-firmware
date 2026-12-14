@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 focusItem、QGraphicsItem::isBlockedByModalPanel 的调用。
+// 功能：实现 keyReleaseEvent：清理、释放相关资源或注销对象；调用 QGraphicsScene::keyReleaseEvent、FUN_4195ffbe、FUN_41972108、focusItem、QGraphicsItem::isBlockedByModalPanel，操作全局量 LAB_419699d6，根据条件分支处理，包含循环遍历。
 // 名称：keyReleaseEvent
 // 地址：0x419699a2
 // 组件：libQt5Widgets.so.5.3.2

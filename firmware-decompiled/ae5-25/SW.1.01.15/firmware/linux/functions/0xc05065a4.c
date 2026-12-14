@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __crypto_lookup_template、__request_module 的调用。
+// 功能：先查询已注册模板，未找到时通过 __request_module("crypto-%s") 请求加载模块，再重新查询一次并返回模板指针。
 // 名称：crypto_lookup_template
 // 地址：0xc05065a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_core_get_boundaries、clk_core_round_rate_nolock 的调用。
+// 功能：对硬件时钟做频率取整：调用 clk_core_get_boundaries 取当前允许范围，构造 rate_request 并填入目标频率，再调用 clk_core_round_rate_nolock 计算；成功返回取整后的频率值，失败返回 0。
 // 名称：clk_hw_round_rate
 // 地址：0xc054d360
 // 组件：Linux

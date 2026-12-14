@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MaybeNewExtension、SUB41 的调用。
+// 功能：实现 MutableMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::MutableMessage、MaybeNewExtension，根据条件分支处理，返回处理结果。
 // 名称：MutableMessage
 // 地址：0x583e8
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 verify_spi_info、xfrm_find_acq_byseq 的调用。
+// 功能：为用户请求分配 SPI：从范围/随机生成 SPI、查重、查找或创建 acquire 状态并返回。
 // 名称：xfrm_alloc_userspi
 // 地址：0xc0693938
 // 组件：Linux

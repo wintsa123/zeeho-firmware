@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwnode_property_read_string_array、__kmalloc 的调用。
+// 功能：在 fwnode 字符串数组属性中匹配字符串：读取全部字符串指针后调用 match_string 返回匹配索引。
 // 名称：fwnode_property_match_string
 // 地址：0xc0588490
 // 组件：Linux

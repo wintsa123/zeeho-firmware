@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::QTableView、QAbstractItemView::setTabKeyNavigation 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTableView::QTableView、QAbstractItemView::setTabKeyNavigation、QTableView::setShowGrid、QTableView::verticalHeader、QTableView::horizontalHeader，操作全局量 PTR_LAB_418c3a8c_1_41a29448、PTR_LAB_418c7f18_1_41a295c0，读写参数对象字段，返回处理结果。
 // 名称：FUN_418c49b6
 // 地址：0x418c49b6
 // 组件：libQt5Widgets.so.5.3.2

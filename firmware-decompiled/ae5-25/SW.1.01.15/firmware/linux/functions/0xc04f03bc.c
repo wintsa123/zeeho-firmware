@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、strnlen 的调用。
+// 功能：创建符号链接入口：校验名称与目标长度（分别小于 256/160 字节），持全局锁调用 yaffs_create_symlink 建立对象，成功后 yaffs_get_inode、d_instantiate 并更新时间戳。
 // 名称：yaffs_symlink
 // 地址：0xc04f03bc
 // 组件：Linux

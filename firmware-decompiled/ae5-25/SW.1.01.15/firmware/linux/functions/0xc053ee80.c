@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、software_udf 的调用。
+// 功能：assoc_array 编辑的 RCU 清理回调：延迟释放旧节点内存与不再引用的子树，遍历编辑记录并调用 destroy_subtree 或 kfree。
 // 名称：assoc_array_rcu_cleanup
 // 地址：0xc053ee80
 // 组件：Linux

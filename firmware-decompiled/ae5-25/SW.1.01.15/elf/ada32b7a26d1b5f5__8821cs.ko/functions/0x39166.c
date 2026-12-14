@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、set_channel_bwmode 的调用。
+// 功能：实现 site_survey：处理相关业务逻辑；调用 warn_slowpath_null、set_channel_bwmode、rtw_cfg80211_is_p2p_scan、_issue_probereq_p2p、issue_probereq_ex，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_mlme_e…"，并访问全局量 DAT_00003a65，根据条件分支处理。
 // 名称：site_survey
 // 地址：0x39166
 // 组件：8821cs.ko

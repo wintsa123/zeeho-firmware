@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的启用路径（clk_enable_lock），调用 warn_slowpath_null。
+// 功能：关闭本地中断并进入时钟 enable 临界区：保存中断标志到全局 clk_enable_lock_flags，检查并告警加锁状态（warn_slowpath_null，clk.c 0x82/0x83），递增锁持有计数，返回原 CPSR 中断状态供解锁使用。
 // 名称：clk_enable_lock
 // 地址：0xc054d608
 // 组件：Linux

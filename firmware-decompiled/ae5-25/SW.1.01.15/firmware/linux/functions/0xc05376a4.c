@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __bitmap_weight 的调用。
+// 功能：把位图中的位位置转换为按置位顺序的序号（ordinal）
 // 名称：bitmap_pos_to_ord
 // 地址：0xc05376a4
 // 组件：Linux

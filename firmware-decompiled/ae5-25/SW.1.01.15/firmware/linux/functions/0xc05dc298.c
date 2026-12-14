@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：IAP 端点完成回调：成功时关中断把请求挂回空闲链表并唤醒等待队列；错误时打印并 halt 端点，需要时重新提交接收请求。
 // 名称：iap_complete
 // 地址：0xc05dc298
 // 组件：Linux

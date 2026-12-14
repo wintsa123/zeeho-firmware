@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的禁用路径（clk_disable_unused_subtree），调用 clk_core_prepare_enable、clk_enable_lock、clk_enable_unlock。
+// 功能：递归清理未使用时钟：先处理 children 所有子节点；若 flags 位 12（CLK_OPS_PARENT_ENABLE）置位，临时 clk_core_prepare_enable 父时钟以访问寄存器；持 enable 锁检查 enable_count 为 0 且未设置 CLK_IGNORE_UNUSED（flags 位 3），若 ops->is_enabled（+0x18）存在且返回真，则调用 ops+0x1c（disable_unused）或退化ops+0x14（disable）关闭硬件；解锁后若曾临时启用父时钟则 clk_core_disable_unprepare 恢复。
 // 名称：clk_disable_unused_subtree
 // 地址：0xc054e27c
 // 组件：Linux

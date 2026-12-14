@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、_S_max_size 的调用。
+// 功能：vector<vector<EditType>>::_S_check_init_len：用 _S_max_size 校验长度上限，超限时抛出 length_error。
 // 名称：_S_check_init_len
 // 地址：0xc5abc
 // 组件：libtesting-resources.so

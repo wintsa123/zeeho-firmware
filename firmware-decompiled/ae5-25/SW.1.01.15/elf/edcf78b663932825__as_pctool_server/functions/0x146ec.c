@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioCreator::createAudioAppSetting、AudioCreator::createAudioSourceSetting 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000158f0、AudioCreator::createAudioAppSetting、AudioCreator::createAudioSourceSetting、AudioCreator::createAudioMixerSetting、AudioCreator::createAudioVolumeSetting，操作全局量 DAT_00027bec、PTR_FUN_00011420_1_00027dd4，读写参数对象字段，返回处理结果。
 // 名称：FUN_000146ec
 // 地址：0x146ec
 // 组件：as_pctool_server

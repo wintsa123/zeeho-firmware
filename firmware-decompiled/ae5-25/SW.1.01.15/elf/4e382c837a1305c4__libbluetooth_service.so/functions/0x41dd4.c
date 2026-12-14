@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。
+// 功能：实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::BTRfcommCbk、FUN_00041960、ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected、__android_log_print，使用字符串 "[%s %s:%d] AssertNotNull is not successfully.…"，并访问全局量 LAB_00041e50，根据条件…
 // 名称：BTRfcommCbk
 // 地址：0x41dd4
 // 组件：libbluetooth_service.so

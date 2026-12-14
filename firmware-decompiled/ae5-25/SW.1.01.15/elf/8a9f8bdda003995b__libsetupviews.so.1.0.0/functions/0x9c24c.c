@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupBongiovi::clickOutput：记录 press out put 日志并将 Output 区遮罩背景颜色设为 (100,100,100) 表示按下。
 // 名称：clickOutput
 // 地址：0x9c24c
 // 组件：libsetupviews.so.1.0.0

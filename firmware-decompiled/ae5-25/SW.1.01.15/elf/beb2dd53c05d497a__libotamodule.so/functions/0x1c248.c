@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：线程安全初始化静态 QPointer<QObject>，按需创建 OTAModulePlugin 并返回其 QObject 指针，实例不存在时返回空。
 // 名称：qt_plugin_instance
 // 地址：0x1c248
 // 组件：libotamodule.so

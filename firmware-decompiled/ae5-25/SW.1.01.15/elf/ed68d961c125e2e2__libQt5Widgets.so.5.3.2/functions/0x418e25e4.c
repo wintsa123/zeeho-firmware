@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::moveCursor、SUB41 的调用。
+// 功能：实现 end：处理相关业务逻辑；调用 QLineEdit::end、FUN_418e36f4、QWidgetLineControl::moveCursor、FUN_4186e0ca，读写参数对象字段，返回处理结果。
 // 名称：end
 // 地址：0x418e25e4
 // 组件：libQt5Widgets.so.5.3.2

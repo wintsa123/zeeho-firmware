@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、__init_rwsem 的调用。
+// 功能：早期初始化 taskstats：创建 taskstats slab 缓存，并为每个 CPU 的 listener_array 初始化读写信号量。
 // 名称：taskstats_init_early
 // 地址：0xc07e4b34
 // 组件：Linux

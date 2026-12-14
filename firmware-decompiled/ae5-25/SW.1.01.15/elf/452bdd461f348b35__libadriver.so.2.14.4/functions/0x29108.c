@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、IPC_FunctionCall 的调用。
+// 功能：实现 AUDIF_AcodecCmd：处理相关业务逻辑；调用 PerformanceChecker::PerformanceChecker、memset、IPC_FunctionCall、PerformanceChecker::~PerformanceChecker、audioPrint，使用字符串 "spaudif_8388/auddrv_linux.cpp"，根据条件分支处理，读写参数对象字段。
 // 名称：AUDIF_AcodecCmd
 // 地址：0x29108
 // 组件：libadriver.so.2.14.4

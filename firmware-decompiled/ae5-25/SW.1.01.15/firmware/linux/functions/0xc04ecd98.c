@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_filesystem、debugfs_parse_options 的调用。
+// 功能：debugfs 重新挂载处理：sync_filesystem 后重新解析新选项，并把更新后的 uid/gid/mode 写回根目录 inode。
 // 名称：debugfs_remount
 // 地址：0xc04ecd98
 // 组件：Linux

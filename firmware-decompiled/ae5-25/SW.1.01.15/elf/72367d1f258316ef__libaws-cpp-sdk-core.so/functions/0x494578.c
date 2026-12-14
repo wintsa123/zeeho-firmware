@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验目标容量不小于 +0x18 记录的长度后，memcpy 复制解密输入缓冲
 // 名称：FUN_00494578
 // 地址：0x494578
 // 组件：libaws-cpp-sdk-core.so

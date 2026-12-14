@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：SCSI 请求软中断完成处理：根据 scsi_decide_disposition 结果完成命令、重排队或加入错误处理。
 // 名称：scsi_softirq_done
 // 地址：0xc059a6f8
 // 组件：Linux

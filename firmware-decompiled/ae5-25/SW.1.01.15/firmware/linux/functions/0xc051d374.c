@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_alloc_bioset、submit_bio_wait 的调用。
+// 功能：向块设备发送缓存刷新请求：构造带 REQ_PREFLUSH|REQ_SYNC 的空 bio 并同步等待完成，把错误码写入调用者提供的指针，返回提交结果。
 // 名称：blkdev_issue_flush
 // 地址：0xc051d374
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 0xc 处的操作。
+// 功能：实现 dfb_screens_register_primary：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_000c0ca4，读写参数对象字段，返回处理结果。
 // 名称：dfb_screens_register_primary
 // 地址：0x55cf0
 // 组件：libdirectfb-1.6.so.0.3.0

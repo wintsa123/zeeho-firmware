@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_size_type、de_get_header_size 的调用。
+// 功能：从 SDP 数据元素中读取无符号 8 位整数值并写回输出参数。
 // 名称：de_element_get_uint8
 // 地址：0x6150c
 // 组件：libbt-ipc.so

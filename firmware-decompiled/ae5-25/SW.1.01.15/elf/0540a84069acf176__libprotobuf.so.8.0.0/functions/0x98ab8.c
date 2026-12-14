@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::compare 的调用。
+// 功能：实现 OpenVirtualFile：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::DiskSourceTree::OpenVirtualFile、std::__cxx11::string::_M_construct<char*>、FUN_00098628、memcmp、std::__cxx11::string::compare，使用字符串 "google/protobuf/compiler/importer.cc"，并访问全局量 LAB_00098afa…
 // 名称：OpenVirtualFile
 // 地址：0x98ab8
 // 组件：libprotobuf.so.8.0.0

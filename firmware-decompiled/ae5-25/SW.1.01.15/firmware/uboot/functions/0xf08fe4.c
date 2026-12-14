@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f3515c、FUN_00f351d8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f3515c、FUN_00f351d8、FUN_00f3523c、FUN_00f352a0、FUN_00f19c9c，使用字符串 "cfmoto_set_mcu_watchdog_status in uboot "。
 // 名称：FUN_00f08fe4
 // 地址：0xf08fe4
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：重连 serio 驱动：持 drv_mutex 锁，若设备已绑定驱动且实现 reconnect 回调则调用，返回重连结果。
 // 名称：serio_reconnect_driver
 // 地址：0xc05e3498
 // 组件：Linux

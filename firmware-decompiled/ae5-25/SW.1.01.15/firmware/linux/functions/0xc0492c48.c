@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、vfs_writev 的调用。
+// 功能：pwritev 系统调用：__fdget 取 file 校验 FMODE_PWRITE，带显式 offset 调用 vfs_writev，更新统计后 fput
 // 名称：do_pwritev
 // 地址：0xc0492c48
 // 组件：Linux

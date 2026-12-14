@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector 拷贝构造时选择分配器副本：select_on_container_copy_construction 返回 StlAllocator<string_view> 拷贝。
 // 名称：select_on_container_copy_construction
 // 地址：0x3f5cae
 // 组件：libaws-cpp-sdk-core.so

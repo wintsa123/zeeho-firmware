@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00026140 的操作。
+// 功能：实现 libusbmuxd_set_debug_level：输出日志或调试信息；操作全局量 DAT_00026140、LAB_000115f0。
 // 名称：libusbmuxd_set_debug_level
 // 地址：0x13908
 // 组件：libusbmuxd.so

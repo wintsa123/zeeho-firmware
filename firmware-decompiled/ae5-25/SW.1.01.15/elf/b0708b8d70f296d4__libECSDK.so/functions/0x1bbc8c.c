@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 PKCS7_set_digest：设置、写入或发送数据；调用 OBJ_obj2nid、ERR_put_error、ASN1_TYPE_new、EVP_MD_type、OBJ_nid2obj，使用字符串 "pk7_lib.c"，并访问全局量 DAT_00000005，根据条件分支处理。
 // 名称：PKCS7_set_digest
 // 地址：0x1bbc8c
 // 组件：libECSDK.so

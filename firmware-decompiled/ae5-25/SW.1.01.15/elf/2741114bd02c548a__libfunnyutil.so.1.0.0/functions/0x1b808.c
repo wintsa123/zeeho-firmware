@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、qt_metatype_id 的调用。
+// 功能：实现 qRegisterMetaType<QFunnyPlayerSession::PlayerState>：初始化、分配或创建对象并建立所需关联；调用 QMetaObject::normalizedType、FUN_0001999e、qt_metatype_id、QMetaType::registerNormalizedTypedef、QMetaType::registerNormalizedType，操作全局量 LAB_0001b886，根据条件分支处理，返回处理结果。
 // 名称：qRegisterMetaType<QFunnyPlayerSession::PlayerState>
 // 地址：0x1b808
 // 组件：libfunnyutil.so.1.0.0

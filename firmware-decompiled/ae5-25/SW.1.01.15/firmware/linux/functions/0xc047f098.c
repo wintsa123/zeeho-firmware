@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、do_munmap 的调用。
+// 功能：munmap 系统调用包装：获取 mmap_sem 写锁，调用 do_munmap(mm, start, len) 解除映射，释放锁并返回错误码。
 // 名称：vm_munmap
 // 地址：0xc047f098
 // 组件：Linux

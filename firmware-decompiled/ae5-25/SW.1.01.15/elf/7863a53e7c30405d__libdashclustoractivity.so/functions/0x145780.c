@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、PROread_CustomFun 的调用。
+// 功能：写自定义按键功能：按索引写 persist.sys.custom_key2/1/0_set 属性，值取自 UI 状态。
 // 名称：PROwrite_CustomFun
 // 地址：0x145780
 // 组件：libdashclustoractivity.so

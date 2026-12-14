@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 记录写入：把单块明文封装为一条或多条 TLS 记录并发送；主要调用 FUN_004ca2dc；返回计算结果或状态码。
 // 名称：FUN_004cb4f0
 // 地址：0x4cb4f0
 // 组件：libaws-cpp-sdk-core.so

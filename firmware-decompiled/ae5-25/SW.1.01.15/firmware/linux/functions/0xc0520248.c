@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_alloc_bioset、bio_chain 的调用。
+// 功能：为分批 bio 操作分配新的 bio：前一个 bio 存在时用 bio_chain 串联并 submit_bio 提交，返回新分配的 bio 供下一批填充。
 // 名称：next_bio
 // 地址：0xc0520248
 // 组件：Linux

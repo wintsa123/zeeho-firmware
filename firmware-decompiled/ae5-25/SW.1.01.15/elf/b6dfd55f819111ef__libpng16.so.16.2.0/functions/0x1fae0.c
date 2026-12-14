@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_uint_31、png_set_IHDR 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f890、FUN_0001f9ce、png_get_uint_31、png_set_IHDR、png_chunk_error，使用字符串 "invalid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fae0
 // 地址：0x1fae0
 // 组件：libpng16.so.16.2.0

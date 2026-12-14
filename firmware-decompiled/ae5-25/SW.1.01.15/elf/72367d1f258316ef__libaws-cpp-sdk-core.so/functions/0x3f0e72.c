@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：就地重定位 provider 指针元素：从源 move 构造指针到目标并析构源，返回目标地址。
 // 名称：__relocate_object_a<aws_credentials_provider*,aws_credentials_provider*,Aws::Crt::StlAllocator<aws_credentials_provider*>>
 // 地址：0x3f0e72
 // 组件：libaws-cpp-sdk-core.so

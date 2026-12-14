@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_hash_table_find 的调用。
+// 功能：端点标准库函数 partitions：根据区域查分区信息并匹配分区规则返回 partitions 对象；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00553268
 // 地址：0x553268
 // 组件：libaws-cpp-sdk-core.so

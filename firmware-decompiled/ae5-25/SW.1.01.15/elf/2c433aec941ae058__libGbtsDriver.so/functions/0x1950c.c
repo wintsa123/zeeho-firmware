@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、GetMcuLocalBtAddr_inter 的调用。
+// 功能：实现 GetMcuLocalBtAddr：查询、读取或获取所需数据；调用 driver_get_module、GetMcuLocalBtAddr_inter、get_enc_pwdtype、get_server_addr、pwd_513b_pwd5_get_addr，根据条件分支处理。
 // 名称：GetMcuLocalBtAddr
 // 地址：0x1950c
 // 组件：libGbtsDriver.so

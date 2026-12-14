@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrncat 的调用。
+// 功能：实现 xmlStrcat：处理相关业务逻辑；调用 xmlStrdup、xmlStrncat，根据条件分支处理，包含循环遍历。
 // 名称：xmlStrcat
 // 地址：0x6f8f8
 // 组件：libxml2.so.2.7.8

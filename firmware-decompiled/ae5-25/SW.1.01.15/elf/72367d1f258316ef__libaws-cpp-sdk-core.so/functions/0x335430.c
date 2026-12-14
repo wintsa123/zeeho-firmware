@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Json::JsonValue::WithString、std::__cxx11::string::substr 的调用。
+// 功能：构造 CSM ApiCall JSON：依次写入 Service、ClientId（当前毫秒时间戳）、Version 与截取的 UserAgent 字符串
 // 名称：FUN_00335430
 // 地址：0x335430
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_f0800254 与掩码 0x8000 按位与的结果是否为零。
+// 功能：查询 SPDIF PLL 模拟域模式：f0800254 bit15 置位返回 12，否则返回 8。
 // 名称：psu_audio_analog_spdif_pll_mode
 // 地址：0xc041c4e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe、fork 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pipe、close、__errno_location、getgid、setgid，操作全局量 LAB_00029c0a、LAB_00029c24，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00029a70
 // 地址：0x29a70
 // 组件：libblkid.so.1.1.0

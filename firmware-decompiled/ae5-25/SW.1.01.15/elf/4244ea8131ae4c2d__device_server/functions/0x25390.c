@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::remove 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::String8::String8、android::SortedVectorImpl::remove、FUN_00025334，返回处理结果。
 // 名称：FUN_00025390
 // 地址：0x25390
 // 组件：device_server

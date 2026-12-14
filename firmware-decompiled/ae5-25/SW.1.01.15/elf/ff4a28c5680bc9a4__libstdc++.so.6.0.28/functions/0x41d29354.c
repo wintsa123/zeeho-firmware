@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_rdlock、_M_thread_specific_pools 的调用。
+// 功能：实现 do_deallocate：处理相关业务逻辑；调用 block、std::pmr::synchronized_pool_resource::do_deallocate、pthread_rwlock_rdlock、_M_thread_specific_pools、__aeabi_uidiv，操作全局量 DAT_41d41b38、LAB_41d293dc，根据条件分支处理，包含循环遍历。
 // 名称：do_deallocate
 // 地址：0x41d29354
 // 组件：libstdc++.so.6.0.28

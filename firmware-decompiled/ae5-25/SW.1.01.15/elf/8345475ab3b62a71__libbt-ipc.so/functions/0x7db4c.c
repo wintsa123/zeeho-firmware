@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：统计缓冲中完整 SBC 帧数：按同步字节和帧头计算每帧长度并逐帧前进。
 // 名称：OI_CODEC_SBC_FrameCount
 // 地址：0x7db4c
 // 组件：libbt-ipc.so

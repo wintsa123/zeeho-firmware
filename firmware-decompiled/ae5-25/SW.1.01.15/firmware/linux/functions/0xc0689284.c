@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_input_noref、kfree_skb 的调用。
+// 功能：xfrm4封装接收完成：重新查输入路由（ip_route_input_noref），成功则设置skb路由并继续xfrm处理，失败释放skb。
 // 名称：xfrm4_rcv_encap_finish
 // 地址：0xc0689284
 // 组件：Linux

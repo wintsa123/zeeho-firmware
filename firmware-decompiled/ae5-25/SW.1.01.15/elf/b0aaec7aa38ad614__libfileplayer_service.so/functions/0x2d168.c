@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetCurTimeInfo：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::GetCurTimeInfo，操作全局量 LAB_000237ac，返回处理结果。
 // 名称：GetCurTimeInfo
 // 地址：0x2d168
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_etherdev_mqs、snprintf 的调用。
+// 功能：创建并注册 USB Ethernet 网卡（命名版本）：alloc_etherdev_mqs 分配 netdev 与私有数据，初始化队列链表和 MAC 字段，解析设备/主机以太网地址并写入，记录驱动信息，register_netdev 注册网卡、netif_carrier_off 置链路断开；成功后保存全局 _DAT_c084a9f0，失败 free_netdev 返回错误指针。
 // 名称：gether_setup_name.part.0
 // 地址：0xc05e0378
 // 组件：Linux

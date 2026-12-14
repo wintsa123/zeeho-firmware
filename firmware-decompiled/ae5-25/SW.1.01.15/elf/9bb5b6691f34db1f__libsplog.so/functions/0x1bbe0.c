@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 splog::LogService::setupOutput。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_0001661c。
 // 名称：FUN_0001bbe0
 // 地址：0x1bbe0
 // 组件：libsplog.so

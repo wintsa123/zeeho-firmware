@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、__csum_ipv6_magic 的调用。
+// 功能：提交 ICMPv6 待发送帧：计算 ICMPv6 校验和后调用 ip6_push_pending_frames 发送。
 // 名称：icmpv6_push_pending_frames
 // 地址：0xc06afecc
 // 组件：Linux

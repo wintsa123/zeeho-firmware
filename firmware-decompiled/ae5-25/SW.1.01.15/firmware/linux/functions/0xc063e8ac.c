@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 qdisc 尺寸表的 RCU 回调：忽略过小的非法地址，按地址计算所属 slab cache 并调用 ___cache_free 归还对象。
 // 名称：stab_kfree_rcu
 // 地址：0xc063e8ac
 // 组件：Linux

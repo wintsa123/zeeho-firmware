@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_eq 的调用。
+// 功能：读取 HTTP 请求 signable 的属性列表：仅支持 headers 属性列表名，返回私有头数组列表地址，否则报错码 6。
 // 名称：FUN_0041f624
 // 地址：0x41f624
 // 组件：libaws-cpp-sdk-core.so

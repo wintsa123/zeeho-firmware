@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_set_dispatch_status_function、dbus_connection_set_wakeup_main_function 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4202e978、FUN_42025c34、dbus_connection_set_dispatch_status_function、dbus_connection_set_wakeup_main_function、dbus_connection_set_unix_user_function，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4201a530
 // 地址：0x4201a530
 // 组件：libdbus-1.so.3.8.12

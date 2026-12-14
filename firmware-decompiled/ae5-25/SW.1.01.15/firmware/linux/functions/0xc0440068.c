@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、kmem_cache_alloc 的调用。
+// 功能：请求 per-CPU IRQ：校验存在 irq_chip，分配 action 并通过 __setup_irq 安装到描述符
 // 名称：request_percpu_irq
 // 地址：0xc0440068
 // 组件：Linux

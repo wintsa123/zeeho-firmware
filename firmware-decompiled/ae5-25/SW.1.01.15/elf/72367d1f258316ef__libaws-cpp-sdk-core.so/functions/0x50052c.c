@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset、__tls_get_addr 的调用。
+// 功能：AES-GCM AEAD 加解密：初始化 AES-GCM AEAD 上下文；主要调用 EVP_CIPHER_CTX_reset；返回计算结果或状态码。
 // 名称：FUN_0050052c
 // 地址：0x50052c
 // 组件：libaws-cpp-sdk-core.so

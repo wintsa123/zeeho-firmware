@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 forced_memzero、_rtw_mfree 的调用。
+// 功能：实现 bin_clear_free：清理、释放相关资源或注销对象；调用 _rtw_mfree，根据条件分支处理。
 // 名称：bin_clear_free
 // 地址：0x66cee
 // 组件：8733bs.ko

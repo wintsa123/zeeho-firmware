@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、d_alloc_name 的调用。
+// 功能：初始化 /proc/thread-self 符号链接：在 proc 根 dentry 下 down_write 加锁，d_alloc_name 创建 "thread-self" dentry，new_inode_pseudo 创建 inode，写入 inode 号（_DAT_c0844bcc）、当前时间、inode_operations DAT_c06d6280、模式 0xa1ff 及 uid/gid=0，d_add 挂接；成功保存 dentry 到命名空间结构 +0x34，失败 printk 并返回 -ENOMEM。
 // 名称：proc_setup_thread_self
 // 地址：0xc04ca2ac
 // 组件：Linux

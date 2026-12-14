@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的启动路径（blk_start_request.part.0），调用 software_udf。
+// 功能：编译器生成的异常终止桩：执行 software_udf(2, 当前地址) 触发内核 BUG 陷阱，对应请求状态非法时的不可达保护分支。
 // 名称：blk_start_request.part.0
 // 地址：0xc051ae70
 // 组件：Linux

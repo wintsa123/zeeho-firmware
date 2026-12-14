@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：CBC 模板 setkey：保留调用者传入的 tfm 状态位，清除旧标志后把密钥长度相关位写入底层 cipher 上下文，调用其 setkey 回调并把结果状态回写到外层 tfm。
 // 名称：crypto_cbc_setkey
 // 地址：0xc050bb0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Document::AsObject(Document&&)：用移动赋值接管参数 Document 的 cJSON 根指针并返回 this。
 // 名称：AsObject
 // 地址：0x346bee
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：实现 constFind：查询、读取或获取所需数据；调用 QJsonObject::constFind、FUN_4158ef62、size，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：constFind
 // 地址：0x4158fe92
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在接口上为所有有效地址发送主动邻居通告（unsolicited NA）。
 // 名称：ndisc_send_unsol_na
 // 地址：0xc06aae04
 // 组件：Linux

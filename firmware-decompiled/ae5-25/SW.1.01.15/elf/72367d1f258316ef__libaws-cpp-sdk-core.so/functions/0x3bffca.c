@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回下标红黑树节点中 pair<const int,pair<string,string>> 值的存储地址（节点偏移0x10）。
 // 名称：_M_valptr
 // 地址：0x3bffca
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QSharedPointer 外部引用数据析构辅助：递减引用计数并在归零时调用自定义删除器，随后递减弱计数并在归零时释放引用数据块。
 // 名称：FUN_41f9d88a
 // 地址：0x41f9d88a
 // 组件：libappframework.so.1.0.0

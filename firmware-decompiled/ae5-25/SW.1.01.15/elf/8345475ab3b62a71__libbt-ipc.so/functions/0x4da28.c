@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、bw_debug 的调用。
+// 功能：初始化 BLE Central 状态区：使能 profile 后清空上下文并设置默认状态与 socket 句柄。
 // 名称：le_central_init
 // 地址：0x4da28
 // 组件：libbt-ipc.so

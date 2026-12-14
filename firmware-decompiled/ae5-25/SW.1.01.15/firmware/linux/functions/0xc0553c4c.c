@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_init_dev），调用 try_module_get、alloc_tty_struct、tty_lock。
+// 功能：初始化 tty 设备：try_module_get 取驱动引用，alloc_tty_struct 分配 tty，加锁后走 driver->ops->install 或标准安装，初始化 ldisc/termios 并登记到 ttys 表
 // 名称：tty_init_dev
 // 地址：0xc0553c4c
 // 组件：Linux

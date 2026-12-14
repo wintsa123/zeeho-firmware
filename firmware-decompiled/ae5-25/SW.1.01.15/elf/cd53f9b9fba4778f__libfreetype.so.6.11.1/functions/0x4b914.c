@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar9 偏移 8 处的操作。
+// 功能：实现 FTC_Manager_RemoveFaceID：清理、释放相关资源或注销对象；调用 FUN_0004aaec、FUN_0004ac00，操作全局量 LAB_0004a808_1、LAB_0004b944，根据条件分支处理，包含循环遍历。
 // 名称：FTC_Manager_RemoveFaceID
 // 地址：0x4b914
 // 组件：libfreetype.so.6.11.1

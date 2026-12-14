@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的撤销映射路径（scsi_dma_unmap），调用 software_udf。
+// 功能：解除命令的 DMA 映射并清除映射计数。
 // 名称：scsi_dma_unmap
 // 地址：0xc059b6c0
 // 组件：Linux

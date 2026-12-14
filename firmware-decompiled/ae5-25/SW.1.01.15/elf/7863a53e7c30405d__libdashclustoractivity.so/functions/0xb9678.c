@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 引用计数释放：先对扩展引用计数（+4）做原子减一，计数归零则调用保存的自定义删除器；再对基引用计数做减一，归零则释放控制块。
 // 名称：FUN_000b9678
 // 地址：0xb9678
 // 组件：libdashclustoractivity.so

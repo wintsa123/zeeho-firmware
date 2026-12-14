@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_openpt、coprocessor_movefromRt 的调用。
+// 功能：实现 getpt：处理相关业务逻辑；调用 posix_openpt、coprocessor_movefromRt、builtin_strncpy、open，使用字符串 "pqrstuvwxyzabcde"，根据条件分支处理，包含循环遍历。
 // 名称：getpt
 // 地址：0x41e2b8b0
 // 组件：libc-2.30.so

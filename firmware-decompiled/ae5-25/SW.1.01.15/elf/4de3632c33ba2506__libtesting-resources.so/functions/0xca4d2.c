@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__alloc_on_move<allocator<string>>：转调 __do_alloc_on_move 处理容器移动时分配器传递。
 // 名称：__alloc_on_move<std::allocator<std::__cxx11::string>>
 // 地址：0xca4d2
 // 组件：libtesting-resources.so

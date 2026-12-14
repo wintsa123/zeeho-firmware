@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、snprintf 的调用。
+// 功能：实现 rtk_btsnoop_open：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_init、snprintf、rename、time、localtime，使用字符串 "%s.last"，并访问全局量 DAT_0003d810，根据条件分支处理。
 // 名称：rtk_btsnoop_open
 // 地址：0x20f50
 // 组件：libbt-vendor.so

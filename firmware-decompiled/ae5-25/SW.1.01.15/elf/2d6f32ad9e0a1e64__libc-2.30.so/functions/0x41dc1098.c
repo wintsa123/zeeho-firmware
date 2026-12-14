@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、_IO_doallocbuf 的调用。
+// 功能：实现 _IO_file_overflow：处理相关业务逻辑；调用 coprocessor_movefromRt、_IO_doallocbuf、_IO_free_backup_area、_IO_do_write、_IO_wdo_write，操作全局量 LAB_41dc1180、DAT_0000000a，根据条件分支处理，返回处理结果。
 // 名称：_IO_file_overflow
 // 地址：0x41dc1098
 // 组件：libc-2.30.so

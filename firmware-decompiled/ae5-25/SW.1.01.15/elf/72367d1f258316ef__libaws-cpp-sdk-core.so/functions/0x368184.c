@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 unsigned char* 包装为 std::move_iterator，供后续搬移算法以移动语义读取元素。
 // 名称：make_move_iterator<unsigned_char*>
 // 地址：0x368184
 // 组件：libaws-cpp-sdk-core.so

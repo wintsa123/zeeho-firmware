@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QFontEngineFT::init、FUN_00020cca、FUN_0001ff94、FUN_0001d218，返回处理结果。
 // 名称：init
 // 地址：0x2022c
 // 组件：libqlinuxfb.so

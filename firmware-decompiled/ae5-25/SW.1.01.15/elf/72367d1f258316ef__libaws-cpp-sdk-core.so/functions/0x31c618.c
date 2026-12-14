@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0031c3da、FUN_0031c4d6。
+// 功能：向对象添加指定名称的引用成员：复制键名并插入带引用标志的节点，共享原节点内容
 // 名称：cJSON_AS4CPP_AddItemReferenceToObject
 // 地址：0x31c618
 // 组件：libaws-cpp-sdk-core.so

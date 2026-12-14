@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cfcp_frame_to_package 的调用。
+// 功能：实现 cfcp_uart_send_data_to_mcu：设置、写入或发送数据；调用 get_cfcp_frame_to_package，包含循环遍历，读写参数对象字段。
 // 名称：cfcp_uart_send_data_to_mcu
 // 地址：0x12cb4
 // 组件：rcar-taurus-cfcp.ko

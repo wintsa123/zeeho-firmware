@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、privileged_wrt_inode_uidgid 的调用。
+// 功能：判断执行文件是否会被 core dump：根据进程可 dump 标志与文件权限，必要时设置 mm->dumpable 或修改 file f_mode/flags
 // 名称：would_dump
 // 地址：0xc04962c4
 // 组件：Linux

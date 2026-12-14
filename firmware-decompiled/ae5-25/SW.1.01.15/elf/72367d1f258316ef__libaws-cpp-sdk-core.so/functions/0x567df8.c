@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_state_is_valid 的调用。
+// 功能：校验哈希表对象：指针非空且内部状态指针非空，并且状态校验函数通过时返回1，否则0。
 // 名称：aws_hash_table_is_valid
 // 地址：0x567df8
 // 组件：libaws-cpp-sdk-core.so

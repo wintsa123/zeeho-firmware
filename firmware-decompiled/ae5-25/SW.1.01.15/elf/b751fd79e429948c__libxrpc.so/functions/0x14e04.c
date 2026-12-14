@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rcalloc、call 的调用。
+// 功能：实现 callFuncId：处理相关业务逻辑；调用 XOSAL::RemoteCall::callFuncId、rcalloc、call、rcfree、LogPrint，使用字符串 "<3>[xrpc-clien][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：callFuncId
 // 地址：0x14e04
 // 组件：libxrpc.so

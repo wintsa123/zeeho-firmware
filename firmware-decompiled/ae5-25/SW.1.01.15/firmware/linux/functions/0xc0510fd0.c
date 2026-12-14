@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、drbg_kcapi_hmacsetkey 的调用。
+// 功能：DRBG HMAC 状态更新：清空临时 HMAC 密钥缓冲、设置密钥，并将待处理数据段链表通过 drbg_kcapi_hash 摘要后与旧值异或，完成 V/Key 迭代更新。
 // 名称：drbg_hmac_update
 // 地址：0xc0510fd0
 // 组件：Linux

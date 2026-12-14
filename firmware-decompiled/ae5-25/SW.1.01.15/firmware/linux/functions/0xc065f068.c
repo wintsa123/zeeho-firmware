@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、tcp_set_state 的调用。
+// 功能：关闭 TCP 连接：按状态处理 LISTEN/SYN_SENT/ESTABLISHED，发送 FIN 或 RST，等待关闭、转入 TIME_WAIT 或定时清理，并归还内存与队列。
 // 名称：tcp_close
 // 地址：0xc065f068
 // 组件：Linux

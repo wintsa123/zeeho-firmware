@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_get0_group、ERR_GOST_error 的调用。
+// 功能：实现 gost2001_compute_public：处理相关业务逻辑；调用 EC_KEY_get0_group、ERR_GOST_error、BN_CTX_new、BN_CTX_start、EC_KEY_get0_private_key，使用字符串 "gost2001.c"，并访问全局量 LAB_00016648，根据条件分支处理。
 // 名称：gost2001_compute_public
 // 地址：0x165bc
 // 组件：libgost.so

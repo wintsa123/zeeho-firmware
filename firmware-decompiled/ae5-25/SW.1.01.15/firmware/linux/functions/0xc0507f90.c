@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：异步 blkcipher 的 setkey 入口：校验密钥长度与对齐，调用底层 setkey 并在失败或长度非法时设置 ERROR 标志。
 // 名称：async_setkey
 // 地址：0xc0507f90
 // 组件：Linux

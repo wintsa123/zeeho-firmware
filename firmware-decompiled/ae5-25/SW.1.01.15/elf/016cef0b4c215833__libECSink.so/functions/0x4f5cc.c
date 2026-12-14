@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_release。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004e1cc、FUN_0004f580、FUN_0004f51a，根据条件分支处理，返回处理结果。
 // 名称：FUN_0004f5cc
 // 地址：0x4f5cc
 // 组件：libECSink.so

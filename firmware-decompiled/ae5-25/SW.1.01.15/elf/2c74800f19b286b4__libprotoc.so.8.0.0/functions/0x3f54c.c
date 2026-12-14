@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::RepeatedPtrFieldBase::Swap 的调用。
+// 功能：实现 Swap：复制、移动或整理数据；调用 google::protobuf::compiler::CodeGeneratorResponse::Swap、google::protobuf::internal::RepeatedPtrFieldBase::Swap，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Swap
 // 地址：0x3f54c
 // 组件：libprotoc.so.8.0.0

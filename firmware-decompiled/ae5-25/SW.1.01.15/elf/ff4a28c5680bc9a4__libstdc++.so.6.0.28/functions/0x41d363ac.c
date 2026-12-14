@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::rfind 的调用。
+// 功能：实现 _M_find_extension：查询、读取或获取所需数据；调用 std::filesystem::path::_M_find_extension、std::string::rfind，根据条件分支处理，返回处理结果。
 // 名称：_M_find_extension
 // 地址：0x41d363ac
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm6_local_dontfrag、icmpv6_send 的调用。
+// 功能：提取IPv6出站头信息：按dontfrag与错误处理调用xfrm6_extract_header填充xfrm字段。
 // 名称：xfrm6_extract_output
 // 地址：0xc06bbb18
 // 组件：Linux

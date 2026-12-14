@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT936 OTA 模式回调：把 param_1 透传给 m_signal_bt960OTAMode 并记录日志。
 // 名称：rec_device_bt960OtaMode
 // 地址：0x3b4c0
 // 组件：libdashclustormodule.so

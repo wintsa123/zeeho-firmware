@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 slots_FestivalEggsStartPlay 中可见停止定时器，间接调用目标待核。
+// 功能：platformtheme::slots_FestivalEggsStartPlay：节日彩蛋开始播放槽，置 this[0x300]=1，停止定时器，调用虚表偏移 0x4a4 的接口；若返回 0 则把 this+0x1ec 控件背景设为透明，输出日志。
 // 名称：slots_FestivalEggsStartPlay
 // 地址：0xd4e7c
 // 组件：libdashclustoractivity.so

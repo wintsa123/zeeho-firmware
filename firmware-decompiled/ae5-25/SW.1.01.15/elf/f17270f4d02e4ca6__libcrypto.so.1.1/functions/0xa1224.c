@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BUF_MEM_new、strlen、BUF_MEM_grow、FUN_000a0ed4、CRYPTO_free，使用字符串 "crypto/conf/conf_def.c"，并访问全局量 LAB_000a12b2，根据条件分支处理。
 // 名称：FUN_000a1224
 // 地址：0xa1224
 // 组件：libcrypto.so.1.1

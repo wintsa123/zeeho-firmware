@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：组播路由变化时递增 IPv4 路由生成号，触发缓存失效，使组播发送路由重新计算。
 // 名称：ip_rt_multicast_event
 // 地址：0xc0652670
 // 组件：Linux

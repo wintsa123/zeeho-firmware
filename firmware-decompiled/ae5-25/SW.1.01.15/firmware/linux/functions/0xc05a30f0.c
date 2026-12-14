@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_autopm_get_device、kmem_cache_alloc 的调用。
+// 功能：sd 驱动探测：自动 PM 取引用，分配 scsi_disk 与磁盘设备，ida 分配磁盘号、命名并初始化队列与设备，注册 device 后调度异步探测 sd_probe_async，失败按步骤清理。
 // 名称：sd_probe
 // 地址：0xc05a30f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fa_get_part_part_0、mmiocpy 的调用。
+// 功能：向 flex_array 指定下标写入元素：越界返回 -ENOSPC，part 未分配时按需分配（失败返回 -ENOMEM），随后复制元素内容到目标位置。
 // 名称：flex_array_put
 // 地址：0xc0538a24
 // 组件：Linux

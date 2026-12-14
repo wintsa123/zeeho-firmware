@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_stream_update_window 的调用。
+// 功能：代理隧道包装流的窗口更新回调：把窗口增量转交上游回调处理，并调用 aws_http_stream_update_window 增加内部流接收窗口
 // 名称：FUN_00448d6a
 // 地址：0x448d6a
 // 组件：libaws-cpp-sdk-core.so

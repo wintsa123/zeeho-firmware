@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000210e8、FUN_00021944、FUN_000216bc、VectorUnsignedToFloat、setusershell，使用字符串 "inity"，并访问全局量 LAB_00021d1a，根据条件分支处理。
 // 名称：FUN_00021cb8
 // 地址：0x21cb8
 // 组件：rtwpriv

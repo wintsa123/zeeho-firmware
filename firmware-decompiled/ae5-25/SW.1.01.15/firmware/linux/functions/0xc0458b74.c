@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_descendant_post_part_0、warn_slowpath_null 的调用。
+// 功能：禁用 cgroup 控制器：按后序顺序遍历 cgroup 子树，对 ss_mask 中已禁用的控制器检查 css_visible、清理目录并 kill_css 释放对应 css。
 // 名称：cgroup_apply_control_disable
 // 地址：0xc0458b74
 // 组件：Linux

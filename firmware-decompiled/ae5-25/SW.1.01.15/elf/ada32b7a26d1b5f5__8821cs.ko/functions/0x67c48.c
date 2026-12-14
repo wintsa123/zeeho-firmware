@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_malloc、__memzero 的调用。
+// 功能：实现 _rtw_zmalloc：处理相关业务逻辑；调用 _rtw_malloc、__memzero，根据条件分支处理，返回处理结果。
 // 名称：_rtw_zmalloc
 // 地址：0x67c48
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_add、BN_nnmod 的调用。
+// 功能：实现 BN_mod_add：设置、写入或发送数据；调用 BN_add、BN_nnmod，根据条件分支处理，返回处理结果。
 // 名称：BN_mod_add
 // 地址：0x1fc310
 // 组件：libECSDK.so

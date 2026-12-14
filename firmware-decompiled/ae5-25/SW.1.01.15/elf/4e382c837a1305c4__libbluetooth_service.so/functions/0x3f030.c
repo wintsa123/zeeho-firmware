@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhone_sm_do_sm 的调用。
+// 功能：实现 BTPhone_updateCievCallHeldStatusChange：设置、写入或发送数据；调用 __android_log_print、FUN_0003eb14、BTPhone_sm_do_sm，使用字符串 "%s "，并访问全局量 LAB_0003f116，根据条件分支处理。
 // 名称：BTPhone_updateCievCallHeldStatusChange
 // 地址：0x3f030
 // 组件：libbluetooth_service.so

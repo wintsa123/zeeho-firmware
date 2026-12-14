@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr2str、getaddrinfo 的调用。
+// 功能：实现 nl_addr_info：处理相关业务逻辑；调用 nl_addr2str、getaddrinfo，操作全局量 UNK_00020344，根据条件分支处理，返回处理结果。
 // 名称：nl_addr_info
 // 地址：0x17264
 // 组件：libnl-3.so.200.26.0

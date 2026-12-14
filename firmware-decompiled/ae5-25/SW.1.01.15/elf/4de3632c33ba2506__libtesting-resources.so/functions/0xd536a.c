@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets 的调用。
+// 功能：为 unordered_set<string> 准备桶数组：桶数为 1 时使用内嵌的 _M_single_bucket，否则调用 Hashtable_alloc::_M_allocate_buckets，并写回 _M_buckets 指针。
 // 名称：_M_allocate_buckets
 // 地址：0xd536a
 // 组件：libtesting-resources.so

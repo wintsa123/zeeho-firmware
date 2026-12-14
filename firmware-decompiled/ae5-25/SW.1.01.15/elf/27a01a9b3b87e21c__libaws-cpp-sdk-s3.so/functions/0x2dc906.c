@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr、swap 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 __shared_ptr、swap。
 // 名称：reset
 // 地址：0x2dc906
 // 组件：libaws-cpp-sdk-s3.so

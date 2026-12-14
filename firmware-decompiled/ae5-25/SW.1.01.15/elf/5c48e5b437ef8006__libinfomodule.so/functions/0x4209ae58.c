@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：响应模块状态变化：初始完成/已存在/移除分别登记或从列表移除模块。
 // 名称：moduleStateChanged
 // 地址：0x4209ae58
 // 组件：libinfomodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、__addrconf_sysctl_register 的调用。
+// 功能：为网络命名空间初始化 IPv6 地址配置：拷贝 all/default 两套配置模板并分别注册 sysctl 表，失败时释放拷贝。
 // 名称：addrconf_init_net
 // 地址：0xc07f20b0
 // 组件：Linux

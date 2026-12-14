@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_lookup_byaddr、__local_bh_enable_ip 的调用。
+// 功能：按地址查 SA 的对外接口：关 BH 调 __xfrm_state_lookup_byaddr 并返回。
 // 名称：xfrm_state_lookup_byaddr
 // 地址：0xc068e5cc
 // 组件：Linux

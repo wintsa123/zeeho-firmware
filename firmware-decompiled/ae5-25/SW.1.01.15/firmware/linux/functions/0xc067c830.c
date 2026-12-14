@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现IP_GET_FILTER getsockopt：按组与接口读取组播源列表，将源数组内容拷贝给用户态。
 // 名称：ip_mc_gsfget
 // 地址：0xc067c830
 // 组件：Linux

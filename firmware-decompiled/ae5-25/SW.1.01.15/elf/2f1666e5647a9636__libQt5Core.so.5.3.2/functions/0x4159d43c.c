@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enumeratorOffset 的调用。
+// 功能：实现 enumerator：处理相关业务逻辑；调用 QMetaObject::enumerator、enumeratorOffset，操作全局量 LAB_4159d466，根据条件分支处理，包含循环遍历。
 // 名称：enumerator
 // 地址：0x4159d43c
 // 组件：libQt5Core.so.5.3.2

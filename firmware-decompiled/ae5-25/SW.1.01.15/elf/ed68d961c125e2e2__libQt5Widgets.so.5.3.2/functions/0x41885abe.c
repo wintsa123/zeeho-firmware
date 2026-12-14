@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setAttribute、QWidgetPrivate::resolveLayoutDirection 的调用。
+// 功能：实现 unsetLayoutDirection：处理相关业务逻辑；调用 QWidget::unsetLayoutDirection、setAttribute、QWidgetPrivate::resolveLayoutDirection，返回处理结果。
 // 名称：unsetLayoutDirection
 // 地址：0x41885abe
 // 组件：libQt5Widgets.so.5.3.2

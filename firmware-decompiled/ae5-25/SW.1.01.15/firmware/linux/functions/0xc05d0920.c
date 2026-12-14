@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_alloc_request、kmem_cache_alloc 的调用。
+// 功能：准备复合设备 ep0 资源：分配 ep0 控制请求及其数据缓冲，设置完成回调与所属 composite_dev，开启自供电并重置端点自动配置。
 // 名称：composite_dev_prepare
 // 地址：0xc05d0920
 // 组件：Linux

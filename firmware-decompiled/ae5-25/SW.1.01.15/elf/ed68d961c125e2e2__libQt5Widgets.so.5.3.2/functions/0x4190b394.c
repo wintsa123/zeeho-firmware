@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocument::begin、QTextBlock::isValid 的调用。
+// 功能：实现 anchorPosition：处理相关业务逻辑；调用 QWidgetTextControl::anchorPosition、QTextDocument::begin、QTextBlock::isValid、QTextBlock::charFormat、FUN_4190e218，操作全局量 LAB_4190b3a6，根据条件分支处理，包含循环遍历。
 // 名称：anchorPosition
 // 地址：0x4190b394
 // 组件：libQt5Widgets.so.5.3.2

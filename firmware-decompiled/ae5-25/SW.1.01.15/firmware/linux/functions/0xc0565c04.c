@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的注销路径（uart_unregister_driver），调用 tty_unregister_driver、put_tty_driver、tty_port_destroy。
+// 功能：注销 UART 驱动：调用 tty_unregister_driver，销毁各端口 tty_port 并释放驱动内存。
 // 名称：uart_unregister_driver
 // 地址：0xc0565c04
 // 组件：Linux

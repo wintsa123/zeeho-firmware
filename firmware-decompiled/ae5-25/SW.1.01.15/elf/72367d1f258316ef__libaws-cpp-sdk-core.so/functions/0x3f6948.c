@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：HTTP 流结束回调：调用注册的 onStreamComplete(std::shared_ptr<HttpStream>, int)，并把回调数据中持有的流 shared_ptr 清空以释放引用。
 // 名称：s_onStreamComplete
 // 地址：0x3f6948
 // 组件：libaws-cpp-sdk-core.so

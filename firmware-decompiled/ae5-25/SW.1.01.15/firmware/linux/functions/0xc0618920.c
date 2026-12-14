@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kzfree 的调用。
+// 功能：释放并清零 socket 内存：kzfree 缓冲区、减少 sk_omem_alloc 记账，空指针时触发一次 WARN。
 // 名称：sock_kzfree_s
 // 地址：0xc0618920
 // 组件：Linux

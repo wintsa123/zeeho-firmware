@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inetpeer_invalidate_tree、kfree 的调用。
+// 功能：销毁 IPv6 inetpeer 缓存树：取 net+0x32c 的 inetpeer 根指针并清零，inetpeer_invalidate_tree 使全部 peer 节点失效，再 kfree 释放根结构。
 // 名称：ipv6_inetpeer_exit
 // 地址：0xc06cc8dc
 // 组件：Linux

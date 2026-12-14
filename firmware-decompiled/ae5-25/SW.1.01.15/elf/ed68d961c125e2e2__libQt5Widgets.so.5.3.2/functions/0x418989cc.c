@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418989b0、__aeabi_idivmod、VectorSignedToFloat、QAbstractAnimation::stop、QImage::isNull，操作全局量 LAB_41898a4c、LAB_41898a5c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418989cc
 // 地址：0x418989cc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ECSDKConfig::getCommonConfig 的无符号整数重载，按键读取 uint 配置。
 // 名称：getCommonConfig
 // 地址：0x5dd14
 // 组件：libECSDKFramework.so

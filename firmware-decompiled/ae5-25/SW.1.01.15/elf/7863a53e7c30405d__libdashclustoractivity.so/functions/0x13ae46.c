@@ -1,4 +1,4 @@
-// 功能：功能未能确认；AmbientLightSetting DownOperator 中可见请求重绘。
+// 功能：AmbientLightSetting::DownOperator：按配置字节 0x19 bit1 决定步进——该位为 0 时值加 1，超过 0x18 归 1；该位为 1 时值≤0x12 才加 6，否则保持原值；写入 this+0xac 后刷新控件。
 // 名称：DownOperator
 // 地址：0x13ae46
 // 组件：libdashclustoractivity.so

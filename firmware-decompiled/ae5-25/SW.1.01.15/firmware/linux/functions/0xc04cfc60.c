@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1000 写入 param_1 偏移 0x30 处的操作。
+// 功能：初始化 configfs 普通属性 inode：把 64 位 i_size 设为 0x1000（一页），并安装 configfs 普通文件操作表 i_fop。
 // 名称：configfs_init_file
 // 地址：0xc04cfc60
 // 组件：Linux

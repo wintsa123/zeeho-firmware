@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isLocalFile 的调用。
+// 功能：实现 matches：处理相关业务逻辑；调用 QUrl::matches、isLocalFile、FUN_41566780、FUN_41567364、FUN_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：matches
 // 地址：0x41564a66
 // 组件：libQt5Core.so.5.3.2

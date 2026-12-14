@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event、input_mt_report_finger_count 的调用。
+// 功能：多点触控单点指针模拟：选最老的活动槽位上报 ABS_X/ABS_Y 与按压值，更新 BTN_TOUCH 并调用 input_mt_report_finger_count 报告手指数。
 // 名称：input_mt_report_pointer_emulation
 // 地址：0xc05e7198
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_d2i、ASN1_item_free 的调用。
+// 功能：实现 d2i_SSL_SESSION：处理相关业务逻辑；调用 ASN1_item_d2i、ASN1_item_free、SSL_SESSION_new、FUN_0002bb4c、memcpy，使用字符串 "ssl/ssl_asn1.c"，并访问全局量 DAT_0006d960，根据条件分支处理。
 // 名称：d2i_SSL_SESSION
 // 地址：0x2d86c
 // 组件：libssl.so.1.1

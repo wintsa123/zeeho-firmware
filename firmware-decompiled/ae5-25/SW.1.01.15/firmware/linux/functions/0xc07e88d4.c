@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 fat_cache slab 缓存，并为 FAT 文件系统的簇链缓存建立分配池。
 // 名称：fat_cache_init
 // 地址：0xc07e88d4
 // 组件：Linux

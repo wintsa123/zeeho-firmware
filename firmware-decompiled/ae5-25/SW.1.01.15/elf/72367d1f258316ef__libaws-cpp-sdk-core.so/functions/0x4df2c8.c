@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、CARRY4 的调用。
+// 功能：服务端 NewSessionTicket 消息：分派并发送会话票据消息；主要调用 __aeabi_uldivmod、CARRY4、FUN_004f3c00、FUN_00484fa4；返回计算结果或状态码。
 // 名称：FUN_004df2c8
 // 地址：0x4df2c8
 // 组件：libaws-cpp-sdk-core.so

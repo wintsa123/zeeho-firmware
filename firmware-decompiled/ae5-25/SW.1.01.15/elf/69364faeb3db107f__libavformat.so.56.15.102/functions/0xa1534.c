@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_rescale_q、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_rescale_q、SBORROW4、av_find_program_from_stream、FUN_000adaa0、av_log，使用字符串 "Ignoring outlier non primary stream starttime…"，并访问全局量 LAB_000a16e2，根据条件分支处理。
 // 名称：FUN_000a1534
 // 地址：0xa1534
 // 组件：libavformat.so.56.15.102

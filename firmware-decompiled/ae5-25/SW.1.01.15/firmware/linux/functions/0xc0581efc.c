@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较两个 connector 回调的标识，判断 ID 与 type 是否一致。
 // 名称：cn_cb_equal
 // 地址：0xc0581efc
 // 组件：Linux

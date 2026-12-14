@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0019cfb4、FUN_001a3a3c、FUN_00198f14、FUN_001af598、FUN_001a2694，使用字符串 "Connection #%ld to host %s left intact"，并访问全局量 DAT_003624e0，根据条件分支处理。
 // 名称：FUN_00198f5c
 // 地址：0x198f5c
 // 组件：libECSDK.so

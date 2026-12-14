@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bio_put 的调用。
+// 功能：bio 完成时的 buffer_head I/O 回调：从 bio->bi_private 取关联的 buffer_head，若 bio 标志中存在写错误位则给 bh 的 b_state 置 0x2000 错误标志，随后调用 bh->b_end_io(bh, bio->bi_status==0, ...) 通知上层，并 bio_put 释放 bio。
 // 名称：end_bio_bh_io_sync
 // 地址：0xc04af8cc
 // 组件：Linux

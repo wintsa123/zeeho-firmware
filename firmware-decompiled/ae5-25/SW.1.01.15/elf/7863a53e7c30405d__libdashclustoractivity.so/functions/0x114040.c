@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::split、QString::toInt 的调用。
+// 功能：把 "时:分:秒" 文本解析为总秒数：按冒号分割且恰为三段时累加 h*3600+m*60+s，格式不符返回 0。
 // 名称：toSec
 // 地址：0x114040
 // 组件：libdashclustoractivity.so

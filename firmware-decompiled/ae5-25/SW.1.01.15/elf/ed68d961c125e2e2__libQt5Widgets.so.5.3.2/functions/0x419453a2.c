@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 doCheck、QVariant::isNull 的调用。
+// 功能：实现 rect：处理相关业务逻辑；调用 QItemDelegate::rect、FUN_418cd8be、doCheck、QVariant::isNull、QVariant::type，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rect
 // 地址：0x419453a2
 // 组件：libQt5Widgets.so.5.3.2

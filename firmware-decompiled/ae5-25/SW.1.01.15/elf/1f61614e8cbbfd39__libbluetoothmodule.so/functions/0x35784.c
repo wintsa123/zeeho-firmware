@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：更新通话状态：传入号码非空时与两路号码槽 this+0x20/this+0xa8 比较，命中则把事件状态写入对应字段 this+0xa0 或 this+0x128。
 // 名称：upDateCallstatus
 // 地址：0x35784
 // 组件：libbluetoothmodule.so

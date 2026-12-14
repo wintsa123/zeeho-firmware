@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_link、kasprintf 的调用。
+// 功能：移除驱动模块的 sysfs 关联：删除驱动链接和 module/drivers 下的名称链接。
 // 名称：module_remove_driver
 // 地址：0xc058c3e4
 // 组件：Linux

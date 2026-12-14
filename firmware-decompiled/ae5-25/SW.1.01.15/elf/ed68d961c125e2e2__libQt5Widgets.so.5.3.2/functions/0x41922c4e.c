@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget、QWidget::focusPolicy 的调用。
+// 功能：实现 state：处理相关业务逻辑；调用 QAccessibleWidget::state、widget、FUN_418739be、QWidget::focusPolicy、QWidget::hasFocus，根据条件分支处理，返回处理结果。
 // 名称：state
 // 地址：0x41922c4e
 // 组件：libQt5Widgets.so.5.3.2

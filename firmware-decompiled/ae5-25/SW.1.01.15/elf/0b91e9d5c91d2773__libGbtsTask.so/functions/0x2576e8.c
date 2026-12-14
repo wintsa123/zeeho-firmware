@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_attribute_list、writePtrValue 的调用。
+// 功能：实现 sds_deinit：清理、释放相关资源或注销对象；调用 free_attribute_list、writePtrValue、store_service_record_handle、CsrPmemFree、free_handle_list，根据条件分支处理，包含循环遍历。
 // 名称：sds_deinit
 // 地址：0x2576e8
 // 组件：libGbtsTask.so

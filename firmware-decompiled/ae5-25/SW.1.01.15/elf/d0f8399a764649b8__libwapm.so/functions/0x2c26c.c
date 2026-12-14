@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aec_rdft_inverse_128、aec_rdft_forward_128 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 aec_rdft_inverse_128、memset、aec_rdft_forward_128，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002c26c
 // 地址：0x2c26c
 // 组件：libwapm.so

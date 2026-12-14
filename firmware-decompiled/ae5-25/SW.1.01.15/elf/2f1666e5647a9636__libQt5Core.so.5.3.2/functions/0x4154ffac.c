@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::append 的调用。
+// 功能：实现 qIsEffectiveTLD：检查条件或比较数据并返回判断结果；调用 FUN_4154fef0、QString::indexOf、FUN_414e775e、QString::append、QString::right，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：qIsEffectiveTLD
 // 地址：0x4154ffac
 // 组件：libQt5Core.so.5.3.2

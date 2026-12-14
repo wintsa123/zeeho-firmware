@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtOpsActivateReqHandler：处理相关业务逻辑；调用 __stack_chk_fail、CsrPmemAlloc、memcpy、ObexUtilServActivateStartEx，操作全局量 DAT_00312334、DAT_003d0900，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtOpsActivateReqHandler
 // 地址：0x1581a8
 // 组件：libGbtsTask.so

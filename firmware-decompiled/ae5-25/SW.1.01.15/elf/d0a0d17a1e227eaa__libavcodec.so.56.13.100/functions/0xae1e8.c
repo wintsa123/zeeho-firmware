@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、FUN_003409a8、memset、memcpy、FUN_00340694，使用字符串 "buffer too small for decoder "，并访问全局量 LAB_000ae268，按多分支选择处理路径。
 // 名称：FUN_000ae1e8
 // 地址：0xae1e8
 // 组件：libavcodec.so.56.13.100

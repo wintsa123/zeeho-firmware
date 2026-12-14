@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_tail、__assert_fail 的调用。
+// 功能：实现 nla_nest_cancel：中止执行流程或报告断言失败；调用 nlmsg_tail、fprintf、__assert_fail、memset，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：nla_nest_cancel
 // 地址：0x17b90
 // 组件：libnl-3.so.200.26.0

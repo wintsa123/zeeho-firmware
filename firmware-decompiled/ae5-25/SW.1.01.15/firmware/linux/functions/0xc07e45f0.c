@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_cgroup_root、warn_slowpath_fmt 的调用。
+// 功能：早期初始化 cgroup 核心：设置根 cgroup 根节点，遍历 cgroup_subsys 校验子系统名称长度与 css 回调并逐个调用 cgroup_init_subsys。
 // 名称：cgroup_init_early
 // 地址：0xc07e45f0
 // 组件：Linux

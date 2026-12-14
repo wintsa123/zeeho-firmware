@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strcasecmp、av_mallocz 的调用。
+// 功能：实现 av_hash_alloc：初始化、分配或创建对象并建立所需关联；调用 av_strcasecmp、av_mallocz、av_md5_alloc、av_murmur3_alloc、av_ripemd_alloc，操作全局量 DAT_00043468、DAT_00057ba4，按多分支选择处理路径，包含循环遍历。
 // 名称：av_hash_alloc
 // 地址：0x214b4
 // 组件：libavutil.so.54.15.100

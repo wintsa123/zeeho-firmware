@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 299 · 未确认 37 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 299 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libvideoin_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · forceTurnOffFront、readyToControlUILayer、reverseOffToFront。以下功能依据静态注释推断。
 
-- [0x19998](functions/0x19998.c) IVideoIn：读取 InterfaceDescriptor。
-- [0x199b4](functions/0x199b4.c) BpInterface：处理 AsBinder 事件。
-- [0x199b8](functions/0x199b8.c) BnInterface：处理 AsBinder 事件。
+- [0x19a34](functions/0x19a34.c) 实现 forceTurnOffFront：处理相关业务逻辑；调用 videoin::BpVideoIn::forceTurnOffFront、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
+- [0x19afe](functions/0x19afe.c) 实现 readyToControlUILayer：处理相关业务逻辑；调用 videoin::BpVideoIn::readyToControlUILayer、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
+- [0x19eb4](functions/0x19eb4.c) 实现 reverseOffToFront：处理相关业务逻辑；调用 videoin::BpVideoIn::reverseOffToFront、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

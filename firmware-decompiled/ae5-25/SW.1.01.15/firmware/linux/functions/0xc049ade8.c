@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、full_name_hash 的调用。
+// 功能：lookup_one_len 实现：检查名字长度与是否含“/”（warn），full_name_hash、inode_permission 检查父目录，然后 __lookup_hash 查找/分配 dentry。
 // 名称：lookup_one_len
 // 地址：0xc049ade8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_List_Find、FT_List_Remove 的调用。
+// 功能：实现 FT_Done_Face：处理相关业务逻辑；调用 FT_List_Find、FT_List_Remove、ft_mem_free、FUN_0001c59c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Done_Face
 // 地址：0x1c618
 // 组件：libfreetype.so.6.11.1

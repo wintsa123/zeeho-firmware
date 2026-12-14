@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 inflate、FUN_0001736c、FUN_00017878，使用字符串 "internal error: inflate stream corrupt"，并访问全局量 LAB_00017a1e，根据条件分支处理。
 // 名称：FUN_000179c4
 // 地址：0x179c4
 // 组件：libz.so.1.2.8

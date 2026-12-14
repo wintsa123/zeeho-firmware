@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、memcmp 的调用。
+// 功能：调整 tty 窗口大小：持 winsize_mutex 比较新窗口尺寸，变化时向前台进程组发送 SIGWINCH，并更新 tty 与对端/ldisc 的 winsize
 // 名称：tty_do_resize
 // 地址：0xc05516f4
 // 组件：Linux

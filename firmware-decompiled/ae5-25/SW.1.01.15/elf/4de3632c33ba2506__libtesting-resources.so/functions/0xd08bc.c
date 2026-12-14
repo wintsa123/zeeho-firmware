@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector 的调用。
+// 功能：调用 vector<EditType> 的析构函数销毁单个对象。
 // 名称：_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>
 // 地址：0xd08bc
 // 组件：libtesting-resources.so

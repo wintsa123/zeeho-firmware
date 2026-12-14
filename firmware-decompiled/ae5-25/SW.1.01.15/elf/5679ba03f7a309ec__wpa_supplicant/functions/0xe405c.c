@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_indextoname、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000204c8、x、FUN_000e3fa2、FUN_000da7ac、strcmp，使用字符串 "[RUNNING]"，并访问全局量 DAT_0015b16d，根据条件分支处理。
 // 名称：FUN_000e405c
 // 地址：0xe405c
 // 组件：wpa_supplicant

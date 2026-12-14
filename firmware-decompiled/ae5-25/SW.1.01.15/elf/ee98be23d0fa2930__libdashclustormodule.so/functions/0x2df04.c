@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：保存 BLE 地址与轮胎地址（各 4 字节，写入 +0x4ac/+0x4b0）并通过 m_signal_sendBLEAddr 发出。
 // 名称：dashclustorModule_setBleAddrTireAddr
 // 地址：0x2df04
 // 组件：libdashclustormodule.so

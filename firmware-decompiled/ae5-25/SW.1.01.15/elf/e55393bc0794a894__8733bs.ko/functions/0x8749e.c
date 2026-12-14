@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_tx_power_idx_title、dump_tx_power_idx_by_path_rs 的调用。
+// 功能：实现 proc_get_tx_power_idx：查询、读取或获取所需数据；调用 dump_tx_power_idx_title、dump_tx_power_idx_by_path_rs，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：proc_get_tx_power_idx
 // 地址：0x8749e
 // 组件：8733bs.ko

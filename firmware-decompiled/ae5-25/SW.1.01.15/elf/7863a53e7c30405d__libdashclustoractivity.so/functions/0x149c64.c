@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback ReInit 中可见请求重绘。
+// 功能：问题反馈页刷新：设置页码、根据上传状态调用 logctrl 对话框，刷新 SystemSet 的反馈状态名称与列表项选中状态并重绘。
 // 名称：ReInit
 // 地址：0x149c64
 // 组件：libdashclustoractivity.so

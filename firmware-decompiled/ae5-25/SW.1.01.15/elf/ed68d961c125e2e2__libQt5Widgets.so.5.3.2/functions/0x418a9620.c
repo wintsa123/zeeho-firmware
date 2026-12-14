@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::alignedRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418b5078、FUN_418b5096、FUN_418b5032、FUN_4187ea64、QStyle::alignedRect，操作全局量 LAB_418a9650，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418a9620
 // 地址：0x418a9620
 // 组件：libQt5Widgets.so.5.3.2

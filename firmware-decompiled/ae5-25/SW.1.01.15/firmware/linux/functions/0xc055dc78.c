@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、mmioset 的调用。
+// 功能：处理 KDGKBENT/KDSKBENT：从用户态拷贝按键请求，遍历 input handler 通过 input_get_keycode/input_set_keycode 查询或改写扫描码映射，再回写用户数据。
 // 名称：vt_do_kbkeycode_ioctl
 // 地址：0xc055dc78
 // 组件：Linux

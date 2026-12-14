@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x8b] == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db24ee、FUN_ram_02db2476、FUN_ram_02db24c6、FUN_ram_02d7d100、FUN_ram_02d7f3c0，使用字符串 "[%s] (%d, %d) stderr_type = 0x%x (SERR_UNSUPP…"，并访问全局量 LAB_ram_02dbc67e，根据条件分支处理。
 // 名称：FUN_ram_02dbc5fa
 // 地址：0x2dbc5fa
 // 组件：eCos

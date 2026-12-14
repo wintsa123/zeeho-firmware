@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fsnotify_parent、fsnotify 的调用。
+// 功能：task_work 回调版本的文件最终释放：与 __fput 相同的清理流程（fsnotify CLOSE、epoll/锁/引用释放、路径 dput/mntput、延迟 RCU 归还）
 // 名称：____fput
 // 地址：0xc0493a14
 // 组件：Linux

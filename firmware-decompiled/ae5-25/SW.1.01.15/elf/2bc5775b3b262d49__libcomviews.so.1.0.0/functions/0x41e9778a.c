@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、internalSet 的调用。
+// 功能：QWeakPointer<QObject> 从裸 QObject* 赋值：获取外部引用计数控制块后调用 internalSet 更新并释放临时对象。
 // 名称：assign<QObject>
 // 地址：0x41e9778a
 // 组件：libcomviews.so.1.0.0

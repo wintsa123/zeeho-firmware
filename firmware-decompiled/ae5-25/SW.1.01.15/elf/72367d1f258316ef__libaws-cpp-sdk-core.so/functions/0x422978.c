@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 HTTP 连接所属的 aws_channel：断言连接非空后从连接->slot 结构返回 channel。
 // 名称：aws_http_connection_get_channel
 // 地址：0x422978
 // 组件：libaws-cpp-sdk-core.so

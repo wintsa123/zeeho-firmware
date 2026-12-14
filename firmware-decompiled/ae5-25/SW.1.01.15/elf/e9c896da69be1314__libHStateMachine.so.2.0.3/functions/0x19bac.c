@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、find 的调用。
+// 功能：实现 setupInitialStateStack：中止执行流程或报告断言失败；调用 HierarchicalStateMachine::SmHandler::setupInitialStateStack、AutoTrace::AutoTrace、find、__assert_fail、end，使用字符串 "SmHandler"，根据条件分支处理，包含循环遍历。
 // 名称：setupInitialStateStack
 // 地址：0x19bac
 // 组件：libHStateMachine.so.2.0.3

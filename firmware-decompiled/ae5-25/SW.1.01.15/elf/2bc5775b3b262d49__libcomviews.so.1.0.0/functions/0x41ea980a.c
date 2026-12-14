@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_Struct_new、QRinput_dup 的调用。
+// 功能：把 QRinput 按容量拆分为多个 QRinput 段组成结构化输入，并插入段头处理段数上限。
 // 名称：QRinput_splitQRinputToStruct
 // 地址：0x41ea980a
 // 组件：libcomviews.so.1.0.0

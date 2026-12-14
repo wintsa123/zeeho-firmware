@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、fb_set_var 的调用。
+// 功能：以强制方式应用新的显示变量：先置 var->activate |= 0x80（FB_ACTIVATE_FORCE），加 console_lock 并置位 fb_info 标志 0x10000（FBINFO_MISC_USEREVENT），调用 fb_set_var 应用参数，随后清除该标志并 console_unlock，返回 fb_set_var 的结果。
 // 名称：activate
 // 地址：0xc054bb1c
 // 组件：Linux

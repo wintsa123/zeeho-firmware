@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、memcpy 的调用。
+// 功能：实现 SP_NVM_Write_Section：设置、写入或发送数据；调用 GL_SemaphoreTake、FUN_00010bf0、memcpy、__android_log_print、FUN_00010c14，使用字符串 "PFC_NVM"，并访问全局量 LAB_00011996，根据条件分支处理。
 // 名称：SP_NVM_Write_Section
 // 地址：0x117e0
 // 组件：libspnvm.so

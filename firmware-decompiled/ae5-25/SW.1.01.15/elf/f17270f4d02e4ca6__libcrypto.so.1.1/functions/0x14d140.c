@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_ucmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_num_bits、BN_ucmp、CRYPTO_malloc、BN_bn2binpad、EVP_sha1，使用字符串 "crypto/srp/srp_lib.c"，并访问全局量 LAB_0014d1dc，根据条件分支处理。
 // 名称：FUN_0014d140
 // 地址：0x14d140
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::VerifyVersion、DescriptorPool::InternalAddGeneratedFile 的调用。
+// 功能：实现 protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto：设置、写入或发送数据；调用 google::protobuf::protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto、internal::VerifyVersion、DescriptorPool::InternalAddGeneratedFile、MessageFactory::InternalRegisterGeneratedFile…
 // 名称：protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto
 // 地址：0x7c040
 // 组件：libprotobuf.so.8.0.0

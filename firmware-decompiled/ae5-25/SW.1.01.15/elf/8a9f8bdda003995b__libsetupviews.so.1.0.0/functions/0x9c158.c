@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exitSig、QObject::deleteLater 的调用。
+// 功能：SetupBongiovi::reutrnBtnClicked：若状态字节 bit0 为 0 则发出 exitSig 并关闭界面、打印退出日志；否则刷新两个模型标签文本、隐藏/显示控件并清除 bit0。
 // 名称：reutrnBtnClicked
 // 地址：0x9c158
 // 组件：libsetupviews.so.1.0.0

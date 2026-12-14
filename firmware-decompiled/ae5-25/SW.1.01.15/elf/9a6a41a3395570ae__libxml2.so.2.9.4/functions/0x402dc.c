@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputGrow、xmlSkipBlankChars 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlParserInputGrow、FUN_00037b98、FUN_00040160、FUN_00036bac、xmlSkipBlankChars，使用字符串 "StartTag: invalid element name "，并访问全局量 LAB_000403ea，根据条件分支处理。
 // 名称：FUN_000402dc
 // 地址：0x402dc
 // 组件：libxml2.so.2.9.4

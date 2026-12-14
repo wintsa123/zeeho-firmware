@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Sp_make_shared_tag::_S_ti 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001827dc、std::_Sp_make_shared_tag::_S_ti，根据条件分支处理，返回处理结果。
 // 名称：FUN_00186a88
 // 地址：0x186a88
 // 组件：libalibabacloud-oss-cpp-sdk.so

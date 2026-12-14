@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02db240e、FUN_ram_02d1adfc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02db21dc、FUN_ram_02e6869e、FUN_ram_02dc920a，使用字符串 "[PE_FILE_GetSupic_OnOff], SubNum = %d "，并访问全局量 LAB_ram_02db60ce，根据条件分支处理。
 // 名称：FUN_ram_02db60aa
 // 地址：0x2db60aa
 // 组件：eCos

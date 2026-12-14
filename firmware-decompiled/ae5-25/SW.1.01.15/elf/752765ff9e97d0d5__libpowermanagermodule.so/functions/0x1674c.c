@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModulePlugin::startup：取插件持有的 PowerManagerModule(this+0x10)，为空返回 -1；否则内联执行 PowerManagerModule::initial 的初始化序列（字段复位、connectSlots、启动状态机、btModuleInit）并返回 0。
 // 名称：startup
 // 地址：0x1674c
 // 组件：libpowermanagermodule.so

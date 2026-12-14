@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_finup 的调用。
+// 功能：digest 非对齐路径：检查算法异步标志，先调用底层 init 回调，再通过 crypto_shash_finup 完成散列。
 // 名称：shash_digest_unaligned
 // 地址：0xc05091a0
 // 组件：Linux

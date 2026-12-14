@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、dst_release 的调用。
+// 功能：为 skb 执行 IPv6 输入路由并挂载目的项，设置 skb 的路由信息。
 // 名称：ip6_route_input
 // 地址：0xc06a63cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、__errno_location 的调用。
+// 功能：从通道消息池申请消息并把解密后的 TLS 数据写入消息
 // 名称：FUN_00468a94
 // 地址：0x468a94
 // 组件：libaws-cpp-sdk-core.so

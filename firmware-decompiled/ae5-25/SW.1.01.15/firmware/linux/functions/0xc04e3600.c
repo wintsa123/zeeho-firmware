@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的轮询路径（fuse_file_poll），调用 software_udf、rb_insert_color、fuse_simple_request。
+// 功能：FUSE poll 实现：空文件立即返回可读写；否则构造 FUSE_POLL 请求，把本文件的 poll 等待项插入等待树并注册 poll_wait，发送到守护进程后解析返回事件并填写 revents。
 // 名称：fuse_file_poll
 // 地址：0xc04e3600
 // 组件：Linux

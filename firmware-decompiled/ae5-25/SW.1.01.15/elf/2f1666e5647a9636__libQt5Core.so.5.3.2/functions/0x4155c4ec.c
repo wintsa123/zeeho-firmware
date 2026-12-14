@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 QProcess::start、FUN_414e5ca0、FUN_414dac86、FUN_4155c45e、QMessageLogger::warning，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：start
 // 地址：0x4155c4ec
 // 组件：libQt5Core.so.5.3.2

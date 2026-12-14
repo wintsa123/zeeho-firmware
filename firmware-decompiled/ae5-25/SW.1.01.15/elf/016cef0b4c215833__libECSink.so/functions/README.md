@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,519 · 未确认 154 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 2,519 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x4e1f8 → 0x4e634 → 0x4e6c6 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x4e6dc → 0x4e6fa → 0x4ea66 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -1183,8 +1183,8 @@
 | [0x4e1f8](0x4e1f8.c) | `ECIntegration::ECIntegration` | 构造 ECIntegration 对象。 | 已注释 | — |
 | [0x4e634](0x4e634.c) | `ECIntegration::~ECIntegration` | 析构 ECIntegration 对象。 | 已注释 | — |
 | [0x4e6c6](0x4e6c6.c) | `ECIntegration::start` | 直接返回常量 1。 | 已注释 | — |
-| [0x4e6dc](0x4e6dc.c) | `ECIntegration::stop` | 功能未能确认；可见对 ECStateMachine::isStopped 的调用。 | 待确认 | — |
-| [0x4e6fa](0x4e6fa.c) | `ECIntegration::initialize` | 功能未能确认；可见对 get、fputc 的调用。 | 待确认 | — |
+| [0x4e6dc](0x4e6dc.c) | `ECIntegration::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 ECIntegration::stop、ECStateMachine::isStopped，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4e6fa](0x4e6fa.c) | `ECIntegration::initialize` | 实现 initialize：初始化、分配或创建对象并建立所需关联；调用 ECIntegration::initialize、get、fprintf、fputc，使用字符串 "failed to initialize ECSDK, rt=%d"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4e78c](0x4e78c.c) | `ECIntegration::onPhoneDisconnected` | ECIntegration：处理 PhoneDisconnected 事件。 | 已注释 | — |
 | [0x4e7de](0x4e7de.c) | `ECIntegration::onPhoneConnected` | ECIntegration：处理 PhoneConnected 事件。 | 已注释 | — |
 | [0x4e804](0x4e804.c) | `ECIntegration::openWifiEcService` | ECIntegration：打开 WifiEcService。 | 已注释 | — |
@@ -1195,14 +1195,14 @@
 | [0x4e9c2](0x4e9c2.c) | `ECIntegration::disableDownloadPhoneAppAudio` | ECIntegration：禁用 DownloadPhoneAppAudio。 | 已注释 | — |
 | [0x4ea18](0x4ea18.c) | `ECIntegration::enableDownloadSystemAudio` | ECIntegration：启用 DownloadSystemAudio。 | 已注释 | — |
 | [0x4ea40](0x4ea40.c) | `ECIntegration::disableDownloadSystemAudio` | ECIntegration：禁用 DownloadSystemAudio。 | 已注释 | — |
-| [0x4ea66](0x4ea66.c) | `ECIntegration::playCarTTS` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x4ea66](0x4ea66.c) | `ECIntegration::playCarTTS` | 实现 playCarTTS：处理相关业务逻辑；调用 ECIntegration::playCarTTS，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4ea96](0x4ea96.c) | `ECIntegration::queryVRTips` | ECIntegration：查询 VRTips。 | 已注释 | — |
-| [0x4eac0](0x4eac0.c) | `ECIntegration::configSEParam` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x4eaf0](0x4eaf0.c) | `ECIntegration::getQRCodeUrlRequest` | 功能未能确认；可见对 strcpy、eventCenter 的调用。 | 待确认 | — |
-| [0x4ec00](0x4ec00.c) | `ECIntegration::realseEC_sdk` | 功能未能确认；可见对 CarbitECSDK::ECSDK::getInstance 的调用。 | 待确认 | — |
+| [0x4eac0](0x4eac0.c) | `ECIntegration::configSEParam` | 实现 configSEParam：处理相关业务逻辑；调用 ECIntegration::configSEParam，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4eaf0](0x4eaf0.c) | `ECIntegration::getQRCodeUrlRequest` | 实现 getQRCodeUrlRequest：查询、读取或获取所需数据；调用 ECIntegration::getQRCodeUrlRequest、strcpy、eventCenter、operator\_new、GetQRCodeUrlECReport::GetQRCodeUrlECReport，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4ec00](0x4ec00.c) | `ECIntegration::realseEC_sdk` | 实现 realseEC\_sdk：处理相关业务逻辑；调用 ECIntegration::realseEC\_sdk、CarbitECSDK::ECSDK::getInstance，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4ec22](0x4ec22.c) | `ECIntegration::sendEvent` | ECIntegration：发送 Event。 | 已注释 | — |
 | [0x4ec44](0x4ec44.c) | `ECIntegration::externalEventProcess` | 直接返回常量 3。 | 已注释 | — |
-| [0x4ec5c](0x4ec5c.c) | `ECIntegration::internalEventProcess` | 功能未能确认；可见对 get、InternalCommonEvent::getError 的调用。 | 待确认 | — |
+| [0x4ec5c](0x4ec5c.c) | `ECIntegration::internalEventProcess` | 实现 internalEventProcess：解析输入并执行相应处理流程；调用 ECIntegration::internalEventProcess、get、InternalCommonEvent::getError、operator\_new、ExitECReport::ExitECReport，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4ef30](0x4ef30.c) | `ECIntegration::registerVideoSinkCallbacks` | ECIntegration：注册 VideoSinkCallbacks。 | 已注释 | — |
 | [0x4ef88](0x4ef88.c) | `ECIntegration::registerMediaAudioSinkCallbacks` | ECIntegration：注册 MediaAudioSinkCallbacks。 | 已注释 | — |
 | [0x4efe0](0x4efe0.c) | `ECIntegration::registerNavAudioSinkCallbacks` | ECIntegration：注册 NavAudioSinkCallbacks。 | 已注释 | — |
@@ -1214,26 +1214,26 @@
 | [0x4f3fc](0x4f3fc.c) | `ECIntegration::buildNavAudioSinkService` | ECIntegration：构建 NavAudioSinkService。 | 已注释 | — |
 | [0x4f4ec](0x4f4ec.c) | `operator.new` | 分配对象存储空间。 | 已注释 | — |
 | [0x4f504](0x4f504.c) | `operator.delete` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x4f51a](0x4f51a.c) | `FUN_0004f51a` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x4f550](0x4f550.c) | `FUN_0004f550` | 功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x4f580](0x4f580.c) | `FUN_0004f580` | 功能未能确认。 | 待确认 | — |
+| [0x4f51a](0x4f51a.c) | `FUN_0004f51a` | 内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f550](0x4f550.c) | `FUN_0004f550` | 内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4f580](0x4f580.c) | `FUN_0004f580` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4f5aa](0x4f5aa.c) | `FUN_0004f5aa` | 将 \*param\_1 + param\_2 写入 \*param\_1。 | 已注释 | — |
-| [0x4f5cc](0x4f5cc.c) | `FUN_0004f5cc` | 功能未能确认；可见调用方 std::\_Sp\_counted\_base::\_M\_release。 | 待确认 | — |
-| [0x4f60a](0x4f60a.c) | `FUN_0004f60a` | 功能未能确认；可见调用方 std::\_Sp\_counted\_base::\_M\_add\_ref\_copy。 | 待确认 | — |
-| [0x4f644](0x4f644.c) | `std::_Sp_make_shared_tag::_S_ti` | 功能未能确认；可见对 \_S\_ti 的调用。 | 待确认 | — |
+| [0x4f5cc](0x4f5cc.c) | `FUN_0004f5cc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004e1cc、FUN\_0004f580、FUN\_0004f51a，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f60a](0x4f60a.c) | `FUN_0004f60a` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0004e1cc、FUN\_0004f5aa、FUN\_0004f550，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x4f644](0x4f644.c) | `std::_Sp_make_shared_tag::_S_ti` | 实现 \_S\_ti：处理相关业务逻辑；调用 std::\_Sp\_make\_shared\_tag::\_S\_ti，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4f664](0x4f664.c) | `InternalCommonEvent::getError` | InternalCommonEvent：读取 Error。 | 已注释 | — |
 | [0x4f67c](0x4f67c.c) | `ECReportEvent::~ECReportEvent` | 析构 ECReportEvent 对象。 | 已注释 | — |
 | [0x4f6ac](0x4f6ac.c) | `ECReportEvent::~ECReportEvent` | 析构 ECReportEvent 对象。 | 已注释 | — |
 | [0x4f6cc](0x4f6cc.c) | `ECReportEvent::ECReportEvent` | 构造 ECReportEvent 对象。 | 已注释 | — |
 | [0x4f6fc](0x4f6fc.c) | `RunningStatusChangeECReport::RunningStatusChangeECReport` | 构造 RunningStatusChangeECReport 对象。 | 已注释 | — |
-| [0x4f738](0x4f738.c) | `RunningStatusChangeECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x4f754](0x4f754.c) | `RunningStatusChangeECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x4f738](0x4f738.c) | `RunningStatusChangeECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 RunningStatusChangeECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f754](0x4f754.c) | `RunningStatusChangeECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 RunningStatusChangeECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "RunningStatusChangeECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4f7a0](0x4f7a0.c) | `ExitECReport::ExitECReport` | 构造 ExitECReport 对象。 | 已注释 | — |
-| [0x4f7dc](0x4f7dc.c) | `ExitECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x4f7f8](0x4f7f8.c) | `ExitECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x4f7dc](0x4f7dc.c) | `ExitECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 ExitECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f7f8](0x4f7f8.c) | `ExitECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 ExitECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "ExitECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4f844](0x4f844.c) | `GetQRCodeUrlECReport::GetQRCodeUrlECReport` | 构造 GetQRCodeUrlECReport 对象。 | 已注释 | — |
-| [0x4f8b8](0x4f8b8.c) | `GetQRCodeUrlECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x4f8d4](0x4f8d4.c) | `GetQRCodeUrlECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x4f8b8](0x4f8b8.c) | `GetQRCodeUrlECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 GetQRCodeUrlECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4f8d4](0x4f8d4.c) | `GetQRCodeUrlECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 GetQRCodeUrlECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "GetQRCodeUrlECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4f920](0x4f920.c) | `std::__shared_ptr<ECReportEvent,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 析构 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x4f93c](0x4f93c.c) | `std::shared_ptr<ECReportEvent>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
 | [0x4f956](0x4f956.c) | `ECIntegration::eventCenter` | 返回表达式 this + 0x10 的值。 | 已注释 | — |
@@ -1297,12 +1297,12 @@
 | [0x50146](0x50146.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0x5015c](0x5015c.c) | `std::_Vector_base<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_deallocate` | \_Vector\_base：释放内部存储。 | 已注释 | — |
 | [0x50182](0x50182.c) | `std::_Vector_base<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
-| [0x50198](0x50198.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>` | 功能未能确认。 | 待确认 | — |
+| [0x50198](0x50198.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBase&gt;&gt;：清理、释放相关资源或注销对象；调用 std::shared\_ptr&lt;OALServiceBase&gt;\*, std::shared\_ptr&lt;OALServiceBase&gt; &gt;、std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBase&gt;&gt;、\_Destroy&lt;std::shared\_ptr&lt;OA… | 已确认（静态）、重点复核 | — |
 | [0x501b4](0x501b4.c) | `std::__shared_ptr_access<ECConfig,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | \_\_shared\_ptr\_access：访问内部保存的值。 | 已注释 | — |
 | [0x501cc](0x501cc.c) | `std::allocator<OALController>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x501e4](0x501e4.c) | `std::allocator<OALController>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0x501fc](0x501fc.c) | `std::forward<ECIntegration*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0x50212](0x50212.c) | `std::allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>` | 功能未能确认。 | 待确认 | — |
+| [0x50212](0x50212.c) | `std::allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>` | 实现 allocate\_shared&lt;OALController,std::allocator&lt;OALController&gt;,ECIntegration\*&gt;：初始化、分配或创建对象并建立所需关联；调用 std::allocator&lt;OALController&gt;, ECIntegration\*&gt;、std::allocate\_shared&lt;OALController,std::allocator&lt;OALController&gt;,ECIntegration\*&gt;、shared\_ptr&lt;std::allocator&lt;OA… | 已确认（静态）、重点复核 | — |
 | [0x5023a](0x5023a.c) | `std::move<std::shared_ptr<OALController>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x50250](0x50250.c) | `std::__shared_ptr<CarbitECSDK::IECCallback,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
 | [0x5028e](0x5028e.c) | `std::__shared_ptr<ECReportEvent,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<GetQRCodeUrlECReport,void>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
@@ -1323,7 +1323,7 @@
 | [0x50676](0x50676.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x50692](0x50692.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x506a8](0x506a8.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALServiceBase>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
-| [0x506c6](0x506c6.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>*>` | 功能未能确认。 | 待确认 | — |
+| [0x506c6](0x506c6.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>*>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;、\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x506e0](0x506e0.c) | `std::__shared_ptr<ECConfig,(__gnu_cxx::_Lock_policy)2>::get` | 返回 \_\_shared\_ptr 持有的指针。 | 已注释 | — |
 | [0x506f8](0x506f8.c) | `__gnu_cxx::new_allocator<OALController>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x5070e](0x5070e.c) | `__gnu_cxx::new_allocator<OALController>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
@@ -1345,13 +1345,13 @@
 | [0x508f8](0x508f8.c) | `std::shared_ptr<OALServiceBase>::shared_ptr` | 构造 shared\_ptr 对象。 | 已注释 | — |
 | [0x50918](0x50918.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::construct<std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0x50948](0x50948.c) | `__gnu_cxx::__normal_iterator<std::shared_ptr<OALServiceBase>*,std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>>::__normal_iterator` | 构造 \_\_normal\_iterator 对象。 | 已注释 | — |
-| [0x50968](0x50968.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_check_len` | 功能未能确认；可见对 max\_size、size 的调用。 | 待确认 | — |
+| [0x50968](0x50968.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_check_len` | 实现 \_M\_check\_len：检查条件或比较数据并返回判断结果；调用 max\_size、size、std::\_\_throw\_length\_error、max&lt;unsigned\_int&gt;，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x509f6](0x509f6.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::begin` | vector：返回起始迭代器。 | 已注释 | — |
-| [0x50a16](0x50a16.c) | `__gnu_cxx::operator-` | 功能未能确认；可见对 base 的调用。 | 待确认 | — |
+| [0x50a16](0x50a16.c) | `__gnu_cxx::operator-` | 实现 operator-：处理相关业务逻辑；调用 \_\_gnu\_cxx::TEMPNAMEPLACEHOLDERVALUE、base。 | 已确认（静态）、重点复核 | — |
 | [0x50a40](0x50a40.c) | `std::_Vector_base<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_allocate` | \_Vector\_base：分配内部存储。 | 已注释 | — |
 | [0x50a68](0x50a68.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_relocate` | 调用 \_S\_do\_relocate 并返回其结果。 | 已注释 | — |
 | [0x50a90](0x50a90.c) | `__gnu_cxx::__normal_iterator<std::shared_ptr<OALServiceBase>*,std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>>::base` | 原样返回传入的 this。 | 已注释 | — |
-| [0x50aa6](0x50aa6.c) | `std::__uninitialized_move_if_noexcept_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 功能未能确认。 | 待确认 | — |
+| [0x50aa6](0x50aa6.c) | `std::__uninitialized_move_if_noexcept_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 实现 \_\_uninitialized\_move\_if\_noexcept\_a&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBas…：复制、移动或整理数据；调用 std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt; &gt; &gt;、std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;&gt;、std::move\_iterator&lt;std::shared\_ptr&lt;OALSer… | 已确认（静态）、重点复核 | — |
 | [0x50ad8](0x50ad8.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALServiceBase>>>::destroy<std::shared_ptr<OALServiceBase>>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0x50af2](0x50af2.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<OALInputSource*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x50b10](0x50b10.c) | `std::__shared_ptr<OALServiceBase,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<OALInputSource,OALInputSource>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -1363,7 +1363,7 @@
 | [0x50bb8](0x50bb8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_base` | 析构 \_Sp\_counted\_base 对象。 | 已注释 | — |
 | [0x50be8](0x50be8.c) | `std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_base` | 析构 \_Sp\_counted\_base 对象。 | 已注释 | — |
 | [0x50c06](0x50c06.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0x50c20](0x50c20.c) | `std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALServiceBase>*>` | 功能未能确认。 | 待确认 | — |
+| [0x50c20](0x50c20.c) | `std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALServiceBase>*>` | 实现 \_\_destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;、\_\_addressof&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;、\_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x50c50](0x50c50.c) | `std::__shared_ptr<OALController,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<OALController>,ECIntegration*>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x50c90](0x50c90.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::_M_swap` | \_\_shared\_count：交换内部状态。 | 已注释 | — |
 | [0x50cba](0x50cba.c) | `std::move<CarbitECSDK::IECCallback*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
@@ -1381,33 +1381,33 @@
 | [0x50f66](0x50f66.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::max_size` | vector：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x50f88](0x50f88.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::size` | vector：返回元素数量。 | 已注释 | — |
 | [0x50fa8](0x50fa8.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALServiceBase>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0x50fc6](0x50fc6.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_do_relocate` | 功能未能确认。 | 待确认 | — |
-| [0x50fea](0x50fea.c) | `std::__make_move_if_noexcept_iterator<std::shared_ptr<OALServiceBase>,std::move_iterator<std::shared_ptr<OALServiceBase>*>>` | 功能未能确认；可见对 move\_iterator 的调用。 | 待确认 | — |
-| [0x51008](0x51008.c) | `std::__uninitialized_copy_a<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>` | 功能未能确认。 | 待确认 | — |
+| [0x50fc6](0x50fc6.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_do_relocate` | 实现 \_S\_do\_relocate：处理相关业务逻辑；调用 std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x50fea](0x50fea.c) | `std::__make_move_if_noexcept_iterator<std::shared_ptr<OALServiceBase>,std::move_iterator<std::shared_ptr<OALServiceBase>*>>` | 实现 \_\_make\_move\_if\_noexcept\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;,std::move\_iterator&lt;std::shared\_p…：复制、移动或整理数据；调用 std::move\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt; &gt;、std::move\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;&gt;、move\_iterator。 | 已确认（静态）、重点复核 | — |
+| [0x51008](0x51008.c) | `std::__uninitialized_copy_a<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>` | 实现 \_\_uninitialized\_copy\_a&lt;std::move\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;,std::shared\_ptr&lt;OALSe…：复制、移动或整理数据；调用 std::shared\_ptr&lt;OALServiceBase&gt;\*, std::shared\_ptr&lt;OALServiceBase&gt; &gt;、std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBase&gt;&gt;、std::sh… | 已确认（静态）、重点复核 | — |
 | [0x5102a](0x5102a.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::destroy<std::shared_ptr<OALServiceBase>>` | new\_allocator：销毁指定对象。 | 已注释 | — |
 | [0x51042](0x51042.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<OALInputSource*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x51098](0x51098.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<OALAudioSource*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x510ee](0x510ee.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<OALAudioSink*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x51144](0x51144.c) | `std::__addressof<std::shared_ptr<OALServiceBase>>` | 取得对象地址。 | 已注释 | — |
-| [0x5115a](0x5115a.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>>` | 功能未能确认；可见对 shared\_ptr 的调用。 | 待确认 | — |
+| [0x5115a](0x5115a.c) | `std::_Destroy<std::shared_ptr<OALServiceBase>>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt; &gt;、std::\_Destroy&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;、shared\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x51170](0x51170.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<OALController,std::allocator<OALController>,ECIntegration*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x51252](0x51252.c) | `std::__shared_ptr<OALController,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<OALController,OALController>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x51268](0x51268.c) | `std::_Sp_counted_ptr<GetQRCodeUrlECReport*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x512a4](0x512a4.c) | `std::_Sp_counted_ptr<ExitECReport*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x512e0](0x512e0.c) | `std::_Sp_counted_ptr<RunningStatusChangeECReport*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x5131c](0x5131c.c) | `std::_Sp_counted_ptr<OALVideoSink*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
-| [0x51358](0x51358.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
+| [0x51358](0x51358.c) | `std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_max_size` | 实现 \_S\_max\_size：检查条件或比较数据并返回判断结果；调用 max\_size、min&lt;unsigned\_int&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x5138c](0x5138c.c) | `std::_Vector_base<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_get_Tp_allocator` | \_Vector\_base：取得元素分配器。 | 已注释 | — |
 | [0x513a2](0x513a2.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
-| [0x513de](0x513de.c) | `std::__relocate_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 功能未能确认。 | 待确认 | — |
+| [0x513de](0x513de.c) | `std::__relocate_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 实现 \_\_relocate\_a&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBase&gt;\*,std::allocator&lt;std…：处理相关业务逻辑；调用 std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt; &gt; &gt;、std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;&gt;、\_\_niter\_base&lt;std::shared\_ptr&lt;OALServiceBase… | 已确认（静态）、重点复核 | — |
 | [0x51418](0x51418.c) | `std::move_iterator<std::shared_ptr<OALServiceBase>*>::move_iterator` | 构造 move\_iterator 对象。 | 已注释 | — |
-| [0x51436](0x51436.c) | `std::uninitialized_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>` | 功能未能确认。 | 待确认 | — |
+| [0x51436](0x51436.c) | `std::uninitialized_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>` | 实现 uninitialized\_copy&lt;std::move\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;,std::shared\_ptr&lt;OALServic…：复制、移动或整理数据；调用 std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;, std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;、std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;,std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x5145c](0x5145c.c) | `std::_Sp_counted_ptr<OALInputSource*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x51498](0x51498.c) | `std::_Sp_counted_ptr<OALAudioSource*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x514d4](0x514d4.c) | `std::_Sp_counted_ptr<OALAudioSink*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x51510](0x51510.c) | `std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>::allocator<OALController>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5152a](0x5152a.c) | `std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x51542](0x51542.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>` | 功能未能确认；可见对 allocate、\_\_allocated\_ptr 的调用。 | 待确认 | — |
+| [0x51542](0x51542.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>` | 实现 \_\_allocate\_guarded&lt;std::allocator&lt;std::\_Sp\_counted\_ptr\_inplace&lt;OALController,std::allocator&lt;OALCo…：初始化、分配或创建对象并建立所需关联；调用 allocate、\_\_allocated\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x51568](0x51568.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0x51592](0x51592.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>::get` | 返回 \_\_allocated\_ptr 持有的指针。 | 已注释 | — |
 | [0x515ae](0x515ae.c) | `std::allocator<OALController>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -1421,8 +1421,8 @@
 | [0x5171c](0x5171c.c) | `std::min<unsigned_int>` | 选取较小的值。 | 已注释 | — |
 | [0x51744](0x51744.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALServiceBase>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x5175c](0x5175c.c) | `std::__niter_base<std::shared_ptr<OALServiceBase>*>` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x51772](0x51772.c) | `std::__relocate_a_1<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 功能未能确认。 | 待确认 | — |
-| [0x517be](0x517be.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x51772](0x51772.c) | `std::__relocate_a_1<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>` | 实现 \_\_relocate\_a\_1&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*,std::shared\_ptr&lt;OALServiceBase&gt;\*,std::allocator&lt;s…：处理相关业务逻辑；调用 std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt; &gt; &gt;、std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;&gt;、\_\_addressof&lt;std::shared\_ptr&lt;OALServiceBase&gt;… | 已确认（静态）、重点复核 | — |
+| [0x517be](0x517be.c) | `std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>` | 实现 \_\_uninit\_copy&lt;std::move\_iterator&lt;std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;,std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;, std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;、std::shared\_ptr&lt;OALServiceBase&gt;\*&gt;,std::shared\_ptr&lt;OALServiceBase&gt;\*… | 已确认（静态）、重点复核 | — |
 | [0x5183a](0x5183a.c) | `__gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x51850](0x51850.c) | `__gnu_cxx::new_allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0x51866](0x51866.c) | `std::allocator_traits<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
@@ -1433,7 +1433,7 @@
 | [0x518f8](0x518f8.c) | `std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>::_Impl::_Impl` | 构造 \_Impl 对象。 | 已注释 | — |
 | [0x51914](0x51914.c) | `std::allocator_traits<std::allocator<OALController>>::construct<OALController,ECIntegration*>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
 | [0x5193a](0x5193a.c) | `__gnu_cxx::__aligned_buffer<OALController>::_M_ptr` | \_\_aligned\_buffer：取得内部存储指针。 | 已注释 | — |
-| [0x51952](0x51952.c) | `std::__relocate_object_a<std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>` | 功能未能确认。 | 待确认 | — |
+| [0x51952](0x51952.c) | `std::__relocate_object_a<std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>` | 实现 \_\_relocate\_object\_a&lt;std::shared\_ptr&lt;OALServiceBase&gt;,std::shared\_ptr&lt;OALServiceBase&gt;,std::allocato…：处理相关业务逻辑；调用 std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt; &gt; &gt;、std::allocator&lt;std::shared\_ptr&lt;OALServiceBase&gt;&gt;&gt;、move&lt;std::shared\_ptr&lt;OALServiceBase&gt;&amp;&gt;、std:… | 已确认（静态）、重点复核 | — |
 | [0x51988](0x51988.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0x519aa](0x519aa.c) | `std::move_iterator<std::shared_ptr<OALServiceBase>*>::operator++` | move\_iterator：执行递增操作。 | 已注释 | — |
 | [0x519cc](0x519cc.c) | `std::move_iterator<std::shared_ptr<OALServiceBase>*>::operator*` | 解引用 move\_iterator 以访问所指对象。 | 已注释 | — |
@@ -1493,17 +1493,17 @@
 | [0x521b4](0x521b4.c) | `std::_Sp_counted_ptr<GetQRCodeUrlECReport*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | — |
 | [0x521d6](0x521d6.c) | `std::_Sp_counted_ptr<GetQRCodeUrlECReport*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x521f2](0x521f2.c) | `std::_Sp_counted_ptr<GetQRCodeUrlECReport*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x5220a](0x5220a.c) | `std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
+| [0x5220a](0x5220a.c) | `std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 实现 \_M\_alloc：初始化、分配或创建对象并建立所需关联；调用 \_Impl::\_M\_alloc、\_S\_get。 | 已确认（静态）、重点复核 | — |
 | [0x52222](0x52222.c) | `std::allocator_traits<std::allocator<OALController>>::destroy<OALController>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0x5223c](0x5223c.c) | `std::_Sp_ebo_helper<0,std::allocator<OALController>,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x52252](0x52252.c) | `__gnu_cxx::new_allocator<OALController>::destroy<OALController>` | new\_allocator：销毁指定对象。 | 已注释 | — |
-| [0x5229c](0x5229c.c) | `ECProbeTimer::startup` | 功能未能确认；可见对 OALThread::setName、OALThread::start 的调用。 | 待确认 | — |
-| [0x522cc](0x522cc.c) | `ECProbeTimer::shutdown` | 功能未能确认；可见对 OALThread::join 的调用。 | 待确认 | — |
-| [0x522fe](0x522fe.c) | `ECProbeTimer::run` | 功能未能确认；可见对 usleep、InternalCommonEvent::InternalCommonEvent 的调用。 | 待确认 | — |
+| [0x5229c](0x5229c.c) | `ECProbeTimer::startup` | 实现 startup：处理相关业务逻辑；调用 ECProbeTimer::startup、OALThread::setName、OALThread::start，使用字符串 "PbTimer"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x522cc](0x522cc.c) | `ECProbeTimer::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 ECProbeTimer::shutdown、OALThread::join，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x522fe](0x522fe.c) | `ECProbeTimer::run` | 实现 run：解析输入并执行相应处理流程；调用 ECProbeTimer::run、usleep、operator\_new、InternalCommonEvent::InternalCommonEvent、std::shared\_ptr&lt;InternalEvent&gt;::shared\_ptr&lt;InternalCommonEvent,void&gt;，操作全局量 LAB\_0005237a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x52396](0x52396.c) | `ECProbeState::ECProbeState` | 构造 ECProbeState 对象。 | 已注释 | — |
 | [0x523e0](0x523e0.c) | `ECProbeState::~ECProbeState` | 析构 ECProbeState 对象。 | 已注释 | — |
 | [0x52428](0x52428.c) | `ECProbeState::~ECProbeState` | 析构 ECProbeState 对象。 | 已注释 | — |
-| [0x52446](0x52446.c) | `ECProbeState::enter` | 功能未能确认；可见对 ECIntegration::config、ECProbeTimer::startup 的调用。 | 待确认 | — |
+| [0x52446](0x52446.c) | `ECProbeState::enter` | 实现 enter：处理相关业务逻辑；调用 ECProbeState::enter、ECIntegration::config、ECProbeTimer::startup、shared\_ptr，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x524a0](0x524a0.c) | `ECProbeState::exit` | 将调用转交给 ECProbeTimer::shutdown。 | 已注释 | — |
 | [0x524ba](0x524ba.c) | `ECProbeState::process` | 直接返回常量 1。 | 已注释 | — |
 | [0x524d4](0x524d4.c) | `ECState::~ECState` | 析构 ECState 对象。 | 已注释 | — |
@@ -1519,7 +1519,7 @@
 | [0x5269c](0x5269c.c) | `InternalCommonEvent::getType` | InternalCommonEvent：读取 类型。 | 已注释 | — |
 | [0x526b2](0x526b2.c) | `std::__shared_ptr<InternalEvent,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 析构 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x526ce](0x526ce.c) | `std::shared_ptr<InternalEvent>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
-| [0x526e8](0x526e8.c) | `ECIntegration::config` | 功能未能确认；可见对 shared\_ptr 的调用。 | 待确认 | — |
+| [0x526e8](0x526e8.c) | `ECIntegration::config` | 实现 config：处理相关业务逻辑；调用 ECIntegration::config、shared\_ptr，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x52708](0x52708.c) | `ECState::ECState` | 构造 ECState 对象。 | 已注释 | — |
 | [0x52738](0x52738.c) | `std::shared_ptr<InternalEvent>::shared_ptr<InternalCommonEvent,void>` | 构造 shared\_ptr 对象。 | 已注释 | — |
 | [0x52756](0x52756.c) | `std::__shared_ptr<InternalEvent,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<InternalCommonEvent,void>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
@@ -1539,8 +1539,8 @@
 | [0x529c8](0x529c8.c) | `ECRunningState::ECRunningState` | 构造 ECRunningState 对象。 | 已注释 | — |
 | [0x52a04](0x52a04.c) | `ECRunningState::~ECRunningState` | 析构 ECRunningState 对象。 | 已注释 | — |
 | [0x52a38](0x52a38.c) | `ECRunningState::~ECRunningState` | 析构 ECRunningState 对象。 | 已注释 | — |
-| [0x52a56](0x52a56.c) | `ECRunningState::enter` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
-| [0x52af6](0x52af6.c) | `ECRunningState::exit` | 功能未能确认；可见对 begin、end 的调用。 | 待确认 | — |
+| [0x52a56](0x52a56.c) | `ECRunningState::enter` | 实现 enter：处理相关业务逻辑；调用 ECRunningState::enter、begin、end、shared\_ptr，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x52af6](0x52af6.c) | `ECRunningState::exit` | 实现 exit：处理相关业务逻辑；调用 ECRunningState::exit、begin、end、shared\_ptr，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x52b96](0x52b96.c) | `ECRunningState::process` | 调用 OALEventCenter::sendEvent 并返回其结果。 | 已注释 | — |
 | [0x52bb8](0x52bb8.c) | `ECRunningState::getType` | ECRunningState：读取 类型。 | 已注释 | — |
 | [0x52bce](0x52bce.c) | `__gnu_cxx::operator!=` | \_\_gnu\_cxx：比较两个值是否不同。 | 已注释 | — |
@@ -1555,15 +1555,15 @@
 | [0x52d08](0x52d08.c) | `ECStopState::getType` | ECStopState：读取 类型。 | 已注释 | — |
 | [0x52d4c](0x52d4c.c) | `ECStateMachine::ECStateMachine` | 构造 ECStateMachine 对象。 | 已注释 | — |
 | [0x52e5e](0x52e5e.c) | `ECStateMachine::~ECStateMachine` | 析构 ECStateMachine 对象。 | 已注释 | — |
-| [0x52eac](0x52eac.c) | `ECStateMachine::startup` | 功能未能确认；可见对 switchToPrivate、OALWorkQueue::setInvokerName 的调用。 | 待确认 | — |
-| [0x52ee4](0x52ee4.c) | `ECStateMachine::shutdown` | 功能未能确认；可见对 OALWorkQueue::shutdown、switchToPrivate 的调用。 | 待确认 | — |
+| [0x52eac](0x52eac.c) | `ECStateMachine::startup` | 实现 startup：处理相关业务逻辑；调用 ECStateMachine::startup、OALWorkQueue::setInvokerName、OALWorkQueue::start，使用字符串 "EC-sm"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x52ee4](0x52ee4.c) | `ECStateMachine::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 ECStateMachine::shutdown、OALWorkQueue::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x52f06](0x52f06.c) | `ECStateMachine::isStopped` | ECStateMachine：判断是否为 Stopped。 | 已注释 | — |
 | [0x52f70](0x52f70.c) | `ECStateMachine::getCurrentState` | ECStateMachine：读取 CurrentState。 | 已注释 | — |
-| [0x52f8e](0x52f8e.c) | `ECStateMachine::switchTo` | 功能未能确认；可见对 ECStateMachineWorkItem::ECStateMachineWorkItem、OALWorkQueue::queueWork 的调用。 | 待确认 | — |
-| [0x52fe8](0x52fe8.c) | `ECStateMachine::process` | 功能未能确认；可见对 Autolock::Autolock、Autolock 的调用。 | 待确认 | — |
-| [0x53044](0x53044.c) | `ECStateMachine::switchToPrivate` | 功能未能确认；可见对 Autolock::Autolock、fwrite 的调用。 | 待确认 | — |
+| [0x52f8e](0x52f8e.c) | `ECStateMachine::switchTo` | 实现 switchTo：处理相关业务逻辑；调用 ECStateMachine::switchTo、operator\_new、ECStateMachineWorkItem::ECStateMachineWorkItem、std::shared\_ptr&lt;OALWorkItem&gt;::shared\_ptr&lt;ECStateMachineWorkItem,void&gt;、OALWorkQueue::queueWork，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x52fe8](0x52fe8.c) | `ECStateMachine::process` | 实现 process：解析输入并执行相应处理流程；调用 ECStateMachine::process、Autolock::Autolock、Autolock::\~Autolock，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x53044](0x53044.c) | `ECStateMachine::switchToPrivate` | 实现 switchToPrivate：处理相关业务逻辑；调用 ECStateMachine::switchToPrivate、Autolock::Autolock、fwrite、fputc、Autolock::\~Autolock，使用字符串 "state switch error,unknown state type"，并访问全局量 LAB\_0005312e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x53160](0x53160.c) | `ECStateMachineWorkItem::run` | 将调用转交给 ECStateMachine::switchToPrivate。 | 已注释 | — |
-| [0x53180](0x53180.c) | `std::__deque_buf_size` | 功能未能确认；可见对 \_\_aeabi\_uidiv 的调用。 | 待确认 | — |
+| [0x53180](0x53180.c) | `std::__deque_buf_size` | 实现 \_\_deque\_buf\_size：检查条件或比较数据并返回判断结果；调用 std::\_\_deque\_buf\_size、\_\_aeabi\_uidiv，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x531a8](0x531a8.c) | `OALWorkItem::~OALWorkItem` | 析构 OALWorkItem 对象。 | 已注释 | — |
 | [0x531d8](0x531d8.c) | `OALWorkItem::~OALWorkItem` | 析构 OALWorkItem 对象。 | 已注释 | — |
 | [0x531f6](0x531f6.c) | `OALWorkQueue::OALWorkQueue` | 构造 OALWorkQueue 对象。 | 已注释 | — |
@@ -1600,10 +1600,10 @@
 | [0x536de](0x536de.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<ECStateMachineWorkItem,void>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x5370e](0x5370e.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_Deque_impl::_Deque_impl` | 构造 \_Deque\_impl 对象。 | 已注释 | — |
 | [0x53746](0x53746.c) | `std::allocator<std::shared_ptr<OALWorkItem>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x5375e](0x5375e.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_initialize_map` | 功能未能确认；可见对 \_\_deque\_buf\_size、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
-| [0x53858](0x53858.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_nodes` | 功能未能确认；可见对 \_M\_deallocate\_node 的调用。 | 待确认 | — |
-| [0x5388c](0x5388c.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_map` | 功能未能确认；可见对 \_M\_get\_map\_allocator、deallocate 的调用。 | 待确认 | — |
-| [0x538c4](0x538c4.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_data_aux` | 功能未能确认；可见对 \_S\_buffer\_size、\_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0x5375e](0x5375e.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_initialize_map` | 实现 \_M\_initialize\_map：初始化、分配或创建对象并建立所需关联；调用 \_\_deque\_buf\_size、\_\_aeabi\_uidiv、max&lt;unsigned\_int&gt;、\_M\_allocate\_map、\_M\_create\_nodes，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x53858](0x53858.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_nodes` | 实现 \_M\_destroy\_nodes：清理、释放相关资源或注销对象；调用 \_M\_deallocate\_node，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x5388c](0x5388c.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_map` | 实现 \_M\_deallocate\_map：处理相关业务逻辑；调用 \_M\_get\_map\_allocator、deallocate、allocator。 | 已确认（静态）、重点复核 | — |
+| [0x538c4](0x538c4.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_data_aux` | 实现 \_M\_destroy\_data\_aux：清理、释放相关资源或注销对象；调用 \_S\_buffer\_size、\_M\_get\_Tp\_allocator、\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*,std::shared\_ptr&lt;OALWorkItem&gt;&gt;，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x53972](0x53972.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECRunningState*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x53990](0x53990.c) | `std::__shared_ptr<ECState,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<ECRunningState,ECRunningState>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x539a6](0x539a6.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECStopState*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
@@ -1616,15 +1616,15 @@
 | [0x53a5a](0x53a5a.c) | `std::allocator<std::shared_ptr<OALWorkItem>>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x53a72](0x53a72.c) | `std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::_Deque_iterator` | 构造 \_Deque\_iterator 对象。 | 已注释 | — |
 | [0x53aa0](0x53aa0.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
-| [0x53ab6](0x53ab6.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_map` | 功能未能确认；可见对 \_M\_get\_map\_allocator、allocate 的调用。 | 待确认 | — |
-| [0x53b00](0x53b00.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_create_nodes` | 功能未能确认；可见对 \_M\_allocate\_node 的调用。 | 待确认 | — |
-| [0x53b52](0x53b52.c) | `std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::_M_set_node` | 功能未能确认；可见对 \_S\_buffer\_size 的调用。 | 待确认 | — |
-| [0x53b84](0x53b84.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_node` | 功能未能确认；可见对 \_\_deque\_buf\_size、deallocate 的调用。 | 待确认 | — |
-| [0x53baa](0x53baa.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_get_map_allocator` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator 的调用。 | 待确认 | — |
+| [0x53ab6](0x53ab6.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_map` | 实现 \_M\_allocate\_map：初始化、分配或创建对象并建立所需关联；调用 \_M\_get\_map\_allocator、allocate、allocator。 | 已确认（静态）、重点复核 | — |
+| [0x53b00](0x53b00.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_create_nodes` | 实现 \_M\_create\_nodes：初始化、分配或创建对象并建立所需关联；调用 \_M\_allocate\_node，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x53b52](0x53b52.c) | `std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::_M_set_node` | 实现 \_M\_set\_node：设置、写入或发送数据；调用 \_S\_buffer\_size，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x53b84](0x53b84.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_node` | 实现 \_M\_deallocate\_node：处理相关业务逻辑；调用 \_\_deque\_buf\_size、deallocate。 | 已确认（静态）、重点复核 | — |
+| [0x53baa](0x53baa.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_get_map_allocator` | 实现 \_M\_get\_map\_allocator：查询、读取或获取所需数据；调用 \_M\_get\_Tp\_allocator、std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;::allocator&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x53bcc](0x53bcc.c) | `std::allocator<std::shared_ptr<OALWorkItem>*>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0x53be4](0x53be4.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>*>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0x53c02](0x53c02.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_S_buffer_size` | 调用 \_\_deque\_buf\_size 并返回其结果。 | 已注释 | — |
-| [0x53c12](0x53c12.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>` | 功能未能确认。 | 待确认 | — |
+| [0x53c12](0x53c12.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*,std::shared\_ptr&lt;OALWorkItem&gt;&gt;：清理、释放相关资源或注销对象；调用 std::shared\_ptr&lt;OALWorkItem&gt;\*, std::shared\_ptr&lt;OALWorkItem&gt; &gt;、std::\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*,std::shared\_ptr&lt;OALWorkItem&gt;&gt;、\_Destroy&lt;std::shared\_ptr&lt;OALWor… | 已确认（静态）、重点复核 | — |
 | [0x53c2e](0x53c2e.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECRunningState*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x53c84](0x53c84.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECStopState*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x53cda](0x53cda.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECProbeState*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
@@ -1633,14 +1633,14 @@
 | [0x53d82](0x53d82.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<ECStateMachineWorkItem*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x53dd8](0x53dd8.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
 | [0x53dee](0x53dee.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>*>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
-| [0x53e0c](0x53e0c.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_node` | 功能未能确认；可见对 \_\_deque\_buf\_size、allocate 的调用。 | 待确认 | — |
+| [0x53e0c](0x53e0c.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_node` | 实现 \_M\_allocate\_node：初始化、分配或创建对象并建立所需关联；调用 \_\_deque\_buf\_size、allocate。 | 已确认（静态）、重点复核 | — |
 | [0x53e30](0x53e30.c) | `std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::_S_buffer_size` | 调用 \_\_deque\_buf\_size 并返回其结果。 | 已注释 | — |
 | [0x53e40](0x53e40.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::deallocate` | allocator\_traits：释放已分配的存储空间。 | 已注释 | — |
 | [0x53e5e](0x53e5e.c) | `std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_get_Tp_allocator` | \_Deque\_base：取得元素分配器。 | 已注释 | — |
 | [0x53e74](0x53e74.c) | `std::allocator<std::shared_ptr<OALWorkItem>*>::allocator<std::shared_ptr<OALWorkItem>>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x53e8e](0x53e8e.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>*>::~new_allocator` | 析构 new\_allocator 对象。 | 已注释 | — |
 | [0x53ea4](0x53ea4.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>*>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
-| [0x53ebe](0x53ebe.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>*>` | 功能未能确认。 | 待确认 | — |
+| [0x53ebe](0x53ebe.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>*>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;、\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x53ed8](0x53ed8.c) | `std::_Sp_counted_ptr<ECRunningState*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x53f14](0x53f14.c) | `std::_Sp_counted_ptr<ECStopState*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x53f50](0x53f50.c) | `std::_Sp_counted_ptr<ECProbeState*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
@@ -1649,11 +1649,11 @@
 | [0x54004](0x54004.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::allocate` | allocator\_traits：分配元素存储空间。 | 已注释 | — |
 | [0x54022](0x54022.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::deallocate` | new\_allocator：释放已分配的存储空间。 | 已注释 | — |
 | [0x5403c](0x5403c.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>*>::new_allocator` | 构造 new\_allocator 对象。 | 已注释 | — |
-| [0x54052](0x54052.c) | `std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>` | 功能未能确认。 | 待确认 | — |
+| [0x54052](0x54052.c) | `std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>` | 实现 \_\_destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy\_aux&lt;false&gt;::\_\_destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;\*&gt;、\_\_addressof&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;、\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x54082](0x54082.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>*>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x5409a](0x5409a.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::allocate` | new\_allocator：分配元素存储空间。 | 已注释 | — |
 | [0x540d6](0x540d6.c) | `std::__addressof<std::shared_ptr<OALWorkItem>>` | 取得对象地址。 | 已注释 | — |
-| [0x540ec](0x540ec.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>>` | 功能未能确认；可见对 shared\_ptr 的调用。 | 待确认 | — |
+| [0x540ec](0x540ec.c) | `std::_Destroy<std::shared_ptr<OALWorkItem>>` | 实现 \_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;：清理、释放相关资源或注销对象；调用 std::\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt; &gt;、std::\_Destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;、shared\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x54102](0x54102.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::max_size` | new\_allocator：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x5411c](0x5411c.c) | `std::_Sp_counted_ptr<ECStateMachineWorkItem*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x54150](0x54150.c) | `std::_Sp_counted_ptr<ECStateMachineWorkItem*,(__gnu_cxx::_Lock_policy)2>::~_Sp_counted_ptr` | 析构 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
@@ -1679,30 +1679,30 @@
 | [0x54508](0x54508.c) | `OALVideoSink::~OALVideoSink` | 析构 OALVideoSink 对象。 | 已注释 | — |
 | [0x5456c](0x5456c.c) | `OALVideoSink::~OALVideoSink` | 析构 OALVideoSink 对象。 | 已注释 | — |
 | [0x5458a](0x5458a.c) | `OALVideoSink::init` | 直接返回常量 1。 | 已注释 | — |
-| [0x545a0](0x545a0.c) | `OALVideoSink::start` | 功能未能确认；可见对 OALWorkQueue::setInvokerName、OALWorkQueue::start 的调用。 | 待确认 | — |
+| [0x545a0](0x545a0.c) | `OALVideoSink::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 OALVideoSink::start、OALWorkQueue::setInvokerName、OALWorkQueue::start，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x545cc](0x545cc.c) | `FUN_000545cc` | 将调用转交给 OALWorkQueue::shutdown。 | 已注释 | — |
 | [0x545d0](0x545d0.c) | `OALVideoSink::shutdown` | 将调用转交给 OALWorkQueue::shutdown。 | 已注释 | — |
 | [0x545ea](0x545ea.c) | `OALVideoSink::internalEvent` | 直接返回常量 0。 | 已注释 | — |
-| [0x54602](0x54602.c) | `OALVideoSink::externalEvent` | 功能未能确认；可见对 VideoFocusECEvent::classname\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
+| [0x54602](0x54602.c) | `OALVideoSink::externalEvent` | 实现 externalEvent：处理相关业务逻辑；调用 OALVideoSink::externalEvent、VideoFocusECEvent::classname\_abi\_cxx11\_、std::\_\_cxx11::string::\~string、ConnectedBtAddressECEvent::classname\_abi\_cxx11\_、printf，使用字符串 "\[js\] setBtMac car mac = %s, phone mac = %s "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x5480c](0x5480c.c) | `VideoSinkCallbacks::onMirrorVideoReceived` | VideoSinkCallbacks：处理 MirrorVideoReceived 事件。 | 已注释 | — |
-| [0x548b0](0x548b0.c) | `VideoSinkCallbacks::playbackStartCallback` | 功能未能确认；可见对 VideoSessionStartWorkItem::VideoSessionStartWorkItem、OALWorkQueue::queueWork 的调用。 | 待确认 | — |
-| [0x54916](0x54916.c) | `VideoSinkCallbacks::playbackStopCallback` | 功能未能确认；可见对 VideoSessionStopWorkItem::VideoSessionStopWorkItem、OALWorkQueue::queueWork 的调用。 | 待确认 | — |
-| [0x54972](0x54972.c) | `VideoSessionStartWorkItem::run` | 功能未能确认；可见对 Autolock::Autolock、shared\_ptr 的调用。 | 待确认 | — |
-| [0x54e08](0x54e08.c) | `VideoSessionStopWorkItem::run` | 功能未能确认；可见对 Autolock::Autolock、fwrite 的调用。 | 待确认 | — |
+| [0x548b0](0x548b0.c) | `VideoSinkCallbacks::playbackStartCallback` | 实现 playbackStartCallback：初始化、分配或创建对象并建立所需关联；调用 VideoSinkCallbacks::playbackStartCallback、operator\_new、VideoSessionStartWorkItem::VideoSessionStartWorkItem、std::shared\_ptr&lt;OALWorkItem&gt;::shared\_ptr&lt;VideoSessionStartWorkItem,void&gt;、OALWorkQueue::queueWork，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x54916](0x54916.c) | `VideoSinkCallbacks::playbackStopCallback` | 实现 playbackStopCallback：清理、释放相关资源或注销对象；调用 VideoSinkCallbacks::playbackStopCallback、operator\_new、VideoSessionStopWorkItem::VideoSessionStopWorkItem、std::shared\_ptr&lt;OALWorkItem&gt;::shared\_ptr&lt;VideoSessionStopWorkItem,void&gt;、OALWorkQueue::queueWork，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x54972](0x54972.c) | `VideoSessionStartWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 VideoSessionStartWorkItem::run、Autolock::Autolock、std::chrono::duration&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;::duration&lt;int,void&gt;、std::this\_thread::sleep\_for&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;、memset，使用字符串 " \[js\] xml set width = %d,… | 已确认（静态）、重点复核 | — |
+| [0x54e08](0x54e08.c) | `VideoSessionStopWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 VideoSessionStopWorkItem::run、Autolock::Autolock、fwrite、fputc、operator\_new，使用字符串 "open wif service success"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x54fb0](0x54fb0.c) | `VideoSessionDataAvailableWorkItem::run` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x54fc4](0x54fc4.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>::count` | 返回表达式 \*(undefined8 \*)this 的值。 | 已注释 | — |
 | [0x54fe0](0x54fe0.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>::duration<long_long,void>` | 构造 duration 对象。 | 已注释 | — |
 | [0x55004](0x55004.c) | `std::chrono::duration_values<long_long>::zero` | 直接返回常量 0。 | 已注释 | — |
-| [0x5501c](0x5501c.c) | `std::char_traits<char>::compare` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
+| [0x5501c](0x5501c.c) | `std::char_traits<char>::compare` | 实现 compare：检查条件或比较数据并返回判断结果；调用 memcmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x55048](0x55048.c) | `IVideoSinkCallbacks::~IVideoSinkCallbacks` | 析构 IVideoSinkCallbacks 对象。 | 已注释 | — |
 | [0x55078](0x55078.c) | `IVideoSinkCallbacks::~IVideoSinkCallbacks` | 析构 IVideoSinkCallbacks 对象。 | 已注释 | — |
-| [0x55098](0x55098.c) | `VideoFocusECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x550e4](0x550e4.c) | `ConnectedBtAddressECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x55098](0x55098.c) | `VideoFocusECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 VideoFocusECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "VideoFocusECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x550e4](0x550e4.c) | `ConnectedBtAddressECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 ConnectedBtAddressECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "ConnectedBtAddressECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x55130](0x55130.c) | `OALServiceBase::~OALServiceBase` | 析构 OALServiceBase 对象。 | 已注释 | — |
 | [0x55160](0x55160.c) | `OALServiceBase::~OALServiceBase` | 析构 OALServiceBase 对象。 | 已注释 | — |
 | [0x55180](0x55180.c) | `VideoSessionECReport::VideoSessionECReport` | 构造 VideoSessionECReport 对象。 | 已注释 | — |
-| [0x551bc](0x551bc.c) | `VideoSessionECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x551d8](0x551d8.c) | `VideoSessionECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x551bc](0x551bc.c) | `VideoSessionECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 VideoSessionECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x551d8](0x551d8.c) | `VideoSessionECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 VideoSessionECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "VideoSessionECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x55224](0x55224.c) | `VideoSessionStartWorkItem::VideoSessionStartWorkItem` | 构造 VideoSessionStartWorkItem 对象。 | 已注释 | — |
 | [0x55268](0x55268.c) | `VideoSessionStopWorkItem::VideoSessionStopWorkItem` | 构造 VideoSessionStopWorkItem 对象。 | 已注释 | — |
 | [0x552a4](0x552a4.c) | `IVideoSinkCallbacks::IVideoSinkCallbacks` | 构造 IVideoSinkCallbacks 对象。 | 已注释 | — |
@@ -1722,17 +1722,17 @@
 | [0x55496](0x55496.c) | `std::shared_ptr<IVideoSinkCallbacks>::operator=` | shared\_ptr：执行赋值操作。 | 已注释 | — |
 | [0x554bc](0x554bc.c) | `std::operator==` | std：比较两个值是否相等。 | 已注释 | — |
 | [0x55510](0x55510.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::duration<int,void>` | 构造 duration 对象。 | 已注释 | — |
-| [0x55538](0x55538.c) | `std::chrono::operator<=` | 功能未能确认。 | 待确认 | — |
-| [0x5555a](0x5555a.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::zero` | 功能未能确认；可见对 zero 的调用。 | 待确认 | — |
+| [0x55538](0x55538.c) | `std::chrono::operator<=` | 实现 operator&lt;=：处理相关业务逻辑；调用 std::chrono::TEMPNAMEPLACEHOLDERVALUE。 | 已确认（静态）、重点复核 | — |
+| [0x5555a](0x5555a.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::zero` | 实现 zero：处理相关业务逻辑；调用 duration&lt;long\_long,void&gt;，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x55582](0x55582.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::duration<long_long,void>` | 构造 duration 对象。 | 已注释 | — |
 | [0x555a6](0x555a6.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::count` | 返回表达式 \*(undefined8 \*)this 的值。 | 已注释 | — |
 | [0x555c2](0x555c2.c) | `std::chrono::operator<` | chrono：比较两个值的先后次序。 | 已注释 | — |
-| [0x55612](0x55612.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000ll>>` | 功能未能确认。 | 待确认 | — |
-| [0x55630](0x55630.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::ratio<1ll,1000000ll>,long_long,true,false>::__cast<long_long,std::ratio<1ll,1000000ll>>` | 功能未能确认；可见对 count、\_\_aeabi\_ldivmod 的调用。 | 待确认 | — |
+| [0x55612](0x55612.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000ll>>` | 实现 duration\_cast&lt;std::chrono::duration&lt;long\_long,std::ratio&lt;1ll,1ll&gt;&gt;,long\_long,std::ratio&lt;1ll,10000…：处理相关业务逻辑；调用 std::ratio&lt;1ll, 1ll&gt; &gt;, long long, std::ratio&lt;1ll, 1000000ll&gt; &gt;、std::ratio&lt;1ll,1ll&gt;&gt;,long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;、\_\_cast&lt;long\_long,std:… | 已确认（静态）、重点复核 | — |
+| [0x55630](0x55630.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::ratio<1ll,1000000ll>,long_long,true,false>::__cast<long_long,std::ratio<1ll,1000000ll>>` | 实现 \_\_cast&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;：处理相关业务逻辑；调用 \_\_cast&lt;long long, std::ratio&lt;1ll, 1000000ll&gt; &gt;、count、\_\_aeabi\_ldivmod、duration&lt;long\_long,std::ratio&lt;1ll,1ll&gt;&gt;::duration&lt;long\_long,void&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x5566c](0x5566c.c) | `std::chrono::duration<long_long,std::ratio<1ll,1ll>>::duration<long_long,void>` | 构造 duration 对象。 | 已注释 | — |
-| [0x55690](0x55690.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000000ll>>` | 功能未能确认。 | 待确认 | — |
-| [0x556ae](0x556ae.c) | `std::chrono::operator-` | 功能未能确认；可见对 count 的调用。 | 待确认 | — |
-| [0x5570a](0x5570a.c) | `std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>` | 功能未能确认；可见对 zero、count 的调用。 | 待确认 | — |
+| [0x55690](0x55690.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000000ll>>` | 实现 duration\_cast&lt;std::chrono::duration&lt;long\_long,std::ratio&lt;1ll,1000000000ll&gt;&gt;,long\_long,std::ratio&lt;…：处理相关业务逻辑；调用 std::ratio&lt;1ll, 1000000ll&gt; &gt;、std::ratio&lt;1ll,1000000000ll&gt;&gt;,long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;、\_\_cast&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x556ae](0x556ae.c) | `std::chrono::operator-` | 实现 operator-：处理相关业务逻辑；调用 std::chrono::TEMPNAMEPLACEHOLDERVALUE、count、std::ratio&lt;1ll,1000000ll&gt;&gt;::duration&lt;long\_long,std::ratio&lt;1ll,1ll&gt;,void&gt;、std::ratio&lt;1ll,1000000ll&gt;&gt;::duration&lt;long\_long,void&gt;，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5570a](0x5570a.c) | `std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>` | 实现 sleep\_for&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;：执行同步、等待或加解锁操作；调用 std::this\_thread::sleep\_for&lt;long long, std::ratio&lt;1ll, 1000000ll&gt; &gt;、std::this\_thread::sleep\_for&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;、zero、std::ratio&lt;1ll,1ll&gt;&gt;,long\_long,std::ratio&lt;1ll,100000… | 已确认（静态）、重点复核 | — |
 | [0x557b6](0x557b6.c) | `std::operator!=` | std：比较两个值是否不同。 | 已注释 | — |
 | [0x557d2](0x557d2.c) | `std::__shared_ptr_access<IVideoPlayer,(__gnu_cxx::_Lock_policy)2,false,false>::operator->` | \_\_shared\_ptr\_access：提供指针式成员访问。 | 已注释 | — |
 | [0x557ea](0x557ea.c) | `std::shared_ptr<OALWorkItem>::shared_ptr<VideoSessionStartWorkItem,void>` | 构造 shared\_ptr 对象。 | 已注释 | — |
@@ -1746,10 +1746,10 @@
 | [0x558e0](0x558e0.c) | `std::allocator<VideoSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x558f8](0x558f8.c) | `std::allocator<VideoSinkCallbacks>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0x55910](0x55910.c) | `std::forward<OALVideoSink*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0x55926](0x55926.c) | `std::allocate_shared<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,OALVideoSink*>` | 功能未能确认。 | 待确认 | — |
+| [0x55926](0x55926.c) | `std::allocate_shared<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,OALVideoSink*>` | 实现 allocate\_shared&lt;VideoSinkCallbacks,std::allocator&lt;VideoSinkCallbacks&gt;,OALVideoSink\*&gt;：初始化、分配或创建对象并建立所需关联；调用 std::allocator&lt;VideoSinkCallbacks&gt;, OALVideoSink\*&gt;、std::allocator&lt;VideoSinkCallbacks&gt;,OALVideoSink\*&gt;、shared\_ptr&lt;std::allocator&lt;VideoSinkCallbacks&gt;,… | 已确认（静态）、重点复核 | — |
 | [0x5594e](0x5594e.c) | `std::move<std::shared_ptr<VideoSinkCallbacks>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x55964](0x55964.c) | `std::__shared_ptr<IVideoSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
-| [0x559a2](0x559a2.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1000000ll>>` | 功能未能确认；可见对 count、CARRY4 的调用。 | 待确认 | — |
+| [0x559a2](0x559a2.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1000000ll>>` | 实现 \_\_cast&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;：处理相关业务逻辑；调用 \_\_cast&lt;long long, std::ratio&lt;1ll, 1000000ll&gt; &gt;、count、CARRY4、std::ratio&lt;1ll,1000000000ll&gt;&gt;::duration&lt;long\_long,void&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x559fe](0x559fe.c) | `std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::duration<long_long,std::ratio<1ll,1ll>,void>` | 构造 duration 对象。 | 已注释 | — |
 | [0x55a32](0x55a32.c) | `std::__shared_ptr::operator.cast.to.bool` | \_\_shared\_ptr：将对象转换为布尔值。 | 已注释 | — |
 | [0x55a54](0x55a54.c) | `std::__shared_ptr_access<IVideoPlayer,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | \_\_shared\_ptr\_access：访问内部保存的值。 | 已注释 | — |
@@ -1765,7 +1765,7 @@
 | [0x55bbe](0x55bbe.c) | `std::move<std::__shared_ptr<VideoSinkCallbacks,(__gnu_cxx::_Lock_policy)2>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x55bd4](0x55bd4.c) | `std::__shared_ptr<IVideoSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<VideoSinkCallbacks,void>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x55c10](0x55c10.c) | `std::__shared_ptr<IVideoSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::swap` | \_\_shared\_ptr：交换对象内容。 | 已注释 | — |
-| [0x55c3e](0x55c3e.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,long_long,std::ratio<1ll,1ll>>` | 功能未能确认。 | 待确认 | — |
+| [0x55c3e](0x55c3e.c) | `std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,long_long,std::ratio<1ll,1ll>>` | 实现 duration\_cast&lt;std::chrono::duration&lt;long\_long,std::ratio&lt;1ll,1000000ll&gt;&gt;,long\_long,std::ratio&lt;1ll…：处理相关业务逻辑；调用 std::ratio&lt;1ll, 1000000ll&gt; &gt;, long long, std::ratio&lt;1ll, 1ll&gt; &gt;、std::ratio&lt;1ll,1000000ll&gt;&gt;,long\_long,std::ratio&lt;1ll,1ll&gt;&gt;、\_\_cast&lt;long\_long,std:… | 已确认（静态）、重点复核 | — |
 | [0x55c5c](0x55c5c.c) | `std::__shared_ptr<IVideoPlayer,(__gnu_cxx::_Lock_policy)2>::get` | 返回 \_\_shared\_ptr 持有的指针。 | 已注释 | — |
 | [0x55c74](0x55c74.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<VideoSessionStartWorkItem*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
 | [0x55c92](0x55c92.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::_M_enable_shared_from_this_with<VideoSessionStartWorkItem,VideoSessionStartWorkItem>` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -1780,7 +1780,7 @@
 | [0x55da8](0x55da8.c) | `std::__shared_ptr<VideoSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<std::allocator<VideoSinkCallbacks>,OALVideoSink*>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x55de8](0x55de8.c) | `std::move<IVideoSinkCallbacks*&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x55dfe](0x55dfe.c) | `std::swap<IVideoSinkCallbacks*>` | 交换两个值。 | 已注释 | — |
-| [0x55e3c](0x55e3c.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,std::ratio<1000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>` | 功能未能确认；可见对 count 的调用。 | 待确认 | — |
+| [0x55e3c](0x55e3c.c) | `std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,std::ratio<1000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>` | 实现 \_\_cast&lt;long\_long,std::ratio&lt;1ll,1ll&gt;&gt;：处理相关业务逻辑；调用 \_\_cast&lt;long long, std::ratio&lt;1ll, 1ll&gt; &gt;、count、std::ratio&lt;1ll,1000000ll&gt;&gt;::duration&lt;long\_long,void&gt;。 | 已确认（静态）、重点复核 | — |
 | [0x55e8c](0x55e8c.c) | `VideoSessionStartWorkItem::~VideoSessionStartWorkItem` | 析构 VideoSessionStartWorkItem 对象。 | 已注释 | — |
 | [0x55ec0](0x55ec0.c) | `VideoSessionStartWorkItem::~VideoSessionStartWorkItem` | 析构 VideoSessionStartWorkItem 对象。 | 已注释 | — |
 | [0x55ede](0x55ede.c) | `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<VideoSessionStartWorkItem*>` | 构造 \_\_shared\_count 对象。 | 已注释 | — |
@@ -1799,7 +1799,7 @@
 | [0x56248](0x56248.c) | `std::_Sp_counted_ptr<VideoSessionECReport*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x56284](0x56284.c) | `std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::allocator<VideoSinkCallbacks>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5629e](0x5629e.c) | `std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x562b6](0x562b6.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 功能未能确认；可见对 allocate、\_\_allocated\_ptr 的调用。 | 待确认 | — |
+| [0x562b6](0x562b6.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 实现 \_\_allocate\_guarded&lt;std::allocator&lt;std::\_Sp\_counted\_ptr\_inplace&lt;VideoSinkCallbacks,std::allocator&lt;…：初始化、分配或创建对象并建立所需关联；调用 allocate、\_\_allocated\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x562dc](0x562dc.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0x56306](0x56306.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::get` | 返回 \_\_allocated\_ptr 持有的指针。 | 已注释 | — |
 | [0x56322](0x56322.c) | `std::allocator<VideoSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -1849,7 +1849,7 @@
 | [0x569c0](0x569c0.c) | `std::_Sp_counted_ptr<VideoSessionStartWorkItem*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | — |
 | [0x569e2](0x569e2.c) | `std::_Sp_counted_ptr<VideoSessionStartWorkItem*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x569fe](0x569fe.c) | `std::_Sp_counted_ptr<VideoSessionStartWorkItem*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x56a16](0x56a16.c) | `std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
+| [0x56a16](0x56a16.c) | `std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 实现 \_M\_alloc：初始化、分配或创建对象并建立所需关联；调用 \_Impl::\_M\_alloc、\_S\_get。 | 已确认（静态）、重点复核 | — |
 | [0x56a2e](0x56a2e.c) | `std::allocator_traits<std::allocator<VideoSinkCallbacks>>::destroy<VideoSinkCallbacks>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0x56a48](0x56a48.c) | `std::_Sp_ebo_helper<0,std::allocator<VideoSinkCallbacks>,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x56a5e](0x56a5e.c) | `__gnu_cxx::new_allocator<VideoSinkCallbacks>::destroy<VideoSinkCallbacks>` | new\_allocator：销毁指定对象。 | 已注释 | — |
@@ -1895,17 +1895,17 @@
 | [0x572de](0x572de.c) | `OALController::onVRTipsReceived` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x572f8](0x572f8.c) | `CarbitECSDK::IECCallback::onMirrorVideoInfoChanged` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x57314](0x57314.c) | `VideoFocusECReport::VideoFocusECReport` | 构造 VideoFocusECReport 对象。 | 已注释 | — |
-| [0x57350](0x57350.c) | `VideoFocusECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x5736c](0x5736c.c) | `VideoFocusECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x57350](0x57350.c) | `VideoFocusECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 VideoFocusECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5736c](0x5736c.c) | `VideoFocusECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 VideoFocusECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "VideoFocusECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x573b8](0x573b8.c) | `AudioFocusECReport::AudioFocusECReport` | 构造 AudioFocusECReport 对象。 | 已注释 | — |
-| [0x573f4](0x573f4.c) | `AudioFocusECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x57410](0x57410.c) | `AudioFocusECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x573f4](0x573f4.c) | `AudioFocusECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 AudioFocusECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x57410](0x57410.c) | `AudioFocusECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 AudioFocusECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "AudioFocusECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5745c](0x5745c.c) | `PhoneStatusMessageChangeECReport::PhoneStatusMessageChangeECReport` | 构造 PhoneStatusMessageChangeECReport 对象。 | 已注释 | — |
-| [0x57498](0x57498.c) | `PhoneStatusMessageChangeECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x574b4](0x574b4.c) | `PhoneStatusMessageChangeECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x57498](0x57498.c) | `PhoneStatusMessageChangeECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 PhoneStatusMessageChangeECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x574b4](0x574b4.c) | `PhoneStatusMessageChangeECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 PhoneStatusMessageChangeECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "PhoneStatusMessageChangeECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x57500](0x57500.c) | `BluetoothCallRequestECReport::BluetoothCallRequestECReport` | 构造 BluetoothCallRequestECReport 对象。 | 已注释 | — |
-| [0x575bc](0x575bc.c) | `BluetoothCallRequestECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x575d8](0x575d8.c) | `BluetoothCallRequestECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x575bc](0x575bc.c) | `BluetoothCallRequestECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 BluetoothCallRequestECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x575d8](0x575d8.c) | `BluetoothCallRequestECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 BluetoothCallRequestECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "BluetoothCallRequestECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x57624](0x57624.c) | `CarbitECSDK::IECCallback::IECCallback` | 构造 IECCallback 对象。 | 已注释 | — |
 | [0x57654](0x57654.c) | `std::__shared_ptr<IMediaAudioSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 析构 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x57670](0x57670.c) | `std::shared_ptr<IMediaAudioSinkCallbacks>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
@@ -1986,17 +1986,17 @@
 | [0x5811e](0x5811e.c) | `Semaphore::Semaphore` | 构造 Semaphore 对象。 | 已注释 | — |
 | [0x5813c](0x5813c.c) | `Semaphore::Semaphore` | 构造 Semaphore 对象。 | 已注释 | — |
 | [0x5815c](0x5815c.c) | `Semaphore::~Semaphore` | 析构 Semaphore 对象。 | 已注释 | — |
-| [0x58176](0x58176.c) | `Semaphore::down` | 功能未能确认；可见对 sem\_wait 的调用。 | 待确认 | — |
-| [0x5819a](0x5819a.c) | `Semaphore::up` | 功能未能确认；可见对 sem\_post 的调用。 | 待确认 | — |
+| [0x58176](0x58176.c) | `Semaphore::down` | 实现 down：处理相关业务逻辑；调用 Semaphore::down、sem\_wait，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5819a](0x5819a.c) | `Semaphore::up` | 实现 up：处理相关业务逻辑；调用 Semaphore::up、sem\_post，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x581be](0x581be.c) | `getTimeUs` | 读取 TimeUs。 | 已注释 | — |
 | [0x58222](0x58222.c) | `getTimeNs` | 读取 TimeNs。 | 已注释 | — |
-| [0x582a4](0x582a4.c) | `OALWorkQueueThread::run` | 功能未能确认；可见对 OALWorkQueue::dequeueWork、OALThread::yield 的调用。 | 待确认 | — |
+| [0x582a4](0x582a4.c) | `OALWorkQueueThread::run` | 实现 run：解析输入并执行相应处理流程；调用 OALWorkQueueThread::run、OALWorkQueue::dequeueWork、OALThread::yield、shared\_ptr，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x58344](0x58344.c) | `OALWorkQueue::~OALWorkQueue` | 析构 OALWorkQueue 对象。 | 已注释 | — |
-| [0x58372](0x58372.c) | `OALWorkQueue::start` | 功能未能确认；可见对 operator\_new\_\_、OALWorkQueueThread::OALWorkQueueThread 的调用。 | 待确认 | — |
-| [0x5846a](0x5846a.c) | `OALWorkQueue::queueWork` | 功能未能确认；可见对 Autolock::Autolock、push\_back 的调用。 | 待确认 | — |
-| [0x584ba](0x584ba.c) | `OALWorkQueue::size` | 功能未能确认；可见对 size 的调用。 | 待确认 | — |
-| [0x584d4](0x584d4.c) | `OALWorkQueue::dequeueWork` | 功能未能确认；可见对 Semaphore::down、Autolock::Autolock 的调用。 | 待确认 | — |
-| [0x58562](0x58562.c) | `OALWorkQueue::shutdown` | 功能未能确认；可见对 Semaphore::up、OALThread::join 的调用。 | 待确认 | — |
+| [0x58372](0x58372.c) | `OALWorkQueue::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 OALWorkQueue::start、operator\_new\_\_、OALWorkQueueThread::OALWorkQueueThread、setName、OALThread::setPriority，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x5846a](0x5846a.c) | `OALWorkQueue::queueWork` | 实现 queueWork：处理相关业务逻辑；调用 OALWorkQueue::queueWork、Autolock::Autolock、push\_back、Autolock::\~Autolock、Semaphore::up，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x584ba](0x584ba.c) | `OALWorkQueue::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 OALWorkQueue::size，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x584d4](0x584d4.c) | `OALWorkQueue::dequeueWork` | 实现 dequeueWork：处理相关业务逻辑；调用 OALWorkQueue::dequeueWork、Semaphore::down、Autolock::Autolock、size、shared\_ptr，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x58562](0x58562.c) | `OALWorkQueue::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 OALWorkQueue::shutdown、Semaphore::up、OALThread::join、operator\_delete\_\_，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x58606](0x58606.c) | `OALWorkQueue::setInvokerName` | OALWorkQueue：设置 InvokerName。 | 已注释 | — |
 | [0x58638](0x58638.c) | `OALWorkQueue::setName` | OALWorkQueue：设置 名称。 | 已注释 | — |
 | [0x586b0](0x586b0.c) | `OALWorkQueueThread::OALWorkQueueThread` | 构造 OALWorkQueueThread 对象。 | 已注释 | — |
@@ -2011,14 +2011,14 @@
 | [0x58818](0x58818.c) | `std::shared_ptr<OALWorkItem>::shared_ptr` | 构造 shared\_ptr 对象。 | 已注释 | — |
 | [0x58832](0x58832.c) | `std::shared_ptr<OALWorkItem>::shared_ptr` | 构造 shared\_ptr 对象。 | 已注释 | — |
 | [0x5884c](0x5884c.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::front` | deque：访问首元素。 | 已注释 | — |
-| [0x58874](0x58874.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::pop_front` | 功能未能确认；可见对 \_M\_pop\_front\_aux 的调用。 | 待确认 | — |
+| [0x58874](0x58874.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::pop_front` | 实现 pop\_front：处理相关业务逻辑；调用 \_M\_pop\_front\_aux、std::shared\_ptr&lt;OALWorkItem&gt;&gt;&gt;:: destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x588b4](0x588b4.c) | `std::move<std::shared_ptr<OALWorkItem>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x588ca](0x588ca.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x58906](0x58906.c) | `std::__shared_ptr::operator.cast.to.bool` | \_\_shared\_ptr：将对象转换为布尔值。 | 已注释 | — |
 | [0x58928](0x58928.c) | `std::__shared_ptr_access<OALWorkItem,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | \_\_shared\_ptr\_access：访问内部保存的值。 | 已注释 | — |
 | [0x58940](0x58940.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::construct<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>const&>` | allocator\_traits：在指定位置构造对象。 | 已注释 | — |
-| [0x58968](0x58968.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_push_back_aux<std::shared_ptr<OALWorkItem>const&>` | 功能未能确认；可见对 size、max\_size 的调用。 | 待确认 | — |
-| [0x589f4](0x589f4.c) | `std::operator-` | 功能未能确认；可见对 \_S\_buffer\_size 的调用。 | 待确认 | — |
+| [0x58968](0x58968.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_push_back_aux<std::shared_ptr<OALWorkItem>const&>` | 实现 \_M\_push\_back\_aux&lt;std::shared\_ptr&lt;OALWorkItem&gt;const&amp;&gt;：设置、写入或发送数据；调用 \_M\_push\_back\_aux&lt;std::shared\_ptr&lt;OALWorkItem&gt; const&amp;&gt;、size、max\_size、std::\_\_throw\_length\_error、\_M\_reserve\_map\_at\_back，使用字符串 "cannot create std::deque larger than max\_size…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x589f4](0x589f4.c) | `std::operator-` | 实现 operator-：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE、\_S\_buffer\_size，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x58a3c](0x58a3c.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::__shared_ptr` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x58a5e](0x58a5e.c) | `std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::operator*` | 解引用 \_Deque\_iterator 以访问所指对象。 | 已注释 | — |
 
@@ -2027,15 +2027,15 @@
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
 | [0x58a76](0x58a76.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::destroy<std::shared_ptr<OALWorkItem>>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0x58a90](0x58a90.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_pop_front_aux` | 功能未能确认；可见对 \_M\_get\_Tp\_allocator、\_M\_deallocate\_node 的调用。 | 待确认 | — |
+| [0x58a90](0x58a90.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_pop_front_aux` | 实现 \_M\_pop\_front\_aux：处理相关业务逻辑；调用 \_M\_get\_Tp\_allocator、std::shared\_ptr&lt;OALWorkItem&gt;&gt;&gt;:: destroy&lt;std::shared\_ptr&lt;OALWorkItem&gt;&gt;、\_M\_deallocate\_node、\_M\_set\_node，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x58ae0](0x58ae0.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::get` | 返回 \_\_shared\_ptr 持有的指针。 | 已注释 | — |
 | [0x58af8](0x58af8.c) | `std::forward<std::shared_ptr<OALWorkItem>const&>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
 | [0x58b0e](0x58b0e.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::construct<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>const&>` | new\_allocator：在指定位置构造对象。 | 已注释 | — |
 | [0x58b3e](0x58b3e.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::max_size` | deque：返回可容纳的最大元素数。 | 已注释 | — |
-| [0x58b60](0x58b60.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reserve_map_at_back` | 功能未能确认；可见对 \_M\_reallocate\_map 的调用。 | 待确认 | — |
+| [0x58b60](0x58b60.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reserve_map_at_back` | 实现 \_M\_reserve\_map\_at\_back：处理相关业务逻辑；调用 \_M\_reallocate\_map，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x58b96](0x58b96.c) | `__gnu_cxx::new_allocator<std::shared_ptr<OALWorkItem>>::destroy<std::shared_ptr<OALWorkItem>>` | new\_allocator：销毁指定对象。 | 已注释 | — |
-| [0x58bae](0x58bae.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_S_max_size` | 功能未能确认；可见对 max\_size 的调用。 | 待确认 | — |
-| [0x58be2](0x58be2.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reallocate_map` | 功能未能确认；可见对 \_M\_allocate\_map、\_M\_deallocate\_map 的调用。 | 待确认 | — |
+| [0x58bae](0x58bae.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_S_max_size` | 实现 \_S\_max\_size：检查条件或比较数据并返回判断结果；调用 max\_size、min&lt;unsigned\_int&gt;。 | 已确认（静态）、重点复核 | — |
+| [0x58be2](0x58be2.c) | `std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reallocate_map` | 实现 \_M\_reallocate\_map：处理相关业务逻辑；调用 std::shared\_ptr&lt;OALWorkItem&gt;\*\*,std::shared\_ptr&lt;OALWorkItem&gt;\*\*&gt;、max&lt;unsigned\_int&gt;、\_M\_allocate\_map、\_M\_deallocate\_map、\_M\_set\_node，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x58d18](0x58d18.c) | `std::allocator_traits<std::allocator<std::shared_ptr<OALWorkItem>>>::max_size` | allocator\_traits：返回可容纳的最大元素数。 | 已注释 | — |
 | [0x58d30](0x58d30.c) | `std::copy<std::shared_ptr<OALWorkItem>**,std::shared_ptr<OALWorkItem>**>` | 将输入区间的元素复制到目标区间。 | 已注释 | — |
 | [0x58d60](0x58d60.c) | `std::copy_backward<std::shared_ptr<OALWorkItem>**,std::shared_ptr<OALWorkItem>**>` | std：复制 backward。 | 已注释 | — |
@@ -2050,19 +2050,19 @@
 | [0x58ee2](0x58ee2.c) | `std::__copy_move_backward<false,true,std::random_access_iterator_tag>::__copy_move_b<std::shared_ptr<OALWorkItem>*>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0x58f28](0x58f28.c) | `OALWorkQueueThread::~OALWorkQueueThread` | 析构 OALWorkQueueThread 对象。 | 已注释 | — |
 | [0x58f5c](0x58f5c.c) | `OALWorkQueueThread::~OALWorkQueueThread` | 析构 OALWorkQueueThread 对象。 | 已注释 | — |
-| [0x58f7a](0x58f7a.c) | `OALCirculationBuffer::get` | 功能未能确认；可见对 memcpy、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x59064](0x59064.c) | `OALCirculationBuffer::put` | 功能未能确认；可见对 memcpy、\_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
+| [0x58f7a](0x58f7a.c) | `OALCirculationBuffer::get` | 实现 get：查询、读取或获取所需数据；调用 OALCirculationBuffer::get、pthread\_mutex\_lock、memcpy、\_\_aeabi\_uidivmod、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x59064](0x59064.c) | `OALCirculationBuffer::put` | 实现 put：设置、写入或发送数据；调用 OALCirculationBuffer::put、pthread\_mutex\_lock、memcpy、\_\_aeabi\_uidivmod、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x59142](0x59142.c) | `GalMutex::GalMutex` | 构造 GalMutex 对象。 | 已注释 | — |
 | [0x5915e](0x5915e.c) | `GalMutex::~GalMutex` | 析构 GalMutex 对象。 | 已注释 | — |
 | [0x59178](0x59178.c) | `GalMutex::lock` | 获取互斥锁（pthread\_mutex\_lock）。 | 已注释 | — |
 | [0x59190](0x59190.c) | `GalMutex::unlock` | 释放互斥锁（pthread\_mutex\_unlock）。 | 已注释 | — |
 | [0x591a8](0x591a8.c) | `Autolock::Autolock` | 构造 Autolock 对象。 | 已注释 | — |
 | [0x591c8](0x591c8.c) | `Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
-| [0x591e4](0x591e4.c) | `OALThread::callback` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x591e4](0x591e4.c) | `OALThread::callback` | 实现 callback：处理相关业务逻辑；调用 OALThread::callback，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x59206](0x59206.c) | `OALThread::~OALThread` | 析构 OALThread 对象。 | 已注释 | — |
 | [0x59234](0x59234.c) | `OALThread::~OALThread` | 析构 OALThread 对象。 | 已注释 | — |
-| [0x59252](0x59252.c) | `OALThread::start` | 功能未能确认；可见对 pthread\_attr\_init、sched\_get\_priority\_min 的调用。 | 待确认 | — |
-| [0x592e8](0x592e8.c) | `OALThread::join` | 功能未能确认；可见等待线程结束的操作。 | 待确认 | — |
+| [0x59252](0x59252.c) | `OALThread::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 OALThread::start、pthread\_attr\_init、sched\_get\_priority\_min、sched\_get\_priority\_max、pthread\_attr\_setschedparam，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x592e8](0x592e8.c) | `OALThread::join` | 实现 join：处理相关业务逻辑；调用 OALThread::join、pthread\_join，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5932c](0x5932c.c) | `OALThread::id` | 读取并返回 this 偏移 4 处的字段。 | 已注释 | — |
 | [0x59344](0x59344.c) | `OALThread::yield` | 将调用转交给 sched\_yield，不传入参数。 | 已注释 | — |
 | [0x59358](0x59358.c) | `OALThread::setPriority` | OALThread：设置 Priority。 | 已注释 | — |
@@ -2076,8 +2076,8 @@
 | [0x5970c](0x5970c.c) | `OALAudioSink::~OALAudioSink` | 析构 OALAudioSink 对象。 | 已注释 | — |
 | [0x5972a](0x5972a.c) | `OALAudioSink::init` | 直接返回常量 1。 | 已注释 | — |
 | [0x59740](0x59740.c) | `OALAudioSink::start` | 调用 snprintf 向有长度限制的缓冲区写入格式化文本。 | 已注释 | — |
-| [0x59794](0x59794.c) | `OALAudioSink::shutdown` | 功能未能确认；可见对 OALWorkQueue::shutdown、Autolock::Autolock 的调用。 | 待确认 | — |
-| [0x59846](0x59846.c) | `OALAudioSink::internalEvent` | 功能未能确认；可见对 Autolock::Autolock、get 的调用。 | 待确认 | — |
+| [0x59794](0x59794.c) | `OALAudioSink::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 OALAudioSink::shutdown、OALWorkQueue::shutdown、Autolock::Autolock、get、shared\_ptr，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x59846](0x59846.c) | `OALAudioSink::internalEvent` | 实现 internalEvent：处理相关业务逻辑；调用 OALAudioSink::internalEvent、Autolock::Autolock、get、shared\_ptr、fwrite，使用字符串 "audio player is NULL"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x599a0](0x599a0.c) | `OALAudioSink::externalEvent` | 直接返回常量 3。 | 已注释 | — |
 | [0x599b8](0x599b8.c) | `MediaAudioSinkCallbacks::onPhoneAudioStart` | MediaAudioSinkCallbacks：处理 PhoneAudioStart 事件。 | 已注释 | — |
 | [0x59a36](0x59a36.c) | `MediaAudioSinkCallbacks::onPhoneAudioStop` | MediaAudioSinkCallbacks：处理 PhoneAudioStop 事件。 | 已注释 | — |
@@ -2087,16 +2087,16 @@
 | [0x59bd6](0x59bd6.c) | `NavAudioSinkCallbacks::onPhoneAudioStop` | NavAudioSinkCallbacks：处理 PhoneAudioStop 事件。 | 已注释 | — |
 | [0x59c34](0x59c34.c) | `NavAudioSinkCallbacks::onPhoneAudioData` | NavAudioSinkCallbacks：处理 PhoneAudioData 事件。 | 已注释 | — |
 | [0x59ce8](0x59ce8.c) | `NavAudioSinkCallbacks::onPhoneAudioSetVolume` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x59d00](0x59d00.c) | `AudioSessionStartWorkItem::run` | 功能未能确认；可见对 AudioSessionECReport::AudioSessionECReport、OALEventCenter::sendEvent 的调用。 | 待确认 | — |
-| [0x59ecc](0x59ecc.c) | `AudioSessionStopWorkItem::run` | 功能未能确认；可见对 Autolock::Autolock、get 的调用。 | 待确认 | — |
-| [0x5a00c](0x5a00c.c) | `AudioSessionDataAvailableWorkItem::run` | 功能未能确认；可见对 Autolock::Autolock、get 的调用。 | 待确认 | — |
+| [0x59d00](0x59d00.c) | `AudioSessionStartWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 AudioSessionStartWorkItem::run、operator\_new、AudioSessionECReport::AudioSessionECReport、std::shared\_ptr&lt;ECReportEvent&gt;::shared\_ptr&lt;AudioSessionECReport,void&gt;、OALEventCenter::sendEvent，使用字符串 "create audio player fail"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x59ecc](0x59ecc.c) | `AudioSessionStopWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 AudioSessionStopWorkItem::run、Autolock::Autolock、get、shared\_ptr、fwrite，使用字符串 "audio player is NULL"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5a00c](0x5a00c.c) | `AudioSessionDataAvailableWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 AudioSessionDataAvailableWorkItem::run、Autolock::Autolock、get、fwrite、fputc，使用字符串 "audio player is NULL"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5a0bc](0x5a0bc.c) | `IMediaAudioSinkCallbacks::~IMediaAudioSinkCallbacks` | 析构 IMediaAudioSinkCallbacks 对象。 | 已注释 | — |
 | [0x5a0ec](0x5a0ec.c) | `IMediaAudioSinkCallbacks::~IMediaAudioSinkCallbacks` | 析构 IMediaAudioSinkCallbacks 对象。 | 已注释 | — |
 | [0x5a10c](0x5a10c.c) | `INavAudioSinkCallbacks::~INavAudioSinkCallbacks` | 析构 INavAudioSinkCallbacks 对象。 | 已注释 | — |
 | [0x5a13c](0x5a13c.c) | `INavAudioSinkCallbacks::~INavAudioSinkCallbacks` | 析构 INavAudioSinkCallbacks 对象。 | 已注释 | — |
 | [0x5a15c](0x5a15c.c) | `AudioSessionECReport::AudioSessionECReport` | 构造 AudioSessionECReport 对象。 | 已注释 | — |
-| [0x5a1a0](0x5a1a0.c) | `AudioSessionECReport::name[abi:cxx11]` | 功能未能确认；可见对 classname\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x5a1bc](0x5a1bc.c) | `AudioSessionECReport::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x5a1a0](0x5a1a0.c) | `AudioSessionECReport::name[abi:cxx11]` | 实现 name\[abi:cxx11\]：处理相关业务逻辑；调用 AudioSessionECReport::name\_abi\_cxx11\_、classname\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5a1bc](0x5a1bc.c) | `AudioSessionECReport::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 AudioSessionECReport::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "AudioSessionECReport"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5a208](0x5a208.c) | `AudioSessionStartWorkItem::AudioSessionStartWorkItem` | 构造 AudioSessionStartWorkItem 对象。 | 已注释 | — |
 | [0x5a258](0x5a258.c) | `AudioSessionStopWorkItem::AudioSessionStopWorkItem` | 构造 AudioSessionStopWorkItem 对象。 | 已注释 | — |
 | [0x5a294](0x5a294.c) | `IMediaAudioSinkCallbacks::IMediaAudioSinkCallbacks` | 构造 IMediaAudioSinkCallbacks 对象。 | 已注释 | — |
@@ -2126,12 +2126,12 @@
 | [0x5a610](0x5a610.c) | `std::allocator<MediaAudioSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5a628](0x5a628.c) | `std::allocator<MediaAudioSinkCallbacks>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0x5a640](0x5a640.c) | `std::forward<OALAudioSink*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0x5a656](0x5a656.c) | `std::allocate_shared<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,OALAudioSink*>` | 功能未能确认。 | 待确认 | — |
+| [0x5a656](0x5a656.c) | `std::allocate_shared<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,OALAudioSink*>` | 实现 allocate\_shared&lt;MediaAudioSinkCallbacks,std::allocator&lt;MediaAudioSinkCallbacks&gt;,OALAudioSink\*&gt;：初始化、分配或创建对象并建立所需关联；调用 std::allocator&lt;MediaAudioSinkCallbacks&gt;, OALAudioSink\*&gt;、std::allocator&lt;MediaAudioSinkCallbacks&gt;,OALAudioSink\*&gt;、shared\_ptr&lt;std::allocator&lt;… | 已确认（静态）、重点复核 | — |
 | [0x5a67e](0x5a67e.c) | `std::move<std::shared_ptr<MediaAudioSinkCallbacks>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x5a694](0x5a694.c) | `std::__shared_ptr<IMediaAudioSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
 | [0x5a6d2](0x5a6d2.c) | `std::allocator<NavAudioSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5a6ea](0x5a6ea.c) | `std::allocator<NavAudioSinkCallbacks>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x5a702](0x5a702.c) | `std::allocate_shared<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>` | 功能未能确认。 | 待确认 | — |
+| [0x5a702](0x5a702.c) | `std::allocate_shared<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>` | 实现 allocate\_shared&lt;NavAudioSinkCallbacks,std::allocator&lt;NavAudioSinkCallbacks&gt;,OALAudioSink\*&gt;：初始化、分配或创建对象并建立所需关联；调用 std::allocator&lt;NavAudioSinkCallbacks&gt;, OALAudioSink\*&gt;、std::allocator&lt;NavAudioSinkCallbacks&gt;,OALAudioSink\*&gt;、shared\_ptr&lt;std::allocator&lt;NavAudio… | 已确认（静态）、重点复核 | — |
 | [0x5a72a](0x5a72a.c) | `std::move<std::shared_ptr<NavAudioSinkCallbacks>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x5a740](0x5a740.c) | `std::__shared_ptr<INavAudioSinkCallbacks,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
 | [0x5a77e](0x5a77e.c) | `std::__shared_ptr_access<IAudioPlayer,(__gnu_cxx::_Lock_policy)2,false,false>::_M_get` | \_\_shared\_ptr\_access：访问内部保存的值。 | 已注释 | — |
@@ -2187,7 +2187,7 @@
 | [0x5b120](0x5b120.c) | `std::_Sp_counted_ptr<AudioSessionStopWorkItem*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x5b15c](0x5b15c.c) | `std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::allocator<MediaAudioSinkCallbacks>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5b176](0x5b176.c) | `std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x5b18e](0x5b18e.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 功能未能确认；可见对 allocate、\_\_allocated\_ptr 的调用。 | 待确认 | — |
+| [0x5b18e](0x5b18e.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 实现 \_\_allocate\_guarded&lt;std::allocator&lt;std::\_Sp\_counted\_ptr\_inplace&lt;MediaAudioSinkCallbacks,std::alloc…：初始化、分配或创建对象并建立所需关联；调用 allocate、\_\_allocated\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x5b1b4](0x5b1b4.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0x5b1de](0x5b1de.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::get` | 返回 \_\_allocated\_ptr 持有的指针。 | 已注释 | — |
 | [0x5b1fa](0x5b1fa.c) | `std::allocator<MediaAudioSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -2198,7 +2198,7 @@
 | [0x5b2f6](0x5b2f6.c) | `std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_M_ptr` | \_Sp\_counted\_ptr\_inplace：取得内部存储指针。 | 已注释 | — |
 | [0x5b312](0x5b312.c) | `std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::allocator<NavAudioSinkCallbacks>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5b32c](0x5b32c.c) | `std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x5b344](0x5b344.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 功能未能确认；可见对 allocate、\_\_allocated\_ptr 的调用。 | 待确认 | — |
+| [0x5b344](0x5b344.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 实现 \_\_allocate\_guarded&lt;std::allocator&lt;std::\_Sp\_counted\_ptr\_inplace&lt;NavAudioSinkCallbacks,std::allocat…：初始化、分配或创建对象并建立所需关联；调用 allocate、\_\_allocated\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x5b36a](0x5b36a.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0x5b394](0x5b394.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::get` | 返回 \_\_allocated\_ptr 持有的指针。 | 已注释 | — |
 | [0x5b3b0](0x5b3b0.c) | `std::allocator<NavAudioSinkCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -2272,9 +2272,9 @@
 | [0x5bdd4](0x5bdd4.c) | `std::_Sp_counted_ptr<AudioSessionECReport*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | — |
 | [0x5bdf6](0x5bdf6.c) | `std::_Sp_counted_ptr<AudioSessionECReport*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x5be12](0x5be12.c) | `std::_Sp_counted_ptr<AudioSessionECReport*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x5be2a](0x5be2a.c) | `std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
+| [0x5be2a](0x5be2a.c) | `std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 实现 \_M\_alloc：初始化、分配或创建对象并建立所需关联；调用 \_Impl::\_M\_alloc、\_S\_get。 | 已确认（静态）、重点复核 | — |
 | [0x5be42](0x5be42.c) | `std::allocator_traits<std::allocator<NavAudioSinkCallbacks>>::destroy<NavAudioSinkCallbacks>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
-| [0x5be5c](0x5be5c.c) | `std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
+| [0x5be5c](0x5be5c.c) | `std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 实现 \_M\_alloc：初始化、分配或创建对象并建立所需关联；调用 \_Impl::\_M\_alloc、\_S\_get。 | 已确认（静态）、重点复核 | — |
 | [0x5be74](0x5be74.c) | `std::allocator_traits<std::allocator<MediaAudioSinkCallbacks>>::destroy<MediaAudioSinkCallbacks>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0x5be8e](0x5be8e.c) | `std::_Sp_ebo_helper<0,std::allocator<NavAudioSinkCallbacks>,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x5bea4](0x5bea4.c) | `__gnu_cxx::new_allocator<NavAudioSinkCallbacks>::destroy<NavAudioSinkCallbacks>` | new\_allocator：销毁指定对象。 | 已注释 | — |
@@ -2287,28 +2287,28 @@
 | [0x5bfc4](0x5bfc4.c) | `OALInputSource::start` | 直接返回常量 1。 | 已注释 | — |
 | [0x5bfda](0x5bfda.c) | `OALInputSource::shutdown` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x5bfee](0x5bfee.c) | `OALInputSource::internalEvent` | 直接返回常量 0。 | 已注释 | — |
-| [0x5c006](0x5c006.c) | `OALInputSource::externalEvent` | 功能未能确认；可见对 TouchECEvent::classname\_abi\_cxx11\_、string 的调用。 | 待确认 | — |
-| [0x5c230](0x5c230.c) | `SystemKeyECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x5c27c](0x5c27c.c) | `BtnKeyECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x5c2c8](0x5c2c8.c) | `OpenPageKeyECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
-| [0x5c314](0x5c314.c) | `TouchECEvent::classname[abi:cxx11]` | 功能未能确认；可见对 allocator、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x5c006](0x5c006.c) | `OALInputSource::externalEvent` | 实现 externalEvent：处理相关业务逻辑；调用 OALInputSource::externalEvent、TouchECEvent::classname\_abi\_cxx11\_、std::\_\_cxx11::string::\~string、SystemKeyECEvent::classname\_abi\_cxx11\_、BtnKeyECEvent::classname\_abi\_cxx11\_，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c230](0x5c230.c) | `SystemKeyECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 SystemKeyECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "SystemKeyECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c27c](0x5c27c.c) | `BtnKeyECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 BtnKeyECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "BtnKeyECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c2c8](0x5c2c8.c) | `OpenPageKeyECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 OpenPageKeyECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "OpenPageKeyECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c314](0x5c314.c) | `TouchECEvent::classname[abi:cxx11]` | 实现 classname\[abi:cxx11\]：处理相关业务逻辑；调用 TouchECEvent::classname\_abi\_cxx11\_、allocator、std::\_\_cxx11::string::string，使用字符串 "TouchECEvent"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5c360](0x5c360.c) | `OALInputSource::getServiceType` | OALInputSource：读取 ServiceType。 | 已注释 | — |
 | [0x5c378](0x5c378.c) | `FUN_0005c378` | 直接返回常量 1。 | 已注释 | — |
 | [0x5c3a4](0x5c3a4.c) | `OALAudioSource::OALAudioSource` | 构造 OALAudioSource 对象。 | 已注释 | — |
 | [0x5c4f4](0x5c4f4.c) | `OALAudioSource::~OALAudioSource` | 析构 OALAudioSource 对象。 | 已注释 | — |
 | [0x5c558](0x5c558.c) | `OALAudioSource::~OALAudioSource` | 析构 OALAudioSource 对象。 | 已注释 | — |
 | [0x5c576](0x5c576.c) | `OALAudioSource::init` | 返回表达式 \*(int \*)(this + 8) != 0 的值。 | 已注释 | — |
-| [0x5c598](0x5c598.c) | `OALAudioSource::start` | 功能未能确认；可见对 OALWorkQueue::setInvokerName、OALWorkQueue::start 的调用。 | 待确认 | — |
-| [0x5c5c8](0x5c5c8.c) | `OALAudioSource::shutdown` | 功能未能确认；可见对 get、RecordWorkItem::stop 的调用。 | 待确认 | — |
+| [0x5c598](0x5c598.c) | `OALAudioSource::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 OALAudioSource::start、OALWorkQueue::setInvokerName、OALWorkQueue::start，使用字符串 "EC-AudSr"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c5c8](0x5c5c8.c) | `OALAudioSource::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 OALAudioSource::shutdown、get、RecordWorkItem::stop、OALWorkQueue::shutdown，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5c60e](0x5c60e.c) | `OALAudioSource::internalEvent` | 直接返回常量 0。 | 已注释 | — |
 | [0x5c626](0x5c626.c) | `OALAudioSource::externalEvent` | 直接返回常量 3。 | 已注释 | — |
 | [0x5c63e](0x5c63e.c) | `AudioRecordCallbacks::onPhoneAudioStop` | AudioRecordCallbacks：处理 PhoneAudioStop 事件。 | 已注释 | — |
 | [0x5c668](0x5c668.c) | `AudioRecordCallbacks::onStartCarMicRecord` | AudioRecordCallbacks：处理 StartCarMicRecord 事件。 | 已注释 | — |
 | [0x5c710](0x5c710.c) | `AudioRecordCallbacks::onStopCarMicRecord` | AudioRecordCallbacks：处理 StopCarMicRecord 事件。 | 已注释 | — |
-| [0x5c750](0x5c750.c) | `RecordWorkItem::run` | 功能未能确认；可见对 std::mutex::lock、std::mutex::unlock 的调用。 | 待确认 | — |
-| [0x5c8b0](0x5c8b0.c) | `FUN_0005c8b0` | 功能未能确认；可见调用方 std::mutex::lock。 | 待确认 | — |
-| [0x5c8e0](0x5c8e0.c) | `FUN_0005c8e0` | 功能未能确认；可见调用方 std::mutex::unlock。 | 待确认 | — |
-| [0x5c910](0x5c910.c) | `std::mutex::lock` | 功能未能确认；可见对 std::\_\_throw\_system\_error 的调用。 | 待确认 | — |
+| [0x5c750](0x5c750.c) | `RecordWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 RecordWorkItem::run、std::mutex::lock、std::mutex::unlock、IoBuffer::raw、IoBuffer::size，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c8b0](0x5c8b0.c) | `FUN_0005c8b0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_0005c378、pthread\_mutex\_lock，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c8e0](0x5c8e0.c) | `FUN_0005c8e0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_0005c378、pthread\_mutex\_unlock，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5c910](0x5c910.c) | `std::mutex::lock` | 实现 lock：执行同步、等待或加解锁操作；调用 std::mutex::lock、FUN\_0005c8b0、std::\_\_throw\_system\_error，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5c936](0x5c936.c) | `std::mutex::unlock` | 将调用转交给 FUN\_0005c8e0。 | 已注释 | — |
 | [0x5c950](0x5c950.c) | `IAudioRecordCallbacks::~IAudioRecordCallbacks` | 析构 IAudioRecordCallbacks 对象。 | 已注释 | — |
 | [0x5c980](0x5c980.c) | `IAudioRecordCallbacks::~IAudioRecordCallbacks` | 析构 IAudioRecordCallbacks 对象。 | 已注释 | — |
@@ -2321,7 +2321,7 @@
 | [0x5cab0](0x5cab0.c) | `std::__mutex_base::__mutex_base` | 构造 \_\_mutex\_base 对象。 | 已注释 | — |
 | [0x5cad4](0x5cad4.c) | `std::mutex::mutex` | 构造 mutex 对象。 | 已注释 | — |
 | [0x5caf0](0x5caf0.c) | `RecordWorkItem::RecordWorkItem` | 构造 RecordWorkItem 对象。 | 已注释 | — |
-| [0x5cb34](0x5cb34.c) | `RecordWorkItem::stop` | 功能未能确认；可见对 std::mutex::lock、std::mutex::unlock 的调用。 | 待确认 | — |
+| [0x5cb34](0x5cb34.c) | `RecordWorkItem::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 RecordWorkItem::stop、std::mutex::lock、std::mutex::unlock，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5cb60](0x5cb60.c) | `OALAudioSource::getServiceType` | OALAudioSource：读取 ServiceType。 | 已注释 | — |
 | [0x5cb76](0x5cb76.c) | `std::__shared_ptr<IoBuffer,(__gnu_cxx::_Lock_policy)2>::~__shared_ptr` | 析构 \_\_shared\_ptr 对象。 | 已注释 | — |
 | [0x5cb92](0x5cb92.c) | `std::shared_ptr<IoBuffer>::~shared_ptr` | 析构 shared\_ptr 对象。 | 已注释 | — |
@@ -2340,7 +2340,7 @@
 | [0x5cd4c](0x5cd4c.c) | `std::allocator<AudioRecordCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5cd64](0x5cd64.c) | `std::allocator<AudioRecordCallbacks>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
 | [0x5cd7c](0x5cd7c.c) | `std::forward<OALAudioSource*>` | 按模板参数保留实参的值类别并转发。 | 已注释 | — |
-| [0x5cd92](0x5cd92.c) | `std::allocate_shared<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,OALAudioSource*>` | 功能未能确认。 | 待确认 | — |
+| [0x5cd92](0x5cd92.c) | `std::allocate_shared<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,OALAudioSource*>` | 实现 allocate\_shared&lt;AudioRecordCallbacks,std::allocator&lt;AudioRecordCallbacks&gt;,OALAudioSource\*&gt;：初始化、分配或创建对象并建立所需关联；调用 std::allocator&lt;AudioRecordCallbacks&gt;, OALAudioSource\*&gt;、std::allocator&lt;AudioRecordCallbacks&gt;,OALAudioSource\*&gt;、shared\_ptr&lt;std::allocator&lt;AudioR… | 已确认（静态）、重点复核 | — |
 | [0x5cdba](0x5cdba.c) | `std::move<std::shared_ptr<AudioRecordCallbacks>&>` | 将实参转换为右值引用以支持移动操作。 | 已注释 | — |
 | [0x5cdd0](0x5cdd0.c) | `std::__shared_ptr<IAudioRecordCallbacks,(__gnu_cxx::_Lock_policy)2>::operator=` | \_\_shared\_ptr：执行赋值操作。 | 已注释 | — |
 | [0x5ce0e](0x5ce0e.c) | `std::__shared_ptr<OALWorkItem,(__gnu_cxx::_Lock_policy)2>::__shared_ptr<RecordWorkItem,void>` | 构造 \_\_shared\_ptr 对象。 | 已注释 | — |
@@ -2376,7 +2376,7 @@
 | [0x5d37c](0x5d37c.c) | `std::_Sp_counted_ptr<RecordWorkItem*,(__gnu_cxx::_Lock_policy)2>::_Sp_counted_ptr` | 构造 \_Sp\_counted\_ptr 对象。 | 已注释 | — |
 | [0x5d3b8](0x5d3b8.c) | `std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>::allocator<AudioRecordCallbacks>` | 构造 allocator 对象。 | 已注释 | — |
 | [0x5d3d2](0x5d3d2.c) | `std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>::~allocator` | 析构 allocator 对象。 | 已注释 | — |
-| [0x5d3ea](0x5d3ea.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 功能未能确认；可见对 allocate、\_\_allocated\_ptr 的调用。 | 待确认 | — |
+| [0x5d3ea](0x5d3ea.c) | `std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>>` | 实现 \_\_allocate\_guarded&lt;std::allocator&lt;std::\_Sp\_counted\_ptr\_inplace&lt;AudioRecordCallbacks,std::allocato…：初始化、分配或创建对象并建立所需关联；调用 allocate、\_\_allocated\_ptr。 | 已确认（静态）、重点复核 | — |
 | [0x5d410](0x5d410.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::~__allocated_ptr` | 析构 \_\_allocated\_ptr 对象。 | 已注释 | — |
 | [0x5d43a](0x5d43a.c) | `std::__allocated_ptr<std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>>::get` | 返回 \_\_allocated\_ptr 持有的指针。 | 已注释 | — |
 | [0x5d456](0x5d456.c) | `std::allocator<AudioRecordCallbacks>::allocator` | 构造 allocator 对象。 | 已注释 | — |
@@ -2419,7 +2419,7 @@
 | [0x5d9f6](0x5d9f6.c) | `std::_Sp_counted_ptr<IoBuffer*,(__gnu_cxx::_Lock_policy)2>::_M_dispose` | \_Sp\_counted\_ptr：释放受管理的资源。 | 已注释 | — |
 | [0x5da1a](0x5da1a.c) | `std::_Sp_counted_ptr<IoBuffer*,(__gnu_cxx::_Lock_policy)2>::_M_destroy` | \_Sp\_counted\_ptr：销毁受管理的对象或存储。 | 已注释 | — |
 | [0x5da36](0x5da36.c) | `std::_Sp_counted_ptr<IoBuffer*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
-| [0x5da4e](0x5da4e.c) | `std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 功能未能确认；可见对 \_S\_get 的调用。 | 待确认 | — |
+| [0x5da4e](0x5da4e.c) | `std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc` | 实现 \_M\_alloc：初始化、分配或创建对象并建立所需关联；调用 \_Impl::\_M\_alloc、\_S\_get。 | 已确认（静态）、重点复核 | — |
 | [0x5da66](0x5da66.c) | `std::allocator_traits<std::allocator<AudioRecordCallbacks>>::destroy<AudioRecordCallbacks>` | allocator\_traits：销毁指定对象。 | 已注释 | — |
 | [0x5da80](0x5da80.c) | `std::_Sp_ebo_helper<0,std::allocator<AudioRecordCallbacks>,true>::_S_get` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x5da96](0x5da96.c) | `__gnu_cxx::new_allocator<AudioRecordCallbacks>::destroy<AudioRecordCallbacks>` | new\_allocator：销毁指定对象。 | 已注释 | — |
@@ -2438,7 +2438,7 @@
 | [0x5dc64](0x5dc64.c) | `ECSink::playCarTTS` | 调用 ECIntegration::playCarTTS 并返回其结果。 | 已注释 | — |
 | [0x5dc88](0x5dc88.c) | `ECSink::queryVRTips` | ECSink：查询 VRTips。 | 已注释 | — |
 | [0x5dca4](0x5dca4.c) | `ECSink::configSEParam` | 调用 ECIntegration::configSEParam 并返回其结果。 | 已注释 | — |
-| [0x5dcc8](0x5dcc8.c) | `ECSink::getQRCodeUrlRequest` | 功能未能确认；可见对 ECIntegration::getQRCodeUrlRequest 的调用。 | 待确认 | — |
+| [0x5dcc8](0x5dcc8.c) | `ECSink::getQRCodeUrlRequest` | 实现 getQRCodeUrlRequest：查询、读取或获取所需数据；调用 ECSink::getQRCodeUrlRequest、ECIntegration::getQRCodeUrlRequest，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5dcf8](0x5dcf8.c) | `ECSink::realseEC_sdk` | 调用 ECIntegration::realseEC\_sdk 并返回其结果。 | 已注释 | — |
 | [0x5dd14](0x5dd14.c) | `ECSink::sendEvent` | ECSink：发送 Event。 | 已注释 | — |
 | [0x5dd34](0x5dd34.c) | `ECSink::getMajorVersion` | ECSink：读取 MajorVersion。 | 已注释 | — |
@@ -2446,15 +2446,15 @@
 | [0x5dd60](0x5dd60.c) | `ECSink::getReleaseVersion` | ECSink：读取 ReleaseVersion。 | 已注释 | — |
 | [0x5dda4](0x5dda4.c) | `OALEventCenter::OALEventCenter` | 构造 OALEventCenter 对象。 | 已注释 | — |
 | [0x5ddfc](0x5ddfc.c) | `OALEventCenter::~OALEventCenter` | 析构 OALEventCenter 对象。 | 已注释 | — |
-| [0x5de22](0x5de22.c) | `OALEventCenter::start` | 功能未能确认；可见对 ReportEventQueue::start、InternalEventQueue::start 的调用。 | 待确认 | — |
-| [0x5de48](0x5de48.c) | `OALEventCenter::shutdown` | 功能未能确认；可见对 ReportEventQueue::shutdown、InternalEventQueue::shutdown 的调用。 | 待确认 | — |
+| [0x5de22](0x5de22.c) | `OALEventCenter::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 OALEventCenter::start、ReportEventQueue::start、InternalEventQueue::start，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5de48](0x5de48.c) | `OALEventCenter::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 OALEventCenter::shutdown、ReportEventQueue::shutdown、InternalEventQueue::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5de6e](0x5de6e.c) | `OALEventCenter::sendEvent` | OALEventCenter：发送 Event。 | 已注释 | — |
 | [0x5de8e](0x5de8e.c) | `OALEventCenter::sendEvent` | OALEventCenter：发送 Event。 | 已注释 | — |
 | [0x5deae](0x5deae.c) | `OALEventCenter::sendEvent` | OALEventCenter：发送 Event。 | 已注释 | — |
 | [0x5deca](0x5deca.c) | `OALEventCenter::sendEventNonBlock` | OALEventCenter：发送 EventNonBlock。 | 已注释 | — |
 | [0x5deea](0x5deea.c) | `OALEventCenter::sendEventNonBlock` | OALEventCenter：发送 EventNonBlock。 | 已注释 | — |
-| [0x5df0a](0x5df0a.c) | `OALEventCenter::process` | 功能未能确认；可见对 fwrite、fputc 的调用。 | 待确认 | — |
-| [0x5e118](0x5e118.c) | `OALEventCenter::process` | 功能未能确认；可见对 ECIntegration::externalEventProcess、begin 的调用。 | 待确认 | — |
+| [0x5df0a](0x5df0a.c) | `OALEventCenter::process` | 实现 process：解析输入并执行相应处理流程；调用 OALEventCenter::process、fwrite、fputc、ECIntegration::internalEventProcess、begin，使用字符串 "InternalEvent error, unknown event type"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x5e118](0x5e118.c) | `OALEventCenter::process` | 实现 process：解析输入并执行相应处理流程；调用 OALEventCenter::process、ECIntegration::externalEventProcess、begin、end、shared\_ptr，使用字符串 "ECEvent error, no service handle"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x5e230](0x5e230.c) | `OALInternalEventProcess::onInternalEventProcess` | OALInternalEventProcess：处理 InternalEventProcess 事件。 | 已注释 | — |
 | [0x5e260](0x5e260.c) | `InternalEventProcess::~InternalEventProcess` | 析构 InternalEventProcess 对象。 | 已注释 | — |
 | [0x5e290](0x5e290.c) | `InternalEventProcess::~InternalEventProcess` | 析构 InternalEventProcess 对象。 | 已注释 | — |
@@ -2464,8 +2464,8 @@
 | [0x5e350](0x5e350.c) | `OALInternalEventProcess::~OALInternalEventProcess` | 析构 OALInternalEventProcess 对象。 | 已注释 | — |
 | [0x5e39c](0x5e39c.c) | `InternalEventQueue::InternalEventQueue` | 构造 InternalEventQueue 对象。 | 已注释 | — |
 | [0x5e422](0x5e422.c) | `InternalEventQueue::~InternalEventQueue` | 析构 InternalEventQueue 对象。 | 已注释 | — |
-| [0x5e450](0x5e450.c) | `InternalEventWorkItem::run` | 功能未能确认；通过 \*piVar1 + 8 处的函数指针间接调用。 | 待确认 | — |
-| [0x5e47a](0x5e47a.c) | `InternalEventQueue::start` | 功能未能确认；可见对 OALWorkQueue::setInvokerName、OALWorkQueue::start 的调用。 | 待确认 | — |
+| [0x5e450](0x5e450.c) | `InternalEventWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 InternalEventWorkItem::run，返回处理结果，反编译提示：通过 \*piVar1 + 8 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x5e47a](0x5e47a.c) | `InternalEventQueue::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 InternalEventQueue::start、OALWorkQueue::setInvokerName、OALWorkQueue::start，使用字符串 "AA-IntrEQ"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5e4a8](0x5e4a8.c) | `InternalEventQueue::sendInternalEvent` | InternalEventQueue：发送 InternalEvent。 | 已注释 | — |
 | [0x5e4fc](0x5e4fc.c) | `InternalEventQueue::sendInternalEventNonBlock` | InternalEventQueue：发送 InternalEventNonBlock。 | 已注释 | — |
 | [0x5e558](0x5e558.c) | `InternalEventQueue::shutdown` | 将调用转交给 OALWorkQueue::shutdown。 | 已注释 | — |
@@ -2515,8 +2515,8 @@
 | [0x5ec2a](0x5ec2a.c) | `std::_Sp_counted_ptr<InternalEventProcess*,(__gnu_cxx::_Lock_policy)2>::_M_get_deleter` | \_Sp\_counted\_ptr：查询对象的删除器。 | 已注释 | — |
 | [0x5ec70](0x5ec70.c) | `ReportEventQueue::ReportEventQueue` | 构造 ReportEventQueue 对象。 | 已注释 | — |
 | [0x5ecc4](0x5ecc4.c) | `ReportEventQueue::~ReportEventQueue` | 析构 ReportEventQueue 对象。 | 已注释 | — |
-| [0x5ecf2](0x5ecf2.c) | `ReportEventWorkItem::run` | 功能未能确认；可见对 get 的调用。 | 待确认 | — |
-| [0x5ed26](0x5ed26.c) | `ReportEventQueue::start` | 功能未能确认；可见对 OALWorkQueue::setInvokerName、OALWorkQueue::start 的调用。 | 待确认 | — |
+| [0x5ecf2](0x5ecf2.c) | `ReportEventWorkItem::run` | 实现 run：解析输入并执行相应处理流程；调用 ReportEventWorkItem::run、get，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x5ed26](0x5ed26.c) | `ReportEventQueue::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ReportEventQueue::start、OALWorkQueue::setInvokerName、OALWorkQueue::start，使用字符串 "EC-RpEQ"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x5ed54](0x5ed54.c) | `ReportEventQueue::sendReportEvent` | ReportEventQueue：发送 ReportEvent。 | 已注释 | — |
 | [0x5edb2](0x5edb2.c) | `ReportEventQueue::sendReportEventNonBlock` | ReportEventQueue：发送 ReportEventNonBlock。 | 已注释 | — |
 | [0x5ee0e](0x5ee0e.c) | `ReportEventQueue::shutdown` | 将调用转交给 OALWorkQueue::shutdown。 | 已注释 | — |

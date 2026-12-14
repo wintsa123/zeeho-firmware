@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eloop_register_signal 的调用。
+// 功能：实现 eloop_register_signal_terminate：处理异常、断言或终止执行流程；调用 eloop_register_signal，根据条件分支处理。
 // 名称：eloop_register_signal_terminate
 // 地址：0x1b46c
 // 组件：libwpa_cli.so

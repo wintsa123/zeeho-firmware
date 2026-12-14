@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pte_alloc 的调用。
+// 功能：为 mm 指定地址取得并锁定 PTE：在 page_table_lock 下沿 pgd/pmd 查找，必要时分配 PTE 页，返回加锁后的 pte 指针，失败返回 NULL。
 // 名称：__get_locked_pte
 // 地址：0xc047ba3c
 // 组件：Linux

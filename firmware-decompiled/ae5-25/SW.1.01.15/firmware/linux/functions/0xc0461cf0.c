@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 touch_atime 的调用。
+// 功能：只读文件的 mmap 回调：要求 VMA 带 VM_SHARED|VM_MAYWRITE 标志，随后与通用文件映射相同的校验/atime/vm_ops 设置。
 // 名称：generic_file_readonly_mmap
 // 地址：0xc0461cf0
 // 组件：Linux

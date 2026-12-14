@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__local_bh_enable_ip 的调用。
+// 功能：注册 IPv6 协议处理表：检查并链接到 inet6_protosw 列表。
 // 名称：inet6_register_protosw
 // 地址：0xc0698030
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_print、gst_discoverer_info_get_result 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_print、gst_discoverer_info_get_result、gst_discoverer_info_get_uri、gst_discoverer_info_get_missing_elements_installer_details、gst_discoverer_info_get_stream_info，使用字符串 "Could not discover URI "，并访问全局量 DAT_0000cfd8，按多分支选择处理路径。
 // 名称：FUN_0000b91c
 // 地址：0xb91c
 // 组件：gst-discoverer-1.0

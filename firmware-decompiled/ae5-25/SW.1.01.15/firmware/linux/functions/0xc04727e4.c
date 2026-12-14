@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、touch_atime 的调用。
+// 功能：shmem 文件读：逐段获取页缓存页并复制到用户迭代器，更新 atime 与预读。
 // 名称：shmem_file_read_iter
 // 地址：0xc04727e4
 // 组件：Linux

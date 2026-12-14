@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、QHeaderView::logicalIndex 的调用。
+// 功能：实现 moveCursor：复制、移动或整理数据；调用 QTableView::moveCursor、QPersistentModelIndex::operator_cast_to_QModelIndex_、QHeaderView::logicalIndex、isRowHidden、isColumnHidden，操作全局量 LAB_419371a6、LAB_4193718e，按多分支选择处理路径，包含循环遍历。
 // 名称：moveCursor
 // 地址：0x41937104
 // 组件：libQt5Widgets.so.5.3.2

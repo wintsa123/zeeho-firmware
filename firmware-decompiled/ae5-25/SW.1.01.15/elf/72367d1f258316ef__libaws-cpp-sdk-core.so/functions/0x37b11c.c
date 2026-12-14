@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSuccess、GetError 的调用。
+// 功能：AdaptiveRetryStrategy 的 IsThrottlingResponse 实现：检查错误类型或 HTTP 状态码是否为限流/节流响应，供自适应重试判断。
 // 名称：IsThrottlingResponse
 // 地址：0x37b11c
 // 组件：libaws-cpp-sdk-core.so

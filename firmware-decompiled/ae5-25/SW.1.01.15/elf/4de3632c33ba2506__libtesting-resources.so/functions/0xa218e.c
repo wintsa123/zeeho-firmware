@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigemptyset、sigaction 的调用。
+// 功能：死亡测试子进程启动实现：按 FLAGS_gtest_death_test_use_fork 选择 clone 或 fork 拉起执行 FUN_000a1dec 的子进程，临时安装信号 0x1b 处理并在结束后恢复，返回子进程 PID。
 // 名称：FUN_000a218e
 // 地址：0xa218e
 // 组件：libtesting-resources.so

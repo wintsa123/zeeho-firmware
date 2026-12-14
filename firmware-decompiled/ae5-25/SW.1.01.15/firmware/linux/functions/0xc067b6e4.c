@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、ip_mc_del1_src 的调用。
+// 功能：向组播组源过滤添加源：按需扩展sources数组（kmem_cache_alloc），调整IMSF_INCLUDE/EXCLUDE状态并保留现有源，最后发出组播路由事件。
 // 名称：ip_mc_add_src
 // 地址：0xc067b6e4
 // 组件：Linux

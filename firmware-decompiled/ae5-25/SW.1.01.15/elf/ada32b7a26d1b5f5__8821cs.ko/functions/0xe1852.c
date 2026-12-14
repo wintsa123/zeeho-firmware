@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_mac_reg 的调用。
+// 功能：实现 phydm_la_set_buff_mode：设置、写入或发送数据；调用 printk、odm_set_mac_reg，使用字符串 "[%s] Warning!"，并访问全局量 LAB_000e18e2，根据条件分支处理。
 // 名称：phydm_la_set_buff_mode
 // 地址：0xe1852
 // 组件：8821cs.ko

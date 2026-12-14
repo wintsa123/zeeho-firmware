@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 this 偏移 8 处的操作。
+// 功能：QSequentialIterableImpl::getImpl<std::vector<int>>：把容器指针第 0 个字、索引与类型标记组装成 VariantData 写回 this。
 // 名称：getImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x636c2
 // 组件：libcfeasyconnect.so

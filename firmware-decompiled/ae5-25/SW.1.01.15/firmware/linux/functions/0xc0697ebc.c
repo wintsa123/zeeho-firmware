@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_sock_mc_close、ipv6_sock_ac_close 的调用。
+// 功能：关闭 IPv6 套接字：清理组播/任播成员关系后调用 inet_release。
 // 名称：inet6_release
 // 地址：0xc0697ebc
 // 组件：Linux

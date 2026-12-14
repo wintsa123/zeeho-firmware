@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::visualRect、QCommonStyle::subElementRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QStyle::visualRect、QCommonStyle::subElementRect、QStyle::proxy、FUN_418a77c0，操作全局量 LAB_418bda32、LAB_418bda5e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418bd994
 // 地址：0x418bd994
 // 组件：libQt5Widgets.so.5.3.2

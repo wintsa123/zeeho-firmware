@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_next_chunk、_cond_resched 的调用。
+// 功能：统计 shmem 在指定索引范围内的 swap 占用页数。
 // 名称：shmem_partial_swap_usage
 // 地址：0xc04737f0
 // 组件：Linux

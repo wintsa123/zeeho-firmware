@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qgetenv、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001acfa、FUN_00021990、qgetenv、FUN_0001ace0、strlen，使用字符串 "KDE"，并访问全局量 DAT_00034568，根据条件分支处理。
 // 名称：FUN_000219fc
 // 地址：0x219fc
 // 组件：libqlinuxfb.so

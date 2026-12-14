@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_checksums_crc32 的调用。
+// 功能：读取 header 值类型字节并分派：0/1→bool、2→byte、3→int16、4→int32、5/8→int64、6/7→string/bytebuf、9→uuid（16 字节），未知类型报 0x1006，并设置对应长度与下一步状态。
 // 名称：FUN_00405314
 // 地址：0x405314
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<SpDisLabel*> 写时复制扩增：分离共享数据后搬移前后两段指针元素并回收旧数据。
 // 名称：detach_helper_grow
 // 地址：0x41e95000
 // 组件：libcomviews.so.1.0.0

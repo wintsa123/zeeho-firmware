@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_free、strncmp 的调用。
+// 功能：实现 plist_from_xml：处理相关业务逻辑；调用 FUN_00013ac0、free、plist_free、FUN_00013a60、strncmp，使用字符串 "!DOCTYPE"，并访问全局量 LAB_000146ca，根据条件分支处理。
 // 名称：plist_from_xml
 // 地址：0x146b0
 // 组件：libplist-2.0.so.3.3.0

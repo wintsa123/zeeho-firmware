@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、SUB84 的调用。
+// 功能：实现 av_opt_set_int：设置、写入或发送数据；调用 av_opt_find2、FUN_0003e99c、FUN_0003eaa4、av_log，使用字符串 "Value %f for parameter \'%s\' is not a valid …"，并访问全局量 LAB_0002817e，按多分支选择处理路径。
 // 名称：av_opt_set_int
 // 地址：0x280d8
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup、xfrm_state_lookup_byaddr 的调用。
+// 功能：按用户传入的 id 或 selector+地址查 SA：调 xfrm_state_lookup 或 byaddr，返回状态指针和错误码。
 // 名称：xfrm_user_state_lookup.constprop.0
 // 地址：0xc0693ce0
 // 组件：Linux

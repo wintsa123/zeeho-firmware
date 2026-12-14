@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：解析模板字符串并初始化结果字节缓冲；入参 param_1、param_2、param_3、param_4、param_5、param_6，主要调用 aws_byte_buf_init、FUN_00555184、s_append_template_prefix_to_buffer、aws_logger_get，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_byte_buf_init_from_resolved_templated_string
 // 地址：0x5554f0
 // 组件：libaws-cpp-sdk-core.so

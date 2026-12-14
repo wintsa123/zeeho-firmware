@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages 的调用。
+// 功能：释放 simple_transaction 文件：调用 free_pages 释放 file->private_data(0x78) 指向的临时页(order=0)，返回 0。
 // 名称：simple_transaction_release
 // 地址：0xc04aa668
 // 组件：Linux

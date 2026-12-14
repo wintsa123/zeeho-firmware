@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_center_ch、rtw_get_op_chs_by_cch_bw 的调用。
+// 功能：实现 op_class_pref_apply_regulatory：处理相关业务逻辑；调用 rtw_get_center_ch、rtw_get_op_chs_by_cch_bw、rtw_chset_search_ch、rtw_rfctl_dfs_domain_unknown、rtw_rfctl_get_reg_max_txpwr_mbm，操作全局量 LAB_000460fe、LAB_0004610e，按多分支选择处理路径，包含循环遍历。
 // 名称：op_class_pref_apply_regulatory
 // 地址：0x460a8
 // 组件：8821cs.ko

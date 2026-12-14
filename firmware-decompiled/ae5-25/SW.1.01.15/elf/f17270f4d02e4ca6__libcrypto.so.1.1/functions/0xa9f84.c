@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DES_set_odd_parity：设置、写入或发送数据；操作全局量 DAT_00181900。
 // 名称：DES_set_odd_parity
 // 地址：0xa9f84
 // 组件：libcrypto.so.1.1

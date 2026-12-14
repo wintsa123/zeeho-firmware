@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 class 目录对应的 kobject 所占内存，通过页描述符缓存归还页块。
 // 名称：class_dir_release
 // 地址：0xc0582e94
 // 组件：Linux

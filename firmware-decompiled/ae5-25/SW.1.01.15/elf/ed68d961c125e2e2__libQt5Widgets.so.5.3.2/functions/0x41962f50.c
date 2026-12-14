@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instantInvalidatePropagation、QGraphicsLayoutItem::isLayout 的调用。
+// 功能：实现 invalidate：处理相关业务逻辑；调用 QGraphicsLayout::invalidate、instantInvalidatePropagation、QGraphicsLayoutItem::isLayout、QGraphicsLayoutItem::parentLayoutItem、operator_new，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：invalidate
 // 地址：0x41962f50
 // 组件：libQt5Widgets.so.5.3.2

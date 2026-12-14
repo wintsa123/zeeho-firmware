@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、GetLength 的调用。
+// 功能：FinalizeDecryption：调用 EVP_DecryptFinal_ex 完成解密、校验填充并返回明文块。
 // 名称：FinalizeDecryption
 // 地址：0x38dd4c
 // 组件：libaws-cpp-sdk-core.so

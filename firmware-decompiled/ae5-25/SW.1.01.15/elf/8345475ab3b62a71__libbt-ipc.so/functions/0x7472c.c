@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、lib_gatt_client_can_send_now 的调用。
+// 功能：发送 ATT Write Without Response(0x52)：校验目标连接与 MTU/长度限制，在 L2CAP 可发送时直接构造句柄+值报文并经 CID 4 发送。
 // 名称：gatt_client_write_value_of_characteristic_without_response
 // 地址：0x7472c
 // 组件：libbt-ipc.so

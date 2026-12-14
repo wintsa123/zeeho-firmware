@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUint16Ser、CsrMemCpySer 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrUint16Ser、CsrMemCpySer、__stack_chk_fail，根据条件分支处理。
 // 名称：FUN_001f2580
 // 地址：0x1f2580
 // 组件：libGbtsTask.so

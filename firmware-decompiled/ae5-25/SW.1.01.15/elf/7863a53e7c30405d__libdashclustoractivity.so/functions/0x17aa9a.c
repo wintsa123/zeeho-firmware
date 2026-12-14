@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_new2、QRinput_newMQR 的调用。
+// 功能：QRinput_dup：复制一个 QRinput（按标准或 Micro 新建同参数结构），逐段 malloc 0x14 结构并 memcpy 数据字节后链接到新输入。
 // 名称：QRinput_dup
 // 地址：0x17aa9a
 // 组件：libdashclustoractivity.so

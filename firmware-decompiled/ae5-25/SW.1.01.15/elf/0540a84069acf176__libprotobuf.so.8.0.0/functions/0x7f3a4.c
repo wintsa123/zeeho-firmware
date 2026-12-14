@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindSymbol、MaybeParse 的调用。
+// 功能：实现 FindFileContainingSymbol：查询、读取或获取所需数据；调用 google::protobuf::EncodedDescriptorDatabase::FindFileContainingSymbol、FindSymbol、MaybeParse，返回处理结果。
 // 名称：FindFileContainingSymbol
 // 地址：0x7f3a4
 // 组件：libprotobuf.so.8.0.0

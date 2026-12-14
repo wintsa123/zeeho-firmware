@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_register_service、memcpy 的调用。
+// 功能：注册 A2DP/AVDTP 服务：注册 PSM 0x1b 的 L2CAP 服务并生成/注册带自定义属性的 SDP 服务记录。
 // 名称：lib_avdtp_register_service
 // 地址：0x67b78
 // 组件：libbt-ipc.so

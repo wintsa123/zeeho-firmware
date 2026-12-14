@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2fc4、FUN_003a2fdc。
+// 功能：从空 XML 结果回调（39dfaa）捕获区取上下文指针，经 3a2f9c/3a2fb4 两段访问。
 // 名称：FUN_003a295a
 // 地址：0x3a295a
 // 组件：libaws-cpp-sdk-core.so

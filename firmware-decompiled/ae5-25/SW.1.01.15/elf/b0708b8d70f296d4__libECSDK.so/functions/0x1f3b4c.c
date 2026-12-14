@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_mem_ctrl、lh_new 的调用。
+// 功能：实现 OBJ_NAME_init：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_mem_ctrl、lh_new，操作全局量 DAT_00372c58、LAB_001f3af0_1，根据条件分支处理，返回处理结果。
 // 名称：OBJ_NAME_init
 // 地址：0x1f3b4c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 card + 0x68 处的函数指针间接调用。
+// 功能：实现 dfb_gfxcard_after_set_var：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x0004e3fa，反编译提示：通过 card + 0x68 处的函数指针间接调用。
 // 名称：dfb_gfxcard_after_set_var
 // 地址：0x4e3dc
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data 的调用。
+// 功能：判断当前线程是否为 async 执行线程：通过 kthread_data 取 worker 并检查其当前 work 是否属于 async 执行上下文。
 // 名称：current_is_async
 // 地址：0xc04317f8
 // 组件：Linux

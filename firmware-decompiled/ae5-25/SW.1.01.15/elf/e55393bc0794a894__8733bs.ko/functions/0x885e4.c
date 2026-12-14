@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_sec_cam_cache 的调用。
+// 功能：实现 proc_get_sec_cam_cache：查询、读取或获取所需数据；调用 dump_sec_cam_cache，读写参数对象字段。
 // 名称：proc_get_sec_cam_cache
 // 地址：0x885e4
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_power_num：电量数值显示槽；0xffff 显示 "--"，否则以 %1.%2 将 param/10 与 param%10 拼成一位小数文本，经 vtable+0x1a4 更新界面。
 // 名称：slots_power_num
 // 地址：0x1023f4
 // 组件：libdashclustoractivity.so

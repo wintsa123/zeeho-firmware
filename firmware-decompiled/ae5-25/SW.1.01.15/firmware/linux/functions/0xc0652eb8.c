@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、raw_local_deliver 的调用。
+// 功能：把已到达本机的 IPv4 报文交给对应传输层协议：检查 xfrm 策略、查到 inet_protocol 后经 raw_local_deliver 与 handler 投递，无处理者时发 ICMP 协议不可达。
 // 名称：ip_local_deliver_finish
 // 地址：0xc0652eb8
 // 组件：Linux

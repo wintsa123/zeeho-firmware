@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufIsEmpty、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033e20、xmlBufIsEmpty、strcmp、xmlBufShrink、xmlBufCreate，使用字符串 "switching encoding : no input "，并访问全局量 LAB_00033f40，根据条件分支处理。
 // 名称：FUN_00033ea4
 // 地址：0x33ea4
 // 组件：libxml2.so.2.9.4

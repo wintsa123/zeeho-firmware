@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_get_first、ping_get_next 的调用。
+// 功能：按序号在ping socket集合中取第idx个匹配项，遍历时用ping_get_first/ping_get_next定位。
 // 名称：ping_get_idx
 // 地址：0xc0681b10
 // 组件：Linux

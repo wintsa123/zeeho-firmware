@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_uint16_r、store_service_record_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 sdp_uint16_r、store_service_record_handle、FUN_00258d0c、build_attr_srch_resp、FUN_002578d8，操作全局量 LAB_00259334、DAT_00476988，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00259290
 // 地址：0x259290
 // 组件：libGbtsTask.so

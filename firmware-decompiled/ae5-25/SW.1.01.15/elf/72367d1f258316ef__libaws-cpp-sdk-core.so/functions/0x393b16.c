@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::GetDocument、__assert_fail 的调用。
+// 功能：删除旧文本子节点，若传入文本非空则新建 XMLText 节点并链接为子节点。
 // 名称：SetText
 // 地址：0x393b16
 // 组件：libaws-cpp-sdk-core.so

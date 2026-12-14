@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_mod_get、crypto_create_tfm 的调用。
+// 功能：为 shash 模板初始化异步 ahash 操作：获取算法模块并创建内部 shash tfm，安装 update/final/digest 适配回调。
 // 名称：crypto_init_shash_ops_async
 // 地址：0xc0509554
 // 组件：Linux

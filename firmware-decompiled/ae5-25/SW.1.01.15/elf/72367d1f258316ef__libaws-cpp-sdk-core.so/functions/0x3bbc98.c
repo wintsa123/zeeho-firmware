@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_d2lz 的调用。
+// 功能：把秒级浮点时长乘以 1e9 转换为纳秒整数时长，底层先乘缩放因子再截断为 long long。
 // 名称：__cast<double,std::ratio<1ll,1ll>>
 // 地址：0x3bbc98
 // 组件：libaws-cpp-sdk-core.so

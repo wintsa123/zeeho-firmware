@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrPmemFree 的调用。
+// 功能：实现 CsrBtHfConnectedStateHfChldReqHandler：处理相关业务逻辑；调用 CsrPmemAlloc、CsrPmemFree、memcpy、CsrBtHfHsSendCmDataReq、__stack_chk_fail，使用字符串 "AT+BTRH="，并访问全局量 LAB_00176360，按多分支选择处理路径。
 // 名称：CsrBtHfConnectedStateHfChldReqHandler
 // 地址：0x1761e8
 // 组件：libGbtsTask.so

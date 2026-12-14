@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、dfb_screen_get_info 的调用。
+// 功能：实现 IDirectFBScreen_Construct：处理相关业务逻辑；调用 direct_calloc、dfb_screen_get_info、dfb_screen_id_translated，操作全局量 LAB_000673d4_1、LAB_00067c94_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBScreen_Construct
 // 地址：0x67d4c
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_module_get_service、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ft_module_get_service、strcmp，使用字符串 "postscript-cmaps"，并访问全局量 LAB_0002c554，根据条件分支处理。
 // 名称：FUN_0002c520
 // 地址：0x2c520
 // 组件：libfreetype.so.6.11.1

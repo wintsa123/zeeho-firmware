@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_memcmp 的调用。
+// 功能：实现 rtw_acl_add_sta：设置、写入或发送数据；调用 rtw_end_of_queue_search、_rtw_memcmp、_rtw_init_listhead、_rtw_memcpy、rtw_list_insert_tail，使用字符串 "existed"，并访问全局量 LAB_00050858，根据条件分支处理。
 // 名称：rtw_acl_add_sta
 // 地址：0x50768
 // 组件：8821cs.ko

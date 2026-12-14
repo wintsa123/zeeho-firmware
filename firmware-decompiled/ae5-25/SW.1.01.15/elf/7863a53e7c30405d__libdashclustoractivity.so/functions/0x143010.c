@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UpdataTimeshow、FirstBaseWidget::UpdateSelectRow 的调用。
+// 功能：时间显示刷新槽：调用 UpdataTimeshow 后视需要刷新选中行。
 // 名称：slot_UpdataTimeshow
 // 地址：0x143010
 // 组件：libdashclustoractivity.so

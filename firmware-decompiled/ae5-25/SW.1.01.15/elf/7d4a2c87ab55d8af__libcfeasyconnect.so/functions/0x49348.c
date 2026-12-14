@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ImplicitRule 的调用。
+// 功能：销毁 QList<spappframework::ImplicitRule> 一段节点区间：从后往前对每个非空 ImplicitRule 指针调用析构并 operator delete。
 // 名称：FUN_00049348
 // 地址：0x49348
 // 组件：libcfeasyconnect.so

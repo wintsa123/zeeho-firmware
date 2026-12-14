@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00575aea、FUN_00575be6。
+// 功能：向 cJSON 对象添加引用项：创建浅引用副本，再以指定键名加入对象
 // 名称：cJSON_AddItemReferenceToObject
 // 地址：0x575d20
 // 组件：libaws-cpp-sdk-core.so

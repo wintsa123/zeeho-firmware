@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_M_empty、std::__throw_bad_function_call 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Function_base::_M_empty、std::__throw_bad_function_call、std::forward<AlibabaCloud::OSS::OssClient_const*>、std::forward<AlibabaCloud::OSS::UploadPartRequest_const&>、FUN_0017efa2，根据条件分支处理。
 // 名称：FUN_0017d9a2
 // 地址：0x17d9a2
 // 组件：libalibabacloud-oss-cpp-sdk.so

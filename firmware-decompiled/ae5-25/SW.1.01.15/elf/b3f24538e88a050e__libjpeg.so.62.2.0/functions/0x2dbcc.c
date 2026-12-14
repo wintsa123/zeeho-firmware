@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_calc_output_dimensions、memcpy 的调用。
+// 功能：实现 jinit_master_decompress：处理相关业务逻辑；调用 jpeg_calc_output_dimensions、memset、memcpy、FUN_0002d6b0、jinit_1pass_quantizer，操作全局量 LAB_0002de76、LAB_0002dd9e，根据条件分支处理，读写参数对象字段。
 // 名称：jinit_master_decompress
 // 地址：0x2dbcc
 // 组件：libjpeg.so.62.2.0

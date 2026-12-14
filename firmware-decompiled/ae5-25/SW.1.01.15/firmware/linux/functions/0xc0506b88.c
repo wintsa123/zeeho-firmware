@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_grab_spawn 的调用。
+// 功能：把 spawn 的类型指针设为 aead 类型（DAT_c06dd698），再调用 crypto_grab_spawn 完成算法抓取。
 // 名称：crypto_grab_aead
 // 地址：0xc0506b88
 // 组件：Linux

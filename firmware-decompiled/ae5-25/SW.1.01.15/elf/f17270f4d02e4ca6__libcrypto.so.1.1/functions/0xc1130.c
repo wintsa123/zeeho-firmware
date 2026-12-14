@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000c3a00、FUN_000c3da8。
+// 功能：实现 thunk_FUN_000c02b8：处理相关业务逻辑；调用 FUN_000c3a00、FUN_000c3da8、FUN_000be61c、FUN_000c022c、FUN_000c00c4，操作全局量 DAT_001db9c4，包含循环遍历，读写参数对象字段。
 // 名称：thunk_FUN_000c02b8
 // 地址：0xc1130
 // 组件：libcrypto.so.1.1

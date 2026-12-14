@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 333 · 未确认 274 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 333 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libopus.so.0.5.3`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · opus\_packet\_parse、opus\_decoder\_destroy、opus\_decoder\_get\_nb\_samples。以下功能依据静态注释推断。
+共享库 · opus\_strerror、opus\_get\_version\_string、thunk\_FUN\_00029c28。以下功能依据静态注释推断。
 
-- [0x30750](functions/0x30750.c) 将调用转交给 FUN\_0003044c，不传入参数。
-- [0x314a4](functions/0x314a4.c) 释放堆内存（free）。
-- [0x317bc](functions/0x317bc.c) 将调用转交给 opus\_packet\_get\_nb\_samples。
+- [0x14198](functions/0x14198.c) 实现 opus\_strerror：处理相关业务逻辑；使用字符串 "unknown error"，并访问全局量 PTR\_s\_success\_0004ccd0，根据条件分支处理，读写参数对象字段。
+- [0x141b8](functions/0x141b8.c) 实现 opus\_get\_version\_string：查询、读取或获取所需数据；使用字符串 "libopus 1.1.3-fixed"，返回处理结果。
+- [0x29d28](functions/0x29d28.c) 实现 thunk\_FUN\_00029c28：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x400、0x6d2、0x3a8a。
 
 ## 调用线索
 
-[0x30750](functions/0x30750.c) → [0x3044c](functions/0x3044c.c) · [0x114b8](functions/0x114b8.c) → [0x11678](functions/0x11678.c) · [0x116fc](functions/0x116fc.c) → [0x1169c](functions/0x1169c.c) · [0x11800](functions/0x11800.c) → [0x1ada4](functions/0x1ada4.c) · [0x11800](functions/0x11800.c) → [0x36c28](functions/0x36c28.c)
+[0x114b8](functions/0x114b8.c) → [0x11678](functions/0x11678.c) · [0x116fc](functions/0x116fc.c) → [0x1169c](functions/0x1169c.c) · [0x11800](functions/0x11800.c) → [0x1ada4](functions/0x1ada4.c) · [0x11800](functions/0x11800.c) → [0x36c28](functions/0x36c28.c) · [0x118b4](functions/0x118b4.c) → [0x19d54](functions/0x19d54.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、rtw_hal_get_hwreg 的调用。
+// 功能：实现 sd_int_hdl：处理相关业务逻辑；调用 ATOMIC_READ、rtw_hal_get_hwreg、_rtw_read_mem、rtl8821cs_clear_interrupt、sd_int_dpc，使用字符串 "%s%sRTW: WARN %s: unexpected interrupt! "，根据条件分支处理，读写参数对象字段。
 // 名称：sd_int_hdl
 // 地址：0xb5008
 // 组件：8821cs.ko

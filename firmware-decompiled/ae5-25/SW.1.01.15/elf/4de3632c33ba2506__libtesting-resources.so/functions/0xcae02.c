@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：为 map<string,unsigned int> 执行红黑树下界查找，返回首个不小于给定 string 键的结点迭代器。
 // 名称：lower_bound
 // 地址：0xcae02
 // 组件：libtesting-resources.so

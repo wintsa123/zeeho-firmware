@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：QR 掩膜生成函数：按 ((row+col)%2+(row*col)%3)%2==0 翻转未保留单元并统计。
 // 名称：FUN_41ea7a78
 // 地址：0x41ea7a78
 // 组件：libcomviews.so.1.0.0

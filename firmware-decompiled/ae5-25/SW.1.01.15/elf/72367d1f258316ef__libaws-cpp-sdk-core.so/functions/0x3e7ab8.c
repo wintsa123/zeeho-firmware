@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 BYO 加密 SHA256-HMAC 工厂回调；未编译 BYO_CRYPTO 时仅在 logger 级别≥3 以 0x404 记录 SetBYOCryptoNewSHA256HMACCallback 无效果的告警。
 // 名称：SetBYOCryptoNewSHA256HMACCallback
 // 地址：0x3e7ab8
 // 组件：libaws-cpp-sdk-core.so

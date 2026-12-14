@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、CRYPTO_free 的调用。
+// 功能：实现 gost_set_default_param：设置、写入或发送数据；调用 getenv、CRYPTO_free、BUF_strdup，使用字符串 "CRYPT_PARAMS"，并访问全局量 DAT_0002bf1c，根据条件分支处理。
 // 名称：gost_set_default_param
 // 地址：0x1ca18
 // 组件：libgost.so

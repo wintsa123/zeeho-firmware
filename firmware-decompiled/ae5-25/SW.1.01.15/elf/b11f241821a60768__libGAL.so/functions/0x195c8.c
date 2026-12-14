@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Allocate、gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoBRUSH_CACHE_AddBrush：设置、写入或发送数据；调用 gcoOS_Allocate、gcoOS_DebugStatus2Name，操作全局量 DAT_000554f8，根据条件分支处理，读写参数对象字段。
 // 名称：gcoBRUSH_CACHE_AddBrush
 // 地址：0x195c8
 // 组件：libGAL.so

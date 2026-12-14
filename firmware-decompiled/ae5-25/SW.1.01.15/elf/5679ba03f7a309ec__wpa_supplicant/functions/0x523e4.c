@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0xe2 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cbfb4、FUN_000204c8、FUN_000256e6、FUN_000cb0f2、FUN_00020a34，使用字符串 "P2P: Removing P2P connection due to single ch…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000523e4
 // 地址：0x523e4
 // 组件：wpa_supplicant

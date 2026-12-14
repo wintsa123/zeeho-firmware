@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_file_write_iter），调用 fuse_update_attributes、generic_file_write_iter、down_write。
+// 功能：FUSE 写迭代入口：写回缓存关闭时刷新属性后走 generic_file_write_iter；开启时持 inode 写锁做通用写检查、权限/时间更新，按 O_DIRECT 分流直接写或 fuse_perform_write。
 // 名称：fuse_file_write_iter
 // 地址：0xc04e5568
 // 组件：Linux

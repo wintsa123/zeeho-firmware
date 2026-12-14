@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_ps_info：设置、写入或发送数据；调用 CARRY4、arm_copy_from_user、sscanf、printk、rtw_pm_set_lps，使用字符串 "%d %d"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_ps_info
 // 地址：0x208fc
 // 组件：8733bs.ko

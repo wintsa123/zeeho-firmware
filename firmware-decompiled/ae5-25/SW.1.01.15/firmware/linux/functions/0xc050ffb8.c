@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_spawn_tfm2、crypto_get_default_null_skcipher 的调用。
+// 功能：authenc 初始化 tfm：从两个 spawn 分别派生 ahash 与 skcipher 变换对象，获取默认 null skcipher 并设置请求上下文大小/对齐信息，失败时销毁已创建的 tfm 并返回错误。
 // 名称：crypto_authenc_init_tfm
 // 地址：0xc050ffb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_tunnel_unlink、ipip6_tunnel_del_prl 的调用。
+// 功能：SIT设备注销清理：ipip6_tunnel_unlink摘桶并ipip6_tunnel_del_prl释放代理路由后清设备字段。
 // 名称：ipip6_tunnel_uninit
 // 地址：0xc06bd47c
 // 组件：Linux

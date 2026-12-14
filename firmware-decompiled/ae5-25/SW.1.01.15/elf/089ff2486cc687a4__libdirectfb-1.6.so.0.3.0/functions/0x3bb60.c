@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_filltrapezoids、direct_messages_unimplemented 的调用。
+// 功能：实现 FillTrapezoids：处理相关业务逻辑；调用 DirectFB::IGraphicsState_Real::FillTrapezoids、dfb_gfxcard_filltrapezoids、direct_messages_unimplemented，使用字符串 "FillTrapezoids"，并访问全局量 DAT_000bf542，根据条件分支处理。
 // 名称：FillTrapezoids
 // 地址：0x3bb60
 // 组件：libdirectfb-1.6.so.0.3.0

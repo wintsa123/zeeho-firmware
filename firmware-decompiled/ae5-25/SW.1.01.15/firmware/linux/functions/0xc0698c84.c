@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、CARRY4 的调用。
+// 功能：IPv6 转发完成：累加收发/转发 MIB 计数与字节数，更新统计。
 // 名称：ip6_forward_finish
 // 地址：0xc0698c84
 // 组件：Linux

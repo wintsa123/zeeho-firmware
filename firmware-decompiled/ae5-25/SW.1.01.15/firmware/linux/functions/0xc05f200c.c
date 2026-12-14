@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_write 的调用。
+// 功能：系统恢复时恢复调频：清除全局 suspend 标志，遍历 policy 调用驱动 resume 回调并重启调速器，失败打印日志。
 // 名称：cpufreq_resume
 // 地址：0xc05f200c
 // 组件：Linux

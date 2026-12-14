@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级基类视图确认键回调：记录日志并调用 FUN_0015e646（QSharedPointer 控制块释放辅助）。
 // 名称：clickEnter
 // 地址：0x15e840
 // 组件：libdashclustoractivity.so

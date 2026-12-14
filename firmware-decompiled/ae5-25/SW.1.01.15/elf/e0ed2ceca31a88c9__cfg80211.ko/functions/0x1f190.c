@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、kmem_cache_alloc 的调用。
+// 功能：实现 nl80211_nan_add_func：设置、写入或发送数据；调用 nla_parse、kmem_cache_alloc、kmemdup、FUN_0001efb4、__alloc_skb，使用字符串 "net/wireless/nl80211.c"，并访问全局量 DAT_0002dea8，根据条件分支处理。
 // 名称：nl80211_nan_add_func
 // 地址：0x1f190
 // 组件：cfg80211.ko

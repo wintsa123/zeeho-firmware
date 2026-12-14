@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按索引复制一条 HTTP 头到调用方输出结构，索引越界时由底层返回错误 10
 // 名称：aws_http_headers_get_index
 // 地址：0x44e588
 // 组件：libaws-cpp-sdk-core.so

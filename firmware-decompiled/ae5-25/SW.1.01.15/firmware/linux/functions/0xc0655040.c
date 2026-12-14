@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_rt_get_source、net_ratelimit 的调用。
+// 功能：转发报文时处理选项：对源路由选项按当前出接口改写下一跳地址，必要时记录源地址，并更新 IP 校验和。
 // 名称：ip_forward_options
 // 地址：0xc0655040
 // 组件：Linux

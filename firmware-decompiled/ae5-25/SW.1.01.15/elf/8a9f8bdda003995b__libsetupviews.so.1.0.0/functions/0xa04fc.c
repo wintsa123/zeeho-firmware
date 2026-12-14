@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、SmartPhoneListView::SmartPhoneDisp_t::SmartPhoneDisp_t 的调用。
+// 功能：QHash<SPhoneType,SmartPhoneDisp_t>::value：按键查找哈希表，命中时拷贝构造 SmartPhoneDisp_t 返回，未命中时返回三个 shared_null 组成的空显示配置。
 // 名称：value
 // 地址：0xa04fc
 // 组件：libsetupviews.so.1.0.0

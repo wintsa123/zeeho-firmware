@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_once、direct_messages_warn 的调用。
+// 功能：实现 dfb_pixel_from_color：处理相关业务逻辑；调用 direct_messages_once、direct_messages_warn，使用字符串 "dfb_pixel_from_color"，并访问全局量 LAB_00077d66，根据条件分支处理。
 // 名称：dfb_pixel_from_color
 // 地址：0x77ab4
 // 组件：libdirectfb-1.6.so.0.3.0

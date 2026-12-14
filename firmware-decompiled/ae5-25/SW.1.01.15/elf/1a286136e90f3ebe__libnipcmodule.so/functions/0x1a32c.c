@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_get_dataFromMCU_cfg：把收到的配置字节逐字节拷入16字节缓冲区并打印，调用 api_logic_cfgwordfun 更新并置标志、发 m_signal_get_keyword。
 // 名称：ipc_get_dataFromMCU_cfg
 // 地址：0x1a32c
 // 组件：libnipcmodule.so

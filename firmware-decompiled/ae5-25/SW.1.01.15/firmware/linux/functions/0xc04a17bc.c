@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_get、__d_alloc 的调用。
+// 功能：为给定 inode 获取（或创建）disconnected alias dentry：在 inode->i_dentry 中找已存在的 alias，没有则分配并标记 DCACHE_DISCONNECTED、d_flags_for_inode、__d_instantiate 后返回；失败时 iput。
 // 名称：__d_obtain_alias
 // 地址：0xc04a17bc
 // 组件：Linux

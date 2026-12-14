@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::terminate、_Unwind_Complete 的调用。
+// 功能：实现 __cxa_begin_catch：处理相关业务逻辑；调用 __cxa_get_globals、std::terminate、_Unwind_Complete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__cxa_begin_catch
 // 地址：0x235e5c
 // 组件：libECSDK.so

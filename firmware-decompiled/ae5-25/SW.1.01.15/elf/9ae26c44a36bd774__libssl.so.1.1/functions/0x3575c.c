@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_get_shutdown：清理、释放相关资源或注销对象；返回处理结果。
 // 名称：SSL_get_shutdown
 // 地址：0x3575c
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr 内部 tuple 第 0 项，返回 ExactTestMemorySystem 裸指针成员地址。
 // 名称：__get_helper<0u,ExactTestMemorySystem*,std::default_delete<ExactTestMemorySystem>>
 // 地址：0x9d7a8
 // 组件：libtesting-resources.so

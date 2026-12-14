@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x4c 处的函数指针间接调用。
+// 功能：实现 mapToGlobal：处理相关业务逻辑；调用 QWindow::mapToGlobal、FUN_41ae674e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mapToGlobal
 // 地址：0x41ae51f8
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、RMTLogError 的调用。
+// 功能：实现 stateReport：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::stateReport、AutoTrace::AutoTrace、RMTLogError、AutoTrace::~AutoTrace，使用字符串 "stateReport"，根据条件分支处理，读写参数对象字段。
 // 名称：stateReport
 // 地址：0x235d0
 // 组件：libresourcemanager_client.so

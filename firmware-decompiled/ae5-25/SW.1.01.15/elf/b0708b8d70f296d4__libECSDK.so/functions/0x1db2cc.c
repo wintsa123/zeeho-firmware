@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TYPE_new、ASN1_TYPE_free 的调用。
+// 功能：实现 asn1_ex_c2i：处理相关业务逻辑；调用 ASN1_TYPE_new、ASN1_TYPE_free、ASN1_TYPE_set、ERR_put_error、c2i_ASN1_INTEGER，使用字符串 "tasn_dec.c"，并访问全局量 LAB_001db36a，按多分支选择处理路径。
 // 名称：asn1_ex_c2i
 // 地址：0x1db2cc
 // 组件：libECSDK.so

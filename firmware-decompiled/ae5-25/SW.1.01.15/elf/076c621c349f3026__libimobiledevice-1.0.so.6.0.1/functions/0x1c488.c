@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instproxy_status_get_current_list、plist_array_get_item 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 instproxy_status_get_current_list、plist_array_get_item、plist_copy、plist_array_append_item、plist_free，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001c488
 // 地址：0x1c488
 // 组件：libimobiledevice-1.0.so.6.0.1

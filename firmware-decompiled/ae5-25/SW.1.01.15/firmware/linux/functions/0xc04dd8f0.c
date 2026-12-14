@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_scan、fat_get_dotdot_entry 的调用。
+// 功能：MSDOS 重命名实现：msdos_find 校验源与目标，fat_scan/fat_get_dotdot_entry 检查目录关系，添加新目录项并删除旧项，更新 inode 链接。
 // 名称：do_msdos_rename
 // 地址：0xc04dd8f0
 // 组件：Linux

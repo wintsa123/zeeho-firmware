@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 DAT_c080080c 与掩码 4 按位与的结果是否为零。
+// 功能：ELF 架构检查：验证 e_machine 为 EM_ARM(0x28)、ABI 版本与 EABI 标志、大小端及浮点 ABI 是否被内核支持
 // 名称：elf_check_arch
 // 地址：0xc040d8b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cli_txt_list_get、os_zalloc 的调用。
+// 功能：实现 cli_txt_list_add：设置、写入或发送数据；调用 cli_txt_list_get、os_zalloc、strdup、free，操作全局量 LAB_0001a7a6，根据条件分支处理，读写参数对象字段。
 // 名称：cli_txt_list_add
 // 地址：0x1a770
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<DeviceListItemData*>::detach：引用计数大于 1 时分离列表，用 FUN_001503d4 复制指针区间并释放旧共享数据。
 // 名称：detach
 // 地址：0x150f74
 // 组件：libdashclustoractivity.so

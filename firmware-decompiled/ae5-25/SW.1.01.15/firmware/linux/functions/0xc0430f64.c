@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_cred_part_0、HintPreloadData 的调用。
+// 功能：获取任务的凭据引用：读取 task->cred 并在锁/RCU 保护下校验后原子增加 usage 计数，返回 cred 指针。
 // 名称：get_task_cred
 // 地址：0xc0430f64
 // 组件：Linux

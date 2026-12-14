@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BKV_JumpToBlock、BKV_Scan16Single 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 BKV_JumpToBlock、BKV_Scan16Single、L2CA_GetInfoReq、FUN_0027008c、FUN_0026fd14，操作全局量 LAB_00270ac6、LAB_00270b66，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00270a2c
 // 地址：0x270a2c
 // 组件：libGbtsTask.so

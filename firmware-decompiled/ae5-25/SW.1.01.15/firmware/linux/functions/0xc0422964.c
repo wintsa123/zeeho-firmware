@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、simple_strtoul 的调用。
+// 功能：从用户输入字符串解析有符号长整数：处理负号、调用 simple_strtoul，并校验分隔符属于集合，成功更新缓冲区游标。
 // 名称：proc_get_long.constprop.0
 // 地址：0xc0422964
 // 组件：Linux

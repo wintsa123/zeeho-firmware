@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、decodeDouble 的调用。
+// 功能：实现 decodeDouble：解析输入并执行相应处理流程；调用 Json::Reader::decodeDouble、Value::Value、currentValue、Value::swapPayload、Value::setOffsetStart，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：decodeDouble
 // 地址：0x17491c
 // 组件：libECSDK.so

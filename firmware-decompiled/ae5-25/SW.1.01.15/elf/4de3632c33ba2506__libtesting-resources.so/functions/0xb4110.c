@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::UnitTestImpl::environments、push_back 的调用。
+// 功能：将环境对象追加到 UnitTestImpl 的 environments 列表。
 // 名称：AddEnvironment
 // 地址：0xb4110
 // 组件：libtesting-resources.so

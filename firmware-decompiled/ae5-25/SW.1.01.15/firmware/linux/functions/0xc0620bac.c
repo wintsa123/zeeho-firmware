@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：流式 socket 等待连接建立：检查 socket 错误与连接状态（非 SYN_SENT/SYN_RECV 返回 -EPIPE），处理超时与信号后释放锁睡眠等待可写事件，再重新加锁；返回 0 或错误码。
 // 名称：sk_stream_wait_connect
 // 地址：0xc0620bac
 // 组件：Linux

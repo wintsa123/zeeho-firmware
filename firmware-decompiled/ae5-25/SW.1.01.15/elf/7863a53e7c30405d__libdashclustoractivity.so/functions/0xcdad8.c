@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::setPos 的调用。
+// 功能：platformtheme::DashUiSheet：当 this[0x604] 标志非零时，根据 this+0x584 是否等于 4 设置浮层图形项坐标：等于 4 时设到 (784,70.5) 再 (844,76)，否则设到 (389,86.5) 再 (449,92)。
 // 名称：DashUiSheet
 // 地址：0xcdad8
 // 组件：libdashclustoractivity.so

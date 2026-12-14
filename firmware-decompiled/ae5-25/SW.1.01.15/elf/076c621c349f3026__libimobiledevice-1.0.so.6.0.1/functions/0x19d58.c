@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockdownd_stop_session、plist_new_dict 的调用。
+// 功能：实现 lockdownd_start_session：初始化、分配或创建对象并建立所需关联；调用 lockdownd_stop_session、plist_new_dict、FUN_00019004、plist_new_string、plist_dict_set_item，使用字符串 "StartSession"，并访问全局量 DAT_000250b0，根据条件分支处理。
 // 名称：lockdownd_start_session
 // 地址：0x19d58
 // 组件：libimobiledevice-1.0.so.6.0.1

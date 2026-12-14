@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_packet_new_side_data、av_packet_free_side_data 的调用。
+// 功能：实现 av_packet_copy_props：复制、移动或整理数据；调用 av_packet_new_side_data、av_packet_free_side_data、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_packet_copy_props
 // 地址：0x9a360
 // 组件：libavcodec.so.56.13.100

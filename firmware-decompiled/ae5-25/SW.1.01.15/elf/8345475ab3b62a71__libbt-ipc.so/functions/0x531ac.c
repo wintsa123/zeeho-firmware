@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bd_addr_to_str 的调用。
+// 功能：记录 RFCOMM 通道事件调试日志：按事件码格式化通道打开/关闭/连接请求的地址、CID、handle、dlci 等字段。
 // 名称：RFCOMM_EVENT_DEBUG
 // 地址：0x531ac
 // 组件：libbt-ipc.so

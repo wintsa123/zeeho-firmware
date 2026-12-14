@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0004cc08、FUN_0004cb00、__errno_location、fprintf、calloc，使用字符串 "DBG<4>%20s:%-4u %s: Beginning of quote "，并访问全局量 LAB_0004ceb4，按多分支选择处理路径。
 // 名称：FUN_0004ce74
 // 地址：0x4ce74
 // 组件：libnl-route-3.so.200.26.0

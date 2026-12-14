@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、mutex_lock 的调用。
+// 功能：解析 u1/u2/u1_u2/0 写入端口 LPM 许可，并调用 usb_disable_lpm/enable_lpm 应用到所属设备。
 // 名称：usb3_lpm_permit_store
 // 地址：0xc05cb44c
 // 组件：Linux

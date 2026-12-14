@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 configAoaEnable：初始化、分配或创建对象并建立所需关联；调用 usb::BnUsbManager::configAoaEnable，读写参数对象字段，返回处理结果。
 // 名称：configAoaEnable
 // 地址：0x289d4
 // 组件：libusb_common.so.2.9.0

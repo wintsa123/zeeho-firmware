@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __chk_fail、mbsnrtowcs 的调用。
+// 功能：实现 __mbsnrtowcs_chk：处理相关业务逻辑；调用 __chk_fail、mbsnrtowcs，根据条件分支处理。
 // 名称：__mbsnrtowcs_chk
 // 地址：0x41e121cc
 // 组件：libc-2.30.so

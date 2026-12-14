@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 IPv4 FIB 使用的 ip_fib_alias 与 ip_fib_trie 两个 slab 缓存。
 // 名称：fib_trie_init
 // 地址：0xc07f00a0
 // 组件：Linux

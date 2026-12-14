@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：重新计算并同步 netdev_features：综合 hw_features、wanted_features、vlan_features 与驱动回调修正校验和/TSO 等能力，检测非法组合并下发驱动，返回是否有变化。
 // 名称：__netdev_update_features
 // 地址：0xc06296bc
 // 组件：Linux

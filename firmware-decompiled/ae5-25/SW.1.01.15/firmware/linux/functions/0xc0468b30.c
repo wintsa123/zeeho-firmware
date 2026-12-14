@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_fraction_percpu、__udivsi3 的调用。
+// 功能：计算单个 wb 的脏页阈值：用 fprop_fraction_percpu 取域完成比例，再按 dirty 阈值与全局保留比例折算。
 // 名称：__wb_calc_thresh
 // 地址：0xc0468b30
 // 组件：Linux

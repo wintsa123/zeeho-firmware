@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取回 unique_ptr<Aws::Internal::STSCredentialsClient,Aws::Deleter<...>> 的删除器对象。
 // 名称：_M_deleter
 // 地址：0x3c3bd8
 // 组件：libaws-cpp-sdk-core.so

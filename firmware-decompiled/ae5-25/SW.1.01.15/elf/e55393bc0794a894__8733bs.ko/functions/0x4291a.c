@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、_ips_leave 的调用。
+// 功能：实现 ips_leave：处理相关业务逻辑；调用 _rtw_down_sema、_ips_leave、rtw_fw_ps_state、printk、_rtw_up_sema，使用字符串 "%s%sRTW: ips leave doesn\'t leave 32k "，根据条件分支处理，读写参数对象字段。
 // 名称：ips_leave
 // 地址：0x4291a
 // 组件：8733bs.ko

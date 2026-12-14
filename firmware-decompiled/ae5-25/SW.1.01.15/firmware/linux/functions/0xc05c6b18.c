@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou8 的调用。
+// 功能：设置 USB2 LPM BESL 值，仅接受小于 0x10 的值并写入设备结构。
 // 名称：usb2_lpm_besl_store
 // 地址：0xc05c6b18
 // 组件：Linux

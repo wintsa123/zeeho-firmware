@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_send_cfwordfun、QMessageLogger::debug 的调用。
+// 功能：ipc_try_dataFromMCU：对尚未收到的配置字/setItem1..4/6 逐项调用 mcucom_send_* 请求上报。
 // 名称：ipc_try_dataFromMCU
 // 地址：0x1dce8
 // 组件：libnipcmodule.so

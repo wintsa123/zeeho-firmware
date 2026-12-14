@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00247ac8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::move<char&>、FUN_00247ac8，包含循环遍历。
 // 名称：FUN_002468ea
 // 地址：0x2468ea
 // 组件：libalibabacloud-oss-cpp-sdk.so

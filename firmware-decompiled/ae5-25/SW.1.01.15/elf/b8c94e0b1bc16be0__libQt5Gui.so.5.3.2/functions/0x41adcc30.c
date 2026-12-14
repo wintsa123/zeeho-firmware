@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 propagateSizeHints：检查条件或比较数据并返回判断结果；调用 QPlatformWindow::propagateSizeHints、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，返回处理结果。
 // 名称：propagateSizeHints
 // 地址：0x41adcc30
 // 组件：libQt5Gui.so.5.3.2

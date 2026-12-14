@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__aeabi_uldivmod 的调用。
+// 功能：写入壁纸数据块：累加已接收字节与百分比、按 5% 阈值推进进度，fwrite 到 this+0x130 文件流，收满后置 this[0x129] 完成标志并 endWallpaperByIndex。
 // 名称：wirtewallpaperData
 // 地址：0x4ce54
 // 组件：libapis.so.1.0.0

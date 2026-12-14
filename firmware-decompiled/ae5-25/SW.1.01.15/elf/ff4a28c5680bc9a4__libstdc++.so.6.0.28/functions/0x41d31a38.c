@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_new_elements_at_front、DataMemoryBarrier 的调用。
+// 功能：实现 _M_insert_aux<std::filesystem::path::iterator>：设置、写入或发送数据；调用 block、_M_new_elements_at_front、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_41d3222c、LAB_41d31ac2，根据条件分支处理，包含循环遍历。
 // 名称：_M_insert_aux<std::filesystem::path::iterator>
 // 地址：0x41d31a38
 // 组件：libstdc++.so.6.0.28

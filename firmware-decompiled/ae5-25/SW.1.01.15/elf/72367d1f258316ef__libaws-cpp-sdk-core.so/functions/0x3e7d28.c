@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、ApiAllocator 的调用。
+// 功能：加锁后若 s_static_bootstrap 非空，则用 ApiAllocator 删除 ClientBootstrap 并将静态指针置空。
 // 名称：ReleaseStaticDefaultClientBootstrap
 // 地址：0x3e7d28
 // 组件：libaws-cpp-sdk-core.so

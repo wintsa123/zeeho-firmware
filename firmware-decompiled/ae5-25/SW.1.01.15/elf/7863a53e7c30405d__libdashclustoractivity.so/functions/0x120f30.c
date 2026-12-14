@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music::SingleUpClick：记录调试日志后调用 slot_btMusicPrev 触发上一曲。
 // 名称：SingleUpClick
 // 地址：0x120f30
 // 组件：libdashclustoractivity.so

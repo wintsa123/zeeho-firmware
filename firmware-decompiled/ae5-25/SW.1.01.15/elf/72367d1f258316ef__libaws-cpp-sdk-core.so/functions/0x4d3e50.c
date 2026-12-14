@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置配置对象的安全策略/密码套件偏好：调用策略查找函数按版本名取得安全策略，校验密码套件、KEM、签名和 ECC 偏好非空且最低版本不高于运行时支持版本，然后把配置指针 +4 的 security_policy 指向该策略，失败返回 -1，成功返回 0。
 // 名称：s2n_config_set_cipher_preferences
 // 地址：0x4d3e50
 // 组件：libaws-cpp-sdk-core.so

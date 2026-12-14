@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_zero、EC_POINT_set_to_infinity 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_is_zero、EC_POINT_set_to_infinity、BN_copy、EC_POINT_invert、BN_CTX_start，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000f7e34
 // 地址：0xf7e34
 // 组件：libcrypto.so.1.1

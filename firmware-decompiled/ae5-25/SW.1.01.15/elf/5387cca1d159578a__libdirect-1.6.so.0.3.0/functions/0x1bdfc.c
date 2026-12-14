@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dup、fcntl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dup、fcntl、open、lseek、__errno_location，操作全局量 LAB_0001be92、LAB_0001c638_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001bdfc
 // 地址：0x1bdfc
 // 组件：libdirect-1.6.so.0.3.0

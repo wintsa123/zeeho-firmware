@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_mq_update_tag_set_depth），调用 blk_mq_freeze_queue_start、blk_mq_freeze_queue_wait、blk_mq_unfreeze_queue。
+// 功能：更新 tag set 的共享深度：遍历 tag_set 上的队列，逐个冻结、按 shared 参数设置各 hctx tags 的 SHARED 标志位，然后解冻。
 // 名称：blk_mq_update_tag_set_depth
 // 地址：0xc0521bd0
 // 组件：Linux

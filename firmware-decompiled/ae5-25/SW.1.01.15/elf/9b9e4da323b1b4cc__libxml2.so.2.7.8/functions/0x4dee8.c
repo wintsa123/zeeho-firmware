@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferWriteChar、xmlBufferWriteCHAR 的调用。
+// 功能：实现 xmlDumpNotationDecl：输出日志或调试信息；调用 xmlBufferWriteChar、xmlBufferWriteCHAR、xmlBufferWriteQuotedString，使用字符串 "<!NOTATION"，并访问全局量 LAB_0004df2e，根据条件分支处理。
 // 名称：xmlDumpNotationDecl
 // 地址：0x4dee8
 // 组件：libxml2.so.2.7.8

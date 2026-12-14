@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcf_hash_release、module_put 的调用。
+// 功能：销毁动作链表：沿链表逐项调用 __tcf_hash_release 释放动作引用，释放成功时 module_put 对应模块，遇到负返回值则中止并返回该错误码，否则返回最后结果。
 // 名称：tcf_action_destroy
 // 地址：0xc0641728
 // 组件：Linux

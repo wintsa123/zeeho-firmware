@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、PartState::Reset 的调用。
+// 功能：将分片重置并放入 queued 集合：加锁后先从 failed 集合移除，再写入 queued 映射。
 // 名称：AddQueuedPart
 // 地址：0x3f5e8
 // 组件：libvehiclesignalmodule.so

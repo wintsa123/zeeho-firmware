@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：QList<QString*> 释放辅助：倒序析构每个 QString 并 operator_delete(…,0x1c)。
 // 名称：FUN_00145cb8
 // 地址：0x145cb8
 // 组件：libdashclustoractivity.so

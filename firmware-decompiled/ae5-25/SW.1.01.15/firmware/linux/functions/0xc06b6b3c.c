@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__csum_ipv6_magic 的调用。
+// 功能：IPv6 TCP接收总入口：校验首部与校验和，早期解复用；依次查找已建立套接字、监听器、时间等待与请求块，分发到tcp_v6_do_rcv或发送RST/ACK，并做xfrm策略检查与丢弃统计。
 // 名称：tcp_v6_rcv
 // 地址：0xc06b6b3c
 // 组件：Linux

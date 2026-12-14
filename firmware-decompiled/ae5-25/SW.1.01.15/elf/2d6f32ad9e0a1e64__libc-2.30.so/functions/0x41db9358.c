@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、pipe2 的调用。
+// 功能：实现 _IO_proc_open：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、pipe2、posix_spawn_file_actions_init、fcntl、__close_nocancel，使用字符串 "sh"，并访问全局量 LAB_41db9380，根据条件分支处理。
 // 名称：_IO_proc_open
 // 地址：0x41db9358
 // 组件：libc-2.30.so

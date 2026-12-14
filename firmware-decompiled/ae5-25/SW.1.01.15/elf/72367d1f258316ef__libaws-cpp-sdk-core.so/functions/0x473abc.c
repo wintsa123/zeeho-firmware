@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_pkcs11_ckr_str 的调用。
+// 功能：调用 C_CloseSession 关闭 PKCS#11 会话，失败时忽略并记录日志
 // 名称：aws_pkcs11_lib_close_session
 // 地址：0x473abc
 // 组件：libaws-cpp-sdk-core.so

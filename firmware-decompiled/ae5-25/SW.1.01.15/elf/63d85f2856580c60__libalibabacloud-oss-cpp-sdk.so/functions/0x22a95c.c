@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::empty、std::allocator<char>,char,std::__cxx11::regex_traits<char>>，操作全局量 DAT_00280a50，根据条件分支处理，返回处理结果。
 // 名称：FUN_0022a95c
 // 地址：0x22a95c
 // 组件：libalibabacloud-oss-cpp-sdk.so

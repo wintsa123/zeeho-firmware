@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halmac_get_version、snprintf 的调用。
+// 功能：实现 rtw_halmac_get_version：查询、读取或获取所需数据；调用 halmac_get_version、snprintf，使用字符串 "V%d_%02d_%02d_%02d"，根据条件分支处理。
 // 名称：rtw_halmac_get_version
 // 地址：0xb5394
 // 组件：8733bs.ko

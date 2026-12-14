@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、single_open 的调用。
+// 功能：打开设备级SNMP6统计seq文件：single_open绑定snmp6_dev_seq_show。
 // 名称：snmp6_dev_seq_open
 // 地址：0xc06bc3c4
 // 组件：Linux

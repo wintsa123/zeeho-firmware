@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、getSourceKey 的调用。
+// 功能：修改隐式规则：加锁后计算来源键与目标索引，在来源键对应的内层 QMap 中查找目标索引，存在则用新规则覆盖并返回 true，否则告警返回 false。
 // 名称：changeImplicitRule
 // 地址：0x41fa3ce0
 // 组件：libappframework.so.1.0.0

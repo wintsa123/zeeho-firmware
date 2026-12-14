@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_timer_event、posix_cpu_timer_schedule 的调用。
+// 功能：CPU timer 到期触发：向目标发送信号并按需重新调度该 timer
 // 名称：cpu_timer_fire
 // 地址：0xc0447914
 // 组件：Linux

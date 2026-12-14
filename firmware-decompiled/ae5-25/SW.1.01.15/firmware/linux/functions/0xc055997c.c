@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__sched_setscheduler 的调用。
+// 功能：SysRq 调整实时任务：遍历所有任务，把非 RT 且尚未普通优先级化的任务重置为普通调度/nice 0，并降低 RT 任务优先级
 // 名称：sysrq_handle_unrt
 // 地址：0xc055997c
 // 组件：Linux

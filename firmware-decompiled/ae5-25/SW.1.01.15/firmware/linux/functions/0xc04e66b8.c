@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_write_file_get_constprop_0、fuse_range_is_writeback 的调用。
+// 功能：writepages 装页回调：为写回请求累积最多 32 个连续页，达到页数/连续性/配置限制时发送已有请求，并分配临时页复制页内容、加入请求数组。
 // 名称：fuse_writepages_fill
 // 地址：0xc04e66b8
 // 组件：Linux

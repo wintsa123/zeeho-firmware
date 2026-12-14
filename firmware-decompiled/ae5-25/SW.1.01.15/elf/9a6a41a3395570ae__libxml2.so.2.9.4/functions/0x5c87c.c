@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_toupper_loc、xmlNextChar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0005b130、FUN_0005c7cc、FUN_0005ae40、__ctype_toupper_loc、FUN_0005af78，使用字符串 "htmlParseDocTypeDecl : no DOCTYPE name ! "，并访问全局量 LAB_0005c9ee，根据条件分支处理。
 // 名称：FUN_0005c87c
 // 地址：0x5c87c
 // 组件：libxml2.so.2.9.4

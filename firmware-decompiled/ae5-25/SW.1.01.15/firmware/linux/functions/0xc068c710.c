@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_selector_match、xfrm_sk_policy_lookup 的调用。
+// 功能：__xfrm_policy_check 入站策略检查：解出选择器后校验 skb secpath、套接字策略及全局策略，返回 1/0。
 // 名称：__xfrm_policy_check
 // 地址：0xc068c710
 // 组件：Linux

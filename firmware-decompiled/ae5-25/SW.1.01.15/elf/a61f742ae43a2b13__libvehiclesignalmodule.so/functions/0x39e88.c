@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::GetBytesTotalSize、PartState::PartState 的调用。
+// 功能：TransferManager::DoSinglePartUpload（流重载）：准备单一分片状态与 PutObjectRequest，读取流内容到资源池缓冲区并异步调用 S3 PutObject，挂接继续判断与进度回调。
 // 名称：DoSinglePartUpload
 // 地址：0x39e88
 // 组件：libvehiclesignalmodule.so

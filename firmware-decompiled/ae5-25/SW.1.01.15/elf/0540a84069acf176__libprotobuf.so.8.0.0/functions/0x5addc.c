@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、memcpy 的调用。
+// 功能：实现 Reserve：构造异常对象并抛出异常；调用 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Reserve
 // 地址：0x5addc
 // 组件：libprotobuf.so.8.0.0

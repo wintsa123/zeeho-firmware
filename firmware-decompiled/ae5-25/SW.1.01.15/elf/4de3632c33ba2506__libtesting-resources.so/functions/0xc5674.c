@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Vector_impl_data、_M_copy_data 的调用。
+// 功能：_Vector_impl_data::_M_swap_data：借临时对象用 _M_copy_data 三次交换 this 与参数的三指针数据。
 // 名称：_M_swap_data
 // 地址：0xc5674
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：重算 fractional divider 输出速率：从寄存器提取 numerator/denominator，按 parent_rate * num / den 计算，任一为 0 返回原 parent_rate
 // 名称：clk_fd_recalc_rate
 // 地址：0xc0550930
 // 组件：Linux

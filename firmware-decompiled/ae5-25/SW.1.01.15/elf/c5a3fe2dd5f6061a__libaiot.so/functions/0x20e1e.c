@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：实现 mbedtls_ctr_drbg_update：设置、写入或发送数据；调用 FUN_00020bd0、FUN_00020d4c，根据条件分支处理。
 // 名称：mbedtls_ctr_drbg_update
 // 地址：0x20e1e
 // 组件：libaiot.so

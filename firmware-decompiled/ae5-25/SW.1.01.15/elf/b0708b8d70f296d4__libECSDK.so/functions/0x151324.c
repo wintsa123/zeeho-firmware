@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、mDNSPlatformSetDNSConfig 的调用。
+// 功能：实现 uDNS_SetupSearchDomains：查询、读取或获取所需数据；调用 mDNS_Lock_、mDNSPlatformSetDNSConfig、mDNS_Unlock_、LogMsgWithLevel、SameDomainName，使用字符串 "uDNS_SetupSearchDomains"，并访问全局量 LAB_00151390，根据条件分支处理。
 // 名称：uDNS_SetupSearchDomains
 // 地址：0x151324
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_netlink_encap_parms、ip_tunnel_encap_setup 的调用。
+// 功能：处理SIT隧道netlink创建：解析参数与encap，配置封装后查找并创建SIT隧道。
 // 名称：ipip6_newlink
 // 地址：0xc06bd384
 // 组件：Linux

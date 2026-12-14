@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 popen、fgets 的调用。
+// 功能：实现 bg_parsing_cmd：处理相关业务逻辑；调用 spplfctrl::PlatformControl::bg_parsing_cmd、popen、fgets、__android_log_print、atoi，使用字符串 "[%s %d] open failed !"，根据条件分支处理，返回处理结果。
 // 名称：bg_parsing_cmd
 // 地址：0x21f5c
 // 组件：libpfc_service.so

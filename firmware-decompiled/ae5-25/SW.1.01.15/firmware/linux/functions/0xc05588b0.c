@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_port_tty_get、tty_hangup 的调用。
+// 功能：对 tty_port 关联的 tty 执行 hangup：取 tty 引用，若存在且未被用户锁定则 tty_hangup，最后释放引用
 // 名称：tty_port_tty_hangup
 // 地址：0xc05588b0
 // 组件：Linux

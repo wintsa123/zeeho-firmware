@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_match_one_id 的调用。
+// 功能：按给定 ID 表匹配 HID 设备：遍历 hid_device_id 表调用 hid_match_one_id，找到返回匹配项指针。
 // 名称：hid_match_id
 // 地址：0xc0607094
 // 组件：Linux

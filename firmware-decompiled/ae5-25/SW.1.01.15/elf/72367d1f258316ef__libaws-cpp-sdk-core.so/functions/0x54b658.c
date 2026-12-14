@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_right_trim_pred、aws_byte_cursor_trim_pred 的调用。
+// 功能：解析 profile 属性定义行：切分 key=value、校验归属当前段并写入属性；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054b658
 // 地址：0x54b658
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（dma_pool_alloc），调用 __kmalloc、kmem_cache_alloc、dma_alloc_from_coherent。
+// 功能：从 DMA 池分配内存块：优先取空闲链，无可用块时按 gfp 标志补充分配；处理 DMA 一致性内存、GFP_ZERO 清零与分配位图标记
 // 名称：dma_pool_alloc
 // 地址：0xc048a128
 // 组件：Linux

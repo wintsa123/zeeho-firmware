@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_METHOD_openssl、CRYPTO_malloc 的调用。
+// 功能：实现 DSO_new_method：初始化、分配或创建对象并建立所需关联；调用 DSO_METHOD_openssl、CRYPTO_malloc、ERR_put_error、memset、sk_new_null，使用字符串 "dso_lib.c"，并访问全局量 DAT_00372d50，根据条件分支处理。
 // 名称：DSO_new_method
 // 地址：0x20c008
 // 组件：libECSDK.so

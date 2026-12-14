@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_000337a0、socket、__errno_location、strerror，使用字符串 "VLAN: Set interface %s up"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003e03c
 // 地址：0x3e03c
 // 组件：hostapd

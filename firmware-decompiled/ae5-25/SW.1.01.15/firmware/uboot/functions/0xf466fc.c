@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f1aa94、FUN_00f57f28、FUN_00f58e68、FUN_00f57c04、FUN_00f49ca0，使用字符串 "Failed to allocate memory "，并访问全局量 DAT_00f97f84，根据条件分支处理。
 // 名称：FUN_00f466fc
 // 地址：0xf466fc
 // 组件：U-Boot

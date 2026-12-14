@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimeZonePrivate::windowsIdToDefaultIanaId 的调用。
+// 功能：实现 windowsIdToDefaultIanaId：处理相关业务逻辑；调用 QTimeZone::windowsIdToDefaultIanaId、QTimeZonePrivate::windowsIdToDefaultIanaId，返回处理结果。
 // 名称：windowsIdToDefaultIanaId
 // 地址：0x415149c8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 fatal：中止执行流程或报告断言失败；调用 QMessageLogger::fatal、FUN_414db208、abort，返回处理结果。
 // 名称：fatal
 // 地址：0x414d36e0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 extraout_r1 >> 0x1f。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001debc、FUN_00049488、FUN_00020dc4、FUN_0001e740、FUN_00039fe8，使用字符串 "Resolving timed out after %lld milliseconds"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003a208
 // 地址：0x3a208
 // 组件：libcurl.so

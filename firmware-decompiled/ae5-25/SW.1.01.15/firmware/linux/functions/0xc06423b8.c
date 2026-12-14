@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0x4c 处的操作。
+// 功能：pfifo 包数限长入队：若当前 qlen 已达到或超过 limit，则把 skb 挂到 to_free 释放链、递增丢弃计数并返回 NET_XMIT_DROP(1)；否则把 skb 追加到队列尾部并更新 qlen 与 backlog 字节，返回 0。
 // 名称：pfifo_enqueue
 // 地址：0xc06423b8
 // 组件：Linux

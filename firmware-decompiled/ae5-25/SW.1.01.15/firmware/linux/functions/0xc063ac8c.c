@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 8 处的函数指针间接调用。
+// 功能：RX 队列 sysfs 属性读取通用入口：属性对象提供 show 回调时调用它，否则返回 -EIO。
 // 名称：rx_queue_attr_show
 // 地址：0xc063ac8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *puVar3 分派处理分支。
+// 功能：创建 inode 时按 mode 调整 ACL 权限：遍历条目，USER_OBJ(1) 用 mode 高 3 位屏蔽 perm，OTHER(0x20) 用 mode 低 3 位屏蔽 perm，记录 GROUP_OBJ(4) 与 MASK(0x10) 条目指针，NAMED_USER/NAMED_GROUP(2/8) 置扩展标志；最后用 mode 的组位更新 MASK（存在时）或 GROUP_OBJ 的 perm；将调整后的权限合成回 mode 并保留高位；返回 1 表示 ACL 含扩展项需保留、0 表示可退化为最小 ACL，非法 tag 返回 -EINVAL(0xfffffffb)
 // 名称：posix_acl_create_masq
 // 地址：0xc04c1b78
 // 组件：Linux

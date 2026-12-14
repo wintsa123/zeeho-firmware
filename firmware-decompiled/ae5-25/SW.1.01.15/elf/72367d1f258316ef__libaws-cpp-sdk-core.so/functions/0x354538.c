@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
+// 功能：InitCrypto：依次检查 MD5/CRC32/CRC32C/SHA1/SHA256/HMAC/AES-CBC/CTR/GCM/KeyWrap 等全局工厂 shared_ptr，为空时 MakeShared 创建对应 Default 工厂，并对已有或新建工厂调用虚表偏移 0xc 的初始化钩子。
 // 名称：InitCrypto
 // 地址：0x354538
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CORSRule 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::CORSRule>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::CORSRule>、Aws::S3::Model::CORSRule::~CORSRule，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::CORSRule>
 // 地址：0x2f7296
 // 组件：libaws-cpp-sdk-s3.so

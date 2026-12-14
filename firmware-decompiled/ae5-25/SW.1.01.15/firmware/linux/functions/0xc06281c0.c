@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_rx_internal、do_softirq 的调用。
+// 功能：非中断上下文收包入口：调用 netif_rx_internal 将 skb 放入 backlog，若 softirq 未运行则执行 do_softirq 立即处理待处理收包，返回入队结果。
 // 名称：netif_rx_ni
 // 地址：0xc06281c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034c71c。
+// 功能：reverse_iterator 字符判定：解引用反向迭代器所指字符并调用 FUN_0034c71c（非空白判断）返回结果。
 // 名称：FUN_0034d04a
 // 地址：0x34d04a
 // 组件：libaws-cpp-sdk-core.so

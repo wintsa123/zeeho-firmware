@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DateTime::operator<=：比较两个内部时间点，返回 this 是否早于或等于参数。
 // 名称：operator<=
 // 地址：0x340674
 // 组件：libaws-cpp-sdk-core.so

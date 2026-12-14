@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readToken、_M_destroy_data_aux 的调用。
+// 功能：Reader::recoverFromError：记录当前错误队列长度后反复调用 readToken 跳过输入，直到读到指定 token 或文件结束，并用 FUN_0006f854 把错误队列收缩回原长度，返回失败。
 // 名称：recoverFromError
 // 地址：0x6f940
 // 组件：libECSDKFramework.so

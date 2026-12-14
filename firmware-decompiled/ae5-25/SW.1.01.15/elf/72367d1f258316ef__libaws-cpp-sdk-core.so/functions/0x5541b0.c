@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_endpoints_value_clean_up 的调用。
+// 功能：销毁端点作用域值对象；入参 param_1，主要调用 aws_string_destroy、aws_endpoints_value_clean_up、aws_mem_release，返回无返回值。
 // 名称：aws_endpoints_scope_value_destroy
 // 地址：0x5541b0
 // 组件：libaws-cpp-sdk-core.so

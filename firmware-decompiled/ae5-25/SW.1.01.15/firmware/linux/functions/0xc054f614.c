@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 2 按位与的结果是否为零。
+// 功能：计算 divider 可表示的最大分频：power-of-two 为 2^width-1，table 模式取表内最大项或高位宽度，普通模式为 2^width
 // 名称：_get_maxdiv
 // 地址：0xc054f614
 // 组件：Linux

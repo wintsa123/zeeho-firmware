@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_send_check、ip_route_input_noref 的调用。
+// 功能：xfrm传输模式接收完成：重算IP校验和，恢复输入路由并继续xfrm处理。
 // 名称：xfrm4_transport_finish
 // 地址：0xc06892fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、at 的调用。
+// 功能：ComDeviceModel::data：按角色返回带 USB/Card 前缀的设备名称、选中状态或前景色。
 // 名称：data
 // 地址：0x41e9f878
 // 组件：libcomviews.so.1.0.0

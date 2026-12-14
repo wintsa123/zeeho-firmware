@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_GetEchoStats 的调用。
+// 功能：获取 AEC 统计指标：从核心回声统计结果换算并填充 ERL/ERLE/非线性处理等指标结构。
 // 名称：WebRtcAec_GetMetrics
 // 地址：0x7f934
 // 组件：libbt-ipc.so

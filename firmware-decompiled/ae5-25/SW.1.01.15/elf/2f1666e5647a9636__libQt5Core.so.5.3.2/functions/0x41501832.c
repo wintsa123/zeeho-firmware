@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale 的调用。
+// 功能：实现 matchingLocales：处理相关业务逻辑；调用 block、QLocale::matchingLocales、QLocale、FUN_41502364、FUN_415021e2，操作全局量 DAT_4160c80a、DAT_415e2fa6，根据条件分支处理，包含循环遍历。
 // 名称：matchingLocales
 // 地址：0x41501832
 // 组件：libQt5Core.so.5.3.2

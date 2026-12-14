@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、d2i_GOST_KEY_TRANSPORT 的调用。
+// 功能：实现 pkey_GOST94cp_decrypt：处理相关业务逻辑；调用 EVP_PKEY_CTX_get0_pkey、d2i_GOST_KEY_TRANSPORT、ERR_GOST_error、X509_PUBKEY_get、EVP_PKEY_CTX_ctrl，使用字符串 "gost94_keyx.c"，并访问全局量 LAB_000191f0，根据条件分支处理。
 // 名称：pkey_GOST94cp_decrypt
 // 地址：0x18fa8
 // 组件：libgost.so

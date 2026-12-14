@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fl6_update_dst 的调用。
+// 功能：为TCPv6请求查路由：把req的fl6填入flowi6，处理目的选项路由，ip6_dst_lookup_flow返回dst。
 // 名称：inet6_csk_route_req
 // 地址：0xc06ba670
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b2c6f0、FUN_41b1da8e。
+// 功能：实现 characterAt：处理相关业务逻辑；调用 QTextDocument::characterAt、FUN_41b2c6f0、FUN_41b1da8e、FUN_41b27e08，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：characterAt
 // 地址：0x41b2a05c
 // 组件：libQt5Gui.so.5.3.2

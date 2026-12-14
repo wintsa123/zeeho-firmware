@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cpuhp_issue_call_constprop_0 的调用。
+// 功能：把实例节点加入 CPU hotplug 状态实例链表，必要时调用 startup 回调，成功返回 0；状态未启用返回 -ENODEV。
 // 名称：__cpuhp_state_add_instance
 // 地址：0xc041f440
 // 组件：Linux

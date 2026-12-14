@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hid_kbd_get_state 的调用。
+// 功能：发送绝对音量变化通知：按音量值正负选择 AT+VOLUP/VOLDOWN，HID 键盘模式时发送 AT+HIDCMD=00E9/00EA，固定返回 1。
 // 名称：BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged
 // 地址：0x37ab0
 // 组件：libbt-ipc.so

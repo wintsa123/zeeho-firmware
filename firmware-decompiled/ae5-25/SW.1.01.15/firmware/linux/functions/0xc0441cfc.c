@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的创建路径（irq_create_strict_mappings），调用 __irq_alloc_descs、irq_domain_associate。
+// 功能：为 irq_domain 按指定起始 virq 分配并关联一段连续硬件中断
 // 名称：irq_create_strict_mappings
 // 地址：0xc0441cfc
 // 组件：Linux

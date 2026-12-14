@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nl_addr_get_len 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、nl_addr_get_len、__errno_location、fprintf、nl_addr_get_binary_addr，使用字符串 "DBG<2>%20s:%-4u %s: Warning: calloc failed fo…"，并访问全局量 LAB_000486f8，根据条件分支处理。
 // 名称：FUN_000485cc
 // 地址：0x485cc
 // 组件：libnl-route-3.so.200.26.0

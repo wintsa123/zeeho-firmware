@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：队列 sysfs 属性写入通用包装：检查 store 回调存在，加 sysfs 互斥锁，对已死亡队列返回失败后调用具体属性的 store 回调并返回结果。
 // 名称：queue_attr_store
 // 地址：0xc051d0a4
 // 组件：Linux

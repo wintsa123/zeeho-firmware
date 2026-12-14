@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_persistent_clock64、SBORROW4 的调用。
+// 功能：初始化内核时间基准：读取持久时钟与启动时钟，配置默认 clocksource 和 NTP，设置 wall/monotonic 时间并更新 timekeeper，最后打印时钟信息。
 // 名称：timekeeping_init
 // 地址：0xc07e3bd2
 // 组件：Linux

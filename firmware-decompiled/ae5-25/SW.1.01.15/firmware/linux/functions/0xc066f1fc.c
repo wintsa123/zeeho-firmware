@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、__local_bh_enable_ip 的调用。
+// 功能：清空全部 tcp_metrics：遍历哈希表头，对每条记录 call_rcu_sched 延迟释放并重置表项。
 // 名称：tcp_metrics_flush_all.constprop.0
 // 地址：0xc066f1fc
 // 组件：Linux

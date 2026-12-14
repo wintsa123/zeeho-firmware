@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：返回自运行循环初始化以来的毫秒时间戳。
 // 名称：run_loop_get_time_stamp
 // 地址：0x53b64
 // 组件：libbt-ipc.so

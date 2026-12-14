@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 qdisc 类散列表插入类节点：按 classid 混合哈希后取掩码得到桶号，把节点的 next/pprev 链接插入桶头并递增元素计数。
 // 名称：qdisc_class_hash_insert
 // 地址：0xc063e6d0
 // 组件：Linux

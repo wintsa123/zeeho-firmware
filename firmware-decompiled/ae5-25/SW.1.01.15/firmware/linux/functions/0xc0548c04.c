@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的设置路径（gpio_set_master），调用 gpio_check_first。
+// 功能：设置 GPIO 主控选择：pin<=0x6f 时先调用 gpio_check_first 检查标志，通过后关中断向 regs[0xc0+(pin>>4)] 写入 (param_2!=0 ? 0x10001 : 0x10000) << (pin&15)；pin 越界或检查失败返回 -EINVAL，调试开关开启时 printk。
 // 名称：gpio_set_master
 // 地址：0xc0548c04
 // 组件：Linux

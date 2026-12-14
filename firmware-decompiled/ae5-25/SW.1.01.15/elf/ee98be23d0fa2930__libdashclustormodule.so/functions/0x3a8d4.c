@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求 BT936 模块上报固件版本：打印"get version:"，若 this+0xc8 非空则调用 BT936Module::getVersion。
 // 名称：get_device_bt960version
 // 地址：0x3a8d4
 // 组件：libdashclustormodule.so

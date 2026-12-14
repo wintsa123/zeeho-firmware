@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：实现 children_count：检查条件或比较数据并返回判断结果；调用 QGraphicsItemPrivate::children_count、software_udf，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：children_count
 // 地址：0x419547e2
 // 组件：libQt5Widgets.so.5.3.2

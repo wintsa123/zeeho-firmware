@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTHidMgr_sendHidData 的调用。
+// 功能：实现 btHidMgr_sendHidData：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btHidMgr_sendHidData、__android_log_print、pstBtAddr、BTHidMgr_sendHidData，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btHidMgr_sendHidData
 // 地址：0x210a0
 // 组件：libmodule_bluetooth_service.so

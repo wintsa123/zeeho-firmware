@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo ModeaddOperator 中可见请求重绘，间接调用目标待核。
+// 功能：PkwhDataInfo::ModeaddOperator：把当前模式 this+0x1ac 加一（大于 2 时回绕为 0），以空 QSharedPointer 调用虚函数 +0x100 应用并刷新界面。
 // 名称：ModeaddOperator
 // 地址：0x130a40
 // 组件：libdashclustoractivity.so

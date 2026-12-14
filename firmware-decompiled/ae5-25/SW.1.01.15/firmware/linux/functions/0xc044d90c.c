@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、hrtimer_start_range_ns 的调用。
+// 功能：重启 alarmtimer 硬件定时器：在关中断保护下重新入队，并调用 hrtimer_start_range_ns 按绝对到期时间启动底层 hrtimer。
 // 名称：alarm_restart
 // 地址：0xc044d90c
 // 组件：Linux

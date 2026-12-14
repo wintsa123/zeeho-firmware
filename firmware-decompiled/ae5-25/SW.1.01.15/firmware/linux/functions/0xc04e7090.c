@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取路径（fuse_get_dentry），调用 fuse_lookup_name、d_obtain_alias、fuse_invalidate_entry_cache。
+// 功能：由 nodeid/generation 获取 dentry：先用 ilookup5 查 inode 缓存，缺失时通过 LOOKUP "." 建立 inode，校验 nodeid、generation 与 attr_version 后 d_obtain_alias，成功后清理目录项缓存。
 // 名称：fuse_get_dentry
 // 地址：0xc04e7090
 // 组件：Linux

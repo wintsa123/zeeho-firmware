@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_41b853c4、FUN_41b931b0、FUN_41b22b20、memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：operator>>
 // 地址：0x41b9a3ac
 // 组件：libQt5Gui.so.5.3.2

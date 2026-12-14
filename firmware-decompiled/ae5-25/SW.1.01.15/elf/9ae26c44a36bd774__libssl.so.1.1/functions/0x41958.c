@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get1_tls_encodedpoint、EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00023f2c、FUN_00023e74、FUN_00023b94、FUN_000528cc、FUN_0002c554，使用字符串 "ssl/statem/extensions_srvr.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00041958
 // 地址：0x41958
 // 组件：libssl.so.1.1

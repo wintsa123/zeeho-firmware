@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSub、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000573b4、FUN_00067a20、VectorSub、FUN_00019a6c、CARRY4，操作全局量 LAB_00067cb2、LAB_00067bc6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00067b0c
 // 地址：0x67b0c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：配置 GPIO 上下拉（gpio_pupd.part.0）：pin<9 使用 _DAT_c084815c 的 +8/+0xc 寄存器组，pin 9-0x35 使用 _DAT_c0848158 的 +0x18/+0x24 组；按模式 1/2/3 更新目标引脚的上拉/下拉控制位并写回两个寄存器，pin 0x36-0x5d 转 alt_gpio_pupd 处理，其他编号打印错误返回 -EINVAL。
 // 名称：gpio_pupd.part.0
 // 地址：0xc0549634
 // 组件：Linux

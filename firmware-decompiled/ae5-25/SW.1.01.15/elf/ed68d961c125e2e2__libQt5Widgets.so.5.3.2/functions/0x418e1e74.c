@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::mid 的调用。
+// 功能：实现 selectedText：处理相关业务逻辑；调用 QLineEdit::selectedText、FUN_418e15f2、QString::mid，根据条件分支处理，返回处理结果。
 // 名称：selectedText
 // 地址：0x418e1e74
 // 组件：libQt5Widgets.so.5.3.2

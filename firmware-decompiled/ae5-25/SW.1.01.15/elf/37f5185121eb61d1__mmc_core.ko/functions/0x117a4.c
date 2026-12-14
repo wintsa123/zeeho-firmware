@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x19e 处的操作。
+// 功能：实现 mmc_set_bus_mode：设置、写入或发送数据；读写参数对象字段，使用常量 0x19e、0x144、0x198。
 // 名称：mmc_set_bus_mode
 // 地址：0x117a4
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_new_table、mnt_table_set_parser_errcb 的调用。
+// 功能：实现 mnt_context_get_table：查询、读取或获取所需数据；调用 mnt_new_table、mnt_table_set_parser_errcb、mnt_context_switch_target_ns、mnt_table_parse_file、mnt_context_get_cache，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_context_get_table
 // 地址：0x28d40
 // 组件：libmount.so.1.1.0

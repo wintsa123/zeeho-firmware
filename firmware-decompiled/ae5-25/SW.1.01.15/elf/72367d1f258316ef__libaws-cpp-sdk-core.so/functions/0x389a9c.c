@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Putc、Write 的调用。
+// 功能：输出属性名、等号及经 PrintString 转义后的属性值，并包裹双引号。
 // 名称：PushAttribute
 // 地址：0x389a9c
 // 组件：libaws-cpp-sdk-core.so

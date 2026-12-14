@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x28 处的操作。
+// 功能：校验并修正策略频率限制：确保 policy->min/max/cur 与频率表一致，并返回匹配到的频率值。
 // 名称：cpufreq_frequency_table_verify
 // 地址：0xc05f29e8
 // 组件：Linux

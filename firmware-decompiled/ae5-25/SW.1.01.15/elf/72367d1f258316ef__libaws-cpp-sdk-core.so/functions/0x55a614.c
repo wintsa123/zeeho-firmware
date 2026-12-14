@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：复制数组列表：断言源与目标元素大小一致且源数据非空，校验后按源长度确保目标容量并复制元素。
 // 名称：aws_array_list_copy
 // 地址：0x55a614
 // 组件：libaws-cpp-sdk-core.so

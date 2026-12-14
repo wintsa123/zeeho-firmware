@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTPhoneMgr_disallowHfpAudio：处理相关业务逻辑；调用 spbt::SPBlueToothImpl::BTPhoneMgr_disallowHfpAudio、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTPhoneMgr_disallowHfpAudio"，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhoneMgr_disallowHfpAudio
 // 地址：0x33b90
 // 组件：libspbluetooth.so

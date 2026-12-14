@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、current_umask 的调用。
+// 功能：FUSE 实现 mknod：先按 default_permissions 情况处理 umask，再把 rdev 编码为 FUSE 协议格式，携带 mode 与 rdev 经 create_new_entry 创建特殊文件或普通文件目录项。
 // 名称：fuse_mknod
 // 地址：0xc04e24c8
 // 组件：Linux

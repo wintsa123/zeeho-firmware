@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_trb、printk 的调用。
+// 功能：把单条 TRB 格式化到栈缓冲后经 printk 输出。
 // 名称：dump_trb
 // 地址：0xc05f43ce
 // 组件：Linux

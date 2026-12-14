@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_page 的调用。
+// 功能：IO 错误时从页缓存移除页：仅对常规文件调用 truncate_inode_page，否则返回 -EIO。
 // 名称：generic_error_remove_page
 // 地址：0xc046cb7c
 // 组件：Linux

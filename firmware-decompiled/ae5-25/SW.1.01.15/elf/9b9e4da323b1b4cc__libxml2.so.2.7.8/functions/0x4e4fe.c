@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetDtdQElementDesc、xmlGetDtdElementDesc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlGetDtdQElementDesc、xmlGetDtdElementDesc、FUN_0004bf50，使用字符串 "No declaration for element %s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004e4fe
 // 地址：0x4e4fe
 // 组件：libxml2.so.2.7.8

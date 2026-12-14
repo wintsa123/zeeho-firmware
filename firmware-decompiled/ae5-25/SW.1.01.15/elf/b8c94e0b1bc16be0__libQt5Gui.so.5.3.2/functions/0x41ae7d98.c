@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::type、QVariant::toByteArray 的调用。
+// 功能：实现 retrieveData：处理相关业务逻辑；调用 QInternalMimeData::retrieveData、FUN_41ae827e、QVariant::type、QVariant::toByteArray、QMimeData::setData，使用字符串 "application/x-qt-image"，并访问全局量 LAB_41ae7eba，根据条件分支处理。
 // 名称：retrieveData
 // 地址：0x41ae7d98
 // 组件：libQt5Gui.so.5.3.2

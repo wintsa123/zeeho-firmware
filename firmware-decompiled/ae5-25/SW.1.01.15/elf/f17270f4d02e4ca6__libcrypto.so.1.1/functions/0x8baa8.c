@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_BLINDING_new、BN_new 的调用。
+// 功能：实现 BN_BLINDING_create_param：初始化、分配或创建对象并建立所需关联；调用 BN_BLINDING_new、BN_new、BN_free、BN_dup、BN_priv_rand_range，使用字符串 "crypto/bn/bn_blind.c"，并访问全局量 LAB_0008bb4c，根据条件分支处理。
 // 名称：BN_BLINDING_create_param
 // 地址：0x8baa8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_init_req_le_enc、CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmSmSetDefaultSecLevelReqHandler：设置、写入或发送数据；调用 dm_sm_init_req_le_enc、__stack_chk_fail、CsrBtCmDmLocalQueueHandler，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmSetDefaultSecLevelReqHandler
 // 地址：0x1a14f0
 // 组件：libGbtsTask.so

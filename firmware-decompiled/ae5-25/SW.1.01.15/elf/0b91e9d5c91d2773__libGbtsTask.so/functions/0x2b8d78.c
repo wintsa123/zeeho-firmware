@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00485d48 是否为空。
+// 功能：实现 profile_set_has_mmc：设置、写入或发送数据；调用 block，操作全局量 DAT_00485d48，根据条件分支处理。
 // 名称：profile_set_has_mmc
 // 地址：0x2b8d78
 // 组件：libGbtsTask.so

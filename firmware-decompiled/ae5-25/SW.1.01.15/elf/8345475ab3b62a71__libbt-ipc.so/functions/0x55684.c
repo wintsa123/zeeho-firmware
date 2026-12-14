@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 功能：从配置文件中读取指定节/键的值到输出缓冲。
 // 名称：config_read_element
 // 地址：0x55684
 // 组件：libbt-ipc.so

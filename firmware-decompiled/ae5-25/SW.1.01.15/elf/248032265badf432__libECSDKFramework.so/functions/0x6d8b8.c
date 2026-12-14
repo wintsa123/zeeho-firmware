@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeUnicodeEscapeSequence、std::__cxx11::string::_M_create 的调用。
+// 功能：Json::Reader::decodeUnicodeCodePoint，解码 Unicode 码点并处理 UTF-16 代理对。
 // 名称：decodeUnicodeCodePoint
 // 地址：0x6d8b8
 // 组件：libECSDKFramework.so

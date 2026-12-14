@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBccmdPsKeyCommandBuild、CsrBccmdReq_struct 的调用。
+// 功能：实现 CsrBccmdWritePsValueReqSend：设置、写入或发送数据；调用 CsrBccmdPsKeyCommandBuild、CsrBccmdReq_struct、CsrSchedMessagePut。
 // 名称：CsrBccmdWritePsValueReqSend
 // 地址：0x296fd8
 // 组件：libGbtsTask.so

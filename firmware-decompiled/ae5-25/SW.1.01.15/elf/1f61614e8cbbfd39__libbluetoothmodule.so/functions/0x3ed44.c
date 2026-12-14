@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：加载通话记录数据：状态参数仅接受 2..4，否则设为 1，并打印成功/失败日志。
 // 名称：BTPhonebookIMPL_loadHistoryLogData
 // 地址：0x3ed44
 // 组件：libbluetoothmodule.so

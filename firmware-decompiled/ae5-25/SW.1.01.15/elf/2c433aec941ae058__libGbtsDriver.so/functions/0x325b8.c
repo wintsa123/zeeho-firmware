@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、CsrAbcspMsgSend 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 driver_get_module、CsrAbcspMsgSend，操作全局量 LAB_000326ae、LAB_000326d6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000325b8
 // 地址：0x325b8
 // 组件：libGbtsDriver.so

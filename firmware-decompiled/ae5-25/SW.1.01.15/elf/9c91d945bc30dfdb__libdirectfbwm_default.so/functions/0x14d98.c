@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_cursor_warp、dfb_window_move 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_windowstack_cursor_warp、dfb_window_move、dfb_window_resize、dfb_window_set_opacity、FUN_00012f00，使用字符串 "transform_point_in_window"，并访问全局量 LAB_00014fa2，按多分支选择处理路径。
 // 名称：FUN_00014d98
 // 地址：0x14d98
 // 组件：libdirectfbwm_default.so

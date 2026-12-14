@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Release、Append 的调用。
+// 功能：替换默认 XML 生成器：释放旧生成器、设置新指针、追加到转发器并管理其所有权。
 // 名称：SetDefaultXmlGenerator
 // 地址：0xb3cc2
 // 组件：libtesting-resources.so

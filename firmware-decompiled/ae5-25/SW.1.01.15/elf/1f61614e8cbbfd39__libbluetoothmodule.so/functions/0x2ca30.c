@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BtAudioRearTransferProgram::unborrowed：置位共享状态字节偏移 0x3c 的 bit0，并打印 unborrowed 日志。
 // 名称：unborrowed
 // 地址：0x2ca30
 // 组件：libbluetoothmodule.so

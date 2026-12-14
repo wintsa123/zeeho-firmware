@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_tls_ctx_options_set_keychain_path 的调用。
+// 功能：设置 TLS Keychain 路径（macOS）：断言选项已初始化，调用 aws_tls_ctx_options_set_keychain_path。
 // 名称：SetKeychainPath
 // 地址：0x3fffb6
 // 组件：libaws-cpp-sdk-core.so

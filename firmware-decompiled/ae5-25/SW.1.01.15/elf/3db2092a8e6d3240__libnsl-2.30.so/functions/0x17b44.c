@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nis_lookup 的调用。
+// 功能：实现 nis_checkpoint：处理相关业务逻辑；调用 calloc、nis_lookup、free、nis_freeresult、FUN_00015ff4，使用字符串 "zotypes"，并访问全局量 DAT_0001741d，根据条件分支处理。
 // 名称：nis_checkpoint
 // 地址：0x17b44
 // 组件：libnsl-2.30.so

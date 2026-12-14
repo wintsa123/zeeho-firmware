@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 156 · 未确认 30 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 156 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/libxrpc.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~ASyncTransformor、ASyncTransformor。以下功能依据静态注释推断。
+共享库 · queue、dequeue、threadLoop。以下功能依据静态注释推断。
 
-- [0x13208](functions/0x13208.c) 析构 ASyncTransformor 对象。
-- [0x132ac](functions/0x132ac.c) 析构 ASyncTransformor 对象。
-- [0x132c0](functions/0x132c0.c) 构造 ASyncTransformor 对象。
+- [0x13370](functions/0x13370.c) 实现 queue：处理相关业务逻辑；调用 ASyncTransformor::queue、malloc、LogPrint、exit、free，使用字符串 "&lt;3&gt;\[xrpc-serve\]\[%s %s %s %d\] ERR:"，根据条件分支处理，读写参数对象字段。
+- [0x13498](functions/0x13498.c) 实现 dequeue：处理相关业务逻辑；调用 ASyncTransformor::dequeue、XOSAL::Mutex::lock、std::\_\_detail::\_List\_node\_base::\_M\_unhook、operator\_delete、XOSAL::Mutex::unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x134f0](functions/0x134f0.c) 实现 threadLoop：处理相关业务逻辑；调用 ASyncTransformor::threadLoop、XOSAL::Semaphore::wait、XOSAL::Thread::exitPending、dequeue、TransCaller::processRecv，根据条件分支处理，包含循环遍历，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 clock_gettime、__errno_location、strerror、FUN_00017cdc，使用字符串 "<3>init: clock_gettime(CLOCK_MONOTONIC) faile…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001507c
 // 地址：0x1507c
 // 组件：init

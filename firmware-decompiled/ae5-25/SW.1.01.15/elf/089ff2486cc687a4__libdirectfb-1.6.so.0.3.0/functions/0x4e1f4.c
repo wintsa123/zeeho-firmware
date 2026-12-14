@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_manager_lock、dfb_font_get_glyph_data 的调用。
+// 功能：实现 dfb_gfxcard_drawstring_check_state：检查条件或比较数据并返回判断结果；调用 dfb_font_manager_lock、dfb_font_get_glyph_data、dfb_font_manager_unlock、FUN_00048484、dfb_state_set_source，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_gfxcard_drawstring_check_state
 // 地址：0x4e1f4
 // 组件：libdirectfb-1.6.so.0.3.0

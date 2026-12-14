@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 功能：OpenSSL HMAC 更新/完成包装：调用 HMAC_Update/HMAC_Final 输出认证标签；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547d6c
 // 地址：0x547d6c
 // 组件：libaws-cpp-sdk-core.so

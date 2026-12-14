@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：向 socket 报告本地错误（如 EMSGSIZE/EPERM）：分配错误 skb，填充 sock_extended_err 与地址信息后排队。
 // 名称：ip_local_error
 // 地址：0xc06592c4
 // 组件：Linux

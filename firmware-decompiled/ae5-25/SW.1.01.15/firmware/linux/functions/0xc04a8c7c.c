@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_resolve_name 的调用。
+// 功能：调用 xattr 的 set 处理函数：xattr_resolve_name 解析名称得到 handler，若 handler->set 为空返回 -EOPNOTSUPP，否则以 value/flags 调用（value 为空时用空串）
 // 名称：__vfs_setxattr
 // 地址：0xc04a8c7c
 // 组件：Linux

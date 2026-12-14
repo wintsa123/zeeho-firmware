@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<Aws::Endpoint::EndpointParameter_const*,Aws::Endpoint::EndpointParameter*>：复制、移动或整理数据；对传入参数执行基本运算并返回结果。
 // 名称：uninitialized_copy<Aws::Endpoint::EndpointParameter_const*,Aws::Endpoint::EndpointParameter*>
 // 地址：0x2f6608
 // 组件：libaws-cpp-sdk-s3.so

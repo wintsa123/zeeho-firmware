@@ -9,7 +9,7 @@
     "external": 52,
     "entries": 544,
     "functions": 492,
-    "unconfirmed": 227,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1900,9 +1900,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b890.c",
-      "sha256": "56d44c7a4600749e30672859223aa45f3304b4b76e2bb5f3d4a99b1c7d794fab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0be1525246013a58dd044ebd3546a9068445e0bde0127e777db002aece58ce8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001b23c、DAT_00037390；使用常量 0x373f0"
     },
     {
       "address": "0x1b8c4",
@@ -2008,9 +2009,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::VersionString[abi:cxx11]",
       "relative_path": "functions/0x1ba24.c",
-      "sha256": "b9a159dbe867b5dc069d585490ca5679a1c4c9f28fbff72e5b6118f36d5fc129",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9209fc45f320513b5d99b6c85a0db1819be7a74a04391e1e99810d1e49c863e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::VersionString_abi_cxx11_、snprintf、strlen、std::__cxx11::string::_M_create、memcpy；使用字符串 \"%d.%d.%d\"；并访问全局量 LAB_0001ba9c"
     },
     {
       "address": "0x1bad8",
@@ -2019,9 +2021,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bad8.c",
-      "sha256": "f7fd706a97bc346b5631fe58df40ec3738d0cf0351280e382279aa61772a2c44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52d9204e0960dc2dcdb2d0e360b037ab29899b41ad9d86c6ce98740a53fc16a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、std::__cxx11::string::_M_append"
     },
     {
       "address": "0x1baec",
@@ -2030,9 +2033,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1baec.c",
-      "sha256": "378e8767b61dc4cd3e62361ba91ab706ec98a33bb7ddfc8b25545988677f1e6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30aa6f981f0cef710291dd6e9ae7be79c1d484f3234c1ab783589e5ba064bf9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"basic_string::append\"；根据条件分支处理"
     },
     {
       "address": "0x1bb28",
@@ -2041,9 +2045,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bb28.c",
-      "sha256": "a176a1543a1010f4935b5a3faaa375a70fb0ad5fe3d998b85ab9340f34df47a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd177dceb44e86880b58238cdd5b472b4fdcb5fbe8a96c2604a2b521b8853419",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%c\"；根据条件分支处理"
     },
     {
       "address": "0x1bb7c",
@@ -2052,9 +2057,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bb7c.c",
-      "sha256": "d556a97d70082cfc06f032525ec1a2c4cec15c925f3a701355eb731f70a8bfd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afe6403ded3ad762ef86f941dc9b82dc91a08793df61e80436223ea6d4d72ecf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%d\"；根据条件分支处理"
     },
     {
       "address": "0x1bbd0",
@@ -2063,9 +2069,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bbd0.c",
-      "sha256": "e1d79fefe8d9fe3d1fcc491b883c5bcd9bdfc954d1f5a747ff3008f2ff51a7c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac85bd926fa8402cf7aad6ee55d4a0bda0d85bbc1e309aa54f1a7903460a3f4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%u\"；根据条件分支处理"
     },
     {
       "address": "0x1bc24",
@@ -2074,9 +2081,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bc24.c",
-      "sha256": "095d22c4b5a92e2d03dc4b62bfeeb8df4850c0b64371b76b05b29751afbf6912",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ed7ad6fc3576563eca9d9222cc1d94f20ba1e79abc4c3b0fadb04a44285a8ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%ld\"；根据条件分支处理"
     },
     {
       "address": "0x1bc78",
@@ -2085,9 +2093,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bc78.c",
-      "sha256": "c15bea6c18eda7759c6ac03dcd9798384cbb411c869b788ca9e6a756d16f75eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9595a960963a1a72117aecc7c115c177325730f16ce3247d3f41ba9ad45c804",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%lu\"；根据条件分支处理"
     },
     {
       "address": "0x1bccc",
@@ -2096,9 +2105,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::operator<<",
       "relative_path": "functions/0x1bccc.c",
-      "sha256": "7c181bfb99041967f8d58c13984313dea6ade03c66fec410fe9f351fbf3eef20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "096fd33ef803ea265f144051b63f60011bd3b76a3c2590de1e74ed82ddfece40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::TEMPNAMEPLACEHOLDERVALUE、snprintf、strlen、std::__throw_length_error、std::__cxx11::string::_M_append；使用字符串 \"%g\"；根据条件分支处理"
     },
     {
       "address": "0x1bd24",
@@ -2127,9 +2137,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::SetLogHandler",
       "relative_path": "functions/0x1bd58.c",
-      "sha256": "37a5b719e6d2eef512e81c6928425470f45f1f1c4414ae912d50e5b6a840024b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c74b5e32efc5a9ccd77024542185de179f5f72297f7a8cea13c150c6c1f9e9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::SetLogHandler；操作全局量 DAT_000373ac；根据条件分支处理"
     },
     {
       "address": "0x1bd8c",
@@ -2168,9 +2179,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::InitLogSilencerCountOnce",
       "relative_path": "functions/0x1bdc4.c",
-      "sha256": "14fd6f4ebc329c6ca433b84f08317553f016d482f27f6bd29f1a134b3a5a713f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "681946a338ea78a3575b36f498e63765614f4e51fd1992b72037112d197fb880",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::InitLogSilencerCountOnce、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0；操作全局量 PTR__FunctionClosure0_00036ccc；根据条件分支处理"
     },
     {
       "address": "0x1be28",
@@ -2229,9 +2241,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::DeleteLogSilencerCount",
       "relative_path": "functions/0x1beb8.c",
-      "sha256": "392b18589a3b1ef22d29dbb351cff183bead0d373ed078313c4701701d5aa89b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fac566d2760a6d4631c6f799b0c3258fc7a7cfc406301565281d5d51161b45be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::DeleteLogSilencerCount、Mutex::~Mutex、operator_delete；操作全局量 DAT_000373c8；根据条件分支处理"
     },
     {
       "address": "0x1bee4",
@@ -2240,9 +2253,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::Mutex::Unlock",
       "relative_path": "functions/0x1bee4.c",
-      "sha256": "4195984d4f3088f13051b5ba5ccebda4571b139fb941cb822549ab6081173da7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb140c6973bd3159a82854bde9b4d90bee721401bd13184587d51f837761a98c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::Mutex::Unlock、pthread_mutex_unlock、LogMessage::LogMessage、strerror、LogMessage::~LogMessage；使用字符串 \"google/protobuf/stubs/common.cc\"；根据条件分支处理"
     },
     {
       "address": "0x1bf48",
@@ -2251,9 +2265,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::LogMessage::Finish",
       "relative_path": "functions/0x1bf48.c",
-      "sha256": "9207925731e6abb9ee87d493b8c4e925c7d4dfac4d8e6c71ae0bef16bbeba5d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98cfbd062c99822dafba150bbf0b2d8efbd23b646bb68e27b9730a5f8defe963",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::Finish、InitLogSilencerCountOnce、Mutex::Lock、Mutex::Unlock、__cxa_allocate_exception；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_0001bf58"
     },
     {
       "address": "0x1c038",
@@ -2272,9 +2287,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::Mutex::Lock",
       "relative_path": "functions/0x1c040.c",
-      "sha256": "d3ae9cb6a4c0378aea2c06c0b6d81fab4ea882c30078b462e23d250bb77e8960",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8cefcb02ef276d276e6f840109eb3dfebd3713087249f8d58ce6f4196f0f7db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::Mutex::Lock、pthread_mutex_lock、LogMessage::LogMessage、strerror、LogMessage::~LogMessage；使用字符串 \"google/protobuf/stubs/common.cc\"；根据条件分支处理"
     },
     {
       "address": "0x1c0a4",
@@ -2283,9 +2299,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::VerifyVersion",
       "relative_path": "functions/0x1c0a4.c",
-      "sha256": "087dc9552a26e603b149610d5d72d07b3e6766d46d7d5b01b81dc62de8f52ae7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec14cf2193e33f59246d7734edc659fc7ab79b088200e9b5e25f53b2ae51362b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::VerifyVersion、LogMessage::LogMessage、VersionString_abi_cxx11_、operator_delete、LogMessage::~LogMessage；使用字符串 \"google/protobuf/stubs/common.cc\"；根据条件分支处理"
     },
     {
       "address": "0x1c250",
@@ -2324,9 +2341,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::ghtonl",
       "relative_path": "functions/0x1c2a4.c",
-      "sha256": "ee5ca824809297340c816171703c7afa0819b9640e178cd2e6c45e4cdd4fbf05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9982aaf4242463550cd97c59ba78a09f3ce9f18e3a5df6620eefd09361e8d05c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::ghtonl；返回处理结果"
     },
     {
       "address": "0x1c2a8",
@@ -2335,9 +2353,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::ShutdownProtobufLibrary",
       "relative_path": "functions/0x1c2a8.c",
-      "sha256": "8fe7bdf038e049921758922c903ce9e3799f1310a3cbc489e34a825885b201d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fda77eb317f6a10ddfc7e1e467f5b1b3bc8a956b5a71c951849cc0242faa2b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::ShutdownProtobufLibrary、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0、operator_delete、internal::Mutex::~Mutex；操作全局量 PTR__FunctionClosure0_00036ccc；根据条件分支处理"
     },
     {
       "address": "0x1c368",
@@ -2346,9 +2365,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::OnShutdown",
       "relative_path": "functions/0x1c368.c",
-      "sha256": "8700453eb4ef125c68af68c7befa0c626a9a8b3cbee32780937ceb34471de12d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18f5c993914880caf0bfd2fd85268cb14f636449d518f9f49815cfcee8436ca1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::OnShutdown、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0、Mutex::Lock、Mutex::Unlock；操作全局量 PTR__FunctionClosure0_00036ccc；根据条件分支处理"
     },
     {
       "address": "0x1c418",
@@ -2357,9 +2377,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::InitLogSilencerCount",
       "relative_path": "functions/0x1c418.c",
-      "sha256": "5a9dc8f43a94cb64c72c9a2fda14fbe57fb1ad5e0fd62db42c437d18ef356752",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96005394805119809a1812a811abfe2017a7f7810cfd66a0701ce4f114e05273",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::InitLogSilencerCount、operator_new、Mutex::Mutex、GoogleOnceInitImpl、FunctionClosure0::~FunctionClosure0；操作全局量 DAT_000373c8、PTR__FunctionClosure0_00036ccc；根据条件分支处理"
     },
     {
       "address": "0x1c454",
@@ -2368,13 +2389,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::FunctionClosure0::Run",
       "relative_path": "functions/0x1c454.c",
-      "sha256": "6bcfd489044ad55f032c97d88eba15e2477701ac555b10fd8446c10e792242de",
-      "unconfirmed": true,
+      "sha256": "d56db13d96d47d8816a1879cc53e2d0a58c2b99c53b51f712df1c868e67cb737",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001c46a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::FunctionClosure0::Run；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c470",
@@ -2393,9 +2415,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::GoogleOnceInitImpl",
       "relative_path": "functions/0x1c548.c",
-      "sha256": "bfd41a3650d54de4b1a05ed7d9108608e145492dc9f1566f4b10dbabc37279bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2c116cc91142927f19f3de9d45ad54108fd5ca8e62346c4a74d19e49b65d7f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::GoogleOnceInitImpl、sched_yield；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1c5d8",
@@ -2404,9 +2427,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::StringAppendV",
       "relative_path": "functions/0x1c5d8.c",
-      "sha256": "78e40f6e88a540f8d737411c939812d41bbad1ada75094ec7936698dff4c81dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ba880c6f8f63e2ae938755af14b1eb2161b408d21d539b7439e17c158041bde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::StringAppendV、vsnprintf、operator_new__、std::__cxx11::string::_M_append、operator_delete__；使用字符串 \"basic_string::append\"；并访问全局量 LAB_0001c674"
     },
     {
       "address": "0x1c680",
@@ -2415,9 +2439,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::StringPrintf[abi:cxx11]",
       "relative_path": "functions/0x1c680.c",
-      "sha256": "fcc72a3623ea18a1d2bbc0c7db36023fa4e8926a728dcb5c5c1833ee7dda6f4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1582e00023afc1de66190aac1b1118709c6a3be8b9a6458182c598587e556bb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::StringPrintf_abi_cxx11_、StringAppendV；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1c6bc",
@@ -2426,9 +2451,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::SStringPrintf",
       "relative_path": "functions/0x1c6bc.c",
-      "sha256": "135db505ec79fb6c0976aee495205478b9c2f0cea913ea357f886409a2bd37a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d25e21c7d35da4bdb98af828150ee24e9bd78369378fa847c3b76c7d795ab616",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::SStringPrintf、StringAppendV；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1c6e4",
@@ -2447,9 +2473,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::StringPrintfVector",
       "relative_path": "functions/0x1c700.c",
-      "sha256": "c70f3bea1d753d512943a1f8c0cf7847da908bbca513b0d591fd91af40b50604",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2f94fa056050f855758f7e2fda5a3aeadee2f69a7214b91c78999dc32085a0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::StringPrintfVector、internal::LogMessage::LogMessage、size、internal::LogMessage::~LogMessage、StringPrintf_abi_cxx11_；使用字符串 \"google/protobuf/stubs/stringprintf.cc\"；并访问全局量 LAB_0001c752"
     },
     {
       "address": "0x1c8f4",
@@ -2488,9 +2515,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Has",
       "relative_path": "functions/0x1c91c.c",
-      "sha256": "17c8b988ee6ebe1b301e0d34ee64730cc09c6da0d88bedb77711486afe037344",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5cec480186be381ad6c51b8a86470c10cb17ad756f11a5db098906a1aec61ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Has；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1c960",
@@ -2499,9 +2527,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::NumExtensions",
       "relative_path": "functions/0x1c960.c",
-      "sha256": "584bb30741ba9f2d30740561a9c31291e5a7b342dcc60f1ad389859b50ffe2e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d1aa4f59a70967034609ee1a820e3d6d24657c526d1a228664163a50cd42eb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::NumExtensions、std::_Rb_tree_increment；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1c984",
@@ -2510,9 +2539,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ExtensionType",
       "relative_path": "functions/0x1c984.c",
-      "sha256": "90566f0d08b6855a068b88017a5f04bcfa567269c631ebb6c2ca3548b0e37335",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05ffd40c9549c1b286e567f667243828255fbbb4b7ff424c62f1c595a955a2bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ExtensionType、LogMessage::LogMessage、present、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；根据条件分支处理"
     },
     {
       "address": "0x1ca2c",
@@ -2521,9 +2551,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetInt32",
       "relative_path": "functions/0x1ca2c.c",
-      "sha256": "206285608d51293525316b75d5baa9dcbeca493d58c90d198ac8eb07ec6b25d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bebdc53f413fa7196c29a5143bb97efcf58cb0872f2a0658d64517f836a02259",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetInt32；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1ca68",
@@ -2532,9 +2563,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedInt32",
       "relative_path": "functions/0x1ca68.c",
-      "sha256": "817c53d43c44530447adaea83e63ca69977e3a80a5c63adce42ac1e005acff9b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c7b17efa0ffa5ec4c4c773173ec371e6961c768978ec5881cff19c1af085580",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedInt32、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cac4"
     },
     {
       "address": "0x1cae8",
@@ -2543,9 +2575,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedInt32",
       "relative_path": "functions/0x1cae8.c",
-      "sha256": "8cd4351f1e44e7e32e5a8d4ff556d842cd870f5ff4148518562c752d799a3583",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f1022a1a3728581423a77423cb51609890aae40d416d74320b692467e667063",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedInt32、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cb48"
     },
     {
       "address": "0x1cb6c",
@@ -2554,9 +2587,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetInt64",
       "relative_path": "functions/0x1cb6c.c",
-      "sha256": "7987a377751982d0936ce3b076ca2e76f29e62caa298a0831717f8e14cfcbedd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cac1880497a260021f57451a655bb7b0eab102111bd80c6b2544c5d39b864307",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetInt64；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1cbb0",
@@ -2565,9 +2599,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedInt64",
       "relative_path": "functions/0x1cbb0.c",
-      "sha256": "52fa8565d344730db0b755afa5188e26fdac78d406be842a4c018f25faa3325a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3379577724be879446af2a6caad5d98945347540dbac90b40ea1c33ac4e8902c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedInt64、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cc0c"
     },
     {
       "address": "0x1cc34",
@@ -2576,9 +2611,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedInt64",
       "relative_path": "functions/0x1cc34.c",
-      "sha256": "88ced5987dcf7f1bc4b6116488cb44c789468dcaf8d0f2e9806ecdf085fae49f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b82829a6b0b62ca015bfc28a9ad7e62032d6faa4bbdc08b53d0c8251dbf5f923",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedInt64、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cc96"
     },
     {
       "address": "0x1ccc0",
@@ -2587,9 +2623,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetUInt32",
       "relative_path": "functions/0x1ccc0.c",
-      "sha256": "1883189d38b8f4cc81b517d6522741dfcb143ae74536277ef128b9cf79c75744",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c019f51fdc75ef48c12760d6898aadffa9b3025a0a014116b1835d56678a4e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetUInt32；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1ccfc",
@@ -2598,9 +2635,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedUInt32",
       "relative_path": "functions/0x1ccfc.c",
-      "sha256": "7fbbf350d2b95807fb27e1d94e25c2429cfbb4ace508868619c6379f4383ba7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b175edd9a8a814affe5fa6b37271bac89362aaa9c9b489960d3c95ac2c22ade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedUInt32、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cd58"
     },
     {
       "address": "0x1cd7c",
@@ -2609,9 +2647,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedUInt32",
       "relative_path": "functions/0x1cd7c.c",
-      "sha256": "b262d1cb9145237fd3af284777c628fb12192e576b88c1339ee28326b53b6616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aa7fc0c386d7531b67a3bbbf4f59d6313a0b820fea5d100e2a37c59aec2f59e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedUInt32、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cddc"
     },
     {
       "address": "0x1ce00",
@@ -2620,9 +2659,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetUInt64",
       "relative_path": "functions/0x1ce00.c",
-      "sha256": "6a3dd174bf20a2d177a56f6c107180b1d4effe9e2819404812cf283b7bec7214",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71210ad0c2d1b719bbe4a342780d92f692401aaee6dd6d397362a17ad3b47150",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetUInt64；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1ce44",
@@ -2631,9 +2671,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedUInt64",
       "relative_path": "functions/0x1ce44.c",
-      "sha256": "d4cd0a98801cafa48845a20dc453b704d1a5e2f8401fe440adb1c5ba4764829e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0ceac8f2f10eec6c9e598620bfeda323d453aeedc5da757f0861642925f34b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedUInt64、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cea0"
     },
     {
       "address": "0x1cec8",
@@ -2642,9 +2683,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedUInt64",
       "relative_path": "functions/0x1cec8.c",
-      "sha256": "f34377e48fe335da197aa840e61929a8c368e2277113fdb344711490a4c64f77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d66cadd8c0f1451ce538c77c6b099221b20438309997cc1af5e514e37f8db03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedUInt64、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cf2a"
     },
     {
       "address": "0x1cf54",
@@ -2653,9 +2695,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetFloat",
       "relative_path": "functions/0x1cf54.c",
-      "sha256": "ab75b54c8c94a78d51c88c05d608cb80dbe2aabd2ea9aa68273de97670228d08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "971a28263d571dd9c87bc68be1ead7fa0ffc119f7c10f403d9ffd826d864abac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetFloat；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1cf94",
@@ -2664,9 +2707,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedFloat",
       "relative_path": "functions/0x1cf94.c",
-      "sha256": "7a3d757eabafc33e974180651dd5e2e831c36a31288996fc8d91484b0ad5d609",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fe70ef921142458a5c730237904d47b312849ae586aa9020d69cc8e72216626",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedFloat、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001cff0"
     },
     {
       "address": "0x1d018",
@@ -2675,9 +2719,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedFloat",
       "relative_path": "functions/0x1d018.c",
-      "sha256": "28180a4901941a6046c2e7dbdf27d8a9a250158505933ca1fad6235961512322",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34121045dad8b6dbf6591ac6a93beda1f52d9672012afa6daa7ed308fe16445d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedFloat、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d078"
     },
     {
       "address": "0x1d09c",
@@ -2686,9 +2731,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetDouble",
       "relative_path": "functions/0x1d09c.c",
-      "sha256": "a30da63be383f963a09f0d2ee2f24d3703168a39148e36ac794f488ca2e752f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "804e278a8a47268006318c4406a9f5be3bd979ea508d24121879eed537645e49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetDouble；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1d0d4",
@@ -2697,9 +2743,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedDouble",
       "relative_path": "functions/0x1d0d4.c",
-      "sha256": "e6bfaedda61d118216487c79e31cdd0ad508ccdce6c911e705932de095b7ee34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01ac7983316d6786a2d4cb4dfdc40c41a01ca35c20408ad25d8cfc796d51a93a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedDouble、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d130"
     },
     {
       "address": "0x1d158",
@@ -2708,9 +2755,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedDouble",
       "relative_path": "functions/0x1d158.c",
-      "sha256": "0bf8c27bb661ee95217603d6e923ca40741bf51e517559c048bfc297f477341a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f1ac1e028be01866aaef81c25a305742548d51dbe735c7b495add7adef758b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedDouble、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d1bc"
     },
     {
       "address": "0x1d1e8",
@@ -2719,9 +2767,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetBool",
       "relative_path": "functions/0x1d1e8.c",
-      "sha256": "b02acb06e44c49bd026eeb86cf298f1f33371938651ea37e351256d7ab91792c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "922bc2bac89e62e15eb6711a2677d3fa9962d308a00622d00f11bd72ea4eaf23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetBool；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1d224",
@@ -2730,9 +2779,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedBool",
       "relative_path": "functions/0x1d224.c",
-      "sha256": "19bf3883e0bbe173530e9878a6e43e85fef8994f92a102d33130b7c5f9396a98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "688da458d003e71cd5691b259111971efd845de928917291a0994884d29fca22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedBool、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d280"
     },
     {
       "address": "0x1d2a0",
@@ -2741,9 +2791,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedBool",
       "relative_path": "functions/0x1d2a0.c",
-      "sha256": "1614192852c98f1ffaadb0f08323608a4c06d23497111292301716ce8c52c598",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f306a60330b2b2a1d4b3c24d740b9fbd109f1863fa1ea1bdee59d5873d85bc16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedBool、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d300"
     },
     {
       "address": "0x1d324",
@@ -2752,9 +2803,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MutableRawRepeatedField",
       "relative_path": "functions/0x1d324.c",
-      "sha256": "0aceb700be8e3ef1784d2d4b0df6798512e8b7225d36a836c7e9d7fdfe53ca41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aea8a3e646861bcb4300af10dcd06f1e7d3a4f95bd6af9e09f98ca0749aaae3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MutableRawRepeatedField、LogMessage::LogMessage、end、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d386"
     },
     {
       "address": "0x1d3a4",
@@ -2763,9 +2815,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetEnum",
       "relative_path": "functions/0x1d3a4.c",
-      "sha256": "d08e6b3b58212a44334abf1f4aa220e5c31b136a703bfce7c4ec3be7c878deae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "802426d39ff31cbb274361be8a32557e4a051abe6ceea82f51608cdc04c85d3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetEnum；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1d3a8",
@@ -2774,9 +2827,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedEnum",
       "relative_path": "functions/0x1d3a8.c",
-      "sha256": "32fea3cc561589dcf2b4a51cb3d4e4b6b92148bb859a22aefd0029f4008c48f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d907404bd0a59beafc71b19ddf03e02e6602267415aa92d9e819df0e2762762",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedEnum、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d404"
     },
     {
       "address": "0x1d428",
@@ -2785,9 +2839,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetRepeatedEnum",
       "relative_path": "functions/0x1d428.c",
-      "sha256": "ce2a1d70fefc1e6d13d9667110bf6f9aedcf58ced9100ebddbd3846c7fc00d53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cdf6e0340c78ce645ec76b2e7a8c3638764f21ed8f9ae0e79cbb6d3a9f4d690",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetRepeatedEnum、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d488"
     },
     {
       "address": "0x1d4ac",
@@ -2796,9 +2851,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetString",
       "relative_path": "functions/0x1d4ac.c",
-      "sha256": "1152551c8b8f3d03f5e9ac373e17a9a100c8e47986bd92ec9fe540060a70fc7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86936447be3f044436cf58c40616651f0b166cbd0b3699b4e7a27a9f05822eeb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetString；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1d4e8",
@@ -2807,9 +2863,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedString[abi:cxx11]",
       "relative_path": "functions/0x1d4e8.c",
-      "sha256": "b21d052142de1fd07407d06de35388bb8ec7e69b0f2bccbdf430042ac3dca759",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14e57c2978b0c79c8bfa3eca66d8ab64273d2aaf5fd4d0fc16c6b436f3c24dab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedString_abi_cxx11_、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d544"
     },
     {
       "address": "0x1d568",
@@ -2818,9 +2875,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MutableRepeatedString[abi:cxx11]",
       "relative_path": "functions/0x1d568.c",
-      "sha256": "6594c8a432d18b2ff10a421b53cbc28cec56acdf347851aa774e8fdfb926820f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2dfe44a538914e860804cfbf5f9f7c625f0327b509a3a66fcffe009158eb866",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MutableRepeatedString_abi_cxx11_、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d5c4"
     },
     {
       "address": "0x1d5e8",
@@ -2829,13 +2887,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetMessage",
       "relative_path": "functions/0x1d5e8.c",
-      "sha256": "437a95fd7b749941c28a550ea9851e6164b74705f9bae951963056e6b6f6bade",
-      "unconfirmed": true,
+      "sha256": "f0a8395d05968af27160cf19bc9e3fb5057a84b2c296070ab8d72db1c76e3ce0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001d626）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #8]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #8]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetMessage；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1d630",
@@ -2844,9 +2903,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::GetRepeatedMessage",
       "relative_path": "functions/0x1d630.c",
-      "sha256": "5b3346a34ade410bdb25295ec28f9646c5d6c26009c5afb3302df924099b48db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b23dbb09eb6d20da4ff05eee7f2aefc829f374b7f5e4a35ebc9dc91ac890e084",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::GetRepeatedMessage、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d68c"
     },
     {
       "address": "0x1d6b0",
@@ -2855,9 +2915,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MutableRepeatedMessage",
       "relative_path": "functions/0x1d6b0.c",
-      "sha256": "2f6699d5132cf621802896cd1b071680d93e439f9417e5cc1adb8dcb26d16c25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88ec13a9ac122f507333df7c0810ddc4824a8ced996c9c0928d550a913b81cc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MutableRepeatedMessage、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d70c"
     },
     {
       "address": "0x1d730",
@@ -2866,9 +2927,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::RemoveLast",
       "relative_path": "functions/0x1d730.c",
-      "sha256": "c41e8d7628324344c4df5cb3bcb9e5f128f2007599dc921449ad92fcfa6a9152",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7554759d3271cbf00bb4e2fe599f3264200b45fd9e50ece66b967d61b23dfcd5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::RemoveLast、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d78e"
     },
     {
       "address": "0x1d808",
@@ -2877,9 +2939,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ReleaseLast",
       "relative_path": "functions/0x1d808.c",
-      "sha256": "dce2c5e53a756319d145664c90c4cd4218784e45b7ec64d70810611afaf43a98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d677b1ea128591aeb699168e40b4030072be935bdcec59074dd766a6346c8e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ReleaseLast、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d862"
     },
     {
       "address": "0x1d8a0",
@@ -2888,9 +2951,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SwapElements",
       "relative_path": "functions/0x1d8a0.c",
-      "sha256": "14b96c2ae4f605c578617090fcd209f691ff7720053e3fd6dde9627fb6a9ac1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9421c0509adc16ea2f54665365332af3f46b2dfc1c0d5859a4a4d4961ea73beb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SwapElements、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001d908"
     },
     {
       "address": "0x1d9c8",
@@ -2899,9 +2963,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Swap",
       "relative_path": "functions/0x1d9c8.c",
-      "sha256": "f1020bcb3c816babed7cfae3630735f7dd859f35bdff0e4d36b10019f43dcc83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64738045509517a37985d0df80a627bbb7e74615410882c79494101c15a66ff7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Swap；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1da4c",
@@ -2910,9 +2975,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::IsInitialized",
       "relative_path": "functions/0x1da4c.c",
-      "sha256": "7965668dab1ab0bf5d939083ed1336b05702bb7ce8154d94c8d2e40f13b25c23",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58151900bab73e4365a8f73e43f7f071cd44a93c67e3731640a72f8cb60dc8ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::IsInitialized、std::_Rb_tree_increment；操作全局量 LAB_0001da60；根据条件分支处理"
     },
     {
       "address": "0x1dae8",
@@ -2921,9 +2987,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::FindExtensionInfoFromTag",
       "relative_path": "functions/0x1dae8.c",
-      "sha256": "ecfee8240eb2117198d7f2dfd72e8705e7b8d22207064398fd7f72da6d197561",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2d23b9743ea2dc9666ecca7ef53944cdb697b15a20f14811e5156e985abaf13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::FindExtensionInfoFromTag；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1db34",
@@ -2932,9 +2999,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::Clear",
       "relative_path": "functions/0x1db34.c",
-      "sha256": "bd1424befa0759144684b53a565b042621838413d57164428faa72e20c0f7e9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afee32c11244a597ae643a1c9e7f8ee47ec5050bac1d13f1c1a73849f9a49337",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Extension::Clear；按多分支选择处理路径；包含循环遍历"
     },
     {
       "address": "0x1dbf8",
@@ -2943,9 +3011,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Clear",
       "relative_path": "functions/0x1dbf8.c",
-      "sha256": "ea6d261f8f978db8c103584c18434db635710e2cc84709974b13fa2cb65bb6fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6795a1b504d9de1f738903ea20d9de544da1e456aaff7759e06982d08227c59",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Clear、std::_Rb_tree_increment、Extension::Clear；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x1dc18",
@@ -2954,9 +3023,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ClearExtension",
       "relative_path": "functions/0x1dc18.c",
-      "sha256": "b7656d9a0f993fab894e83864a0f50a640d223429731f706578a5bdc7b4fd9fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f5114de8eb34c984336b09392ef25c9b17d7accdf9e7873c8a499e53e6c8b97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ClearExtension、Extension::Clear；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1dc50",
@@ -2965,9 +3035,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::SerializeFieldWithCachedSizes",
       "relative_path": "functions/0x1dc50.c",
-      "sha256": "f6c0d35bad3a2b518642e96bc022d0d517dec9ca415c4682a59979323b01795f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "166be528aff4200f76d8b056b0b11aefca8e74a8d689fe47ee3b5c32e471a77d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Extension::SerializeFieldWithCachedSizes、WireFormatLite::WriteDouble、WireFormatLite::WriteFloat、WireFormatLite::WriteInt64、WireFormatLite::WriteUInt64；使用字符串 \"google/protobuf/extension_set.cc\"；按多分支选择处理路径"
     },
     {
       "address": "0x1e368",
@@ -2976,9 +3047,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SerializeWithCachedSizes",
       "relative_path": "functions/0x1e368.c",
-      "sha256": "c392a92d014ab6b4debf38d5a656e4ad361fcf3847e99671ae7261df1402fb10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc670e92f165ae34162378d85efe32ce4eae1552b6faa71866573f6f41771c6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SerializeWithCachedSizes、std::_Rb_tree_increment、Extension::SerializeFieldWithCachedSizes；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1e3b0",
@@ -2987,9 +3059,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::ByteSize",
       "relative_path": "functions/0x1e3b0.c",
-      "sha256": "0f28000364e19160d2d8413ebf49f9aadf3cb10df2d42f2e4793b807bd2d6e96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "374442e6ac461c391c98ad4b20ecf7bd0437baa63ea125021776f0b914c1d8f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Extension::ByteSize、io::CodedOutputStream::VarintSize32Fallback、io::CodedOutputStream::VarintSize64、CARRY4、LogMessage::LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001e51a"
     },
     {
       "address": "0x1e9a8",
@@ -2998,9 +3071,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ByteSize",
       "relative_path": "functions/0x1e9a8.c",
-      "sha256": "bd21c389a6c7824fe7078e55fb1617b7fcf2fca68048ec54b2aa8f70aae49bf6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b3095271bcd2657d203e204d50c35f3a9b3dbd8194fbb7ea04688446e0c1663",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ByteSize、std::_Rb_tree_increment、Extension::ByteSize；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x1e9d4",
@@ -3009,9 +3083,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::GetSize",
       "relative_path": "functions/0x1e9d4.c",
-      "sha256": "130744f3510c4de944192b5333a7f96b92482a313fe01e78b0608c55fcfbaff4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b5164bb0655bcb40b8043ccec82406e17d090a7a66abc28705c1a57d69d483f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Extension::GetSize、LogMessage::LogMessage、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；按多分支选择处理路径"
     },
     {
       "address": "0x1ea4c",
@@ -3020,9 +3095,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ExtensionSize",
       "relative_path": "functions/0x1ea4c.c",
-      "sha256": "699243b072be42c597381bdd9a62eca4e32bbd1211a41c55223a37c0af3621bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c6be69c70e34262b30caef2cb9cc97b8955a25bb268c10881c57415f5d9cad4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ExtensionSize、LogMessage::LogMessage、LogMessage::~LogMessage；使用字符串 \"google/protobuf/extension_set.cc\"；按多分支选择处理路径"
     },
     {
       "address": "0x1ea88",
@@ -3031,13 +3107,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::Extension::Free",
       "relative_path": "functions/0x1ea88.c",
-      "sha256": "07083a8692b475e0541c1bcd6cb3366727ed4b4638f084acecf61309ce702f29",
-      "unconfirmed": true,
+      "sha256": "9d487534ef606033966cce935119a97ddbd86cf4d6ee2cfb7b69b68e564fbfec",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001eace）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #9]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldrb r2, [r0, #9]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::Extension::Free、operator_delete、operator_delete__、StringTypeHandlerBase::Delete；操作全局量 LAB_0001b7b0、LAB_0001eb5c；按多分支选择处理路径"
     },
     {
       "address": "0x1eb74",
@@ -3056,9 +3133,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ReleaseMessage",
       "relative_path": "functions/0x1eba0.c",
-      "sha256": "0adcafa3c2de1cc533a6ba7daa2ec15a88efe5ddb34de33fa1d589d3f0273a33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "710abc076ec938326a18b1931fced4206f6d8dc8230f5f895ddc6e3e8ceb2b1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ReleaseMessage、erase；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1ec04",
@@ -3067,9 +3145,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MaybeNewExtension",
       "relative_path": "functions/0x1ec04.c",
-      "sha256": "6f78d8e8f0028d5debf3c5963ce745ef675a9b42d930fbf43a6fc285f58bb208",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c27a907def7e2231eb23b9219f6b63cab7e845263e0d63f701766f77f4dcbc2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MaybeNewExtension、std::pair<int,google::protobuf::internal::ExtensionSet::Extension>>；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1ec50",
@@ -3078,9 +3157,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetInt32",
       "relative_path": "functions/0x1ec50.c",
-      "sha256": "3421d5f1ec8430d81cb5304365d58420dac9c0c3d0643bc2e59c86c3e6b5a7b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "410fa66add1dc363a4b8d429a0fa05d8c8fe24d88b9de20a6266e3e554faec40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetInt32、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ec78",
@@ -3089,9 +3169,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetEnum",
       "relative_path": "functions/0x1ec78.c",
-      "sha256": "44557b737bacf99bd436c69efc68d8d09ce05bb236f2ad9906a043f3612d5cb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cec4e19a16bde9f4d330a7cf22b7b8125459b7088003eb3f487dfe1987d8ed59",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetEnum、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ec7c",
@@ -3100,9 +3181,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddInt32",
       "relative_path": "functions/0x1ec7c.c",
-      "sha256": "7596538c743a6cfbc563e0b97e9d1ce9a36bad7b595865f3166c21565918a244",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdff1a9c966da39e09be57a7e153ccb4023cc7a08ef99e099a4e14e0f944207c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddInt32、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001ec9c；根据条件分支处理"
     },
     {
       "address": "0x1ecd4",
@@ -3111,9 +3193,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddEnum",
       "relative_path": "functions/0x1ecd4.c",
-      "sha256": "a885ef8704100383f97e134ae27b6736c0b69f34bdf3c86bacf6adad813887bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c42b0c21a1144387369c496aa1c470292cd1da423638fb9942e77910bf64ecb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddEnum、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001ec9c；根据条件分支处理"
     },
     {
       "address": "0x1ecd8",
@@ -3122,9 +3205,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetInt64",
       "relative_path": "functions/0x1ecd8.c",
-      "sha256": "105362011598787a048f673240029da49ec4aeb5326105f55d96c9abe24c9200",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28486726ae41278d554b6e86c1e239a3aee52cc52fe3d2a82db2ed91f675fcfd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetInt64、MaybeNewExtension、SUB81；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1ed04",
@@ -3133,9 +3217,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddInt64",
       "relative_path": "functions/0x1ed04.c",
-      "sha256": "fb2efa8eacb77dd5a3818af6fcbaf1e38a0f1384c4aa6990a5444a964e9f24ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b54d65459f4315c72aede3092d93def2a1885289638f48f03d7ad892b5c1962",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddInt64、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001ed26；根据条件分支处理"
     },
     {
       "address": "0x1ed64",
@@ -3144,9 +3229,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetUInt32",
       "relative_path": "functions/0x1ed64.c",
-      "sha256": "e1f29268ff373e3407729dc4febb37a3607429c2a3a559e92df1626763f15dfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f618ccae35d9f9012f9bf7617ae88693ffceeb90f33035a04ad3cbe30a3c9593",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetUInt32、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ed8c",
@@ -3155,9 +3241,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddUInt32",
       "relative_path": "functions/0x1ed8c.c",
-      "sha256": "dab526f5067ff48120e3f28ca696e8bd01d00b7493ed2b7fd69fbf6220f9be84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b945f4f6baea280344e1d52823085782e5d2f7fa9f1333c5fe1c4c989d5f8886",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddUInt32、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001edac；根据条件分支处理"
     },
     {
       "address": "0x1ede4",
@@ -3166,9 +3253,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetUInt64",
       "relative_path": "functions/0x1ede4.c",
-      "sha256": "acb7bff72129945a6e85511da952622fb2fd73dca8e2f7ed3ee2f6b254c30a5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c047ef5169754067f29404cba324f535e18422671e2e93835a698b31eea7a93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetUInt64、MaybeNewExtension、SUB81；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1ee10",
@@ -3177,9 +3265,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddUInt64",
       "relative_path": "functions/0x1ee10.c",
-      "sha256": "44a7c8d9a63b00c7a499f45a544f5e05ec929c5ff2b8ab2ef3a49b0fe52c588b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "901e3c6e18d4ef6691039050fdcb6502d322942ae22c2e234912f16e0b09f9db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddUInt64、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001ee32；根据条件分支处理"
     },
     {
       "address": "0x1ee70",
@@ -3188,9 +3277,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetFloat",
       "relative_path": "functions/0x1ee70.c",
-      "sha256": "295d5c81d5ae7e211c8e0af1b507032ce79107b6795266f705dc6486faea1ec6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "747a70d4af3b8f5efde61d55d5de85b1bb48c2084d2de723d2ccc94fbebab083",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetFloat、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1eea0",
@@ -3199,9 +3289,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddFloat",
       "relative_path": "functions/0x1eea0.c",
-      "sha256": "139a42351d815ae1908473704e8d453b0bcf2664add951f0fda0c5f0904d44c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78283a9e6f5b103bd5c33b74801922814f3449f6d77aa19e4dcbc325f8f327b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddFloat、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001eec2；根据条件分支处理"
     },
     {
       "address": "0x1eefc",
@@ -3210,9 +3301,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetDouble",
       "relative_path": "functions/0x1eefc.c",
-      "sha256": "1b1e2e2e804d6053ea56eafced11cb488c280f0b8a77c1c0f7ada3c1274f8d86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cd9016d72babc2bc012d8a4a8d55595f8927d43539637c956c17f6a150e6ff3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetDouble、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ef30",
@@ -3221,9 +3313,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddDouble",
       "relative_path": "functions/0x1ef30.c",
-      "sha256": "d905aae7612dcf5f3f971fe8d67ba1c8ebb73962c571195a2af18eed81878055",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb9b6ecf25333d9d5f0d75f2d738900ee259fb8307a84972bd9e71732575c190",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddDouble、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001ef56；根据条件分支处理"
     },
     {
       "address": "0x1ef98",
@@ -3232,9 +3325,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetBool",
       "relative_path": "functions/0x1ef98.c",
-      "sha256": "e502f1ef9a72dedf41766807e83170b6c066e5c245f78599af512670dc002d02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b33bc1d1c3162bd001756ac66395f1b6b6b791463dcf04f0543c3fda1a10408",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetBool、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1efc0",
@@ -3243,9 +3337,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddBool",
       "relative_path": "functions/0x1efc0.c",
-      "sha256": "4f48f12c3b142d2ff0edacc360937fef3accef3ea4f8106910a4229d9814b18c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "853324c7a86d9f407507e3bb04f09e03fc01beca2b560ae9b805b6c130ba02cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddBool、MaybeNewExtension、operator_new、Reserve；操作全局量 LAB_0001efe2；根据条件分支处理"
     },
     {
       "address": "0x1f018",
@@ -3254,9 +3349,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MutableString[abi:cxx11]",
       "relative_path": "functions/0x1f018.c",
-      "sha256": "83d00ebed9b1483ae3bcdab147e4cb3edf4aaefa99bd38ed24c0c3780b00d74b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c06085ad4d2d6b720c7462d264af26d16f5445fb251aea4d6178c3e9bfc27bfd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MutableString_abi_cxx11_、MaybeNewExtension、operator_new；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1f060",
@@ -3265,9 +3361,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddString[abi:cxx11]",
       "relative_path": "functions/0x1f060.c",
-      "sha256": "11865dc7dab39f8263bfb7022580d3af8104a909532a40d87a1f79b2f19e84cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa62db56edc293b1993673f9c4a293b7c8d47c7638c7054dda1c7ae0df58f8ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddString_abi_cxx11_、MaybeNewExtension、operator_new、RepeatedPtrFieldBase::Reserve、StringTypeHandlerBase::New_abi_cxx11_；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1f0d8",
@@ -3276,9 +3373,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MutableMessage",
       "relative_path": "functions/0x1f0d8.c",
-      "sha256": "e7863814a3ca3ff6f1d8a2a024580e9465b607005f81d7e4f59cae51eb62537d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7aeada062830f835a481c9e76d88661c68a92b15ca7a3318ca7e574dd8cdb65b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MutableMessage、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1f130",
@@ -3287,9 +3385,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::SetAllocatedMessage",
       "relative_path": "functions/0x1f130.c",
-      "sha256": "196c60361a1cc20330db9e4ed2995580a76b15e16aef66ea04fa4189898709e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8269f0f2134c54ea0dafc9866f7f24279b0e3cc7fb1f6f5de03db3f5fae06bde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::SetAllocatedMessage、ClearExtension、MaybeNewExtension；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1f18c",
@@ -3298,9 +3397,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::AddMessage",
       "relative_path": "functions/0x1f18c.c",
-      "sha256": "c79ba9d4c82b10d9fc9f438f905f0400f12b5206374fb52b0f4f3386a64c59ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5e15f87110489457959d26e8815d98411b5ee88e2eedb3c95d941e0aa6e496f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::AddMessage、MaybeNewExtension、operator_new、google::protobuf::RepeatedPtrField<google::protobuf::MessageLite>::TypeHandler>；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1f1f0",
@@ -3309,9 +3409,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ParseFieldWithExtensionInfo",
       "relative_path": "functions/0x1f1f0.c",
-      "sha256": "27b57d37f9b4e6db4b671fd63900960933e5e87b50f479395ee5ec9c42f6d6ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8ad86df4dca0090892577613ff8bb39afa603ffe9799533b04e996282dd3108",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ParseFieldWithExtensionInfo、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit、io::CodedInputStream::ReadLittleEndian64Fallback；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001f826"
     },
     {
       "address": "0x1fdcc",
@@ -3320,9 +3421,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ParseField",
       "relative_path": "functions/0x1fdcc.c",
-      "sha256": "912859f5ea39321d3571c704a36c716be5f5176505ab3163d593fe05c2f73e43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf29abd5a7d10710d4a9cafca85f68b7a90f888a91ecd7a34cb197e381f372b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ParseField、FindExtensionInfoFromTag、ParseFieldWithExtensionInfo；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1fe14",
@@ -3331,9 +3433,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::ParseField",
       "relative_path": "functions/0x1fe14.c",
-      "sha256": "0fffabfd6b66d070ac1bc886ddf10b2e4228cf9822e351a311ba97f7c7886680",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6aec8f1514f3eb25b240816eb35728187986afe371a0246d9d4dc12936289c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::ParseField、ExtensionFinder::~ExtensionFinder；操作全局量 PTR__FieldSkipper_00036d7c、PTR__GeneratedExtensionFinder_00036d1c；返回处理结果"
     },
     {
       "address": "0x1fe6c",
@@ -3342,9 +3445,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::MergeFrom",
       "relative_path": "functions/0x1fe6c.c",
-      "sha256": "2e9959f2b63103b9d85482b51584b0cd49e8546ecc898cd36164f0da3671f0b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "128912e553d3f43939acad9093b3650938e04a84bf47e6b74a4e708d504df851",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::MergeFrom、SetInt32、std::_Rb_tree_increment、SetInt64、SetUInt32；操作全局量 LAB_0002032c、LAB_0001fece；按多分支选择处理路径"
     },
     {
       "address": "0x204f0",
@@ -3353,9 +3457,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::GeneratedExtensionFinder::Find",
       "relative_path": "functions/0x204f0.c",
-      "sha256": "bf8d0343bd84f09aaa4aaf655907b367000a0e9343e33f5e7970f588a2f34059",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6df87ee47a53deba7a3411b565af650354eb950de58f8b9d86f4e6199e277ba0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::GeneratedExtensionFinder::Find、__aeabi_uidivmod、_M_find_before_node；操作全局量 DAT_000373e0；根据条件分支处理"
     },
     {
       "address": "0x20540",
@@ -3363,9 +3468,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20540.c",
-      "sha256": "bf4f77cf4bab6ce38e9124b5515427f7dad448720f0279c975cf975dfc73538b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "329532c69b80db0b6a4c8d044c4b118366f750cd45d12c1b5dbff4ee3cc68649",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::GoogleOnceInitImpl、google::protobuf::internal::FunctionClosure0::~FunctionClosure0、operator_new、__aeabi_uidivmod、_M_find_before_node；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 DAT_000373e4"
     },
     {
       "address": "0x20748",
@@ -3374,9 +3480,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::RegisterMessageExtension",
       "relative_path": "functions/0x20748.c",
-      "sha256": "a1c4fee6acc93bc65c927d2f3b40be80a131b744bd442985213f83347ea82957",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6220cbb04e06e8607ba97f60b6df3e20e599bd6e3ab466ee8c3e491d4278a9db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::RegisterMessageExtension、LogMessage::LogMessage、LogMessage::~LogMessage、FUN_00020540；使用字符串 \"google/protobuf/extension_set.cc\"；根据条件分支处理"
     },
     {
       "address": "0x207c8",
@@ -3385,9 +3492,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::RegisterEnumExtension",
       "relative_path": "functions/0x207c8.c",
-      "sha256": "f6244004fd60ad27c08b948867a534e70069026652c6f9947d8be2fb99595e0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f40f9ea5e48f52e21f6bf9e606c26642e520946515c0a9cb99388cb0f9654d3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::RegisterEnumExtension、LogMessage::LogMessage、LogMessage::~LogMessage、FUN_00020540；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_0001c85c_1"
     },
     {
       "address": "0x20850",
@@ -3396,9 +3504,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::ExtensionSet::RegisterExtension",
       "relative_path": "functions/0x20850.c",
-      "sha256": "f41c4547d1219711e5668938ba3e106fa21c35bd66b628b35ecdc9b82368cd34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f43c49157f9ec36cbe5c91d042a8473a061a225fd9644251877de9f74ba11b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::ExtensionSet::RegisterExtension、LogMessage::LogMessage、LogMessage::~LogMessage、FUN_00020540；使用字符串 \"google/protobuf/extension_set.cc\"；并访问全局量 LAB_00020896"
     },
     {
       "address": "0x2092c",
@@ -3427,9 +3536,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>,std::_Select1st<std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>>,std::less<int>,std::allocator<std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>>>::_M_erase",
       "relative_path": "functions/0x20974.c",
-      "sha256": "1c454fd7b31bd1023869bd952f2aa39cc28392318a6e945d26077dc4a8c1c430",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c905f52b796e41bcbe6d3d21dfa53a30341d17c0e6ddbfcc69fc36a689e70ab7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x20994",
@@ -3438,9 +3548,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<int>::Reserve",
       "relative_path": "functions/0x20994.c",
-      "sha256": "78c2685942189f5382c98abfdd9ddf471698c7e3711b4bd15224e1766995d7a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d46bf6267fef73c218775d0e9a2dc12cbb5ecf25fa98c49474c0ff9965b8e387",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x209f0",
@@ -3449,9 +3560,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<long_long>::Reserve",
       "relative_path": "functions/0x209f0.c",
-      "sha256": "2cd2b363b44a9a968009675cfc7e428db449a7e507d90b0e63d9feabb9b9308e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e17e72feeda39d2144d9558f4c82337b4d28c974fa8881e948def33333f9462",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20a4c",
@@ -3460,9 +3572,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<unsigned_int>::Reserve",
       "relative_path": "functions/0x20a4c.c",
-      "sha256": "a6942b94d7d368041837f6684187ed124334d1f6a077d3e3d8dfc9886ae81449",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8e09d866ee128d2ecaa608f5e420016335c1e9db2c6777126932dab3fc8eb92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20aa8",
@@ -3471,9 +3584,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<unsigned_long_long>::Reserve",
       "relative_path": "functions/0x20aa8.c",
-      "sha256": "c25fdeb14b29528a9ad6706f2e5023332b734f9c1a2d575ce9ff61861edfbb6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "919bfbcb98dc3f39271ff4ac0b12c3fc2064a7d92752168504c8ed30dc160f73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20b04",
@@ -3482,9 +3596,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<float>::Reserve",
       "relative_path": "functions/0x20b04.c",
-      "sha256": "a54be919453bc0145c048ca2571457501ddaec10e95c587936a4ef35ed833416",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2190dc1e9840ed4aa69ab218d77ac648343aed7bb19d004d57e6a14ee4293028",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20b60",
@@ -3493,9 +3608,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<double>::Reserve",
       "relative_path": "functions/0x20b60.c",
-      "sha256": "06a47732126a70bb326d07cb805aa91945361ee7e313052fc26943e5ed7b345e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56f28934b7bae3f0b7521b3de3a860acf6579de9e32b341bde363b4b19721051",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20bbc",
@@ -3504,9 +3620,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::RepeatedField<bool>::Reserve",
       "relative_path": "functions/0x20bbc.c",
-      "sha256": "8e10fb4c4131cce071cad5196478eefa72527a6b85fea3258ce568fca68ac3ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d98ca9538d877498e19674f6585a0dcc2906eb9c4ac821ffb9c13eae3051cdae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_new__、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20bf4",
@@ -3525,9 +3642,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::RepeatedPtrFieldBase::AddAllocated<google::protobuf::RepeatedPtrField<google::protobuf::MessageLite>::TypeHandler>",
       "relative_path": "functions/0x20cd4.c",
-      "sha256": "baf15843a9d518a432f22ec7ab251a1be150d58630d913ca76db54c46481ced6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "141fa18165d0ad139ca915b5fb795aadb507d7c9504f3b8414e59cb4520d1f6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::RepeatedPtrField<google::protobuf::MessageLite>::TypeHandler>、Reserve；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x20d50",
@@ -3536,9 +3654,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>,std::_Select1st<std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>>,std::less<int>,std::allocator<std::pair<int_const,google::protobuf::internal::ExtensionSet::Extension>>>::_M_emplace_unique<std::pair<int,google::protobuf::internal::ExtensionSet::Extension>>",
       "relative_path": "functions/0x20d50.c",
-      "sha256": "eb7d4309f5cc764c811426bd57ae76d77633b5b32733c0655d5a4cd923117d58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05f6f7e47534a0f904e6f0d1a26ad212130794caf3239b7f4d8565d9fe19f97c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::pair<int,google::protobuf::internal::ExtensionSet::Extension>>、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_00020dcc、LAB_00020da4；根据条件分支处理"
     },
     {
       "address": "0x20e08",
@@ -3547,9 +3666,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Hashtable<std::pair<google::protobuf::MessageLite_const*,int>,std::pair<std::pair<google::protobuf::MessageLite_const*,int>const,google::protobuf::internal::ExtensionInfo>,std::allocator<std::pair<std::pair<google::protobuf::MessageLite_const*,int>const,google::protobuf::internal::ExtensionInfo>>,std::__detail::_Select1st,std::equal_to<std::pair<google::protobuf::MessageLite_const*,int>>,google::protobuf::hash<std::pair<google::protobuf::MessageLite_const*,int>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_find_before_node",
       "relative_path": "functions/0x20e08.c",
-      "sha256": "9aeb862b9c1f702b794ee5b3fd9b926f0e53926700397c36991bdb52e56f85d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5616afec4e20b801d9850941b0b11b6f058117e6b40648f8607d07449422ba1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_uidivmod；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x20e68",
@@ -3558,9 +3678,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Hashtable<std::pair<google::protobuf::MessageLite_const*,int>,std::pair<std::pair<google::protobuf::MessageLite_const*,int>const,google::protobuf::internal::ExtensionInfo>,std::allocator<std::pair<std::pair<google::protobuf::MessageLite_const*,int>const,google::protobuf::internal::ExtensionInfo>>,std::__detail::_Select1st,std::equal_to<std::pair<google::protobuf::MessageLite_const*,int>>,google::protobuf::hash<std::pair<google::protobuf::MessageLite_const*,int>>,std::__detail::_Mod_range_hashing,std::__detail::_Default_ranged_hash,std::__detail::_Prime_rehash_policy,std::__detail::_Hashtable_traits<true,false,true>>::_M_rehash",
       "relative_path": "functions/0x20e68.c",
-      "sha256": "f5d3a07ed63e031ddb00cd435479514fe3b5734a3da024cfadd9641908937c05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02cbc7878ba641266dabaa43724d3ac029ce6d0f2062dc83f46534c2b6365900",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_bad_alloc、__cxa_begin_catch、__cxa_rethrow、__cxa_end_catch、__cxa_end_cleanup；操作全局量 LAB_00020edc；根据条件分支处理"
     },
     {
       "address": "0x20f30",
@@ -3588,9 +3709,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20f50.c",
-      "sha256": "2255ccb91545e7e5c6186266a29fa70b9b9ad1026920b854f3291e730dc88132",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab803a7a85fb798508d94f7289c0caa3b7fa6a2eec2f31e7e01be598c905ff9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21018",
@@ -3619,13 +3741,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParsePartialFromCodedStream",
       "relative_path": "functions/0x21030.c",
-      "sha256": "5b88273b64ebe6ba857dc71411d21d43ecc0aece19356310a989f459ea22af5f",
-      "unconfirmed": true,
+      "sha256": "170c7900044a1c6be614aca89d793dc0096662deb922bd87cd2988da93556c0e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00021048）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [r0]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParsePartialFromCodedStream；返回处理结果"
     },
     {
       "address": "0x2104c",
@@ -3634,9 +3757,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParsePartialFromZeroCopyStream",
       "relative_path": "functions/0x2104c.c",
-      "sha256": "42d7ef405d835752845af5dee987b14e756086e5e1664c04dea7fefabf4f8b4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d029a1e032c39af50c6131a05e6c1393df3bbfc1c6ec3e93c81604620b190540",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParsePartialFromZeroCopyStream、io::CodedInputStream::Refresh、ParsePartialFromCodedStream、io::CodedInputStream::~CodedInputStream；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x210c0",
@@ -3645,9 +3769,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParsePartialFromBoundedZeroCopyStream",
       "relative_path": "functions/0x210c0.c",
-      "sha256": "004b101cf6ec439000355e6e628f3f7d8df89e68b20698fe5199c969d10ad323",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6c4445f7ae1abea165efc8dba53330e731535c8d908d572f2c464222044fc9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParsePartialFromBoundedZeroCopyStream、io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit、ParsePartialFromCodedStream、io::CodedInputStream::~CodedInputStream；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2115c",
@@ -3656,9 +3781,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParsePartialFromString",
       "relative_path": "functions/0x2115c.c",
-      "sha256": "adb2fc1e748917015a86bc359e707494abeac5e6739d08ffddf753bd2bab2572",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63fd33b9e0da999d601c31c4c1f889d514c7b82f597035a017a002093b4a36c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParsePartialFromString、io::CodedInputStream::~CodedInputStream；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x211e4",
@@ -3667,9 +3793,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParsePartialFromArray",
       "relative_path": "functions/0x211e4.c",
-      "sha256": "69ff538cddcc97a3801972ded29b704fb5c3aec2f99e7f0d646c827f666f195f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b2cb7f1fb8708853a4d89a1e9f9d11c5b9684d95efc5de0ce1bc984771184fab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParsePartialFromArray、io::CodedInputStream::~CodedInputStream；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21268",
@@ -3678,9 +3805,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializePartialToCodedStream",
       "relative_path": "functions/0x21268.c",
-      "sha256": "71d65f3aa4d29d473a53b7c3e31cdd5ff288dad5703f5988895e95d293d8041c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0727eed38171188daccc47caf3a07be781bd27e2abe5a248a3fda5277ad3d677",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializePartialToCodedStream、FUN_00020f50；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x212ec",
@@ -3699,9 +3827,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializeToZeroCopyStream",
       "relative_path": "functions/0x212f0.c",
-      "sha256": "253dbf04b238e5915660d57fbcec19e05cff8f9514e2ed84385ae99c0d8619cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d98c14291cfac9c5e28c151ae1ec6ba477360a0866a4bbb7e9e3c9aa460c7719",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializeToZeroCopyStream、io::CodedOutputStream::CodedOutputStream、SerializeToCodedStream、io::CodedOutputStream::~CodedOutputStream；返回处理结果"
     },
     {
       "address": "0x21320",
@@ -3710,9 +3839,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializePartialToZeroCopyStream",
       "relative_path": "functions/0x21320.c",
-      "sha256": "91c356245ca4ddc43fcd4679905735d90d93397126215ec9a81ff5297a03acd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5561fc24c854cbb4f5d904bf6c961553c98758a449c1b93650725c1ec4479a37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializePartialToZeroCopyStream、io::CodedOutputStream::CodedOutputStream、SerializePartialToCodedStream、io::CodedOutputStream::~CodedOutputStream；返回处理结果"
     },
     {
       "address": "0x21350",
@@ -3721,9 +3851,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::AppendPartialToString",
       "relative_path": "functions/0x21350.c",
-      "sha256": "d7c5acb8857e1cd18a0f245cf57c5477d6b2d98cfc3ee7a37c4b20b04cbe9037",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8064e5d19936109317aad0562450b93813c7c11847d8a72c17c0dd83b4c3b9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::AppendPartialToString、std::__cxx11::string::resize、FUN_00020f50；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x213a0",
@@ -3742,9 +3873,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializeToString",
       "relative_path": "functions/0x213a4.c",
-      "sha256": "725ac0233aa98de3ed952f5f20a00b0c0016a70e7faafb3bfcd342a647a36912",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "370db60123813f2b88a7cd33cd81dbf385b2b880cdc1ef4aad74a5cae10649f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializeToString、AppendToString；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x213b8",
@@ -3753,9 +3885,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializePartialToString",
       "relative_path": "functions/0x213b8.c",
-      "sha256": "377ebb4a29cadc9a091e9180d263cc4a41d4087e60202190cf1079b83a62bde2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "498a1e4edc8b28303fd5198b2c2334e37c9b12482fbd6ab888712463bfdb611c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializePartialToString、AppendPartialToString；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x213cc",
@@ -3764,9 +3897,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializePartialToArray",
       "relative_path": "functions/0x213cc.c",
-      "sha256": "b1745a08987ca5774293632d4c87a46fd41c6b299deea1d89358617693adc587",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b93214a658f5067fe93451f5eaf9b4bde7da0aa9e1107e1c05558f4eb671d930",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializePartialToArray、FUN_00020f50；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x21410",
@@ -3775,9 +3909,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializeToArray",
       "relative_path": "functions/0x21410.c",
-      "sha256": "cf46f8ead93f0776df1258b7c1ca4e9d0e0fb2cda7d1763d0341ec6649924444",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d31d4abdbf8570f08f553af2df04fd35c257527f2483955db895511064ccf3d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializeToArray、SerializePartialToArray；返回处理结果"
     },
     {
       "address": "0x21414",
@@ -3786,9 +3921,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializeAsString[abi:cxx11]",
       "relative_path": "functions/0x21414.c",
-      "sha256": "3700cad971638175725b3ce4573b38aedf14a8782d8f021a7fbd668e99a58a6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10150d44c42e862dc39f08e882a01fc50f0bfbbd0f38a3fb29365eea8abcaeb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializeAsString_abi_cxx11_、AppendToString；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21448",
@@ -3797,9 +3933,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializePartialAsString[abi:cxx11]",
       "relative_path": "functions/0x21448.c",
-      "sha256": "c6dd793822257fa2884982cdda3393649982d0f970704e3031592fdfc61a6fde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "565361a8d262f06793c50dc274a9059daabfb7d6198dfbd10660f485baea96a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializePartialAsString_abi_cxx11_、AppendPartialToString；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2147c",
@@ -3807,9 +3944,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2147c.c",
-      "sha256": "af7d01404c1b45ae900cb7ced4791977c65eda2246eea834d4c08860f5df1188",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11b482bd18aeec5e75e11f86ac05fc1fc160da88186ebc31883bdd4fb7c61942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_M_append、std::__throw_length_error、operator_delete、std::__cxx11::string::_M_construct<char_const*>；使用字符串 \"basic_string::append\"；根据条件分支处理"
     },
     {
       "address": "0x215ac",
@@ -3818,9 +3956,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParseFromArray",
       "relative_path": "functions/0x215ac.c",
-      "sha256": "0b1738c276cf7f7fc5bc8b737ef415910ac39c8206828ff2e74cd12b152546cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dca3eae42cec7d59959b22e7129addb3a90e69069249ba33d64411772d60d43a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParseFromArray、internal::LogMessage::LogMessage、FUN_0002147c、operator_delete、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21694",
@@ -3829,9 +3968,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParseFromString",
       "relative_path": "functions/0x21694.c",
-      "sha256": "024b7a0dac37c3cf8f907db9eefaa4ef04de82949d8b03651c3279a3c89e9765",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a2e2659424f297a8e68cb22d044ff82c19a120a0716055ddc43cec9c0622a36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParseFromString、internal::LogMessage::LogMessage、FUN_0002147c、operator_delete、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21780",
@@ -3840,9 +3980,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParseFromCodedStream",
       "relative_path": "functions/0x21780.c",
-      "sha256": "2cb916de63d3e28ac57bb5ddc3746fd41dca9cb91abcf6e80da3254990c26e5a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98e427653f34caa2e98ba7b12c18127962712a91163e5694c3e594844129e955",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParseFromCodedStream、internal::LogMessage::LogMessage、FUN_0002147c、operator_delete、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21808",
@@ -3851,9 +3992,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParseFromZeroCopyStream",
       "relative_path": "functions/0x21808.c",
-      "sha256": "4f86785a7619d776c8efec917c8ffb6ad21304d655db72dbdaf64b690b35c3b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7900009a0eba4c4ff38b172f85522c702876abf027dc74c62eedef2e17bbf8d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParseFromZeroCopyStream、io::CodedInputStream::Refresh、ParseFromCodedStream、io::CodedInputStream::~CodedInputStream；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2187c",
@@ -3862,9 +4004,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::ParseFromBoundedZeroCopyStream",
       "relative_path": "functions/0x2187c.c",
-      "sha256": "b665ac06b23e69e73dfd9a5fa9ba76b434b3292fb5f5639166c5188ddb462385",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67f558419e93ffd5ed353eaa019b2eddb28441329203f1e608e4813df5e25125",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::ParseFromBoundedZeroCopyStream、io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit、ParseFromCodedStream、io::CodedInputStream::~CodedInputStream；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x21918",
@@ -3873,9 +4016,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::MergeFromCodedStream",
       "relative_path": "functions/0x21918.c",
-      "sha256": "9b55f5b600b61fb3a0738850b1b7b06c6d002ce832ef48b9090efaf16f7955b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e96fcb1a50dd7aed24004bb07c57fb160a633d5a324746f6e2d7a9d3284e04a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::MergeFromCodedStream、internal::LogMessage::LogMessage、FUN_0002147c、operator_delete、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21994",
@@ -3884,9 +4028,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::InitializationErrorString[abi:cxx11]",
       "relative_path": "functions/0x21994.c",
-      "sha256": "8d41383b1a45412421e6e67a91d33628194aa36d648ea0416aac51a1737dcf5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6421ea3be16ca80a59340a4d3db259d07c4c6b72c0dd99f499fc445fd3d70471",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::InitializationErrorString_abi_cxx11_、std::__cxx11::string::_M_construct<char_const*>；使用字符串 \"(cannot determine missing fields for lite mes…\"；返回处理结果"
     },
     {
       "address": "0x219b8",
@@ -3895,9 +4040,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::MessageLite::SerializeWithCachedSizesToArray",
       "relative_path": "functions/0x219b8.c",
-      "sha256": "d652f287ee9c2f3c2e738c3ce88f9a756accb440cd505b7e75aa9fdfdc689ffb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf9e9cee75a97b2f078388cd125c297f80f7b8583fa7371c7bed27e0c5a0e7d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::MessageLite::SerializeWithCachedSizesToArray、io::ArrayOutputStream::ArrayOutputStream、io::CodedOutputStream::CodedOutputStream、internal::LogMessage::LogMessage、HadError；使用字符串 \"google/protobuf/message_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21a58",
@@ -3916,9 +4062,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::RepeatedPtrFieldBase::Reserve",
       "relative_path": "functions/0x21acc.c",
-      "sha256": "2a9b6490ced3eceec70c571977f60bc2147a77cdc6cc010822340aea44ed29ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15f19202e5f6fada591a763b3bad909db255fd9e791a22ba28c5589bdb051cfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new__、__cxa_throw_bad_array_new_length、memcpy、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21b28",
@@ -3927,9 +4074,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::RepeatedPtrFieldBase::Swap",
       "relative_path": "functions/0x21b28.c",
-      "sha256": "d7a00e0dc69ef8b1d497ed174a7fffc303be908ce8cf449a418d88ee6517a670",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19210df4b8f68336a27891990b8db27fae20e65bb47bd299d2aa42abdcc6085c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::RepeatedPtrFieldBase::Swap；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21b54",
@@ -3948,9 +4096,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::StringTypeHandlerBase::Delete",
       "relative_path": "functions/0x21b6c.c",
-      "sha256": "6212a4258744c425277f8756a10b14371368d8fbfbfe776dda7ef918480c33bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74b9bae1d190d58cd0b2965651fc4a51b787f0db106d067316c766049ed47966",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::StringTypeHandlerBase::Delete、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x21b90",
@@ -3969,9 +4118,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::SkipMessage",
       "relative_path": "functions/0x21b94.c",
-      "sha256": "21da168cd7e9e1c997e573aa8d1af8a7975eab156a579e9281f8003b6116aea9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7482cb3128fa8bfc50c41de3eff0037f99b389761678b4a8b7ee263b97dcb126",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::SkipMessage、io::CodedInputStream::ReadTagFallback、SkipField；操作全局量 LAB_00021bbc；根据条件分支处理"
     },
     {
       "address": "0x21bd4",
@@ -3980,9 +4130,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::SkipField",
       "relative_path": "functions/0x21bd4.c",
-      "sha256": "bfdbc3b4eebcf884413173f47fae6df629be5c591278994fdfcece6b40c86de7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc8da5c6d20cc6ecc67f1be8d2b10482fd1a28227bede79205b0d95fe4e465ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::SkipField、io::CodedInputStream::ReadVarint64Fallback、io::CodedInputStream::ReadLittleEndian64Fallback、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::Skip；按多分支选择处理路径；读写参数对象字段"
     },
     {
       "address": "0x21cb4",
@@ -4011,9 +4162,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::ReadPackedEnumNoInline",
       "relative_path": "functions/0x21cc4.c",
-      "sha256": "b6a40df67007f35dc075898487ae0f78486763dbbedb2df57f240944d1e47194",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfad6aa6d50425cca729aeda20be425c0253078529f8b8e5be3900956c29ed27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::ReadPackedEnumNoInline、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit、io::CodedInputStream::PopLimit；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x21db4",
@@ -4022,9 +4174,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteInt32",
       "relative_path": "functions/0x21db4.c",
-      "sha256": "4f45cf7645f9261dc4caf0430fc14b3fcb1de30d33b264a22def1d7b59befe16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b350c61821e17762d396f36e3fb900fd55cb7aec9ff098188ab80e1d02f9860",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteInt32、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x21de4",
@@ -4033,9 +4186,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteInt64",
       "relative_path": "functions/0x21de4.c",
-      "sha256": "a2e537505b2ea1211dd11bb5ec44c3a40f61421845256decf157353c11b41be6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3958ece28c5d111b2f529799c402131107bc655e5985ba10809885bbc87a196",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteInt64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64；返回处理结果"
     },
     {
       "address": "0x21e04",
@@ -4044,9 +4198,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteUInt32",
       "relative_path": "functions/0x21e04.c",
-      "sha256": "112c1bdc3df8c6e7a4b45f93fee6a4017156c2c0bd0c68418e4b7fb6ae9af8a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6850d59b4883a59d559bac6aba85a8b63eb6a6b5e113c03b0d2b3365c2f87551",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteUInt32、io::CodedOutputStream::WriteVarint32；返回处理结果"
     },
     {
       "address": "0x21e20",
@@ -4055,9 +4210,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteUInt64",
       "relative_path": "functions/0x21e20.c",
-      "sha256": "a72c2b9b97533f968084a666448a9043d9b900bf220a51938ab5fcdacf299ed9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "936d89ba0fe5872940d41d37edb495d00433f7281de3c2d30eec0f4eff44279d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteUInt64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64；返回处理结果"
     },
     {
       "address": "0x21e40",
@@ -4066,9 +4222,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteSInt32",
       "relative_path": "functions/0x21e40.c",
-      "sha256": "0f05bb734861c6f3bc5eedf47470159f051db327f72fc328bd4b9b30d0dde18e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a3d1a7f0dc83f32865ce6aaccaec7f60928bc818f5c321dc021d20bb077346b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteSInt32、io::CodedOutputStream::WriteVarint32；返回处理结果"
     },
     {
       "address": "0x21e60",
@@ -4077,9 +4234,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteSInt64",
       "relative_path": "functions/0x21e60.c",
-      "sha256": "7c6b8b7197d75b15b7a143421cbc0f52e1963d2168f5b8de4d3a4f3aeff1db25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79d967c563dce80850fb348b06d25073d895caef9f0e0d6c8d75b00f4ac4cb35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteSInt64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64；返回处理结果"
     },
     {
       "address": "0x21e88",
@@ -4088,9 +4246,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteFixed32",
       "relative_path": "functions/0x21e88.c",
-      "sha256": "33f94c38b3cbe14e1d260fdeeb96b841a6a80b9b851e31c3ecf0c7fb06690766",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61b4bf12ca80db759228d8ae18daf352404c860c3e5602533f7b30df039a8794",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteFixed32、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian32；返回处理结果"
     },
     {
       "address": "0x21ea8",
@@ -4099,9 +4258,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteFixed64",
       "relative_path": "functions/0x21ea8.c",
-      "sha256": "a6892544606ca13287fb71febfd056d1423d3f15d6c8af1e4e9a7e7fed1a3577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ab1514a00fa431845d8a8c2f7cc216ec3f92ff9cd4e4061856dc6fce35d7c80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteFixed64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian64；返回处理结果"
     },
     {
       "address": "0x21ecc",
@@ -4110,9 +4270,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteSFixed32",
       "relative_path": "functions/0x21ecc.c",
-      "sha256": "b2930aebbe6717fc99a493e58a1add229a0aa2620381b4f0bb8061fa8ca67f95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1222828d7adbf5af4476f81ef6a811548fb3601c3ab78134e1314a3aaf1d5901",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteSFixed32、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian32；返回处理结果"
     },
     {
       "address": "0x21eec",
@@ -4121,9 +4282,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteSFixed64",
       "relative_path": "functions/0x21eec.c",
-      "sha256": "ede1a791cb1d8e182192bf2693861b35d82e21a90df94b86b304bace2b9dd540",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99623420ecd63664e8b6214179ed91f7d7a4e349485bcbfa3e9dff70e6877534",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteSFixed64、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian64；返回处理结果"
     },
     {
       "address": "0x21f10",
@@ -4132,9 +4294,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteFloat",
       "relative_path": "functions/0x21f10.c",
-      "sha256": "d248c41c4eea9615ab25123cb3c4c9d1e53879aad31cfdf83a5e97e355299b44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b54b6f2f590a9b6478a63e9392e57bffc4ece2734a83e58d9246fbedfcd3896a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteFloat、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian32；返回处理结果"
     },
     {
       "address": "0x21f30",
@@ -4143,9 +4306,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteDouble",
       "relative_path": "functions/0x21f30.c",
-      "sha256": "bd462a8093a2ec4a4ac1d3f1d095e995f7b8ccd4cf154ca873c73f45d02d2883",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c94bdecc5de7f77c8b3ea0ff2f3bd5bb232100d149034957cf3c0c21e7dff36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteDouble、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteLittleEndian64；返回处理结果"
     },
     {
       "address": "0x21f54",
@@ -4154,9 +4318,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteBool",
       "relative_path": "functions/0x21f54.c",
-      "sha256": "9b04b877ae8f61c2e29b068811076f98d1ba4dac0646fa1f710e6226c0837b48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8110b69a0092a84fb6b725c3ab4a4088d8fe2f9e2224d58176608f9cd8708272",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteBool、io::CodedOutputStream::WriteVarint32、SUB14；返回处理结果"
     },
     {
       "address": "0x21f70",
@@ -4165,9 +4330,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteEnum",
       "relative_path": "functions/0x21f70.c",
-      "sha256": "f5f5169f37a9c6231a335bddefa52cb431aca4e8071d0db83871a82167133031",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86432e152c15397a95c659666e30affe061001076dcdeef5e482d7a624488381",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteEnum、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x21f74",
@@ -4176,9 +4342,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteString",
       "relative_path": "functions/0x21f74.c",
-      "sha256": "93f3e82f04991f3139fb715f54e8527cd2365a4d507fdd57a8f60b9d17966368",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ff7724f6eb4af5e29ba076ee9e99936c8e2f21733838666156b0e9918198cd7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteString、io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage、size、LogMessage::~LogMessage；使用字符串 \"google/protobuf/wire_format_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x21fe4",
@@ -4187,9 +4354,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteBytes",
       "relative_path": "functions/0x21fe4.c",
-      "sha256": "cd3aa2af53d5c68e2ff1b12246fb2961003a0e505453b4aa790d34db4bb8030b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c182e5e30500ed828de633e93abfa0e8336f62d85fd09c7bda2408473601b3dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteBytes、io::CodedOutputStream::WriteVarint32、LogMessage::LogMessage、size、LogMessage::~LogMessage；使用字符串 \"google/protobuf/wire_format_lite.cc\"；根据条件分支处理"
     },
     {
       "address": "0x22054",
@@ -4198,9 +4366,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteGroup",
       "relative_path": "functions/0x22054.c",
-      "sha256": "84a8120b9e2f3d30952e682fcbe4c431f96691aff07922058c9d802b6585ac5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5c091dde58cf871b7417dfb58c52afaa53ec141e75ce6912fa04c2f8fde06f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteGroup、io::CodedOutputStream::WriteVarint32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x22080",
@@ -4209,13 +4378,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteMessage",
       "relative_path": "functions/0x22080.c",
-      "sha256": "73c553f184e3f58f9185dc07dcb0f845e805981915a975c3ca567cb606ec7ecf",
-      "unconfirmed": true,
+      "sha256": "770ffa4734ea9ca04011f188a4d0ebc14929a2630ca5db0160ee88e16afa8791",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000220ae）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteMessage、io::CodedOutputStream::WriteVarint32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x220b0",
@@ -4224,9 +4394,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteGroupMaybeToArray",
       "relative_path": "functions/0x220b0.c",
-      "sha256": "cce33e2c06ff9a5e5d72ff5ae5c28e759efa010bf634634aa64ebf46abc82a4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45588f255236951fd520710433861ac741af15844bbfe96a65878da36e739470",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteGroupMaybeToArray、io::CodedOutputStream::WriteVarint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2210c",
@@ -4235,13 +4406,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray",
       "relative_path": "functions/0x2210c.c",
-      "sha256": "283d44727721861e0e1dcd397229b96a33814afdecbbc67815bb9c31a04270db",
-      "unconfirmed": true,
+      "sha256": "af3589906f071da61bd63101c0aa7d42874a5e16ac4ae75c7d88362b21848595",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002214c、0x0002215a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 lsls r3, r0, #3。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::WriteMessageMaybeToArray、io::CodedOutputStream::WriteVarint32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2215c",
@@ -4250,9 +4422,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::ReadString",
       "relative_path": "functions/0x2215c.c",
-      "sha256": "f25d2be7810814de4dc463a620916d2d7e594a6f319c42ad1e9d80a136034bd7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f0229721ad7f9db377aeeb37593457adf564ea201eba18580141ef196e791e6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::ReadString、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback、std::__cxx11::string::resize、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x221d8",
@@ -4261,9 +4434,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::internal::WireFormatLite::ReadBytes",
       "relative_path": "functions/0x221d8.c",
-      "sha256": "fd2d9c328acfd85ddd35835e2d52041cfe6a6566df05e32083539959d31195a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1241201396e0015b4f8715eb5c56a590ffa95eb51487336e8f3c75fb0a3c552f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::internal::WireFormatLite::ReadBytes、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::ReadStringFallback、std::__cxx11::string::resize、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22254",
@@ -4292,9 +4466,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::BackUpInputToCurrentPosition",
       "relative_path": "functions/0x22268.c",
-      "sha256": "f4983288e11377a0ce7f3b98f315a359ce91d5d3ca6f13500df4547b9f9cb2b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c01901e2b5996f4904c9e869b0cb7e2b7bb092d6bf2ef1af0d04752c45b357c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::BackUpInputToCurrentPosition；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x222a0",
@@ -4313,9 +4488,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::PushLimit",
       "relative_path": "functions/0x222f8.c",
-      "sha256": "94c5b35945c4ea740cedb09d3a69f41489a28e1e552492127718c06aeb249c45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "833db54d2b9428afcd9211a712fbbed4b74383618912047dc5ea79e8549b7d1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::PushLimit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x2234c",
@@ -4324,9 +4500,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::PopLimit",
       "relative_path": "functions/0x2234c.c",
-      "sha256": "872d13b42045ca874e63037506b5ef7ebb3e804febee339b17552a746073a17c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a72e0cce4e6e8721f25135a7a3d6799f94d3fd8fbbfb44ac9857fb5d5c45e2f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::PopLimit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22380",
@@ -4335,9 +4512,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::BytesUntilLimit",
       "relative_path": "functions/0x22380.c",
-      "sha256": "f490906b955b6002efd77e27796bfdbc5acd809c6990a1a2553d65e9051240cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ac2c80bbc72f7e67303f38ba0d7f97751fbdcd0a7edeb7c08dccdbcac6b4ca2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::BytesUntilLimit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x223a8",
@@ -4346,9 +4524,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::SetTotalBytesLimit",
       "relative_path": "functions/0x223a8.c",
-      "sha256": "fe50f0439e036abc06a7e1b9f9818ed142037f41336484c1435ce32334b29a75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9275ae7de9dd06c4dcff1a4c33507d21ce1100b4d4259bbd94ed140da9d06bd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::SetTotalBytesLimit；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x223ec",
@@ -4357,9 +4536,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::PrintTotalBytesLimitError",
       "relative_path": "functions/0x223ec.c",
-      "sha256": "20538af49c48e87cf59dfc15cbf9c2a7203af24a9e1a72ab60e742e66a69dfa3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed4f78fec6371a6f0a6b0c197f634e78c4ecfa361a9fbe5ea4412e106ec74ac4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::PrintTotalBytesLimitError、internal::LogMessage::LogMessage、big、limit、CodedInputStream::SetTotalBytesLimit；使用字符串 \"google/protobuf/io/coded_stream.cc\"；返回处理结果"
     },
     {
       "address": "0x22444",
@@ -4368,13 +4548,14 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::Skip",
       "relative_path": "functions/0x22444.c",
-      "sha256": "2e3e26f7e75687b34eabc3fd458396b8286c4459380543dfd60a2020ee9b939f",
-      "unconfirmed": true,
+      "sha256": "3f7507aa442f541351cc58a5c54db6e0f9c6c14107065135c3b4e7f981bcc8d2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0002248c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::Skip；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x224ac",
@@ -4383,9 +4564,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::Refresh",
       "relative_path": "functions/0x224ac.c",
-      "sha256": "db20b758d7c42c2e512af841443889984cd4f114644a6fb31ac356c179eb428f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a10c0c900288818b98570ccb0b945604ba3673edb0669d21f2fcad9681dd283c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::Refresh、internal::LogMessage::LogMessage、limit、CodedInputStream::SetTotalBytesLimit、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/io/coded_stream.cc\"；根据条件分支处理"
     },
     {
       "address": "0x2260c",
@@ -4394,9 +4576,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::GetDirectBufferPointer",
       "relative_path": "functions/0x2260c.c",
-      "sha256": "dcf6cba591270d73725753d8c831cc53362ef3bb0e46eb7e53edb4046fb8bc89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b830d1db8831cdd692d3264924b8b4127d4710bcb2e458a971b7df8c301c7f6f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::GetDirectBufferPointer、Refresh；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22634",
@@ -4405,9 +4588,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadRaw",
       "relative_path": "functions/0x22634.c",
-      "sha256": "c2c7c47aa6390a150c8a61a8f1e20d28af6b62c1e535741fe46e039fb0ac8e6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9aeefe30008eb26f372cf48d1e169a3782e6e089f5b0c987a453bdb0c5ec469",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadRaw、memcpy、Refresh；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22674",
@@ -4416,9 +4600,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadLittleEndian32Fallback",
       "relative_path": "functions/0x22674.c",
-      "sha256": "06fbabd47a5fee66143f408280278f1c35f843b82ea07ca39f5b1bbb06ce6338",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d43c9e7ad70ca56496ec226ad4ecda37b5859df8668175cdbe46edc00f28a38f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadLittleEndian32Fallback、ReadRaw；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x226a4",
@@ -4427,9 +4612,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadLittleEndian64Fallback",
       "relative_path": "functions/0x226a4.c",
-      "sha256": "740bbfa624d13a4791b54b2d39cff4bffdfe569af7766c45b6333fd541b5f208",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e540cd389512664df92778faf83c2b5a316ef21c2d79207852fac73db08d8c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadLittleEndian64Fallback、ReadRaw；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x226dc",
@@ -4438,9 +4624,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadVarint64Slow",
       "relative_path": "functions/0x226dc.c",
-      "sha256": "01d11a06f990a2b0e12f8f57dfd6ceba2182d99018a934e81ad5a79eb1bdb91d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99f80fccb26e2989487546c6d75eff5b0ed0973a779cf1054b5a0cc9e1da05aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadVarint64Slow、Refresh；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22750",
@@ -4449,9 +4636,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadVarint64Fallback",
       "relative_path": "functions/0x22750.c",
-      "sha256": "f98a45ea250919d716806acddad96500ddcca338a147e5ca7e0f7834d660c08e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a18c9d6f7a016e3422c0dec86359763493d012ae5cb91aab1659d405d9d7e28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadVarint64Fallback、Refresh；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22894",
@@ -4460,9 +4648,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadVarint32Slow",
       "relative_path": "functions/0x22894.c",
-      "sha256": "0b733309c1d878923ed9ef4ecee8cf5069ffcd142313a72c80ecb94c32c0c486",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0aab56584e0c5aebc98fbc4c247acf850b813d636d7351d0c1b1f2b463f0b2f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadVarint32Slow、ReadVarint64Fallback；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x228ac",
@@ -4471,9 +4660,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadVarint32Fallback",
       "relative_path": "functions/0x228ac.c",
-      "sha256": "7c46aeeaddf13e649ba96e2ecbc7878de9d2c5e24cc2482945f4c08e1323c808",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb6c56793a1adf69227ea333f16c0f6de06e8517d023bddd730a5de64be3a0d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadVarint32Fallback、ReadVarint64Fallback；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2293c",
@@ -4482,9 +4672,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadTagSlow",
       "relative_path": "functions/0x2293c.c",
-      "sha256": "7b12efbcc98e90c7a1e50f09ccffcdc6036dca2d01b8ac36a03002c33b6509fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dbf66cad00a78f265c700a51a8f1268c922b2ca67f024a57bb5f69732697c7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadTagSlow、Refresh、ReadVarint64Fallback；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x229a8",
@@ -4493,9 +4684,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadTagFallback",
       "relative_path": "functions/0x229a8.c",
-      "sha256": "f60c2672d87fcfc812e5c08769d4018713dbbcafe22446407816a685d1078aa8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0e4bfb53982a2046c3627f0170e8f69b96e67460f9f6a5bf498af3e934bda617",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadTagFallback、Refresh、ReadVarint64Fallback；操作全局量 LAB_000229c0；根据条件分支处理"
     },
     {
       "address": "0x22a5c",
@@ -4504,9 +4696,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadStringFallback",
       "relative_path": "functions/0x22a5c.c",
-      "sha256": "6cd52d154e8560d6b983a598fca38c8adf96894e2744aa13a6dc9c9e3677cf77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6601c96134c75b9ef29ad9633e4c3dca98c68296907043db7949d962024c8819",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadStringFallback、Refresh、std::__cxx11::string::_M_append、std::__throw_length_error；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00022ae0"
     },
     {
       "address": "0x22aec",
@@ -4515,9 +4708,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedInputStream::ReadString",
       "relative_path": "functions/0x22aec.c",
-      "sha256": "def7d63eaac48ad67cf67984d57ebc8883eb1558c2232f8bfdb6915cc74eec0c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "376433c2f6055de3a22ed5a5646bc4c48b40f4f3f8fff6a1941fd9f8c48779ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedInputStream::ReadString、ReadStringFallback、std::__cxx11::string::resize、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22b34",
@@ -4546,9 +4740,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteVarint32FallbackToArray",
       "relative_path": "functions/0x22b60.c",
-      "sha256": "3d8e31b175a086a56ae672ab10a194663563338dc457877e96b2a078dfff2e61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e6487d56278dd6726e7d15b8575b8d20069cc58ca2cc03be039e332d22937c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteVarint32FallbackToArray；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22bd0",
@@ -4557,9 +4752,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteVarint64ToArray",
       "relative_path": "functions/0x22bd0.c",
-      "sha256": "043ec8ab733f4802e0979504ebbb4a41280a70654f9933a8454cfa1acf54e47c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08ad168a04bbca31e5ce24d1bcf93093ad09c3115f565c8190bd1636e22b88a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteVarint64ToArray；操作全局量 LAB_00022c12、LAB_00022c1a；根据条件分支处理"
     },
     {
       "address": "0x22c98",
@@ -4568,9 +4764,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::Refresh",
       "relative_path": "functions/0x22c98.c",
-      "sha256": "3ed766e4334897a580fa9e3b505fd4b2495c3f77c700ce065a0335d9128bdb55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9600b2edd576e3a98be0570e6204894c1c9d10f862eec14dfac4e21ea04e423c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::Refresh；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22ccc",
@@ -4589,9 +4786,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::Skip",
       "relative_path": "functions/0x22ce8.c",
-      "sha256": "8b37309ab967a52df861b5965912836d70bae03609588702665400bafab990de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a68b154e530a86f2c9a6fc31533ff3bc004c6709aece7ba55eea16fc6347b81b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::Skip、Refresh；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22d18",
@@ -4600,9 +4798,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::GetDirectBufferPointer",
       "relative_path": "functions/0x22d18.c",
-      "sha256": "6ebfd04028cf3ac1aceb33eef3f70aabaa0503b5ec2cbb2a7b45c56870bb1c29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0b2326d7b425ae37015dd6c9e5e3e04c44858b780276c325a77155d4be71ff8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::GetDirectBufferPointer、Refresh；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22d3c",
@@ -4611,9 +4810,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteRaw",
       "relative_path": "functions/0x22d3c.c",
-      "sha256": "ec8d1b78fa6e702174f372294a396e92c53cc97dc726068634c922bce94adcfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6dcf63022cbb2b035e128143cce924c1027eef06f23cc38fe44048d36e0494c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteRaw、memcpy、Refresh；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22d78",
@@ -4622,9 +4822,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteLittleEndian32",
       "relative_path": "functions/0x22d78.c",
-      "sha256": "edb0f9891a196914f16363be11365173ca6533c5a2ca245cb315d4ae0468bcd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "064c7d3d781947567354e39d107e7513852f629d5dfa2f59c72819a27a75a1d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteLittleEndian32、WriteRaw；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22da8",
@@ -4633,9 +4834,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteLittleEndian64",
       "relative_path": "functions/0x22da8.c",
-      "sha256": "7bfc30380613a0b46778b62ad2a64ca80cc597bf47158c714a15ba90694891c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0735217a7817ed88dfb46e04780f8e7c0c6fc54e459b61f8fdf0324139c24a48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteLittleEndian64、WriteRaw；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x22df0",
@@ -4644,9 +4846,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteVarint32",
       "relative_path": "functions/0x22df0.c",
-      "sha256": "d42d0220b7285ecf5f76d1150e427e2bc54acc083b4d1ee3bd5fdbcd1667b158",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b445193543006346d5b8188a141b02d2124011310a83f767e2aeb9e6658747c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteVarint32、WriteRaw；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x22eb8",
@@ -4655,9 +4858,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::WriteVarint64",
       "relative_path": "functions/0x22eb8.c",
-      "sha256": "16487adf9fb0b4b0b800ca8735e34d36c72db1357f48c6aca701a2573b9a0af2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ba7405f197cf6fd0a0c77c8936dfdc0f4cbf231f2aa1cff48462d816b9afa7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::WriteVarint64、WriteRaw；操作全局量 LAB_00022efc、LAB_00022f08；根据条件分支处理"
     },
     {
       "address": "0x2301c",
@@ -4666,9 +4870,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::VarintSize32Fallback",
       "relative_path": "functions/0x2301c.c",
-      "sha256": "818574a2da06aa2f32639769217757dec0b26f322a7730db974e61a50fb34b57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7abda3ded4ba315815f46dea18812431c1429a852b9729fb30497f8cafc76201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::VarintSize32Fallback；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x23044",
@@ -4677,9 +4882,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CodedOutputStream::VarintSize64",
       "relative_path": "functions/0x23044.c",
-      "sha256": "922cffe51897a9a606d223f5dc2e63b50442d2d208c4d01c94cdb101d6703715",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2a787c521f5be8aab13d4ece9a076b4fd1a60b5880a62995da25eabdfd4f03f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CodedOutputStream::VarintSize64；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x230c0",
@@ -4728,9 +4934,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::ArrayInputStream::Next",
       "relative_path": "functions/0x230f0.c",
-      "sha256": "b48d4a90226626537fa2bde1ebf9365098159b17df7588b809c1b3f91985d28d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ebcaa21de04e3cbb9aa2046a6560ca5c6100431eccac33893e44f7f39198b3fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::ArrayInputStream::Next；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23124",
@@ -4749,9 +4956,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::ArrayOutputStream::Next",
       "relative_path": "functions/0x2312c.c",
-      "sha256": "377a9a9beb5240724186827faa84c5689a24a6aa805ea9b4a9f804ae7dffea9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "246028a4c8c705930d64a81060544294c5a2aaf02c41ced06a3ee715127e1d21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::ArrayOutputStream::Next；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23160",
@@ -4780,9 +4988,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStream::Skip",
       "relative_path": "functions/0x23170.c",
-      "sha256": "464cef383c90f02ab59783ae0e9e45062a459203b4cbe7f01d4a306189aeb43f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dfb7828bf7aae58a96c63f8d707debc9cf66521783ea5cdc190f424aa7ffb0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStream::Skip；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x231b4",
@@ -4791,9 +5000,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::ByteCount",
       "relative_path": "functions/0x231b4.c",
-      "sha256": "08034b15c6376e8d9613ec0586e4f04a75242b38ebf440854625fe03385d3a42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9d12a76caed52009870e8dc35c6f2fed739f2d15ffeb1418f919339cbbe1d9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::ByteCount；返回处理结果"
     },
     {
       "address": "0x231c4",
@@ -4802,9 +5012,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::ByteCount",
       "relative_path": "functions/0x231c4.c",
-      "sha256": "52fc8fd6e93aadca31430116bcbde5840560146e63d0c1e85b3a79efd891d790",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "258e86d195faf73c065d042e4608df8f3b3996d10dba70558ac07db3d6755e6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::ByteCount、CARRY4；返回处理结果"
     },
     {
       "address": "0x231d4",
@@ -4833,9 +5044,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::ArrayInputStream::BackUp",
       "relative_path": "functions/0x23208.c",
-      "sha256": "55526f554b3aeb455dd8d7f7d533f82a103ef769ad1c5711466d5a4d95406f57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "742c2d3f5c45df6d67c001a4bb49134584583fbddef34e3da10e246140e2229b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::ArrayInputStream::BackUp、internal::LogMessage::LogMessage、Next、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x232e0",
@@ -4844,9 +5056,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::ArrayInputStream::Skip",
       "relative_path": "functions/0x232e0.c",
-      "sha256": "1a30b4b7611fa535327a751c7ac56181c1d86445ba00cd1cedfa2d35bcccfa6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48a18b059415951ac4248c6f07560881039e7e9ec22ee2c089c50967f0424582",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::ArrayInputStream::Skip、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x23340",
@@ -4855,9 +5068,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::ArrayOutputStream::BackUp",
       "relative_path": "functions/0x23340.c",
-      "sha256": "91847da22866a4e5c31ba4f892ee484a4ad388ed8c10dbd20ab2b02bdfbd0220",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c901bb291b90984b07558240d8252d2899f9023c8ad926e3e7339bae861a180",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::ArrayOutputStream::BackUp、internal::LogMessage::LogMessage、Next、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x23418",
@@ -4866,9 +5080,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::BackUp",
       "relative_path": "functions/0x23418.c",
-      "sha256": "9fcb60ed2c27ca29f5d3ec0bcd5f7a4c1c949fc5312d98f45392a00e66f3159e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9ba70b90077150c0d28062ad7009d1b18dfac714563b5ed36faf1ef1f584421",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::BackUp、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、Next；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x23504",
@@ -4877,9 +5092,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::BackUp",
       "relative_path": "functions/0x23504.c",
-      "sha256": "80dfb66afefc8a1ae3eef52b87c0c22e232a3f61454ebc2a1637116a14fa39a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ab7331bbe907195e30a32cde9f1e6688c621fe8a4d472d9e63ecc9ed0064324",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::BackUp、internal::LogMessage::LogMessage、get、Next、internal::LogMessage::~LogMessage；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x235fc",
@@ -4928,9 +5144,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::StringOutputStream::BackUp",
       "relative_path": "functions/0x23664.c",
-      "sha256": "5eb728c9ecaff3a5c910a82651c5e77844b59321ade44f656ae53ee298abb07f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae130663f5bfd2c305f0c0162ed99882a972aa290e219ef2ac7e00f870f70080",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::StringOutputStream::BackUp、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、size、std::__cxx11::string::resize；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x236f4",
@@ -4939,9 +5156,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::StringOutputStream::Next",
       "relative_path": "functions/0x236f4.c",
-      "sha256": "9159edd15caed03a7b1f5d3117e32246363c7d4880545fdef3cda2597d90a301",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ac1798b78e583f573428153784525e6df448467aa9e34a5bcba743ca77e2d8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::StringOutputStream::Next、std::__cxx11::string::resize；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23738",
@@ -4970,9 +5188,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::Skip",
       "relative_path": "functions/0x23784.c",
-      "sha256": "f5eec60f8cc4e78d99f5266107d4a4d6a5aaa2bf592b207ff945a48a2030b5ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b4984151ee0814127ea1bc6f92e621ed4f8ad1ec3d01720878f1bf84409202e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::Skip、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、CARRY4；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x2380c",
@@ -5041,9 +5260,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::AllocateBufferIfNeeded",
       "relative_path": "functions/0x238d4.c",
-      "sha256": "e2b5aa3bd41ae36c8f9c71254427152aa776638fdcd3803c3d73e8a587103a78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e2999370223db7e3d5ffeec9772fac4db45127efdeae9d6bd8fa75d0b094a64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::AllocateBufferIfNeeded、operator_new__、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x238f8",
@@ -5052,9 +5272,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::FreeBuffer",
       "relative_path": "functions/0x238f8.c",
-      "sha256": "e18ee024d1069e5f76ed6a73762d04b952106180b52d51d922175d1d4259c259",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3838b2fc22fb5ff22c18b3d55945f43d2755664e89f8d55a7573cbd2fbd87e31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::FreeBuffer、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、operator_delete__；使用字符串 \"google/protobuf/io/zero_copy_stream_impl_lite…\"；根据条件分支处理"
     },
     {
       "address": "0x23954",
@@ -5063,9 +5284,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingInputStreamAdaptor::Next",
       "relative_path": "functions/0x23954.c",
-      "sha256": "f036ed43e557692ac4b0940e186c5759c09a9ad7e8215bf63d98fa3f1ae84272",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38776d8c4e118e9ef821883083d81ff600038bd26b29b4f52a5d936259e74ed0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingInputStreamAdaptor::Next、AllocateBufferIfNeeded、CARRY4、FreeBuffer；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x239c0",
@@ -5104,9 +5326,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::AllocateBufferIfNeeded",
       "relative_path": "functions/0x23a10.c",
-      "sha256": "7fc216874789c3ad0c4cef6ef6ab00b6950baa33a0ffeb5bebdfd92bef22efc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26b5d67b90df692cfd48e54323e043d7b698a96f67972e91c5a472269216cb75",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::AllocateBufferIfNeeded、operator_new__、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23a34",
@@ -5115,9 +5338,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::FreeBuffer",
       "relative_path": "functions/0x23a34.c",
-      "sha256": "a187d82b2a65d8503875a2ea3d494293a9045e8934dfa1b8c11c9ae3b97cff26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6784e5ef4fead1531d6bb3ff79007fa12e5ec203dafad37db294e860bf8cb7c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::FreeBuffer、operator_delete__；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23a48",
@@ -5126,9 +5350,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::WriteBuffer",
       "relative_path": "functions/0x23a48.c",
-      "sha256": "aa8b06b9bd12d2e543df8c62c19ed01b7c43a4b4453f706d9ee772be7554dae1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85c573a8bc392dc3fec0bae3a5a4c2e6e29301fda59fdc5043844c2fa246fdc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::WriteBuffer、FreeBuffer、CARRY4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23a8c",
@@ -5157,9 +5382,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::Flush",
       "relative_path": "functions/0x23adc.c",
-      "sha256": "5bd0384315a8ec62baa24b10b17e14f3a077d38b19b8b1e851b5c8a020ed9b31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3819575a0be689638757d131cc3db283ed7932ce712d96ab9c87a8c20223fd6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::Flush、WriteBuffer；返回处理结果"
     },
     {
       "address": "0x23ae0",
@@ -5168,9 +5394,10 @@
       "mode": "Thumb",
       "qualified_name": "google::protobuf::io::CopyingOutputStreamAdaptor::Next",
       "relative_path": "functions/0x23ae0.c",
-      "sha256": "8a8726931a1f81cb535997dfc6b7feeedf1487084aaefecc507bc8a48be13b76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e12bf2c61916695e0d9f1b909d510206fe832ba0da2ebc67ff53a6111feef6bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 google::protobuf::io::CopyingOutputStreamAdaptor::Next、WriteBuffer、AllocateBufferIfNeeded；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x23b18",

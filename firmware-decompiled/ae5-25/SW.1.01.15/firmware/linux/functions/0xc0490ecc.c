@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、vfs_truncate 的调用。
+// 功能：truncate 系统调用主体：user_path_at_empty 解析路径并调用 vfs_truncate，若返回 -ENOENT 则带重查标志重试一次后 path_put
 // 名称：do_sys_truncate.part.0
 // 地址：0xc0490ecc
 // 组件：Linux

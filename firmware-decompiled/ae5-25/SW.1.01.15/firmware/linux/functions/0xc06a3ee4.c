@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：设备 MTU 变化时更新匹配路由的 MTU 与指标，并调整相关缓存信息。
 // 名称：rt6_mtu_change_route
 // 地址：0xc06a3ee4
 // 组件：Linux

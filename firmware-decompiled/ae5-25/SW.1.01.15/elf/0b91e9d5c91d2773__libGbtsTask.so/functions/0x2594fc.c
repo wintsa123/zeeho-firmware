@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_uint16_r、build_attr_srch_resp 的调用。
+// 功能：实现 sds_fn_search_response：查询、读取或获取所需数据；调用 sdp_uint16_r、FUN_00257a64、FUN_00258f00、FUN_002578d8、FUN_00257820，操作全局量 LAB_00259560、LAB_00259568，按多分支选择处理路径，读写参数对象字段。
 // 名称：sds_fn_search_response
 // 地址：0x2594fc
 // 组件：libGbtsTask.so

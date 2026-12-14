@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_destroy_node：用节点分配器对节点 value 执行析构函数。
 // 名称：_M_destroy_node
 // 地址：0x3488e4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFrame::changeEvent、QWidgetTextControl::document 的调用。
+// 功能：实现 changeEvent：处理相关业务逻辑；调用 QTextEdit::changeEvent、QFrame::changeEvent、QWidgetTextControl::document、QTextDocument::setDefaultFont、QWidget::isActiveWindow，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：changeEvent
 // 地址：0x418fe342
 // 组件：libQt5Widgets.so.5.3.2

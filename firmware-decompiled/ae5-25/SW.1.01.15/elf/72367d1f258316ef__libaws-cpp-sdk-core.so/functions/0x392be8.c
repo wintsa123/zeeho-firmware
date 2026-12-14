@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare_exchange_strong、__assert_fail 的调用。
+// 功能：等待执行器线程全部结束：置停止标志、通知条件变量并等待线程表清空。
 // 名称：WaitUntilStopped
 // 地址：0x392be8
 // 组件：libaws-cpp-sdk-core.so

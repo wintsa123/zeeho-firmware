@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、update_rlimit_cpu 的调用。
+// 功能：读写进程资源限制：校验 capable，按 resource 找到对应 rlimit，处理新旧值并复制回用户态，修改 CPU 限制时调用 update_rlimit_cpu。
 // 名称：do_prlimit
 // 地址：0xc04293fc
 // 组件：Linux

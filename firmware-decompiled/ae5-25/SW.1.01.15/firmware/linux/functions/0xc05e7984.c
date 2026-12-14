@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：清理 evdev 客户端：移除设备节点、杀掉异步通知、唤醒等待队列并断开输入设备。
 // 名称：evdev_cleanup
 // 地址：0xc05e7984
 // 组件：Linux

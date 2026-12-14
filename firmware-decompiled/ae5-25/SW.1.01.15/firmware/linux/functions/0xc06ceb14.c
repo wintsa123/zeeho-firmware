@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init、alarmtimer_do_nsleep 的调用。
+// 功能：alarmtimer 的 nanosleep 重启入口：按保存的 clockid 从全局 alarmtimer 表 DAT_c0840d28 取对应操作表并 hrtimer_init，构造 alarm 描述后调用 alarmtimer_do_nsleep 重新启动等待；若未到期则处理冻结状态，需要时 update_rmtp 更新剩余时间，返回 -ERESTART_RESTARTBLOCK(-516)。
 // 名称：alarm_timer_nsleep_restart
 // 地址：0xc06ceb14
 // 组件：Linux

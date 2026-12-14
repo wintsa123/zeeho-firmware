@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlErrMemory 的调用。
+// 功能：实现 xmlParseEncName：解析输入并执行相应处理流程；调用 xmlNextChar、FUN_0003446a、FUN_00034440、xmlErrMemory、FUN_0003282c，操作全局量 LAB_00034a0c、LAB_00034a7e，根据条件分支处理，包含循环遍历。
 // 名称：xmlParseEncName
 // 地址：0x349d8
 // 组件：libxml2.so.2.7.8

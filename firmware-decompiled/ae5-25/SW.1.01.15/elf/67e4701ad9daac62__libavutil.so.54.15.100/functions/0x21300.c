@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_is_writable、av_frame_get_buffer 的调用。
+// 功能：实现 av_frame_make_writable：处理相关业务逻辑；调用 av_frame_is_writable、memset、av_frame_get_buffer、av_frame_copy、av_frame_copy_props，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_frame_make_writable
 // 地址：0x21300
 // 组件：libavutil.so.54.15.100

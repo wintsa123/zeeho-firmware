@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::arguments、QVariant::userType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002ad9c、QDBusMessage::arguments、FUN_000242b0、FUN_0002abc4、QVariant::userType，操作全局量 LAB_000256bc、PTR_FUN_0002b0a0_1_0005799c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002566c
 // 地址：0x2566c
 // 组件：libQt5DBus.so.5.3.2

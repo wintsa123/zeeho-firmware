@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __profile_frequency、qsort 的调用。
+// 功能：实现 sprofil：中止执行流程或报告断言失败；调用 __profile_frequency、FUN_41e2f080、qsort、FUN_41e2ee08、FUN_41e2f748，使用字符串 "pc_to_index (pc - 1, offset, scale, prof_uint…"，并访问全局量 DAT_41e635c8，根据条件分支处理。
 // 名称：sprofil
 // 地址：0x41e0a3e4
 // 组件：libc-2.30.so

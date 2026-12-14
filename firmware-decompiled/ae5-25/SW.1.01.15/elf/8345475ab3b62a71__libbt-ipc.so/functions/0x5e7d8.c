@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_reserve_packet_buffer、hci_get_outgoing_packet_buffer 的调用。
+// 功能：发送指定 ERTM 发送队列项：预留 ACL 缓冲、写含 SAR/ReqSeq 的增强控制头、启动重传定时器后调用 l2cap_send_prepared。
 // 名称：FUN_0005e7d8
 // 地址：0x5e7d8
 // 组件：libbt-ipc.so

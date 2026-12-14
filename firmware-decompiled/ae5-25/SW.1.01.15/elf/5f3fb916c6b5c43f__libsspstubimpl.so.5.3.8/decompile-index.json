@@ -9,7 +9,7 @@
     "external": 19,
     "entries": 57,
     "functions": 38,
-    "unconfirmed": 6,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -258,9 +258,10 @@
       "mode": "Thumb",
       "qualified_name": "ScreenStreamPlayerStubImpl::processFrame",
       "relative_path": "functions/0x11038.c",
-      "sha256": "69f7e0b7cd23ce77495e16baee8803e08a9b677490007f9b462f2da61c5876c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e60c35534e689617bec5d159b56e030e66e9d0815b050dc9de36bd7891929b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ScreenStreamPlayerStubImpl::processFrame、__android_log_print；使用字符串 \"ScreenStreamPlayerStubImpl\"；根据条件分支处理"
     },
     {
       "address": "0x11080",
@@ -268,9 +269,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11080.c",
-      "sha256": "7eaf2ac6e077e4f6610100342a83a615a2800b036d2950fca40edff7f5fb675d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5efa0569fcf92c30327bcb1beff2c8a7c5dbb268ad8596d9ab517097107ad61e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x110c8",
@@ -329,9 +331,10 @@
       "mode": "Thumb",
       "qualified_name": "ScreenStreamPlayerStubImpl::start",
       "relative_path": "functions/0x111f8.c",
-      "sha256": "114711230038e10b4f8275172d30cead9bccbe64190af18f35ba2114d9b21c5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91f3eb9d3356f580533e1ad4e673faf89e04af38a5cf11430d9251b6c049087a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ScreenStreamPlayerStubImpl::start、FUN_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose、CarPlayAutoTrace::~CarPlayAutoTrace；使用字符串 \"./Platform/ScreenStreamPlayerStubImpl.cpp\"；返回处理结果"
     },
     {
       "address": "0x1125c",
@@ -340,9 +343,10 @@
       "mode": "Thumb",
       "qualified_name": "ScreenStreamPlayerStubImpl::stop",
       "relative_path": "functions/0x1125c.c",
-      "sha256": "612f6e7fae466152be89d3de72117246b983a5507e10f2c38bf6132e30c1bc16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7564e0026831cc236795575530ab55735fea455195dc63f414979c7709a37e17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ScreenStreamPlayerStubImpl::stop、FUN_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose、CarPlayAutoTrace::~CarPlayAutoTrace；使用字符串 \"./Platform/ScreenStreamPlayerStubImpl.cpp\"；并访问全局量 DAT_000115bd"
     },
     {
       "address": "0x112c0",
@@ -370,9 +374,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11444.c",
-      "sha256": "573657b7096183d1427fd628e0859cd7b922ad15e33c8dfc174dfba3dfdc7233",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a15757a25e130bb095f23c5acf09b1e932226c44f95e8c7a5703aec529a910d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose、operator_new、ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl；使用字符串 \"./Platform/ScreenStreamPlayerStubImpl.cpp\"；返回处理结果"
     },
     {
       "address": "0x114c4",
@@ -380,9 +385,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114c4.c",
-      "sha256": "8e5999d3a5d7a9492008aa0e035bf0dd992f4ae373236b01b79e39583089a5d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "337d40a92d8d3bcbf48cb0d0ecd270b9fec13333e841a9d8f6dc5e50761bd6e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose、CarPlayAutoTrace::~CarPlayAutoTrace；使用字符串 \"./Platform/ScreenStreamPlayerStubImpl.cpp\"；并访问全局量 DAT_0001162e"
     },
     {
       "address": "0x11530",

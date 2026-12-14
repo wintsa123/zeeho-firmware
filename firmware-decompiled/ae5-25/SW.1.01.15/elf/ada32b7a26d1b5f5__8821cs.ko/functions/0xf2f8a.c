@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_tssi_trim_offset_8812f：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8812f tssi trim no PG "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_tssi_trim_offset_8812f
 // 地址：0xf2f8a
 // 组件：8821cs.ko

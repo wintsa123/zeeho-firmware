@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmDisconnectIndMsgCleanupSend：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、CsrSchedMessagePut、CsrBtCmIncomingSecRegisterDeregisterRequired、CsrBtScDeregisterReqSend、dm_sm_unregister_outgoing_req，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDisconnectIndMsgCleanupSend
 // 地址：0x1b3ab8
 // 组件：libGbtsTask.so

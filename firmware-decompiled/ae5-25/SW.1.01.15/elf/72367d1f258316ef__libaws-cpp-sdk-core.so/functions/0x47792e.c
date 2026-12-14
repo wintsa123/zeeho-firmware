@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_set_cert_chain_and_key_defaults。
+// 功能：读取证书链首节点的地址字段，校验失败时返回 -1
 // 名称：FUN_0047792e
 // 地址：0x47792e
 // 组件：libaws-cpp-sdk-core.so

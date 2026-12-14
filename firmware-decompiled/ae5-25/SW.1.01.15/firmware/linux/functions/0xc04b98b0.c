@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4 的调用。
+// 功能：inotify ioctl 处理：仅支持 FIONREAD（0x541b），遍历文件私有数据的事件队列，累计每个事件 sizeof 头 0x10 加上按 16 字节对齐的 name_len，并把可读字节数写入用户提供的 int 指针；其他命令返回 -ENOTTY
 // 名称：inotify_ioctl
 // 地址：0xc04b98b0
 // 组件：Linux

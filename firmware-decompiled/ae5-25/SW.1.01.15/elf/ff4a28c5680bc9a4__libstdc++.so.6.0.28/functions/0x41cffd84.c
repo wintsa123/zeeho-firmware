@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wostream::sentry::sentry、__throw_bad_cast 的调用。
+// 功能：实现 __ostream_insert<wchar_t,std::char_traits<wchar_t>>：设置、写入或发送数据；调用 std::__ostream_insert<wchar_t, std::char_traits<wchar_t> >、std::__ostream_insert<wchar_t,std::char_traits<wchar_t>>、wostream::sentry::sentry、__throw_bad_cast、wios::clear，操作全局量 LAB_41cffe56…
 // 名称：__ostream_insert<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x41cffd84
 // 组件：libstdc++.so.6.0.28

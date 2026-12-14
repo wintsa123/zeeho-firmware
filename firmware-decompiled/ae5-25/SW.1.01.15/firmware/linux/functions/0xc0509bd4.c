@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：导入 HMAC 状态：根据 tfm 对齐计算内部 shash 指针，恢复 flags 并调用底层 shash import 回调。
 // 名称：hmac_import
 // 地址：0xc0509bd4
 // 组件：Linux

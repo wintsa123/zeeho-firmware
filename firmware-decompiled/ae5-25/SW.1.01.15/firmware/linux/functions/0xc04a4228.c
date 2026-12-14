@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：dup2 的内部安装步骤：检查目标 fd 槽未被半初始化占用（否则 -EBUSY），递增 file 引用计数、把 file 写入 fdt->fd[fd] 并置 open 位与 full_fds 位，按 O_CLOEXEC 设置 close-on-exec 位，最后 filp_close 旧 file。
 // 名称：do_dup2
 // 地址：0xc04a4228
 // 组件：Linux

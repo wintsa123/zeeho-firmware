@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、__assert_fail、strcmp、fprintf、exit，使用字符串 "prev_arg != NULL"，并访问全局量 DAT_00011110，根据条件分支处理。
 // 名称：FUN_00010858
 // 地址：0x10858
 // 组件：dbus-run-session

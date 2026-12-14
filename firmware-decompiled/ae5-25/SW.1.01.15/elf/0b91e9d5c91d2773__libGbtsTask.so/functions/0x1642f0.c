@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtAvDefragment：处理相关业务逻辑；调用 __stack_chk_fail、CsrPmemAlloc、memcpy、CsrPmemFree、CsrBtAvFreeFragments，操作全局量 LAB_001643a6，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvDefragment
 // 地址：0x1642f0
 // 组件：libGbtsTask.so

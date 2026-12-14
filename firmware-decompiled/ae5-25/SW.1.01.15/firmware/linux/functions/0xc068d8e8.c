@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：注册地址族 SA 操作表：按 family 写入全局 xfrm_state_afinfo 数组，冲突返回 -EEXIST。
 // 名称：xfrm_state_register_afinfo
 // 地址：0xc068d8e8
 // 组件：Linux

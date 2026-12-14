@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。
+// 功能：带舍入地计算两路定点缩放向量之和并输出 16 位结果。
 // 名称：WebRtcSpl_ScaleAndAddVectorsWithRoundC
 // 地址：0x8c838
 // 组件：libbt-ipc.so

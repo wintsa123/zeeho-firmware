@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpt_to_mgnt_rate、rtw_hal_write_bbreg 的调用。
+// 功能：实现 hal_mpt_CCKTxPowerAdjust：处理相关业务逻辑；调用 mpt_to_mgnt_rate、rtw_hal_write_bbreg、read_bbreg、write_bbreg、printk，使用字符串 "%s%sRTW: %s , cck_swing_table_ch14_88f[%d] "，并访问全局量 LAB_000ad1e4，根据条件分支处理。
 // 名称：hal_mpt_CCKTxPowerAdjust
 // 地址：0xaccdc
 // 组件：8821cs.ko

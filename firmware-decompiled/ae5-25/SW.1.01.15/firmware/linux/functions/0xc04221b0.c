@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 walk_system_ram_range 的调用。
+// 功能：判断给定物理页号是否属于系统 RAM：调用 walk_system_ram_range 检查一页范围。
 // 名称：page_is_ram
 // 地址：0xc04221b0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、_rtw_down_sema 的调用。
+// 功能：实现 rpwmtimeout_workitem_callback：处理相关业务逻辑；调用 ATOMIC_READ、_rtw_down_sema、printk、rtw_hal_set_hwreg、mod_timer，使用字符串 "%s%sRTW: %s: rpwm=0x%02X cpwm=0x%02X CPWM don…"，并访问全局量 LAB_00043a34，根据条件分支处理。
 // 名称：rpwmtimeout_workitem_callback
 // 地址：0x43960
 // 组件：8733bs.ko

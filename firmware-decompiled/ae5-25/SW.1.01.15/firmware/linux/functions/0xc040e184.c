@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：输出 ARM FIQ 中断计数，供 /proc/interrupts 显示
 // 名称：arch_show_interrupts
 // 地址：0xc040e184
 // 组件：Linux

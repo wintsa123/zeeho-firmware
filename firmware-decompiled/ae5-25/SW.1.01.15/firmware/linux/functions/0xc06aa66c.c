@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmpv6_flow_init、icmp6_dst_alloc 的调用。
+// 功能：发送 NDISC 报文：构造 IPv6 头与跳数、计算校验和，通过 icmp6_dst_alloc 获取目的项后输出。
 // 名称：ndisc_send_skb
 // 地址：0xc06aa66c
 // 组件：Linux

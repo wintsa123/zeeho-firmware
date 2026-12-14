@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、debugfs_create_file 的调用。
+// 功能：初始化 PM QoS 用户接口：创建 debugfs pm_qos 目录与约束文件，并注册 misc 设备暴露电源质量约束。
 // 名称：pm_qos_power_init
 // 地址：0xc07e3358
 // 组件：Linux

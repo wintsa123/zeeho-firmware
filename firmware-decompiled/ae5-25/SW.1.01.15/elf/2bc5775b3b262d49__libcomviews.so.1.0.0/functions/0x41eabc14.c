@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_dialogimages 的调用。
+// 功能：静态析构包装：调用 dialogimages 资源清理函数并透传参数。
 // 名称：FUN_41eabc14
 // 地址：0x41eabc14
 // 组件：libcomviews.so.1.0.0

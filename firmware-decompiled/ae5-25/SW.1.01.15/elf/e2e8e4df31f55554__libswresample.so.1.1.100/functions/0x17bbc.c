@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 swresample_license：处理相关业务逻辑；使用字符串 "LGPL version 2.1 or later"，返回处理结果。
 // 名称：swresample_license
 // 地址：0x17bbc
 // 组件：libswresample.so.1.1.100

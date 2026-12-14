@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：设置任务组 CFS 带宽：在 mutex 保护下更新 quota/period，遍历任务树重填 runtime、解节流并启停带宽定时器，失败时恢复原值。
 // 名称：tg_set_cfs_bandwidth
 // 地址：0xc0433be8
 // 组件：Linux

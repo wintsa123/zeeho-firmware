@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、rtw_get_bcmc_stainfo 的调用。
+// 功能：实现 recvframe_chk_defrag：处理相关业务逻辑；调用 rtw_get_stainfo、rtw_get_bcmc_stainfo、recvframe_chkmic、rtw_free_recvframe、printk，使用字符串 "%s%sRTW: DROP group addressed fragment! "，并访问全局量 LAB_0004b9de，根据条件分支处理。
 // 名称：recvframe_chk_defrag
 // 地址：0x4b8d8
 // 组件：8821cs.ko

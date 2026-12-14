@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_open 的调用。
+// 功能：实现 sm_lock_acl：执行同步、等待或加解锁操作；调用 dm_acl_open、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_lock_acl
 // 地址：0x269e98
 // 组件：libGbtsTask.so

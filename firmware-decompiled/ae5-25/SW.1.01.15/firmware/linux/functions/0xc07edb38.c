@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create 的调用。
+// 功能：创建 sensors 设备类，供传感器驱动注册设备节点使用。
 // 名称：sensors_init
 // 地址：0xc07edb38
 // 组件：Linux

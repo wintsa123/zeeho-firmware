@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 may_delete、down_write 的调用。
+// 功能：删除目录项：may_delete 检查通过后获取目录 i_rwsem 写锁，调用 dir->i_op->unlink，处理挂载点拒绝、__break_lease、ihold 防 inode 释放、__detach_mounts 与 fsnotify_unlink、d_delete。
 // 名称：vfs_unlink
 // 地址：0xc0499e54
 // 组件：Linux

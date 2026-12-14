@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_conn_limit_write.constprop.0），调用 kstrtoul_from_user。
+// 功能：写入连接数值限制：从用户缓冲解析无符号长整数，普通用户限制最高 65535，校验不超过传入上限后写回目标字段并返回写入字节数。
 // 名称：fuse_conn_limit_write.constprop.0
 // 地址：0xc04e8294
 // 组件：Linux

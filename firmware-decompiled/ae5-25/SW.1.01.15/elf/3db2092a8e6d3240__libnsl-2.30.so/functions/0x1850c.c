@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、nis_leaf_of_r 的调用。
+// 功能：实现 nis_creategroup：处理相关业务逻辑；调用 strlen、nis_leaf_of_r、__stpcpy、builtin_strncpy、nis_domain_of_r，使用字符串 "zotypes"，根据条件分支处理，返回处理结果。
 // 名称：nis_creategroup
 // 地址：0x1850c
 // 组件：libnsl-2.30.so

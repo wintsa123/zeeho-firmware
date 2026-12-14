@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 317 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 317 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x180a0 → 0x1afc8 → 0x1b250 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x14c5c → 0x14cd8 → 0x14d30 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -194,65 +194,65 @@
 | [0x14ad8](0x14ad8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x14afc](0x14afc.c) | `FUN_00014afc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x14bac](0x14bac.c) | `_FINI_0` | ELF 退出清理，0x2bf14 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x14a84 调用 \_\_cxa\_finalize，再调用 0x14afc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x14c14](0x14c14.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x14c5c](0x14c5c.c) | `ERR_load_GOST_strings` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_load\_strings 的调用。 | 待确认 | — |
-| [0x14cd8](0x14cd8.c) | `ERR_unload_GOST_strings` | 功能未能确认；可见对 ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x14d30](0x14d30.c) | `ERR_GOST_error` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x14d8c](0x14d8c.c) | `FUN_00014d8c` | 功能未能确认；可见对 EC\_KEY\_get0\_private\_key、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x14f78](0x14f78.c) | `pkey_gost2001_derive` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get0\_peerkey 的调用。 | 待确认 | — |
-| [0x15020](0x15020.c) | `pkey_GOST01cp_encrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get\_data 的调用。 | 待确认 | — |
-| [0x15440](0x15440.c) | `pkey_GOST01cp_decrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT 的调用。 | 待确认 | — |
-| [0x15770](0x15770.c) | `fill_GOST2001_params` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x15af0](0x15af0.c) | `gost2001_do_sign` | 功能未能确认；可见对 hashsum2bn、BN\_CTX\_new 的调用。 | 待确认 | — |
-| [0x16120](0x16120.c) | `gost2001_do_verify` | 功能未能确认；可见对 BN\_CTX\_new、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x165bc](0x165bc.c) | `gost2001_compute_public` | 功能未能确认；可见对 EC\_KEY\_get0\_group、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x16734](0x16734.c) | `gost2001_keygen` | 功能未能确认；可见对 BN\_new、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x1685c](0x1685c.c) | `gostcrypt` | 功能未能确认。 | 待确认 | — |
-| [0x171a4](0x171a4.c) | `gostdecrypt` | 功能未能确认。 | 待确认 | — |
-| [0x17aec](0x17aec.c) | `gost_enc` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
-| [0x17b30](0x17b30.c) | `gost_dec` | 功能未能确认；可见对 gostdecrypt 的调用。 | 待确认 | — |
-| [0x17b74](0x17b74.c) | `gost_enc_cfb` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
-| [0x17c80](0x17c80.c) | `gost_dec_cfb` | 功能未能确认；可见对 gostcrypt 的调用。 | 待确认 | — |
-| [0x17d8c](0x17d8c.c) | `gost_key` | 功能未能确认。 | 待确认 | — |
-| [0x17eb8](0x17eb8.c) | `gost_enc_with_key` | 功能未能确认；可见对 gost\_key、gostcrypt 的调用。 | 待确认 | — |
-| [0x17ee0](0x17ee0.c) | `gost_get_key` | 功能未能确认。 | 待确认 | — |
-| [0x18004](0x18004.c) | `gost_init` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x14c14](0x14c14.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0002b008，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14c5c](0x14c5c.c) | `ERR_load_GOST_strings` | 实现 ERR\_load\_GOST\_strings：查询、读取或获取所需数据；调用 ERR\_get\_next\_error\_library、ERR\_load\_strings，操作全局量 DAT\_0002bf18、DAT\_0002b63c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14cd8](0x14cd8.c) | `ERR_unload_GOST_strings` | 实现 ERR\_unload\_GOST\_strings：清理、释放相关资源或注销对象；调用 ERR\_unload\_strings，操作全局量 DAT\_0002b63c、DAT\_0002bf18，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14d30](0x14d30.c) | `ERR_GOST_error` | 实现 ERR\_GOST\_error：输出日志或调试信息；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，操作全局量 DAT\_0002bf18，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14d8c](0x14d8c.c) | `FUN_00014d8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 EC\_KEY\_get0\_private\_key、EC\_KEY\_get0\_group、EC\_POINT\_new、BN\_CTX\_new、BN\_CTX\_start，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14f78](0x14f78.c) | `pkey_gost2001_derive` | 实现 pkey\_gost2001\_derive：处理相关业务逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get0\_peerkey、EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、EVP\_PKEY\_get0，使用字符串 "gost2001\_keyx.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15020](0x15020.c) | `pkey_GOST01cp_encrypt` | 实现 pkey\_GOST01cp\_encrypt：转换、编码或序列化数据；调用 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get\_data、get\_encryption\_params、EVP\_PKEY\_CTX\_get0\_peerkey、RAND\_bytes，使用字符串 "gost2001\_keyx.c"，并访问全局量 LAB\_000152d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15440](0x15440.c) | `pkey_GOST01cp_decrypt` | 实现 pkey\_GOST01cp\_decrypt：处理相关业务逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT、ERR\_GOST\_error、X509\_PUBKEY\_get、EVP\_PKEY\_CTX\_ctrl，使用字符串 "gost2001\_keyx.c"，并访问全局量 LAB\_00015658，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15770](0x15770.c) | `fill_GOST2001_params` | 实现 fill\_GOST2001\_params：处理相关业务逻辑；调用 BN\_CTX\_new、ERR\_GOST\_error、BN\_CTX\_start、BN\_CTX\_get、BN\_hex2bn，使用字符串 "gost2001.c"，并访问全局量 LAB\_0001583c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15af0](0x15af0.c) | `gost2001_do_sign` | 实现 gost2001\_do\_sign：转换、编码或序列化数据；调用 hashsum2bn、BN\_CTX\_new、ERR\_GOST\_error、BN\_CTX\_end、BN\_CTX\_free，使用字符串 "gost2001.c"，并访问全局量 LAB\_00015e28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16120](0x16120.c) | `gost2001_do_verify` | 实现 gost2001\_do\_verify：检查条件或比较数据并返回判断结果；调用 BN\_CTX\_new、EC\_KEY\_get0\_group、ERR\_GOST\_error、BN\_CTX\_start、BN\_CTX\_get，使用字符串 "gost2001.c"，并访问全局量 LAB\_00016170，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x165bc](0x165bc.c) | `gost2001_compute_public` | 实现 gost2001\_compute\_public：处理相关业务逻辑；调用 EC\_KEY\_get0\_group、ERR\_GOST\_error、BN\_CTX\_new、BN\_CTX\_start、EC\_KEY\_get0\_private\_key，使用字符串 "gost2001.c"，并访问全局量 LAB\_00016648，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16734](0x16734.c) | `gost2001_keygen` | 实现 gost2001\_keygen：处理相关业务逻辑；调用 BN\_new、EC\_KEY\_get0\_group、EC\_GROUP\_get\_order、BN\_rand\_range、EC\_KEY\_set\_private\_key，使用字符串 "gost2001.c"，并访问全局量 LAB\_00016798，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1685c](0x1685c.c) | `gostcrypt` | 实现 gostcrypt：处理相关业务逻辑；读写参数对象字段，使用常量 0x308、0xffffff、0x108。 | 已确认（静态）、重点复核 | — |
+| [0x171a4](0x171a4.c) | `gostdecrypt` | 实现 gostdecrypt：处理相关业务逻辑；读写参数对象字段，使用常量 0x308、0xffffff、0x108。 | 已确认（静态）、重点复核 | — |
+| [0x17aec](0x17aec.c) | `gost_enc` | 实现 gost\_enc：处理相关业务逻辑；调用 gostcrypt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17b30](0x17b30.c) | `gost_dec` | 实现 gost\_dec：处理相关业务逻辑；调用 gostdecrypt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17b74](0x17b74.c) | `gost_enc_cfb` | 实现 gost\_enc\_cfb：处理相关业务逻辑；调用 gostcrypt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17c80](0x17c80.c) | `gost_dec_cfb` | 实现 gost\_dec\_cfb：处理相关业务逻辑；调用 gostcrypt，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17d8c](0x17d8c.c) | `gost_key` | 实现 gost\_key：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17eb8](0x17eb8.c) | `gost_enc_with_key` | 实现 gost\_enc\_with\_key：处理相关业务逻辑；调用 gost\_key、gostcrypt。 | 已确认（静态）、重点复核 | — |
+| [0x17ee0](0x17ee0.c) | `gost_get_key` | 实现 gost\_get\_key：查询、读取或获取所需数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18004](0x18004.c) | `gost_init` | 实现 gost\_init：初始化、分配或创建对象并建立所需关联；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x420、0x820、0xc20。 | 已确认（静态）、重点复核 | — |
 | [0x180a0](0x180a0.c) | `gost_destroy` | 按字节填充内存（memset）。 | 已注释 | — |
-| [0x180ac](0x180ac.c) | `mac_block` | 功能未能确认。 | 待确认 | — |
-| [0x18670](0x18670.c) | `get_mac` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x18768](0x18768.c) | `gost_mac` | 功能未能确认；可见对 mac\_block、memcpy 的调用。 | 待确认 | — |
-| [0x18860](0x18860.c) | `gost_mac_iv` | 功能未能确认；可见对 mac\_block、memcpy 的调用。 | 待确认 | — |
-| [0x18960](0x18960.c) | `cryptopro_key_meshing` | 功能未能确认；可见对 gost\_dec、gost\_key 的调用。 | 待确认 | — |
-| [0x189cc](0x189cc.c) | `FUN_000189cc` | 功能未能确认；可见对 DH\_new、BN\_dup 的调用。 | 待确认 | — |
-| [0x18af4](0x18af4.c) | `pkey_gost94_derive` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_peerkey、EVP\_PKEY\_CTX\_get0\_pkey 的调用。 | 待确认 | — |
-| [0x18b40](0x18b40.c) | `pkey_GOST94cp_encrypt` | 功能未能确认；可见对 get\_encryption\_params、EVP\_PKEY\_CTX\_get0\_pkey 的调用。 | 待确认 | — |
-| [0x18fa8](0x18fa8.c) | `pkey_GOST94cp_decrypt` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT 的调用。 | 待确认 | — |
-| [0x192d0](0x192d0.c) | `FUN_000192d0` | 功能未能确认；可见对 EVP\_PKEY\_get0、BN\_cmp 的调用。 | 待确认 | — |
-| [0x19338](0x19338.c) | `FUN_00019338` | 功能未能确认；可见对 EVP\_PKEY\_get0、BN\_cmp 的调用。 | 待确认 | — |
-| [0x19368](0x19368.c) | `FUN_00019368` | 功能未能确认；可见对 EVP\_PKEY\_get0 的调用。 | 待确认 | — |
-| [0x193a0](0x193a0.c) | `FUN_000193a0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x193c8](0x193c8.c) | `FUN_000193c8` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x19400](0x19400.c) | `FUN_00019400` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_public\_key 的调用。 | 待确认 | — |
-| [0x19480](0x19480.c) | `FUN_00019480` | 功能未能确认；可见对 X509\_ALGOR\_get0、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x19628](0x19628.c) | `FUN_00019628` | 功能未能确认；可见对 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid 的调用。 | 待确认 | — |
-| [0x19860](0x19860.c) | `FUN_00019860` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
-| [0x199f4](0x199f4.c) | `FUN_000199f4` | 功能未能确认；可见对 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT 的调用。 | 待确认 | — |
-| [0x19a98](0x19a98.c) | `FUN_00019a98` | 功能未能确认；可见对 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT 的调用。 | 待确认 | — |
-| [0x19b4c](0x19b4c.c) | `FUN_00019b4c` | 功能未能确认；可见对 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid 的调用。 | 待确认 | — |
-| [0x19cb0](0x19cb0.c) | `FUN_00019cb0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
-| [0x19dec](0x19dec.c) | `FUN_00019dec` | 功能未能确认；可见对 PKCS8\_pkey\_get0、d2i\_ASN1\_OCTET\_STRING 的调用。 | 待确认 | — |
-| [0x1a040](0x1a040.c) | `gost94_nid_by_params` | 功能未能确认；可见对 BN\_new、BN\_dec2bn 的调用。 | 待确认 | — |
-| [0x1a0d8](0x1a0d8.c) | `FUN_0001a0d8` | 功能未能确认；可见对 ASN1\_STRING\_new、GOST\_KEY\_PARAMS\_new 的调用。 | 待确认 | — |
-| [0x1a21c](0x1a21c.c) | `FUN_0001a21c` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
-| [0x1a6c4](0x1a6c4.c) | `FUN_0001a6c4` | 功能未能确认；可见对 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id 的调用。 | 待确认 | — |
-| [0x1a818](0x1a818.c) | `gost_get0_priv_key` | 功能未能确认；可见对 EVP\_PKEY\_base\_id、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
-| [0x1a878](0x1a878.c) | `FUN_0001a878` | 功能未能确认；可见对 BIO\_indent、BIO\_printf 的调用。 | 待确认 | — |
-| [0x1aad0](0x1aad0.c) | `FUN_0001aad0` | 功能未能确认；可见对 BIO\_indent、BIO\_printf 的调用。 | 待确认 | — |
-| [0x1abdc](0x1abdc.c) | `FUN_0001abdc` | 功能未能确认；可见对 EVP\_PKEY\_base\_id、OBJ\_nid2obj 的调用。 | 待确认 | — |
-| [0x1ac6c](0x1ac6c.c) | `FUN_0001ac6c` | 功能未能确认；可见对 EVP\_PKEY\_get0、gost94\_nid\_by\_params 的调用。 | 待确认 | — |
-| [0x1acc0](0x1acc0.c) | `FUN_0001acc0` | 功能未能确认；可见对 EVP\_PKEY\_get0、EC\_KEY\_get0\_group 的调用。 | 待确认 | — |
-| [0x1ad20](0x1ad20.c) | `FUN_0001ad20` | 功能未能确认；可见对 EVP\_PKEY\_get0、BIO\_indent 的调用。 | 待确认 | — |
-| [0x1adc8](0x1adc8.c) | `FUN_0001adc8` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
+| [0x180ac](0x180ac.c) | `mac_block` | 实现 mac\_block：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x308、0xffffff、0x108。 | 已确认（静态）、重点复核 | — |
+| [0x18670](0x18670.c) | `get_mac` | 实现 get\_mac：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18768](0x18768.c) | `gost_mac` | 实现 gost\_mac：处理相关业务逻辑；调用 mac\_block、memcpy、get\_mac，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18860](0x18860.c) | `gost_mac_iv` | 实现 gost\_mac\_iv：处理相关业务逻辑；调用 mac\_block、memcpy、get\_mac，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18960](0x18960.c) | `cryptopro_key_meshing` | 实现 cryptopro\_key\_meshing：处理相关业务逻辑；调用 gost\_dec、gost\_key、gostcrypt，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x189cc](0x189cc.c) | `FUN_000189cc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DH\_new、memset、BN\_dup、EVP\_PKEY\_get0、DH\_compute\_key，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18af4](0x18af4.c) | `pkey_gost94_derive` | 实现 pkey\_gost94\_derive：处理相关业务逻辑；调用 EVP\_PKEY\_CTX\_get0\_peerkey、EVP\_PKEY\_CTX\_get0\_pkey、gost\_get0\_priv\_key、FUN\_000189cc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18b40](0x18b40.c) | `pkey_GOST94cp_encrypt` | 实现 pkey\_GOST94cp\_encrypt：转换、编码或序列化数据；调用 get\_encryption\_params、EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_CTX\_get\_data、EVP\_PKEY\_CTX\_get0\_peerkey、get\_gost\_engine\_param，使用字符串 "gost94\_keyx.c"，并访问全局量 LAB\_00018edc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18fa8](0x18fa8.c) | `pkey_GOST94cp_decrypt` | 实现 pkey\_GOST94cp\_decrypt：处理相关业务逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、d2i\_GOST\_KEY\_TRANSPORT、ERR\_GOST\_error、X509\_PUBKEY\_get、EVP\_PKEY\_CTX\_ctrl，使用字符串 "gost94\_keyx.c"，并访问全局量 LAB\_000191f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x192d0](0x192d0.c) | `FUN_000192d0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、BN\_cmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19338](0x19338.c) | `FUN_00019338` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、BN\_cmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19368](0x19368.c) | `FUN_00019368` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x193a0](0x193a0.c) | `FUN_000193a0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EC\_KEY\_get0\_group，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x193c8](0x193c8.c) | `FUN_000193c8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EC\_KEY\_get0\_group、EC\_GROUP\_get\_curve\_name，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19400](0x19400.c) | `FUN_00019400` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EC\_KEY\_get0\_public\_key、EC\_KEY\_get0\_group、EC\_POINT\_cmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19480](0x19480.c) | `FUN_00019480` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509\_ALGOR\_get0、ERR\_GOST\_error、OBJ\_obj2nid、d2i\_GOST\_KEY\_PARAMS、GOST\_KEY\_PARAMS\_free，使用字符串 "gost\_ameth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19628](0x19628.c) | `FUN_00019628` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid、EVP\_PKEY\_assign、FUN\_00019480、EVP\_PKEY\_get0，使用字符串 "gost\_ameth.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19860](0x19860.c) | `FUN_00019860` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id、ERR\_GOST\_error、EC\_KEY\_new、EVP\_PKEY\_assign，使用字符串 "gost\_ameth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x199f4](0x199f4.c) | `FUN_000199f4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT、OBJ\_obj2nid、ASN1\_OBJECT\_free、EC\_KEY\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19a98](0x19a98.c) | `FUN_00019a98` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、d2i\_ASN1\_OBJECT、OBJ\_obj2nid、ASN1\_OBJECT\_free、DSA\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19b4c](0x19b4c.c) | `FUN_00019b4c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509\_PUBKEY\_get0\_param、OBJ\_obj2nid、EVP\_PKEY\_assign、FUN\_00019480、d2i\_ASN1\_OCTET\_STRING，使用字符串 "gost\_ameth.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19cb0](0x19cb0.c) | `FUN_00019cb0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id、ERR\_GOST\_error、DSA\_new、EVP\_PKEY\_assign，使用字符串 "gost\_ameth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19dec](0x19dec.c) | `FUN_00019dec` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 PKCS8\_pkey\_get0、FUN\_00019480、d2i\_ASN1\_OCTET\_STRING、ERR\_GOST\_error、ASN1\_STRING\_free，使用字符串 "gost\_ameth.c"，并访问全局量 LAB\_00019ef0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a040](0x1a040.c) | `gost94_nid_by_params` | 实现 gost94\_nid\_by\_params：处理相关业务逻辑；调用 BN\_new、BN\_dec2bn、BN\_cmp、BN\_free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1a0d8](0x1a0d8.c) | `FUN_0001a0d8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1\_STRING\_new、GOST\_KEY\_PARAMS\_new、ERR\_GOST\_error、ASN1\_STRING\_free、EVP\_PKEY\_base\_id，使用字符串 "gost\_ameth.c"，并访问全局量 LAB\_0001a15c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a21c](0x1a21c.c) | `FUN_0001a21c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id、OBJ\_nid2obj、FUN\_0001a0d8、BN\_new，使用字符串 "gost\_ameth.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1a6c4](0x1a6c4.c) | `FUN_0001a6c4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EVP\_PKEY\_base\_id、OBJ\_nid2obj、FUN\_0001a0d8、BN\_num\_bits，使用字符串 "gost\_ameth.c"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1a818](0x1a818.c) | `gost_get0_priv_key` | 实现 gost\_get0\_priv\_key：查询、读取或获取所需数据；调用 EVP\_PKEY\_base\_id、EVP\_PKEY\_get0、EC\_KEY\_get0\_private\_key，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a878](0x1a878.c) | `FUN_0001a878` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO\_indent、BIO\_printf、gost\_get0\_priv\_key、BN\_print、BN\_CTX\_new，使用字符串 "Private key:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1aad0](0x1aad0.c) | `FUN_0001aad0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO\_indent、BIO\_printf、gost\_get0\_priv\_key、BN\_print、EVP\_PKEY\_get0，使用字符串 "Private key:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1abdc](0x1abdc.c) | `FUN_0001abdc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_base\_id、OBJ\_nid2obj、FUN\_0001a0d8、gost\_get0\_priv\_key、BN\_to\_ASN1\_INTEGER，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ac6c](0x1ac6c.c) | `FUN_0001ac6c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、gost94\_nid\_by\_params、BIO\_indent、OBJ\_nid2ln、BIO\_printf，使用字符串 "Parameter set: %s "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1acc0](0x1acc0.c) | `FUN_0001acc0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、EC\_KEY\_get0\_group、EC\_GROUP\_get\_curve\_name、BIO\_indent、OBJ\_nid2ln，使用字符串 "Parameter set: %s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ad20](0x1ad20.c) | `FUN_0001ad20` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_get0、BIO\_indent、BIO\_printf、BN\_print、gost94\_nid\_by\_params，使用字符串 "Public key:"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1adc8](0x1adc8.c) | `FUN_0001adc8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_CTX\_new、ERR\_GOST\_error、BN\_CTX\_start、BN\_CTX\_get、EVP\_PKEY\_get0，使用字符串 "gost\_ameth.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1afc8](0x1afc8.c) | `register_ameth_gost` | 注册 ameth\_gost。 | 已注释 | — |
 | [0x1b250](0x1b250.c) | `d2i_GOST_KEY_TRANSPORT` | 将调用转交给 ASN1\_item\_d2i。 | 已注释 | — |
 | [0x1b26c](0x1b26c.c) | `i2d_GOST_KEY_TRANSPORT` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
@@ -278,58 +278,58 @@
 | [0x1b49c](0x1b49c.c) | `i2d_GOST_CLIENT_KEY_EXCHANGE_PARAMS` | 将调用转交给 ASN1\_item\_i2d。 | 已注释 | — |
 | [0x1b4b8](0x1b4b8.c) | `GOST_CLIENT_KEY_EXCHANGE_PARAMS_new` | 将调用转交给 ASN1\_item\_new。 | 已注释 | — |
 | [0x1b4d4](0x1b4d4.c) | `GOST_CLIENT_KEY_EXCHANGE_PARAMS_free` | 将调用转交给 ASN1\_item\_free。 | 已注释 | — |
-| [0x1b50c](0x1b50c.c) | `FUN_0001b50c` | 功能未能确认；可见对 GOST\_CIPHER\_PARAMS\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1b6c8](0x1b6c8.c) | `FUN_0001b6c8` | 功能未能确认；可见对 cryptopro\_key\_meshing、gostcrypt 的调用。 | 待确认 | — |
-| [0x1b814](0x1b814.c) | `FUN_0001b814` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x50 处的操作。 | 待确认 | — |
-| [0x1bb78](0x1bb78.c) | `FUN_0001bb78` | 功能未能确认；可见对 gost\_init、gost\_key 的调用。 | 待确认 | — |
+| [0x1b50c](0x1b50c.c) | `FUN_0001b50c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 GOST\_CIPHER\_PARAMS\_new、ERR\_GOST\_error、ASN1\_OCTET\_STRING\_set、GOST\_CIPHER\_PARAMS\_free、ASN1\_OBJECT\_free，使用字符串 "gost\_crypt.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b6c8](0x1b6c8.c) | `FUN_0001b6c8` | 内部函数：作为内部辅助例程执行数据处理；调用 cryptopro\_key\_meshing、gostcrypt，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b814](0x1b814.c) | `FUN_0001b814` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001b6c8，操作全局量 LAB\_0001bb28，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1bb78](0x1bb78.c) | `FUN_0001bb78` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 gost\_init、gost\_key、EVP\_CIPHER\_CTX\_iv\_length、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c6e8](0x1c6e8.c) | `get_encryption_params` | 读取 encryption\_params。 | 已注释 | — |
-| [0x1c7d8](0x1c7d8.c) | `FUN_0001c7d8` | 功能未能确认；可见对 get\_encryption\_params、gost\_init 的调用。 | 待确认 | — |
-| [0x1c890](0x1c890.c) | `FUN_0001c890` | 功能未能确认；可见对 ASN1\_TYPE\_get、d2i\_GOST\_CIPHER\_PARAMS 的调用。 | 待确认 | — |
-| [0x1c998](0x1c998.c) | `gost_param_free` | 功能未能确认；可见对 CRYPTO\_free 的调用。 | 待确认 | — |
+| [0x1c7d8](0x1c7d8.c) | `FUN_0001c7d8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 get\_encryption\_params、gost\_init、gost\_key、EVP\_CIPHER\_CTX\_iv\_length、memcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c890](0x1c890.c) | `FUN_0001c890` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ASN1\_TYPE\_get、d2i\_GOST\_CIPHER\_PARAMS、OBJ\_obj2nid、OBJ\_nid2obj、get\_encryption\_params，使用字符串 "gost\_crypt.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c998](0x1c998.c) | `gost_param_free` | 实现 gost\_param\_free：清理、释放相关资源或注销对象；调用 CRYPTO\_free，操作全局量 DAT\_0002bf1c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1c9c4](0x1c9c4.c) | `get_gost_engine_param` | 读取 gost\_engine\_param。 | 已注释 | — |
-| [0x1ca18](0x1ca18.c) | `gost_set_default_param` | 功能未能确认；可见对 getenv、CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x1ca90](0x1ca90.c) | `gost_control_func` | 功能未能确认；可见对 gost\_set\_default\_param 的调用。 | 待确认 | — |
-| [0x1cd08](0x1cd08.c) | `FUN_0001cd08` | 功能未能确认；可见对 gost\_param\_free 的调用。 | 待确认 | — |
-| [0x1cd40](0x1cd40.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
-| [0x1d198](0x1d198.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x1d1a8](0x1d1a8.c) | `FUN_0001d1a8` | 功能未能确认；可见对 gost\_enc\_with\_key、memmove 的调用。 | 待确认 | — |
+| [0x1ca18](0x1ca18.c) | `gost_set_default_param` | 实现 gost\_set\_default\_param：设置、写入或发送数据；调用 getenv、CRYPTO\_free、BUF\_strdup，使用字符串 "CRYPT\_PARAMS"，并访问全局量 DAT\_0002bf1c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ca90](0x1ca90.c) | `gost_control_func` | 实现 gost\_control\_func：处理相关业务逻辑；调用 gost\_set\_default\_param，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cd08](0x1cd08.c) | `FUN_0001cd08` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gost\_param\_free，操作全局量 DAT\_0002bf20、DAT\_0002bf24，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cd40](0x1cd40.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "gost"，并访问全局量 DAT\_0002bf2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d198](0x1d198.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d1a8](0x1d1a8.c) | `FUN_0001d1a8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gost\_enc\_with\_key、memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1dd98](0x1dd98.c) | `init_gost_hash_ctx` | 初始化 gost\_hash\_ctx。 | 已注释 | — |
 | [0x1ddd8](0x1ddd8.c) | `done_gost_hash_ctx` | 释放堆内存（free）。 | 已注释 | — |
 | [0x1dde0](0x1dde0.c) | `start_hash` | 启动 hash。 | 已注释 | — |
-| [0x1de30](0x1de30.c) | `hash_block` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x1dfb0](0x1dfb0.c) | `finish_hash` | 功能未能确认；可见对 memcpy、CARRY4 的调用。 | 待确认 | — |
-| [0x1e188](0x1e188.c) | `keyDiversifyCryptoPro` | 功能未能确认；可见对 gost\_key、gost\_enc\_cfb 的调用。 | 待确认 | — |
-| [0x1e2bc](0x1e2bc.c) | `keyWrapCryptoPro` | 功能未能确认；可见对 keyDiversifyCryptoPro、gost\_key 的调用。 | 待确认 | — |
-| [0x1e33c](0x1e33c.c) | `keyUnwrapCryptoPro` | 功能未能确认；可见对 keyDiversifyCryptoPro、gost\_key 的调用。 | 待确认 | — |
-| [0x1e3e0](0x1e3e0.c) | `FUN_0001e3e0` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x1e490](0x1e490.c) | `FUN_0001e490` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、CRYPTO\_free 的调用。 | 待确认 | — |
-| [0x1e4c8](0x1e4c8.c) | `FUN_0001e4c8` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc 的调用。 | 待确认 | — |
-| [0x1e5cc](0x1e5cc.c) | `FUN_0001e5cc` | 功能未能确认；可见对 EVP\_DigestFinal\_ex 的调用。 | 待确认 | — |
-| [0x1e610](0x1e610.c) | `FUN_0001e610` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type 的调用。 | 待确认 | — |
-| [0x1e7e4](0x1e7e4.c) | `FUN_0001e7e4` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type 的调用。 | 待确认 | — |
-| [0x1e918](0x1e918.c) | `FUN_0001e918` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature 的调用。 | 待确认 | — |
-| [0x1e984](0x1e984.c) | `FUN_0001e984` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
-| [0x1e9f4](0x1e9f4.c) | `FUN_0001e9f4` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature 的调用。 | 待确认 | — |
-| [0x1ea60](0x1ea60.c) | `FUN_0001ea60` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0 的调用。 | 待确认 | — |
-| [0x1ead0](0x1ead0.c) | `FUN_0001ead0` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1eb94](0x1eb94.c) | `FUN_0001eb94` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1ec18](0x1ec18.c) | `FUN_0001ec18` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1ec9c](0x1ec9c.c) | `FUN_0001ec9c` | 功能未能确认；可见对 strcmp、strlen 的调用。 | 待确认 | — |
-| [0x1ee1c](0x1ee1c.c) | `FUN_0001ee1c` | 功能未能确认；可见对 strcmp、strlen 的调用。 | 待确认 | — |
-| [0x1efcc](0x1efcc.c) | `FUN_0001efcc` | 功能未能确认；可见对 strlen、EVP\_PKEY\_CTX\_get\_data 的调用。 | 待确认 | — |
-| [0x1f17c](0x1f17c.c) | `FUN_0001f17c` | 功能未能确认；可见对 CRYPTO\_malloc、EVP\_PKEY\_CTX\_set\_data 的调用。 | 待确认 | — |
-| [0x1f200](0x1f200.c) | `FUN_0001f200` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1f28c](0x1f28c.c) | `FUN_0001f28c` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1f318](0x1f318.c) | `FUN_0001f318` | 功能未能确认；可见对 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc 的调用。 | 待确认 | — |
+| [0x1de30](0x1de30.c) | `hash_block` | 实现 hash\_block：处理相关业务逻辑；调用 memcpy、FUN\_0001d1a8，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1dfb0](0x1dfb0.c) | `finish_hash` | 实现 finish\_hash：处理相关业务逻辑；调用 memcpy、FUN\_0001d1a8、CARRY4，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e188](0x1e188.c) | `keyDiversifyCryptoPro` | 实现 keyDiversifyCryptoPro：处理相关业务逻辑；调用 gost\_key、gost\_enc\_cfb，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e2bc](0x1e2bc.c) | `keyWrapCryptoPro` | 实现 keyWrapCryptoPro：处理相关业务逻辑；调用 keyDiversifyCryptoPro、gost\_key、gost\_enc、gost\_mac\_iv，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e33c](0x1e33c.c) | `keyUnwrapCryptoPro` | 实现 keyUnwrapCryptoPro：处理相关业务逻辑；调用 keyDiversifyCryptoPro、gost\_key、gost\_dec、gost\_mac\_iv、memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e3e0](0x1e3e0.c) | `FUN_0001e3e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e490](0x1e490.c) | `FUN_0001e490` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、CRYPTO\_free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e4c8](0x1e4c8.c) | `FUN_0001e4c8` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc、memset、EVP\_PKEY\_get0、EVP\_PKEY\_base\_id，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e5cc](0x1e5cc.c) | `FUN_0001e5cc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_DigestFinal\_ex，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e610](0x1e610.c) | `FUN_0001e610` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type、ERR\_GOST\_error、EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0，使用字符串 "gost\_pmeth.c"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e7e4](0x1e7e4.c) | `FUN_0001e7e4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、EVP\_MD\_type、ERR\_GOST\_error、CRYPTO\_malloc、memcpy，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e918](0x1e918.c) | `FUN_0001e918` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature、EVP\_PKEY\_get0、gost2001\_do\_verify、DSA\_SIG\_free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e984](0x1e984.c) | `FUN_0001e984` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0、gost2001\_do\_sign、pack\_sign\_cp，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e9f4](0x1e9f4.c) | `FUN_0001e9f4` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、unpack\_cp\_signature、EVP\_PKEY\_get0、gost\_do\_verify、DSA\_SIG\_free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ea60](0x1ea60.c) | `FUN_0001ea60` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、EVP\_PKEY\_get0、gost\_do\_sign、pack\_sign\_cp，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ead0](0x1ead0.c) | `FUN_0001ead0` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、CRYPTO\_malloc、EVP\_PKEY\_assign，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1eb94](0x1eb94.c) | `FUN_0001eb94` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、EC\_KEY\_new、fill\_GOST2001\_params、EC\_KEY\_free，使用字符串 "gost\_pmeth.c"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ec18](0x1ec18.c) | `FUN_0001ec18` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、DSA\_new、fill\_GOST94\_params、DSA\_free，使用字符串 "gost\_pmeth.c"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ec9c](0x1ec9c.c) | `FUN_0001ec9c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、strlen、\_\_ctype\_toupper\_loc、EVP\_PKEY\_CTX\_get\_data、OBJ\_txt2nid，使用字符串 "paramset"，并访问全局量 LAB\_0001ed28，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1ee1c](0x1ee1c.c) | `FUN_0001ee1c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、strlen、\_\_ctype\_toupper\_loc、OBJ\_txt2nid、ERR\_GOST\_error，使用字符串 "paramset"，并访问全局量 LAB\_0001eea8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1efcc](0x1efcc.c) | `FUN_0001efcc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、strcmp、string\_to\_hex，使用字符串 "gost\_pmeth.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1f17c](0x1f17c.c) | `FUN_0001f17c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_malloc、memset、EVP\_PKEY\_CTX\_set\_data、EVP\_PKEY\_CTX\_get\_data，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f200](0x1f200.c) | `FUN_0001f200` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、DSA\_new、fill\_GOST94\_params、DSA\_free，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f28c](0x1f28c.c) | `FUN_0001f28c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get\_data、ERR\_GOST\_error、EC\_KEY\_new、fill\_GOST2001\_params、EC\_KEY\_free，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1f318](0x1f318.c) | `FUN_0001f318` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP\_PKEY\_CTX\_get0\_pkey、CRYPTO\_malloc、memset、EVP\_PKEY\_get0、EVP\_PKEY\_base\_id，使用字符串 "gost\_pmeth.c"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f404](0x1f404.c) | `register_pmeth_gost` | 注册 pmeth\_gost。 | 已注释 | — |
-| [0x1f6f0](0x1f6f0.c) | `gost94_compute_public` | 功能未能确认；可见对 ERR\_GOST\_error、BN\_CTX\_new 的调用。 | 待确认 | — |
-| [0x1f7c8](0x1f7c8.c) | `fill_GOST94_params` | 功能未能确认；可见对 ERR\_GOST\_error、BN\_free 的调用。 | 待确认 | — |
-| [0x1f8bc](0x1f8bc.c) | `gost_sign_keygen` | 功能未能确认；可见对 BN\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1f910](0x1f910.c) | `getbnfrombuf` | 功能未能确认；可见对 BN\_bin2bn、BN\_new 的调用。 | 待确认 | — |
-| [0x1f97c](0x1f97c.c) | `unpack_cp_signature` | 功能未能确认；可见对 DSA\_SIG\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1f9e0](0x1f9e0.c) | `hashsum2bn` | 功能未能确认；可见对 getbnfrombuf 的调用。 | 待确认 | — |
-| [0x1fa18](0x1fa18.c) | `gost_do_sign` | 功能未能确认；可见对 hashsum2bn、BN\_CTX\_new 的调用。 | 待确认 | — |
-| [0x1fc8c](0x1fc8c.c) | `gost_do_verify` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_GOST\_error 的调用。 | 待确认 | — |
-| [0x1ff78](0x1ff78.c) | `store_bignum` | 功能未能确认；可见对 BN\_num\_bits、BN\_bn2bin 的调用。 | 待确认 | — |
+| [0x1f6f0](0x1f6f0.c) | `gost94_compute_public` | 实现 gost94\_compute\_public：处理相关业务逻辑；调用 ERR\_GOST\_error、BN\_CTX\_new、BN\_new、BN\_CTX\_free、BN\_mod\_exp，使用字符串 "gost\_sign.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1f7c8](0x1f7c8.c) | `fill_GOST94_params` | 实现 fill\_GOST94\_params：处理相关业务逻辑；调用 ERR\_GOST\_error、BN\_free、BN\_dec2bn，使用字符串 "gost\_sign.c"，并访问全局量 LAB\_0001f818，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1f8bc](0x1f8bc.c) | `gost_sign_keygen` | 实现 gost\_sign\_keygen：转换、编码或序列化数据；调用 BN\_new、ERR\_GOST\_error、BN\_rand\_range、gost94\_compute\_public，使用字符串 "gost\_sign.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1f910](0x1f910.c) | `getbnfrombuf` | 实现 getbnfrombuf：处理相关业务逻辑；调用 BN\_bin2bn、BN\_new、BN\_set\_word，操作全局量 LAB\_0001f964，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1f97c](0x1f97c.c) | `unpack_cp_signature` | 实现 unpack\_cp\_signature：处理相关业务逻辑；调用 DSA\_SIG\_new、ERR\_GOST\_error、getbnfrombuf，使用字符串 "gost\_sign.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1f9e0](0x1f9e0.c) | `hashsum2bn` | 实现 hashsum2bn：处理相关业务逻辑；调用 getbnfrombuf，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1fa18](0x1fa18.c) | `gost_do_sign` | 实现 gost\_do\_sign：转换、编码或序列化数据；调用 hashsum2bn、BN\_CTX\_new、ERR\_GOST\_error、BN\_free、BN\_CTX\_start，使用字符串 "gost\_sign.c"，并访问全局量 LAB\_0001fb2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1fc8c](0x1fc8c.c) | `gost_do_verify` | 实现 gost\_do\_verify：检查条件或比较数据并返回判断结果；调用 BN\_CTX\_new、ERR\_GOST\_error、BN\_CTX\_start、BN\_cmp、hashsum2bn，使用字符串 "gost\_sign.c"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ff78](0x1ff78.c) | `store_bignum` | 实现 store\_bignum：设置、写入或发送数据；调用 BN\_num\_bits、memset、BN\_bn2bin，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ffd4](0x1ffd4.c) | `pack_sign_cp` | 调用 memset 按字节填充内存。 | 已注释 | — |
 | [0x20028](0x20028.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetSourceIfNotMatchETag：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::UploadPartCopyRequest::SetSourceIfNotMatchETag，返回处理结果。
 // 名称：SetSourceIfNotMatchETag
 // 地址：0x2117e2
 // 组件：libalibabacloud-oss-cpp-sdk.so

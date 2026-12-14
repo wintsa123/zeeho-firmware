@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strlen、memcpy、FUN_000252c2、ioctl、FUN_000204c8，使用字符串 "%s: failed to issue private command: %s"，并访问全局量 DAT_001727e4，根据条件分支处理。
 // 名称：FUN_000ebb10
 // 地址：0xebb10
 // 组件：wpa_supplicant

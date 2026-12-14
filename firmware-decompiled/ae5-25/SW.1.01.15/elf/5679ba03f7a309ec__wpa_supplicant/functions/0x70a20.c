@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HMAC_Update 的调用。
+// 功能：实现 thunk_FUN_000b118c：处理相关业务逻辑；调用 HMAC_Update，根据条件分支处理。
 // 名称：thunk_FUN_000b118c
 // 地址：0x70a20
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：为JSON 解析错误回调 39c19a构造 std::function 捕获对象：收集并保存捕获 JSON 错误处理上下文指针，经初始化辅助 0x3a0b98 写入 _Any_data，并安装调用器 0x3a0bbc 与管理器 0x3a0be0。
 // 名称：FUN_0039f654
 // 地址：0x39f654
 // 组件：libaws-cpp-sdk-core.so

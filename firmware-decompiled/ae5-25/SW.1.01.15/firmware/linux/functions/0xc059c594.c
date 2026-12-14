@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、scsi_alloc_target 的调用。
+// 功能：扫描一个 target：先探测 LUN 0，支持 REPORT LUNS 时解析 LUN 列表并逐个探测添加，最后回收 target。
 // 名称：__scsi_scan_target
 // 地址：0xc059c594
 // 组件：Linux

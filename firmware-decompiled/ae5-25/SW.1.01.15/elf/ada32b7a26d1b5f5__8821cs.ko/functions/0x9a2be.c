@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_set_network_type、printk 的调用。
+// 功能：实现 SetHwReg：设置、写入或发送数据；调用 rtw_halmac_set_network_type、printk、port、rtw_halmac_set_mac_address、rtw_halmac_set_bssid，使用字符串 "%s%sRTW: %s %s- hw port(%d) mac_addr =%02x:%0…"，按多分支选择处理路径，包含循环遍历。
 // 名称：SetHwReg
 // 地址：0x9a2be
 // 组件：8821cs.ko

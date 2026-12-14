@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：释放 YAFFS 块信息数组与 chunk 位图数组：按分配标志分别选择 vfree 或 kfree，清零对应指针并清除标志位。
 // 名称：yaffs_deinit_blocks
 // 地址：0xc04f0db0
 // 组件：Linux

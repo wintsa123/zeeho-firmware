@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_free 的调用。
+// 功能：释放 QRinput 单个数据块：数据缓冲、编码位流与结构体。
 // 名称：FUN_41ea8b86
 // 地址：0x41ea8b86
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、disableIRQinterrupts 的调用。
+// 功能：a_ops->set_page_dirty 的默认实现：取 page_mapping；若页无地址空间(mapping 为空)则置 PG_dirty(位 0x10)并返回旧状态位，不走 inode 统计；有 mapping 时若页带缓冲头则遍历 buffer_head 环置 BH_Dirty(位 1)，再置 PG_dirty；若此前未脏则调用 __set_page_dirty 记账并在 radix tree 打脏标，同时 __mark_inode_dirty(mapping->host, I_DIRTY_PAGES) 标记 inode，返回 1。
 // 名称：__set_page_dirty_buffers
 // 地址：0xc04af464
 // 组件：Linux

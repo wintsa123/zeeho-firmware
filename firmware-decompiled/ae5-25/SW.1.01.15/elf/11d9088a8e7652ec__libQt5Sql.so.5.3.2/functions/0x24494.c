@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSqlResultPrivate::namedToPositionalBinding。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f3dc、FUN_000243a4、FUN_0001f4a6，操作全局量 LAB_000244bc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024494
 // 地址：0x24494
 // 组件：libQt5Sql.so.5.3.2

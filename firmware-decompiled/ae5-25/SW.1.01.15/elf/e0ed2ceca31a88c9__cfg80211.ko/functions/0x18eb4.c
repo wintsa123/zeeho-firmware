@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_nan_func_terminated：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、__alloc_skb、genlmsg_put、nla_put，使用字符串 "net/wireless/nl80211.c"，并访问全局量 LAB_00019006，根据条件分支处理。
 // 名称：cfg80211_nan_func_terminated
 // 地址：0x18eb4
 // 组件：cfg80211.ko

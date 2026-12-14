@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 __p_option：处理相关业务逻辑；调用 sprintf，使用字符串 "noaliases"，并访问全局量 DAT_0002c198，按多分支选择处理路径。
 // 名称：__p_option
 // 地址：0x1325c
 // 组件：libresolv-2.30.so

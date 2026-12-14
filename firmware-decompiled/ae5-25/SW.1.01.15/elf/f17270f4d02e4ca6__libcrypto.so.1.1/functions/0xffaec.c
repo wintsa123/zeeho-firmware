@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 ERR_unload_strings：清理、释放相关资源或注销对象；调用 CRYPTO_THREAD_run_once、CRYPTO_THREAD_write_lock、OPENSSL_LH_delete、CRYPTO_THREAD_unlock，操作全局量 DAT_001dcab8、LAB_000ff7f8_1，根据条件分支处理，包含循环遍历。
 // 名称：ERR_unload_strings
 // 地址：0xffaec
 // 组件：libcrypto.so.1.1

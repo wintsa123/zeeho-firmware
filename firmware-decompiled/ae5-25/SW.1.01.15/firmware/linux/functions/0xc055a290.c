@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、disableIRQinterrupts 的调用。
+// 功能：处理 VT_WAITEVENT ioctl：从用户态拷贝事件请求，校验标志低位后把任务挂入 VT 事件等待队列，等待事件到达再把结果拷回用户空间。
 // 名称：vt_event_wait_ioctl
 // 地址：0xc055a290
 // 组件：Linux

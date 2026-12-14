@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
+// 功能：把 const pair<const string,string>* 区间中的键值对逐个唯一插入 string→string 红黑树，重复键跳过，节点分配使用 _Alloc_node。
 // 名称：_M_insert_range_unique<std::pair<std::__cxx11::string_const,std::__cxx11::string>const*>
 // 地址：0x3c16da
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_get_key_value、av_log 的调用。
+// 功能：实现 av_opt_set_from_string：设置、写入或发送数据；调用 av_opt_get_key_value、av_log、av_strerror、av_opt_set、av_free，使用字符串 "No option name near \'%s\' "，根据条件分支处理，包含循环遍历。
 // 名称：av_opt_set_from_string
 // 地址：0x274a0
 // 组件：libavutil.so.54.15.100

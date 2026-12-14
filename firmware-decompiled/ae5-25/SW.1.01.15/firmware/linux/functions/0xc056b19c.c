@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_preload、idr_alloc 的调用。
+// 功能：通过 IDR 分配递增整数 ID：idr_preload 后从上次 ID+1 起 idr_alloc，成功后记录新 ID 并返回 0，失败返回 -EBUSY。
 // 名称：_AllocateIntegerId
 // 地址：0xc056b19c
 // 组件：Linux

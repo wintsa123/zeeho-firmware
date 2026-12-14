@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::charFormat 的调用。
+// 功能：实现 currentFont：处理相关业务逻辑；调用 QTextEdit::currentFont、QWidgetTextControl::textCursor、QTextCursor::charFormat、QTextCharFormat::font、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：currentFont
 // 地址：0x418fcc18
 // 组件：libQt5Widgets.so.5.3.2

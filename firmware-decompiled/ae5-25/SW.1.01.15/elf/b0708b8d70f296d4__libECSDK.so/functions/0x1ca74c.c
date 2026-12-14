@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
+// 功能：实现 RSA_padding_check_SSLv23：检查条件或比较数据并返回判断结果；调用 ERR_put_error、CRYPTO_malloc、OPENSSL_cleanse、CRYPTO_free、err_clear_last_constant_time，使用字符串 "rsa_ssl.c"，根据条件分支处理，包含循环遍历。
 // 名称：RSA_padding_check_SSLv23
 // 地址：0x1ca74c
 // 组件：libECSDK.so

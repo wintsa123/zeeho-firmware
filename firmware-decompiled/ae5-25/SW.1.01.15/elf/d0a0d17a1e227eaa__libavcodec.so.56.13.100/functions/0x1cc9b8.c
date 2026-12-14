@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_buffer_allocz、av_buffer_pool_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002c2c7c、av_buffer_allocz、av_buffer_pool_get、FUN_001cc970、av_log，使用字符串 "Error allocating frame, DPB full. "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001cc9b8
 // 地址：0x1cc9b8
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：计算 clocksource 周期到纳秒的 mult/shift 换算参数：依据频率范围保证精度与溢出安全，使用 64 位除法求出乘数和移位值。
 // 名称：clocks_calc_mult_shift
 // 地址：0xc044bfdc
 // 组件：Linux

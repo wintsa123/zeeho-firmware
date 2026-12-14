@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isRelativePath、cleanPath 的调用。
+// 功能：实现 cd：处理相关业务逻辑；调用 QDir::cd、FUN_414dabe4、isRelativePath、cleanPath、FUN_414d7bdc，使用字符串 ".."，并访问全局量 LAB_41551b6c，根据条件分支处理。
 // 名称：cd
 // 地址：0x41551b06
 // 组件：libQt5Core.so.5.3.2

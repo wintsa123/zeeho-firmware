@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、printk 的调用。
+// 功能：释放 connector 队列设备：摘除所有回调、等待引用归零并释放队列对象。
 // 名称：cn_queue_free_dev
 // 地址：0xc05820b0
 // 组件：Linux

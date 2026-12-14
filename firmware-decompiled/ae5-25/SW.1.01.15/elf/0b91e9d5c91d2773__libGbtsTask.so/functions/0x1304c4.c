@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGeneralExceptionWithInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrGeneralExceptionWithInfo、__stack_chk_fail，使用字符串 "goc_BT_GAP_CM"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001304c4
 // 地址：0x1304c4
 // 组件：libGbtsTask.so

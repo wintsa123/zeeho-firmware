@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_increment 的调用。
+// 功能：实现 RecordLocation：处理相关业务逻辑；调用 google::protobuf::TextFormat::ParseInfoTree::RecordLocation、operator_new、_M_get_insert_unique_pos、operator_delete、std::_Rb_tree_increment，操作全局量 LAB_0008d63c、LAB_0008d5b0，根据条件分支处理，包含循环遍历。
 // 名称：RecordLocation
 // 地址：0x8d524
 // 组件：libprotobuf.so.8.0.0

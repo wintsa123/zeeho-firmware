@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、vc_deallocate 的调用。
+// 功能：持 console_lock 扫描 1 至 62 号虚拟终端，跳过已分配、当前活跃或已被占用者，调用 vc_deallocate 批量释放；解锁后销毁各 tty_port 并释放内存。
 // 名称：vt_disallocate_all
 // 地址：0xc055a1ac
 // 组件：Linux

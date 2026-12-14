@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_peer_cert_chain、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get_peer_cert_chain、OPENSSL_sk_num、FUN_00056a5c、BIO_s_mem、BIO_new，使用字符串 "Subject"，并访问全局量 DAT_0005d9d0，根据条件分支处理。
 // 名称：FUN_00054258
 // 地址：0x54258
 // 组件：libcurl.so

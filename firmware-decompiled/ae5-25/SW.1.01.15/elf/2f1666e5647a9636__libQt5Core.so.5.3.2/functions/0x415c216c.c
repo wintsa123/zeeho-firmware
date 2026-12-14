@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isDescendantOf、QAbstractState::machine 的调用。
+// 功能：实现 stateExitLessThan：处理相关业务逻辑；调用 QStateMachinePrivate::stateExitLessThan、FUN_415c5f9c、isDescendantOf、QAbstractState::machine、get，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：stateExitLessThan
 // 地址：0x415c216c
 // 组件：libQt5Core.so.5.3.2

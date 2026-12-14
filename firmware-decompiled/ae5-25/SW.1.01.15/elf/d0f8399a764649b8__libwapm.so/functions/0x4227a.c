@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 AddMessage：输出日志或调试信息；调用 webrtc::TraceImpl::AddMessage、snprintf，使用字符串 "%s"，根据条件分支处理，返回处理结果。
 // 名称：AddMessage
 // 地址：0x4227a
 // 组件：libwapm.so

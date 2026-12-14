@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的释放路径（dma_release_from_coherent），调用 bitmap_release_region。
+// 功能：释放设备 DMA 一致内存中的分配：校验范围后关中断清位图位。
 // 名称：dma_release_from_coherent
 // 地址：0xc058c274
 // 组件：Linux

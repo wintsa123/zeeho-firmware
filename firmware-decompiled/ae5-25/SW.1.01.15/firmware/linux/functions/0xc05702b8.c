@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：galcore ioctl 分发入口：校验请求码范围并拷贝用户命令缓冲区，处理 0x27 查询与 0x0d 显存句柄，最后回写结果。
 // 名称：drv_ioctl
 // 地址：0xc05702b8
 // 组件：Linux

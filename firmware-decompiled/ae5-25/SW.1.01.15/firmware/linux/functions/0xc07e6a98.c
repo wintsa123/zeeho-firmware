@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_isolate_range、memblock_remove_region 的调用。
+// 功能：限制内存并清除高端内存映射：隔离超过上限的 memory 区间，逐区移除并删除对应 region 项，最后移除映射范围。
 // 名称：memblock_mem_limit_remove_map
 // 地址：0xc07e6a98
 // 组件：Linux

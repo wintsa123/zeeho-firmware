@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的刷新路径（blk_flush_complete_seq），调用 blk_flush_cur_seq、blk_mq_add_to_requeue_list、blk_mq_kick_requeue_list。
+// 功能：flush 状态机推进函数：记录当前序列完成，丢弃无效位，根据 PREFLUSH/FUA 状态把等待的数据请求在 flush 队列之间转移，并调用 flush_end_io 启动后续刷新，返回是否需要唤醒队列。
 // 名称：blk_flush_complete_seq
 // 地址：0xc051d3d0
 // 组件：Linux

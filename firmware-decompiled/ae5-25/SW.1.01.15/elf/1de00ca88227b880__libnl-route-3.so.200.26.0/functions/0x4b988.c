@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_put、__assert_fail 的调用。
+// 功能：实现 rtnl_tc_set_link：中止执行流程或报告断言失败；调用 rtnl_link_put、fprintf、__assert_fail、nl_object_get，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_tc_set_link
 // 地址：0x4b988
 // 组件：libnl-route-3.so.200.26.0

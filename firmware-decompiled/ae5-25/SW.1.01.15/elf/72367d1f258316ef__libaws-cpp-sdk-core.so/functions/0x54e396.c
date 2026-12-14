@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：AWS sendpointsresolvedendpoint 新建；入参 param_1，主要调用 aws_mem_calloc、aws_ref_count_init，返回状态码（0 成功、-1 失败等）（日志/常量 "allocator"）。
 // 名称：s_endpoints_resolved_endpoint_new
 // 地址：0x54e396
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：实现 property_get_bool：查询、读取或获取所需数据；调用 memset、property_get、strcmp，使用字符串 "no"，根据条件分支处理，返回处理结果。
 // 名称：property_get_bool
 // 地址：0x42185390
 // 组件：libcutils.so

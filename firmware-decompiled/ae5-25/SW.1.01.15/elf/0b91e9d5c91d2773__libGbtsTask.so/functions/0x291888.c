@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 CsrGetBaseName：查询、读取或获取所需数据；调用 strlen、__stack_chk_fail，操作全局量 LAB_002918d0，根据条件分支处理，包含循环遍历。
 // 名称：CsrGetBaseName
 // 地址：0x291888
 // 组件：libGbtsTask.so

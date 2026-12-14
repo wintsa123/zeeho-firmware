@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、ipcctl_pre_down_nolock 的调用。
+// 功能：shmctl 加锁路径：写锁下获取段并核对权限；IPC_RMID 调用 shm_destroy 销毁段，IPC_SET 更新权限/时间，IPC_STAT 把 shmid64_ds 复制到用户态。
 // 名称：shmctl_down
 // 地址：0xc04fe570
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new、CRYPTO_malloc 的调用。
+// 功能：实现 OBJ_add_sigid：设置、写入或发送数据；调用 sk_new、CRYPTO_malloc、sk_push、CRYPTO_free、sk_sort，使用字符串 "obj_xref.c"，并访问全局量 LAB_001f3f38_1，根据条件分支处理。
 // 名称：OBJ_add_sigid
 // 地址：0x1f4058
 // 组件：libECSDK.so

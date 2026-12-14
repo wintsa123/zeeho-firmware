@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_target_device、device_for_each_child 的调用。
+// 功能：解除 target 下所有设备的阻塞状态，遍历子设备调用 unblock。
 // 名称：scsi_target_unblock
 // 地址：0xc05997d0
 // 组件：Linux

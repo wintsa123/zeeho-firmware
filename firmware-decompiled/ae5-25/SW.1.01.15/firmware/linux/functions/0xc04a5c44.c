@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__attach_mnt 的调用。
+// 功能：提交挂载树：把待加入的 mount 链表接到命名空间 mount 链表，逐个设置所属命名空间与 mount 计数，调用 __attach_mnt 生效并更新 namespace 序号唤醒等待者
 // 名称：commit_tree
 // 地址：0xc04a5c44
 // 组件：Linux

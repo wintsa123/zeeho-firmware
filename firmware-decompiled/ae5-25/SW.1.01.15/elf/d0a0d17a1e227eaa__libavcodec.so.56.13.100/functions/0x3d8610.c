@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、LZCOUNT 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、LZCOUNT、FUN_003e7d00、avpriv_request_sample、memset，使用字符串 "broken frame: subframe_len %i "，并访问全局量 LAB_003d8838，根据条件分支处理。
 // 名称：FUN_003d8610
 // 地址：0x3d8610
 // 组件：libavcodec.so.56.13.100

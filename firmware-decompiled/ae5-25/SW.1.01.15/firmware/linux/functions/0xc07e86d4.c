@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/kmsg 表项，供读取内核日志缓冲区消息。
 // 名称：proc_kmsg_init
 // 地址：0xc07e86d4
 // 组件：Linux

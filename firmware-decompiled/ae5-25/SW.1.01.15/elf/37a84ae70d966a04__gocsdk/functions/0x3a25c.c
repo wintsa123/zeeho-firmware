@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、memcpy、strcmp、FUN_0003a15c，使用字符串 "empty value:%s"，并访问全局量 PTR_s_IND_LE_ADV_POWER_000b0fe4，根据条件分支处理。
 // 名称：FUN_0003a25c
 // 地址：0x3a25c
 // 组件：gocsdk

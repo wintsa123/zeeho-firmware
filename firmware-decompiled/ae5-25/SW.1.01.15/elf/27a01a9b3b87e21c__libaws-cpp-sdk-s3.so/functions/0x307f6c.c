@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 get、_M_ptr，返回处理结果。
 // 名称：release
 // 地址：0x307f6c
 // 组件：libaws-cpp-sdk-s3.so

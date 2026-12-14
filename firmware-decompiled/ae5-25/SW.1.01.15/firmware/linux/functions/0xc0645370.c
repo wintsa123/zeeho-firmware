@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[3] == 0。
+// 功能：注册 ematch 匹配器：校验 ops->match 非空，遍历全局 ematch_list 检查 kind 是否重复，重复返回 -EEXIST，否则把 ops 的 list 节点加入链表并返回 0。
 // 名称：tcf_em_register
 // 地址：0xc0645370
 // 组件：Linux

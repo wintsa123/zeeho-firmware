@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_mapping_range、truncate_inode_pages_range 的调用。
+// 功能：截断 pagecache：先 unmap_mapping_range 解除映射，再调用 truncate_inode_pages_range 清除页。
 // 名称：truncate_pagecache
 // 地址：0xc046d0b0
 // 组件：Linux

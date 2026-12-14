@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_startAutoConnectionAddr：中止执行流程或报告断言失败；调用 spbt::SPBlueToothImpl::BTSrv_startAutoConnectionAddr、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、abort、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_startAutoConnectionAddr"，并访问全局量 LAB_00031a8c…
 // 名称：BTSrv_startAutoConnectionAddr
 // 地址：0x31a00
 // 组件：libspbluetooth.so

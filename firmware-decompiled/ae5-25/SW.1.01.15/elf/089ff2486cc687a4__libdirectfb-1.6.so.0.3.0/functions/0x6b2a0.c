@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectGetInterface、direct_calloc 的调用。
+// 功能：实现 IDirectFBVideoProvider_CreateFromBuffer：初始化、分配或创建对象并建立所需关联；调用 DirectGetInterface、direct_calloc、direct_messages_warn，使用字符串 "IDirectFBVideoProvider"，并访问全局量 LAB_0006b084_1，根据条件分支处理。
 // 名称：IDirectFBVideoProvider_CreateFromBuffer
 // 地址：0x6b2a0
 // 组件：libdirectfb-1.6.so.0.3.0

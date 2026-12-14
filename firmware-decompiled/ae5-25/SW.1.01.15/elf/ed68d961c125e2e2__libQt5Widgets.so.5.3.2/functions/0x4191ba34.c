@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：实现 open：初始化、分配或创建对象并建立所需关联；调用 QProgressDialog::open、QObject::connect、QMetaObject::Connection::~Connection、FUN_4186e10c、QDialog::open，使用字符串 "2canceled()"，读写参数对象字段，返回处理结果。
 // 名称：open
 // 地址：0x4191ba34
 // 组件：libQt5Widgets.so.5.3.2

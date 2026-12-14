@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiApP2pInfo 的调用。
+// 功能：销毁 WifiApP2pInfo 指针数组：从尾到头对每个非空指针调用 WifiApP2pInfo 析构并 operator delete。
 // 名称：FUN_000503c2
 // 地址：0x503c2
 // 组件：libapis.so.1.0.0

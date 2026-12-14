@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 set<string> 红黑树中执行非 const lower_bound：从根按字符串比较，返回首个不小于给定键的可修改节点迭代器。
 // 名称：_M_lower_bound
 // 地址：0x3c4c3a
 // 组件：libaws-cpp-sdk-core.so

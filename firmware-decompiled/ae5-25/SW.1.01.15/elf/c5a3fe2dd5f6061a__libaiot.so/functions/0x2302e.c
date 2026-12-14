@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_get_len、mbedtls_rsa_pkcs1_verify 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_rsa_get_len、mbedtls_rsa_pkcs1_verify，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002302e
 // 地址：0x2302e
 // 组件：libaiot.so

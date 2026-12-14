@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 DeleteObjectTagging：清理、释放相关资源或注销对象；调用 Aws::S3::S3Client::DeleteObjectTagging、Aws::Utils::Outcome<Aws::S3::Model::DeleteObjectTaggingResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::…
 // 名称：DeleteObjectTagging
 // 地址：0x23e4a8
 // 组件：libaws-cpp-sdk-s3.so

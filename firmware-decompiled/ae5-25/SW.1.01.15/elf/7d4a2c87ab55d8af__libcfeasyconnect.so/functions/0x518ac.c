@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::jumpToScancode：记录日志后调用 refreshEasyConnectView(this,0xe) 切换到扫码页面。
 // 名称：jumpToScancode
 // 地址：0x518ac
 // 组件：libcfeasyconnect.so

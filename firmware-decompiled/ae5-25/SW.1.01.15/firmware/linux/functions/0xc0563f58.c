@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的获取路径（uart_get_divisor），调用 __udivsi3。
+// 功能：根据 uartclk 与目标波特率计算 UART 时钟分频值。
 // 名称：uart_get_divisor
 // 地址：0xc0563f58
 // 组件：Linux

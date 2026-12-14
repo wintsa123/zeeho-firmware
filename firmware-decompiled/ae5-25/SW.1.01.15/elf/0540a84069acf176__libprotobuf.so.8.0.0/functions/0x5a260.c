@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/message_lite.cc"，根据条件分支处理。
 // 名称：FUN_0005a260
 // 地址：0x5a260
 // 组件：libprotobuf.so.8.0.0

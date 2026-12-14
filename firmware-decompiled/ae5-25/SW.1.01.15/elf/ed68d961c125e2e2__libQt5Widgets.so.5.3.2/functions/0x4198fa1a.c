@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsEffect::drawSource、QGraphicsEffect::sourceIsPixmap 的调用。
+// 功能：实现 draw：处理相关业务逻辑；调用 QGraphicsOpacityEffect::draw、QGraphicsEffect::drawSource、QGraphicsEffect::sourceIsPixmap、QGraphicsEffect::sourcePixmap、QPixmap::isNull，根据条件分支处理，返回处理结果。
 // 名称：draw
 // 地址：0x4198fa1a
 // 组件：libQt5Widgets.so.5.3.2

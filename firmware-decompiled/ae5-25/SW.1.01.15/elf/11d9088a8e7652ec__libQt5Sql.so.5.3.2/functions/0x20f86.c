@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 defaultValue：处理相关业务逻辑；调用 QSqlField::defaultValue、QVariant::QVariant，返回处理结果。
 // 名称：defaultValue
 // 地址：0x20f86
 // 组件：libQt5Sql.so.5.3.2

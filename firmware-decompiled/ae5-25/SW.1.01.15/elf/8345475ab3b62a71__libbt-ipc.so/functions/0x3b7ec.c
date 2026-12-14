@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_hex_string、nibble_for_char 的调用。
+// 功能：解析并发送 LE central 数据包：前 4 个十六进制字符为数据长度，随后 4 位为句柄，余下为十六进制数据，长度校验通过后调用 le_central_send_packet。
 // 名称：FUN_0003b7ec
 // 地址：0x3b7ec
 // 组件：libbt-ipc.so

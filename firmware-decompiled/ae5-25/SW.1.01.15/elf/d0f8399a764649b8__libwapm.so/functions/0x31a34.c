@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strlen 的调用。
+// 功能：实现 WebRtcAgc_Version：处理相关业务逻辑；调用 builtin_strncpy、strlen、strncpy，使用字符串 "AGC 1.7."，根据条件分支处理，返回处理结果。
 // 名称：WebRtcAgc_Version
 // 地址：0x31a34
 // 组件：libwapm.so

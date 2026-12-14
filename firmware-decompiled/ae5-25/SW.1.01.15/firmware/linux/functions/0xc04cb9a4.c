@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_syslog 的调用。
+// 功能：/proc/kmsg 的 release 回调：调用 do_syslog 的 CLOSE 动作(0)结束当前读取者的内核日志读取会话，随后返回 0。
 // 名称：kmsg_release
 // 地址：0xc04cb9a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __brelse、fat_bmap 的调用。
+// 功能：读取 FAT 目录的第 entry 个目录项：计算目录块号/偏移并读入 buffer（__bread_gfp 或 find_get_block），失败打印块号错误、返回 NULL。
 // 名称：fat__get_entry
 // 地址：0xc04d5fc0
 // 组件：Linux

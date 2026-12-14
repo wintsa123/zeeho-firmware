@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希映射表：按键在哈希映射表中查找值指针；先检查 param_1 是否为空；把结果写入输出参数 *param_4；主要调用 __aeabi_uidivmod、FUN_004f5020、FUN_004fbab4、FUN_004f3c00；通过循环遍历或分批处理数据；失败返回 -1，成功返回 0。
 // 名称：FUN_004f5da4
 // 地址：0x4f5da4
 // 组件：libaws-cpp-sdk-core.so

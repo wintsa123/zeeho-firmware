@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __freed_request 的调用。
+// 功能：释放一个 legacy 请求槽位：按是否同步和读写方向递减队列在途请求计数及空闲计数，并调用 __freed_request 调整拥塞与唤醒等待者。
 // 名称：freed_request
 // 地址：0xc051a87c
 // 组件：Linux

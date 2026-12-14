@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::focusObject、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::focusObject、QVariant::QVariant、FUN_00014e74、QVariant::~QVariant、FUN_000152cc，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00015b9c
 // 地址：0x15b9c
 // 组件：libibusplatforminputcontextplugin.so

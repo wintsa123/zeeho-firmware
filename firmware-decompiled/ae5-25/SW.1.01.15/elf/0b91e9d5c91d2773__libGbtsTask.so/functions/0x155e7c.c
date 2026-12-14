@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 CsrBtMapcGetNewNotiInstanceId：初始化、分配或创建对象并建立所需关联；调用 __stack_chk_fail，使用字符串 "sm=0x%x"，并访问全局量 LAB_0015a02c，根据条件分支处理。
 // 名称：CsrBtMapcGetNewNotiInstanceId
 // 地址：0x155e7c
 // 组件：libGbtsTask.so

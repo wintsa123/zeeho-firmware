@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：初始化 regmap 实例：分配 map、初始化 mutex 与等待队列、校验并解析 range、确定读写格式、初始化 regcache 与 debugfs。
 // 名称：__regmap_init
 // 地址：0xc058c904
 // 组件：Linux

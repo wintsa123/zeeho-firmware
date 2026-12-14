@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScSspNotificationResBondingS、CsrBtScStopBondTimer 的调用。
+// 功能：实现 CsrBtScSspNotificationResRemoteBondingS：处理相关业务逻辑；调用 block、CsrBtScSspNotificationResBondingS、CsrBtScStopBondTimer、CsrBtScCancelQueuedAuthoriseReq、CsrBtScBondReqCancelHandlerAllowReset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtScSspNotificationResRemoteBondingS
 // 地址：0x185194
 // 组件：libGbtsTask.so

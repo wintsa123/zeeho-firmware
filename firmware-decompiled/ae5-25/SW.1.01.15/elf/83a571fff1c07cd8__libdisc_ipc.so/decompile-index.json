@@ -9,7 +9,7 @@
     "external": 14,
     "entries": 238,
     "functions": 224,
-    "unconfirmed": 206,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -187,9 +187,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13668.c",
-      "sha256": "77f42d469004e46f24900500aa1da200a907dc86a8d89634bb4f76cc3b4cb826",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df7adefb7f93217c12566fb4ac7dfea4907a336c3f7acd2ea014b5a2b1bdab69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13690",
@@ -197,9 +198,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13690.c",
-      "sha256": "325476da12eb5526b59c54af47e857cda1fac3b9f66d07dc369e598bb8b1262c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff592c6d174399366623e15bc267fb2fa6052e414d53c52cb67e1063a9989e65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x136d0",
@@ -207,9 +209,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x136d0.c",
-      "sha256": "2205f5c79c8ac85f925bd8e146a087cddcaa74007948150ebabe810228a7f6ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bf04a8e3df62cbc06b295099a25258d1b762f1a77b68b5f00f8fd5a495aec10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x136fa",
@@ -217,9 +220,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x136fa.c",
-      "sha256": "a3f2fb7fafb210fbfc03159f479b185930cb1d216ccad290d6482f69288f75b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cda641702c3a40d09c8b868ecf3512e1f69926b68a6ae2d75e7e415f3871a42f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13724",
@@ -227,9 +231,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13724.c",
-      "sha256": "e66c4cf4b081a2c7b0fc4f7c341c3f5013c3ac06ee2ec2508ece313953255b83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8e056be73566cfcbe787bc155c00715987452238f9bc7d6510ffb76bfc8055d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1374e",
@@ -237,9 +242,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1374e.c",
-      "sha256": "6e26b2a804232e6eee45107e47642d9325c678f52b09fbb12dad7ee220809220",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65dc42b6e18578dfc2d9a668bc91b49427cf559b64f2fd5d9d3eeade73a84d56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13778",
@@ -247,9 +253,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13778.c",
-      "sha256": "a6baa510882729dfa8fefd870aee510f3d7b338b00564a5042fdc4ff0fff96fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b18a76e19bb97f1856c992536084373533fd34ae4d3f601b92c740c4e48b6f63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x137a2",
@@ -257,9 +264,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137a2.c",
-      "sha256": "80b05824ba7ad4b10cd5e64a3cc34f9e1c4a793e6f2a9d91606b19bd5b6bce9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2eb1b1ba683ad6e4450e530ca9f720cfe080c06451586965d7820899f3bb0725",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x137ca",
@@ -267,9 +275,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137ca.c",
-      "sha256": "9149e7dc963131c8132128b5d8b7e8029736b5bf0546685f115fd41b6441d2f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfae3e8235cec953c54cb3d981c8894d3552e4f631b560f0e0101746c35d8568",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x137f4",
@@ -277,9 +286,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137f4.c",
-      "sha256": "8589e79e61be8ca08b27378ec25abff16295a6236268a5c801bfa8254f1c2ea0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f557953ce2779c5c5ad0b2999f99862c2191138530ac05f6518781639f20c93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1381e",
@@ -287,9 +297,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1381e.c",
-      "sha256": "7a3215a52bd870e13060b5dff4c9113796bf02fc1c869253eadcbbd76e9bf05d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8808ff0b58b68fd356cc2d4afc1b5fca04b92530daacae146d963245419f9a77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13848",
@@ -297,9 +308,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13848.c",
-      "sha256": "3b90e728d034ccc9f07722b9f8a7aaf32968dbe86b0ef82e431a29a426250cd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6230c87f6eca6026cdb1a75f2e85ba9e704bd9f83aa30e282d83b27575354d32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、strncpy；根据条件分支处理"
     },
     {
       "address": "0x1387e",
@@ -307,9 +319,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1387e.c",
-      "sha256": "57b42d8b9b50774149f71f39a8c8afcf6da764c271338094c818d2ab1bac5b74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e0016526acce50a91bb1425b65a0a052454136f8f2e918eddf3508f65591dde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x138aa",
@@ -317,9 +330,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138aa.c",
-      "sha256": "d1c32b2c97fbbf5c0b11678afc17f1c8d3cc3b765d4fcffe26078f6ee52a807b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1d89fec774990f1e55d74333b3cfc4bc8686ffbd6edda9135dcd54f25f99e2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x138e2",
@@ -327,9 +341,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138e2.c",
-      "sha256": "4423a00d7d278551e42f68e9791c2a13ff314d113a088d41bc0583c843973cbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "489fe750d978fbd973024264132455e4e0fa51fa3ce5f5204b7e7b876ea48a79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1390c",
@@ -337,9 +352,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1390c.c",
-      "sha256": "2b0d5b71f72de9b932d2fa56a30413cd4c2ab12cb8e2f5ddd30424ce2e13923b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "370fb7972a8144e0c0f589789798c192ec4694db8b06d62746e42ad58ba36675",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13934",
@@ -347,9 +363,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13934.c",
-      "sha256": "5d6ca55cf94b54b13d745849dc1771335ebd4dc3a800877c64c57681c38aebb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df38b1da4e3d148c006b8099967c4b67c6b2029f89f0b444ad6eca926db2f86b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13962",
@@ -357,9 +374,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13962.c",
-      "sha256": "d8e0d3c493adf7f8b7517c2db26136a75fde6ea0b5aefff0278c9b8ea033a5ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7693006ef87df48dd4966f551d7ab386f1366690febbd5807ecf89093b43dbb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、IPC_FunctionCall、memcpy；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x139dc",
@@ -367,9 +385,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139dc.c",
-      "sha256": "4e37de07ca285fb213bb2a16e970e2c8708bf11f98273d4a19a78ee00f472955",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45171823bf32d1dbea6b6a220cd39dfdffc760a87d4a859075c4b372614de649",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13a14",
@@ -377,9 +396,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a14.c",
-      "sha256": "8b9562ba168982bb3b53839e1eab6b89dbbbf3ceddb3acce05b264d9a3c5af7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7ed407e262e02caf4accdd235a32d108e26fc8b31b13a596c3a47234540a5426",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13a4c",
@@ -387,9 +407,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a4c.c",
-      "sha256": "c97fad1033ea108cc1d2779adff24af6023339341f284c0c5053c5e8e3f704d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3830aa1ea0a5c8daafb29e48d7add1446c96fcc5687333e8b62a93eb665ff10b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13a84",
@@ -397,9 +418,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a84.c",
-      "sha256": "1c2b2814e6f782faaa2eee0832ff9ae1feb47894145190aff9cf4f1b087d63dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6667afac0f91a4b1a1f1fccc77059f7146a7c0e36a06d7d8eeab5dc1a022cc73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13abc",
@@ -407,9 +429,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13abc.c",
-      "sha256": "8d5c90be6714a636efc97467a9957c933a5f6fad6f2c0c8a071537a988760aa7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc91c6c8306ff2d55fd369dbb3f47fda63f713a915bea5e7539e3df6d6253719",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13ae4",
@@ -417,9 +440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ae4.c",
-      "sha256": "41f0013b5119eb7f60e22f970ab8f7f7891e61e2608f7be72b65906172fff4d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23a6f3ae3e0f32fd5759b3a72c6b5c2cb88aff40982fb19ece81407a76f0807e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13b0c",
@@ -427,9 +451,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b0c.c",
-      "sha256": "b9e6d1ec1ead5f6f2febee5aa9fa0c3e31af10eac867eb91adb17b8eaabbc397",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d096d0ae6e1f5a3dc67571605cdb4e27033dbaa82870e388aea3b39bfa4f454e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall_timeout；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13b60",
@@ -437,9 +462,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b60.c",
-      "sha256": "5f48d399517b9e10338d4cf9bd89aebdbe05cbde84944606bbc62179a63610af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32bfbc2b812cda3d47acdd42739fdb8545463b797feff27138cd1fd0e78c43da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall_timeout；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13b88",
@@ -447,9 +473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b88.c",
-      "sha256": "b700300ec26a46c7c811410b7a4059395d38361d9560363f0bec4cc53b4aee4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41e5dd1d4eefc8f0866ee519e14d00f27b0b1394d794d53aa90bb49233f60a93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13bb0",
@@ -457,9 +484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13bb0.c",
-      "sha256": "00695039f08308f2e0f3f59d2872c091b4c02be2ccb17ad2555fdc621c3d5bcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eed48002cf15cb773b362b8afd949737b6a6401c0dd904de32982ed3db56f593",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall_timeout；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13bd8",
@@ -467,9 +495,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13bd8.c",
-      "sha256": "ebeefb98aa522a711636a45e002310795a46d30e4ff5c44e83bfdd9dbc7fd29d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b017f84b9b50915af0ab3192c8cc0f5e7f0ce1e80f4ff4379fe9b30f73e40e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall_timeout、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13c18",
@@ -477,9 +506,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c18.c",
-      "sha256": "09433dd8a5ca8fa58ec2baf0505a3ff9d7a6c0119f767051bea80feed342dc0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "074b8bc07bc57fa49134e522c7e51626bb5ee7068ffb14c8db9cc6beb6c5901a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13c4c",
@@ -487,9 +517,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c4c.c",
-      "sha256": "98f6e4c12a69f6051deacc599ec2396d1f437c01600e2ae44f7231e5c5afa58e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9517d0afcf30869d6d540796f700b03286d66ef3b945c26696d3baf6de17473b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13c8c",
@@ -497,9 +528,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c8c.c",
-      "sha256": "f85cfb512cce4e001b7653e9d13c91ab4042e1f620f858b514a5a774ae6780ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbcaba2745eb4ef3fd07693f8ff921d2e14a81d85361f4b35fd2da443835861d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13cc4",
@@ -507,9 +539,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13cc4.c",
-      "sha256": "c3fb12e82133aa3c35b1d09e73816f4f58dbe96cd962ea87409684dcca89a917",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49fb416030046bca151f717768c80869f80aa238f1dc79d1972ad14c813de119",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13cfc",
@@ -517,9 +550,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13cfc.c",
-      "sha256": "42bb17bb4794eafeaa5b38445d46550068f7d3212a3af4a9892142ab453c3d6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c67267e5cfb67577eb85bbea33b26abdb5fe4be7dc48ad2dffcef9fe5332c715",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13d3a",
@@ -527,9 +561,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d3a.c",
-      "sha256": "3a4bea221a466a9ff19ae34c0e904916185a5455a84994499ba357923db9ba51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a21a82ffbd2aec05bd4a7e72f3a9ff2e97d7140c0b567fc6aca4336381d31bda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13d72",
@@ -537,9 +572,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d72.c",
-      "sha256": "318eba756aed9a3ef4288d5d1752312ff976625efb694a68224d77a40a1aee42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15cec2fb346a8f6d9c214c0c0b09b6c7d71e2a1972f877bc540ad792441ab954",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13daa",
@@ -547,9 +583,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13daa.c",
-      "sha256": "af0e12aff25cc031834a26b2b34ea9cd8bbb2198ccd99635e23d91ac354ad7e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "341d29455fda0e057cdd351238450a848f9fd4371fff3fa71542f9c0b780a6ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13de2",
@@ -557,9 +594,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13de2.c",
-      "sha256": "11fbf2c446539492228422fec0b61474068f183ba76fe052e1544c7cb97ce4dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e4ca7696a0fb96bcfabfaebdb2538a535257f15dbe7e8acad0b4de1d53d30ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13e20",
@@ -567,9 +605,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e20.c",
-      "sha256": "726fbedfc0405d51e8cebb98d0c8649117438edd6da4112a1707abc1739f2e8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3bcab4bf580d3097128cfb59a7eda562282296b959ca0a64437c0a98b289c576",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13e58",
@@ -577,9 +616,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e58.c",
-      "sha256": "756b04dd8a604bfe76e030d1dc1eba3ee87a8d191fc108b35d2e18546c7eb7d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cabba44eccb47b281a008bc8d0a214e2ef2c4e55d06fecd6bff3b32af4ea25a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13e90",
@@ -587,9 +627,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e90.c",
-      "sha256": "8b9accc4983d3d21206a9e7459116271cd242ea778f09c69b4bc8d86498e8a50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3e96a7900e30d84a1e5a88b634ad9b9c51606a53cfbc43e2f96146c01ef2ffa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13ec8",
@@ -597,9 +638,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ec8.c",
-      "sha256": "0ff9f26926218bd1551cc3fa3b47352811729b52a10b31fe6cc7c4620bd3dc35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "221a5329b769858a60b43a9281462afb817e8d52923efe167e057b1d1e7dca0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f0a",
@@ -607,9 +649,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13f0a.c",
-      "sha256": "2b2596c7f22a097ca973e9b7ff6a959c8c44a2af4249ed3427ab1a999ba02ebd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "844a929c0bb3d252ce3fd632c3483edd72e4985dbdd6f1cd786458a147d20c9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f42",
@@ -617,9 +660,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13f42.c",
-      "sha256": "4b8fc523408bc9a979415b38ef5e8725b84775f0d0f3cc0bf79dc66844a8019b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "008b40cc5433fe6b611f26a33329e5ac5c7a77b1e888d6f943e4eb34bb21d01e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13f86",
@@ -627,9 +671,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13f86.c",
-      "sha256": "ad7ce84dd9e346b5483ac275eecab247faa9ecf3335e6a936093ebaee1c58fb6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91f0d06300e3cba478b3e1739740b8f6f17b8029e9f36ec049628b81113d051f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13fce",
@@ -637,9 +682,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13fce.c",
-      "sha256": "43d851faf1512d4187d3edd35769d8ea02e0bf36a2f90bc6947f9f0d4a4caa8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d2e74b714197f93d3eacb8044536ac93176fdb1de1d1a502da80adfd16b1aa0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14006",
@@ -647,9 +693,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14006.c",
-      "sha256": "6abb0f9f22cc6be55684402d94d961c806cbd17f2fdeea1a177436a30da23225",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2870d506c89e1047dadd903ab6b1b5deecf411f6a4cced0a26fd3c5c82da52b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1403e",
@@ -657,9 +704,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1403e.c",
-      "sha256": "9ab1711fcf7919989adc1eae71ae64b79731425e7b205a33f4f357f4c5796060",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "366caa3dfb56d24423afd6a6a057fa1fffc7a833c561c6c8e81b97b6e6cdcc53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14082",
@@ -667,9 +715,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14082.c",
-      "sha256": "f56cbeb7e801ae8235b87c9aad9a8f403207be4c3fd0c7581897f2443b5abe9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1129a8ec04cab3a2c98c57aadb0c10f21d8cf9a8c927861b293896743e5b80cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x140bc",
@@ -677,9 +726,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x140bc.c",
-      "sha256": "387d4a91294d662cb91af4515d20ad1d9d918214e111ec16c2f178b0466c4fdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3bcc685c7133f2477b0d1aa702a360fc84ffa6c03d423493b43895f71a2cc7f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x140ec",
@@ -687,9 +737,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x140ec.c",
-      "sha256": "0ce6644141f8daafb748e9c394b1a7e9199bdd44d6b4e7a2c35acc20be3a427b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c1668293a038cdca888d14a1f748909515a063c523750e013b1164554505268",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14124",
@@ -697,9 +748,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14124.c",
-      "sha256": "924e3a6ae7b148476239da42849c490e709f304f81d74c581b4edbb70dc8b4a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7f489f9a711bf2e37df09321bacde253ed32223bc77b0193e4ad6eb246b9dad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1415c",
@@ -707,9 +759,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1415c.c",
-      "sha256": "048f994fbb9acd19ad8be587bd66536b50c42c9674d045a4f0bf50ac8f82367a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d4671757ae5ea07f220633a54f9fa647ef8e58d504d88c636f56d732626d55d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x141a2",
@@ -717,9 +770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x141a2.c",
-      "sha256": "cd6350496a45be939c39f5699b087f1386fef0ddda4419f171ac43f7da00b06f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "827ab9756094cfe1ba49e3ad9ca1389d6d6e08b09ab68610c7c4746005232241",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x141da",
@@ -727,9 +781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x141da.c",
-      "sha256": "0b946c60530713f4dca8a424474cf68c6f768d2f1c93265904690d48df4e78c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "966a394aac19678a3e00ce93cdde315b9b9cf18a37c9a131355c9391390411c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14212",
@@ -737,9 +792,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14212.c",
-      "sha256": "5d706d14a7c09569765a2c37cb890a6954df6e39acf7f98eb24e89c5d8ea95f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "730e646c72c59a6c3b6bf51645e828aed8390316118426e178ac34b06c37d595",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1424a",
@@ -747,9 +803,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1424a.c",
-      "sha256": "2a63a1ce50353077eaf561a56cc9d152209775ff7fb2746f5ad0eae78b209fba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2cb691525e8b299a5fee1c98c25a1cfe6639d61f389655b413084034b0bcbf5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14282",
@@ -757,9 +814,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14282.c",
-      "sha256": "3c9182e7adcaf985418eeef1ac32bdc71a042e8a18b6ff56fbf3926c890f9c7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35466964e563d0678d5002e91041a3d6993c64ff1224176ab5f68f120b8b7c3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x142ba",
@@ -767,9 +825,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x142ba.c",
-      "sha256": "c3fe7598f8e3c1d96e2e69ed49d9b9cb849bd8967ef68b670838053be578c254",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45f2c4a5b30477e9e7b30afba819962ddf797dc4bb3419a18beb4802b944e76a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x142f2",
@@ -777,9 +836,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x142f2.c",
-      "sha256": "23f4fd525414a6b6781b5875073a8320af8d9170d0a2a4902a92006a50f7b24e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1ddd1f754253b702aba139fd81c5650488221900170bd9b836b6baa342ba294",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1432a",
@@ -787,9 +847,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1432a.c",
-      "sha256": "bf3271aea7c861b0a2a7191bcf3855a2c3ccfeedebf419fe397192bec08d15c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "39013a7cc4381c357105eda68defc3ef0c26800378def21eb0400a66030428cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、IPC_FunctionCall、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1436c",
@@ -797,9 +858,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1436c.c",
-      "sha256": "bc9bba929d09b986bed455fc8952bf601a42c08c1dcba656b1e490373d2bc27f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1fe563fb74a43ba4776d3de2f9697ce3d9abbfaac6838d99263634fcfe90e44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x143a6",
@@ -807,9 +869,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x143a6.c",
-      "sha256": "61a18e0a3f7854f78bec01f504f7ff7961041234b540da87a5f4e8cc705e5b39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6afd62964081101a1d858a12ea116d5ef218576e799669c84ce0ef857ffac066",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x143e0",
@@ -817,9 +880,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x143e0.c",
-      "sha256": "b43b1292f5449c3257d1244a9bb67e7987c6fab9ecb58f5414d0fa38a1f2cbaa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8eb42798592cd080041aeab73f38a24dda67d302c033c518fe77e1b235f8c19f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x14430",
@@ -827,9 +891,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14430.c",
-      "sha256": "d6912b3cf6cb06cffc31683e91eed61925f0d75db708859977821f893cdf9a6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63e6befb3c441284365a0216a4b969b1d68a2bb9e272a04215d50f97456226c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x14480",
@@ -837,9 +902,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14480.c",
-      "sha256": "e36634bea29baeabe9337f2e7d66a1b7333a9f9fd037b6e543d5bf6b892816f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b884f5d7dfaf4e131a4e4503d83109bfcdfacb93d34ca1198167e356a906fac9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x144b8",
@@ -847,9 +913,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x144b8.c",
-      "sha256": "4d626fd3efb8536338eefd697ceb9885282b2d28d70e1449f5c16b3a34550bca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07d0c4baf921298cb06ca4143ac9fd43673705456ba827c2eed76227b78f0db0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x144f0",
@@ -857,9 +924,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x144f0.c",
-      "sha256": "954299407f5608a02006821c15dd1c938c26b7d8603503ecddcd52c8036a1dc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51b2090d8e8cb128172198cce1c93d3634cee33cb07fd764c18a0d0fef9c32fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14538",
@@ -867,9 +935,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14538.c",
-      "sha256": "3c203a70687b5e79bdab33522c7b2c2959913c461d0f43c98eb752c776b4141b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0acd2fbb527c45366c5fc4805b5543c278fc1ad124870565b51bdec114d66857",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14570",
@@ -877,9 +946,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14570.c",
-      "sha256": "5db0cef9da55218ad5f5468eb42b95f9b7ef3f328dc0ca442f7a667e618fdff9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "848948ef5f5f467b5ffb9bc5bb8a7b686140ef7f7df5a80e0e23f38171d13d0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x145a8",
@@ -887,9 +957,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x145a8.c",
-      "sha256": "e47eb71ac550aa643dd078c45653ec7033d40b01102562fb6be45c1f92a3e903",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16403172016163dc9396563e72ef414f7dcc3379567567a24316ea7fa56f96ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x145e0",
@@ -897,9 +968,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x145e0.c",
-      "sha256": "4e2e9eebeaaf88145fc402a7f4397c3b922749e5468500d68f05add52f89953d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3813c5a5096ab16292840650403fcd259bbf547cf397db45a1c5102a794c21f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14610",
@@ -907,9 +979,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14610.c",
-      "sha256": "6e3626155ff92c17b040e8aa0085c1bfc2359b9891e72dc258291005a7393a75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1b9e20933d70fa5a7e2df635c6382e93125ded02604afae504ffcd8247abecc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14640",
@@ -917,9 +990,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14640.c",
-      "sha256": "e3034591d7df94d429a56350a59ebb1158be382993d993176cb9df153994f616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f91f25424b33667d68bf0f4be81e18120c1652967d17a4623ab59d94d35a7d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14670",
@@ -927,9 +1001,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14670.c",
-      "sha256": "2150a57e5ffc14651affe91c0aaa58c6e1120277c72f928a69fc561f6f0319f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a3b8ee6350053f0214c021c73d025c383bbe1e4e96f7eed305444b1b680532b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x146a0",
@@ -937,9 +1012,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x146a0.c",
-      "sha256": "cd692ba01dcb4b8c8c0816fdd60a84b431a80cf768c0cac86a1c5a80044d5b0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee5a5269815fd7a12c0afd7107d83b206b08107cdfc1a7ae98b956101d6e8273",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x146d0",
@@ -947,9 +1023,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x146d0.c",
-      "sha256": "f0ace93f305fd3646945b28d02d273357c5ffd1569a58c3520b76587e1cbc50e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43c288dc8032708e82997e14077bb53dfafb6fbea504176f2647ce607c6b9feb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14700",
@@ -957,9 +1034,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14700.c",
-      "sha256": "5095b9498bfdceaa28c70648fd492b62f688df118bf3b42c0f374dc3d62408ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee564db3af4a9ece76a3093947672c1bd253e28a3f8f55931e88fd69dbaebd70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14730",
@@ -967,9 +1045,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14730.c",
-      "sha256": "a57c578e265bd6df93e570f31c347723c247cecec1c71290bb25297dc694fd67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b14e510fcf44ce265eae495e5658105c8fc67c8ec4faf2716172eda21b710ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14760",
@@ -977,9 +1056,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14760.c",
-      "sha256": "14bf7ebb32d66c4af5d89f2884dd79ff4b905e4d247dba428894c86770a2d0e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f440b3623df39fe1ad3e0fa2447cf71fb96dcbd841f2e6b7b50e5b567ce3436",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14790",
@@ -987,9 +1067,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14790.c",
-      "sha256": "c2c03236d786bbd477c27c8f7260795debaae16a60beb655a16cb4a60c97fa3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a86617b56eee4a8350999d4802f2b29b5765aed82df269973746d5b9097bd576",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x147c0",
@@ -997,9 +1078,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147c0.c",
-      "sha256": "b7b0740233950220aa129cdecb19f1a12235fbe55f776d754596ab354d96b19d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aca2419182b23889664b84615e0709d82c9c6a794d12b83d69ea80b523f02582",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x147f0",
@@ -1007,9 +1089,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147f0.c",
-      "sha256": "7093e3a4e641e55ae7fbb76d79c1f566f46938956f0dd52f28de2b06f6d27f7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d34d8e3b27ba410de3d6fe9ffc693272bb5f997f3e004c1d1b7867e2cee3a728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14820",
@@ -1017,9 +1100,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14820.c",
-      "sha256": "c1191b3a1558c270d99741eff9d23f6ffd6fc013ed164a17154ccf1603d0b17b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c2531e236bd7b9bf6aa5f42b37ad80c7efc8db4976f0c5d29f7f1049f2372e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14850",
@@ -1027,9 +1111,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14850.c",
-      "sha256": "f43fb10783a1603f9307d04153f36464c51aefc3631b7d33f18dd9f8bf84a758",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18c7f1a72451ca441808fad1f1546e80446f519367785878ae149dcf1b48e4bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、__android_log_print、strcpy、IPC_FunctionCall；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x148c0",
@@ -1037,9 +1122,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148c0.c",
-      "sha256": "5d5368ebea49fa5e1442e94ae6bd15313403ee9379c8b6a895a74e6260e13956",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c7e70f87bfa2e9fc4a3f68830946dc99a1e97d62c17a76f9c6cca0e949953f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x148e8",
@@ -1047,9 +1133,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148e8.c",
-      "sha256": "d2bd6f751f5a035a7900ea50de44fb6a12bf24c9c6b03a6575a01a350441e203",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5c25702ff85a6c24a9bf6c6fadf7e54528f6d8fddccb0b44528da33e116e4fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14910",
@@ -1057,9 +1144,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14910.c",
-      "sha256": "d5214d096f8ba166626efba45bc6a2ea6c8b84ad2003106a85322aa75d3b6b27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77ff8077170145d481d5b677c9bdae0a05793424b227783ec1fc7065f6033e87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14948",
@@ -1067,9 +1155,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14948.c",
-      "sha256": "e4d31b565075631c1db2f6abb91b1177df1b0ba53d446901a76317d878f27de2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfd9aafc3d2ae3dc2d5fecfe644d36820eddb53c2e55312067619ae84a96ddfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14972",
@@ -1077,9 +1166,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14972.c",
-      "sha256": "e8947a36402aeb275194237dc694c515882f6b2d59926232c42011824f44f797",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6539b5508fcf3e3dfa3dd6c5d36665fd70442d0441a9fc43366e30cc8578a9fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1499c",
@@ -1087,9 +1177,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1499c.c",
-      "sha256": "23bc703ba5b9a2b071c45f3f7dba3e79c457a69e2954ae2c50726babf4a39bc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52531683a529b99a19241653a1b413ecfb4a8797ab0d04856db99d6fa87194bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x149cc",
@@ -1097,9 +1188,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x149cc.c",
-      "sha256": "d3847d2d868bfe4c5d258e177e5bbb2880b9ce6b2549cfb8e24a8c598810bd2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1f2d9b1ab81538bea78779e3a712a2ee245a24aa26e207691ad44e154f368eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14a06",
@@ -1107,9 +1199,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a06.c",
-      "sha256": "759871d980360e535221275e0a96719c6be85b1223295f97ba204fcbb2503678",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de0c6914fbb99eafb971c68633a151461701b8fed4aaf9555cd4ca624c099c47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14a3e",
@@ -1117,9 +1210,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a3e.c",
-      "sha256": "7a28d799d68f811126f0a8a1ab6f3886b0f2a0b530c73342331448a13db4e0bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe6e39e9b3872703e709866fea19c93f1596dd39f39091b4848037ba909603bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14a74",
@@ -1127,9 +1221,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a74.c",
-      "sha256": "5b8e3d136bec08be0c732da31a13cb68f3ced9813c110f92318d26600af41044",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7d61fe228762f69c4943836b8bc56af9163c7a172c15b70c8e2a41f99fa8590",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14a9c",
@@ -1137,9 +1232,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a9c.c",
-      "sha256": "6a6907eb1802ad3251b0b63b1597e6cffa1af178787594903afb2e3544643ea7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08ea1de5820be82cee7135172496290dfde034e9263f1870dc16efa77813cec8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、memcpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14ae2",
@@ -1147,9 +1243,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ae2.c",
-      "sha256": "72b460411cfbf2e8572386ac0e4a50c9bca150a83a05ebabc22fe40a39b9f51f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80f71d8b14ffebe0b477c98411a7047701e3d054ec377395d898aa71e9bd0772",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14b0a",
@@ -1157,9 +1254,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b0a.c",
-      "sha256": "0dd3da0c39357a2d07beedd6aeab622a322bb8188a2a70b82a914e50d92310a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e03de220ca90305f3f74931edfd3e4dc693ae1e8e82913fa7e9a2bffcb6772f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14b36",
@@ -1167,9 +1265,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b36.c",
-      "sha256": "f852fde8363d30d19153abdbc2761583c4a5259f52754751e11ce1baf85cb92e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "994900f3b12cbc60438065b4a1eeece219836be332a883450e08d6592e8cf1c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14b5e",
@@ -1177,9 +1276,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b5e.c",
-      "sha256": "e4972652f13b6bde442f2d2ad5770b431770bf4fb81030effbcb7fdd77923a66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1823b41f793d46f03a05ccc493a1f0d3e619b599e433880eca2966ec873a848f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14b96",
@@ -1187,9 +1287,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b96.c",
-      "sha256": "8fa11b832d8df2315d5ca47cc111a21b255533fa4cac40f6d744fc9248530327",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52bb5a9e711b684c71bee00e6a09fd09740a0b7ffd2cbc0530417a4470a430ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14bce",
@@ -1197,9 +1298,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14bce.c",
-      "sha256": "f47f5fb49c39f418a9c50742f2f0f0b2a2a55aba2da84b8d3d9acd2596ed8f0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21a54e290168d8ad331ff2e6c7092f4307cbbb40474569582f4f69157bbf1fa9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c06",
@@ -1207,9 +1309,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c06.c",
-      "sha256": "7c9734d5425c188aaf9f49ea041364d3e05aac440a1334cf905a2b1604e5ce49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31565c96bdbd867c40913dc87a519e14caaa6ee5ed7c7513715bf5d4ae0a9eac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c3e",
@@ -1217,9 +1320,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c3e.c",
-      "sha256": "21c63fc7cd0cb1d54358a9021ec95a8462d04f068eb48c15b7d7b9b09e5d5103",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8d0f349439352b0d179e5a12b445e514bc39948019b28a7c59b974613b95e15",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c7c",
@@ -1227,9 +1331,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c7c.c",
-      "sha256": "7a9991b13aa9495c1c2f874ecda226fb928eed5e60afa6b0fbeb0a0eb3cd0e93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a384c42d6a675d921737ce71f4129c678ddb7fc2cbf6eb452cf5f8653def55f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14cb4",
@@ -1237,9 +1342,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14cb4.c",
-      "sha256": "060bf3755550ae3985f88a844f06ba11e1ac4df072551196f42d07333eeeec59",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "344090ab0363b6c37daf6a3eabf4e0f638e62db8ca7c00e4b2739cd59580e2ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14cec",
@@ -1247,9 +1353,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14cec.c",
-      "sha256": "1fe269d8dd54e7d4807756d3d812660242f0e2da9ce5c3a21226e558c4ba9b3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e07697a11f098c25c095304884a5a8f7278bef6af3f3289be6752d45220cf92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14d24",
@@ -1257,9 +1364,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d24.c",
-      "sha256": "337e7236f0538191a3cb00820225eb18ccdc75275b133bd3bfa8b7b6a4c1fdbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a3274a712398b86e5bf6a1f8225ca744f31f0ed514593579a02400bedb36a7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14d5c",
@@ -1267,9 +1375,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d5c.c",
-      "sha256": "2a9129eb8d26cb64037095d7f2988adeace17bbc6945e4f0a14db6bf5e75dea5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3f256b3f02dfe7b8bf31d1d50609eaffc66c27f0b5efdba11046d8656dbb09d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14d94",
@@ -1277,9 +1386,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d94.c",
-      "sha256": "57dea98ae4cc8f11d7fff735c065fc2e1bf39d1bfba1193c1aa834d0ebf91020",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09689351063ef8e1f9f7bea1ae8095c166e83230a302b48398c1d6adc9517e3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14dcc",
@@ -1287,9 +1397,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14dcc.c",
-      "sha256": "1884c37dfcda5f111fc3eb978c5ca74c7e52257e1c09b0e008b523e27b896418",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21a799fca94902ec0b3f3dd214cb5342f93848401d480222d0387ada58c384d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14df6",
@@ -1297,9 +1408,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14df6.c",
-      "sha256": "96f08105f4b81df548d9ed39485d97f239647908ff99ebb761a8e82af38d542c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "483c9f6d136becb946c42390e3b95a1758456c77cef3484706c6423edf48b1b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14e2e",
@@ -1307,9 +1419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e2e.c",
-      "sha256": "dd9644f49fc9be4b9fe8ab7f09229a5bb47d05f2c526600abf9a481069ef183a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a92ccbed3c15668ae8ff8ab930b4714e57501cba80da84b8ad724a30d893ff65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14e74",
@@ -1317,9 +1430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e74.c",
-      "sha256": "84201900e59eec35b5333c7b94d990f457e84705119d91a6db5733d8d73ea5fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b87c656ca4e061252d90f5d08cb4b9ff332e42380ff9cfdd315685a4718dd86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、memcpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14ec8",
@@ -1327,9 +1441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ec8.c",
-      "sha256": "7066be291b6cd75a72142ba5c1906294dc00b99f906b948cf44e37aab01e9e87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d1cd54d778d8e9023d0f99bcbcf3325564b602619579171e7075b6189cc091d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x14f18",
@@ -1337,9 +1452,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f18.c",
-      "sha256": "8ee0431ca342b2d7cc7c2d7000ccfe1f369ca451c8e5ce51e6f232ff77212ceb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43408fe2d58b2640a30c4b462e658f412c222e42edf67c20672d5f25392666e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x14f68",
@@ -1347,9 +1463,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f68.c",
-      "sha256": "402d424d6226dccd218d1ab3858ca518c598592cd68be5ec62bb5532d6d4548c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0359d6f4a3d0e3273833cf01750a28a8845b27118a78320dc84d3f373dd580e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、IPC_FunctionCall、memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14fce",
@@ -1357,9 +1474,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14fce.c",
-      "sha256": "2fa12369b7cdb0d4c13053fe72d479e72300746f02171f01e0d0e3d363e3d666",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76fb38492c1b976b992bc7b072c94f2adb558da59c057944af88e166102e5e14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15008",
@@ -1367,9 +1485,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15008.c",
-      "sha256": "ec660e65705318f57632e0cb2b13be8dcc3db6116ffd3872cdd67be393f54102",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b85169c0f0caacccf572f2bb69f079c604c7aa4632708e5f44aa6a15e304775",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15038",
@@ -1377,9 +1496,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15038.c",
-      "sha256": "edab27d0eecf822c8de80a0c98c6c1af04188e26cea1a638a49e861d8e2ee48c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21441e556d32eee265d89fb21c8959b298c6898dcec3c65b7690e2dceb682132",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15068",
@@ -1387,9 +1507,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15068.c",
-      "sha256": "ee02f95a9729327dbc7eabeea7758ea700e18c297d4c3d2aa667a5bda6a121b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa3a4d5249186f9bfc43f8c6936cfa7be388cf6d3792cbd919006418f1477fd8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15098",
@@ -1397,9 +1518,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15098.c",
-      "sha256": "2a5d0560ee16537579ac9d505c42f8f7ebab38de94e1564f58b392570429dced",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e27e9575c18896a0d9c67d4efeea89ae64ec0e71105c01fe97096b2bd1e1b23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x150c0",
@@ -1407,9 +1529,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x150c0.c",
-      "sha256": "c7c20c88e3b82c59fa71c1e61ad44d8a12ae0418b2a439afcd0fa535b1dc0afd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "704d96d351eb032df8d5b6185572c6e67745a2a76a74130b565263f563c3acc3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x150e8",
@@ -1417,9 +1540,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x150e8.c",
-      "sha256": "1aaccdefc8bda27d897e36c4dfbba4abf782ee83ca9b2208e4aeba7aaed18cbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e4010ad302f02ca746dc61108f91055ff6493654f34c08276f4f19d9e487956",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15110",
@@ -1427,9 +1551,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15110.c",
-      "sha256": "06862f945963a2ad3dd47fd48a849498beda8ddbe7e37dd301ee0f6b9ff1da23",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d62b1da6d04f3a285588ae908538d6efdbd169400735481a23a740df32401b9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15138",
@@ -1437,9 +1562,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15138.c",
-      "sha256": "58eeabdbbc1885fb7753cff773b978994cf2fe08963485cffb8ec42fe5d2a491",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0a854a66a255caed098a9953015f25ef0cff022e5a06dca2b68b53f50d8b79f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15170",
@@ -1447,9 +1573,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15170.c",
-      "sha256": "5c6331109c1d6153c93c712454396b4277cd0beb0ee6cba159a443fc1402d366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d24bb2edba1b77cb09a2a25bb74d01646301e3bdc1b6eaa1184cef1b35ef334",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15198",
@@ -1457,9 +1584,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15198.c",
-      "sha256": "7e487a20da0c3782ccf3330bce1510231804580a4d0ff634be92e84af8b76b86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98803c0012ad71347f85df768869857fa51c9f10ce35daf137a1dcf2bc03ca77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x151c0",
@@ -1467,9 +1595,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x151c0.c",
-      "sha256": "94d71fa5bdc9d04cf53febd3a1a30b0a8d6c840fba582215ede4a33e3de13076",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b57dbfc54852541aad4f27c8c276a6dcef57ef90277022521a25fef187cd041",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15204",
@@ -1477,9 +1606,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15204.c",
-      "sha256": "5729445e2d0eea9eaeb2c6c1cb09a0e14a435b36f8faefb86c26023fa72500fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7def72a60e31039188438821ecb1bfb2403cfee7744801c8fbd4e8e205a9898c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1523c",
@@ -1487,9 +1617,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1523c.c",
-      "sha256": "0483991d2639a2742ed649bcb9e8ecb2f85ce7c7c00c4c5cbd43dabfa670617f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a8f395f90ccd9a49ba85f3dcf669f1c12d50de81f331c608ae5ea5c21b886f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15266",
@@ -1497,9 +1628,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15266.c",
-      "sha256": "7e661c32ad70b0806a6697f01e7c95f544f68d3ca489d46d038b27b404b8bbbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "479a73cbfa83f6843e41d4ae79572dd31dfd6ed394299a7855bb467ab3b5127f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15290",
@@ -1507,9 +1639,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15290.c",
-      "sha256": "0ccb587d3b3fc9ca348d12b72106744b01d2629a0833980219d7941defe17a2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6a1812df96c28552cd9c9983c1c17c088b156cd5e927d9890975d7a86415a40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、__android_log_print、strcpy、IPC_FunctionCall；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x15300",
@@ -1517,9 +1650,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15300.c",
-      "sha256": "067f7a114c45551ab24cc113e005a649e9ad818eb9e19dea8e5e4c6b4ac91e1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2af41af471c1956382c7c0b0f6fd0ce6318a88bdba04b02618d11e1f9e1e8279",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15338",
@@ -1527,9 +1661,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15338.c",
-      "sha256": "ef0f62b798b59338401a38947873cb23461351e7fbea582febe0793a434b75fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3f97f7c6a3a670884422b2f2cc1337a67f3f6f9344c6161984d053e203da975",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1536c",
@@ -1537,9 +1672,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1536c.c",
-      "sha256": "eb13730ffef20d574749f1a9bcda763cd3202f9a9eaf9d68ae799dd7b2fde6fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c79be55d8c1167423dc541a165e182286091eddd2e1973ddb5737e7bd1477054",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15394",
@@ -1547,9 +1683,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15394.c",
-      "sha256": "58349b747055a2d103d53fbf9317c64fba80782e8823b7000fc735a397081174",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42689dce8aa108dbf5d5006747db25cb4bc73ec11c9c1bb7278e261e3d987a49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、memcpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x153da",
@@ -1557,9 +1694,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x153da.c",
-      "sha256": "ad63508e085e7240e16bead90e08c158fa6609b8115892be2fbb41ee4465f051",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "055ddc4f0277b49b53829f90941f712e63455e044725a94ddda7c030790f5be1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15402",
@@ -1567,9 +1705,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15402.c",
-      "sha256": "88ac23a72c40db90ec4e1417a30525af5def28accf1877cacf29b82b2b90a6fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44245538be2f29cd56e248d853fb39d68bbd1858477969821d7bf22b5d4169eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15430",
@@ -1577,9 +1716,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15430.c",
-      "sha256": "6c77f6145f04c5a3f025be0f06230ae6de12aea2670cb3989e6c2547d5a49aa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a40ac8eb13f9b0a3bc0e791cbe70ce61e0abbf7724d6a65d55c7063f801f4a0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、__android_log_print、strcpy、IPC_FunctionCall；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x154a0",
@@ -1587,9 +1727,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x154a0.c",
-      "sha256": "47f1912ae6cebd1fd360783fa50d6a7e219bbc3ca8cdf2795e120ebd1c691159",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1efa0ce6b9e36d4bd14067e8d5919c008a2ed5de6e59a45b7cba52b427869e9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x154d8",
@@ -1597,9 +1738,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x154d8.c",
-      "sha256": "a67d0bb6ba55703f12c562fdb89b968cee33972a0c87d253f00c607f5de22175",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37efde268ece461ab1d3ec34466d958d45356c82a64d2fd1add5c9576568773b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15510",
@@ -1607,9 +1749,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15510.c",
-      "sha256": "a70cced988bedb91857c23d37fe7594f48b2b3371b6016e537f2e08cedbbe123",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da8f6b49ffe62ee1372464c7e7723a7e699ffe2f42446717b9c09089edc8cdaa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15548",
@@ -1617,9 +1760,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15548.c",
-      "sha256": "793323cb9e1c156074ea7f2139a207c27c400fb32b090d8cc88f3a2e96469be9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84439da8cfb7b1dc162a8cc3d72da8065e4425193a31e5b9e0fa73f208684c5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15580",
@@ -1627,9 +1771,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15580.c",
-      "sha256": "3799b79c2dc33161b4d6f36a16c6816f206b695edc01e64c1f610312679eba0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17c9f93b7186b9d86478173bd7dac109392f4ef2218941c3d061d69256d0c908",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x155b8",
@@ -1637,9 +1782,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x155b8.c",
-      "sha256": "ce9f1bfbee9af917df268e14c440488eb69fc1027ac0afffaca43dda7e2fb0c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2562512a63500481d3eeef468246fe0fce8d62d3c8142c68f86ecfaca048f10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x155f0",
@@ -1647,9 +1793,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x155f0.c",
-      "sha256": "fdecfabe34525f16bd0bd6c01d123611a643f47e7a55fa7e97e6ef1116163493",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2007c48f2b78335645747e531c14ea88fb89c7675cb2ab4809d5347089738055",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15628",
@@ -1657,9 +1804,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15628.c",
-      "sha256": "633a10014c2daab8d3cad0360d1e4f1fe2bdc16b5f2743d7a558f23d23fdc83a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f69fe63ef53470b6feaa176c695c4e7b3eb26d7a647454351ea423769456c489",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15660",
@@ -1667,9 +1815,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15660.c",
-      "sha256": "4ed072063c9a66a33ef84dffbb075642116f42a392c38ddc880bfe06890ee8cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c0e2b26892ff2ba3a8ae8086d78d0b04a1bab97190ca7468d0bb9e431bc99a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15698",
@@ -1677,9 +1826,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15698.c",
-      "sha256": "1ff1c38d8f627f3da79bbc2bf6a8c6a6dee310ec9917a7a600a97c3564ad7167",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a440ead406ac22884478f2df7cd6175a04381b2531751b9fefed0c649327925",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x156d0",
@@ -1687,9 +1837,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x156d0.c",
-      "sha256": "c8e52ad429141e99e7faf47122ab8e85a3b914ed98df7fe95fbaba653d016326",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a6b92a9fc6a00aaba81034f418867a070d27bde4c6dbd9c635a28ef7300bc47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15708",
@@ -1697,9 +1848,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15708.c",
-      "sha256": "ae7023c1bb1188986ac53d9dc316af31361b2f9b3b1f95f483f9c5c84b96a4a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6599cc749b05caccba4e72d475ffe568b561123af95146009bb51e839ae44828",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、IPC_FunctionCall、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15756",
@@ -1707,9 +1859,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15756.c",
-      "sha256": "5d3891b94310b2c34be1809107ba93b7b9caef0f65616cd3ad1a7ab3a285db5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbc80620c62c6125fb6f201192dc43907efe4230ad7c2c0d708403c0b8f73375",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、memcpy、IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x157ac",
@@ -1717,9 +1870,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x157ac.c",
-      "sha256": "a7d04a300829b546e6b9701308af5b2c09cb5ece8afad38c7799215dff2a58b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a950b56ff5343bfbdf57b5a3eaca5d22e5470a72e688b145f7517f42a9815821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x157fc",
@@ -1727,9 +1881,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x157fc.c",
-      "sha256": "490cbb6d44d2e220d734b7330716a3d6e8622f9364a326b840f853f941597106",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f436ed91d48a5b933fb38693d4d14537fa82bd18c0897d2c58f56d0fea086b97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall、__android_log_print；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x1584c",
@@ -1737,9 +1892,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1584c.c",
-      "sha256": "342bc71ee9aa83a7ccd5dca1959ca9d93dbc1f47a35ced0169a66417cbfa48c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9e1929ad642e3e3320bf6973371d35970ddb0b100c4618c6f9716f3a64d4aba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15884",
@@ -1747,9 +1903,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15884.c",
-      "sha256": "0d4d6787a105720764b64840046a9731bef4a7654c8daeb1443934682a1763c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c8593184ea87a7e0a8a82f17af431fe807500c68703bf2d0640cebdc7b10927",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x158cc",
@@ -1757,9 +1914,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x158cc.c",
-      "sha256": "5e7c7de609a54ed62b1cbf62165602dc7cba797ebadc70fd5108411b201582cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f26181f5fe09800941755b6457816f4ddb1c9c120b445fbafc7794b2536f326a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15904",
@@ -1767,9 +1925,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15904.c",
-      "sha256": "cbada6340c353387508d25fd2f97870c4b74224bb830efbd07bec945a3e7007c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8423c6a658cfd0a71e335b7f01bacad567d4807e483c44ee86b0214e73e830bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1593c",
@@ -1777,9 +1936,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1593c.c",
-      "sha256": "2bb0a92498b3719908846a21d0c2cf3ee8893b773ef15b97791b59bf69b3b23a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e232bce98039d62f497532867d7e09456f116812af1d1d48a29198d94e93281",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15974",
@@ -1787,9 +1947,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15974.c",
-      "sha256": "c3bd49ebf379843b081b1f730e87347779e854095f0ecdee1a30f15b569842ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4568a1f5e57e1e1e043de602a6a46f4da2884ba88df27323e4b66a95a8f33d33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1599e",
@@ -1797,9 +1958,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1599e.c",
-      "sha256": "f6c2a5645c51dc0addeca9c1f39f910b7d27a71aa4928ead603c988c5accd589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73a33193a30e9cb5a732e9a004bfdb2a3aff58fe0e37ebb09b11d57975dc6144",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x159d6",
@@ -1807,9 +1969,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x159d6.c",
-      "sha256": "c1ba0c0bf939856ccf77bbaab68197af7b51fb5061a201ba5b2e322fb9762687",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0ee8f51b310926a7dd43f775b43e7f8fd81c5dc91ed446a11baca62902c5168",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a0e",
@@ -1817,9 +1980,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a0e.c",
-      "sha256": "2e92157c99b40a6be9128a5269d8073657b372e7f7dd974a5a30fad4c79a8d66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e9e81bccd697a5fe6fe23a1a90d3d167bde8af601d149b42358bdb6265264cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a46",
@@ -1827,9 +1991,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a46.c",
-      "sha256": "9ebc9730a493f07ae5fa3bdc6952c076893e4b39d3512391b2040c68d11dbee8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0904d611ccc0b5d64894c63be0c47ff98da0efe8b58e0d62dda26afb26a5154d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a7e",
@@ -1837,9 +2002,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a7e.c",
-      "sha256": "ecc6441545de5fd177efdbae55dbdf7c6f7c926a2c34cd0cbe79b160faf2c60a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b3df7d28614412b5861db606399eda78bde3356404a567434118290568f1e58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15ab6",
@@ -1847,9 +2013,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ab6.c",
-      "sha256": "aa92656abbfc144a5936ceda6c277d12dbbe9e50fd555c000c828d2008649056",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2768f4d361d6a5e1194823c6bd5184d39aab24ffe210c86429236a15aa6a9c3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15aee",
@@ -1857,9 +2024,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15aee.c",
-      "sha256": "4ebcaefbcf7cee14cfe6e0a2a20326451fb696d38d7cfc977243c71bf54ca1db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b8e25f6323fa0c0c334ed63b79c2429e2c52003999617e851a5c6bb855a2f00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15b26",
@@ -1867,9 +2035,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b26.c",
-      "sha256": "db029c7146919c00d86247370e573a647f7e10fe47962dbaa70e8c64e8133fbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b074d379ced0016d116c6e05779857f045d95f99619ab2c05480484ecffbd2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15b60",
@@ -1877,9 +2046,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b60.c",
-      "sha256": "2fcaf7140b900965851b084c0e68964709210771449e9bface8a29371fab1e8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc581c6ac06bff5a810261496c8c083fdd6fa47f2bad132b448aec71091eab73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15b88",
@@ -1887,9 +2057,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b88.c",
-      "sha256": "64e1f040b3d3a3bc9e55bbcf2f4c12884b5cc7d38f4ba021c47dfb4b9ac47377",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acc0306491b6ca32855d8edc13483d5af1ea49ffee69a30d331f647f5be0c439",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15bbc",
@@ -1897,9 +2068,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15bbc.c",
-      "sha256": "92d76cce5deb272cff2bcc6ae8135fbc242f728a7887af83d6928a8ab4127b10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "676a944b128ac15e673e18d4b8f507634e3ec0001ad560e9e58b78c4fe8e92d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15be4",
@@ -1907,9 +2079,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15be4.c",
-      "sha256": "a31a0d0e60e6049b1f06fc077d6a1968bef70ada516cdd0811ede68797f0b10c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c47fd7260302ae7f92ba687ab455bd9a4a6fb8212d668a9bb371d353f76e7654",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15c0c",
@@ -1917,9 +2090,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c0c.c",
-      "sha256": "a6297d161349e339c80de51e81096d8f328b807740e986adb003f723549cbe09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75654f731f6df90a1af2c93e36c3e3fd2f8ecb610dc124417f25903274459a82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15c34",
@@ -1927,9 +2101,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c34.c",
-      "sha256": "66e8055071cadafc858b433f6022d0e7d1aabaa9769f3faf28200490f92ee9dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2d29955394bc84ac1a6e1caefb464fbb65ebaaf74500357e18429c3afed2fc7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15c64",
@@ -1937,9 +2112,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c64.c",
-      "sha256": "85226d95072a0c81d79f39ac1037b43c1173a45f1d9416ea3aee4fb28d1115e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6aaf28b008c37acdecec11523f1099fd25052e12e464d9662484172c4fb89177",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15ca4",
@@ -1947,9 +2123,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ca4.c",
-      "sha256": "d6742b20b69462053806a850bb477a8cc717fcfc1ee6c15db0a78a769befb9d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5445fd7411c23f2b511ba157275df77108a9961ecc1f5ff3b0817a9b4454e8b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15cdc",
@@ -1957,9 +2134,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15cdc.c",
-      "sha256": "aa5886914496a7e245d69266ee43ffb4e9349fb233cb1d45c8d6c2750cf56706",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6ec576cf1acf786dec543b5f61424d021f81c91bdfe22895db42ace6c183ae5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15d1e",
@@ -1967,9 +2145,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d1e.c",
-      "sha256": "9b6ad69163a23ab249ddea4b2bd510c8ba3d15108b37e27c2b6def20bb5b0624",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98ec2b61cd2479723ed87b05d3e7c71d311e2642c9c97a62035d589d4deae15b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15d56",
@@ -1977,9 +2156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d56.c",
-      "sha256": "7126a00762459d066b9d716eb9b5c758b5a08d8a27c3230c7e9a4e07c5c55e39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76697c7e986f264980461f8d360fce316c259b38b0a3429cddf653935179409c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15d8e",
@@ -1987,9 +2167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d8e.c",
-      "sha256": "1b7fe79a4caf4234dda66f3e2c9440da6ff24c0aa7a4b5cf2cac13ba362b04ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2eddc49faa42012262684e5d779d33ccee9db2dbe50f33feb4d47b25b9ed60d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15dc6",
@@ -1997,9 +2178,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15dc6.c",
-      "sha256": "ee4b100071df151a3dc89c1ae31c0b021b50ede32f1a5e23841eff859cf4c398",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9faae4c832a0c9a797043d1611dfc90db5a475e3ecd1cc319899c63b2311f3f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15dfe",
@@ -2007,9 +2189,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15dfe.c",
-      "sha256": "5105f61e41bac41b9c059647f44c5816d1e41ebbd7e496ed414d3f24d8e5af58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61f0d7adcf99c4c07894fe8a0190f7e295b17d49327ef75788ac17fc135d6920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15e36",
@@ -2017,9 +2200,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e36.c",
-      "sha256": "fdd32225562e2bf251d0e437e29c261f7f6e3aa90ef69a1212e3a7065d342369",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9a4911bba9a1c392fe2ffc1bc2ccfd26cc3471fda6bc703794f6d7572f1a78c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15e7a",
@@ -2027,9 +2211,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e7a.c",
-      "sha256": "93ba96a8346ba56023491af9b6c072c25b1f6e3d331551917e28fed8f611eb49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65c790d988a01cb7957ecfee2266e4a3e9662b9827377057cb41f4e34ea090d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15ec2",
@@ -2037,9 +2222,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ec2.c",
-      "sha256": "b721e34b3ae78cdcc5cf5aa433d5511eaa9cc17edbc5f507ea448b6fb6048c9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecd13d3612c8596f7e4211f42ea992569058573772342116aeca7d498eff6044",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15f0e",
@@ -2047,9 +2233,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f0e.c",
-      "sha256": "d22e81a8b97548588eac93669bd2dadd663245d9dbd8b59a7c4279dd19e902a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b91bd82476ac5b5ef754e912f1b223fe6fee4772fc6c73ab04f723fedc7253ff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15f56",
@@ -2057,9 +2244,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f56.c",
-      "sha256": "06c8c8e446b3cfb2fab4ed9cbefbf7d17a6f86b7bd6b4caa674bf3537822bf65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1a2ebefe6aa1f32a48b478e9f269e45778cf1ee12819a32a8195440d01f1508",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15f8e",
@@ -2067,9 +2255,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f8e.c",
-      "sha256": "05c3b9214110bcb1129147a79b1f7d308367701ad9f5abb7ecd75640d0dc32f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6d39b8c176d4bd3a674f349867941a45ceb5f2b9a7cba24612b622ef5c53301",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15fc6",
@@ -2077,9 +2266,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15fc6.c",
-      "sha256": "985523d4fc016618b289820921c59482841b04a337062144e1bd7972b1e66495",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15ed06dc0264d77f0eb46a953f2dad62fd5ac2d9e420fb556a432255832ec0a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1601a",
@@ -2087,9 +2277,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1601a.c",
-      "sha256": "169bf672cb4e57800b93ba9cc2b0e414680b64634bceb365870b290b1c3c94ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94221c8c5e55f5aa582936f9ae342718fd7d9aac68562a73dd14fa84892f772a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16052",
@@ -2097,9 +2288,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16052.c",
-      "sha256": "34da5dec028fea821e130a143a7c733787a0fae548bd0cb7572b5757ca592604",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "361230e4fbb24ed8712340f471188a8bad4809bf2c92fc0d8ee33213a230f0a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1608a",
@@ -2107,9 +2299,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1608a.c",
-      "sha256": "3f2190cf23eb74386165beb2c00126dbe48036bee599bfab4e3483252750c06b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "507e53195d967689a8ce5e6db3879398f6e1dd46b2178c8ec6f697d0a1332e16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x160c2",
@@ -2117,9 +2310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x160c2.c",
-      "sha256": "5c5e7952bfd0a8c933687e076ee587ab4e5814aad6cf8a31ff14291c334d0424",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "248bfa540e127eaf822c1814957d36f1848f80c4c604e2aeec05a76e7ad13777",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x160fa",
@@ -2127,9 +2321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x160fa.c",
-      "sha256": "5c7ea3c4aa20b592807d958da06f406a44fe9fc90b9094ab2a6f9b9a4a77eb6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f7aca9b08f6f3ad0bbd47b8f6bdf9a4c2603a25cdd3dffab8bb82c346166a3a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16132",
@@ -2137,9 +2332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16132.c",
-      "sha256": "d69dc353a06b031819a74b3cf8db7b51228085feeb2a41bdba2e851b50d04fc3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1aaaaa6e5ce5466c28390195aa707499dd939cdf56bc08ed36b639879f0672b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1616a",
@@ -2147,9 +2343,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1616a.c",
-      "sha256": "d86ad39f9a3a2f320c93c4d379a621640d4ba09f5ac0b2e27c58ed5900278e3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cb004078db6b8a091843e3328c0019ecd1959501e103fe5532949d6ea7e5469",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1619a",
@@ -2157,9 +2354,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1619a.c",
-      "sha256": "8e0ccaa5bfa074a0842f4190fcb0c751cc80945efaef53dac0aa3d5f0e0ed466",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce5a467bfdbbd39de7e4d85f068169efa3ee6e6d804ff1efd76bbd6939562882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x161ca",
@@ -2167,9 +2365,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x161ca.c",
-      "sha256": "dc928be98a9bb933db56f7293eab4080ff455a09cfdfeb4f5ea51f10b42f9a68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "692fcb3fa24e6c018e4797b325b4976c1b4fec7edeaf298b7555ae54f5552b5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1620c",
@@ -2177,9 +2376,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1620c.c",
-      "sha256": "0fe4b52658a9805d4bb86728ab8a85225f6c13651c5b54bc100ec3abc8b2c2b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56b249a9865221728e5db83bdd8902cd6a65d6e9cee548f00a08428a183d39d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16254",
@@ -2187,9 +2387,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16254.c",
-      "sha256": "9494f0152861c729556b58724cf7b8494218651f1f9d1184a2a575682b10735c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8ffb8e6f2f120220739fd0eaccf3a13ad7fab78c3cbc8db8c0b8665f16f599e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1628c",
@@ -2197,9 +2398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1628c.c",
-      "sha256": "21ae5385bdd5183aa198f892499cdcc925e0c034de0a435e1adf7fca433c0d6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8094551f90273abf7a43648a97f69ca2b1ddf0524f1ad75b015be71645d1875",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x162c4",
@@ -2207,9 +2409,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x162c4.c",
-      "sha256": "12a50b06dcd652c486fb47ecca00066f52395d77fa0cc8aa927b8d513d8de76a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0792759b0cba456e67901f017541eb1b431d8b6050870c04a1d7452b37fbfd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x162fc",
@@ -2217,9 +2420,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x162fc.c",
-      "sha256": "6f7d12a60b84ce8d108cdf49c9ee10106abf40c3451d9a1318e4e21ab321e210",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98d867e0c949cd21d9e026bfd722b15821d7cda002f8c5325f4428c09c3154a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1632c",
@@ -2227,9 +2431,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1632c.c",
-      "sha256": "703d8ced99bb2e20b7914e1d131faf69633426378d5d94ab286460c1fbe8ebb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2a9cb9b9ef7f6121c7d70ee235bf926e3024a3cbd40b8b53e00194d2b0a0d76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、__android_log_print、strcpy、IPC_FunctionCall；使用字符串 \"DiscPlayerIPC\"；根据条件分支处理"
     },
     {
       "address": "0x1639c",
@@ -2237,9 +2442,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1639c.c",
-      "sha256": "9360e166a0f2a5c74520ddb0582dd7f7f974d876ec4b93799a7ba99b3ed64c6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b8d0496a2a3891974bc293ae56435e05a8a4d5ef4bbe80615b22a68df055d00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 IPC_FunctionCall；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x163d8",

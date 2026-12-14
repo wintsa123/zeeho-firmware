@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UploadPartRequest::UploadPartRequest、Runnable::Runnable 的调用。
+// 功能：实现 UploadPartCallable：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::UploadPartCallable、UploadPartRequest::UploadPartRequest、FUN_00172e10、FUN_00172310、FUN_0017cf3a，返回处理结果。
 // 名称：UploadPartCallable
 // 地址：0x172386
 // 组件：libalibabacloud-oss-cpp-sdk.so

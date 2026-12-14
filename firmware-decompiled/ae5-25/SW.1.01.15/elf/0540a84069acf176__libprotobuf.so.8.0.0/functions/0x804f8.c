@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::_Rb_tree_decrement 的调用。
+// 功能：实现 InsertIfNotPresent<std::map<std::pair<std::__cxx11::string,int>,std::pair<void_const*,int>,std::l…：设置、写入或发送数据；调用 std::pair<std::__cxx11::string, int>, std::pair<void const*, int> >、std::pair<std::__cxx11::string,int>,std::pair<void_const*,int>>、std::__cx…
 // 名称：InsertIfNotPresent<std::map<std::pair<std::__cxx11::string,int>,std::pair<void_const*,int>,std::less<std::pair<std::__cxx11::string,int>>,std::allocator<std::pair<std::pair<std::__cxx11::string,int>const,std::pair<void_const*,int>>>>,std::pair<std::__cxx11::string,int>,std::pair<void_const*,int>>
 // 地址：0x804f8
 // 组件：libprotobuf.so.8.0.0

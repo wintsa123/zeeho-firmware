@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：从哈希节点取出键引用（非 const 版本）：经 _Select1st 返回节点值中的 string_view 键。
 // 名称：_M_extract
 // 地址：0x3f4fda
 // 组件：libaws-cpp-sdk-core.so

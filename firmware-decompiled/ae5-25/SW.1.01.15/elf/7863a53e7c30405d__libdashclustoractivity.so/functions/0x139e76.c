@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、FirstBaseWidget::HideListRow 的调用。
+// 功能：AmbientLight::List_ctrl：复制配置项列表 this+0x8c，从第 1 行起遍历；当控制参数为 0 时调用 HideListRow 隐藏该行，非 0 时 ShowListRow 显示该行。
 // 名称：List_ctrl
 // 地址：0x139e76
 // 组件：libdashclustoractivity.so

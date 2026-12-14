@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_set_nconf、NCONF_free_data 的调用。
+// 功能：实现 CONF_free：清理、释放相关资源或注销对象；调用 CONF_set_nconf、NCONF_free_data。
 // 名称：CONF_free
 // 地址：0x215954
 // 组件：libECSDK.so

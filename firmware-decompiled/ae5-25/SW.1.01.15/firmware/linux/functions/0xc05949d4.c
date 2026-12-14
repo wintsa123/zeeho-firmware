@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、zram_add 的调用。
+// 功能：hot_add sysfs：加锁调用 zram_add 创建新 zram 设备并输出新设备编号。
 // 名称：hot_add_show
 // 地址：0xc05949d4
 // 组件：Linux

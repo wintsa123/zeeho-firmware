@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_halrf_tssi_anapar_8733b 的调用。
+// 功能：实现 _halrf_tssi_8733b：处理相关业务逻辑；调用 printk、_halrf_tssi_anapar_8733b、_halrf_tssi_rf_setting_8733b、_halrf_tssi_set_txpwr_bb_com_8733b、_halrf_tssi_set_tmeter_tbl_8733b，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：_halrf_tssi_8733b
 // 地址：0x107548
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HKDF 密钥派生：执行 TLS 1.3 HKDF-Expand-Label 带标签密钥扩展；先检查 param_4、param_5、param_6 是否为空；主要调用 FUN_004f3c00、FUN_00481d3c、FUN_00484d10、FUN_00484bca；返回计算结果或状态码。
 // 名称：FUN_0051427c
 // 地址：0x51427c
 // 组件：libaws-cpp-sdk-core.so

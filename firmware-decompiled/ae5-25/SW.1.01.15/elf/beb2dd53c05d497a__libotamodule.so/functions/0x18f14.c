@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OTAModule::final 的调用。
+// 功能：插件结束清理：若已创建 OTAModule，则调用 OTAModule::final 执行模块收尾并返回 0。
 // 名称：final
 // 地址：0x18f14
 // 组件：libotamodule.so

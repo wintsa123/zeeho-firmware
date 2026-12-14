@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateEnd、close 的调用。
+// 功能：实现 gzclose_r：处理相关业务逻辑；调用 inflateEnd、free、FUN_4215c068、close，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：gzclose_r
 // 地址：0x4215cb40
 // 组件：libz.so.1.2.11

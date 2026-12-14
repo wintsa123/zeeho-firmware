@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_hot_cold_page_list、HintPreloadData 的调用。
+// 功能：批量释放页数组：按是否在 LRU 分组处理，缓存页走 __page_cache_release，其余到 free_hot_cold_page_list 统一释放。
 // 名称：release_pages
 // 地址：0xc046b514
 // 组件：Linux

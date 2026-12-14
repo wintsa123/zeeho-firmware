@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_mmap_from_coherent、remap_pfn_range 的调用。
+// 功能：一致性 DMA 缓冲 mmap：尝试 coherent 映射，否则按 pfn 长度校验后 remap_pfn_range
 // 名称：arm_coherent_dma_mmap
 // 地址：0xc04126f8
 // 组件：Linux

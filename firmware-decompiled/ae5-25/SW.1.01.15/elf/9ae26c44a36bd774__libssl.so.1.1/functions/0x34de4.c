@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、SSL_SESSION_get0_cipher 的调用。
+// 功能：实现 SSL_export_keying_material_early：处理相关业务逻辑；调用 EVP_MD_CTX_new、FUN_00042a1c、SSL_SESSION_get0_cipher、FUN_00030528、EVP_DigestInit_ex，使用字符串 "exporter"，并访问全局量 LAB_00053248，根据条件分支处理。
 // 名称：SSL_export_keying_material_early
 // 地址：0x34de4
 // 组件：libssl.so.1.1

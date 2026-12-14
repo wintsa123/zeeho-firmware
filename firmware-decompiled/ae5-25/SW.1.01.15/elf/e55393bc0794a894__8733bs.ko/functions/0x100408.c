@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg 的调用。
+// 功能：实现 phydm_cck_gi_bound_8733b：处理相关业务逻辑；调用 odm_get_bb_reg，读写参数对象字段。
 // 名称：phydm_cck_gi_bound_8733b
 // 地址：0x100408
 // 组件：8733bs.ko

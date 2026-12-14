@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __detail::_Prime_rehash_policy::_M_state、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：向 unordered_set<string> 插入唯一结点：按需重哈希、更新结点哈希码、挂入对应桶并递增元素计数，返回结点迭代器。
 // 名称：_M_insert_unique_node
 // 地址：0xd4a6e
 // 组件：libtesting-resources.so

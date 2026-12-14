@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：把提供器指针 move 区间未初始化拷贝到原始内存：逐个构造指针元素并返回目标尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<aws_credentials_provider**>,aws_credentials_provider**,Aws::Crt::StlAllocator<aws_credentials_provider*>>
 // 地址：0x3efc38
 // 组件：libaws-cpp-sdk-core.so

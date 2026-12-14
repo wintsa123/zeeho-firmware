@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parameter::memory、XOSAL::Mutex::unlock 的调用。
+// 功能：实现 freeParameter：清理、释放相关资源或注销对象；调用 XOSAL::RemoteCall::freeParameter、Parameter::memory、memset、XOSAL::Mutex::unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：freeParameter
 // 地址：0x1511c
 // 组件：libxrpc.so

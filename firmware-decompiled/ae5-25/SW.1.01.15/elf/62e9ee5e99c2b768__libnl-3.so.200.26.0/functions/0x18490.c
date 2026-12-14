@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_hash_table_del、__errno_location 的调用。
+// 功能：实现 nl_cache_remove：清理、释放相关资源或注销对象；调用 nl_hash_table_del、__errno_location、fprintf、nl_object_put，使用字符串 "unknown"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_cache_remove
 // 地址：0x18490
 // 组件：libnl-3.so.200.26.0

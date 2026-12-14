@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、_M_v 的调用。
+// 功能：向 string→string 哈希表就地插入键和值：计算哈希/桶索引，若键已存在保持原值，否则分配节点并链接，返回插入结果。
 // 名称：_M_emplace<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3c7c4c
 // 组件：libaws-cpp-sdk-core.so

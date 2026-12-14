@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、hid_resolv_usage 的调用。
+// 功能：导出单个 HID report field 的完整属性：物理/逻辑/应用 usage、usage 列表、逻辑与物理最小最大值、单位与指数、size/count/offset/flags。
 // 名称：hid_dump_field
 // 地址：0xc060b994
 // 组件：Linux

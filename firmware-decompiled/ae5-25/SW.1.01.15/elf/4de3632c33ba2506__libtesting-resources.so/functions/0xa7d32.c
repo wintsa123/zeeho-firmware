@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set 的调用。
+// 功能：UnitTestImpl::SetTestPartResultReporterForCurrentThread：替换当前线程绑定的结果报告器。
 // 名称：SetTestPartResultReporterForCurrentThread
 // 地址：0xa7d32
 // 组件：libtesting-resources.so

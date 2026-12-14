@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：调用 _Hashtable_ebo_helper::_S_get 返回哈希节点分配器的引用。
 // 名称：_M_node_allocator
 // 地址：0xca50c
 // 组件：libtesting-resources.so

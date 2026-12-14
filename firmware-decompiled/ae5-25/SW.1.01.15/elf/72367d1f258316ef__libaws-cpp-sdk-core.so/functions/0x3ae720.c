@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 NoopMeterProvider 并封装为带 Aws::Deleter 的自定义 unique_ptr 返回。
 // 名称：MakeUnique<smithy::components::tracing::NoopMeterProvider>
 // 地址：0x3ae720
 // 组件：libaws-cpp-sdk-core.so

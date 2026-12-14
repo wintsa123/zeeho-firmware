@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_kvec、DataSynchronizationBarrier 的调用。
+// 功能：内核接收消息封装：用 iov_iter_kvec 构造内核 iovec 迭代器，临时切到内核地址限制后调用 sockets 的 recvmsg，返回结果并恢复地址限制。
 // 名称：kernel_recvmsg
 // 地址：0xc0616790
 // 组件：Linux

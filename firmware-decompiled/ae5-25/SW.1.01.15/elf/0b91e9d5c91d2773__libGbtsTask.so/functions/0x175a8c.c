@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSlcEstablished、cancelAtResponseTimer 的调用。
+// 功能：实现 CsrBtHfCmeErrorHandler：输出日志或调试信息；调用 IsSlcEstablished、cancelAtResponseTimer、CsrBtHfSendHfCmeeInd、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtHfCmeErrorHandler
 // 地址：0x175a8c
 // 组件：libGbtsTask.so

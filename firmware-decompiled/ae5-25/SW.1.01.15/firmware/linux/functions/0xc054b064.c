@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的释放路径（fb_release），调用 mutex_lock、module_put、mutex_unlock。
+// 功能：帧缓冲 release 回调：从 file->private_data 取 fb_info，加 fb_info->lock（+0xc）；若 fbops->fb_release（+8）存在则以 (fb_info, 1) 调用；随后 module_put(fbops->owner) 释放模块引用、解锁并 put_fb_info 递减引用计数，返回 0。
 // 名称：fb_release
 // 地址：0xc054b064
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_type、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_type、ERR_put_error、RSA_X931_hash_id，使用字符串 "crypto/rsa/rsa_pmeth.c"，并访问全局量 LAB_0013c01c，根据条件分支处理。
 // 名称：FUN_0013bfb8
 // 地址：0x13bfb8
 // 组件：libcrypto.so.1.1

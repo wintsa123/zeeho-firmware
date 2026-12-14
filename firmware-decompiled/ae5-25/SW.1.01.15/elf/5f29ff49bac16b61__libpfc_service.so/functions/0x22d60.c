@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_config_parse_offset、__android_log_print 的调用。
+// 功能：实现 sp_config_init：初始化、分配或创建对象并建立所需关联；调用 sp_config_parse_offset、__android_log_print、sysconf、__aeabi_uidivmod、open64，使用字符串 "RTCFG"，并访问全局量 LAB_00022db4，根据条件分支处理。
 // 名称：sp_config_init
 // 地址：0x22d60
 // 组件：libpfc_service.so

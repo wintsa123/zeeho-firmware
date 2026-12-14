@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的添加路径（yaffs_add_obj_to_dir），调用 yaffs_verify_dir、yaffs_remove_obj_from_dir、yaffs_verify_obj_in_dir。
+// 功能：把对象挂到目录子链表：校验目录类型(3)，若对象已属其他目录先摘除，再插入目录 children 双向链表并设置 parent，维护根目录与 deleted 目录相关标志和计数。
 // 名称：yaffs_add_obj_to_dir
 // 地址：0xc04f17c4
 // 组件：Linux

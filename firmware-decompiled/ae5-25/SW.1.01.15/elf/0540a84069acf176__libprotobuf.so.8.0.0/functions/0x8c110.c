@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::resize、Print 的调用。
+// 功能：实现 Print：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::Print、std::__cxx11::string::resize、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：Print
 // 地址：0x8c110
 // 组件：libprotobuf.so.8.0.0

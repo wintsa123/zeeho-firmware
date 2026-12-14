@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCursor、QUrl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QCursor::~QCursor、FUN_41873d40、QUrl::~QUrl、FUN_418ffe78、FUN_418fe698，操作全局量 PTR_FUN_418ffe90_1_41a2b744，读写参数对象字段，返回处理结果。
 // 名称：FUN_418ffe90
 // 地址：0x418ffe90
 // 组件：libQt5Widgets.so.5.3.2

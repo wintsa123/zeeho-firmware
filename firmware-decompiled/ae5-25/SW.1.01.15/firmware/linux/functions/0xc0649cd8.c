@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_register_net_hook、nf_unregister_net_hook 的调用。
+// 功能：向所有已注册网络命名空间注册一条钩子：遍历 net_namespace_list，对每个命名空间调用 nf_register_net_hook，失败时回滚已注册的命名空间并返回错误码。
 // 名称：_nf_register_hook
 // 地址：0xc0649cd8
 // 组件：Linux

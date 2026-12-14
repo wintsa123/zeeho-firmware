@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_recv_datagram 的调用。
+// 功能：接收数据报的封装接口：调用 __skb_recv_datagram 取包，无数据时返回 NULL 并由调用者处理错误码。
 // 名称：skb_recv_datagram
 // 地址：0xc0620374
 // 组件：Linux

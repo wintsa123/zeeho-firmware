@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err 的调用。
+// 功能：校验字段的 report ID 与 usage：在 report_enum 中定位报告并检查 report_count 是否超过已分配 value 数组上限，不合法打印错误并返回 -EINVAL。
 // 名称：hid_validate_values
 // 地址：0xc0604dac
 // 组件：Linux

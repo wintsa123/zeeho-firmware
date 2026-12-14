@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 _dl_mcount：处理相关业务逻辑；调用 block、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_410298dc、DAT_410298e0，根据条件分支处理，包含循环遍历。
 // 名称：_dl_mcount
 // 地址：0x4100cb4c
 // 组件：ld-2.30.so

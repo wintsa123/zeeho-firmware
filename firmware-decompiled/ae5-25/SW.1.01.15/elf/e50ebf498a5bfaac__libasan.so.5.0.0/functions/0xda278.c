@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。
+// 功能：实现 __sanitizer_print_stack_trace：输出日志或调试信息；调用 FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000e8534、FUN_000dab68，操作全局量 DAT_001899b9、DAT_0015e9ec，根据条件分支处理，读写参数对象字段。
 // 名称：__sanitizer_print_stack_trace
 // 地址：0xda278
 // 组件：libasan.so.5.0.0

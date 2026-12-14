@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：DrivingAssistanceSet::slot_setItem3_updata：更新 DAT_0019f075 行（(param_4>>8)&0xff）与 DAT_0019f082 行（(param_4>>16)&0xff）；按前一行状态值切换行显示：0 时隐藏第 2 行、显示第 1 行；1 时隐藏第 1 行、显示第 2 行且当前行非 0 时选中第 2 行；3 时同时隐藏第 1、2 行；其他值不改可见性；最后 UpdateSelectRow。
 // 名称：slot_setItem3_updata
 // 地址：0x13cee4
 // 组件：libdashclustoractivity.so

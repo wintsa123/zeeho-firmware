@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 + 1。
+// 功能：实现 __sanitizer_install_malloc_and_free_hooks：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_000c0a48，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__sanitizer_install_malloc_and_free_hooks
 // 地址：0x1b4bc
 // 组件：libubsan.so.1.0.0

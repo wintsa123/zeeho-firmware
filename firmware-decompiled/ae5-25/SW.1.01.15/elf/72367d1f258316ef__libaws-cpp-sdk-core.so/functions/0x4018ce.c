@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_shutdown 的调用。
+// 功能：关闭整个通道：调用 GetSlot 并以错误码调用 aws_channel_shutdown。
 // 名称：ShutDownChannel
 // 地址：0x4018ce
 // 组件：libaws-cpp-sdk-core.so

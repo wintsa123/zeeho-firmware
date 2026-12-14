@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_url_cleanup 的调用。
+// 功能：实现 curl_url_dup：处理相关业务逻辑；调用 curl_url_cleanup，操作全局量 DAT_00075880、DAT_0007587c，根据条件分支处理，返回处理结果。
 // 名称：curl_url_dup
 // 地址：0x4f7fc
 // 组件：libcurl.so

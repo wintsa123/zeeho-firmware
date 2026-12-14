@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_audio_fifo_size、av_audio_fifo_read 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_audio_fifo_size、FUN_00034720、av_audio_fifo_read、av_samples_set_silence、av_rescale_q，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002b780
 // 地址：0x2b780
 // 组件：libavfilter.so.5.2.103

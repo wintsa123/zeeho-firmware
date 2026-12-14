@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：统计运行且通过的测试套件数量。
 // 名称：successful_test_suite_count
 // 地址：0xa7d52
 // 组件：libtesting-resources.so

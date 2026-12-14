@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_qos_remove_request、kfree 的调用。
+// 功能：关闭 PM QoS 设备：调用 pm_qos_remove_request 移除该文件对应的请求并 kfree 请求对象。
 // 名称：pm_qos_power_release
 // 地址：0xc043bd74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_unwind 的调用。
+// 功能：实现 __pthread_unwind_next：处理相关业务逻辑；调用 __pthread_unwind。
 // 名称：__pthread_unwind_next
 // 地址：0x420fd960
 // 组件：libpthread-2.30.so

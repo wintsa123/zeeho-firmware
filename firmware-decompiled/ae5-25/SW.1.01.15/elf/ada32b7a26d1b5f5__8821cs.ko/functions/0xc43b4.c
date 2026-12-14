@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 free_download_firmware_88xx：清理、释放相关资源或注销对象；调用 FUN_000c39f4、FUN_000c3e2a，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c445a，根据条件分支处理。
 // 名称：free_download_firmware_88xx
 // 地址：0xc43b4
 // 组件：8821cs.ko

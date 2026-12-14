@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 [first,last) 区间内 TestInfo* 指针元素的 std::_Destroy 包装。
 // 名称：_Destroy<testing::TestInfo**,testing::TestInfo*>
 // 地址：0xc7030
 // 组件：libtesting-resources.so

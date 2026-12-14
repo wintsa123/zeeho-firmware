@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41943000、FUN_41943094。
+// 功能：实现 insertViewItems：设置、写入或发送数据；调用 QTreeViewPrivate::insertViewItems、FUN_41943000、FUN_41943094，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：insertViewItems
 // 地址：0x4193e200
 // 组件：libQt5Widgets.so.5.3.2

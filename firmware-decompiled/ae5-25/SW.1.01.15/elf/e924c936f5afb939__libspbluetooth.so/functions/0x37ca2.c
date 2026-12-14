@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::ProcessState::self、android::ProcessState::startThreadPool 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 spbt::BTCallbackThread::threadLoop、android::ProcessState::self、android::ProcessState::startThreadPool、sp、android::IPCThreadState::self，返回处理结果。
 // 名称：threadLoop
 // 地址：0x37ca2
 // 组件：libspbluetooth.so

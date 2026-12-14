@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MusicThread::slot_btGetMusicInfo、QtPrivate::RefCount::ref 的调用。
+// 功能：MusicThread 元调用分派：调用类型为0时按方法索引调用槽 slot_btGetMusicInfo、slot_updatePlayingTime 或 signal_update；调用类型为10且参数匹配 signal_update 时把返回值写 0。
 // 名称：FUN_001817f0
 // 地址：0x1817f0
 // 组件：libdashclustoractivity.so

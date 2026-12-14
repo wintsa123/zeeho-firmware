@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 incWeak、android_atomic_inc 的调用。
+// 功能：实现 attemptIncStrong：处理相关业务逻辑；调用 android::RefBase::weakref_type::attemptIncStrong、incWeak、android_atomic_inc、android_atomic_release_cas、decWeak，操作全局量 LAB_0001bf62、LAB_0001bf66，根据条件分支处理，包含循环遍历。
 // 名称：attemptIncStrong
 // 地址：0x1bf1e
 // 组件：libutils.so

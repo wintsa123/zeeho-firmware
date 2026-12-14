@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：从设备树读取指定 clock 并添加到设备 PM clock 列表。
 // 名称：of_pm_clk_add_clk
 // 地址：0xc058b658
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、Auth::HttpSignerCallbackData::HttpSignerCallbackData 的调用。
+// 功能：分配 HTTP 签名回调参数：aws_mem_acquire 申请内存并构造 HttpSignerCallbackData，失败时断言。
 // 名称：New<Aws::Crt::Auth::HttpSignerCallbackData>
 // 地址：0x3f258e
 // 组件：libaws-cpp-sdk-core.so

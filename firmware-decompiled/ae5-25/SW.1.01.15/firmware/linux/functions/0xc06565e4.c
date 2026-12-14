@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、kfree 的调用。
+// 功能：丢弃 cork 上尚未组包的发送队列：释放缓存的 skb 列表、cork 结构和路由 dst 引用。
 // 名称：__ip_flush_pending_frames.constprop.0
 // 地址：0xc06565e4
 // 组件：Linux

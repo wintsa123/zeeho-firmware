@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_tpt_mode：设置、写入或发送数据；调用 CARRY4、arm_copy_from_user、sscanf、printk、FUN_00086eba，使用字符串 "%d"，按多分支选择处理路径，读写参数对象字段。
 // 名称：proc_set_tpt_mode
 // 地址：0x86ede
 // 组件：8733bs.ko

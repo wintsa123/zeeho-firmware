@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_get_connected_device、bd_addr_to_str 的调用。
+// 功能：连接 AVRCP 浏览远端通道：获取已连接 AVRCP 设备地址并调用 lib_avbp_ct_connect。
 // 名称：browsing_connect_remote
 // 地址：0x48c30
 // 组件：libbt-ipc.so

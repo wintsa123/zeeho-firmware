@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：释放 HTTP 代理策略引用：非空时调用 aws_ref_count_release
 // 名称：aws_http_proxy_strategy_release
 // 地址：0x44b29c
 // 组件：libaws-cpp-sdk-core.so

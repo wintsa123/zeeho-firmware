@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、loop_lookup 的调用。
+// 功能：处理 /dev/loop-control 的 ioctl：添加、删除 loop 设备及获取空闲 loop 编号。
 // 名称：loop_control_ioctl
 // 地址：0xc0592588
 // 组件：Linux

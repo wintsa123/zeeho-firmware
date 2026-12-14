@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnection::QDBusConnection 的调用。
+// 功能：实现 connection：处理相关业务逻辑；调用 QDBusContext::connection、QDBusConnection::QDBusConnection，返回处理结果。
 // 名称：connection
 // 地址：0x3f2e6
 // 组件：libQt5DBus.so.5.3.2

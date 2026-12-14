@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、append 的调用。
+// 功能：RideDataInfo::InitMouthMapFromData：遍历骑行记录列表（this+0x88），把每条记录 +0x28 的月份/时间字符串追加到 this+0x8c 的月份映射列表。
 // 名称：InitMouthMapFromData
 // 地址：0x12b2ae
 // 组件：libdashclustoractivity.so

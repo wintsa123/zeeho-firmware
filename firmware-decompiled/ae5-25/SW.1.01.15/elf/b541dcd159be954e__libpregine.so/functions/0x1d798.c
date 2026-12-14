@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、__android_log_print 的调用。
+// 功能：实现 SOBJ_Get_CurGeneralInfo：查询、读取或获取所需数据；调用 GL_SemaphoreTake、__android_log_print、Timeout、GL_SemaphoreGive，使用字符串 "StreamObject"，根据条件分支处理，读写参数对象字段。
 // 名称：SOBJ_Get_CurGeneralInfo
 // 地址：0x1d798
 // 组件：libpregine.so

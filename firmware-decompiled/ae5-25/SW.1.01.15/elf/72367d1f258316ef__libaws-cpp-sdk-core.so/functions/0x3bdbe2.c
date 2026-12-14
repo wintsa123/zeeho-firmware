@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归释放 map<string,Aws::Config::Profile::SsoSession> 红黑树节点，遍历左右子树后逐个析构并回收节点内存。
 // 名称：_M_erase
 // 地址：0x3bdbe2
 // 组件：libaws-cpp-sdk-core.so

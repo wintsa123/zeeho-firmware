@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal_CalculateFramelen、__aeabi_uidiv 的调用。
+// 功能：计算 SBC 流比特率：由帧长、采样率与声道/块参数调用 __aeabi_uidiv 得到结果，伪代码未显示返回值写回。
 // 名称：internal_CalculateBitrate
 // 地址：0x7cd8c
 // 组件：libbt-ipc.so

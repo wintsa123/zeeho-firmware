@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 XML 节点属性数量：断言节点非空后返回属性数组列表 +0xc 的长度
 // 名称：aws_xml_node_get_num_attributes
 // 地址：0x57357c
 // 组件：libaws-cpp-sdk-core.so

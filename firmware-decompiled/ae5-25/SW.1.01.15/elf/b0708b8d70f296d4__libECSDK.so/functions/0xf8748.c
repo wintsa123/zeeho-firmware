@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 runRvCmd 的调用。
+// 功能：实现 quitRV：处理相关业务逻辑；调用 CarbitECSDK::RVMirror::quitRV、FUN_000f7d14、runRvCmd、operator_delete，操作全局量 DAT_002a4300、DAT_002a4305，根据条件分支处理，返回处理结果。
 // 名称：quitRV
 // 地址：0xf8748
 // 组件：libECSDK.so

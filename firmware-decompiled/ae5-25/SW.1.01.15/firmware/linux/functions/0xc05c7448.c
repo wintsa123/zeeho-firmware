@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_pid、HintPreloadData 的调用。
+// 功能：释放 usbfs 异步 URB 请求对象：释放 pid 与 cred、释放请求缓冲/URB 并扣减 usbfs 内存统计。
 // 名称：free_async
 // 地址：0xc05c7448
 // 组件：Linux

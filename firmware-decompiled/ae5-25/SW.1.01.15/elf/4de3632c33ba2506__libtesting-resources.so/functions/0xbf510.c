@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length、std::__cxx11::string::string 的调用。
+// 功能：const char* 与 std::string 的拼接重载：测长、reserve 后追加两段内容返回新字符串。
 // 名称：operator+
 // 地址：0xbf510
 // 组件：libtesting-resources.so

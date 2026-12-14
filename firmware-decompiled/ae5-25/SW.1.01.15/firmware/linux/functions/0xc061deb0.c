@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、__pskb_pull_tail 的调用。
+// 功能：在 skb 尾部填充指定长度并清零，使报文长度达到要求；扩容失败时释放 skb 并返回错误。
 // 名称：skb_pad
 // 地址：0xc061deb0
 // 组件：Linux

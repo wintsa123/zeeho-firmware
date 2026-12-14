@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node 的调用。
+// 功能：以 _Alloc_node 分配方式递归拷贝 string→Profile 红黑树节点，构造新树且不改动源树。
 // 名称：_M_copy
 // 地址：0x3be502
 // 组件：libaws-cpp-sdk-core.so

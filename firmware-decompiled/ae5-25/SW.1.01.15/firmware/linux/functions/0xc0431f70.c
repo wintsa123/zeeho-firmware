@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kthread_park 的调用。
+// 功能：CPU 离线时暂停 smpboot 线程：加锁遍历并调用 kthread_park，解锁返回。
 // 名称：smpboot_park_threads
 // 地址：0xc0431f70
 // 组件：Linux

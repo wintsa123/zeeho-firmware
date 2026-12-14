@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy 的调用。
+// 功能：authenc 认证摘要完成回调：摘要成功后用 scatterwalk_map_and_copy 把认证标签写到请求输出缓冲区对应位置，然后调用请求完成回调返回状态。
 // 名称：authenc_geniv_ahash_done
 // 地址：0xc050fddc
 // 组件：Linux

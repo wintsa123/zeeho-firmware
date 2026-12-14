@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_M_create_node(pair&&)：分配节点后以传入 pair 移动/拷贝构造其 value 区。
 // 名称：_M_create_node<std::pair<std::__cxx11::string,Aws::Utils::DocumentView>>
 // 地址：0x34855a
 // 组件：libaws-cpp-sdk-core.so

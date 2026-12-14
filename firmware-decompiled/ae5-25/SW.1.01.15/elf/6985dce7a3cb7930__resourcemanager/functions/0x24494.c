@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000226a0、operator_new、FUN_000249c0、FUN_000247b4、FUN_000247f4，使用字符串 "StateMachine"，并访问全局量 PTR_FUN_0001abac_1_0003fe30，读写参数对象字段。
 // 名称：FUN_00024494
 // 地址：0x24494
 // 组件：resourcemanager

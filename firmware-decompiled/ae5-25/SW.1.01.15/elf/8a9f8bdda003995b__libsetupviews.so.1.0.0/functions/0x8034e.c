@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：TcTouchConfig::IsTouchDeviceExist：检查触摸设备文件 /dev/touch_conf 是否存在。
 // 名称：IsTouchDeviceExist
 // 地址：0x8034e
 // 组件：libsetupviews.so.1.0.0

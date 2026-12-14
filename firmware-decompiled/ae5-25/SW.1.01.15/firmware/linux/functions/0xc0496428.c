@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：注册二进制格式处理程序：校验回调非空，按优先级把 binfmt 插入全局链表（format->next/module 链）供 exec 查找
 // 名称：__register_binfmt
 // 地址：0xc0496428
 // 组件：Linux

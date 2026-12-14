@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、device_destroy 的调用。
+// 功能：注销 IAP 字符设备：cdev_del 移除字符设备，已注册时销毁对应设备节点和设备类，并释放字符设备号。
 // 名称：iap_exit
 // 地址：0xc05e210c
 // 组件：Linux

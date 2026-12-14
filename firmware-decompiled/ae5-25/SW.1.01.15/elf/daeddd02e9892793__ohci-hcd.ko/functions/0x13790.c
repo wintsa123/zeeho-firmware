@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 ohci_hub_status_data：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、dev_warn、FUN_000126a8、FUN_00013538，使用字符串 "bogus NDP, rereads as NDP=%d "，并访问全局量 LAB_00013930，根据条件分支处理。
 // 名称：ohci_hub_status_data
 // 地址：0x13790
 // 组件：ohci-hcd.ko

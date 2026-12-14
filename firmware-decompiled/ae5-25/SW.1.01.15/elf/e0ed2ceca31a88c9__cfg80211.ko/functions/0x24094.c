@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、kmem_cache_alloc 的调用。
+// 功能：实现 nl80211_dump_wiphy：输出日志或调试信息；调用 rtnl_lock、kmem_cache_alloc、rtnl_unlock、FUN_00023ecc、kfree，操作全局量 LAB_000240f2、LAB_0002412e，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_dump_wiphy
 // 地址：0x24094
 // 组件：cfg80211.ko

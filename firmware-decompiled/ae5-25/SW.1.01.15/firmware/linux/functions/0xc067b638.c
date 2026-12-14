@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_mc_del1_src、__local_bh_enable_ip 的调用。
+// 功能：更新组播组源过滤：按delta删除源清单中的若干源，逐个调用ip_mc_del1_src并在RCU/softirq保护下维护sfcount。
 // 名称：ip_mc_del_src
 // 地址：0xc067b638
 // 组件：Linux

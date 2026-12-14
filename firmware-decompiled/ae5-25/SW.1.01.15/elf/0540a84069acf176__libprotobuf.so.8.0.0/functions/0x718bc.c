@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::WireFormatLite::WriteMessageMaybeToArray、internal::WireFormatLite::WriteString 的调用。
+// 功能：实现 SerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::UninterpretedOption::SerializeWithCachedSizes、internal::WireFormatLite::WriteMessageMaybeToArray、internal::WireFormatLite::WriteString、internal::WireFormatLite::WriteUInt64、internal::WireFormatLit…
 // 名称：SerializeWithCachedSizes
 // 地址：0x718bc
 // 组件：libprotobuf.so.8.0.0

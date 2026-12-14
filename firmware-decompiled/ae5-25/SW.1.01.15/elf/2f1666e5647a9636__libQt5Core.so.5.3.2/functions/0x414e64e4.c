@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCommandLineOption::names、value 的调用。
+// 功能：实现 value：处理相关业务逻辑；调用 QCommandLineParser::value、QCommandLineOption::names、FUN_414e7c44、FUN_414dac86，返回处理结果。
 // 名称：value
 // 地址：0x414e64e4
 // 组件：libQt5Core.so.5.3.2

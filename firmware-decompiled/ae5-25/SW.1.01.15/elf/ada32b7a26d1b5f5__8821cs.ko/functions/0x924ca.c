@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_hal_trx_mode：输出日志或调试信息；调用 printk、seq_printf、dump_hal_runtime_trx_mode，使用字符串 "UNKNOWN"，根据条件分支处理，包含循环遍历。
 // 名称：dump_hal_trx_mode
 // 地址：0x924ca
 // 组件：8821cs.ko

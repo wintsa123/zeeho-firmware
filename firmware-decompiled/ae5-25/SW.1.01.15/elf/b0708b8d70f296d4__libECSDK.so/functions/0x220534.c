@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、EVP_sha224 的调用。
+// 功能：实现 dsa_builtin_paramgen：处理相关业务逻辑；调用 EVP_sha1、EVP_sha224、EVP_sha256、EVP_MD_size、memcpy，操作全局量 LAB_002207f4、LAB_002209c6，根据条件分支处理，包含循环遍历。
 // 名称：dsa_builtin_paramgen
 // 地址：0x220534
 // 组件：libECSDK.so

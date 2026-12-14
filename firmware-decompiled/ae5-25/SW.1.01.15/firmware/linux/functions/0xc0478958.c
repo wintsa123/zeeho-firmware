@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rb_insert_augmented 的调用。
+// 功能：在 interval tree 中把 VMA 插到指定节点之后（按 vm_pgoff 顺序）：处理红黑树插入与 augment，用于相邻 VMA 的快速插入。
 // 名称：vma_interval_tree_insert_after
 // 地址：0xc0478958
 // 组件：Linux

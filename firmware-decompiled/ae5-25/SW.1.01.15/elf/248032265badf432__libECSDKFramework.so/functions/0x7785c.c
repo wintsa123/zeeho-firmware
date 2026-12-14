@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、Value 的调用。
+// 功能：std::_Rb_tree<Value::CZString, pair<CZString const,Value>,...>::_M_erase：递归释放 Json 对象/数组的整棵红黑树节点并析构其中的 CZString 与 Value。
 // 名称：_M_erase
 // 地址：0x7785c
 // 组件：libECSDKFramework.so

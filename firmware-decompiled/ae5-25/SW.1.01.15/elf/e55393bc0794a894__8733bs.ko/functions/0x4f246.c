@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_update_sta_ra_info、rtw_hal_update_sta_wset 的调用。
+// 功能：实现 rtw_ap_update_sta_ra_info：设置、写入或发送数据；调用 rtw_hal_update_sta_ra_info、rtw_hal_update_sta_wset、printk，使用字符串 "%s%sRTW: %s=> mac_id:%d , tx_ra_bitmap:0x%016…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ap_update_sta_ra_info
 // 地址：0x4f246
 // 组件：8733bs.ko

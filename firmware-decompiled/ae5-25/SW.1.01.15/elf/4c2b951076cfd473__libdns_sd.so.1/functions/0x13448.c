@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ConvertHeaderBytes：转换、编码或序列化数据；读写参数对象字段。
 // 名称：ConvertHeaderBytes
 // 地址：0x13448
 // 组件：libdns_sd.so.1

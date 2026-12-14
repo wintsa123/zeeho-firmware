@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 ScreenStreamPlayerStubImpl::stop、FUN_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::__cxx11::string::_M_dispose、CarPlayAutoTrace::~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，并访问全局量 DAT_000115bd，返回处理结果。
 // 名称：stop
 // 地址：0x1125c
 // 组件：libsspstubimpl.so.5.3.8

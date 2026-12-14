@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFindCharEncodingHandler、__xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlFindCharEncodingHandler、__xmlSimpleError、xmlBufCreate、xmlCharEncCloseFunc、xmlCharEncOutput，使用字符串 "unknown encoding %s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000bfb88
 // 地址：0xbfb88
 // 组件：libxml2.so.2.9.4

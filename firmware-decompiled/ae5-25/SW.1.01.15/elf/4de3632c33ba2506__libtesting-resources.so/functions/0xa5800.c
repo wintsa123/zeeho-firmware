@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestPartResult::file_name、TestPartResult::line_number 的调用。
+// 功能：operator<<(ostream&, TestPartResult const&)：输出 "文件:行号 类型\n消息" 的测试结果文本。
 // 名称：operator<<
 // 地址：0xa5800
 // 组件：libtesting-resources.so

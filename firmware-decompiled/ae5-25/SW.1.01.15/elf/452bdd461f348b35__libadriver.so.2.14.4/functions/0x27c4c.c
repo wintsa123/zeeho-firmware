@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PerformanceChecker::PerformanceChecker、PerformanceChecker 的调用。
+// 功能：实现 AUDIF_GetRiscSoundShareBufferPhys：查询、读取或获取所需数据；调用 PerformanceChecker::PerformanceChecker、PerformanceChecker::~PerformanceChecker，使用字符串 "spaudif_8388/auddrv_linux.cpp"，并访问全局量 DAT_00043670，返回处理结果。
 // 名称：AUDIF_GetRiscSoundShareBufferPhys
 // 地址：0x27c4c
 // 组件：libadriver.so.2.14.4

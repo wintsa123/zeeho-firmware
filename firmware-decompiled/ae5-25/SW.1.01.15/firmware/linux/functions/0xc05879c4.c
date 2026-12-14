@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：按组 ID 释放 devres 资源：关中断找到匹配组，摘除组内节点并调用 release_nodes，最后移除组节点。
 // 名称：devres_release_group
 // 地址：0xc05879c4
 // 组件：Linux

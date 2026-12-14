@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_part_leave、CoreSlave_Deinit_Dispatch 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 dfb_core_part_leave、CoreSlave_Deinit_Dispatch、direct_hash_destroy、direct_mutex_deinit，操作全局量 DAT_000bddac、PTR_BackgroundSetColorIndex_000bdd8c，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00045350
 // 地址：0x45350
 // 组件：libdirectfb-1.6.so.0.3.0

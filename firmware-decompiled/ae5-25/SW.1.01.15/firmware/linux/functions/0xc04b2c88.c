@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mount_pseudo_xattr 的调用。
+// 功能：挂载 bdev 伪文件系统：调用 mount_pseudo_xattr 创建名为 bdev: 的超级块，成功后在超级块 inode 的 s_iflags 中置 SB_I_NOEXEC 位，禁止执行块设备节点
 // 名称：bd_mount
 // 地址：0xc04b2c88
 // 组件：Linux

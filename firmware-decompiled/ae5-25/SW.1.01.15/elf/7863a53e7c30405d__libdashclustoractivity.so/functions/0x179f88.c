@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：MQRspec_newFrame：为 Micro QR 版本 1..4 构造基础帧并缓存到 DAT_02137030：按尺寸表分配矩阵、复制 7x7 定位图案、标记 0xc0/0x84/0x90 功能模块，最后拷贝返回新矩阵。
 // 名称：MQRspec_newFrame
 // 地址：0x179f88
 // 组件：libdashclustoractivity.so

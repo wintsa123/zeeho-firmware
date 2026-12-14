@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__android_log_print 的调用。
+// 功能：实现 PE_FILE_OpenSubPathFile：初始化、分配或创建对象并建立所需关联；调用 strlen、malloc、__android_log_print、memcpy、IPC_FunctionCall，使用字符串 "FilePlayerIPC"，根据条件分支处理，返回处理结果。
 // 名称：PE_FILE_OpenSubPathFile
 // 地址：0x19354
 // 组件：libpregine.so

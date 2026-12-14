@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_usecs 的调用。
+// 功能：计算 TCP 发送速率：根据已确认字节数与时间差更新 delivered 速率、app-limited 标记和交付窗口，必要时维持上次速率并采样。
 // 名称：tcp_rate_gen
 // 地址：0xc06701d4
 // 组件：Linux

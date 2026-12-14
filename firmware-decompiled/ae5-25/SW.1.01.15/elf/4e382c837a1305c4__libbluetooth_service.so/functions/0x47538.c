@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。
+// 功能：实现 btSrv_isBtOffToTurnON：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btSrv_isBtOffToTurnON、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对…
 // 名称：btSrv_isBtOffToTurnON
 // 地址：0x47538
 // 组件：libbluetooth_service.so

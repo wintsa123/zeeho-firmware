@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、mutex_lock 的调用。
+// 功能：sysfs 的 sampling_rate 写接口：解析采样间隔并下限钳制到最小值，写入 dbs_data 后遍历 CPU 清零 dbs 统计。
 // 名称：store_sampling_rate
 // 地址：0xc05f3550
 // 组件：Linux

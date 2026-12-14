@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02dcd130。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02dcd130、FUN_ram_02dcbb6c、FUN_ram_02dcc15e、FUN_ram_02dcbe9e，使用字符串 " DEC Linux -> eCOS IPC Arg is Null Ptr ! "，并访问全局量 LAB_ram_02d1f51e，根据条件分支处理。
 // 名称：FUN_ram_02d1f372
 // 地址：0x2d1f372
 // 组件：eCos

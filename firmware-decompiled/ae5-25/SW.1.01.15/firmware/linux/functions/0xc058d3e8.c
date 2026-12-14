@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_read 的调用。
+// 功能：判断寄存器值是否已缓存：调用 regcache_read 成功则返回 true。
 // 名称：regmap_cached
 // 地址：0xc058d3e8
 // 组件：Linux

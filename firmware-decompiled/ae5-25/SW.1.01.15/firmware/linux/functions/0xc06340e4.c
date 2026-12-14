@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：注销 rtnetlink 消息处理器：校验协议与消息类型范围，清空对应 handler 的 doit/dumpit/calcit 三个回调；协议表不存在返回 -ENOENT。
 // 名称：rtnl_unregister
 // 地址：0xc06340e4
 // 组件：Linux

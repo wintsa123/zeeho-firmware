@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、search_nested_keyrings 的调用。
+// 功能：检测链接环：在待链接 keyring 中调用 search_nested_keyrings 搜索目标 keyring，若找到则说明会成环并返回 -EDEADLK，否则返回 0。
 // 名称：keyring_detect_cycle
 // 地址：0xc0500924
 // 组件：Linux

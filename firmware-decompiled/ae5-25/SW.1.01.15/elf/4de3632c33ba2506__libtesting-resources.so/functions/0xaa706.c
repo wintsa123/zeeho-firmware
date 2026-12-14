@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear 的调用。
+// 功能：TestResult::ClearTestPartResults：清空测试结果数组。
 // 名称：ClearTestPartResults
 // 地址：0xaa706
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_scan_backop_decision、__aeabi_uidiv 的调用。
+// 功能：实现 rtw_scan_timeout_decision：执行同步、等待或加解锁操作；调用 rtw_scan_backop_decision、__aeabi_uidiv，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_scan_timeout_decision
 // 地址：0x38f68
 // 组件：8733bs.ko

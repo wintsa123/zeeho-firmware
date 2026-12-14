@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dl_iterate_phdr 的调用。
+// 功能：实现 __gnu_Unwind_Find_exidx：查询、读取或获取所需数据；调用 dl_iterate_phdr，操作全局量 LAB_41e2c974_1，根据条件分支处理，读写参数对象字段。
 // 名称：__gnu_Unwind_Find_exidx
 // 地址：0x41e2c9e0
 // 组件：libc-2.30.so

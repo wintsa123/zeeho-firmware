@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 security_type_bip_to_gmcs：处理相关业务逻辑；按多分支选择处理路径，使用常量 0x100、0x200、0x400，返回处理结果。
 // 名称：security_type_bip_to_gmcs
 // 地址：0x14be6
 // 组件：8733bs.ko

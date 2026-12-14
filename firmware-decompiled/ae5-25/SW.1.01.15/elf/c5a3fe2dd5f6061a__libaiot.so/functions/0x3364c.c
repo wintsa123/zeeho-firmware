@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1a 处的操作。
+// 功能：实现 core_sha256_starts：处理相关业务逻辑；读写参数对象字段，使用常量 0x6a09e667、0xbb67ae85、0x3c6ef372。
 // 名称：core_sha256_starts
 // 地址：0x3364c
 // 组件：libaiot.so

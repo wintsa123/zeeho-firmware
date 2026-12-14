@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置证书透明度支持级别
 // 名称：s2n_config_set_ct_support_level
 // 地址：0x49679c
 // 组件：libaws-cpp-sdk-core.so

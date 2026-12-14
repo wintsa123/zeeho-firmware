@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 tss_get：查询、读取或获取所需数据；调用 coprocessor_movefromRt，操作全局量 DAT_421122d8，根据条件分支处理，返回处理结果。
 // 名称：tss_get
 // 地址：0x420ffbd0
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
+// 功能：将全局 EC2MetadataClient 共享指针赋值为空，释放实例
 // 名称：CleanupEC2MetadataClient
 // 地址：0x32fb14
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_tls_ctx_options_set_alpn_list 的调用。
+// 功能：设置 TLS ALPN 协议列表：断言选项已初始化，调用 aws_tls_ctx_options_set_alpn_list。
 // 名称：SetAlpnList
 // 地址：0x400072
 // 组件：libaws-cpp-sdk-core.so

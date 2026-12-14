@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rb_insert_color 的调用。
+// 功能：把空闲 binder buffer 插入 proc 的空闲缓冲区红黑树，并尝试与相邻空闲块合并。
 // 名称：binder_insert_free_buffer
 // 地址：0xc060e4c4
 // 组件：Linux

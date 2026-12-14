@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul 的调用。
+// 功能：设置 sysrq 复位键序列参数：kstrtoul 解析输入，值小于 0x300 时写入参数字段并递增重置计数，否则返回 -EINVAL
 // 名称：sysrq_reset_seq_param_set
 // 地址：0xc0559aa4
 // 组件：Linux

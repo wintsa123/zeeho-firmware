@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 __resolv_context_get_preinit：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__assert_fail、FUN_41e1c8d0、__res_randomid、FUN_41e1be74，使用字符串 "current->__from_res"，并访问全局量 LAB_41e1c9b4，根据条件分支处理。
 // 名称：__resolv_context_get_preinit
 // 地址：0x41e1ca60
 // 组件：libc-2.30.so

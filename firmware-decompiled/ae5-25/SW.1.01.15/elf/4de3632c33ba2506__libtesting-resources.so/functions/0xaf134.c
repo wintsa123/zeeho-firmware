@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::result、allocator 的调用。
+// 功能：输出单个测试的 testcase XML 节点，包含名称、状态、耗时、失败摘要与属性。
 // 名称：OutputXmlTestInfo
 // 地址：0xaf134
 // 组件：libtesting-resources.so

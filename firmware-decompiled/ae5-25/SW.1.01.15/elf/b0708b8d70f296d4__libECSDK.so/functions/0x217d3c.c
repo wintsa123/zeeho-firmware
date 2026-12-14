@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：实现 UI_destroy_method：清理、释放相关资源或注销对象；调用 CRYPTO_free。
 // 名称：UI_destroy_method
 // 地址：0x217d3c
 // 组件：libECSDK.so

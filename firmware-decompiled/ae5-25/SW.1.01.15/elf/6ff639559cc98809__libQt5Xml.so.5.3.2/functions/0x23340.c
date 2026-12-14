@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::left 的调用。
+// 功能：实现 splitName：复制、移动或整理数据；调用 QXmlNamespaceSupport::splitName、QString::indexOf、QString::left、FUN_00021dbe、QString::mid，返回处理结果。
 // 名称：splitName
 // 地址：0x23340
 // 组件：libQt5Xml.so.5.3.2

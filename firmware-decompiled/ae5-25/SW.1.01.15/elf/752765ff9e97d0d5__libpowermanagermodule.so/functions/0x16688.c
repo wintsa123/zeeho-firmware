@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::initial：打印日志，把 ACC/电压去抖字段 this+0x34/0x38/0x3c/0x40 初始化为 -1、this[0x46]=0、启动类型 this+0x44=0x100、状态字段 this+0x48/0x4c=0，调用 connectSlots、启动 QStateMachine、初始化蓝牙模块并返回 0。
 // 名称：initial
 // 地址：0x16688
 // 组件：libpowermanagermodule.so

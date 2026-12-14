@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xd0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_000d58fc、FUN_000d5814，使用字符串 "WPA: TKIP countermeasures stopped"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cf5a0
 // 地址：0xcf5a0
 // 组件：wpa_supplicant

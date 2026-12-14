@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理蓝牙电话 bool 通话状态变化并写入系统状态。
 // 名称：btPhoneCallStatesChangedSlot
 // 地址：0x4209a254
 // 组件：libinfomodule.so

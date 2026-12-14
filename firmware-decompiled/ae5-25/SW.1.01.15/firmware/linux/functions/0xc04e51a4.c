@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_perform_write），调用 is_bad_inode、fuse_get_req、iov_iter_fault_in_readable。
+// 功能：基于写回缓存的写入循环：检查坏 inode 并扩展写范围，逐次抓页、等待写回、在原子上下文拷贝用户数据，发送 FUSE_WRITE 并推进 iov 与页状态。
 // 名称：fuse_perform_write
 // 地址：0xc04e51a4
 // 组件：Linux

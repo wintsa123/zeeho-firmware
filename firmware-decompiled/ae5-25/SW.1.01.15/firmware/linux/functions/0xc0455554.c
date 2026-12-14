@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_ksym_addr、module_address_lookup 的调用。
+// 功能：解析内核或模块符号的大小与偏移：内核地址用 get_symbol_pos，模块地址用 module_address_lookup，成功返回 true。
 // 名称：kallsyms_lookup_size_offset
 // 地址：0xc0455554
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CommonMessageBox::btnClicked、QMetaObject::activate 的调用。
+// 功能：CommonMessageBox 元调用分派（qt_static_metacall）：索引0 btnClicked(result)；1 激活信号(序号1)；3 slot_OK；4 slot_Cancle；5 主按钮超时计数(每调用 +1，达到 30 停表并 btnClicked(0))；6 slot_enterMotoplayCancle(值为4时 deleteLater)；其余调用 QObject::deleteLater。
 // 名称：FUN_001865a4
 // 地址：0x1865a4
 // 组件：libdashclustoractivity.so

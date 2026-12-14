@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_ep_disable 的调用。
+// 功能：HID 功能设置 alternate 回调：检查已分配 IN 端点，若已启用先 usb_ep_disable；config_ep_by_speed 配置端点描述符并 usb_ep_enable，随后 usb_ep_alloc_request 分配 4 个 usb_request 及配套 hidg 请求结构，用 kmem_cache_alloc 分配数据缓冲挂入空闲链表；失败时禁用端点、释放已分配请求并返回错误码。
 // 名称：hidg_set_alt
 // 地址：0xc05e05cc
 // 组件：Linux

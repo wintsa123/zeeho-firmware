@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_changeaddr、rt_cache_flush 的调用。
+// 功能：处理 ARP 网络设备事件：事件类型 4 且设备地址标志变化时调用 neigh_changeaddr 更新邻居映射；类型 8 时清理邻居项并刷新路由缓存。
 // 名称：arp_netdev_event
 // 地址：0xc0675ca4
 // 组件：Linux

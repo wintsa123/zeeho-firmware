@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_cache_fini、xfrm_sysctl_fini 的调用。
+// 功能：退出 xfrm net 命名空间：依次调用 flow_cache_fini 释放流缓存，xfrm_sysctl_fini 注销 xfrm sysctl，xfrm_policy_fini 销毁策略表，xfrm_state_fini 销毁状态表。
 // 名称：xfrm_net_exit
 // 地址：0xc06cc768
 // 组件：Linux

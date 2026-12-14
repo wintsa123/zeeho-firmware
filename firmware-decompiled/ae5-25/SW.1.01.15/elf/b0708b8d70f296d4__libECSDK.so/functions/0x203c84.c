@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、EVP_PKEY_set1_EC_KEY 的调用。
+// 功能：实现 ECParameters_print：输出日志或调试信息；调用 EVP_PKEY_new、EVP_PKEY_set1_EC_KEY、EVP_PKEY_print_params、EVP_PKEY_free，根据条件分支处理，返回处理结果。
 // 名称：ECParameters_print
 // 地址：0x203c84
 // 组件：libECSDK.so

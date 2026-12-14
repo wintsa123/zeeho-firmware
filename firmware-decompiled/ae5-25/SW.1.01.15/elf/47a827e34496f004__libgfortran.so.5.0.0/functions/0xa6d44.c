@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a615c、FUN_000a5ee8、FUN_000ab274、FUN_000a63f0、FUN_000a68a0，使用字符串 "invalid file number in DW_AT_call_file attrib…"，并访问全局量 LAB_000a713a，按多分支选择处理路径。
 // 名称：FUN_000a6d44
 // 地址：0xa6d44
 // 组件：libgfortran.so.5.0.0

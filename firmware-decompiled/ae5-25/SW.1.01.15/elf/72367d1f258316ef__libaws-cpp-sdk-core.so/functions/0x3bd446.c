@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、std::__cxx11::string::string 的调用。
+// 功能：为 Aws::NewArray<string> 分配字符串数组内存，并按 ShouldConstructArrayMembers 决定是否逐个构造元素，异常/失败路径释放已分配内存。
 // 名称：NewArray<std::__cxx11::string>
 // 地址：0x3bd446
 // 组件：libaws-cpp-sdk-core.so

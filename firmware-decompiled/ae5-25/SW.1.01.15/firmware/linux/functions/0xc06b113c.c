@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：igmp6_mc 序列的 stop 回调：恢复 BH 状态并结束遍历。
 // 名称：igmp6_mc_seq_stop
 // 地址：0xc06b113c
 // 组件：Linux

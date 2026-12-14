@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment 的调用。
+// 功能：实现 computeDistance：处理相关业务逻辑；调用 Json::ValueIteratorBase::computeDistance、std::_Rb_tree_increment，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：computeDistance
 // 地址：0x178db0
 // 组件：libECSDK.so

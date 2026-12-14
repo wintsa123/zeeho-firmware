@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::translate、QGraphicsItem::deviceTransform 的调用。
+// 功能：实现 combineTransformFromParent：转换、编码或序列化数据；调用 QGraphicsItemPrivate::combineTransformFromParent、FUN_4195f968、QTransform::translate、FUN_4195fa24、QGraphicsItem::deviceTransform，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：combineTransformFromParent
 // 地址：0x41958a1c
 // 组件：libQt5Widgets.so.5.3.2

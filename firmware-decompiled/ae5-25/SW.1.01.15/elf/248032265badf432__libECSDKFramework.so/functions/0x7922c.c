@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_construct、std::__cxx11::string::_M_append 的调用。
+// 功能：Json::StyledWriter::indent：按当前缩进单位 this+0x44 的长度构造临时缩进串并追加到输出缓冲 this+0x28。
 // 名称：indent
 // 地址：0x7922c
 // 组件：libECSDKFramework.so

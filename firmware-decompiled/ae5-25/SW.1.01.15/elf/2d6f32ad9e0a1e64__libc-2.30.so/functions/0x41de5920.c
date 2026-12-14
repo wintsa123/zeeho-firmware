@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat64、__xstat64 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __fxstat64、__xstat64、snprintf、readlink、basename，使用字符串 "/sys/dev/block/%u:%u"，并访问全局量 LAB_41de58e6，根据条件分支处理。
 // 名称：FUN_41de5920
 // 地址：0x41de5920
 // 组件：libc-2.30.so

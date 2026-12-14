@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的恢复路径（blk_post_runtime_resume），调用 __blk_run_queue、__pm_runtime_suspend。
+// 功能：在运行时恢复后按结果更新队列状态，失败恢复 SUSPENDED，成功标记 ACTIVE，随后启动队列并安排设备自动挂起。
 // 名称：blk_post_runtime_resume
 // 地址：0xc051a638
 // 组件：Linux

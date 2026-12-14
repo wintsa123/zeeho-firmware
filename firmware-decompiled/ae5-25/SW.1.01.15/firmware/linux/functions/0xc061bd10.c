@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask、HintPreloadData 的调用。
+// 功能：将 skb 分片中由用户页承载的 zerocopy 数据复制到新分配的内核页，替换 frags 并释放旧页引用。
 // 名称：skb_copy_ubufs
 // 地址：0xc061bd10
 // 组件：Linux

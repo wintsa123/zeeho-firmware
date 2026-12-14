@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSuccess、IsThrottlingResponse 的调用。
+// 功能：自适应重试策略的请求结果记账：失败时用 IsThrottlingResponse 判定是否节流并取当前时间调用 RetryTokenBucket::UpdateClientSendingRate；成功时先通过 RetryQuotaContainer 归还重试配额，再以非节流标记更新发送速率。（参数：Aws::Utils::Outcome<std::shared_ptr<Aws::Http::HttpResponse>, Aws::Client::AWSError<Aws::Client::CoreErrors> > const&）
 // 名称：RequestBookkeeping
 // 地址：0x37b01e
 // 组件：libaws-cpp-sdk-core.so

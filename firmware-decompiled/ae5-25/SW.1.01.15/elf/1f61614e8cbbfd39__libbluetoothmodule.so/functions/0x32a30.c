@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：稍后允许音频 DSP：若 this[0x3f] 标志置位，设置音频输出源为 S+BtMusic_APP，调用 BTIMPL_AllowAudioDsp，成功则清标志，失败打印错误。
 // 名称：allowAudioDspLater
 // 地址：0x32a30
 // 组件：libbluetoothmodule.so

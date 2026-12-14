@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件单例入口 qt_plugin_instance：通过 __cxa_guard 保护的 QPointer<QObject> 全局变量惰性创建 DashClustorPlugin（operator_new 0x18），用 QWeakPointer<QObject>::assign 保存实例，并注册 atexit 析构，返回实例指针。
 // 名称：qt_plugin_instance
 // 地址：0x3f50c
 // 组件：libdashclustormodule.so

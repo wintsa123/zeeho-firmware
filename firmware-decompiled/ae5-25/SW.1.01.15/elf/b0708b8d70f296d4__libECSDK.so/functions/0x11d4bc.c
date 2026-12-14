@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 block、CarbitECSDK::ECContext::init、pthread_mutex_lock、std::__throw_system_error、DataMemoryBarrier，使用字符串 "easy_conn"，根据条件分支处理，读写参数对象字段。
 // 名称：init
 // 地址：0x11d4bc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：获取 cJSON 数组指定下标元素：负下标返回空，否则调用内部线性查找
 // 名称：cJSON_GetArrayItem
 // 地址：0x5759ae
 // 组件：libaws-cpp-sdk-core.so

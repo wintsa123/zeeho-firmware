@@ -9,7 +9,7 @@
     "external": 12,
     "entries": 39,
     "functions": 27,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -185,9 +185,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10844.c",
-      "sha256": "a86a6207371251a146f93b82b67068cb0cbaeb9d9e121ec98de82b4ec2d5b2ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2703a05183a4c0ebcd3ece7629a00cb884e6d583e91d6ff36ca8fca1c2be6367",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、ioctl、usleep、system；使用字符串 \"CmaIPC\"；并访问全局量 LAB_00010914"
     },
     {
       "address": "0x10958",
@@ -195,9 +196,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10958.c",
-      "sha256": "ea212839fcfe9ad864746fac92a48996599e9c2da221a82fe69f0951b968b968",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33011491a1a21fc343a70ddc86eb2c35ff7d9d8d1771eabfe12383103db5f662",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 system；使用字符串 \"echo 0 > /sys/devices/virtual/misc/chunkmem/f…\"；根据条件分支处理"
     },
     {
       "address": "0x10978",
@@ -205,9 +207,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10978.c",
-      "sha256": "56d3892b32b2c4104d59964ce0a6fe0199b7a34bd4736549b795331f7cc289fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc42f5a4ebb2ab70f09013810e0020de4d9d0f8203a8bc2a52bef02ac198f65a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、__android_log_print；使用字符串 \"CmaIPC\"；并访问全局量 LAB_000109ae"
     },
     {
       "address": "0x109f4",
@@ -224,9 +227,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109f8.c",
-      "sha256": "17f24de8b44ecd2a02a4cea49bba3b5325146df467f73519e82edf899e8d8746",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b58a93608f4db525ad9bda57fbf213f3373a2d9e1cee156e982638119efac7a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、puts；使用字符串 \"%s: \"；根据条件分支处理"
     },
     {
       "address": "0x10ac4",
@@ -243,9 +247,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b1c.c",
-      "sha256": "5c96060007d3f5d96386501791c15722c360d2a66e4d36747b3ca22555e605bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a44812fbe06092a13ec6bfc092bfad96b1b726f88032d095a2e1a4e8181a21f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open64、__android_log_print；使用字符串 \"/dev/chunkmem\"；根据条件分支处理"
     },
     {
       "address": "0x10ba0",
@@ -253,9 +258,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ba0.c",
-      "sha256": "836abe8d5460ca8cd4bbf24fb4c9918bf487e8483c0a85aa4e4cafde780abb91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "834a7653b7876a8ecf553bdae1092f078e54340a8936ab710c149d649805a0cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、close；使用字符串 \"CmaIPC\"；根据条件分支处理"
     },
     {
       "address": "0x10bf0",
@@ -263,9 +269,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10bf0.c",
-      "sha256": "3d6dccf81736cb0b4a2d4b7b655daddf2d31a2a00bbc849f9aae87a8b9f81d5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e38043fe46e68a62f4eb701ce776abf37b38f1d70f1456d742ea47a56a2fb427",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：返回处理结果"
     },
     {
       "address": "0x10c10",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：为 IDR 分配一个 radix-tree 节点，优先复用 per-cpu 预加载链表
 // 名称：idr_layer_alloc
 // 地址：0xc052f034
 // 组件：Linux

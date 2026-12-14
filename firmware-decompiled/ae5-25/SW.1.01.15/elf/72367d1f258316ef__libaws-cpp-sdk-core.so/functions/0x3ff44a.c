@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_reset_error、aws_last_error 的调用。
+// 功能：InputStream C 回调 s_Seek：清除线程错误，转调 InputStoStream::SeekImpl，失败时通过错误桥接回调上报并返回 -1。
 // 名称：s_Seek
 // 地址：0x3ff44a
 // 组件：libaws-cpp-sdk-core.so

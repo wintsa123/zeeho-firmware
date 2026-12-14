@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、MakeFont 的调用。
+// 功能：Wi-Fi 连接页开关标题样式：设置字体与黑色前景后调用 SetFirstBaseStyle。
 // 名称：SetTitleSwitchStyle
 // 地址：0x159474
 // 组件：libdashclustoractivity.so

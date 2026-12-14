@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x48 处的操作。
+// 功能：实现 XML_SetCdataSectionHandler：设置、写入或发送数据；读写参数对象字段。
 // 名称：XML_SetCdataSectionHandler
 // 地址：0x179f4
 // 组件：libexpat.so.1.6.0

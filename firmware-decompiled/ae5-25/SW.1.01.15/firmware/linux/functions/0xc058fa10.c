@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、regcache_lzo_decompress_cache_block_constprop_0 的调用。
+// 功能：写入 LZO 缓存：解压目标块、更新寄存器值、重新压缩并置脏。
 // 名称：regcache_lzo_write
 // 地址：0xc058fa10
 // 组件：Linux

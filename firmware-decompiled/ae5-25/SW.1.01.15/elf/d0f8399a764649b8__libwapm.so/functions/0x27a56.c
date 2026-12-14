@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 WebRtcSpl_MemSetW16：设置、写入或发送数据；包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_MemSetW16
 // 地址：0x27a56
 // 组件：libwapm.so

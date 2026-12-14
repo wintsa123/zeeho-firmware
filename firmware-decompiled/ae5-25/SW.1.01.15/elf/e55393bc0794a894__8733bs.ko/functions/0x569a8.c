@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_stainfo 的调用。
+// 功能：实现 rtw_mgmt_xmitframe_coalesce：处理相关业务逻辑；调用 printk、s、rtw_get_stainfo、_rtw_zmalloc、_rtw_memcpy，使用字符串 "%s%sRTW: WARN %s(%s) pxmitframe->buf_addr "，并访问全局量 LAB_00056e90，按多分支选择处理路径。
 // 名称：rtw_mgmt_xmitframe_coalesce
 // 地址：0x569a8
 // 组件：8733bs.ko

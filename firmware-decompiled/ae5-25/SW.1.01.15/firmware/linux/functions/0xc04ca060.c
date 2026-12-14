@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、kmem_cache_alloc 的调用。
+// 功能：/proc/self 符号链接的 get_link 回调：取当前任务在当前 pid 命名空间中的 TGID（__task_pid_nr_ns type=4），按 GF_UNCONSUMED_DENTRY 场景从 filp 缓存 kmem_cache_alloc（_DAT_c08424ac，标志 0x2080020 或 0x24000c0）分配缓冲区，sprintf 写入十进制 pid，并把 delayed_call 释放函数 0xc04aa6e9 与缓冲区指针写入 param_3；失败返回 -ENOENT 或 -ENOMEM。
 // 名称：proc_self_get_link
 // 地址：0xc04ca060
 // 组件：Linux

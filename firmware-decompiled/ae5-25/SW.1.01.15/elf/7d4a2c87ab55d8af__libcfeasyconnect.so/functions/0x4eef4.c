@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GraphicsRoundRect::GraphicsRoundRect、QString::fromLatin1_helper 的调用。
+// 功能：DashTheme01::NewVolumeItem：创建音量条图形项——深灰圆角矩形底框、两条水平线以及 v_up.png 上箭头图标，分别设置位置/Z 值并加入场景。
 // 名称：NewVolumeItem
 // 地址：0x4eef4
 // 组件：libcfeasyconnect.so

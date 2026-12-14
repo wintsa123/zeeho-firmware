@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __iget、iput 的调用。
+// 功能：遍历所有块设备 inode 并调用回调：扫描块设备文件系统 inode 链表，筛选未被释放且页缓存非空的 inode，__iget 取引用后释放上一个，在 bdev mutex 下若 bd_openers 非 0 则调用回调(bdev, param_2)，最后 iput 收尾
 // 名称：iterate_bdevs
 // 地址：0xc04b4158
 // 组件：Linux

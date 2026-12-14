@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_00f999e0 与掩码 0x40000000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00f4ad7c、FUN_00f4aa24、FUN_00f4a9b0、FUN_00f4fc24、FUN_00f4aca8，使用字符串 "yaffs: yaffs tragedy: existing chunk < 0 in s…"，并访问全局量 LAB_00f4bc5c，根据条件分支处理。
 // 名称：FUN_00f4bb04
 // 地址：0xf4bb04
 // 组件：U-Boot

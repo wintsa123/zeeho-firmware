@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 vector<testing::TestProperty> 中按 TestPropertyKeyIs 谓词线性查找首个匹配元素并返回该位置的迭代器。
 // 名称：__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>
 // 地址：0xcb842
 // 组件：libtesting-resources.so

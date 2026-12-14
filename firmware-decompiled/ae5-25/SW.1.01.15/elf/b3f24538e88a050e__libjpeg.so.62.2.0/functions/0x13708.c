@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、jround_up 的调用。
+// 功能：实现 jinit_c_coef_controller：处理相关业务逻辑；调用 VectorAdd、jround_up，操作全局量 LAB_00012f90_1，根据条件分支处理，包含循环遍历。
 // 名称：jinit_c_coef_controller
 // 地址：0x13708
 // 组件：libjpeg.so.62.2.0

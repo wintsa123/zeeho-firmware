@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_discoverer_stream_info_get_next、gst_discoverer_container_info_get_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0000ae78、gst_discoverer_stream_info_get_next、gst_discoverer_container_info_get_type、g_type_check_instance_is_a、gst_discoverer_container_info_get_streams，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0000b140
 // 地址：0xb140
 // 组件：gst-discoverer-1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_generic_runtime_suspend、dev_err 的调用。
+// 功能：runtime suspend 回调：先通用挂起设备，再挂起 PM clock，失败回滚。
 // 名称：pm_clk_runtime_suspend
 // 地址：0xc058b9d4
 // 组件：Linux

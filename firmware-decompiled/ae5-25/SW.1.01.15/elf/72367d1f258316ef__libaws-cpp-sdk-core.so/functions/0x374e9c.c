@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpRequest::CanonicalizeRequest、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：AWSAuthHelper 的 CanonicalizeRequestSigningString 实现：按 SigV4 规则规范化路径、查询参数与头部，生成用于待签字符串的请求规范串。
 // 名称：CanonicalizeRequestSigningString[abi:cxx11]
 // 地址：0x374e9c
 // 组件：libaws-cpp-sdk-core.so

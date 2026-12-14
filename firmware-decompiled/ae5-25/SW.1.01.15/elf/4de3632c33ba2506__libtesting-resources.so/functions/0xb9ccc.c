@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace 的调用。
+// 功能：调用 isspace 判断字符是否为空白。
 // 名称：IsSpace
 // 地址：0xb9ccc
 // 组件：libtesting-resources.so

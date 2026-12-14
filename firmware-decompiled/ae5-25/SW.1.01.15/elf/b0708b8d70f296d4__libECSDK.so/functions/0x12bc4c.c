@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_f_base64、BIO_new 的调用。
+// 功能：实现 base64Decode：解析输入并执行相应处理流程；调用 CarbitECSDK::LicenseManager::base64Decode、BIO_f_base64、BIO_new、BIO_set_flags、BIO_new_mem_buf，读写参数对象字段，返回处理结果。
 // 名称：base64Decode
 // 地址：0x12bc4c
 // 组件：libECSDK.so

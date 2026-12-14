@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：临时覆盖当前任务凭据：保存旧 cred，原子增加新 cred 引用并赋给 current->cred，返回旧凭据供 revert_creds 恢复。
 // 名称：override_creds
 // 地址：0xc0430bd0
 // 组件：Linux

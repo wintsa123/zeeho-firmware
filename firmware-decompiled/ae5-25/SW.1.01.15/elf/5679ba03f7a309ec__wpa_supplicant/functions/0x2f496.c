@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0002bf12、FUN_0002be7c、FUN_0002beda、FUN_00020888、malloc，使用字符串 "Invalid attribute in config request"，并访问全局量 LAB_0002f4b0，根据条件分支处理。
 // 名称：FUN_0002f496
 // 地址：0x2f496
 // 组件：wpa_supplicant

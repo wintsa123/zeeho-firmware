@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Threading::WriterLockGuard::WriterLockGuard、function 的调用。
+// 功能：实现 Filter：处理相关业务逻辑；调用 Threading::WriterLockGuard::WriterLockGuard、function、Threading::WriterLockGuard::~WriterLockGuard。
 // 名称：Filter
 // 地址：0x2bcedc
 // 组件：libaws-cpp-sdk-s3.so

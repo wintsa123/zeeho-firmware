@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 bitmap_alloc 分配的位图内存
 // 名称：bitmap_free
 // 地址：0xc0537c5c
 // 组件：Linux

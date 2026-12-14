@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：实现 userName[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::Url::userName_abi_cxx11_、std::__cxx11::string::string，返回处理结果。
 // 名称：userName[abi:cxx11]
 // 地址：0x1dafb0
 // 组件：libalibabacloud-oss-cpp-sdk.so

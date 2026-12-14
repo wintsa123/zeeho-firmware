@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend 的调用。
+// 功能：实现 prependGraphicsTransform：转换、编码或序列化数据；调用 QGraphicsItemPrivate::prependGraphicsTransform、operator_new、FUN_4195f9f0、FUN_419600d2、QListData::prepend，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：prependGraphicsTransform
 // 地址：0x4195830c
 // 组件：libQt5Widgets.so.5.3.2

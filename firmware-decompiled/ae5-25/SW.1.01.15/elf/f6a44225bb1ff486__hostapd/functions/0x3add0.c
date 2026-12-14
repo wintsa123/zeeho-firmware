@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：设置、写入或发送数据；调用 FUN_00033d12、FUN_00033de6、memcpy、FUN_0003a9a6、FUN_000337a0，使用字符串 "radius_msg_add_attr: too long attribute (%lu …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003add0
 // 地址：0x3add0
 // 组件：hostapd

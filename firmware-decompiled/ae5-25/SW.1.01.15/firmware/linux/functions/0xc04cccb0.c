@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color、strcmp 的调用。
+// 功能：把 kernfs_node 插入父目录子节点红黑树：依次按 namespace hash（node+0x20）、名字 hash（node+0x1c）、strcmp(name) 排序定位；同名节点存在返回 -EEXIST(-17)，插入后 rb_insert_color，目录节点同时递增父 children 计数。
 // 名称：kernfs_link_sibling
 // 地址：0xc04cccb0
 // 组件：Linux

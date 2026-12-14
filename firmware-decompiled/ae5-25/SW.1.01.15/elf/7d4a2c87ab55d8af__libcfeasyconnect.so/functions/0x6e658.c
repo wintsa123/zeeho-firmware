@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：驾驶模式槽：模式0调用关闭分支，其余模式先重置再按枚举值选择对应主题/模式显示接口。
 // 名称：slots_drive_mode
 // 地址：0x6e658
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_mem_type、pfn_valid 的调用。
+// 功能：建立 ioremap 映射核心：校验 pfn 与内存类型，查找可复用区间，分配 vm_area 并按 2MB 段或 4KB 页建立映射
 // 名称：__arm_ioremap_pfn_caller
 // 地址：0xc04132a4
 // 组件：Linux

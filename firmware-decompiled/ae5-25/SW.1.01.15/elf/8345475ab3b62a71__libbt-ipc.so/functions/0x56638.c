@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：判断当前是否可发送已准备的 SCO 包：检查传输层就绪、全局 SCO 使能与剩余槽位。
 // 名称：hci_can_send_prepared_sco_packet_now
 // 地址：0x56638
 // 组件：libbt-ipc.so

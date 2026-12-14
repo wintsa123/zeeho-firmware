@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__udivsi3 的调用。
+// 功能：初始化 IOMMU 分配池：按 page_shift 用 __udivsi3 计算页数、分配并清零位图、初始化自旋锁与空闲链表，设置边界/对齐/粒度等参数，参数非法时 software_udf 报错。
 // 名称：iommu_tbl_pool_init
 // 地址：0xc0543e3c
 // 组件：Linux

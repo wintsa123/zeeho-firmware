@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、ERR_put_error 的调用。
+// 功能：实现 PKCS12_pbe_crypt：处理相关业务逻辑；调用 EVP_CIPHER_CTX_new、ERR_put_error、EVP_PBE_CipherInit、EVP_CIPHER_CTX_free、EVP_CIPHER_CTX_block_size，使用字符串 "crypto/pkcs12/p12_decr.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_pbe_crypt
 // 地址：0x12a5ac
 // 组件：libcrypto.so.1.1

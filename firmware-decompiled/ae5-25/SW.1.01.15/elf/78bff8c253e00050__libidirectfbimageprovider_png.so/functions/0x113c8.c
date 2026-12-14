@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_get_progressive_ptr、png_get_IHDR 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_get_progressive_ptr、png_get_IHDR、png_get_valid、png_get_PLTE、png_get_tRNS，操作全局量 LAB_000118b0、LAB_000118c2，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000113c8
 // 地址：0x113c8
 // 组件：libidirectfbimageprovider_png.so

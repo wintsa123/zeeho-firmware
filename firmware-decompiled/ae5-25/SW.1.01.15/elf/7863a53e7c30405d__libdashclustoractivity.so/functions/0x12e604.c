@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo ReInit 中可见请求重绘。
+// 功能：RideDataInfo::ReInit：打印日志后调用 GetRideInfoRecord(param_1,false) 拉取记录，getNoBindFlag/getserviceExpireFlag/setShowType 刷新状态；两标志为 0 时，若 m_firstEnter(0xd9)==0 则把当前索引 this+0xbc 设为记录列表长度-1（不小于 0），否则调用 requestData 并清 m_firstEnter；最后刷新界面。
 // 名称：ReInit
 // 地址：0x12e604
 // 组件：libdashclustoractivity.so

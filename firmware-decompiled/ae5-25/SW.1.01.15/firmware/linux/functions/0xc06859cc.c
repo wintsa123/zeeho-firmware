@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_unmerge、call_fib_notifiers 的调用。
+// 功能：删除fib4规则：解除表共享(fib_unmerge)并发送FIB_EVENT_RULE_DEL通知。
 // 名称：fib4_rule_delete
 // 地址：0xc06859cc
 // 组件：Linux

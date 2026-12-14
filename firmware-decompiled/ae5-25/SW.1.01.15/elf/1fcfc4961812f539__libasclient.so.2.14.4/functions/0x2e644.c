@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、feof 的调用。
+// 功能：实现 _storeDumpInfoList：设置、写入或发送数据；调用 AudioAutoDump::_storeDumpInfoList、fopen、memset、feof、fgets，使用字符串 "/media/flash/nvm/audio_data_dump.cfg"，并访问全局量 LAB_0002e682，根据条件分支处理。
 // 名称：_storeDumpInfoList
 // 地址：0x2e644
 // 组件：libasclient.so.2.14.4

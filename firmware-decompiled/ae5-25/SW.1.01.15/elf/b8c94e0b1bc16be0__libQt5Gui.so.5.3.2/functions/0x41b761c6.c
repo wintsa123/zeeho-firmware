@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPageLayout::QPageLayout 的调用。
+// 功能：实现 devicePageLayout：处理相关业务逻辑；调用 QPagedPaintDevice::devicePageLayout、QPageLayout::QPageLayout，返回处理结果。
 // 名称：devicePageLayout
 // 地址：0x41b761c6
 // 组件：libQt5Gui.so.5.3.2

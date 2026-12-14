@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUnifiedTimer::instance、isRunning 的调用。
+// 功能：实现 uninstall：处理相关业务逻辑；调用 QAnimationDriver::uninstall、QUnifiedTimer::instance、isRunning、QElapsedTimer::isValid、QElapsedTimer::elapsed，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：uninstall
 // 地址：0x414d428e
 // 组件：libQt5Core.so.5.3.2

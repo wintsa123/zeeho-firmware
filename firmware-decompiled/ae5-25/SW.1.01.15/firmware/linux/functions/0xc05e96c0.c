@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_tm_to_time64、SBORROW4 的调用。
+// 功能：把 RTC 时间结构转换为 ktime_t：调用 rtc_tm_to_time64 得到秒数后换算为纳秒精度的 ktime。
 // 名称：rtc_tm_to_ktime
 // 地址：0xc05e96c0
 // 组件：Linux

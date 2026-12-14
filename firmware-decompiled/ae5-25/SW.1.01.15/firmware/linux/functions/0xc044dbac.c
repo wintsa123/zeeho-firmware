@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec 的调用。
+// 功能：POSIX alarm 定时器 gettime：读取 alarm 到期时间，将 ktime 转为 timespec 并回填到输出缓冲。
 // 名称：alarm_timer_get
 // 地址：0xc044dbac
 // 组件：Linux

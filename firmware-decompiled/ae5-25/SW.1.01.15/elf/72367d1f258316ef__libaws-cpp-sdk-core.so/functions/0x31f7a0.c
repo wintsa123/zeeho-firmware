@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 std::allocate_shared 为 Aws::Http::DefaultHttpClientFactory 一次性分配控制块与对象并构造返回 shared_ptr
 // 名称：allocate_shared<Aws::Http::DefaultHttpClientFactory,std::allocator<Aws::Http::DefaultHttpClientFactory>>
 // 地址：0x31f7a0
 // 组件：libaws-cpp-sdk-core.so

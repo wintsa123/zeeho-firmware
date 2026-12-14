@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建 cJSON 数组类型节点并初始化子链表。
 // 名称：cJSON_CreateArray
 // 地址：0x43c54
 // 组件：libbt-ipc.so

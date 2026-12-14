@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的生成输出路径（clk_summary_show_subtree），调用 clk_core_get_rate、clk_core_get_accuracy、clk_core_get_phase。
+// 功能：递归输出时钟子树摘要到 seq_file：按层级缩进 seq_printf 打印时钟名、enable_cnt、prepare_cnt、clk_core_get_rate 实时速率、accuracy 和 phase，再对 children 链表的每个子 core 递归调用并把缩进层级加一。
 // 名称：clk_summary_show_subtree
 // 地址：0xc054dff4
 // 组件：Linux

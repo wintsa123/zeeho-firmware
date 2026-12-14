@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：在共享锁下检查通用 HTTP 凭据是否为空或过期，必要时升级写锁并调用 Reload 从元数据服务重拉，返回最新 AWSCredentials。
 // 名称：RefreshIfExpired
 // 地址：0x36edac
 // 组件：libaws-cpp-sdk-core.so

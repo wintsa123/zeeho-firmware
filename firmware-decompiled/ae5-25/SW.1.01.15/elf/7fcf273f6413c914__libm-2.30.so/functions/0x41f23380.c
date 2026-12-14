@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、CARRY4 的调用。
+// 功能：实现 pow：处理相关业务逻辑；调用 CARRY4、FUN_41f40188、FUN_41f401bc、ABS、VectorSignedToFloat，操作全局量 LAB_41f237e4、LAB_41f23888，根据条件分支处理，返回处理结果。
 // 名称：pow
 // 地址：0x41f23380
 // 组件：libm-2.30.so

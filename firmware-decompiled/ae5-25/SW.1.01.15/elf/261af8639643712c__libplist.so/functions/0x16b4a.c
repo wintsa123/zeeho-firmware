@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 list_destroy：清理、释放相关资源或注销对象；调用 free，根据条件分支处理。
 // 名称：list_destroy
 // 地址：0x16b4a
 // 组件：libplist.so

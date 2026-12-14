@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 sem_close：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420fdabc、__twalk_r，操作全局量 DAT_42114310、LAB_420fcd54，根据条件分支处理，包含循环遍历。
 // 名称：sem_close
 // 地址：0x420fcd34
 // 组件：libpthread-2.30.so

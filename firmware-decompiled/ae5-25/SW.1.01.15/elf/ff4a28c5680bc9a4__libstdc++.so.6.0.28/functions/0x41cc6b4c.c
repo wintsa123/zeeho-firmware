@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：实现 seekoff：处理相关业务逻辑；调用 std::stringbuf::seekoff、CARRY4、SBORROW4、_M_pbump，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：seekoff
 // 地址：0x41cc6b4c
 // 组件：libstdc++.so.6.0.28

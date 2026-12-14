@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 androidLogDelFilterRule：输出日志或调试信息；调用 splog::LogService::androidLogDelFilterRule、strcmp、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：androidLogDelFilterRule
 // 地址：0x182a0
 // 组件：libsplog.so

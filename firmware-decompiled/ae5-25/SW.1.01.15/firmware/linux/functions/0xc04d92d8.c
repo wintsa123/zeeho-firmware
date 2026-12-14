@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、inode_dio_wait 的调用。
+// 功能：设置 FAT inode 属性：setattr_prepare 校验权限，处理 truncate 扩展/截断（inode_dio_wait、truncate_setsize、fat_truncate_blocks），更新权限与时间并标记 inode 脏。
 // 名称：fat_setattr
 // 地址：0xc04d92d8
 // 组件：Linux

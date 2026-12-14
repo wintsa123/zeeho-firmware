@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、config_item_get 的调用。
+// 功能：在 config_group 的子项链表中按名称查找 config_item：遍历并 strcmp 比较，命中后 config_item_get 增加引用返回，未找到返回 NULL。
 // 名称：config_group_find_item
 // 地址：0xc04d19d0
 // 组件：Linux

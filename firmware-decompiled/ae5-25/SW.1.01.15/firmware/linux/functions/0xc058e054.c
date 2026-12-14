@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_update_bits 的调用。
+// 功能：带锁的寄存器位更新接口：置位 in_bits_update 标志，调用 _regmap_update_bits，解锁。
 // 名称：regmap_update_bits_base
 // 地址：0xc058e054
 // 组件：Linux

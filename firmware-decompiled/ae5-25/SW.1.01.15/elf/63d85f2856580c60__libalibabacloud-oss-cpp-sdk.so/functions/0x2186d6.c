@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：实现 _M_insert_unique<unsigned_long_long>：设置、写入或发送数据；调用 std::allocator<unsigned long long> >::_M_insert_unique<unsigned long long>、std::allocator<unsigned_long_long>> ::_M_insert_unique<unsigned_long_long>、operator、_M_get_insert_unique_pos、_Rb_tree_iterator，根…
 // 名称：_M_insert_unique<unsigned_long_long>
 // 地址：0x2186d6
 // 组件：libalibabacloud-oss-cpp-sdk.so

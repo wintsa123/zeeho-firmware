@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c408。
+// 功能：构造 ListObjectsV2 异步调用的本地请求类型描述参数，并转调 0x3c408 将其提交给 S3Client 的执行器。
 // 名称：ListObjectsV2Async<Aws::S3::Model::ListObjectsV2Request>
 // 地址：0x3c4f0
 // 组件：libvehiclesignalmodule.so

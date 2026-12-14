@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 pbVar1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00020f40、FUN_00024e10、FUN_00020a34、FUN_00024e3c、FUN_00024f92，使用字符串 "Re-association to the same ESS"，并访问全局量 UNK_000c201d，根据条件分支处理。
 // 名称：FUN_000cd0a8
 // 地址：0xcd0a8
 // 组件：wpa_supplicant

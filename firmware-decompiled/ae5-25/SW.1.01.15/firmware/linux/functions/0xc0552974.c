@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_flush、tty_driver_flush_buffer 的调用。
+// 功能：执行 SAK 安全注意键：flush line discipline 与驱动缓冲，遍历 tty 会话进程发送 SIGKILL 并打印告警，最后清理 tty 关联
 // 名称：__do_SAK.part.0
 // 地址：0xc0552974
 // 组件：Linux

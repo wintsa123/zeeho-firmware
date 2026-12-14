@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：触发 GATT 客户端发送待处理请求：置请求标志，若未在处理则遍历 L2CAP 信道找到固定 CID 4（ATT），标记该信道并调用发送处理。
 // 名称：lib_gatt_client_send_request
 // 地址：0x7091c
 // 组件：libbt-ipc.so

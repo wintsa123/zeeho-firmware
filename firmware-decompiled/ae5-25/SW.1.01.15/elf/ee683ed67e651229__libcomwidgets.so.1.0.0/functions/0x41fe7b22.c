@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：SpDisLabel::ReleaseInstance：对非空实例经虚表偏移 0x10 的虚函数销毁并释放该单例对象。
 // 名称：ReleaseInstance
 // 地址：0x41fe7b22
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：分段读取 EEPROM：校验长度与偏移不越界，分配块缓冲循环调用 read 回调并逐块拷贝到用户态，最后回写请求头，失败返回 -EFAULT/-EINVAL。
 // 名称：ethtool_get_any_eeprom
 // 地址：0xc062ab8c
 // 组件：Linux

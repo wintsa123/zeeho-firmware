@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：服务端 NewSessionTicket 消息：按配置生成会话票据有效期；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；主要调用 __aeabi_uldivmod、CARRY4；返回计算结果或状态码。
 // 名称：FUN_004df868
 // 地址：0x4df868
 // 组件：libaws-cpp-sdk-core.so

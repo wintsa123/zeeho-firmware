@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、WriteFieldDocComment 的调用。
+// 功能：实现 GenerateBuilderMembers：处理相关业务逻辑；调用 google::protobuf::compiler::java::RepeatedMessageFieldGenerator::GenerateBuilderMembers、google::protobuf::io::Printer::Print、WriteFieldDocComment、PrintNestedBuilderFunction、get$capitalized_name$List，使用字符串 "$deprecation$…
 // 名称：GenerateBuilderMembers
 // 地址：0x5f2c0
 // 组件：libprotoc.so.8.0.0

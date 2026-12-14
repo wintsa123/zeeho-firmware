@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：在 /proc/misc 中输出一行次设备号与设备名称。
 // 名称：misc_seq_show
 // 地址：0xc0569a10
 // 组件：Linux

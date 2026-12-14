@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：GATT 添加全部服务的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTSrv_GattaddAllService
 // 地址：0x35b40
 // 组件：libbt-ipc.so

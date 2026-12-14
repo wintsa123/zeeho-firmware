@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StrPair::GetStr 的调用。
+// 功能：XMLNode 的 Value 实现：返回 XML 节点关联的名称/文本值字符串。
 // 名称：Value
 // 地址：0x386f6e
 // 组件：libaws-cpp-sdk-core.so

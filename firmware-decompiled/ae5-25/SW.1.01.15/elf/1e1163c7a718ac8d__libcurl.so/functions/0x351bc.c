@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD4_Init、MD4_Update 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 MD4_Init、FUN_00050638、MD4_Update、MD4_Final。
 // 名称：FUN_000351bc
 // 地址：0x351bc
 // 组件：libcurl.so

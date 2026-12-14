@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 7 按位与的结果是否为零。
+// 功能：实现 CRYPTO_ccm128_decrypt_ccm64：处理相关业务逻辑；调用 memset，操作全局量 LAB_002308e2、LAB_002308da，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_ccm128_decrypt_ccm64
 // 地址：0x23062c
 // 组件：libECSDK.so

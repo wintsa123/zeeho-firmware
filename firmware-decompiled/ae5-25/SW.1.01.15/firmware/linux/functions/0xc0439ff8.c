@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：准备等待：关中断检查 wait 节点是否已入队，未入队则加入等待队列头，随后设置当前任务状态（TASK_UNINTERRUPTIBLE）。
 // 名称：prepare_to_wait
 // 地址：0xc0439ff8
 // 组件：Linux

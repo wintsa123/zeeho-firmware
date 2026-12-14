@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_rcu_alloc、__memzero 的调用。
+// 功能：创建 SysV 信号量集合：分配 sem_array 并清零，初始化各 semval/sempid/sem_otime，设置权限字段，调用 ipc_addid 注册 id，失败时释放内存。
 // 名称：newary
 // 地址：0xc04fc924
 // 组件：Linux

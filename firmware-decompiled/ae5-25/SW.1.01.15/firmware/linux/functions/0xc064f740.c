@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 textsearch_prepare 的调用。
+// 功能：xt string match 的 checkentry：校验 from<=to、algo 名称长度<128、patlen<=0x80 且 flags 合法（低 2 位），调用 textsearch_prepare 编译模式串并保存 textsearch 对象，返回 0 或 textsearch 错误码/-EINVAL。
 // 名称：string_mt_check
 // 地址：0xc064f740
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_putc、seq_escape 的调用。
+// 功能：generic_show_options：/proc/mounts 输出超级块挂载选项：若 sb->s_options 非空则 seq_putc 输出逗号并用 seq_escape 转义输出选项字符串。
 // 名称：generic_show_options
 // 地址：0xc04a5650
 // 组件：Linux

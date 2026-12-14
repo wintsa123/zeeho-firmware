@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001bca78、FUN_001c4fcc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001bca78、FUN_001c4fcc、std::swap<int>，读写参数对象字段。
 // 名称：FUN_001bcb1c
 // 地址：0x1bcb1c
 // 组件：libalibabacloud-oss-cpp-sdk.so

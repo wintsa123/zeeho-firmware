@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_p2p_set_role、set_channel_bwmode 的调用。
+// 功能：实现 restore_p2p_state_handler：处理相关业务逻辑；调用 _rtw_p2p_set_role、set_channel_bwmode，根据条件分支处理，读写参数对象字段。
 // 名称：restore_p2p_state_handler
 // 地址：0x5e3e2
 // 组件：8733bs.ko

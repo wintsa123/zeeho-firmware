@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 qShapeItem：中止执行流程或报告断言失败；调用 __assert_fail、HB_ShapeItem，使用字符串 "shaper_item->item.script < HB_ScriptCount"，并访问全局量 DAT_41782d38，根据条件分支处理。
 // 名称：qShapeItem
 // 地址：0x4154e214
 // 组件：libQt5Core.so.5.3.2

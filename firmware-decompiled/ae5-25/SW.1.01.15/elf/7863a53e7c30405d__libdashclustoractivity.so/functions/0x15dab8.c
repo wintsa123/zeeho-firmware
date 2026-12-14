@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。
+// 功能：停止升级：取 "ota" 插件并调用 OTAModulePlugin::getOTAModule/OTAModule::stopUpdate 中止升级。
 // 名称：StopUpdate
 // 地址：0x15dab8
 // 组件：libdashclustoractivity.so

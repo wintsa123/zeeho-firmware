@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configure_txpower_track、printk 的调用。
+// 功能：实现 odm_txpowertracking_new_callback_thermal_meter：初始化、分配或创建对象并建立所需关联；调用 configure_txpower_track、printk、odm_get_rf_reg、phydm_get_multi_thermal_offset、multi_thermal_trim，使用字符串 "%s%sRTW: [RF] ===>odm_txpowertracking_callbac…"，并访问全局量 LAB_000f537c，根据条件分支处理。
 // 名称：odm_txpowertracking_new_callback_thermal_meter
 // 地址：0xf4a7a
 // 组件：8733bs.ko

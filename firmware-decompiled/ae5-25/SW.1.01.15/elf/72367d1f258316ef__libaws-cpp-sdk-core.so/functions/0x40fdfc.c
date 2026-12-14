@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_from_string 的调用。
+// 功能：根据签名算法把 Authorization 写入签名结果的 HTTP 头或查询参数属性列表，并设置 signature 属性。
 // 名称：FUN_0040fdfc
 // 地址：0x40fdfc
 // 组件：libaws-cpp-sdk-core.so

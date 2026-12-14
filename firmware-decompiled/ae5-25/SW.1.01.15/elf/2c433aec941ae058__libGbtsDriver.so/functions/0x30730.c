@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrAbcspCrcReverse：处理相关业务逻辑；使用常量 0xf0f0、0xf0f、0xcccc，返回处理结果。
 // 名称：CsrAbcspCrcReverse
 // 地址：0x30730
 // 组件：libGbtsDriver.so

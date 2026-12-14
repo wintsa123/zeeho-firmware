@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：实现 _M_destroy_node：清理、释放相关资源或注销对象；调用 _M_get_Node_allocator、_M_valptr、destroy<std::pair<std::__cxx11::string_const,std::__cxx11::string>>。
 // 名称：_M_destroy_node
 // 地址：0x180a46
 // 组件：libalibabacloud-oss-cpp-sdk.so

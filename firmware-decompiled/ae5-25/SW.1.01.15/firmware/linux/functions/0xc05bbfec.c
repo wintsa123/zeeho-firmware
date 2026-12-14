@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、hub_ext_port_status 的调用。
+// 功能：挂起 hub：检查端口是否挂起，必要时设置端口特性并调用 hub_quiesce。
 // 名称：hub_suspend
 // 地址：0xc05bbfec
 // 组件：Linux

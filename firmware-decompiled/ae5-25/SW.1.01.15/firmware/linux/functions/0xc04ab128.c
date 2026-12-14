@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 block_dump___mark_inode_dirty、I_BDEV 的调用。
+// 功能：标记 inode 为脏并安排写回：若 super_block 提供 dirty_inode 回调则先调用；合并 i_state 脏标志（I_DIRTY_SYNC/PAGES/TIME）并处理 DATASYNC 语义，已置位时提前返回；开启 block_dump 时打印调试；对新脏 inode 按类型解析 bdi/wb，设置 dirtied_when，将 i_io_list 移入 wb 的 dirty 或 io 链表(inode_io_list_move_locked)，并在需要时调用 wb_wakeup_delayed 唤醒延迟写回。
 // 名称：__mark_inode_dirty
 // 地址：0xc04ab128
 // 组件：Linux

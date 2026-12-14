@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：复制 secpath：分配新 secpath 并拷贝 xfrm_state 指针，逐个原子递增引用。
 // 名称：secpath_dup
 // 地址：0xc06905e0
 // 组件：Linux

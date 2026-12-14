@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_del、evdev_cleanup 的调用。
+// 功能：处理 evdev 设备断开：device_del 删除设备、evdev_cleanup 清理客户端、释放次设备号并注销 input handle。
 // 名称：evdev_disconnect
 // 地址：0xc05e79f8
 // 组件：Linux

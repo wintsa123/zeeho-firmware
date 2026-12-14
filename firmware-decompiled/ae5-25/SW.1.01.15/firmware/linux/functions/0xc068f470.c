@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_lookup_byaddr、__xfrm_state_bump_genids 的调用。
+// 功能：添加 SA 到内核表：检测重复项、必要时 bump genid，再插入并处理已有相同状态的替换/冲突。
 // 名称：xfrm_state_add
 // 地址：0xc068f470
 // 组件：Linux

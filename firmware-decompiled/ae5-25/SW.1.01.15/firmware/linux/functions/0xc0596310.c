@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注销路径（scsi_unregister），调用 put_device。
+// 功能：注销旧式 SCSI host 设备。
 // 名称：scsi_unregister
 // 地址：0xc0596310
 // 组件：Linux

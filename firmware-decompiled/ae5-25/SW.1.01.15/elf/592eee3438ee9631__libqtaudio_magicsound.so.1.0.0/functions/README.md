@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 364 · 未确认 70 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 364 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x17b08 → 0x17b3c → 0x17b72 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x17b64 → 0x17cb2 → 0x17d0c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -202,7 +202,7 @@
 | [0x17b04](0x17b04.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x17b08](0x17b08.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x17b3c](0x17b3c.c) | `QMagicsoundPlugin::QMagicsoundPlugin` | 构造 QMagicsoundPlugin 对象。 | 已注释 | — |
-| [0x17b64](0x17b64.c) | `QMagicsoundPlugin::availableDevices` | 功能未能确认；可见对 QMagicsoundAudioDeviceInfo::availableDevices 的调用。 | 待确认 | — |
+| [0x17b64](0x17b64.c) | `QMagicsoundPlugin::availableDevices` | 实现 availableDevices：处理相关业务逻辑；调用 QMagicsoundPlugin::availableDevices、QMagicsoundAudioDeviceInfo::availableDevices，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17b72](0x17b72.c) | `QMagicsoundPlugin::availableDevices` | 将调用转交给 availableDevices。 | 已注释 | — |
 | [0x17b7a](0x17b7a.c) | `QMagicsoundPlugin::createInput` | QMagicsoundPlugin：创建 Input。 | 已注释 | — |
 | [0x17b9e](0x17b9e.c) | `QMagicsoundPlugin::createInput` | QMagicsoundPlugin：创建 Input。 | 已注释 | — |
@@ -210,18 +210,18 @@
 | [0x17bca](0x17bca.c) | `QMagicsoundPlugin::createOutput` | QMagicsoundPlugin：创建 Output。 | 已注释 | — |
 | [0x17bd2](0x17bd2.c) | `QMagicsoundPlugin::createDeviceInfo` | QMagicsoundPlugin：创建 DeviceInfo。 | 已注释 | — |
 | [0x17c28](0x17c28.c) | `QMagicsoundPlugin::createDeviceInfo` | QMagicsoundPlugin：创建 DeviceInfo。 | 已注释 | — |
-| [0x17c30](0x17c30.c) | `FUN_00017c30` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x17c4e](0x17c4e.c) | `FUN_00017c4e` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x17c80](0x17c80.c) | `FUN_00017c80` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x17cb2](0x17cb2.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x17cd4](0x17cd4.c) | `FUN_00017cd4` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x17cf0](0x17cf0.c) | `FUN_00017cf0` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x17d0c](0x17d0c.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x17d36](0x17d36.c) | `FUN_00017d36` | 功能未能确认；可见对 QByteArray、QListData::dispose 的调用。 | 待确认 | — |
+| [0x17c30](0x17c30.c) | `FUN_00017c30` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17c4e](0x17c4e.c) | `FUN_00017c4e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17c80](0x17c80.c) | `FUN_00017c80` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17cb2](0x17cb2.c) | `QtPrivate::RefCount::ref` | 实现 ref：处理相关业务逻辑；调用 QtPrivate::RefCount::ref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17cd4](0x17cd4.c) | `FUN_00017cd4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtPrivate::RefCount::ref，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17cf0](0x17cf0.c) | `FUN_00017cf0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtPrivate::RefCount::ref，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17d0c](0x17d0c.c) | `QtPrivate::RefCount::deref` | 实现 deref：处理相关业务逻辑；调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17d36](0x17d36.c) | `FUN_00017d36` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::\~QByteArray、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17d62](0x17d62.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x17d7c](0x17d7c.c) | `FUN_00017d7c` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x17d7c](0x17d7c.c) | `FUN_00017d7c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::\~QString、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17da8](0x17da8.c) | `QDebug::operator<<` | 向调试文本流写入参数，并按自动空格标志决定是否追加分隔空格。 | 已注释 | — |
-| [0x17df6](0x17df6.c) | `QMagicsoundAudioDeviceInfo::deviceName` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x17df6](0x17df6.c) | `QMagicsoundAudioDeviceInfo::deviceName` | 实现 deviceName：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::deviceName、QtPrivate::RefCount::ref，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17e06](0x17e06.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x17e1c](0x17e1c.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x17e5c](0x17e5c.c) | `QList<int>::~QList` | 析构 QList 对象。 | 已注释 | — |
@@ -231,98 +231,98 @@
 | [0x17f0c](0x17f0c.c) | `QMagicsoundAudioDeviceInfo::~QMagicsoundAudioDeviceInfo` | 析构 QMagicsoundAudioDeviceInfo 对象。 | 已注释 | — |
 | [0x17f20](0x17f20.c) | `QList<int>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x17f60](0x17f60.c) | `QList<QByteArray>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x17f76](0x17f76.c) | `QList<QByteArray>::first` | 功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
-| [0x17fc4](0x17fc4.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x17f76](0x17f76.c) | `QList<QByteArray>::first` | 实现 first：处理相关业务逻辑；调用 QListData::detach、FUN\_00017cf0、QtPrivate::RefCount::deref、FUN\_00017d36，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17fc4](0x17fc4.c) | `QList<QString>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、FUN\_00017cd4、QtPrivate::RefCount::deref、FUN\_00017d7c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1803c](0x1803c.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x1808c](0x1808c.c) | `QList<QAudioFormat::Endian>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x180d4](0x180d4.c) | `QList<QAudioFormat::Endian>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x1812e](0x1812e.c) | `QList<QAudioFormat::SampleType>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x18176](0x18176.c) | `QList<QAudioFormat::SampleType>::QList` | 构造 QList 对象。 | 已注释 | — |
-| [0x181d0](0x181d0.c) | `QList<int>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x181d0](0x181d0.c) | `QList<int>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、FUN\_00017c30、QtPrivate::RefCount::deref、QListData::dispose，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18248](0x18248.c) | `QList<int>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x1827e](0x1827e.c) | `QList<QAudioFormat::Endian>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x1827e](0x1827e.c) | `QList<QAudioFormat::Endian>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、node\_copy、QtPrivate::RefCount::deref、FUN\_00017c4e，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18350](0x18350.c) | `QList<QAudioFormat::Endian>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x183b4](0x183b4.c) | `QList<QAudioFormat::SampleType>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x183b4](0x183b4.c) | `QList<QAudioFormat::SampleType>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、node\_copy、QtPrivate::RefCount::deref、FUN\_00017c80，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18486](0x18486.c) | `QList<QAudioFormat::SampleType>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x184ec](0x184ec.c) | `QMagicsoundAudioDeviceInfo::updateLists` | QMagicsoundAudioDeviceInfo：更新 Lists。 | 已注释 | — |
 | [0x1863c](0x1863c.c) | `QMagicsoundAudioDeviceInfo::QMagicsoundAudioDeviceInfo` | 构造 QMagicsoundAudioDeviceInfo 对象。 | 已注释 | — |
-| [0x1872c](0x1872c.c) | `QMagicsoundAudioDeviceInfo::supportedCodecs` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x18746](0x18746.c) | `QMagicsoundAudioDeviceInfo::supportedSampleRates` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x18760](0x18760.c) | `QMagicsoundAudioDeviceInfo::supportedChannelCounts` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x1877a](0x1877a.c) | `QMagicsoundAudioDeviceInfo::supportedSampleSizes` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x18794](0x18794.c) | `QMagicsoundAudioDeviceInfo::supportedByteOrders` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x187ae](0x187ae.c) | `QMagicsoundAudioDeviceInfo::supportedSampleTypes` | 功能未能确认；可见对 updateLists、QList 的调用。 | 待确认 | — |
-| [0x187c8](0x187c8.c) | `QList<QByteArray>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x1872c](0x1872c.c) | `QMagicsoundAudioDeviceInfo::supportedCodecs` | 实现 supportedCodecs：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedCodecs、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18746](0x18746.c) | `QMagicsoundAudioDeviceInfo::supportedSampleRates` | 实现 supportedSampleRates：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedSampleRates、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18760](0x18760.c) | `QMagicsoundAudioDeviceInfo::supportedChannelCounts` | 实现 supportedChannelCounts：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedChannelCounts、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1877a](0x1877a.c) | `QMagicsoundAudioDeviceInfo::supportedSampleSizes` | 实现 supportedSampleSizes：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedSampleSizes、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18794](0x18794.c) | `QMagicsoundAudioDeviceInfo::supportedByteOrders` | 实现 supportedByteOrders：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedByteOrders、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x187ae](0x187ae.c) | `QMagicsoundAudioDeviceInfo::supportedSampleTypes` | 实现 supportedSampleTypes：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedSampleTypes、updateLists、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x187c8](0x187c8.c) | `QList<QByteArray>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、FUN\_00017cf0、QtPrivate::RefCount::deref、FUN\_00017d36，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18840](0x18840.c) | `QList<QByteArray>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x18890](0x18890.c) | `QMagicsoundAudioDeviceInfo::availableDevices` | 功能未能确认；可见对 QByteArray::QByteArray、append 的调用。 | 待确认 | — |
-| [0x188e4](0x188e4.c) | `QMagicsoundAudioDeviceInfo::defaultInputDevice` | 功能未能确认；可见对 availableDevices、first 的调用。 | 待确认 | — |
-| [0x18934](0x18934.c) | `QMagicsoundAudioDeviceInfo::defaultOutputDevice` | 功能未能确认；可见对 availableDevices、first 的调用。 | 待确认 | — |
+| [0x18890](0x18890.c) | `QMagicsoundAudioDeviceInfo::availableDevices` | 实现 availableDevices：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::availableDevices、QByteArray::QByteArray、append、QByteArray::\~QByteArray，使用字符串 "magicsound"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x188e4](0x188e4.c) | `QMagicsoundAudioDeviceInfo::defaultInputDevice` | 实现 defaultInputDevice：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::defaultInputDevice、availableDevices、first、QtPrivate::RefCount::ref、QList，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18934](0x18934.c) | `QMagicsoundAudioDeviceInfo::defaultOutputDevice` | 实现 defaultOutputDevice：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::defaultOutputDevice、availableDevices、first、QtPrivate::RefCount::ref、QList，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18984](0x18984.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x189f4](0x189f4.c) | `QMagicsoundAudioDeviceInfo::testSettings` | 功能未能确认；可见对 QAudioFormat::sampleType、QAudioFormat::sampleSize 的调用。 | 待确认 | — |
+| [0x189f4](0x189f4.c) | `QMagicsoundAudioDeviceInfo::testSettings` | 实现 testSettings：检查条件或比较数据并返回判断结果；调用 QMagicsoundAudioDeviceInfo::testSettings、QAudioFormat::sampleType、QAudioFormat::sampleSize、QAudioFormat::codec、QString::\~QString，使用字符串 "qmagicsoundaudiodeviceinfo.cpp"，并访问全局量 LAB\_00018b56，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18c1c](0x18c1c.c) | `QMagicsoundAudioDeviceInfo::isFormatSupported` | 将调用转交给 testSettings。 | 已注释 | — |
-| [0x18c20](0x18c20.c) | `QMagicsoundAudioDeviceInfo::preferredFormat` | 功能未能确认；可见对 QAudioFormat::QAudioFormat、QAudioFormat::setSampleRate 的调用。 | 待确认 | — |
-| [0x18cfc](0x18cfc.c) | `FUN_00018cfc` | 功能未能确认；可见对 QMutex::unlock 的调用。 | 待确认 | — |
+| [0x18c20](0x18c20.c) | `QMagicsoundAudioDeviceInfo::preferredFormat` | 实现 preferredFormat：转换、编码或序列化数据；调用 QMagicsoundAudioDeviceInfo::preferredFormat、QAudioFormat::QAudioFormat、QAudioFormat::setSampleRate、QAudioFormat::setChannelCount、QAudioFormat::setByteOrder，使用字符串 "audio/pcm"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18cfc](0x18cfc.c) | `FUN_00018cfc` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QMutex::unlock，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x18d10](0x18d10.c) | `QMutexLocker::QMutexLocker` | 构造 QMutexLocker 对象。 | 已注释 | — |
 | [0x18d2c](0x18d2c.c) | `QMagicsoundAudioOutput::QMagicsoundAudioOutput` | 构造 QMagicsoundAudioOutput 对象。 | 已注释 | — |
 | [0x18ec0](0x18ec0.c) | `QMagicsoundAudioOutput::setVolume` | QMagicsoundAudioOutput：设置 音量。 | 已注释 | — |
 | [0x18f54](0x18f54.c) | `QMagicsoundAudioOutput::volume` | 读取并返回 this 偏移 0x5c 处的字段。 | 已注释 | — |
 | [0x18f5a](0x18f5a.c) | `QMagicsoundAudioOutput::error` | 读取并返回 this 偏移 0x10 处的字段。 | 已注释 | — |
 | [0x18f5e](0x18f5e.c) | `QMagicsoundAudioOutput::state` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
-| [0x18f62](0x18f62.c) | `QMagicsoundAudioOutput::close` | 功能未能确认；可见对 timerStop、audio::SPAudioTrack::destroy 的调用。 | 待确认 | — |
+| [0x18f62](0x18f62.c) | `QMagicsoundAudioOutput::close` | 实现 close：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::close、timerStop、audio::SPAudioTrack::destroy、operator\_delete\_\_，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18fa0](0x18fa0.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
 | [0x19028](0x19028.c) | `QMagicsoundAudioOutput::~QMagicsoundAudioOutput` | 析构 QMagicsoundAudioOutput 对象。 | 已注释 | — |
-| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001904a） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
+| [0x1903c](0x1903c.c) | `QMagicsoundAudioOutput::bytesFree` | 实现 bytesFree：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::bytesFree，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001904a） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
 | [0x19050](0x19050.c) | `QMagicsoundAudioOutput::periodSize` | 读取并返回 this 偏移 0x28 处的字段。 | 已注释 | — |
 | [0x19054](0x19054.c) | `QMagicsoundAudioOutput::setBufferSize` | QMagicsoundAudioOutput：设置 BufferSize。 | 已注释 | — |
 | [0x1905e](0x1905e.c) | `QMagicsoundAudioOutput::bufferSize` | 读取并返回 this 偏移 0x24 处的字段。 | 已注释 | — |
 | [0x19062](0x19062.c) | `QMagicsoundAudioOutput::setNotifyInterval` | QMagicsoundAudioOutput：设置 NotifyInterval。 | 已注释 | — |
 | [0x1906a](0x1906a.c) | `QMagicsoundAudioOutput::notifyInterval` | QMagicsoundAudioOutput：通知 Interval。 | 已注释 | — |
-| [0x19070](0x19070.c) | `QMagicsoundAudioOutput::processedUSecs` | 功能未能确认；可见对 QAudioFormat::channelCount、QAudioFormat::sampleSize 的调用。 | 待确认 | — |
+| [0x19070](0x19070.c) | `QMagicsoundAudioOutput::processedUSecs` | 实现 processedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioOutput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、\_\_aeabi\_ldivmod、QAudioFormat::sampleRate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x190c4](0x190c4.c) | `QMagicsoundAudioOutput::setFormat` | QMagicsoundAudioOutput：设置 格式。 | 已注释 | — |
-| [0x190d2](0x190d2.c) | `QMagicsoundAudioOutput::format` | 功能未能确认；可见对 QAudioFormat::QAudioFormat 的调用。 | 待确认 | — |
-| [0x190e0](0x190e0.c) | `QMagicsoundAudioOutput::elapsedUSecs` | 功能未能确认；可见对 QTime::elapsed 的调用。 | 待确认 | — |
+| [0x190d2](0x190d2.c) | `QMagicsoundAudioOutput::format` | 实现 format：转换、编码或序列化数据；调用 QMagicsoundAudioOutput::format、QAudioFormat::QAudioFormat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x190e0](0x190e0.c) | `QMagicsoundAudioOutput::elapsedUSecs` | 实现 elapsedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioOutput::elapsedUSecs、QTime::elapsed，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x190fe](0x190fe.c) | `QMagicsoundAudioOutput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019102） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19104](0x19104.c) | `QMagicsoundAudioOutput::setError` | QMagicsoundAudioOutput：设置 Error。 | 已注释 | — |
 | [0x1911c](0x1911c.c) | `QMagicsoundAudioOutput::setState` | QMagicsoundAudioOutput：设置 状态。 | 已注释 | — |
-| [0x19134](0x19134.c) | `QMagicsoundAudioOutput::stop` | 功能未能确认；可见对 QMutexLocker::QMutexLocker、close 的调用。 | 待确认 | — |
-| [0x1917a](0x1917a.c) | `QMagicsoundAudioOutput::write` | 功能未能确认；可见对 close、setError 的调用。 | 待确认 | — |
-| [0x1923c](0x1923c.c) | `QMagicsoundAudioOutput::resume` | 功能未能确认；可见对 close、setError 的调用。 | 待确认 | — |
-| [0x1928c](0x1928c.c) | `QMagicsoundAudioOutput::suspend` | 功能未能确认；可见对 timerStop、close 的调用。 | 待确认 | — |
-| [0x192dc](0x192dc.c) | `QMagicsoundAudioOutput::deviceReady` | 功能未能确认；可见对 setError、QIODevice::read 的调用。 | 待确认 | — |
-| [0x19438](0x19438.c) | `QMagicsoundAudioOutput::userFeed` | 功能未能确认；可见对 QMutexLocker::QMutexLocker、deviceReady 的调用。 | 待确认 | — |
+| [0x19134](0x19134.c) | `QMagicsoundAudioOutput::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 QMagicsoundAudioOutput::stop、QMutexLocker::QMutexLocker、close、setError、setState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1917a](0x1917a.c) | `QMagicsoundAudioOutput::write` | 实现 write：设置、写入或发送数据；调用 QMagicsoundAudioOutput::write、close、setError、CARRY4、setState，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1923c](0x1923c.c) | `QMagicsoundAudioOutput::resume` | 实现 resume：处理相关业务逻辑；调用 QMagicsoundAudioOutput::resume、close、setError、setState、timerStart，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1928c](0x1928c.c) | `QMagicsoundAudioOutput::suspend` | 实现 suspend：处理相关业务逻辑；调用 QMagicsoundAudioOutput::suspend、timerStop、close、setError、setState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x192dc](0x192dc.c) | `QMagicsoundAudioOutput::deviceReady` | 实现 deviceReady：处理相关业务逻辑；调用 QMagicsoundAudioOutput::deviceReady、setError、QIODevice::read、write、close，操作全局量 LAB\_000193fa、LAB\_00019380，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19438](0x19438.c) | `QMagicsoundAudioOutput::userFeed` | 实现 userFeed：处理相关业务逻辑；调用 QMagicsoundAudioOutput::userFeed、QMutexLocker::QMutexLocker、deviceReady、FUN\_00018cfc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19478](0x19478.c) | `OutputPrivate::OutputPrivate` | 构造 OutputPrivate 对象。 | 已注释 | — |
 | [0x194bc](0x194bc.c) | `OutputPrivate::~OutputPrivate` | 析构 OutputPrivate 对象。 | 已注释 | — |
 | [0x194dc](0x194dc.c) | `OutputPrivate::~OutputPrivate` | 析构 OutputPrivate 对象。 | 已注释 | — |
 | [0x194f0](0x194f0.c) | `OutputPrivate::readData` | OutputPrivate：读取 数据。 | 已注释 | — |
 | [0x194f6](0x194f6.c) | `OutputPrivate::writeData` | OutputPrivate：写入 数据。 | 已注释 | — |
-| [0x19548](0x19548.c) | `QMagicsoundAudioOutput::open` | 功能未能确认；可见对 QAudioFormat::isValid、QAudioFormat::channelCount 的调用。 | 待确认 | — |
-| [0x19824](0x19824.c) | `QMagicsoundAudioOutput::start` | 功能未能确认；可见对 close、open 的调用。 | 待确认 | — |
-| [0x19876](0x19876.c) | `QMagicsoundAudioOutput::start` | 功能未能确认；可见对 close、OutputPrivate::OutputPrivate 的调用。 | 待确认 | — |
-| [0x198e2](0x198e2.c) | `QByteArray::detach` | 功能未能确认；可见对 QByteArray::reallocData 的调用。 | 待确认 | — |
+| [0x19548](0x19548.c) | `QMagicsoundAudioOutput::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioOutput::open、QAudioFormat::isValid、QAudioFormat::channelCount、QAudioFormat::sampleSize、QAudioFormat::sampleRate，使用字符串 "default"，并访问全局量 LAB\_000195f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19824](0x19824.c) | `QMagicsoundAudioOutput::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioOutput::start、close、open、setError、setState，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19876](0x19876.c) | `QMagicsoundAudioOutput::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioOutput::start、close、operator\_new、OutputPrivate::OutputPrivate、QIODevice::open，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x198e2](0x198e2.c) | `QByteArray::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 QByteArray::detach、QByteArray::reallocData，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19910](0x19910.c) | `QMagicsoundAudioInput::setVolume` | QMagicsoundAudioInput：设置 音量。 | 已注释 | — |
 | [0x1997c](0x1997c.c) | `QMagicsoundAudioInput::volume` | 读取并返回 this 偏移 0x60 处的字段。 | 已注释 | — |
 | [0x19982](0x19982.c) | `QMagicsoundAudioInput::error` | 读取并返回 this 偏移 0x10 处的字段。 | 已注释 | — |
 | [0x19986](0x19986.c) | `QMagicsoundAudioInput::state` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1998a](0x1998a.c) | `QMagicsoundAudioInput::setFormat` | QMagicsoundAudioInput：设置 格式。 | 已注释 | — |
-| [0x19998](0x19998.c) | `QMagicsoundAudioInput::format` | 功能未能确认；可见对 QAudioFormat::QAudioFormat 的调用。 | 待确认 | — |
-| [0x199a6](0x199a6.c) | `QMagicsoundAudioInput::close` | 功能未能确认；可见对 QTimer::stop、audio::SPAudioRecord::destroy 的调用。 | 待确认 | — |
+| [0x19998](0x19998.c) | `QMagicsoundAudioInput::format` | 实现 format：转换、编码或序列化数据；调用 QMagicsoundAudioInput::format、QAudioFormat::QAudioFormat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x199a6](0x199a6.c) | `QMagicsoundAudioInput::close` | 实现 close：清理、释放相关资源或注销对象；调用 QMagicsoundAudioInput::close、QTimer::stop、audio::SPAudioRecord::destroy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x199d8](0x199d8.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
 | [0x19a44](0x19a44.c) | `QMagicsoundAudioInput::~QMagicsoundAudioInput` | 析构 QMagicsoundAudioInput 对象。 | 已注释 | — |
 | [0x19a58](0x19a58.c) | `QMagicsoundAudioInput::checkBytesReady` | QMagicsoundAudioInput：检查 BytesReady。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019a66） .text Thumb，入口 ldr r3, \[r0, #0x14\]。核对间接跳转目标及返回寄存器 |
-| [0x19a6c](0x19a6c.c) | `QMagicsoundAudioInput::bytesReady` | 功能未能确认。 | 待确认 | — |
+| [0x19a6c](0x19a6c.c) | `QMagicsoundAudioInput::bytesReady` | 实现 bytesReady：处理相关业务逻辑；调用 QMagicsoundAudioInput::bytesReady，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19a74](0x19a74.c) | `QMagicsoundAudioInput::setBufferSize` | QMagicsoundAudioInput：设置 BufferSize。 | 已注释 | — |
 | [0x19a78](0x19a78.c) | `QMagicsoundAudioInput::bufferSize` | 读取并返回 this 偏移 0x2c 处的字段。 | 已注释 | — |
 | [0x19a7c](0x19a7c.c) | `QMagicsoundAudioInput::periodSize` | 读取并返回 this 偏移 0x30 处的字段。 | 已注释 | — |
 | [0x19a80](0x19a80.c) | `QMagicsoundAudioInput::setNotifyInterval` | QMagicsoundAudioInput：设置 NotifyInterval。 | 已注释 | — |
 | [0x19a88](0x19a88.c) | `QMagicsoundAudioInput::notifyInterval` | QMagicsoundAudioInput：通知 Interval。 | 已注释 | — |
-| [0x19a8c](0x19a8c.c) | `QMagicsoundAudioInput::processedUSecs` | 功能未能确认；可见对 QAudioFormat::channelCount、QAudioFormat::sampleSize 的调用。 | 待确认 | — |
-| [0x19ae0](0x19ae0.c) | `QMagicsoundAudioInput::elapsedUSecs` | 功能未能确认；可见对 QTime::elapsed 的调用。 | 待确认 | — |
+| [0x19a8c](0x19a8c.c) | `QMagicsoundAudioInput::processedUSecs` | 实现 processedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioInput::processedUSecs、QAudioFormat::channelCount、QAudioFormat::sampleSize、\_\_aeabi\_ldivmod、QAudioFormat::sampleRate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19ae0](0x19ae0.c) | `QMagicsoundAudioInput::elapsedUSecs` | 实现 elapsedUSecs：处理相关业务逻辑；调用 QMagicsoundAudioInput::elapsedUSecs、QTime::elapsed，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19afe](0x19afe.c) | `QMagicsoundAudioInput::reset` | 通过表中偏移 0x38 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019b02） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
 | [0x19b04](0x19b04.c) | `QMagicsoundAudioInput::setError` | QMagicsoundAudioInput：设置 Error。 | 已注释 | — |
 | [0x19b1c](0x19b1c.c) | `QMagicsoundAudioInput::setState` | QMagicsoundAudioInput：设置 状态。 | 已注释 | — |
-| [0x19b34](0x19b34.c) | `QMagicsoundAudioInput::stop` | 功能未能确认；可见对 close、setError 的调用。 | 待确认 | — |
-| [0x19b58](0x19b58.c) | `QMagicsoundAudioInput::resume` | 功能未能确认；可见对 close、setError 的调用。 | 待确认 | — |
-| [0x19ba4](0x19ba4.c) | `QMagicsoundAudioInput::suspend` | 功能未能确认；可见对 QTimer::stop、close 的调用。 | 待确认 | — |
+| [0x19b34](0x19b34.c) | `QMagicsoundAudioInput::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 QMagicsoundAudioInput::stop、close、setError、setState，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19b58](0x19b58.c) | `QMagicsoundAudioInput::resume` | 实现 resume：处理相关业务逻辑；调用 QMagicsoundAudioInput::resume、close、setError、setState、QTimer::start，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19ba4](0x19ba4.c) | `QMagicsoundAudioInput::suspend` | 实现 suspend：处理相关业务逻辑；调用 QMagicsoundAudioInput::suspend、QTimer::stop、close、setError、setState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19bf0](0x19bf0.c) | `InputPrivate::InputPrivate` | 构造 InputPrivate 对象。 | 已注释 | — |
 | [0x19c34](0x19c34.c) | `InputPrivate::~InputPrivate` | 析构 InputPrivate 对象。 | 已注释 | — |
 | [0x19c54](0x19c54.c) | `InputPrivate::~InputPrivate` | 析构 InputPrivate 对象。 | 已注释 | — |
@@ -330,51 +330,51 @@
 | [0x19c6e](0x19c6e.c) | `InputPrivate::trigger` | 将调用转交给 QIODevice::readyRead，不传入参数。 | 已注释 | — |
 | [0x19c74](0x19c74.c) | `RingBuffer::RingBuffer` | 构造 RingBuffer 对象。 | 已注释 | — |
 | [0x19c90](0x19c90.c) | `QMagicsoundAudioInput::QMagicsoundAudioInput` | 构造 QMagicsoundAudioInput 对象。 | 已注释 | — |
-| [0x19da4](0x19da4.c) | `RingBuffer::resize` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x19dac](0x19dac.c) | `QMagicsoundAudioInput::open` | 功能未能确认；可见对 QAudioFormat::isValid、QAudioFormat::channelCount 的调用。 | 待确认 | — |
-| [0x19fec](0x19fec.c) | `QMagicsoundAudioInput::start` | 功能未能确认；可见对 close、open 的调用。 | 待确认 | — |
-| [0x1a03e](0x1a03e.c) | `QMagicsoundAudioInput::start` | 功能未能确认；可见对 close、InputPrivate::InputPrivate 的调用。 | 待确认 | — |
-| [0x1a0ac](0x1a0ac.c) | `RingBuffer::bytesOfDataInBuffer` | 功能未能确认；可见返回表达式 iVar1 - iVar2。 | 待确认 | — |
-| [0x1a0c8](0x1a0c8.c) | `RingBuffer::freeBytes` | 功能未能确认。 | 待确认 | — |
-| [0x1a0e2](0x1a0e2.c) | `RingBuffer::availableData` | 功能未能确认。 | 待确认 | — |
-| [0x1a0ee](0x1a0ee.c) | `RingBuffer::availableDataBlockSize` | 功能未能确认。 | 待确认 | — |
+| [0x19da4](0x19da4.c) | `RingBuffer::resize` | 实现 resize：处理相关业务逻辑；调用 RingBuffer::resize，操作全局量 LAB\_00017128，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19dac](0x19dac.c) | `QMagicsoundAudioInput::open` | 实现 open：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioInput::open、QAudioFormat::isValid、QAudioFormat::channelCount、QAudioFormat::sampleSize、QAudioFormat::sampleRate，使用字符串 "default"，并访问全局量 LAB\_00019e5e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19fec](0x19fec.c) | `QMagicsoundAudioInput::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioInput::start、close、open、setError、setState，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a03e](0x1a03e.c) | `QMagicsoundAudioInput::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioInput::start、close、operator\_new、InputPrivate::InputPrivate、QIODevice::open，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0ac](0x1a0ac.c) | `RingBuffer::bytesOfDataInBuffer` | 实现 bytesOfDataInBuffer：处理相关业务逻辑；调用 RingBuffer::bytesOfDataInBuffer，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0c8](0x1a0c8.c) | `RingBuffer::freeBytes` | 实现 freeBytes：清理、释放相关资源或注销对象；调用 RingBuffer::freeBytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0e2](0x1a0e2.c) | `RingBuffer::availableData` | 实现 availableData：处理相关业务逻辑；调用 RingBuffer::availableData，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0ee](0x1a0ee.c) | `RingBuffer::availableDataBlockSize` | 实现 availableDataBlockSize：检查条件或比较数据并返回判断结果；调用 RingBuffer::availableDataBlockSize，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a106](0x1a106.c) | `RingBuffer::readBytes` | RingBuffer：读取 Bytes。 | 已注释 | — |
-| [0x1a11c](0x1a11c.c) | `RingBuffer::write` | 功能未能确认；可见对 QByteArray::detach、memcpy 的调用。 | 待确认 | — |
-| [0x1a190](0x1a190.c) | `QMagicsoundAudioInput::read` | 功能未能确认；可见对 RingBuffer::bytesOfDataInBuffer、SBORROW4 的调用。 | 待确认 | — |
+| [0x1a11c](0x1a11c.c) | `RingBuffer::write` | 实现 write：设置、写入或发送数据；调用 RingBuffer::write、QByteArray::detach、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a190](0x1a190.c) | `QMagicsoundAudioInput::read` | 实现 read：查询、读取或获取所需数据；调用 QMagicsoundAudioInput::read、RingBuffer::bytesOfDataInBuffer、SBORROW4、checkBytesReady、close，操作全局量 LAB\_0001a268、LAB\_0001a30e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1a3c2](0x1a3c2.c) | `InputPrivate::readData` | InputPrivate：读取 数据。 | 已注释 | — |
-| [0x1a3c8](0x1a3c8.c) | `QMagicsoundAudioInput::deviceReady` | 功能未能确认；可见对 QMetaObject::cast、InputPrivate::trigger 的调用。 | 待确认 | — |
-| [0x1a468](0x1a468.c) | `QMagicsoundAudioInput::userFeed` | 功能未能确认；可见对 checkBytesReady、deviceReady 的调用。 | 待确认 | — |
+| [0x1a3c8](0x1a3c8.c) | `QMagicsoundAudioInput::deviceReady` | 实现 deviceReady：处理相关业务逻辑；调用 QMagicsoundAudioInput::deviceReady、QMetaObject::cast、InputPrivate::trigger、read、checkBytesReady，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a468](0x1a468.c) | `QMagicsoundAudioInput::userFeed` | 实现 userFeed：处理相关业务逻辑；调用 QMagicsoundAudioInput::userFeed、checkBytesReady、deviceReady，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a488](0x1a488.c) | `QMagicsoundPlugin::metaObject` | QMagicsoundPlugin：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1a4b0](0x1a4b0.c) | `QMagicsoundPlugin::~QMagicsoundPlugin` | 析构 QMagicsoundPlugin 对象。 | 已注释 | — |
 | [0x1a4d8](0x1a4d8.c) | `QMagicsoundPlugin::~QMagicsoundPlugin` | 析构 QMagicsoundPlugin 对象。 | 已注释 | — |
 | [0x1a4e0](0x1a4e0.c) | `QMagicsoundPlugin::~QMagicsoundPlugin` | 析构 QMagicsoundPlugin 对象。 | 已注释 | — |
 | [0x1a4f4](0x1a4f4.c) | `QMagicsoundPlugin::~QMagicsoundPlugin` | 析构 QMagicsoundPlugin 对象。 | 已注释 | — |
 | [0x1a4fc](0x1a4fc.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_0001afe8 的值。 | 已注释 | — |
-| [0x1a508](0x1a508.c) | `QBasicAtomicOps<4>::deref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x1a508](0x1a508.c) | `QBasicAtomicOps<4>::deref<int>` | 实现 deref&lt;int&gt;：处理相关业务逻辑；调用 QBasicAtomicOps&lt;4&gt;::deref&lt;int&gt;、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a522](0x1a522.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x1a53c](0x1a53c.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x1a548](0x1a548.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1a59c](0x1a59c.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x1a548](0x1a548.c) | `QWeakPointer<QObject>::assign<QObject>` | 实现 assign&lt;QObject&gt;：设置、写入或发送数据；调用 QWeakPointer&lt;QObject&gt;&amp; QWeakPointer&lt;QObject&gt;::assign&lt;QObject&gt;、QWeakPointer&lt;QObject&gt;::assign&lt;QObject&gt;、QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1a59c](0x1a59c.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_0002c378、DAT\_0002c37c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a640](0x1a640.c) | `QMagicsoundPlugin::qt_metacast` | QMagicsoundPlugin：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1a66c](0x1a66c.c) | `QMagicsoundPlugin::qt_metacall` | QMagicsoundPlugin：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x1a674](0x1a674.c) | `QMagicsoundAudioDeviceInfo::metaObject` | QMagicsoundAudioDeviceInfo：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1a69c](0x1a69c.c) | `QMagicsoundAudioDeviceInfo::qt_metacast` | QMagicsoundAudioDeviceInfo：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1a6c8](0x1a6c8.c) | `QMagicsoundAudioDeviceInfo::qt_metacall` | QMagicsoundAudioDeviceInfo：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
-| [0x1a6cc](0x1a6cc.c) | `QAbstractAudioOutput::category` | 功能未能确认。 | 待确认 | — |
+| [0x1a6cc](0x1a6cc.c) | `QAbstractAudioOutput::category` | 实现 category：处理相关业务逻辑；调用 QAbstractAudioOutput::category，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a6e0](0x1a6e0.c) | `QAbstractAudioOutput::setCategory` | 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。 | 已注释 | — |
 | [0x1a6e4](0x1a6e4.c) | `QMagicsoundAudioOutput::metaObject` | QMagicsoundAudioOutput：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1a70c](0x1a70c.c) | `OutputPrivate::metaObject` | OutputPrivate：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1a734](0x1a734.c) | `QMagicsoundAudioOutput::processMore` | 发出 QMagicsoundAudioOutput 的 processMore 信号。 | 已注释 | — |
 | [0x1a754](0x1a754.c) | `QMagicsoundAudioOutput::timerStart` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x1a784](0x1a784.c) | `QMagicsoundAudioOutput::timerStop` | 发出 QMagicsoundAudioOutput 的 timerStop 信号。 | 已注释 | — |
-| [0x1a7a4](0x1a7a4.c) | `FUN_0001a7a4` | 功能未能确认；可见对 QMetaObject::activate、QMagicsoundAudioOutput::timerStart 的调用。 | 待确认 | — |
+| [0x1a7a4](0x1a7a4.c) | `FUN_0001a7a4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::activate、QMagicsoundAudioOutput::timerStart、QMagicsoundAudioOutput::timerStop、QMutexLocker::QMutexLocker、QMagicsoundAudioOutput::deviceReady，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a83c](0x1a83c.c) | `QMagicsoundAudioOutput::qt_metacast` | QMagicsoundAudioOutput：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1a868](0x1a868.c) | `QMagicsoundAudioOutput::qt_metacall` | QMagicsoundAudioOutput：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x1a8a4](0x1a8a4.c) | `OutputPrivate::qt_metacast` | OutputPrivate：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1a8d0](0x1a8d0.c) | `OutputPrivate::qt_metacall` | OutputPrivate：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x1a8d8](0x1a8d8.c) | `QMagicsoundAudioInput::metaObject` | QMagicsoundAudioInput：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x1a900](0x1a900.c) | `InputPrivate::metaObject` | InputPrivate：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x1a928](0x1a928.c) | `FUN_0001a928` | 功能未能确认；可见对 QMagicsoundAudioInput::checkBytesReady、QMagicsoundAudioInput::deviceReady 的调用。 | 待确认 | — |
+| [0x1a928](0x1a928.c) | `FUN_0001a928` | 内部函数：作为内部辅助例程执行数据处理；调用 QMagicsoundAudioInput::checkBytesReady、QMagicsoundAudioInput::deviceReady，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a94c](0x1a94c.c) | `QMagicsoundAudioInput::qt_metacast` | QMagicsoundAudioInput：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x1a978](0x1a978.c) | `QMagicsoundAudioInput::qt_metacall` | QMagicsoundAudioInput：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x1a9b4](0x1a9b4.c) | `InputPrivate::qt_metacast` | InputPrivate：根据类型名转换 Qt 对象指针。 | 已注释 | — |

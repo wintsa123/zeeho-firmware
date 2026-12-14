@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放由页的 lru 字段串成的页链表，逐页 __put_page。
 // 名称：put_pages_list
 // 地址：0xc046bb64
 // 组件：Linux

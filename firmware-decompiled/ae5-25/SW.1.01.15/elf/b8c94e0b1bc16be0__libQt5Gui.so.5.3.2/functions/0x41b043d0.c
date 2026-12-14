@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_2 + 0x34 处的函数指针间接调用。
+// 功能：实现 availableSizes：处理相关业务逻辑；调用 QIconEngine::availableSizes、FUN_41b04410、FUN_41b01da8，读写参数对象字段，返回处理结果，反编译提示：通过 *param_2 + 0x34 处的函数指针间接调用。
 // 名称：availableSizes
 // 地址：0x41b043d0
 // 组件：libQt5Gui.so.5.3.2

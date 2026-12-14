@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（__irq_alloc_descs），调用 arch_dynirq_lower_bound、mutex_lock、bitmap_find_next_zero_area_off。
+// 功能：动态分配中断号(irq_desc)：from<0 时用 arch_dynirq_lower_bound 取动态起始号，否则要求 from<=to；在 irq_desc 锁下用 bitmap_find_next_zero_area_off 在 0x100 位位图中查找连续 cnt 个空闲编号，from 指定时编号必须匹配否则返回 -EBUSY；越界(>=0x101)返回 -ENOMEM，cnt==0 或 from>to 返回 -EINVAL；成功时为每个 irq_desc 设置 node/owner 字段、bitmap_set 占位并返回起始编号。
 // 名称：__irq_alloc_descs
 // 地址：0xc06cbd7c
 // 组件：Linux

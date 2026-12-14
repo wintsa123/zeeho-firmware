@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：匿名页建立映射时递增 mapcount：compound 页更新 compound_mapcount，普通页更新 _mapcount；首个映射时调用 __page_set_anon_rmap 建立 anon 映射，并更新 NR_ANON_MAPPED/THP 统计。
 // 名称：do_page_add_anon_rmap
 // 地址：0xc0481950
 // 组件：Linux

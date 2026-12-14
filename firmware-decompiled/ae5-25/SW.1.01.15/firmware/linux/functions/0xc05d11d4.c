@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、kstrdup 的调用。
+// 功能：复制 configfs 字符串值：限制长度不超过 126 字节，kstrdup 生成新串并去掉末尾换行，替换旧串并返回 0。
 // 名称：usb_string_copy
 // 地址：0xc05d11d4
 // 组件：Linux

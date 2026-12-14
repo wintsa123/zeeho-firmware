@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 InitTemplateVars：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::java::InitTemplateVars、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp、std::__cxx11::string::_M_assign、operator_delete，使用字符串 "ng_t"，并访问全局量 LAB_000561b0，按多分支选择处理路径。
 // 名称：InitTemplateVars
 // 地址：0x560b0
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_get_peer_cert_chain。
+// 功能：通过 0x476cde 释放连接的对端证书链
 // 名称：FUN_004a4b2a
 // 地址：0x4a4b2a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_new、ASN1_INTEGER_set 的调用。
+// 功能：实现 SXNET_add_id_ulong：设置、写入或发送数据；调用 ASN1_INTEGER_new、ASN1_INTEGER_set、ERR_put_error、ASN1_INTEGER_free、SXNET_add_id_INTEGER，使用字符串 "crypto/x509v3/v3_sxnet.c"，根据条件分支处理，返回处理结果。
 // 名称：SXNET_add_id_ulong
 // 地址：0x16f9cc
 // 组件：libcrypto.so.1.1

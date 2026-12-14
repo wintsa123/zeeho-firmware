@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：dentry LRU 隔离回调：检查 dentry 引用计数与状态，活跃项放回 LRU；可回收项从 LRU 摘下加入 shrink 列表；对 DCACHE_WILL_FREE 等状态做处理，供 shrinker 回收。
 // 名称：dentry_lru_isolate
 // 地址：0xc04a0298
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gic_configure_irq 的调用。
+// 功能：设置 GIC 中断触发类型：hwirq<0x10（SGI）直接返回 -EINVAL；hwirq>0x1f（SPI）且类型不是 4 或 1 返回 -EINVAL；否则调用 gic_configure_irq 写 GICD_ICFGR 并返回结果。
 // 名称：gic_set_type
 // 地址：0xc0545428
 // 组件：Linux

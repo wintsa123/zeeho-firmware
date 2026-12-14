@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmiocpy 的调用。
+// 功能：通用 xattr 名称列表生成器：遍历 inode 的 xattr handler 链，对每项按需调用 list 回调并累加 'name\0' 长度；缓冲区为空时返回总长度，否则在 size 限制内复制名字，空间不足返回 -ERANGE
 // 名称：generic_listxattr
 // 地址：0xc04a91d0
 // 组件：Linux

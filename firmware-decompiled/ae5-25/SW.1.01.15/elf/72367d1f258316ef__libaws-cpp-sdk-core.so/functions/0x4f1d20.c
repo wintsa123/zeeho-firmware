@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_get_peer_cert_chain。
+// 功能：判断对象的类型字段：param_1 非空且偏移 +0x10 的类型值为 4 或 5 时返回 1，否则返回 0。
 // 名称：FUN_004f1d20
 // 地址：0x4f1d20
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_cfo_tracking_debug：输出日志或调试信息；调用 memset、strcmp、snprintf、sscanf、phydm_set_crystal_cap，使用字符串 "set Xcap: {1} "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_cfo_tracking_debug
 // 地址：0xdbfba
 // 组件：8821cs.ko

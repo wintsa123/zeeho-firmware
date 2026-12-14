@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：生成 IPv4 临时端口：与 IPv6 版本共用一次性 MD5 密钥初始化，混合源/目的 IPv4 地址与端口后按端口范围取模返回。
 // 名称：secure_ipv4_port_ephemeral
 // 地址：0xc06226b4
 // 组件：Linux

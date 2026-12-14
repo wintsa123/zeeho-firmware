@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、LZCOUNT 的调用。
+// 功能：实现 supportedDocumentFormats：处理相关业务逻辑；调用 QTextDocumentWriter::supportedDocumentFormats、QByteArray::QByteArray、FUN_41ae4190、FUN_41adc2cc、FUN_41af970c，使用字符串 "plaintext"，根据条件分支处理，包含循环遍历。
 // 名称：supportedDocumentFormats
 // 地址：0x41b4580a
 // 组件：libQt5Gui.so.5.3.2

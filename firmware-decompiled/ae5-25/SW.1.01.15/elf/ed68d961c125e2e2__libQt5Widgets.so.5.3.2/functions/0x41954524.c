@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dropEvent：处理相关业务逻辑；调用 QGraphicsItem::dropEvent，根据条件分支处理，返回处理结果。
 // 名称：dropEvent
 // 地址：0x41954524
 // 组件：libQt5Widgets.so.5.3.2

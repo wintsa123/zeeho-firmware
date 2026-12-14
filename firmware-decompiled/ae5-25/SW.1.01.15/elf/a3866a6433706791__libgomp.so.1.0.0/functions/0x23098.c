@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、CARRY4 的调用。
+// 功能：实现 GOMP_taskloop_ull：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_0002feb8、CARRY4、GOMP_taskgroup_start、GOMP_taskgroup_reduction_register，操作全局量 LAB_00023124、LAB_0002340a，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_taskloop_ull
 // 地址：0x23098
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__aeabi_idiv 的调用。
+// 功能：向模拟 AGC 加入麦克风采样：按采样率降采样/计算能量并把输入帧送入 VAD 与幅度统计。
 // 名称：WebRtcAgc_AddMic
 // 地址：0x863d0
 // 组件：libbt-ipc.so

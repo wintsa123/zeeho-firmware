@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：执行 syscore 关机回调：在全局 syscore 锁下遍历 syscore_ops 链表并调用各 ops 的 shutdown 回调。
 // 名称：syscore_shutdown
 // 地址：0xc0585ce0
 // 组件：Linux

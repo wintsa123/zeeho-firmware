@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0006395a。
+// 功能：QSequentialIterableImpl::atImpl<std::vector<int>>：取容器首地址与索引，调用 FUN_0006395a 计算该元素的指针并返回。
 // 名称：atImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x6396a
 // 组件：libcfeasyconnect.so

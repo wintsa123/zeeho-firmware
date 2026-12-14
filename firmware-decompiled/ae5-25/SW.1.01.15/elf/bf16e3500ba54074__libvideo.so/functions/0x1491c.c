@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint 的调用。
+// 功能：实现 destroy：清理、释放相关资源或注销对象；调用 video::SPVideoUiRender::destroy、LogPrint，使用字符串 "<1>[-lvideo][%s %s %s %d] INF:"，根据条件分支处理，读写参数对象字段。
 // 名称：destroy
 // 地址：0x1491c
 // 组件：libvideo.so

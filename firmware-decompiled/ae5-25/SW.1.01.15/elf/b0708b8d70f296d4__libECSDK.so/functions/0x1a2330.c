@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__ctype_tolower_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、__ctype_tolower_loc、FUN_00195738，使用字符串 ":%u"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001a2330
 // 地址：0x1a2330
 // 组件：libECSDK.so

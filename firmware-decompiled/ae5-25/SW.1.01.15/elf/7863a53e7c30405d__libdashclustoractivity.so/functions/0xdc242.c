@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_power_on_passwd、MCUCOMModule::mcucom_tx_power_on_passwd 的调用。
+// 功能：PasswordUL::SetStop2Mcu：向 MCU 发送停止密码输入状态；当 this+0x200 指针非空时读取上电密码数据到 this+0x1f0，置 this+0x1ec=this、把 this[0x1f0] 第 8 位置 1，并调用 MCUCOMModule::mcucom_tx_power_on_passwd 发送。
 // 名称：SetStop2Mcu
 // 地址：0xdc242
 // 组件：libdashclustoractivity.so

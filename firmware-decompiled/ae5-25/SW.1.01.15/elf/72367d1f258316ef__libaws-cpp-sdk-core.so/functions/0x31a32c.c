@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtod、SUB84 的调用。
+// 功能：解析 JSON 数值：复制数字字符后用 strtod 转换，写入 valuedouble/type=8/valueint，溢出时保存字符串并推进扫描偏移
 // 名称：FUN_0031a32c
 // 地址：0x31a32c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：解析 TLS 1.3 会话恢复状态和票据时间；先检查 param_1、param_2、param_3 是否为空；主要调用 s2n_psk_set_identity、s2n_psk_set_secret、s2n_psk_configure_early_data、s2n_psk_set_application_protocol；失败返回 -1。
 // 名称：FUN_004cef20
 // 地址：0x4cef20
 // 组件：libaws-cpp-sdk-core.so

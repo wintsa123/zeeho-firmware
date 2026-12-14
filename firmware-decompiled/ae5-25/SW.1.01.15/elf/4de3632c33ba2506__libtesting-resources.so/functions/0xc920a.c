@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：vector<char*>::_M_insert_aux：复制构造末尾元素并右移插入点后元素，再把新元素写入插入位置。
 // 名称：_M_insert_aux<char*>
 // 地址：0xc920a
 // 组件：libtesting-resources.so

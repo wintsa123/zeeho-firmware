@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GOMP_offload_unregister：清理、释放相关资源或注销对象；操作全局量 LAB_00017bdc。
 // 名称：GOMP_offload_unregister
 // 地址：0x2a08c
 // 组件：libgomp.so.1.0.0

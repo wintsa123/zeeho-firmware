@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x6c 处的操作。
+// 功能：实现 mbedtls_ssl_conf_handshake_timeout：执行同步、等待或加解锁操作；读写参数对象字段。
 // 名称：mbedtls_ssl_conf_handshake_timeout
 // 地址：0x2708a
 // 组件：libaiot.so

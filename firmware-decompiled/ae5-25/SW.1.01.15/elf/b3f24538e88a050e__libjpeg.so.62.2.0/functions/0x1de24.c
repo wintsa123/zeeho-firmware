@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jinit_c_master_control、jinit_color_converter 的调用。
+// 功能：实现 jinit_compress_master：转换、编码或序列化数据；调用 jinit_c_master_control、jinit_color_converter、jinit_downsampler、jinit_c_prep_controller、jinit_forward_dct，根据条件分支处理，读写参数对象字段。
 // 名称：jinit_compress_master
 // 地址：0x1de24
 // 组件：libjpeg.so.62.2.0

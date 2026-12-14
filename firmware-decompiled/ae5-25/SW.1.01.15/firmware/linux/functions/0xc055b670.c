@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：按次设备号低 7 位定位 virtual console：0 取当前活跃控制台，否则取 vc_cons[i-1]，并通过输出参数标记是否为活跃控制台。
 // 名称：vcs_vc
 // 地址：0xc055b670
 // 组件：Linux

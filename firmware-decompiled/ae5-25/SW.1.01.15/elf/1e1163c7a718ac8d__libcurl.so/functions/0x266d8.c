@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020dc4、FUN_00020e30。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020dc4、FUN_00020e30、FUN_0001cafc、FUN_0001caf0、FUN_0003cdc0，使用字符串 "Failed EPSV attempt, exiting"，并访问全局量 DAT_0005a9a4，根据条件分支处理。
 // 名称：FUN_000266d8
 // 地址：0x266d8
 // 组件：libcurl.so

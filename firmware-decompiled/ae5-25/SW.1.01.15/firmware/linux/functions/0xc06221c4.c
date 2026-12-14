@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、get_net_ns_by_pid 的调用。
+// 功能：处理 RTM_NEWNSID 请求：解析 netns 属性，按 pid 获取已存在 netns，为 peer 分配或获取 netns ID（__peernet2id_alloc/idr_alloc）并广播通知；返回 0 或错误码。
 // 名称：rtnl_net_newid
 // 地址：0xc06221c4
 // 组件：Linux

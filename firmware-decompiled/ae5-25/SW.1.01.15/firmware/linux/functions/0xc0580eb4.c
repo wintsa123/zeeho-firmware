@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、printk 的调用。
+// 功能：fbdss 熄屏/亮屏控制：把 blank 标志经 IPC 发给显示协处理器。
 // 名称：fbdss_blank
 // 地址：0xc0580eb4
 // 组件：Linux

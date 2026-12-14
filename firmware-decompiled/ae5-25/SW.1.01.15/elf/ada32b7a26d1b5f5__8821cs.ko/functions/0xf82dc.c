@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_igi_toggle_8821c：处理相关业务逻辑；调用 odm_get_bb_reg、odm_set_bb_reg。
 // 名称：phydm_igi_toggle_8821c
 // 地址：0xf82dc
 // 组件：8821cs.ko

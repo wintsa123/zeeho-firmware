@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_async_constprop_0、__wake_up 的调用。
+// 功能：USB 设备移除时清理 usbfs 状态：销毁各句柄的异步请求、唤醒等待断开的进程并发送信号。
 // 名称：usbdev_remove
 // 地址：0xc05c8728
 // 组件：Linux

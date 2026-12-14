@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_LeaveLowPower、halbtcoutsrc_SetBtReg 的调用。
+// 功能：实现 hal_btcoex_btreg_write：设置、写入或发送数据；调用 halbtcoutsrc_LeaveLowPower、halbtcoutsrc_SetBtReg、halbtcoutsrc_NormalLowPower。
 // 名称：hal_btcoex_btreg_write
 // 地址：0xa9ccc
 // 组件：8733bs.ko

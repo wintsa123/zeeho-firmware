@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将字符串 param_3 赋值给 ECManagerService 的 +0x118 std::string 成员（证书时间配置）。
 // 名称：FUN_00012f5a
 // 地址：0x12f5a
 // 组件：ec_manager_service

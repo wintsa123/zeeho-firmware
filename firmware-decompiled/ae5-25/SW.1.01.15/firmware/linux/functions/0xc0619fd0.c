@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：socket 引用释放的 skb destructor：对 skb->sk 的引用计数递减，归零时调用 sk_free 释放 socket。
 // 名称：sock_efree
 // 地址：0xc0619fd0
 // 组件：Linux

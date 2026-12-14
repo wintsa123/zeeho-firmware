@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、get_fifo_instance 的调用。
+// 功能：连接 A2DP 音频：取消重连定时器、统计 FIFO 余量并启动 HAL 音频后置连接标志。
 // 名称：a2dp_sink_audio_connect
 // 地址：0x467c0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 halrf_cmn_info_hook：处理相关业务逻辑；按多分支选择处理路径，读写参数对象字段，使用常量 0x6f4、0x6f8、0x6fc。
 // 名称：halrf_cmn_info_hook
 // 地址：0xeb6c0
 // 组件：8821cs.ko

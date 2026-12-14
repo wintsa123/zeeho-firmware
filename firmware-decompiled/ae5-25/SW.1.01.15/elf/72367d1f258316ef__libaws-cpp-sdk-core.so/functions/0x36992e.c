@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、std::__cxx11::string::c_str 的调用。
+// 功能：检查 JSON 对象中是否存在指定键名。
 // 名称：KeyExists
 // 地址：0x36992e
 // 组件：libaws-cpp-sdk-core.so

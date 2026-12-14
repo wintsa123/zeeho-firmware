@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_ctx_options_init_client_mtls 的调用。
+// 功能：从内存证书和私钥初始化默认服务器 TLS 选项
 // 名称：aws_tls_ctx_options_init_default_server
 // 地址：0x46e97c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strlen 的调用。
+// 功能：BT936Control::parse()：在 param_1 中查找 param_2，找到后把 param_1 原地覆盖为 param_2 之后的内容并打印解析成功日志。
 // 名称：parse
 // 地址：0x311fc
 // 组件：libapis.so.1.0.0

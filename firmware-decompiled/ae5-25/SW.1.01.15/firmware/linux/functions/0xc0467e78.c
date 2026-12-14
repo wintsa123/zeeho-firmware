@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：网络页片段缓存分配：从 page_frag_cache 当前剩余片段切分，否则重新分配高阶页并初始化偏移与计数。
 // 名称：__alloc_page_frag
 // 地址：0xc0467e78
 // 组件：Linux

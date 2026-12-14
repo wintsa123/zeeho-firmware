@@ -9,7 +9,7 @@
     "external": 48,
     "entries": 187,
     "functions": 139,
-    "unconfirmed": 43,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -667,9 +667,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1472c.c",
-      "sha256": "1fc43217f4d014585f3df13b2d25cbbd3719258a67b721aebc1ad43735bc1b00",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47263edc5bdae4b4729fdf6c5934e2cab937399d937942417d320a7d24197bbd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_S_copy_chars；使用字符串 \"network\"；读写参数对象字段"
     },
     {
       "address": "0x14750",
@@ -677,9 +678,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14750.c",
-      "sha256": "df53289e8657ec75d13d634ccd70cba686ae7c2a1e09111a911192de16875f09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b0b00f89eb70ce0c9a5edae65e2000d5ae40b64aadf78fe4633a7375c915a45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、__android_log_print、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] time[%lds][%ldus] duration[%…\"；根据条件分支处理"
     },
     {
       "address": "0x147ac",
@@ -718,9 +720,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventPublisher::self",
       "relative_path": "functions/0x14804.c",
-      "sha256": "5c87c90a2058af8efbb05a442a398a199a7a8421f4365e16bcf4f96f3d837e61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb461b0efc329559ca42992982d95c0c253b9f61d1abfbb25bd17cd3a52c8769",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventPublisher::self、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit；操作全局量 DAT_0002813c、DAT_00028140；根据条件分支处理"
     },
     {
       "address": "0x1485c",
@@ -759,9 +762,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventPublisher::publishWifiApEvent",
       "relative_path": "functions/0x149f0.c",
-      "sha256": "70746c734ce4dab2010d90efd45fa6339fe114418756295628a635ea3439880f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a07b3be42b35835f9a6d33234d6853e0740abe01f793a6c90e426141132a3def",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventPublisher::publishWifiApEvent、android::String8::String8、__android_log_print、std::__cxx11::string::append、splus_pps::Publisher::self；使用字符串 \"NetEventPublisher\"；根据条件分支处理"
     },
     {
       "address": "0x14c08",
@@ -770,9 +774,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventPublisher::publishWifiStaEvent",
       "relative_path": "functions/0x14c08.c",
-      "sha256": "83976911f3cf3d034199c92ba5d671d3681c02ab1a90a3da006861c397fc0535",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "740af83558cae996155501cdd209ca94ce0db56e3329c1af68d8ce4bd7b5f05d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventPublisher::publishWifiStaEvent、android::String8::String8、__android_log_print、std::__cxx11::string::append、splus_pps::Publisher::self；使用字符串 \"NetEventPublisher\"；根据条件分支处理"
     },
     {
       "address": "0x14ea0",
@@ -781,9 +786,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventPublisher::publishWifiP2pEvent",
       "relative_path": "functions/0x14ea0.c",
-      "sha256": "103e246ff5f901cb46d42b3350d9e3b140bc19bce0fdbd865b60ce928b54c3fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8123fe19c29ea39ab8d6efd7f5e368d587df5d650537c3537632d6d90f3eed6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventPublisher::publishWifiP2pEvent、android::String8::String8、__android_log_print、std::__cxx11::string::append、splus_pps::Publisher::self；使用字符串 \"NetEventPublisher\"；根据条件分支处理"
     },
     {
       "address": "0x152c4",
@@ -792,9 +798,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventPublisher::publishNetlinkEvent",
       "relative_path": "functions/0x152c4.c",
-      "sha256": "ec5b12b468074415a764897a5d0518c3d57004ee187bfbddb33d7381448693ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d04c08f235fd78f68791254a9cf1f2926a61beffce8b97cb83edf211f9aa1eb9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventPublisher::publishNetlinkEvent、android::String8::String8、std::__cxx11::string::append、splus_pps::Publisher::self、FUN_0001472c；使用字符串 \"NetEventPublisher\"；根据条件分支处理"
     },
     {
       "address": "0x15524",
@@ -893,9 +900,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetlinkEventListener*>>::do_splat",
       "relative_path": "functions/0x15536.c",
-      "sha256": "ef1c69b13d83bb4382c2e5303c025e6cb05e36a200fe6586e9ff171d4c2628d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7553ffd7a44fbc5723da6efdad9944717c21d7b5f3baadf3726a06206515bd6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x15552",
@@ -904,9 +912,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiP2pEventListener*>>::do_splat",
       "relative_path": "functions/0x15552.c",
-      "sha256": "19fbfd2d760c884033c0ae9ab0121b96f69153d74f29dddc18fb65b366fa895a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad90b356cee628f8d957f9221968ddb5288c2f7ccceb47d3ff21ddd1ddc607a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1556e",
@@ -915,9 +924,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiStaEventListener*>>::do_splat",
       "relative_path": "functions/0x1556e.c",
-      "sha256": "677e0cfad6e164e35d35761f643899c519bc48ddb66deb92b7bb2e3b2bde22e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62f98a9168ed084552a54ed6fedb9814f30edf36fc1e5cdbe92fbfa13a481213",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1558a",
@@ -926,9 +936,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiApEventListener*>>::do_splat",
       "relative_path": "functions/0x1558a.c",
-      "sha256": "b421ae3f3f92ecf9be1ea3486901f4196efdf4b493d1d8922e58bfa6990a600c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fd93e92f3ecf946efd025c5193f645af17e96b9dad3ec6e4295d4de7b0926de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x155a8",
@@ -977,9 +988,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetlinkEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15648.c",
-      "sha256": "50d1a69b7894f2b24875a2d9cd34a99d92d6c1e1ad9297b9715285567f504876",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6b8af8aa107c56ae1b7adcfc5d9110929d684c57ecb1c8ce0ab95e2897cf811",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x15652",
@@ -988,9 +1000,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetlinkEventListener*>>::do_move_backward",
       "relative_path": "functions/0x15652.c",
-      "sha256": "a56d21744b755514d0b81711c4067cbc8e6a23233a1a943013506e673a5f3d2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90fe029aaf808505c8e5d0aef76350dfc95caeb8925150f000dfba04321e7d06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x1565c",
@@ -999,9 +1012,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiP2pEventListener*>>::do_move_forward",
       "relative_path": "functions/0x1565c.c",
-      "sha256": "489b0ec996a62188d15110b6faad30cdd8b4baf99e361e23a4e94a985702b057",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a09d1d7936a24cd276a0ce123a73ddf7b6e7d38a448c8fa7a2583706ead2d4ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x15666",
@@ -1010,9 +1024,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiP2pEventListener*>>::do_move_backward",
       "relative_path": "functions/0x15666.c",
-      "sha256": "d05544fc0a4b80b66c63f07da1d651eb5fb8e7179556b6ecb6925fd21bd42f2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9331bae52517f340a89b65fa5bdaa73ec0ad38f879579553d10d83234f7b768",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x15670",
@@ -1021,9 +1036,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiStaEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15670.c",
-      "sha256": "56024cb725b459b4e6ac667c8c3af8f72180be7f0a8b7d5440a1141ac95c070e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79cc0d1373438c186c833ed1ee816a0e3f6123c353fa9b2bc39621455449dca8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x1567a",
@@ -1032,9 +1048,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiStaEventListener*>>::do_move_backward",
       "relative_path": "functions/0x1567a.c",
-      "sha256": "ec3ebc95f6b3adf5c95af5adebb5ce289f173bc440212b4679b8940f1a09a6ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcbd7ee771f1caaf2e5625bf3a5033fb829ee2f21cf8985e3ea26d4f363b91d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x15684",
@@ -1043,9 +1060,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiApEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15684.c",
-      "sha256": "8842413091e6c4f50387da90b2a5e3a6e322570468a298a3ad99844ac533d12e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa30672e53625ba6aec95d1efe747a7e3b7f28c421c3f02d7394e3dd46334acc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x1568e",
@@ -1054,9 +1072,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiApEventListener*>>::do_move_backward",
       "relative_path": "functions/0x1568e.c",
-      "sha256": "1f9cedc51b8f0005d73de0fab57a4971e1cbe431bded691203029c449f51c0d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d32ff5a5be98cdf5b98e3e8d46d292f187f135bf34ee0bf83f83bbf55760fe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00014594"
     },
     {
       "address": "0x15698",
@@ -1065,9 +1084,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetlinkEventListener*>>::do_copy",
       "relative_path": "functions/0x15698.c",
-      "sha256": "71ac4702a4be4c8d1d2c331f595a5a443eeca813eb3c1ebc8075613ad5b889bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de66b32242070b085a772dfeb56100b552146e56f5e3e176ed55149c9bceee79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000144c4"
     },
     {
       "address": "0x156a2",
@@ -1076,9 +1096,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiP2pEventListener*>>::do_copy",
       "relative_path": "functions/0x156a2.c",
-      "sha256": "94fa023792f88843e61a782e214cf1cd8d20ef7b0e4c456f674cc10d35afeb32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1fa7d7c103fb8f0da953a898406dea8712be65cc48370fc8bf2656d75bc8e32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000144c4"
     },
     {
       "address": "0x156ac",
@@ -1087,9 +1108,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiStaEventListener*>>::do_copy",
       "relative_path": "functions/0x156ac.c",
-      "sha256": "61e95e512df8672cf98e9b3c816966d47032cc6f3ceb5837720c2a928db89d49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5879f20630212c749102a48fecbce5fd47840e9eee37eb793fd749d1c0cc8215",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000144c4"
     },
     {
       "address": "0x156b6",
@@ -1098,9 +1120,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiApEventListener*>>::do_copy",
       "relative_path": "functions/0x156b6.c",
-      "sha256": "fa6e17d74038734f5b0944d8ac881113312d755c2b1f6308c0f122e111677eab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ba677119362a6457be0f6b26ac0f2c254774e49bc4a9b4fd872ae4a532127b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000144c4"
     },
     {
       "address": "0x156c0",
@@ -1158,9 +1181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1571e.c",
-      "sha256": "3e405d0498363986cf196e597f510ad9aa14082cbaa46068bc13eda7a814decf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47afbf3ae9701344c2f63de0555da74c89d0aafecbc71dd75448c7c3b702c7de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15764",
@@ -1169,9 +1193,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetlinkEventListener*>>::do_compare",
       "relative_path": "functions/0x15764.c",
-      "sha256": "795d90aaaa89fb6301fecc030dd1fd05c7cc63605558dd51db024c60d0a93cdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90f1991629343f6cb0709b4307c08ebebb91e4e520f6a139c2386f9c3699f6dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x1577c",
@@ -1180,9 +1205,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiP2pEventListener*>>::do_compare",
       "relative_path": "functions/0x1577c.c",
-      "sha256": "b46faed4d30ab0f76a0514fee651806523bd82ff14c95f4e370f8eac39fec4bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cf8f15b31012134e16f2ca1eaae7948cbbfc68960d1d0cd48238b51ac0cc660",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x15794",
@@ -1191,9 +1217,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiStaEventListener*>>::do_compare",
       "relative_path": "functions/0x15794.c",
-      "sha256": "e4718332aa95f947d848993ad9d27154bdf2fd0d5e2edf21932d718fe944dd75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6da1edd73d0c01f85421339aa3841d61b0b35c6bae43e20efb2d191c5d89a15",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x157ac",
@@ -1202,9 +1229,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,network_pps::NetWifiApEventListener*>>::do_compare",
       "relative_path": "functions/0x157ac.c",
-      "sha256": "b432835953e255e2b418d7399ba2614c5e7280bacee0aca08552bdc6dab9073b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb62cc2ccc11a7dc8e98d8ebf4235375080c9000df2a5f0df7fc39f8bc1861cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x157c4",
@@ -1212,9 +1240,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x157c4.c",
-      "sha256": "6d6ba688667bfbb806bbae8760cfb125f8dd94c320f41dec3db8cf117a4844c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4ad63b08a4ba2d54360e87a49d5ba49a609fa3d64a2c66c5deb22278fee1034",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、gettimeofday、__android_log_print、__assert_fail、NetworkAutoTrace::NetworkAutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x158a8",
@@ -1223,9 +1252,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::stop",
       "relative_path": "functions/0x158a8.c",
-      "sha256": "5219cb49d9439dedcff0b690b95f2aa4f948cc48ec212b76a15391d238dc742d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b9739f289776cd5fd3c1b6d75a8c756385bb5e5e9ed43df374bdd8c2a3edb07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::stop、FUN_000157c4、splus_pps::Subscriber::self、FUN_00014750；使用字符串 \"NetEventSubscriber\"；并访问全局量 DAT_00016a1d"
     },
     {
       "address": "0x158e8",
@@ -1234,9 +1264,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::start",
       "relative_path": "functions/0x158e8.c",
-      "sha256": "95b0a6b4a27b2fe29f8698e723e2515d54aee254c6f5e310640e72ade1c8edfb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "657ea964edead4f492723c91311b3d5c9521fd227aec6a9d785a7a8c94287970",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::start、FUN_000157c4、splus_pps::Subscriber::self、FUN_00014750；使用字符串 \"NetEventSubscriber\"；返回处理结果"
     },
     {
       "address": "0x15928",
@@ -1245,9 +1276,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::registWifiApEventListener",
       "relative_path": "functions/0x15928.c",
-      "sha256": "32adddc7760a58763d1b1debd0457d882e6fa034e07de757f5e6df621ef3f357",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "940aa50dc3e3a026654608449c5205c14d98b9774e0f8c47e008375e807337b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::registWifiApEventListener、FUN_000157c4、android::SortedVectorImpl::add、FUN_00014750；使用字符串 \"NetEventSubscriber\"；读写参数对象字段"
     },
     {
       "address": "0x15970",
@@ -1256,9 +1288,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::unregistWifiApEventListener",
       "relative_path": "functions/0x15970.c",
-      "sha256": "c7fc67ee72fc0f01a7280b7d64a3af999ef2bf5b42442b88471c3c3ef314d228",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80b0e402fbd58ba8dc54fee528dc2485f11a92aa909bceda461111b72d472577",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::unregistWifiApEventListener、FUN_000157c4、android::SortedVectorImpl::remove、__android_log_print、FUN_00014750；使用字符串 \"NetEventSubscriber\"；根据条件分支处理"
     },
     {
       "address": "0x159d4",
@@ -1267,9 +1300,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::registWifiStaEventListener",
       "relative_path": "functions/0x159d4.c",
-      "sha256": "d1a3633fc8a247d1fcb9ca61e83bc634a6e84d179b8a7bc13c7c515ece2dcff1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34dcca6e56eae4887e6683978e03a32985ea8be057bebf642b62d4eb9ab00803",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::registWifiStaEventListener、FUN_000157c4、android::SortedVectorImpl::add、FUN_00014750；使用字符串 \"NetEventSubscriber\"；读写参数对象字段"
     },
     {
       "address": "0x15a1c",
@@ -1278,9 +1312,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::unregistWifiStaEventListener",
       "relative_path": "functions/0x15a1c.c",
-      "sha256": "fe3e47e2b281bfc78cc4930b65a49165884f8b6dab59d27f2154268ad9da0d8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b9ca92f216ec440d13ef97a1aa28e4d26cacb2979acc4c11324e9164e59e019",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::unregistWifiStaEventListener、FUN_000157c4、android::SortedVectorImpl::remove、__android_log_print、FUN_00014750；使用字符串 \"NetEventSubscriber\"；根据条件分支处理"
     },
     {
       "address": "0x15a80",
@@ -1289,9 +1324,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::registWifiP2pEventListener",
       "relative_path": "functions/0x15a80.c",
-      "sha256": "bcfbc7c55d27ae8d12035dff9a0ac3bb1a7505e40df2b9e44c43f550ffb61eb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7740662377f2ea64640c1bcb4175bcb9018af9dbfe3790be9b3278a1a201601",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::registWifiP2pEventListener、FUN_000157c4、android::SortedVectorImpl::add、FUN_00014750；使用字符串 \"NetEventSubscriber\"；读写参数对象字段"
     },
     {
       "address": "0x15ac8",
@@ -1300,9 +1336,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::unregistWifiP2pEventListener",
       "relative_path": "functions/0x15ac8.c",
-      "sha256": "6b21e6f3684f4d7a5b0d86f4f188648a66ff28c64320d14c3f6b8ffbe66075b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d1a65bd30decf468a50911f453184e8e8c8271c4d2b49d5c04433e9f04741aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::unregistWifiP2pEventListener、FUN_000157c4、android::SortedVectorImpl::remove、__android_log_print、FUN_00014750；使用字符串 \"NetEventSubscriber\"；根据条件分支处理"
     },
     {
       "address": "0x15b2c",
@@ -1311,9 +1348,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::registNetlinkEventListener",
       "relative_path": "functions/0x15b2c.c",
-      "sha256": "d780f702fb7935fe1b4840d73b9797dc6eaffd61129798a07ca5145f5d76792b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4109a54ad986c20c317b90a12ea69e394e5338f7d9be3befa21685401db917d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::registNetlinkEventListener、FUN_000157c4、android::SortedVectorImpl::add、FUN_00014750；使用字符串 \"NetEventSubscriber\"；读写参数对象字段"
     },
     {
       "address": "0x15b74",
@@ -1322,9 +1360,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::unregistNetlinkEventListener",
       "relative_path": "functions/0x15b74.c",
-      "sha256": "037ba261047b81880fe40d4ead9211bd554b8d3407281bf93b097dd1d13ab454",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d62853f8df043218b5cbea32fbc7005e4ee0a2978413bd9760d255a8be5e804",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::unregistNetlinkEventListener、FUN_000157c4、android::SortedVectorImpl::remove、__android_log_print、FUN_00014750；使用字符串 \"NetEventSubscriber\"；根据条件分支处理"
     },
     {
       "address": "0x15bd8",
@@ -1373,9 +1412,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::SubscriberNotifier::analyzeWifiEvent",
       "relative_path": "functions/0x15c64.c",
-      "sha256": "1f2cf2c4b3ebed6644f194717cf0d9ac948a8cb7d3204e3c22bb1ff5afbd36c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f81c9d81014cc1fba6b710bcd12a5c98faaa089c1242acd03c590aeae0cfb9e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::SubscriberNotifier::analyzeWifiEvent、FUN_000157c4、std::__cxx11::string::find、__android_log_print、FUN_0001571e；使用字符串 \"NetEventSubscriber\"；并访问全局量 DAT_00016add"
     },
     {
       "address": "0x161c4",
@@ -1384,9 +1424,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriberImpl::SubscriberNotifier::notify",
       "relative_path": "functions/0x161c4.c",
-      "sha256": "d15c943af241426899435e660137ee06138f5caa570c1dc45421effaf344988c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94c7a4a29f48ab9cfafb36a50e90319ed3e15dca3b53f67a9cf7460275554972",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriberImpl::SubscriberNotifier::notify、FUN_000157c4、std::__cxx11::string::string、std::__cxx11::string::find、std::__cxx11::string::assign；使用字符串 \"NetEventSubscriber\"；并访问全局量 LAB_000162ec"
     },
     {
       "address": "0x16418",
@@ -1395,9 +1436,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
       "relative_path": "functions/0x16418.c",
-      "sha256": "07d7b4d66fa8ffb077dfa798fec487e6f2ee1c7ac5d50485afc9f17b65dd1a11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dea16c4d1c76de0d00e7651585ca5cb4d74bba15b04aacd04598f4271b304044",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x16464",
@@ -1426,9 +1468,10 @@
       "mode": "Thumb",
       "qualified_name": "network_pps::NetEventSubscriber::self",
       "relative_path": "functions/0x16648.c",
-      "sha256": "813b114e9bada6760dbe3820770580f88ba44ee9f362f38aaf28d9d687ba23b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5101c3523dd86c217342ed7d266378cc68cee4c70f38f27d4ad3102e83c5577",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network_pps::NetEventSubscriber::self、DataMemoryBarrier、__cxa_guard_acquire、NetEventSubscriberImpl::NetEventSubscriberImpl、__cxa_guard_release；操作全局量 DAT_00028144、DAT_00028148；根据条件分支处理"
     },
     {
       "address": "0x166c0",

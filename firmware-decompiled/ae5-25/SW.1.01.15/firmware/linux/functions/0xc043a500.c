@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：尝试消费 completion：关中断检查 completion->done 计数，大于 0 则递减并返回 true，否则返回 false 不等待。
 // 名称：try_wait_for_completion
 // 地址：0xc043a500
 // 组件：Linux

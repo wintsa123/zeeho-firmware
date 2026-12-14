@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition::wakeAll、QString::startsWith 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_419224ee、FUN_41922508、FUN_4186dff2、FUN_41920864、FUN_4186e0ca，使用字符串 "//"，并访问全局量 LAB_41921f26，根据条件分支处理。
 // 名称：FUN_41921e04
 // 地址：0x41921e04
 // 组件：libQt5Widgets.so.5.3.2

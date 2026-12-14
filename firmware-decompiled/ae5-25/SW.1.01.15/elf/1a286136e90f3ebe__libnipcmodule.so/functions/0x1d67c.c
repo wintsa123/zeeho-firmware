@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、at 的调用。
+// 功能：ipc_set_setItem4：把 _tStrInfo_SetIt4 打包成8字节，先调用 setItem4 处理逻辑，再经 mcucom_tx_setItem4 发送 MCU。
 // 名称：ipc_set_setItem4
 // 地址：0x1d67c
 // 组件：libnipcmodule.so

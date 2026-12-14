@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sanity、push_pipe 的调用。
+// 功能：把 iov_iter 当前数据锁定到物理页并返回页数组：用户 iovec 用 get_user_pages_fast 锁定，pipe 直接取已有页，按 maxsize 截断并输出起始页内偏移，返回可访问字节数。
 // 名称：iov_iter_get_pages
 // 地址：0xc053a434
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_iterator 的调用。
+// 功能：reverse_iterator 区间 find_if 实现：按两反向迭代器距离遍历，每次复制迭代器并调用 FUN_0034d04a 判定所指字符，命中返回该迭代器。
 // 名称：FUN_0034ce50
 // 地址：0x34ce50
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、dlopen 的调用。
+// 功能：从当前进程/已加载模块搜索 libcrypto 符号：尝试 awslc、boringssl、系统库并按版本回退；入参 无显式参数，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00546c94
 // 地址：0x546c94
 // 组件：libaws-cpp-sdk-core.so

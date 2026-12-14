@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kfree 的调用。
+// 功能：按 pipe 最大缓冲数扩展 splice_pipe_desc 的临时数组：当 pipe->buffers(0x1c)>16 时用 kmalloc 分配页指针数组(buffers*4)和 partial 描述数组(buffers*12)，记录 nr_pages_max；任一分配失败则 kfree 已分配项并返回 -ENOMEM，否则返回 0。
 // 名称：splice_grow_spd
 // 地址：0xc04ad710
 // 组件：Linux

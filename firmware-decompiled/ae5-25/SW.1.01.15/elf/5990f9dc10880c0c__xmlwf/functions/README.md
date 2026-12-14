@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 96 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 96 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11a94 → 0x11ac4 → 0x11ae8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11a94 → 0x114b8 → 0x11b64 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -77,38 +77,38 @@
 | [0x11484](0x11484.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
 | [0x11490](0x11490.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
 | [0x1149c](0x1149c.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
-| [0x114b8](0x114b8.c) | `FUN_000114b8` | 功能未能确认；可见对 XML\_GetFeatureList、XML\_ExpatVersion 的调用。 | 待确认 | — |
+| [0x114b8](0x114b8.c) | `FUN_000114b8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML\_GetFeatureList、XML\_ExpatVersion、fprintf、fputs、fputc，使用字符串 "%s using %s "，并访问全局量 LAB\_000114ea，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x11a94](0x11a94.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x11ac4](0x11ac4.c) | `FUN_00011ac4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11ae8](0x11ae8.c) | `FUN_00011ae8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b0c](0x11b0c.c) | `FUN_00011b0c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b38](0x11b38.c) | `_FINI_0` | ELF 退出清理，0x24120 标记非零时直接返回，否则调用 0x11ae8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11b50](0x11b50.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11b64](0x11b64.c) | `FUN_00011b64` | 功能未能确认；可见查找字符串中的字符的操作。 | 待确认 | — |
-| [0x11c38](0x11c38.c) | `FUN_00011c38` | 功能未能确认；可见对 putc、fputs 的调用。 | 待确认 | — |
-| [0x11ca8](0x11ca8.c) | `FUN_00011ca8` | 功能未能确认；可见对 putc、strrchr 的调用。 | 待确认 | — |
-| [0x11d04](0x11d04.c) | `FUN_00011d04` | 功能未能确认；可见对 putc、fwrite 的调用。 | 待确认 | — |
-| [0x11dd4](0x11dd4.c) | `FUN_00011dd4` | 功能未能确认；可见对 putc、fwrite 的调用。 | 待确认 | — |
+| [0x11b64](0x11b64.c) | `FUN_00011b64` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、FUN\_00012924、malloc，使用字符串 "WINDOWS-"，并访问全局量 LAB\_00011c14\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11c38](0x11c38.c) | `FUN_00011c38` | 内部函数：作为内部辅助例程执行数据处理；调用 putc、fputs。 | 已确认（静态）、重点复核 | — |
+| [0x11ca8](0x11ca8.c) | `FUN_00011ca8` | 内部函数：作为内部辅助例程执行数据处理；调用 putc、strrchr、fputs、fwrite，操作全局量 DAT\_00012aac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11d04](0x11d04.c) | `FUN_00011d04` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、putc、fwrite，使用字符串 "&amp;#%d;"，并访问全局量 DAT\_00012ab8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x11dd4](0x11dd4.c) | `FUN_00011dd4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 putc、fprintf、fwrite，使用字符串 "&amp;#%d;"，并访问全局量 DAT\_00012ab8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x11f58](0x11f58.c) | `FUN_00011f58` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
-| [0x11f7c](0x11f7c.c) | `FUN_00011f7c` | 功能未能确认；可见对 putc、fputs 的调用。 | 待确认 | — |
-| [0x11ff8](0x11ff8.c) | `FUN_00011ff8` | 功能未能确认；可见对 putc、strrchr 的调用。 | 待确认 | — |
-| [0x12138](0x12138.c) | `FUN_00012138` | 功能未能确认；可见对 XML\_GetBase、XML\_GetCurrentByteIndex 的调用。 | 待确认 | — |
-| [0x12190](0x12190.c) | `FUN_00012190` | 功能未能确认；可见对 fwrite、strlen 的调用。 | 待确认 | — |
-| [0x12208](0x12208.c) | `FUN_00012208` | 功能未能确认；可见对 fwrite、strlen 的调用。 | 待确认 | — |
+| [0x11f7c](0x11f7c.c) | `FUN_00011f7c` | 内部函数：作为内部辅助例程执行数据处理；调用 putc、fputs、qsort、FUN\_00011dd4，操作全局量 LAB\_00011fae、LAB\_00012120\_1，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11ff8](0x11ff8.c) | `FUN_00011ff8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 putc、strrchr、fputs、fwrite、FUN\_00011dd4，使用字符串 "xmlns:n1"，并访问全局量 DAT\_00012aac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12138](0x12138.c) | `FUN_00012138` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML\_GetBase、fprintf、XML\_GetCurrentByteIndex、XML\_GetCurrentByteCount、XML\_GetCurrentLineNumber，使用字符串 "uri="%s""，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12190](0x12190.c) | `FUN_00012190` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fwrite、strlen、FUN\_00011d04、putc，使用字符串 "&lt;notation name="%s""，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12208](0x12208.c) | `FUN_00012208` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fwrite、strlen、FUN\_00011d04、putc，使用字符串 "&lt;entity name="%s""，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12324](0x12324.c) | `FUN_00012324` | 调用 fwrite 向文件流写入数据。 | 已注释 | — |
-| [0x1238c](0x1238c.c) | `FUN_0001238c` | 功能未能确认；可见对 fwrite、putc 的调用。 | 待确认 | — |
+| [0x1238c](0x1238c.c) | `FUN_0001238c` | 内部函数：作为内部辅助例程执行数据处理；调用 fwrite、FUN\_00011d04、putc、FUN\_00012138，使用字符串 "&lt;chars str=""。 | 已确认（静态）、重点复核 | — |
 | [0x123d8](0x123d8.c) | `FUN_000123d8` | 调用 fwrite 向文件流写入数据。 | 已注释 | — |
-| [0x12490](0x12490.c) | `FUN_00012490` | 功能未能确认；可见对 strlen、putc 的调用。 | 待确认 | — |
+| [0x12490](0x12490.c) | `FUN_00012490` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、strlen、FUN\_00011d04、putc、FUN\_00012138，使用字符串 "&lt;pi target="%s" data=""。 | 已确认（静态）、重点复核 | — |
 | [0x124dc](0x124dc.c) | `FUN_000124dc` | 调用 fprintf 向文件流写入格式化内容；调用 fwrite 向文件流写入数据。 | 已注释 | — |
-| [0x12510](0x12510.c) | `FUN_00012510` | 功能未能确认；可见对 XML\_GetSpecifiedAttributeCount、XML\_GetIdAttributeIndex 的调用。 | 待确认 | — |
-| [0x12614](0x12614.c) | `FUN_00012614` | 功能未能确认；可见对 XML\_GetErrorCode、XML\_ErrorString 的调用。 | 待确认 | — |
-| [0x12680](0x12680.c) | `FUN_00012680` | 功能未能确认；可见对 XML\_Parse 的调用。 | 待确认 | — |
-| [0x126b0](0x126b0.c) | `FUN_000126b0` | 功能未能确认；可见对 open、perror 的调用。 | 待确认 | — |
-| [0x127ac](0x127ac.c) | `FUN_000127ac` | 功能未能确认；可见对 strlen、strcpy 的调用。 | 待确认 | — |
-| [0x127f4](0x127f4.c) | `FUN_000127f4` | 功能未能确认；可见对 XML\_ExternalEntityParserCreate、XML\_SetBase 的调用。 | 待确认 | — |
-| [0x12850](0x12850.c) | `FUN_00012850` | 功能未能确认；可见对 XML\_ExternalEntityParserCreate、XML\_SetBase 的调用。 | 待确认 | — |
-| [0x1289c](0x1289c.c) | `FUN_0001289c` | 功能未能确认；可见对 XML\_SetBase、exit 的调用。 | 待确认 | — |
+| [0x12510](0x12510.c) | `FUN_00012510` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML\_GetSpecifiedAttributeCount、XML\_GetIdAttributeIndex、fprintf、FUN\_00012138、fwrite，使用字符串 "&lt;starttag name="%s""，并访问全局量 DAT\_00012ccc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12614](0x12614.c) | `FUN_00012614` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML\_GetErrorCode、XML\_ErrorString、fprintf、XML\_GetCurrentLineNumber、XML\_GetCurrentColumnNumber，使用字符串 "%s: (unknown message %d) "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12680](0x12680.c) | `FUN_00012680` | 内部函数：作为内部辅助例程执行数据处理；调用 XML\_Parse、FUN\_00012614，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x126b0](0x126b0.c) | `FUN_000126b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、perror、XML\_GetBuffer、close、fprintf，使用字符串 "xmlwf"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x127ac](0x127ac.c) | `FUN_000127ac` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、malloc、strcpy、strrchr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x127f4](0x127f4.c) | `FUN_000127f4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 XML\_ExternalEntityParserCreate、FUN\_000127ac、XML\_SetBase、FUN\_00012930、free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12850](0x12850.c) | `FUN_00012850` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 XML\_ExternalEntityParserCreate、FUN\_000127ac、XML\_SetBase、FUN\_000126b0、free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1289c](0x1289c.c) | `FUN_0001289c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML\_SetBase、fprintf、exit、XML\_SetExternalEntityRefHandler、FUN\_000126b0，使用字符串 "%s: out of memory"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12924](0x12924.c) | `FUN_00012924` | 直接返回常量 0。 | 已注释 | — |
-| [0x12930](0x12930.c) | `FUN_00012930` | 功能未能确认；可见对 open、perror 的调用。 | 待确认 | — |
-| [0x12a5c](0x12a5c.c) | `FUN_00012a5c` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x12930](0x12930.c) | `FUN_00012930` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、perror、\_\_fxstat、close、fprintf，使用字符串 "%s: not a regular file "，并访问全局量 DAT\_00012e2d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12a5c](0x12a5c.c) | `FUN_00012a5c` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12aa0](0x12aa0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

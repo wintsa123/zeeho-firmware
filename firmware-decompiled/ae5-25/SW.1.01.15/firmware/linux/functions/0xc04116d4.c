@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：删除 unwind 表：从全局链表摘除节点并释放其内存
 // 名称：unwind_table_del
 // 地址：0xc04116d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist_with_timeout、debug_plist_real 的调用。
+// 功能：实现 heartbeat_receive_with_timeout：查询、读取或获取所需数据；调用 property_list_service_receive_plist_with_timeout、debug_plist_real、debug_info_real、plist_free，使用字符串 "heartbeat_receive_with_timeout"，根据条件分支处理，读写参数对象字段。
 // 名称：heartbeat_receive_with_timeout
 // 地址：0x1e124
 // 组件：libimobiledevice.so

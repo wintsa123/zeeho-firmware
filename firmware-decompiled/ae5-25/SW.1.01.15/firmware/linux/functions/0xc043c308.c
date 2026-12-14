@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：重置 kmsg dumper 游标：关中断遍历所有已注册 dumper，把各自的 cur_idx/cur_seq 复位到最旧记录。
 // 名称：kmsg_dump_rewind
 // 地址：0xc043c308
 // 组件：Linux

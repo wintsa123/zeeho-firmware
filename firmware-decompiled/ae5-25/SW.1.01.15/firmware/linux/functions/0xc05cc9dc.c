@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_nents、sg_miter_start 的调用。
+// 功能：在 SCSI 请求的 scatterlist 与 usb-storage 内部缓冲区之间按偏移双向拷贝数据，并推进偏移。
 // 名称：usb_stor_access_xfer_buf
 // 地址：0xc05cc9dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、IPC_FunctionCall 的调用。
+// 功能：实现 Hal_TCON_GET_PWM_Duty：查询、读取或获取所需数据；调用 __android_log_print、IPC_FunctionCall，使用字符串 "TCON_IPC"，读写参数对象字段。
 // 名称：Hal_TCON_GET_PWM_Duty
 // 地址：0x11f20
 // 组件：libspnvm.so

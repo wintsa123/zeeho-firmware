@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<OALController>, ECIntegration*>、std::allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>、shared_ptr<std::allocator<OA…
 // 名称：allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>
 // 地址：0x50212
 // 组件：libECSink.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ts_read_mt、direct_thread_testcancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、memset、ts_read_mt、direct_thread_testcancel、FUN_000114cc，使用字符串 "tslib Input thread died "，并访问全局量 LAB_000124da，根据条件分支处理。
 // 名称：FUN_00012400
 // 地址：0x12400
 // 组件：libdirectfb_tslib.so

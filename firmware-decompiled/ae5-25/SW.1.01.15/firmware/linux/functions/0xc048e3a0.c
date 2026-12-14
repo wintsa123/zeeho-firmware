@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、map_vm_area 的调用。
+// 功能：把 zsmalloc 对象映射到内核地址：按对象 handle 校验页类型与 class，按大小决定直接返回页内地址或建立临时映射，记录映射上下文
 // 名称：zs_map_object
 // 地址：0xc048e3a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x3c 处的操作。
+// 功能：实现 fusion_reactor_destroy：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：fusion_reactor_destroy
 // 地址：0x15884
 // 组件：libfusion-1.6.so.0.3.0

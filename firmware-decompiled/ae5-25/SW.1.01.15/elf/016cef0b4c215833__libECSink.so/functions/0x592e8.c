@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见等待线程结束的操作。
+// 功能：实现 join：处理相关业务逻辑；调用 OALThread::join、pthread_join，根据条件分支处理，返回处理结果。
 // 名称：join
 // 地址：0x592e8
 // 组件：libECSink.so

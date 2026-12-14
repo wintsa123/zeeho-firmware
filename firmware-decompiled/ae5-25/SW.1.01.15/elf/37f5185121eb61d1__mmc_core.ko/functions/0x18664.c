@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 modalias_show：处理相关业务逻辑；调用 sprintf，使用字符串 "sdio:c%02Xv%04Xd%04X "，读写参数对象字段，返回处理结果。
 // 名称：modalias_show
 // 地址：0x18664
 // 组件：mmc_core.ko

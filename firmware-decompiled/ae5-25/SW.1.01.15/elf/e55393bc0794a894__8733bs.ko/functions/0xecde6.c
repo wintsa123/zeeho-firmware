@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_1byte、odm_read_4byte 的调用。
+// 功能：实现 phydm_set_csi_mask_jgr3：设置、写入或发送数据；调用 odm_read_1byte、odm_read_4byte、printk、odm_set_bb_reg，使用字符串 "%s%sRTW: [PHYDM] Pre Mask tone idx[%d]: Reg0x…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_csi_mask_jgr3
 // 地址：0xecde6
 // 组件：8733bs.ko

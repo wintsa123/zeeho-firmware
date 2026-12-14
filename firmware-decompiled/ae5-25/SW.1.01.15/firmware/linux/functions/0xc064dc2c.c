@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、xt_find_match 的调用。
+// 功能：查找并用模块自动加载请求匹配器：strnlen 限制名称 29 字节（超长返回 -EINVAL），先 xt_find_match 查找，失败则 __request_module('%st_%s', pf名, name) 后重查。
 // 名称：xt_request_find_match
 // 地址：0xc064dc2c
 // 组件：Linux

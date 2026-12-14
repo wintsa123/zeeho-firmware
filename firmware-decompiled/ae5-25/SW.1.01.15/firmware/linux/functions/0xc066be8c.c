@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、tcp_rcv_established 的调用。
+// 功能：TCP 接收分发：ESTABLISHED 状态调用 tcp_rcv_established，其余状态交给 tcp_rcv_state_process；校验和不足时补算，失败时按条件发送 RST 并释放 skb、dst。
 // 名称：tcp_v4_do_rcv
 // 地址：0xc066be8c
 // 组件：Linux

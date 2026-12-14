@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_register_target、xt_register_match 的调用。
+// 功能：注册 iptables mark 模块的 target 与 match，失败时注销已注册的 target。
 // 名称：mark_mt_init
 // 地址：0xc07eedac
 // 组件：Linux

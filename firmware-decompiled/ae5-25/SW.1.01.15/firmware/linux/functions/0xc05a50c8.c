@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fasync_helper 的调用。
+// 功能：设置 sg 文件的异步通知：调用 fasync_helper 注册或移除 FASYNC 通知。
 // 名称：sg_fasync
 // 地址：0xc05a50c8
 // 组件：Linux

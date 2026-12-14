@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、sysfs_create_link 的调用。
+// 功能：为设备绑定驱动创建 sysfs 链接：向总线通知 BIND，创建总线驱动目录指向驱动的链接及设备 side 的 driver 链接。
 // 名称：driver_sysfs_add
 // 地址：0xc058550c
 // 组件：Linux

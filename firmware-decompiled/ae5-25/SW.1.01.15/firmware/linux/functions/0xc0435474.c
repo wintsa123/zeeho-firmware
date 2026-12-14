@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_fair_sched_group、disableIRQinterrupts 的调用。
+// 功能：任务组下线：调用 unregister_fair_sched_group 从各 CPU 摘除调度实体，关中断把任务组从全局列表移除并清理相关统计。
 // 名称：sched_offline_group
 // 地址：0xc0435474
 // 组件：Linux

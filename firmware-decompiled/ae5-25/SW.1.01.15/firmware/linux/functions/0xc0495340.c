@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_put、module_put 的调用。
+// 功能：释放 cdev 引用：kobject_put 递减引用并 module_put 释放 owner 模块
 // 名称：cdev_put.part.0
 // 地址：0xc0495340
 // 组件：Linux

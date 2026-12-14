@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、send_to_hci 的调用。
+// 功能：实现 Send_HCI_Delete_Stored_Link_Key：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、memset、send_to_hci、__stack_chk_fail、CsrBtBdAddrEq，操作全局量 DAT_0047f344、LAB_0025c6f8，根据条件分支处理，包含循环遍历。
 // 名称：Send_HCI_Delete_Stored_Link_Key
 // 地址：0x25c660
 // 组件：libGbtsTask.so

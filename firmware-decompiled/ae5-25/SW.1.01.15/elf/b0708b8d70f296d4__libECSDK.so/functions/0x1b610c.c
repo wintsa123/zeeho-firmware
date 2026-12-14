@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ENGINE_get_default_RSA：查询、读取或获取所需数据；操作全局量 LAB_000e65ec、DAT_00371200，返回处理结果。
 // 名称：ENGINE_get_default_RSA
 // 地址：0x1b610c
 // 组件：libECSDK.so

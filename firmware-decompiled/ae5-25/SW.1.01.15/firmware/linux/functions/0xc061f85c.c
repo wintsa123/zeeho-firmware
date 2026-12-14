@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、__alloc_skb 的调用。
+// 功能：生成发送时间戳：取当前时间（ktime_get_with_offset），按需克隆原 skb 或分配 txstamp skb，填入 hwtstamps 后调用 __skb_complete_tx_timestamp 上报时间戳事件。
 // 名称：__skb_tstamp_tx
 // 地址：0xc061f85c
 // 组件：Linux

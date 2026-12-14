@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、Utils::DocumentView::DocumentView 的调用。
+// 功能：NewArray<DocumentView>：count 为 0 返回空指针，否则用 Aws::Malloc 分配 count 个 DocumentView（各 4 字节）并逐个构造。
 // 名称：NewArray<Aws::Utils::DocumentView>
 // 地址：0x348370
 // 组件：libaws-cpp-sdk-core.so

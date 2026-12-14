@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_sock、__local_bh_enable_ip 的调用。
+// 功能：快速获取 socket 锁：无竞争时返回 0；已被占用时进入 __lock_sock 等待，置 owned 后返回 1 表示需要慢速解锁。
 // 名称：lock_sock_fast
 // 地址：0xc0619474
 // 组件：Linux

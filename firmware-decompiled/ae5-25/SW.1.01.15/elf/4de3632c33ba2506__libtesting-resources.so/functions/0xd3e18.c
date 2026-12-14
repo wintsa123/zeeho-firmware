@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 unordered_set<string> 的迭代器提示处插入右值 string，转发到带提示的哈希表插入实现并返回结点迭代器。
 // 名称：_M_insert<std::__cxx11::string,std::__detail::_AllocNode<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>>
 // 地址：0xd3e18
 // 组件：libtesting-resources.so

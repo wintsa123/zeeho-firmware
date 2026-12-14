@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tolower 的调用。
+// 功能：在 cJSON 对象中按名称查找子项，比较键名时使用 tolower 不区分大小写。
 // 名称：cJSON_GetObjectItem
 // 地址：0x43794
 // 组件：libbt-ipc.so

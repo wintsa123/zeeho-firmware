@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_scsi_scan_host、mutex_lock 的调用。
+// 功能：异步扫描工作函数：执行 SCSI host 扫描并在完成后唤醒等待扫描完成的调用者。
 // 名称：do_scan_async
 // 地址：0xc059ce78
 // 组件：Linux

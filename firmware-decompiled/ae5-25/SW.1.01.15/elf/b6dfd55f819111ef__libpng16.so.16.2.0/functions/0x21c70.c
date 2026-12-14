@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free、png_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001c88e、FUN_00027150、png_free、png_malloc、png_calloc，使用字符串 "Row has too many bytes to allocate in memory"，并访问全局量 DAT_00029d9c，根据条件分支处理。
 // 名称：FUN_00021c70
 // 地址：0x21c70
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_resolved_endpoint_get_type 的调用。
+// 功能：判断端点解析结果是否为 endpoint 类型：读取 aws_endpoints_resolved_endpoint_get_type 并与 endpoint 枚举比较。
 // 名称：IsEndpoint
 // 地址：0x3f324e
 // 组件：libaws-cpp-sdk-core.so

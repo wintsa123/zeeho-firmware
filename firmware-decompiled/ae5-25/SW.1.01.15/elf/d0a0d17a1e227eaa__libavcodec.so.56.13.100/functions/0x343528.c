@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_vlog、av_log 的调用。
+// 功能：实现 av_log_ask_for_sample：输出日志或调试信息；调用 av_vlog、av_log，使用字符串 "If you want to help, upload a sample of this …"，根据条件分支处理。
 // 名称：av_log_ask_for_sample
 // 地址：0x343528
 // 组件：libavcodec.so.56.13.100

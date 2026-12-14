@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Format_abi_cxx11_ 的调用。
+// 功能：FormatForComparisonFailureMessage<unsigned long long,unsigned int>：格式化无符号长整型与无符号整型比较失败时的值文本。
 // 名称：FormatForComparisonFailureMessage<unsigned_long_long,unsigned_int>
 // 地址：0x9ee16
 // 组件：libtesting-resources.so

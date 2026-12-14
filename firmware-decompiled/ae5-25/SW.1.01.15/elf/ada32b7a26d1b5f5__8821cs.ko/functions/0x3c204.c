@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_set_scan_deny 的调用。
+// 功能：实现 _rtw_mi_set_scan_deny：解析输入并执行相应处理流程；调用 rtw_set_scan_deny。
 // 名称：_rtw_mi_set_scan_deny
 // 地址：0x3c204
 // 组件：8821cs.ko

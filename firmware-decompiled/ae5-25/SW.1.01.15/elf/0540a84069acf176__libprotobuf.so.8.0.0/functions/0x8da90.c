@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parser::Parser、Parser::ParseFromString 的调用。
+// 功能：实现 ParseFromString：解析输入并执行相应处理流程；调用 google::protobuf::TextFormat::ParseFromString、Parser::Parser、Parser::ParseFromString、Parser::~Parser，返回处理结果。
 // 名称：ParseFromString
 // 地址：0x8da90
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr、clear_buddies 的调用。
+// 功能：从 cfs_rq 摘除实体：更新当前运行时间与 curr、清理 buddy 标记、rb_erase 出树，更新权重与 min_vruntime，并处理休眠/唤醒的统计与负载。
 // 名称：dequeue_entity
 // 地址：0xc0437108
 // 组件：Linux

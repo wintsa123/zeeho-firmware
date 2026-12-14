@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush、CsrBtCml2caModeChangeReq_struct 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrMessageQueuePush、CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、CsrSchedTimerCancel、CsrSchedTimerSet，操作全局量 LAB_001655de，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0016556c
 // 地址：0x16556c
 // 组件：libGbtsTask.so

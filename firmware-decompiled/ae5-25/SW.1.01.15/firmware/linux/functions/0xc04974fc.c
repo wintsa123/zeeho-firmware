@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：释放 pipe_inode_info 的互斥锁：pipe->mutex 存在时调用 mutex_unlock，用于 pipe 读写的加锁配对。
 // 名称：pipe_unlock
 // 地址：0xc04974fc
 // 组件：Linux

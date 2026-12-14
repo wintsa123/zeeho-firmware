@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：keyring 的 assoc_array 比较回调：比较两个 key 的类型名和描述串（长度+memcmp），相同返回真。
 // 名称：keyring_compare_object
 // 地址：0xc05005e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0036efcc 是否为空。
+// 功能：实现 ecLog：输出日志或调试信息；调用 pthread_mutex_lock、std::__throw_system_error、memset、snprintf、strlen，使用字符串 "[%s][MCAST][%s]"，并访问全局量 DAT_00362014，根据条件分支处理。
 // 名称：ecLog
 // 地址：0x184ef0
 // 组件：libECSDK.so

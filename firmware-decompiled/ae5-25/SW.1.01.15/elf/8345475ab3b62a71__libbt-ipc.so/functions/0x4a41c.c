@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、bw_debug 的调用。
+// 功能：同步 HFP 通话状态：比较 CLCC 记录并上报通话/呼叫设置状态变化，更新本地通话列表。
 // 名称：hfp_sink_update_call_state
 // 地址：0x4a41c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、open 的调用。
+// 功能：实现 RAND_poll：执行同步、等待或加解锁操作；调用 getpid、memset、open、__fxstat、poll，操作全局量 DAT_0031e32c、DAT_00362920，根据条件分支处理，包含循环遍历。
 // 名称：RAND_poll
 // 地址：0x1d1948
 // 组件：libECSDK.so

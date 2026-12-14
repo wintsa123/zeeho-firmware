@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 Json::Value::clear、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "in Json::Value::clear(): requires complex val…"，根据条件分支处理，读写参数对象字段。
 // 名称：clear
 // 地址：0x17acf4
 // 组件：libECSDK.so

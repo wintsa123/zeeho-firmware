@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：向 netlink 消息追加一个桥端口布尔标志属性：根据 mask 计算 0/1 字节并调用 nla_put 写入属性。
 // 名称：brport_nla_put_flag.part.0
 // 地址：0xc0633d60
 // 组件：Linux

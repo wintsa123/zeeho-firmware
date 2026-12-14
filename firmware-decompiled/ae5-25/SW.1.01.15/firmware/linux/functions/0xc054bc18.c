@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、simple_strtoul 的调用。
+// 功能：sysfs 属性 pan 的 store 回调：拷贝当前 var，连续解析 xoffset、yoffset 两个值写入 var 对应字段，第二个数缺失返回 -EINVAL；随后加 console_lock 调用 fb_pan_display 更新显示起始偏移，成功返回写入字节数 count。
 // 名称：store_pan
 // 地址：0xc054bc18
 // 组件：Linux

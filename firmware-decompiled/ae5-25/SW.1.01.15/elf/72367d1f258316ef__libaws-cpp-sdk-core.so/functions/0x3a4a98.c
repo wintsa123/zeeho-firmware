@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetSsoStartUrl：设置 ssoStartUrl 字符串成员。
 // 名称：SetSsoStartUrl
 // 地址：0x3a4a98
 // 组件：libaws-cpp-sdk-core.so

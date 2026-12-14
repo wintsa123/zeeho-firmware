@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：Hyp stub 陷入公共处理：-1 时读 CP15 c4，否则写入参数
 // 名称：__hyp_stub_trap
 // 地址：0xc04119b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取 aws_string 的 C 字符串内容：先用 FUN_003fe094 校验 aws_string_is_valid，再返回 str+8 的字符区。
 // 名称：FUN_003fe054
 // 地址：0x3fe054
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：将指定 CID 的 ERTM 信道标记为忙，并触发 L2CAP 调度器检查发送状态。
 // 名称：l2cap_ertm_set_busy
 // 地址：0x5f850
 // 组件：libbt-ipc.so

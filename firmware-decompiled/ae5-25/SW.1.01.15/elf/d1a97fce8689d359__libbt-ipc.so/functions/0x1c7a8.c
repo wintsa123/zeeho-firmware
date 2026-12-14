@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmd_write 的调用。
+// 功能：实现 BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged：设置、写入或发送数据；调用 cmd_write、__stack_chk_fail，使用字符串 "HK"，根据条件分支处理。
 // 名称：BTAudioMgr_SendRsp_notifyAbsoluteVolumeChanged
 // 地址：0x1c7a8
 // 组件：libbt-ipc.so

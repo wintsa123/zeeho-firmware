@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：关闭 simple_attr 文件：调用 kfree 释放 file->private_data(0x78) 中的 attr 结构，返回 0。
 // 名称：simple_attr_release
 // 地址：0xc04aa6dc
 // 组件：Linux

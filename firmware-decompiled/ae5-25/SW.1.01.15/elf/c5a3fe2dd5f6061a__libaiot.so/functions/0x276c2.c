@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha256_free、mbedtls_sha512_free 的调用。
+// 功能：实现 mbedtls_ssl_handshake_free：清理、释放相关资源或注销对象；调用 mbedtls_sha256_free、mbedtls_sha512_free、mbedtls_platform_zeroize、mbedtls_free、FUN_0002642c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_ssl_handshake_free
 // 地址：0x276c2
 // 组件：libaiot.so

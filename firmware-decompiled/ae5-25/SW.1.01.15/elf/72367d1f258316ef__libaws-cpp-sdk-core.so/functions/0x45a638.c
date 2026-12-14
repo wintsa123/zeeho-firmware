@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_release_hold、aws_mem_release 的调用。
+// 功能：通道 future 回调任务完成：执行回调并释放通道持有
 // 名称：FUN_0045a638
 // 地址：0x45a638
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobj_map、kobject_get 的调用。
+// 功能：注册 cdev 到字符设备映射表：记录 dev 与 count，kobj_map 绑定范围、probe 与锁回调，成功增加 cdev kobject 引用
 // 名称：cdev_add
 // 地址：0xc04951e8
 // 组件：Linux

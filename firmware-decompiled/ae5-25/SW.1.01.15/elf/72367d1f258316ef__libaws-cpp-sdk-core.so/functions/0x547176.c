@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EC_POINT_get_affine_coordinates_GFp 的调用。
+// 功能：提取 EC 点仿射坐标：用 EC_POINT_get_affine_coordinates_GFp 取得 X/Y 大数并转换为字节缓冲；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547176
 // 地址：0x547176
 // 组件：libaws-cpp-sdk-core.so

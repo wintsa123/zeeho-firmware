@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_hub_init），调用 usb_register_driver、kthread_create_on_node、wake_up_process。
+// 功能：初始化 USB hub 子系统：注册 hub 驱动并创建 khubd 内核线程。
 // 名称：usb_hub_init
 // 地址：0xc05be1d0
 // 组件：Linux

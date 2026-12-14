@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的注销路径（input_unregister_handler），调用 mutex_lock、warn_slowpath_null、__wake_up。
+// 功能：注销 input handler：锁保护下移除所有 device handle，唤醒等待者，清理并释放 handler。
 // 名称：input_unregister_handler
 // 地址：0xc05e54c4
 // 组件：Linux

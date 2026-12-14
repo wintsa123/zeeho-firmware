@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 md5_append 的调用。
+// 功能：实现 md5_finish：处理相关业务逻辑；调用 md5_append、__stack_chk_fail，操作全局量 DAT_00312418，根据条件分支处理，包含循环遍历。
 // 名称：md5_finish
 // 地址：0x1591f8
 // 组件：libGbtsTask.so

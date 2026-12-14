@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415996b0、FUN_4159bd32。
+// 功能：实现 qAddPostRoutine：设置、写入或发送数据；调用 FUN_415996b0、FUN_4159bd32，根据条件分支处理，返回处理结果。
 // 名称：qAddPostRoutine
 // 地址：0x4159a760
 // 组件：libQt5Core.so.5.3.2

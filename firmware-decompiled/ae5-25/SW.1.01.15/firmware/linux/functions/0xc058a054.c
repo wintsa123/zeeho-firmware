@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：选择 runtime PM 回调：按 dev->pm_domain、class、type、driver 顺序查找对应 suspend/resume 钩子。
 // 名称：__rpm_get_callback
 // 地址：0xc058a054
 // 组件：Linux

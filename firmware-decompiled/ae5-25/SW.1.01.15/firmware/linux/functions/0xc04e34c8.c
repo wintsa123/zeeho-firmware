@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的同步路径（fuse_sync_release），调用 warn_slowpath_null、fuse_prepare_release、fuse_request_send。
+// 功能：同步释放文件：断言 kiocb 引用不大于 1，调用 fuse_prepare_release 准备 RELEASE 请求并置同步与释放标志，发送请求、释放请求对象并 kfree fuse_file。
 // 名称：fuse_sync_release
 // 地址：0xc04e34c8
 // 组件：Linux

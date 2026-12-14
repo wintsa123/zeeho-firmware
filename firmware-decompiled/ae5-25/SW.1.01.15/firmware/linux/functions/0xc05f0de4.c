@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：sysfs 的 scaling_setspeed 写接口：确认 policy 的 governor 提供 store_setspeed 回调后解析频率值并调用回调设置。
 // 名称：store_scaling_setspeed
 // 地址：0xc05f0de4
 // 组件：Linux

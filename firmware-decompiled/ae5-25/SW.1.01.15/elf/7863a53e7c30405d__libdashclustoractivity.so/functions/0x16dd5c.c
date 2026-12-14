@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewTurnRightLight：打印调试日志后，若配置对象(+0x1c)的 +0x6c 项非空，调用 QGraphicsScene::addItem 把 this+0x18 的图元加入场景以显示右转向灯。
 // 名称：NewTurnRightLight
 // 地址：0x16dd5c
 // 组件：libdashclustoractivity.so

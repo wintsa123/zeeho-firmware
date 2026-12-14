@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_headers_count 的调用。
+// 功能：按索引删除 HTTP 头：索引合法时调用 0x44e0e8 删除并返回 0，越界返回错误 10
 // 名称：aws_http_headers_erase_index
 // 地址：0x44e12e
 // 组件：libaws-cpp-sdk-core.so

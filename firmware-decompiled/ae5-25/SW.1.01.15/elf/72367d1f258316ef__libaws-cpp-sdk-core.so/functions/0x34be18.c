@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Split 的调用。
+// 功能：StringUtils::Split(const string&, char, SplitOptions)：带选项切分字符串，根据选项决定空片段处理方式后委托四参数实现。
 // 名称：Split
 // 地址：0x34be18
 // 组件：libaws-cpp-sdk-core.so

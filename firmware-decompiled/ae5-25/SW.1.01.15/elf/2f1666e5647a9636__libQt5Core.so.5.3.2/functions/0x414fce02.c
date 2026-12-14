@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove 的调用。
+// 功能：实现 erase：清理、释放相关资源或注销对象；调用 QListData::erase、remove，返回处理结果。
 // 名称：erase
 // 地址：0x414fce02
 // 组件：libQt5Core.so.5.3.2

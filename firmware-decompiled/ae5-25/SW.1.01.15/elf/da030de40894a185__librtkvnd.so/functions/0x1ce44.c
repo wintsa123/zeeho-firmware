@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prctl、epoll_ctl 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、prctl、epoll_ctl、__errno_location、strerror，使用字符串 "data_transfer_thread"，并访问全局量 DAT_00048ec0，根据条件分支处理。
 // 名称：FUN_0001ce44
 // 地址：0x1ce44
 // 组件：librtkvnd.so

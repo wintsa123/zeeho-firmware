@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_key_type_and_desc 的调用。
+// 功能：keyring 的 key chunk 获取回调：根据查询层深度从 key 的哈希/描述数据中取出对应 chunk，供 assoc_array 逐层比较。
 // 名称：keyring_get_key_chunk
 // 地址：0xc05004bc
 // 组件：Linux

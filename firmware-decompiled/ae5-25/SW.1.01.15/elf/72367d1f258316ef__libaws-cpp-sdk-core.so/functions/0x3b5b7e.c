@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：把 std::function<void()>* 指针压入队列尾部，委托 deque::push_back。
 // 名称：push
 // 地址：0x3b5b7e
 // 组件：libaws-cpp-sdk-core.so

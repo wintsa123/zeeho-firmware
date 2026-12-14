@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __legitimize_mnt、mntput_no_expire 的调用。
+// 功能：为 RCU 无锁查找得到的 vfsmount 取得稳定引用：调用 __legitimize_mnt 并重试，成功返回 1；若拿到已失效 mount 则清空其 mnt_ns 并 mntput_no_expire，返回 0
 // 名称：legitimize_mnt
 // 地址：0xc04a616c
 // 组件：Linux

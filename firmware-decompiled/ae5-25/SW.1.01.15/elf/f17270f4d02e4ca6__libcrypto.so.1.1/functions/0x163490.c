@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、ERR_put_error 的调用。
+// 功能：实现 i2d_DSA_PUBKEY：处理相关业务逻辑；调用 EVP_PKEY_new、ERR_put_error、EVP_PKEY_set1_DSA、i2d_PUBKEY、EVP_PKEY_free，使用字符串 "crypto/x509/x_pubkey.c"，根据条件分支处理，返回处理结果。
 // 名称：i2d_DSA_PUBKEY
 // 地址：0x163490
 // 组件：libcrypto.so.1.1

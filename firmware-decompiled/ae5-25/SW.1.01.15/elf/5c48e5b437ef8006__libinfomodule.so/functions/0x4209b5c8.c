@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：QWeakPointer<QObject>::assign：获取对象共享计数并替换弱指针内容。
 // 名称：assign<QObject>
 // 地址：0x4209b5c8
 // 组件：libinfomodule.so

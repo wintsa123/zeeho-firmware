@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的入队路径（usb_queue_reset_device），调用 queue_work_on、usb_get_intf。
+// 功能：调度 USB 设备复位工作：取得接口引用并把复位工作排入工作队列。
 // 名称：usb_queue_reset_device
 // 地址：0xc05b9c30
 // 组件：Linux

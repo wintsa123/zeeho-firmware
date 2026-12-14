@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、havege_status_dump 的调用。
+// 功能：实现 error_exit：输出日志或调试信息；调用 vsnprintf、fprintf、havege_status_dump、unlink、syslog，使用字符串 "%s: %s "，并访问全局量 DAT_000240f0，根据条件分支处理。
 // 名称：error_exit
 // 地址：0x120a0
 // 组件：haveged

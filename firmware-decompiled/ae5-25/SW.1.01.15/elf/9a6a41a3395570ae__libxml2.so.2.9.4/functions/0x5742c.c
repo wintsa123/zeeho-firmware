@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName2、xmlHashCreateDict 的调用。
+// 功能：实现 xmlAddElementDecl：设置、写入或发送数据；调用 FUN_0005544c、xmlSplitQName2、xmlHashCreateDict、FUN_00055320、xmlHashLookup2，使用字符串 "xmlAddElementDecl: content != NULL for EMPTY "，并访问全局量 LAB_00057522，按多分支选择处理路径。
 // 名称：xmlAddElementDecl
 // 地址：0x5742c
 // 组件：libxml2.so.2.9.4

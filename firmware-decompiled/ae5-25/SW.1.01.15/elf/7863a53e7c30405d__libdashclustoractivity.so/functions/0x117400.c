@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 slot_keyLongEn 中可见启动定时器，间接调用目标待核。
+// 功能：Menu::slot_keyLongEn：记录带标志位的调试日志；操作标志开启时重启定时器，并以参数 600 调用内部控件虚函数（偏移 0xec）处理长按事件。
 // 名称：slot_keyLongEn
 // 地址：0x117400
 // 组件：libdashclustoractivity.so

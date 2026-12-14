@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在Trie节点中查找匹配给定前缀的fib_alias：遍历节点fa_head/alias链表，比较prefixlen与tos/scope等返回匹配项。
 // 名称：fib_find_alias
 // 地址：0xc067f168
 // 组件：Linux

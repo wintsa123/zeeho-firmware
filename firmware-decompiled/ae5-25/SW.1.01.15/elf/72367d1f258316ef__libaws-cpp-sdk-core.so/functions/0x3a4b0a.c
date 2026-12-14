@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetSsoAccountId：设置 ssoAccountId 字符串成员。
 // 名称：SetSsoAccountId
 // 地址：0x3a4b0a
 // 组件：libaws-cpp-sdk-core.so

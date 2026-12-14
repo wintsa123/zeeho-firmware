@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_strdup 的调用。
+// 功能：实现 OSSL_STORE_INFO_get1_NAME_description：设置、写入或发送数据；调用 ERR_put_error、CRYPTO_strdup，使用字符串 "crypto/store/store_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：OSSL_STORE_INFO_get1_NAME_description
 // 地址：0x150334
 // 组件：libcrypto.so.1.1

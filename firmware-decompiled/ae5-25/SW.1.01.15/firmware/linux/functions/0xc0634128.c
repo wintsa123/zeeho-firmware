@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、nlmsg_notify 的调用。
+// 功能：发送桥端口变更通知：分配 netlink skb，调用设备 ndo_bridge_getlink 回调填充消息，若非空则 nlmsg_notify 广播；失败释放 skb 并报告错误。
 // 名称：rtnl_bridge_notify.part.0
 // 地址：0xc0634128
 // 组件：Linux

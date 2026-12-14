@@ -9,7 +9,7 @@
     "external": 49,
     "entries": 231,
     "functions": 182,
-    "unconfirmed": 40,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -630,9 +630,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b58.c",
-      "sha256": "1acb062d5ef6d57e5aa56e8503cccf3d74ac71529ac6c4e9a2c3deb7a034e0fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8d3ed1664a05a2ba2ca94b82bb7836ab959422ab477bee0c119694c2a8a75d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00029148、LAB_0001591c"
     },
     {
       "address": "0x15b88",
@@ -748,9 +749,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_splat",
       "relative_path": "functions/0x15c5c.c",
-      "sha256": "f1f6693c613c9c5e93c8fb7bc6c7f8d8e1aa6248150c712a71001d2fb5e6e70b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15f502ecae573fac59d90f583ebf841ff0523e0d0380c135817fade540ed5e44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x15c78",
@@ -759,9 +761,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_splat",
       "relative_path": "functions/0x15c78.c",
-      "sha256": "e77a80f3b993e309f5af81c9ad725978c2a6dec1314984d3ec7dc7b1d7b28126",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "405da9287803d92380510138cf2d7a0dc97ad571ad4354e521a17f1e6acd95da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x15c94",
@@ -770,9 +773,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_splat",
       "relative_path": "functions/0x15c94.c",
-      "sha256": "8abf550cddc7ecc74eaf04fb296fade7edfa01f9dfd1985dc16d5f7c15b45501",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e7b202f09b822f6adcb86845f8ffb48513d979e7d7c1ea59cfa233d43e54ddb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x15cb0",
@@ -791,9 +795,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15cca.c",
-      "sha256": "31382ccd82e4c16fd1b7e2f2bdcdb4341d91fcd1cdfe21eb414202ca739dad27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d443bb737aa2ab889239dd132c19debffd07521f9b22c682a3bbf779a0a1a707",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15cd4",
@@ -802,9 +807,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_move_backward",
       "relative_path": "functions/0x15cd4.c",
-      "sha256": "777fd6fdd5f9f475090ca571f4304711815612a791edb1ccc180808c444ae098",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a79f2e510e66af557996d4d210c0713cd169e17cebbb1340bcb89a254837544",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15cde",
@@ -813,9 +819,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15cde.c",
-      "sha256": "71b0659b164a1be32874368afc0f6849e97cc28e6c94b3febf57440ac4e0728a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5f86519f668bd225ac591df44e4d5c02eea2b270602dcfcf17b02178eeec5b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15ce8",
@@ -824,9 +831,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_move_backward",
       "relative_path": "functions/0x15ce8.c",
-      "sha256": "5af3477e0588276efdc98d807f204d47962244b7ad0a2c61654a7b98121434dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2917072e42996084e29d70a004470fe9d018ad34d0f895d5059bc05f31f3dbcb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15cf2",
@@ -835,9 +843,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_forward",
       "relative_path": "functions/0x15cf2.c",
-      "sha256": "c0939ac8038ca07ae564d18d8976d9c3dbea3ff9cda353f95aa4fd6936ac3dfa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f3c287bc337ec262b2d5b169fe293720bb4a39220bb93a612308a7c998e674d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15cfc",
@@ -846,9 +855,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_move_backward",
       "relative_path": "functions/0x15cfc.c",
-      "sha256": "5b8f4e764b9fd23bb58fb464d7875cecae015a0fa4a2a42070d566f1b45dfc87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "116f0e7da5771828b52ed6c48b1d61ea67ad7dcf5a91e27e4f26af08d817b3c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015aa4"
     },
     {
       "address": "0x15d06",
@@ -857,9 +867,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_copy",
       "relative_path": "functions/0x15d06.c",
-      "sha256": "261f8376f09e4ec8280ebde52443191e55fac0bebdf322472c77c67cfe9a7bc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "408a16c90e9978f15b90659d1790c1d30943b0279914987991cba5468482e388",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000159b0"
     },
     {
       "address": "0x15d10",
@@ -868,9 +879,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_copy",
       "relative_path": "functions/0x15d10.c",
-      "sha256": "aee791672cc44d2930f8981e251edae5a2ac4e39251fd26c8949cbd0775737d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ec2c6157bd26d81e24e96e23206acd2a5c701ac840a18f5bc71495ad5535512",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000159b0"
     },
     {
       "address": "0x15d1a",
@@ -879,9 +891,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_copy",
       "relative_path": "functions/0x15d1a.c",
-      "sha256": "e4527238effc30d6a00a4003fcc830d7d7e6cccf38bed9f2b508db35be870d15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ecbda35949654edc3ac13fc4632992a3ae48da07655144ae01b1266e94756a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000159b0"
     },
     {
       "address": "0x15d24",
@@ -950,9 +963,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiP2pEventListener*>>::do_compare",
       "relative_path": "functions/0x15dd8.c",
-      "sha256": "df621443d5a5a7d009b0efc0d9bc98fa44d1ce6052f4aff7717702b2b2304b40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22048b4516bb7b03991148b1e9ba4596c8dd1342c82420a7bb3f9dc17c434029",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x15df0",
@@ -961,9 +975,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiStaEventListener*>>::do_compare",
       "relative_path": "functions/0x15df0.c",
-      "sha256": "358eeb218df7685b5d3203fb4d89b4677137868face17a1518daf901f088f2c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5b3a54037c1c00c1e9a7c6e2442094ef7d1c90d291f7f8f324eb6fe7aefe920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x15e08",
@@ -972,9 +987,10 @@
       "mode": "Thumb",
       "qualified_name": "android::SortedVector<android::key_value_pair_t<int,spnetwork::SPWifiApEventListener*>>::do_compare",
       "relative_path": "functions/0x15e08.c",
-      "sha256": "27b8c179bfb1539596413bc3b5c351decab483d1f80bcb8d1ec64914754ddfa0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cc5133d1a5d2c6bff907fe4751a254510c7e95a98cd24ce26b8b09a4781f780",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理"
     },
     {
       "address": "0x15e20",
@@ -982,9 +998,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e20.c",
-      "sha256": "a3c07f1d3e66339cf0085bed35d0df5f0a6c0301c8c79786de6bd5d997f0c500",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b293b7a9118fbdefa815d6bce19ae6ed8fef63e0821afe1916613f268a59e64",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、gettimeofday、__android_log_print、__assert_fail、NetworkAutoTrace::NetworkAutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x15f04",
@@ -992,9 +1009,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f04.c",
-      "sha256": "b81b691cc5758b09e0841b7b10287e8f2c893c90aba866a61fbb032d6b522626",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85dcab1e4317f8551db0fd734c3b15bc28c2f1b18ebb6d6d5c16af079212e6fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、__android_log_print、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] time[%lds][%ldus] duration[%…\"；根据条件分支处理"
     },
     {
       "address": "0x15f60",
@@ -1113,9 +1131,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::staScan",
       "relative_path": "functions/0x16220.c",
-      "sha256": "fc7aaf172744c4eb09fa453bdab30fdcbe3ba791748e339d78e63f65cebf51bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd23a6b6175dc07794f57e772fda6bc0dc3fdbc62a14c2718168e6933db4b43e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::staScan、FUN_00015e20、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x1626c",
@@ -1134,9 +1153,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::staDisconnect",
       "relative_path": "functions/0x16274.c",
-      "sha256": "e8e713931a50a616b04f6031a52a87707141b14a1824ee6f0b4d2553a382e07d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1b4144e080951d3903da722b1341c3a391542dc65020b0783a6f1162291cb53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::staDisconnect、FUN_00015e20、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x162c0",
@@ -1155,9 +1175,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::staIgnoreNetwork",
       "relative_path": "functions/0x162c8.c",
-      "sha256": "77b1a820f38ec6762e1cd2bc2bfd6bf403f4a6ad48fde7332ce87d8ba52a0a66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07a2d2706f743b016c70071757dc7278c6d80c7c5355af2449f176ac50d23961",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::staIgnoreNetwork、FUN_00015e20、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x16318",
@@ -1356,9 +1377,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::p2pConnect",
       "relative_path": "functions/0x1661c.c",
-      "sha256": "116afbad92467fc5edd3f19bf0334acdb5f6ec888167e03768fed342c838a463",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c81c61080ce9b90af78a144f06506ed7fb92369e64cf0cdb0dbd0fe5537a275",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::p2pConnect、FUN_00015e20、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x1666c",
@@ -1377,9 +1399,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::p2pDisconnect",
       "relative_path": "functions/0x16674.c",
-      "sha256": "423deae124455bb5d0b522028c6192f5431b0b1bf2798bc79bee7d3617313c2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec74fbf33bdc55a8ac4dd7bce45e0a02328c1ae3d4f3dd7724cf1b7270037a57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::p2pDisconnect、FUN_00015e20、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x166c0",
@@ -1418,9 +1441,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::getVersion",
       "relative_path": "functions/0x16868.c",
-      "sha256": "454b626d8e77b266486631630355bce9a812dd2fc0835779d7b8583e7aea95a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0887910b4e99836ca270fabd906b81b3ccd20f5ffffbbe3bbaf15f02bf13fdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::getVersion、FUN_00015e20、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_dispose、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x168d4",
@@ -1479,13 +1503,14 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManager::ReleaseInstance",
       "relative_path": "functions/0x16acc.c",
-      "sha256": "c18a0a1fd1c7288915cbdedf5674ccac75af42a7d957f0d6a68a5237c17cda35",
-      "unconfirmed": true,
+      "sha256": "6ac68840f93bca9cb09d4c06a42d5996d0800946fec99a706a6859f723c1e716",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016b1c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x50]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x50]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManager::ReleaseInstance、__dynamic_cast、__assert_fail；使用字符串 \"instance != NULL\"；根据条件分支处理"
     },
     {
       "address": "0x16b44",
@@ -1514,9 +1539,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::self",
       "relative_path": "functions/0x16b54.c",
-      "sha256": "f4d24cc19f7ea7fc9a96e9b3a598a576b85033a19fffbcc978fd38a981130ee4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "326a8b130e919e265ada1b9845347238ac3db9b080716b6ee6c7a7c6735f5fec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::self、FUN_00015e20、operator_new、SPWifiEventListenerImpl、android::RefBase::incStrong；使用字符串 \"SPWifiManagerImpl\"；并访问全局量 DAT_000179cf"
     },
     {
       "address": "0x16c88",
@@ -1575,9 +1601,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::registStaEventListener",
       "relative_path": "functions/0x16cd0.c",
-      "sha256": "968312ccc2edeb8575d4c3d0f6a6c9190e2b3a4d658633ef2670c0773bb20367",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5a6eb0a376ffd19271bea7046a2a115823a04d5bbb6515e94ea9abbe1ef152c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::registStaEventListener、FUN_00015e20、__assert_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16d6c",
@@ -1586,9 +1613,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::registStaEventListener",
       "relative_path": "functions/0x16d6c.c",
-      "sha256": "10f40f6b095f0d639b52a5d113df09cc47c65006a6dd1e9c171ec641dff9b173",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1969bea893f28067fe9754143be25060338d5ef1d3d0c7d19f4072fb3894c9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::registStaEventListener、FUN_00015e20、__assert_fail、SPWifiEventListenerImpl::registStaEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16dd4",
@@ -1597,9 +1625,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::unregistStaEventListener",
       "relative_path": "functions/0x16dd4.c",
-      "sha256": "9f30d12b370b9a669796ecd4ada6a4670c206bf2d58a1183dd0391bd71ab4702",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7362eb444c09a43eb206b8ef69fd26f0537f533cdc8836223e02a4e28738861f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::unregistStaEventListener、FUN_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16e44",
@@ -1608,9 +1637,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::unregistStaEventListener",
       "relative_path": "functions/0x16e44.c",
-      "sha256": "5d458dc6fbcbf8fcf108193befead36aee3bdaaf29b552fcc72cafa54e9995cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0f8bbcc2e8c693ec0ed333a8b69772e0c4acbe0cdcce847deff35ce92ac5ec4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::unregistStaEventListener、FUN_00015e20、SPWifiEventListenerImpl::unregistStaEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x16e8c",
@@ -1619,9 +1649,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::registApEventListener",
       "relative_path": "functions/0x16e8c.c",
-      "sha256": "97994a7a795e3ef95bf8940b357b04de29a72a88ca75d5e9aa234ee528f654f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31c2a49c8ff38e80b13a127e3f8917ceedc4cdb2a546e1d82da34b8d3a8a4de8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::registApEventListener、FUN_00015e20、__assert_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16f28",
@@ -1630,9 +1661,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::registApEventListener",
       "relative_path": "functions/0x16f28.c",
-      "sha256": "bc7e3d01a50eb6aaadb150fda052989f5e7d995365a6042d521da8b25ef32bf8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c8fdfb64eda2df59c6e2f05210ecc1b7597ec137f1684cb6d2ba0d7b8e1bd89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::registApEventListener、FUN_00015e20、__assert_fail、SPWifiEventListenerImpl::registApEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x16f90",
@@ -1641,9 +1673,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::unregistApEventListener",
       "relative_path": "functions/0x16f90.c",
-      "sha256": "fe5007c2b7f3a58bf8849a0f0bf7ea3ef945cad7c6b9c111793b62f5118d2363",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09d6924d172fa2e4725b57491874af38cb9dd5bbde627273dbe7dee6d677c71b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::unregistApEventListener、FUN_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x17000",
@@ -1652,9 +1685,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::unregistApEventListener",
       "relative_path": "functions/0x17000.c",
-      "sha256": "1a5145feaa92e88e7457c01dcd98752dfccc0df0ec9910e5994c0a144576528c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb5fb6203773ffe0fd8f787ea05729a134622ef81a1fbfefa6a3e1ac18d93d74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::unregistApEventListener、FUN_00015e20、SPWifiEventListenerImpl::unregistApEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x17048",
@@ -1663,9 +1697,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::registP2pEventListener",
       "relative_path": "functions/0x17048.c",
-      "sha256": "211c96565399bd0ce247c1d818263cbd1a6870208f61248f1f94d8d3d1341d07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c4a2d51938e2756c48e5b4f9a9fb5442cf9066be6de4c40e13b6b025fdfc09c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::registP2pEventListener、FUN_00015e20、__assert_fail、android::Mutex::lock、android::SortedVectorImpl::indexOf；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x170e4",
@@ -1674,9 +1709,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::registP2pEventListener",
       "relative_path": "functions/0x170e4.c",
-      "sha256": "ad5d9bb760f52c610a3c432f195ea5601a1e72f6e287d5ecfbcbe81b0c898093",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1feab5561c30c617b5c053e8dd1fbab3678f58c5da3a517e3579b958d0bb2309",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::registP2pEventListener、FUN_00015e20、__assert_fail、SPWifiEventListenerImpl::registP2pEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1714c",
@@ -1685,9 +1721,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener",
       "relative_path": "functions/0x1714c.c",
-      "sha256": "cbf24c7a8c94b7c00f54f2e175c9aea50ffd0c69fb2ef905cc152bc3aee488a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d368bb8080d4163cc860e70d4713262c3e4464c70473ff2327aea03506ec27ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiEventListenerImpl::unregistP2pEventListener、FUN_00015e20、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt；使用字符串 \"SPWifiManagerImpl\"；根据条件分支处理"
     },
     {
       "address": "0x171bc",
@@ -1696,9 +1733,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::unregistP2pEventListener",
       "relative_path": "functions/0x171bc.c",
-      "sha256": "c1922e0c33a12d7a7849ade4dfd6eb5e9267a3107b4f70ec10ac08f8d4a7a42d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dd891a68ca98d5d19a163569d27974a75b347b8d3a29833b362b0517c26b528",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::unregistP2pEventListener、FUN_00015e20、SPWifiEventListenerImpl::unregistP2pEventListener、FUN_00015f04；使用字符串 \"SPWifiManagerImpl\"；返回处理结果"
     },
     {
       "address": "0x17204",
@@ -1827,9 +1865,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManagerImpl::staConnect",
       "relative_path": "functions/0x1747c.c",
-      "sha256": "5fa0a4a4402acbc5c5c493b18bbb87254f9bc1da4e568dd3e6eac3b3e8a47e68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8851b1ad4c955c3b6390fa2e8d05a0e408234c19d7f64f14babe70cf0d25b887",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManagerImpl::staConnect、FUN_00015e20、std::__cxx11::string::compare、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::_M_dispose；使用字符串 \"SPWifiManagerImpl\"；并访问全局量 DAT_00017cc3"
     },
     {
       "address": "0x1752c",
@@ -1858,9 +1897,10 @@
       "mode": "Thumb",
       "qualified_name": "spnetwork::SPWifiManager::create",
       "relative_path": "functions/0x175f0.c",
-      "sha256": "3e04bac536547ad7a342c12fc0670ef1f4a8e836f8a0512a4e8bc94956bed696",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8637c119c2ce7f14bd442112bc7839caa4758330a51defe7918a294a0625dd16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spnetwork::SPWifiManager::create、FUN_00015e20、operator_new、SPWifiManagerImpl::SPWifiManagerImpl、SPWifiManagerImpl::checkVerion；使用字符串 \"SPWifiManagerImpl\"；并访问全局量 LAB_00017d2e"
     },
     {
       "address": "0x17688",

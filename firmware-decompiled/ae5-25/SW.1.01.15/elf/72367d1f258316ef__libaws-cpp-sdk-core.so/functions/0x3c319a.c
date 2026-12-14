@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对两个 string→string 红黑树区间逐节点比较 pair<const string,string> 是否相等，用于 map 内容相等判断。
 // 名称：equal<std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,std::_Rb_tree_const_iterator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>
 // 地址：0x3c319a
 // 组件：libaws-cpp-sdk-core.so

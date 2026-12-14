@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、rtw_is_list_empty 的调用。
+// 功能：实现 rtw_sta_timeout_event_callback：执行同步、等待或加解锁操作；调用 rtw_get_stainfo、rtw_is_list_empty、ap_free_sta、__local_bh_enable_ip、associated_clients_update，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sta_timeout_event_callback
 // 地址：0x27fe0
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_buf_append 的调用。
+// 功能：初始化规范化 URI 路径字节缓冲；入参 param_1、param_2、param_3、param_4，主要调用 aws_byte_buf_init、aws_byte_buf_append、aws_logger_get、aws_byte_buf_append_dynamic，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_byte_buf_init_from_normalized_uri_path
 // 地址：0x554e1e
 // 组件：libaws-cpp-sdk-core.so

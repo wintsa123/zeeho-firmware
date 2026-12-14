@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、memcpy 的调用。
+// 功能：实现 afc_file_read：查询、读取或获取所需数据；调用 debug_info_real、FUN_0001aee0、FUN_0001af10、FUN_0001b044、free，使用字符串 "afc_file_read"，根据条件分支处理，读写参数对象字段。
 // 名称：afc_file_read
 // 地址：0x1ba2c
 // 组件：libimobiledevice.so

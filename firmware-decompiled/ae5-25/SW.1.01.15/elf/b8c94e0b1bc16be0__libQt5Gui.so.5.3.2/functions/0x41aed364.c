@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2[2] & 0x3fffffff 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad6afe、FUN_41ad6ecc、FUN_41aed34e、FUN_41aecad8，操作全局量 LAB_41aed636，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41aed364
 // 地址：0x41aed364
 // 组件：libQt5Gui.so.5.3.2

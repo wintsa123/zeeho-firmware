@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocument::documentLayout、QObject::property 的调用。
+// 功能：实现 cursorWidth：处理相关业务逻辑；调用 QWidgetTextControl::cursorWidth、QTextDocument::documentLayout、QObject::property、QVariant::toInt、QVariant::~QVariant，返回处理结果。
 // 名称：cursorWidth
 // 地址：0x41909e28
 // 组件：libQt5Widgets.so.5.3.2

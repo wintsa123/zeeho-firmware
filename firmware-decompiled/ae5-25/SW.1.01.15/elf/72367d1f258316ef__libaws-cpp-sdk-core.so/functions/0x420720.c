@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按索引读取数组列表元素到输出：索引小于 length 时从 data+index*item_size memcpy 元素，否则返回错误码 10。
 // 名称：FUN_00420720
 // 地址：0x420720
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hasFocus、QAction::menu 的调用。
+// 功能：实现 leaveEvent：处理相关业务逻辑；调用 QMenuBar::leaveEvent、QWidget::hasFocus、FUN_4186e0fe、QAction::menu、FUN_418ee438，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：leaveEvent
 // 地址：0x418ee6b6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 BitStream_append。
+// 功能：位流缓冲分配：为 BitStream 分配 param_2 字节新缓冲、释放旧缓冲并更新容量与指针，失败返回 -1。
 // 名称：FUN_41ea75fc
 // 地址：0x41ea75fc
 // 组件：libcomviews.so.1.0.0

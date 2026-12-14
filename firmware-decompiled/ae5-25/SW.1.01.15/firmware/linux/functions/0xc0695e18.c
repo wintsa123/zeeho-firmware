@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_create1 的调用。
+// 功能：unix 套接字创建入口：校验 type 后调用 unix_create1 并设置默认状态。
 // 名称：unix_create
 // 地址：0xc0695e18
 // 组件：Linux

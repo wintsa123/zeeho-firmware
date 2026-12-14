@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、fputws_unlocked 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41db79c4、coprocessor_movefromRt、fputws_unlocked、FUN_41e077f4、FUN_41db7a70，使用字符串 "out of memory "，根据条件分支处理。
 // 名称：FUN_41e0781c
 // 地址：0x41e0781c
 // 组件：libc-2.30.so

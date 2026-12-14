@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码头块结束：区分主响应头块、trailing 头块和 1xx 信息头块并记录日志，更新头块完成标记、根据 END_STREAM 转换流状态，异常时重置流
 // 名称：aws_h2_stream_on_decoder_headers_end
 // 地址：0x442b0c
 // 组件：libaws-cpp-sdk-core.so

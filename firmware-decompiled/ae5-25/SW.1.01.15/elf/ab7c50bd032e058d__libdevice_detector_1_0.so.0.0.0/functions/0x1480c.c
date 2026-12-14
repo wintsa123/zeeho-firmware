@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MFiLogDbg、strcpy 的调用。
+// 功能：实现 InotifyDetectorRemoveMonitorPath：中止执行流程或报告断言失败；调用 MFiLogDbg、strcpy、listRemoveNode、__assert_fail，使用字符串 "InotifyDetector"，根据条件分支处理，读写参数对象字段。
 // 名称：InotifyDetectorRemoveMonitorPath
 // 地址：0x1480c
 // 组件：libdevice_detector_1_0.so.0.0.0

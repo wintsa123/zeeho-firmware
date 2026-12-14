@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：CreateZeroedTm：把调用方提供的 tm 缓冲各字段清零并将 tm_isdst 字段置为 -1，返回该 tm 指针。
 // 名称：CreateZeroedTm
 // 地址：0x33ead4
 // 组件：libaws-cpp-sdk-core.so

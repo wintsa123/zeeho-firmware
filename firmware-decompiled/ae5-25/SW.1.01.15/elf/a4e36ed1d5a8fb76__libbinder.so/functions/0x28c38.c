@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::HeapCache::HeapCache、android::RefBase::incStrong 的调用。
+// 功能：实现 _INIT_4：初始化全局对象并登记析构回调；调用 operator_new、android::HeapCache::HeapCache、android::RefBase::incStrong、__aeabi_atexit、android::String16::String16，使用字符串 "android.utils.IMemory"，并访问全局量 DAT_000488d0。
 // 名称：_INIT_4
 // 地址：0x28c38
 // 组件：libbinder.so

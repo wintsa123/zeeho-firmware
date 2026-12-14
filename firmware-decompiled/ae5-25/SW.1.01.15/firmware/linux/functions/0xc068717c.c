@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_ip_checksum、CARRY4 的调用。
+// 功能：netfilter部分校验和计算：对skb头部数据计算/补齐校验和，用于NAT改写。
 // 名称：nf_ip_checksum_partial
 // 地址：0xc068717c
 // 组件：Linux

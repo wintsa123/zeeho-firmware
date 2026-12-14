@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 DLCI ioctl 处理钩子：持 DLCI 互斥锁把 hook 存入全局 _DAT_c084bd88。
 // 名称：dlci_ioctl_set
 // 地址：0xc0616530
 // 组件：Linux

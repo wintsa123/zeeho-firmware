@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、xfrm_state_alloc 的调用。
+// 功能：处理新增 SA 请求：解析并校验用户状态参数、查找算法、复制密钥并调用 xfrm_state_add/update。
 // 名称：xfrm_add_sa
 // 地址：0xc0693e54
 // 组件：Linux

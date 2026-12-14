@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeCommentBeforeValue、writeValue 的调用。
+// 功能：Json::StyledWriter::write：把 Value 序列化为带缩进样式的字符串，写注释与值后追加换行，最后返回结果串副本。
 // 名称：write[abi:cxx11]
 // 地址：0x7c11c
 // 组件：libECSDKFramework.so

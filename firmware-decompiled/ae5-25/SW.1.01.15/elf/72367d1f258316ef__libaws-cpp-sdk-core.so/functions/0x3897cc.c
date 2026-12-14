@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PushArr、fputc 的调用。
+// 功能：向输出缓冲区追加单个字符并更新长度。
 // 名称：Putc
 // 地址：0x3897cc
 // 组件：libaws-cpp-sdk-core.so

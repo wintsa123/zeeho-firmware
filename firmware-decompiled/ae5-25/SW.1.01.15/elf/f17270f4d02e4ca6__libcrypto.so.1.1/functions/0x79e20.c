@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、OPENSSL_strnlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000790d8、FUN_000a5114、FUN_000795c4、VectorShiftRight、FUN_000791d0，使用字符串 "<NULL>"，并访问全局量 LAB_00079e5c，按多分支选择处理路径。
 // 名称：FUN_00079e20
 // 地址：0x79e20
 // 组件：libcrypto.so.1.1

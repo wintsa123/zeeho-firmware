@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0056b12a、FUN_0057a6fc。
+// 功能：判断目录是否存在：对路径调用 stat 辅助，成功且文件类型掩码为 S_IFDIR(0x4000) 返回 1，否则返回 0。
 // 名称：aws_directory_exists
 // 地址：0x56b2a6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::clear：仅允许数组/对象，释放全部红黑树节点并重置负载；null 保持不变，其他类型抛 LogicError "requires complex value"。
 // 名称：clear
 // 地址：0x75efc
 // 组件：libECSDKFramework.so

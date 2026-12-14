@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_LPBy2ShortToInt、WebRtcSpl_Resample44khzTo32khz 的调用。
+// 功能：把 22 kHz PCM 重采样到 8 kHz：低通半带抽取、44→32 kHz 重采样后再抽取输出。
 // 名称：WebRtcSpl_Resample22khzTo8khz
 // 地址：0x8f96c
 // 组件：libbt-ipc.so

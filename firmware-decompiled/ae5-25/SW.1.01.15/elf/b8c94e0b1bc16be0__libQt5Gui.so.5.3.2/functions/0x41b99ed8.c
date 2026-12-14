@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b9a5da、FUN_41b9a60a。
+// 功能：实现 putPoints：设置、写入或发送数据；调用 QPolygon::putPoints、FUN_41b9a5da、FUN_41b9a60a，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：putPoints
 // 地址：0x41b99ed8
 // 组件：libQt5Gui.so.5.3.2

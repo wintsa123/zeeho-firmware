@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_h2c_pkt_hdr_87xx、reset_ofld_feature_87xx 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 set_h2c_pkt_hdr_87xx、reset_ofld_feature_87xx、send_h2c_pkt_87xx，使用字符串 "[ERR]malloc adapter map "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000bd344
 // 地址：0xbd344
 // 组件：8733bs.ko

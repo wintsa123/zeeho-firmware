@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_init、operator_new、FUN_000357fc、FUN_000396c8、FUN_00039720，使用字符串 "/tmp/as_internal_file"，并访问全局量 LAB_00035f44_1，包含循环遍历。
 // 名称：FUN_00035b94
 // 地址：0x35b94
 // 组件：as_server

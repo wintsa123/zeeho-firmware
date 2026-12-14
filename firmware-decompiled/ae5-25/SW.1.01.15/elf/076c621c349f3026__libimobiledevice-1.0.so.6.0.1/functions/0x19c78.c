@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 lockdownd_enter_recovery：处理相关业务逻辑；调用 plist_new_dict、FUN_00019004、plist_new_string、plist_dict_set_item、lockdownd_send，使用字符串 "EnterRecovery"，根据条件分支处理，读写参数对象字段。
 // 名称：lockdownd_enter_recovery
 // 地址：0x19c78
 // 组件：libimobiledevice-1.0.so.6.0.1

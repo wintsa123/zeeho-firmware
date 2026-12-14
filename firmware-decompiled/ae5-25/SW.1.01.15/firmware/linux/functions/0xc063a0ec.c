@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、__pskb_pull_tail 的调用。
+// 功能：从 reuseport 组中选择目标 socket：无 BPF 程序或未提取哈希时按 hash 取模选槽；有 BPF 时克隆 skb 并调整 data 指针后调用 prog 的 bpf_func 得到索引，再恢复 skb 并返回对应 socket。
 // 名称：reuseport_select_sock
 // 地址：0xc063a0ec
 // 组件：Linux

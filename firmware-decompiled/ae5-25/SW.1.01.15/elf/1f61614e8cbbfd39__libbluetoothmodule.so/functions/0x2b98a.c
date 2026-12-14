@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btAudioDoAddMediaToNowPlayingList 通过 LAB_0002ab40 间接转交，实际处理方法待核。
+// 功能：蓝牙音频接口 btAudioDoAddMediaToNowPlayingList 转发：向底层实现传递 impl 与 (param_2,param_3,param_4) 加入正在播放列表。
 // 名称：btAudioDoAddMediaToNowPlayingList
 // 地址：0x2b98a
 // 组件：libbluetoothmodule.so

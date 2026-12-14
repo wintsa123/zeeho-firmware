@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、memalign、FUN_00f1a4a8、FUN_00f59054、FUN_00f1a278，使用字符串 " **** WARN: forbid memalign(0) : return_addr…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f1b030
 // 地址：0xf1b030
 // 组件：U-Boot

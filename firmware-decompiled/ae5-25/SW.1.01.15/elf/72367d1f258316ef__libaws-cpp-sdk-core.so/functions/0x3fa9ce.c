@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_assign 的调用。
+// 功能：把 StdIOStreamInputStream 的 this 指针与控制块写入 enable_shared_from_this 弱引用，供 shared_from_this 使用。
 // 名称：_M_weak_assign<Aws::Crt::Io::StdIOStreamInputStream>
 // 地址：0x3fa9ce
 // 组件：libaws-cpp-sdk-core.so

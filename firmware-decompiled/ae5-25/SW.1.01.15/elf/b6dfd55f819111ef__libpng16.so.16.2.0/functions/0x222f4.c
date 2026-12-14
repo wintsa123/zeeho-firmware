@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、png_malloc_warn 的调用。
+// 功能：实现 png_set_pCAL：设置、写入或发送数据；调用 strlen、png_malloc_warn、memcpy、memset、png_warning，使用字符串 "Insufficient memory for pCAL purpose"，根据条件分支处理，包含循环遍历。
 // 名称：png_set_pCAL
 // 地址：0x222f4
 // 组件：libpng16.so.16.2.0

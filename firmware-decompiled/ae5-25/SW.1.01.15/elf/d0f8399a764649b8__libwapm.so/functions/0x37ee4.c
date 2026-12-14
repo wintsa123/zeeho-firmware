@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 Mix：中止执行流程或报告断言失败；调用 webrtc::AudioBuffer::Mix、FUN_00037a5e、FUN_00037a08、__assert_fail，使用字符串 "num_mixed_channels == 1"，根据条件分支处理，读写参数对象字段。
 // 名称：Mix
 // 地址：0x37ee4
 // 组件：libwapm.so

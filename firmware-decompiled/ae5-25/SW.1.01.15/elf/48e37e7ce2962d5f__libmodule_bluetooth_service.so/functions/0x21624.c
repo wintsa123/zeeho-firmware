@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleDeinit 的调用。
+// 功能：实现 bleDeinit：清理、释放相关资源或注销对象；调用 spbt::RG440_BlueTooth::bleDeinit、__android_log_print、BleDeinit，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleDeinit
 // 地址：0x21624
 // 组件：libmodule_bluetooth_service.so

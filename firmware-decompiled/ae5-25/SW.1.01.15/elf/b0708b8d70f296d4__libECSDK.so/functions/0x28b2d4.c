@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 this 偏移 4 处的操作。
+// 功能：实现 setg：处理相关业务逻辑；调用 std::wstreambuf::setg，读写参数对象字段，返回处理结果。
 // 名称：setg
 // 地址：0x28b2d4
 // 组件：libECSDK.so

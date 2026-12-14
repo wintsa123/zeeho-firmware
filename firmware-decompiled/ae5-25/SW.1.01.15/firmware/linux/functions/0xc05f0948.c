@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：把目标频率解析为驱动可用频率：先夹在 policy 的 min/max 内并记录 cached_target_freq，再按驱动 target_index 或 resolve_freq 回调解析。
 // 名称：cpufreq_driver_resolve_freq
 // 地址：0xc05f0948
 // 组件：Linux

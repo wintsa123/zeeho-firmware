@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new、ASN1_STRING_TABLE_get 的调用。
+// 功能：实现 ASN1_STRING_TABLE_add：设置、写入或发送数据；调用 OPENSSL_sk_new、ASN1_STRING_TABLE_get、CRYPTO_zalloc、ERR_put_error、OPENSSL_sk_push，使用字符串 "crypto/asn1/a_strnid.c"，并访问全局量 DAT_001dc924，根据条件分支处理。
 // 名称：ASN1_STRING_TABLE_add
 // 地址：0x6ab6c
 // 组件：libcrypto.so.1.1

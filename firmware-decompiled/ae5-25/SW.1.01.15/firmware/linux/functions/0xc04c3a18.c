@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：proc_reg_open：打开 proc 普通文件；kmem_cache_alloc 分配 pde_opener 记录并原子获取 pde 引用，调用 proc_fops->open（偏移 0x30），成功且该 pde 带 proc 回调时把打开者挂入 pde+0x4c 的打开列表，失败 kfree 记录，最后 unuse_pde。
 // 名称：proc_reg_open
 // 地址：0xc04c3a18
 // 组件：Linux

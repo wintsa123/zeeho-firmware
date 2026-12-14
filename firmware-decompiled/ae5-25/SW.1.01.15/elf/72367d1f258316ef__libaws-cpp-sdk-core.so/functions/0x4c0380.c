@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004bfaf0、FUN_004fbab4。
+// 功能：设置配置对象的协议偏好列表：把配置偏移 +0x18 的字段、参数列表及长度传给 FUN_004bfaf0，经 FUN_004fbab4 判定成功返回 0，否则返回 -1。
 // 名称：s2n_config_set_protocol_preferences
 // 地址：0x4c0380
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、memmove 的调用。
+// 功能：实现 postEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallbackQueue::postEventBTServiceCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>、memmove、_M_realloc_insert<spbt::_BTAddr_const&…
 // 名称：postEventBTServiceCbk
 // 地址：0x45d18
 // 组件：libbluetooth_service.so

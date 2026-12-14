@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TryAcquire、lambda 的调用。
+// 功能：TryAcquire 使用的条件变量等待，等待资源池非空或管理器关闭
 // 名称：wait<Aws::Utils::ExclusiveOwnershipResourceManager<void*>::TryAcquire(void*)::{lambda()#1}>
 // 地址：0x327b06
 // 组件：libaws-cpp-sdk-core.so

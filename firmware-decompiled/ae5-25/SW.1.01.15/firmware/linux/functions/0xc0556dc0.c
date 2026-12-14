@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的设置路径（tty_set_termios），调用 warn_slowpath_null、down_write、tty_ldisc_ref。
+// 功能：设置 tty termios：持 termios 写锁保存旧值并写入新 termios，调用驱动 set_termios 与线路规程 set_termios 回调，随后唤醒/释放
 // 名称：tty_set_termios
 // 地址：0xc0556dc0
 // 组件：Linux

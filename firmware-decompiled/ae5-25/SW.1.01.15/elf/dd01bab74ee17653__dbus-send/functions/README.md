@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 76 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 76 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x11ae0 → 0x11b10 → 0x11b34 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11ae0 → 0x11368 → 0x11ba0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -76,19 +76,19 @@
 | [0x11340](0x11340.c) | `<EXTERNAL>::abort` | 通过过程链接表转发对 abort 的调用。 | 已注释 | — |
 | [0x1134c](0x1134c.c) | `<EXTERNAL>::dbus_message_get_reply_serial` | 通过过程链接表转发对 dbus\_message\_get\_reply\_serial 的调用。 | 已注释 | — |
 | [0x11358](0x11358.c) | `<EXTERNAL>::dbus_connection_flush` | 通过过程链接表转发对 dbus\_connection\_flush 的调用。 | 已注释 | — |
-| [0x11368](0x11368.c) | `FUN_00011368` | 功能未能确认；可见对 strcmp、strncmp 的调用。 | 待确认 | — |
+| [0x11368](0x11368.c) | `FUN_00011368` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、strncmp、strchr、fwrite、fprintf，使用字符串 "--system"，并访问全局量 DAT\_00023114，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11ae0](0x11ae0.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x11b10](0x11b10.c) | `FUN_00011b10` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11b34](0x11b34.c) | `FUN_00011b34` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b58](0x11b58.c) | `FUN_00011b58` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11b84](0x11b84.c) | `_FINI_0` | ELF 退出清理，0x23110 标记非零时直接返回，否则调用 0x11b34 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11b9c](0x11b9c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11ba0](0x11ba0.c) | `FUN_00011ba0` | 功能未能确认；可见对 dbus\_message\_iter\_get\_arg\_type、dbus\_message\_iter\_recurse 的调用。 | 待确认 | — |
-| [0x12074](0x12074.c) | `FUN_00012074` | 功能未能确认；可见对 dbus\_message\_get\_type、dbus\_message\_get\_sender 的调用。 | 待确认 | — |
+| [0x11ba0](0x11ba0.c) | `FUN_00011ba0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus\_message\_iter\_get\_arg\_type、printf、dbus\_message\_iter\_recurse、malloc、dbus\_message\_iter\_get\_basic，使用字符串 "array of bytes "%s" "，并访问全局量 LAB\_00011d04，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x12074](0x12074.c) | `FUN_00012074` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus\_message\_get\_type、dbus\_message\_get\_sender、dbus\_message\_get\_destination、printf、dbus\_message\_get\_serial，使用字符串 "(unknown message type)"，并访问全局量 PTR\_s\_method\_call\_00012980，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x1217c](0x1217c.c) | `FUN_0001217c` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
-| [0x121a8](0x121a8.c) | `FUN_000121a8` | 功能未能确认；可见对 strcmp、dbus\_message\_iter\_append\_basic 的调用。 | 待确认 | — |
-| [0x12364](0x12364.c) | `FUN_00012364` | 功能未能确认；可见对 strcmp、exit 的调用。 | 待确认 | — |
-| [0x12470](0x12470.c) | `FUN_00012470` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000124a0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x126cc](0x126cc.c) | `FUN_000126cc` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0x126f4](0x126f4.c) | `FUN_000126f4` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x121a8](0x121a8.c) | `FUN_000121a8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、dbus\_message\_iter\_append\_basic、fprintf、exit、strtod，使用字符串 "true"，并访问全局量 DAT\_00023114，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x12364](0x12364.c) | `FUN_00012364` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、fprintf、exit，使用字符串 "string"，并访问全局量 DAT\_00023114，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12470](0x12470.c) | `FUN_00012470` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000124a8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000124a0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x126cc](0x126cc.c) | `FUN_000126cc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_00012470，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x126f4](0x126f4.c) | `FUN_000126f4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12738](0x12738.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

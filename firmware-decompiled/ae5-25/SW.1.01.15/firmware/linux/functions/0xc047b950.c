@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain、__get_free_pages 的调用。
+// 功能：对 VMA [address,address+size) 执行 zap：启动 mmu notifier、tlb gather、update_hiwater_rss，调用 unmap_single_vma，notifier end 并 tlb_finish_mmu。
 // 名称：zap_page_range
 // 地址：0xc047b950
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2a8 处的操作。
+// 功能：任务切换的 vtime 状态重置：递增 seqcount，把 prev 任务的 vtime_snap_whence 置为 INACTIVE(0)，并把当前任务置为内核态基准(2)、vtime_snap 设为 -30000 偏移。
 // 名称：arch_vtime_task_switch
 // 地址：0xc043648c
 // 组件：Linux

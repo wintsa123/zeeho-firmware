@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait_exclusive、_test_and_set_bit 的调用。
+// 功能：通用等待并获取位锁(__wait_on_bit_lock)：循环 prepare_to_wait_exclusive 独占加入等待队列，检查位已清除则用 _test_and_set_bit 尝试置位，成功 finish_wait 返回0；若位已被占用则调用 action(param_3) 等待，action 返回非0时 finish_wait 返回该值；action 返回0后再次尝试置位，直到取得锁。
 // 名称：__wait_on_bit_lock
 // 地址：0xc06cd400
 // 组件：Linux

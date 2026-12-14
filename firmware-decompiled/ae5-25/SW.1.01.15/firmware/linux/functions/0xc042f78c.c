@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kthread_parkme 的调用。
+// 功能：内核线程主动停靠入口：调用 __kthread_parkme 在 park 请求下等待，返回时清理 park 标志。
 // 名称：kthread_parkme
 // 地址：0xc042f78c
 // 组件：Linux

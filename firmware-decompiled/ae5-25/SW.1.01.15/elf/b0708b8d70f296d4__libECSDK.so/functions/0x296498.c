@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 __copy_streambufs_eof<wchar_t,std::char_traits<wchar_t>>：复制、移动或整理数据；调用 std::__copy_streambufs_eof<wchar_t, std::char_traits<wchar_t> >、std::__copy_streambufs_eof<wchar_t,std::char_traits<wchar_t>>，操作全局量 LAB_00296530、LAB_00296510，根据条件分支处理，包含循环遍历。
 // 名称：__copy_streambufs_eof<wchar_t,std::char_traits<wchar_t>>
 // 地址：0x296498
 // 组件：libECSDK.so

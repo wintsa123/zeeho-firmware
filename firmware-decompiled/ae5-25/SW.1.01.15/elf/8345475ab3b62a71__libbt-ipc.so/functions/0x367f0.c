@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：获取 SCO 采样率：向输出参数写入固定值 0x4001。
 // 名称：BTPhoneMgr_BTPhone_getScoSamplingRate
 // 地址：0x367f0
 // 组件：libbt-ipc.so

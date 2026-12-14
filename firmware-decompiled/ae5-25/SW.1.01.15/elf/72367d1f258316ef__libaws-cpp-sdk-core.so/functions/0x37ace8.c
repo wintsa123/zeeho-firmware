@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、UpdateMeasuredRate 的调用。
+// 功能：RetryTokenBucket 的 UpdateClientSendingRate 实现：根据请求结果与时间间隔更新客户端发送速率，带退化惩罚并驱动令牌桶限流。
 // 名称：UpdateClientSendingRate
 // 地址：0x37ace8
 // 组件：libaws-cpp-sdk-core.so

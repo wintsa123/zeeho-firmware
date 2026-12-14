@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
+// 功能：实现 ListObjectsV2 异步闭包的 std::_Function_base 管理器操作：返回类型 vtable、克隆 0x194 字节调用状态或析构并释放状态对象。
 // 名称：_M_manager
 // 地址：0x3c514
 // 组件：libvehiclesignalmodule.so

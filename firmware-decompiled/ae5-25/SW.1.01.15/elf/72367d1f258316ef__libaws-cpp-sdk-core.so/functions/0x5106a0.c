@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：复制底层 MD5/SHA 摘要上下文；主要调用 block、FUN_004f4544；返回计算结果或状态码。
 // 名称：FUN_005106a0
 // 地址：0x5106a0
 // 组件：libaws-cpp-sdk-core.so

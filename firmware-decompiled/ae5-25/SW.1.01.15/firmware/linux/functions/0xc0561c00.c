@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：读取或设置内核消息重定向控制台：-1 时返回当前值，否则在自旋锁保护下写入新值并返回旧值。
 // 名称：vt_kmsg_redirect
 // 地址：0xc0561c00
 // 组件：Linux

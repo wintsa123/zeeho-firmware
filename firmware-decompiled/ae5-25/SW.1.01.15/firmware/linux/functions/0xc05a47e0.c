@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sr_read_tochdr、sr_read_tocentry 的调用。
+// 功能：处理光盘音频相关 ioctl：按 CDROM 音频命令（暂停、恢复、播放曲目、停止等）读取 TOC、计算曲目地址并构造对应 CDB，通过 sr_do_ioctl 或 sr_fake_playtrkind 执行。
 // 名称：sr_audio_ioctl
 // 地址：0xc05a47e0
 // 组件：Linux

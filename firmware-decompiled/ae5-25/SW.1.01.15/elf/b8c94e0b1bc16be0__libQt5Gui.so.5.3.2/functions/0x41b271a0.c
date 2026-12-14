@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 position、length 的调用。
+// 功能：实现 glyphRuns：处理相关业务逻辑；调用 QTextFragment::glyphRuns、position、FUN_41b2742e、FUN_41b275b4、length，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：glyphRuns
 // 地址：0x41b271a0
 // 组件：libQt5Gui.so.5.3.2

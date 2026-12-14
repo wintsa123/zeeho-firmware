@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、EVP_EncryptInit_ex 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b0584、FUN_000204c8、EVP_CIPHER_CTX_new、EVP_EncryptInit_ex、EVP_CIPHER_CTX_set_padding，使用字符串 "%s: Unsupported len=%u"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000b0814
 // 地址：0xb0814
 // 组件：wpa_supplicant

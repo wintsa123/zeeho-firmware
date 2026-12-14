@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_filter_trim_cap、__sock_queue_rcv_skb 的调用。
+// 功能：过滤并投递接收 skb：先调用 sk_filter_trim_cap 做 BPF/过滤器检查，通过后调用 __sock_queue_rcv_skb 入队。
 // 名称：sock_queue_rcv_skb
 // 地址：0xc0618420
 // 组件：Linux

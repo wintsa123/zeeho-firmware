@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置全局标志，控制 URL 编码是否遵循 RFC3986 兼容模式
 // 名称：SetCompliantRfc3986Encoding
 // 地址：0x323090
 // 组件：libaws-cpp-sdk-core.so

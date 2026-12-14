@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_do_redirect 的调用。
+// 功能：接收报文路径上的重定向处理包装：从 skb 取出路由与 IP 头后交给 __ip_do_redirect 完成校验和路由更新。
 // 名称：ip_do_redirect
 // 地址：0xc0652270
 // 组件：Linux

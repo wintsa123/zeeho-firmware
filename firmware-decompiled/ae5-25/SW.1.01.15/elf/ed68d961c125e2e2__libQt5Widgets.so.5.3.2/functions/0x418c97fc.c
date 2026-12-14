@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QWidget::style 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidget::isVisible、FUN_418c973a、QWidget::style、QWidget::hide、QAbstractScrollArea::verticalScrollBar，操作全局量 LAB_418c98a2、LAB_418c98c0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c97fc
 // 地址：0x418c97fc
 // 组件：libQt5Widgets.so.5.3.2

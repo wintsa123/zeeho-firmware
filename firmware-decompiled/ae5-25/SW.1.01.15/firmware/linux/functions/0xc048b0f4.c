@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放对象到对应 kmem_cache：若页带一致化检查标志则从 page 取 slab_cache，关中断后调用 ___cache_free 完成释放
 // 名称：kmem_cache_free
 // 地址：0xc048b0f4
 // 组件：Linux

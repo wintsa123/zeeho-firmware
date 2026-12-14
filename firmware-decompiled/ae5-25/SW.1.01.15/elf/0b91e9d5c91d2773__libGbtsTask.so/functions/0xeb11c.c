@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScDbRead、__android_log_print 的调用。
+// 功能：实现 get_remote_device_property_fromfile：查询、读取或获取所需数据；调用 CsrBtScDbRead、ap_is_log_enable、get_log_level、__android_log_print、snprintf，使用字符串 "read record from file error "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：get_remote_device_property_fromfile
 // 地址：0xeb11c
 // 组件：libGbtsTask.so

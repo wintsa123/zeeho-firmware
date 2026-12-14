@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCT_new、ERR_put_error 的调用。
+// 功能：实现 SCT_new_from_base64：初始化、分配或创建对象并建立所需关联；调用 SCT_new、ERR_put_error、SCT_set_version、FUN_000a32fc、SCT_set0_log_id，使用字符串 "crypto/ct/ct_b64.c"，并访问全局量 LAB_000a3434，根据条件分支处理。
 // 名称：SCT_new_from_base64
 // 地址：0xa33a0
 // 组件：libcrypto.so.1.1

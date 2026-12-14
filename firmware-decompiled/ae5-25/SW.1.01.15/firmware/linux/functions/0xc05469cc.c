@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ktime_get_with_offset 的调用。
+// 功能：GPIO line event 中断线程处理：ktime_get_with_offset 取当前时间戳，读取 GPIO 电平；按 lineevent 触发标志（双边/仅上升/仅下降）判断是否产生事件及类型（1 上升沿或 2 下降沿），非目标沿返回 0；FIFO 满时丢弃，否则写入时间戳与事件 ID 并递增头指针，唤醒等待队列，返回 1 表示已处理。
 // 名称：lineevent_irq_thread
 // 地址：0xc05469cc
 // 组件：Linux

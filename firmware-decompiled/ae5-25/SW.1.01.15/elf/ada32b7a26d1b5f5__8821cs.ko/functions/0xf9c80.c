@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_switch_band_8821c、config_phydm_switch_channel_8821c 的调用。
+// 功能：实现 config_phydm_switch_channel_bw_8821c：处理相关业务逻辑；调用 config_phydm_switch_band_8821c、config_phydm_switch_channel_8821c、config_phydm_switch_bandwidth_8821c，根据条件分支处理。
 // 名称：config_phydm_switch_channel_bw_8821c
 // 地址：0xf9c80
 // 组件：8821cs.ko

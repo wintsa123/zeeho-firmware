@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：QUIC 握手支持：从 QUIC 握手数据中读取一条握手消息；先检查 param_1 是否为空；主要调用 FUN_004825b4、FUN_004cb5ec、FUN_004fbab4、FUN_004ab29c；返回计算结果或状态码。
 // 名称：FUN_004c5e28
 // 地址：0x4c5e28
 // 组件：libaws-cpp-sdk-core.so

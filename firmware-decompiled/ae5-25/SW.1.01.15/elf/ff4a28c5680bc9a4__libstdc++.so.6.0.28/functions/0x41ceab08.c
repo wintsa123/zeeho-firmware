@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x7c 处的操作。
+// 功能：实现 _M_cache_locale：处理相关业务逻辑；调用 std::ios::_M_cache_locale、has_facet<std::ctype<char>>、use_facet<std::ctype<char>>、std::num_put<char,std::ostreambuf_iterator<char,std::char_traits<char>>>>、std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>…
 // 名称：_M_cache_locale
 // 地址：0x41ceab08
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：skcipher 到 ablkcipher 的解密适配：填充 ablkcipher_request 并调用底层 decrypt。
 // 名称：skcipher_decrypt_ablkcipher
 // 地址：0xc0508078
 // 组件：Linux

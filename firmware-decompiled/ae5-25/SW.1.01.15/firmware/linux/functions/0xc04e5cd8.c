@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_direct_read_iter），调用 __fuse_direct_read。
+// 功能：FUSE 直接读迭代入口：填充简化 kiocb（位置与标志）后调用 __fuse_direct_read 完成面向用户 iov 的直接读。
 // 名称：fuse_direct_read_iter
 // 地址：0xc04e5cd8
 // 组件：Linux

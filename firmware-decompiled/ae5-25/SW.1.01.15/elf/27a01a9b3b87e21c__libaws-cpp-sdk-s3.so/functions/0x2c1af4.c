@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<Aws::Auth::DefaultAWSCredentialsProviderChain>：处理相关业务逻辑；调用 Aws::MakeShared<Aws::Auth::DefaultAWSCredentialsProviderChain>、allocator、std::allocator<Aws::Auth::DefaultAWSCredentialsProviderChain>>。
 // 名称：MakeShared<Aws::Auth::DefaultAWSCredentialsProviderChain>
 // 地址：0x2c1af4
 // 组件：libaws-cpp-sdk-s3.so

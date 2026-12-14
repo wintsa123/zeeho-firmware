@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：返回当前 clocksource 允许的最大空闲延迟纳秒数，该值用于 NOHZ 模式下限制睡眠时长。
 // 名称：timekeeping_max_deferment
 // 地址：0xc0449f74
 // 组件：Linux

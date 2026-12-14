@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、CARRY4 的调用。
+// 功能：构造 discard 请求的 bio 链：检查队列 discard 能力与对齐要求，按 max_discard_sectors 拆分区间、计算块设备偏移，循环 next_bio 生成 bio 并设置 REQ_OP_DISCARD。
 // 名称：__blkdev_issue_discard
 // 地址：0xc0520274
 // 组件：Linux

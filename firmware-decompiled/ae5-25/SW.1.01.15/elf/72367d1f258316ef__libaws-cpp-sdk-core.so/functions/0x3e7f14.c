@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 function、__aeabi_atexit 的调用。
+// 功能：初始化 9 个全局 std::function BYO 加密回调对象并注册 __aeabi_atexit 析构器，涵盖 ByoHash（3 个）、ByoHMAC、ClientTlsChannelHandler、TlsContextOptions 工厂及 void(void*)/bool() 清理回调。
 // 名称：FUN_003e7f14
 // 地址：0x3e7f14
 // 组件：libaws-cpp-sdk-core.so

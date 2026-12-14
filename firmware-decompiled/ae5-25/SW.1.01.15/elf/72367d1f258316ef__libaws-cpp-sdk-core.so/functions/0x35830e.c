@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 std::allocate_shared 在共享控制块内为 DefaultSHA256HmacFactory 就地默认构造实例并返回 shared_ptr。
 // 名称：allocate_shared<DefaultSHA256HmacFactory,std::allocator<DefaultSHA256HmacFactory>>
 // 地址：0x35830e
 // 组件：libaws-cpp-sdk-core.so

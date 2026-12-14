@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrndup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00091450、FUN_0008b5c8、xmlStrdup、xmlStrndup、xmlStrlen，使用字符串 "Neither character nor element content is allo…"，并访问全局量 LAB_00093cb8，根据条件分支处理。
 // 名称：FUN_00093c14
 // 地址：0x93c14
 // 组件：libxml2.so.2.9.4

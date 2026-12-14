@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 volume::BpVolumeManagerNotifier::detach、android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeVolume，返回处理结果。
 // 名称：detach
 // 地址：0x1e1f4
 // 组件：libvolume_common.so.2.4.1

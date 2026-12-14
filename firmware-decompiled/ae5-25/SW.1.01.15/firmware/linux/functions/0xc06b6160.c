@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v6_mtu_reduced_part_0 的调用。
+// 功能：TCPv6路径MTU减小事件的外层入口：加锁后转调tcp_v6_mtu_reduced_part.0处理。
 // 名称：tcp_v6_mtu_reduced
 // 地址：0xc06b6160
 // 组件：Linux

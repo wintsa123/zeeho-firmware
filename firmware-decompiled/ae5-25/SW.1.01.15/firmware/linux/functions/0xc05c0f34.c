@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：禁用 HCD 端点：若驱动实现了 disable_endpoint 回调则调用之，否则直接返回。
 // 名称：usb_hcd_disable_endpoint
 // 地址：0xc05c0f34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fl6_sock_lookup 的调用。
+// 功能：IPv6 TCP主动连接：解析sockaddr_in6地址与端口，查flowlabel和路由并选源地址，置状态为SYN_SENT后tcp_connect发SYN，IPv4映射地址走tcp_v4_connect。
 // 名称：tcp_v6_connect
 // 地址：0xc06b5d04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlOutputBufferWriteString 的调用。
+// 功能：实现 htmlDocContentDumpFormatOutput：转换、编码或序列化数据；调用 xmlInitParser、xmlOutputBufferWriteString、xmlBufferWriteQuotedString、htmlNodeDumpFormatOutput，使用字符串 "<!DOCTYPE"，并访问全局量 LAB_0005649c，根据条件分支处理。
 // 名称：htmlDocContentDumpFormatOutput
 // 地址：0x56430
 // 组件：libxml2.so.2.7.8

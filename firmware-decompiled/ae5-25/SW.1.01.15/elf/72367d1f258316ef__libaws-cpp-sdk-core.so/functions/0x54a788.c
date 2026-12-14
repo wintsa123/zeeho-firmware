@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回配置属性的主值字符串；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_property_get_value
 // 地址：0x54a788
 // 组件：libaws-cpp-sdk-core.so

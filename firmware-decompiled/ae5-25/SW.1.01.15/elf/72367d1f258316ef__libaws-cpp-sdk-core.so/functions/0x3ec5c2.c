@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：从 C 字符串构造 ByteCursor：调用 aws_byte_cursor_from_c_str，以字符串指针和 strlen 长度返回游标。
 // 名称：ByteCursorFromCString
 // 地址：0x3ec5c2
 // 组件：libaws-cpp-sdk-core.so

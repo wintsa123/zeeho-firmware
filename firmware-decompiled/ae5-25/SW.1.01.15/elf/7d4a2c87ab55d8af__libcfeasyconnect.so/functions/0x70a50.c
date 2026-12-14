@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：OPC 报警灯：param_1==1 调用虚表 +0x2ec，否则调用 +0x2f0。
 // 名称：slots_lamp_OPC_alarm
 // 地址：0x70a50
 // 组件：libcfeasyconnect.so

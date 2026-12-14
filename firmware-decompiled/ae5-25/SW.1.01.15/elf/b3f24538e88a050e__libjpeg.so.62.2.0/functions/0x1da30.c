@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_3 偏移 0x400 处的操作。
+// 功能：实现 jpeg_gen_optimal_table：处理相关业务逻辑；调用 memset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jpeg_gen_optimal_table
 // 地址：0x1da30
 // 组件：libjpeg.so.62.2.0

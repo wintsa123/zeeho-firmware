@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_AddMic 的调用。
+// 功能：模拟麦克风增益接口：把输入幅度换算到 AGC 满量程、调用 WebRtcAgc_AddMic 并返回处理后的虚拟输入。
 // 名称：WebRtcAgc_VirtualMic
 // 地址：0x867a8
 // 组件：libbt-ipc.so

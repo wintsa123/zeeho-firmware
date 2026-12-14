@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_parent、do_notify_parent 的调用。
+// 功能：ptrace 解除时处理子进程父子关系：若子进程仍存活则唤醒父进程或 do_notify_parent 通知，返回是否可释放。
 // 名称：__ptrace_detach.part.0
 // 地址：0xc0423d94
 // 组件：Linux

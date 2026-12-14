@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_Resume_or_Rethrow、std::terminate 的调用。
+// 功能：实现 __cxa_rethrow：处理相关业务逻辑；调用 __cxa_get_globals、_Unwind_Resume_or_Rethrow、__cxa_begin_catch、std::terminate，根据条件分支处理，读写参数对象字段。
 // 名称：__cxa_rethrow
 // 地址：0x2352c8
 // 组件：libECSDK.so

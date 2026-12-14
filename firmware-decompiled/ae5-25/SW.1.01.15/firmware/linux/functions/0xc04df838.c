@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：结束 FUSE 请求：置 FR_FINISHED 标志，从 processing/pending 队列摘除，更新统计并唤醒等待者，随后按请求类型释放连接引用并完成回收。
 // 名称：request_end
 // 地址：0xc04df838
 // 组件：Linux

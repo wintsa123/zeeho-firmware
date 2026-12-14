@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::c_str 的调用。
+// 功能：UnitTestOptions::GetOutputFormat：从 --gtest_output 值中取冒号前的格式名。
 // 名称：GetOutputFormat[abi:cxx11]
 // 地址：0xa6bcc
 // 组件：libtesting-resources.so

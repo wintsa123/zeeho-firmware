@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：AWSProfileConfigLoader 的 Load 实现：加载 AWS profile 配置文件并刷新内部缓存，返回加载是否成功。
 // 名称：Load
 // 地址：0x381844
 // 组件：libaws-cpp-sdk-core.so

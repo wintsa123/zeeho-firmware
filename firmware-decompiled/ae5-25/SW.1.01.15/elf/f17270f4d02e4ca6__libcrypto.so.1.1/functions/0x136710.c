@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RIPEMD160_Init、RIPEMD160_Update 的调用。
+// 功能：实现 RIPEMD160：处理相关业务逻辑；调用 RIPEMD160_Init、RIPEMD160_Update、RIPEMD160_Final、OPENSSL_cleanse，根据条件分支处理，返回处理结果。
 // 名称：RIPEMD160
 // 地址：0x136710
 // 组件：libcrypto.so.1.1

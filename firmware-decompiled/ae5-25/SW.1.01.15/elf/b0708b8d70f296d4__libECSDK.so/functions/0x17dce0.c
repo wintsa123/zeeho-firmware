@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strpbrk、strlen 的调用。
+// 功能：实现 valueToQuotedString[abi:cxx11]：处理相关业务逻辑；调用 Json::valueToQuotedString_abi_cxx11_、FUN_0017cab8、strpbrk、strlen、std::__throw_length_error，使用字符串 ""\\\b\f \r\t"，并访问全局量 DAT_002e9c14，根据条件分支处理。
 // 名称：valueToQuotedString[abi:cxx11]
 // 地址：0x17dce0
 // 组件：libECSDK.so

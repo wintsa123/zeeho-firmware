@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_mutate 的调用。
+// 功能：Json::OurReader::normalizeEOL，将输入区间中的 CR/CRLF 规范化为 LF。
 // 名称：normalizeEOL[abi:cxx11]
 // 地址：0x6bcd0
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dio_bio_end_io、dio_bio_end_aio 的调用。
+// 功能：DIO bio 结束分发：若 dio 为同步请求（+0x2c 为 0）调用 dio_bio_end_io，否则调用 dio_bio_end_aio 走 AIO 完成路径
 // 名称：dio_end_io
 // 地址：0xc04b4480
 // 组件：Linux

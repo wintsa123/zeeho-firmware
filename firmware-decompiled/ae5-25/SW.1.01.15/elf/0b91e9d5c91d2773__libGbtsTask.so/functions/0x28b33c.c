@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、pdestroy_array 的调用。
+// 功能：实现 dm_free_upstream_primitive：清理、释放相关资源或注销对象；调用 CsrPmemFree、pdestroy_array、CsrMblkDestroy、dm_free_sm_keys、__stack_chk_fail，操作全局量 LAB_0028b37a，根据条件分支处理，读写参数对象字段。
 // 名称：dm_free_upstream_primitive
 // 地址：0x28b33c
 // 组件：libGbtsTask.so

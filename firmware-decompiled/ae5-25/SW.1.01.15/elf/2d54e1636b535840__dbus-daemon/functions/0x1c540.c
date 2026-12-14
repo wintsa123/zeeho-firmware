@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002fac0、FUN_0002f91c。
+// 功能：实现 thunk_FUN_0002fae8：处理相关业务逻辑；调用 FUN_0002fac0、FUN_0002f91c。
 // 名称：thunk_FUN_0002fae8
 // 地址：0x1c540
 // 组件：dbus-daemon

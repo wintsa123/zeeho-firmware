@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_snprintf 的调用。
+// 功能：实现 DNSTypeName：处理相关业务逻辑；调用 mDNS_snprintf，使用字符串 "HINFO"，并访问全局量 DAT_0036d544，根据条件分支处理。
 // 名称：DNSTypeName
 // 地址：0x153eb8
 // 组件：libECSDK.so

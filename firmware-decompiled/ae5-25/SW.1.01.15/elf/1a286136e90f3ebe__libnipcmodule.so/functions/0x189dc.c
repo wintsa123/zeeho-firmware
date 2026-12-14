@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。
+// 功能：QSharedPointer<QStringList> 自定义删除器：减列表共享数据引用，归零时析构列表并释放控制块。
 // 名称：deleter
 // 地址：0x189dc
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 phydm_fill_fw_dig_info：处理相关业务逻辑；读写参数对象字段，使用常量 0x5ed5、0x5ee1、0x5ee2。
 // 名称：phydm_fill_fw_dig_info
 // 地址：0xd4f80
 // 组件：8733bs.ko

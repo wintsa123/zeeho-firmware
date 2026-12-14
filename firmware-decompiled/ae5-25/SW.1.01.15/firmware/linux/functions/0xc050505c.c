@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、__crypto_alg_lookup 的调用。
+// 功能：在 crypto_alg_sem 读锁下调用 __crypto_alg_lookup 查找算法，返回带引用的 crypto_alg 或错误指针。
 // 名称：crypto_alg_lookup
 // 地址：0xc050505c
 // 组件：Linux

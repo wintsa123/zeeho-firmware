@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr 的调用。
+// 功能：目录 getattr：先调用 generic_fillattr 填充基本属性，再从 inode->i_sb 取 s_blocksize 左移 3 位写入 kstat 偏移 0x48，并将偏移 0x4c 置 0，补全块相关信息。
 // 名称：simple_getattr
 // 地址：0xc04a99e8
 // 组件：Linux

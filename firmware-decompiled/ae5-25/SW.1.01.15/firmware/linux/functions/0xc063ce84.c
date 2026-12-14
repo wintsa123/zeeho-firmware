@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_per_cpu_get 的调用。
+// 功能：从缓存的每 CPU 条目取目的路由：缓存未初始化返回 NULL，否则调用 dst_cache_per_cpu_get 返回有效 dst。
 // 名称：dst_cache_get
 // 地址：0xc063ce84
 // 组件：Linux

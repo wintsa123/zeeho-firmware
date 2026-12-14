@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::…：复制、移动或整理数据；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > > > > > > >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>…
 // 名称：__uninitialized_move_if_noexcept_a<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>*,std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>*,std::allocator<std::pair<long,std::vector<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>>>>>
 // 地址：0x23bcb0
 // 组件：libalibabacloud-oss-cpp-sdk.so

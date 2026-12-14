@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、SQRT 的调用。
+// 功能：实现 _gfortran_specific__sqrt_r8：处理相关业务逻辑；调用 SQRT，返回处理结果。
 // 名称：_gfortran_specific__sqrt_r8
 // 地址：0xa54f8
 // 组件：libgfortran.so.5.0.0

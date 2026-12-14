@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DI_Initialize：初始化、分配或创建对象并建立所需关联；调用 BpDiscPlayer::DI_Initialize、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：DI_Initialize
 // 地址：0x304c8
 // 组件：libdiscplayer_service.so

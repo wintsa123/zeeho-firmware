@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__close_nocancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41e02a7c、malloc、coprocessor_movefromRt、__close_nocancel，操作全局量 LAB_41de14f6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41de14a0
 // 地址：0x41de14a0
 // 组件：libc-2.30.so

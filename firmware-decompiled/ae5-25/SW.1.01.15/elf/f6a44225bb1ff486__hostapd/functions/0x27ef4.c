@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003e060、FUN_00033bd0、FUN_0003de3c、FUN_0003df0c，使用字符串 "missing vlan and wildcard for vlan=%d%s"，并访问全局量 LAB_00027f4a，根据条件分支处理。
 // 名称：FUN_00027ef4
 // 地址：0x27ef4
 // 组件：hostapd

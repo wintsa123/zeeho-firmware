@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、get_device_parent 的调用。
+// 功能：移动设备到新父节点：更新 kobject 层级、子设备链表和 sysfs device 链接，并按排序策略插入等待队列。
 // 名称：device_move
 // 地址：0xc05839cc
 // 组件：Linux

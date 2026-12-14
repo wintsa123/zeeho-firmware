@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：命令超时回调：判断命令状态并调度错误处理或直接中止，返回块层超时处置码。
 // 名称：scsi_times_out
 // 地址：0xc059819c
 // 组件：Linux

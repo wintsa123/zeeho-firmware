@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_slot_insert_right 的调用。
+// 功能：把新槽位插入通道槽位链末端
 // 名称：aws_channel_slot_insert_end
 // 地址：0x453990
 // 组件：libaws-cpp-sdk-core.so

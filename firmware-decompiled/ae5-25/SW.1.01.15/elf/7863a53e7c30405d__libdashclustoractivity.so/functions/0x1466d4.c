@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::indexOf 的调用。
+// 功能：写版本属性：若版本键含 "SW" 则先读旧值，再用 property_set 写入新版本字符串并记日志。
 // 名称：PROwrite_VERSION
 // 地址：0x1466d4
 // 组件：libdashclustoractivity.so

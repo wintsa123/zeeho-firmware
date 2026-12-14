@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、HintPreloadData 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __aeabi_uldivmod、HintPreloadData、memcpy、FUN_000a8bcc、memset，操作全局量 LAB_000a9c8c、DAT_000b2dbc，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000a91c0
 // 地址：0xa91c0
 // 组件：libgfortran.so.5.0.0

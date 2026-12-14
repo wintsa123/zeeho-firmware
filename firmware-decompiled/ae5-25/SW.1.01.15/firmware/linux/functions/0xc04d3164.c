@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的复制路径（squashfs_copy_cache），调用 pagecache_get_page、squashfs_fill_page、unlock_page。
+// 功能：将读取缓冲的数据复制到 pagecache：pagecache_get_page 获取/替换页，分配页时依次 squashfs_fill_page，最后解锁并处理缓存替换。
 // 名称：squashfs_copy_cache
 // 地址：0xc04d3164
 // 组件：Linux

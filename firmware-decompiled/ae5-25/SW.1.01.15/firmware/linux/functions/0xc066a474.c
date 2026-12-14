@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_write_wakeup、sk_reset_timer 的调用。
+// 功能：零窗口探测定时处理：调用 tcp_write_wakeup 尝试发送探测，按返回结果维护探测计数并按指数退避计算下次时间，上限受 max probe 约束，重设写定时器。
 // 名称：tcp_send_probe0
 // 地址：0xc066a474
 // 组件：Linux

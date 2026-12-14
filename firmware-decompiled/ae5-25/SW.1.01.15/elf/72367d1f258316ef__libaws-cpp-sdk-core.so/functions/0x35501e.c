@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、CryptoBuffer 的调用。
+// 功能：CreateAES_CBCImplementation(key,iv)：调用 AES-CBC 工厂 FUN_003541e4 的虚表偏移 0x10 重载，传入 key 与 iv 两个 CryptoBuffer 参数创建 CBC 实现。
 // 名称：CreateAES_CBCImplementation
 // 地址：0x35501e
 // 组件：libaws-cpp-sdk-core.so

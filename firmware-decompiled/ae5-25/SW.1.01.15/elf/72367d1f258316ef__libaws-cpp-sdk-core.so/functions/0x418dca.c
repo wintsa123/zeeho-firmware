@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_byte_buf_append_dynamic 的调用。
+// 功能：构造 AssumeRole 请求表单体：向字节缓冲依次追加固定前缀版本/动作/角色 ARN、ARN 的 URI 编码、RoleSessionName 字段及编码、DurationSeconds 字段与十进制值。
 // 名称：FUN_00418dca
 // 地址：0x418dca
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back、size 的调用。
+// 功能：实现 _M_insert_state：设置、写入或发送数据；调用 move<std::__detail::_State<char>&>、push_back、size、__throw_regex_error，使用字符串 "Number of NFA states exceeds limit. Please us…"，根据条件分支处理。
 // 名称：_M_insert_state
 // 地址：0x232208
 // 组件：libalibabacloud-oss-cpp-sdk.so

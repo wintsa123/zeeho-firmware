@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000805c8、av_log、FUN_000800ec、FUN_000800bc、FUN_000801a0，使用字符串 "Unable to create response packet "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00081604
 // 地址：0x81604
 // 组件：libavformat.so.56.15.102

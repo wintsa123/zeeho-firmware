@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_adapter_proc_deinit 的调用。
+// 功能：实现 rtw_ndev_uninit：清理、释放相关资源或注销对象；调用 printk、s、rtw_adapter_proc_deinit，使用字符串 "%s%sRTW: %s(%s) if%d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ndev_uninit
 // 地址：0x68448
 // 组件：8733bs.ko

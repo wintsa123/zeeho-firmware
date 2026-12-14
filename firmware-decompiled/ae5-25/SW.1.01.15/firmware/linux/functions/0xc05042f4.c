@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：cap_task_setioprio 回调：修改其他任务 I/O 优先级前检查 CAP_SYS_NICE，允许返回 0 否则 -EPERM。
 // 名称：cap_task_setioprio
 // 地址：0xc05042f4
 // 组件：Linux

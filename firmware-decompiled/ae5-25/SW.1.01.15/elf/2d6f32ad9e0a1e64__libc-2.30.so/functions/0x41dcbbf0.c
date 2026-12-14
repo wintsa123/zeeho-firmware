@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strnlen 的调用。
+// 功能：实现 strcasestr：处理相关业务逻辑；调用 strlen、strnlen、FUN_41dcb944、FUN_41dcb864、strncasecmp，操作全局量 LAB_41dcbcc4、LAB_41dcbd34，根据条件分支处理，包含循环遍历。
 // 名称：strcasestr
 // 地址：0x41dcbbf0
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、avcodec_get_context_defaults3 的调用。
+// 功能：实现 avcodec_alloc_context3：初始化、分配或创建对象并建立所需关联；调用 av_malloc、avcodec_get_context_defaults3、av_free，根据条件分支处理，返回处理结果。
 // 名称：avcodec_alloc_context3
 // 地址：0x2aa890
 // 组件：libavcodec.so.56.13.100

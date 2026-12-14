@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits、mmiocpy 的调用。
+// 功能：BPF 辅助函数 bpf_skb_load_bytes：用 skb_copy_bits 从 skb 指定偏移读取指定长度到 BPF 缓冲，失败时清零目标并返回 -EFAULT，成功返回 0。
 // 名称：bpf_skb_load_bytes
 // 地址：0xc0638918
 // 组件：Linux

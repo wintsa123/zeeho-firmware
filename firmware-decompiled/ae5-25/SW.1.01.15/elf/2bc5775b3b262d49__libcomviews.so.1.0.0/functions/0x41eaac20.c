@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：接收并保存二维码 Wifi 名称到 this+0x2c 字符串成员并打印调试。
 // 名称：getWifiName
 // 地址：0x41eaac20
 // 组件：libcomviews.so.1.0.0

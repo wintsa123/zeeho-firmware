@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、strlen 的调用。
+// 功能：向 seq_file 追加经转义的字符串：用 string_escape_mem（ESCAPE_OCTAL 风格八进制转义，8）把字符串写入剩余缓冲区，成功则推进 count，空间不足时把 count 置为缓冲区容量
 // 名称：seq_escape
 // 地址：0xc04a85cc
 // 组件：Linux

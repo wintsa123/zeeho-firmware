@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、X509_find_by_issuer_and_serial 的调用。
+// 功能：实现 PKCS7_cert_from_signer_info：处理相关业务逻辑；调用 OBJ_obj2nid、X509_find_by_issuer_and_serial，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_cert_from_signer_info
 // 地址：0x1bbee4
 // 组件：libECSDK.so

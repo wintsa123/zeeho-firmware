@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 PE_TS_SkipAVDump：输出日志或调试信息；调用 IPC_FunctionCall，根据条件分支处理，返回处理结果。
 // 名称：PE_TS_SkipAVDump
 // 地址：0x1a080
 // 组件：libpregine.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、xfrm_output 的调用。
+// 功能：XFRM IPv6输出收尾：清零必要字段后调用xfrm_output继续封装与发送。
 // 名称：xfrm6_output_finish
 // 地址：0xc06bbb98
 // 组件：Linux

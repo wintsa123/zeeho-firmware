@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：验证 device 是否为 I2C client：比较 device 的 type 是否为 i2c_client_type，匹配则从内嵌 device 反推出 i2c_client 指针返回，否则返回 NULL。
 // 名称：i2c_verify_client
 // 地址：0xc05eb554
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4187a66e、FUN_4187a62e。
+// 功能：实现 getLayoutPosition：查询、读取或获取所需数据；调用 QFormLayout::getLayoutPosition、FUN_4187a66e、FUN_4187a62e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：getLayoutPosition
 // 地址：0x41878cbe
 // 组件：libQt5Widgets.so.5.3.2

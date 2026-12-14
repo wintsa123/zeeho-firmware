@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc05075cd 写入 param_1 偏移 4 处的操作。
+// 功能：初始化 ablkcipher tfm 的加解密操作表：校验 ivsize 不超过 512，填充 setkey/encrypt/decrypt 入口及 IV 处理函数。
 // 名称：crypto_init_ablkcipher_ops
 // 地址：0xc0506f08
 // 组件：Linux

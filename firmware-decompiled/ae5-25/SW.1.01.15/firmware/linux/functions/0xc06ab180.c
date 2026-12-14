@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_get_ifaddr、HintPreloadData 的调用。
+// 功能：发送路由器请求（RS）：构造 ICMPv6 RS 报文，可选填写源链路层地址选项后发送。
 // 名称：ndisc_send_rs
 // 地址：0xc06ab180
 // 组件：Linux

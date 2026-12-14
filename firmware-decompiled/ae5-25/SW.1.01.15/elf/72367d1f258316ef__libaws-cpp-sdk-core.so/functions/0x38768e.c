@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLElement::Name、XMLUtil::StringEqual 的调用。
+// 功能：XMLNode 的 ToElementWithName 实现：沿子节点链查找名称为指定字符串的 XML 元素。
 // 名称：ToElementWithName
 // 地址：0x38768e
 // 组件：libaws-cpp-sdk-core.so

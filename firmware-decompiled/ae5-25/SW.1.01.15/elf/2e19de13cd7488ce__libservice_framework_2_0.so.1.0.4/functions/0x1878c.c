@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、__android_log_print、FUN_000186dc、FUN_000163f4，使用字符串 "[ServiceFramework]"，读写参数对象字段。
 // 名称：FUN_0001878c
 // 地址：0x1878c
 // 组件：libservice_framework_2_0.so.1.0.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、std::__throw_future_error 的调用。
+// 功能：实现 _S_check<std::__future_base::_Task_state_base<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResul…：检查条件或比较数据并返回判断结果；调用 Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult, Aws::S3::S3Error>、Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S…
 // 名称：_S_check<std::__future_base::_Task_state_base<Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>()>>
 // 地址：0x2dd476
 // 组件：libaws-cpp-sdk-s3.so

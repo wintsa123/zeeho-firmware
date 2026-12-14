@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、inet_diag_cmd_exact 的调用。
+// 功能：分发32位兼容diag请求：解析nlmsg类型，GET时cmd_exact，DUMP时审计字节码并__netlink_dump_start。
 // 名称：inet_diag_rcv_msg_compat
 // 地址：0xc06882cc
 // 组件：Linux

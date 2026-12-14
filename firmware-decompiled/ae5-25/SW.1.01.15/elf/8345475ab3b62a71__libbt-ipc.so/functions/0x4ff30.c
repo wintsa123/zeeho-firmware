@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、lib_pbap_client_init 的调用。
+// 功能：初始化 PBAP 客户端：使能 profile 后清空状态、初始化 lib_pbap_client 和电话本数据库并恢复配置路径。
 // 名称：pbapc_init
 // 地址：0x4ff30
 // 组件：libbt-ipc.so

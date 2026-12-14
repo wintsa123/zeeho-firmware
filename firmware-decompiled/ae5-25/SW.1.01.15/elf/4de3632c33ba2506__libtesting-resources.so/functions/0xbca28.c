@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：将布尔值格式化为协议用的 "1" 或 "0" 字符串。
 // 名称：FormatBool[abi:cxx11]
 // 地址：0xbca28
 // 组件：libtesting-resources.so

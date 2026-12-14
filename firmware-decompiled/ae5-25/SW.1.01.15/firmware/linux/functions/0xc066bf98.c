@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_clear_xmit_timers、tcp_cleanup_congestion_control 的调用。
+// 功能：销毁 IPv4 TCP 套接字：清除发送定时器并释放拥塞控制模块，回收写队列与重传队列 skb，释放 fastopen 请求、端口和接收队列内存。
 // 名称：tcp_v4_destroy_sock
 // 地址：0xc066bf98
 // 组件：Linux

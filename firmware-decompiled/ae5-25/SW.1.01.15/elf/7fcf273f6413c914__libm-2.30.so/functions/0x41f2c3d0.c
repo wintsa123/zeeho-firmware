@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
+// 功能：实现 sincos：处理相关业务逻辑；调用 ABS、coprocessor_movefromRt、FUN_41f3c870，操作全局量 DAT_41f5f998、DAT_41f5f9a0，根据条件分支处理。
 // 名称：sincos
 // 地址：0x41f2c3d0
 // 组件：libm-2.30.so

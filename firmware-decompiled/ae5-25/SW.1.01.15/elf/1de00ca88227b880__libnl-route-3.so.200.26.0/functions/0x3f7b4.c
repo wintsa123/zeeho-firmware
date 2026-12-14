@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtnl_link_vxlan_disable_l2miss：清理、释放相关资源或注销对象；操作全局量 LAB_0002546c。
 // 名称：rtnl_link_vxlan_disable_l2miss
 // 地址：0x3f7b4
 // 组件：libnl-route-3.so.200.26.0

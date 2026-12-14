@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_pages 的调用。
+// 功能：按分配方式释放fib_info哈希表：小块kfree，大块（页分配）free_pages。
 // 名称：fib_info_hash_free
 // 地址：0xc067df64
 // 组件：Linux

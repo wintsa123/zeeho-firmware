@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::QStringList_join 的调用。
+// 功能：QStringList::join：以指定分隔符将列表元素连接为单个 QString，直接委托 QtPrivate::QStringList_join 实现。
 // 名称：join
 // 地址：0xcd146
 // 组件：libdashclustoractivity.so

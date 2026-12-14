@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：校验 IRQ 号不超过 255 并定位 irq_desc，按锁定标志处理 bus_lock/中断状态，记录 flags 后返回描述符供持锁访问
 // 名称：__irq_get_desc_lock
 // 地址：0xc043e99c
 // 组件：Linux

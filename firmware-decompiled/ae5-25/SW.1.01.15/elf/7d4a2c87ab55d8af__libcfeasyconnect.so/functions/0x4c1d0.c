@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::callIncoming：输出调试日志后，选择非空的来电号码字符串调用 ShowPhone(this,3,号码,"") 显示来电界面。
 // 名称：callIncoming
 // 地址：0x4c1d0
 // 组件：libcfeasyconnect.so

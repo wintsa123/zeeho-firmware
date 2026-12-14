@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btPhoneMgr_BTPhonebook_loadHistoryLogData：中止执行流程或报告断言失败；调用 spbt::BpBlueToothImpl::btPhoneMgr_BTPhonebook_loadHistoryLogData、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，使用字符串 "IBlu…
 // 名称：btPhoneMgr_BTPhonebook_loadHistoryLogData
 // 地址：0x402fc
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、mutex_trylock 的调用。
+// 功能：缺页触发的 OOM 处理：在栈上初始化 oom_control（gfp/fault 信息），trylock oom_lock 后调用 out_of_memory 并解锁。
 // 名称：pagefault_out_of_memory
 // 地址：0xc046513c
 // 组件：Linux

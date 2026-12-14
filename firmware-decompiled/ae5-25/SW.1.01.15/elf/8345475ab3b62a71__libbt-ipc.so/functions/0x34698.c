@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：启用蓝牙服务：按需登记服务/连接回调并发送 AT+BTEN 命令，返回失败标志。
 // 名称：BTSrv_enable
 // 地址：0x34698
 // 组件：libbt-ipc.so

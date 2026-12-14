@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、readdir 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 opendir、readdir、closedir，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00011efc
 // 地址：0x11efc
 // 组件：libhavege.so.1.1.0

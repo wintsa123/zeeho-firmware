@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_from_this、shared_ptr 的调用。
+// 功能：激活 HTTP 客户端流：先 shared_from_this 保存自我引用（防止回调期间析构），再调用 aws_http_stream_activate，失败时清空自我引用并返回 false。
 // 名称：Activate
 // 地址：0x3f6bde
 // 组件：libaws-cpp-sdk-core.so

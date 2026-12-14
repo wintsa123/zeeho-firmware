@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0044a998。
+// 功能：创建 HTTP 代理协商器：策略或连接选项为空时抛出错误 0x22 并返回空，否则调用策略虚表 +0xc 的协商器创建函数
 // 名称：aws_http_proxy_strategy_create_negotiator
 // 地址：0x44b216
 // 组件：libaws-cpp-sdk-core.so

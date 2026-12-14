@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_md_setup 的调用。
+// 功能：实现 mbedtls_ssl_cookie_setup：处理相关业务逻辑；调用 mbedtls_md_info_from_type、mbedtls_md_setup、mbedtls_md_hmac_starts、mbedtls_platform_zeroize，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_ssl_cookie_setup
 // 地址：0x210b2
 // 组件：libaiot.so

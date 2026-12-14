@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtHfInitInstanceData 的调用。
+// 功能：实现 CsrBtHfXStateCmDisconnectIndHandler：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtHfInitInstanceData、CsrBtCmDisconnectReq_struct，操作全局量 DAT_002fd634、LAB_001779e0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfXStateCmDisconnectIndHandler
 // 地址：0x1778d4
 // 组件：libGbtsTask.so

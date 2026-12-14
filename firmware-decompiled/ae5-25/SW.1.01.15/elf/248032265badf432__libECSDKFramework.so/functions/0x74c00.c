@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、modf 的调用。
+// 功能：Json::Value::isIntegral：判断 double 类型值是否为整数且处于 64 位可表示范围，用 modf 检查小数部分。
 // 名称：isIntegral
 // 地址：0x74c00
 // 组件：libECSDKFramework.so

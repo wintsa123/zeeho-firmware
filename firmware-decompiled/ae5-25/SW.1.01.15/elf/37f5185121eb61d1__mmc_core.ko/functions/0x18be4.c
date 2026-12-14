@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、jiffies_to_msecs 的调用。
+// 功能：实现 cistpl_funce_func：处理相关业务逻辑；调用 printk、jiffies_to_msecs，操作全局量 LAB_00018c22，根据条件分支处理，读写参数对象字段。
 // 名称：cistpl_funce_func
 // 地址：0x18be4
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销字符设备区间的映射项：在对应哈希桶中删除所有 start/end 匹配的 probe 节点，并释放映射数组。
 // 名称：kobj_unmap
 // 地址：0xc05870b0
 // 组件：Linux

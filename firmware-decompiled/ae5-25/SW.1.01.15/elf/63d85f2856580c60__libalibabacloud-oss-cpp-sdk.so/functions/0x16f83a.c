@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetBucketStorageCapacityRequest 的调用。
+// 功能：实现 SetBucketStorageCapacity：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketStorageCapacity、FUN_0017cf3a、SetBucketStorageCapacityRequest::SetBucketStorageCapacityRequest、FUN_001899ae、SetBucketStorageCapacityRequest::~SetBucketStorageCapacityRequest，返回处…
 // 名称：SetBucketStorageCapacity
 // 地址：0x16f83a
 // 组件：libalibabacloud-oss-cpp-sdk.so

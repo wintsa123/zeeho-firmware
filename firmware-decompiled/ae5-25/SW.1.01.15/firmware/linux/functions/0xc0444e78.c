@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hrtimer_get_next_event、tick_program_event 的调用。
+// 功能：根据当前 CPU 最早到期的 hrtimer 强制重编程时钟事件设备，必要时取消事件
 // 名称：hrtimer_force_reprogram
 // 地址：0xc0444e78
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、hid_destroy_device 的调用。
+// 功能：配件 HID 报告处理工作：关中断遍历 HID 报告请求链表 +0x6f8，按请求状态和数据长度处理，使用 hid_allocate_device 分配 HID 设备、hid_add_device 注册或 hid_destroy_device 销毁旧设备，释放已处理请求缓冲并重排未完成项。
 // 名称：acc_hid_work
 // 地址：0xc05dee3c
 // 组件：Linux

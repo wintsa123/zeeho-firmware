@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的释放路径（tty_release），调用 tty_paranoia_check、tty_lock、check_tty_count。
+// 功能：关闭 tty 文件：校验后加锁，检查打开计数并清 fasync，处理挂断/正常关闭路径，释放线路规程，最后 release_tty 或释放 tty 引用
 // 名称：tty_release
 // 地址：0xc0552bb0
 // 组件：Linux

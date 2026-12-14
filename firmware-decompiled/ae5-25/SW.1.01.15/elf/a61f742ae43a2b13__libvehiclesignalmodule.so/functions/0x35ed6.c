@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、__aeabi_uidivmod 的调用。
+// 功能：TransferManager::RemoveTask：在任务哈希表中删除指定 TransferHandle，递减任务计数并唤醒等待线程。
 // 名称：RemoveTask
 // 地址：0x35ed6
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：把新 in_ifaddr 插入设备地址表：按前缀长/scope 定位链表位置，拒绝同地址同标签的重复项（EEXIST）和同地址不同 scope 的冲突项（EADDRINUSE），加入哈希桶并触发地址确认工作、发送 RTM_NEWADDR 通知与 notifier。
 // 名称：__inet_insert_ifa
 // 地址：0xc0678aec
 // 组件：Linux

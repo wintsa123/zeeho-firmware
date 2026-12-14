@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、bw_debug 的调用。
+// 功能：SBC 解码播放主线程：初始化 SBC 解码器、audio track 与播放子线程，持续从 FIFO 7 读取 SBC 帧解码到双缓冲，并在退出时回收资源。
 // 名称：FUN_00033300
 // 地址：0x33300
 // 组件：libbt-ipc.so

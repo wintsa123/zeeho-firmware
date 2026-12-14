@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、up 的调用。
+// 功能：非阻塞获取 console 锁：down_trylock 成功返回 1，失败返回 0，不睡眠。
 // 名称：console_trylock
 // 地址：0xc043cedc
 // 组件：Linux

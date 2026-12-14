@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：定位 hlist 的按 CPU 遍历起始节点：清 *param_2 表示从 CPU 0 开始，从 head->first 按 64 位 pos 步进，若为空或越界则把 *param_2 置 1 作为结束标记并返回 NULL
 // 名称：seq_hlist_start_percpu
 // 地址：0xc04a7e8c
 // 组件：Linux

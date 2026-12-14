@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 BN_generate_prime_ex：处理相关业务逻辑；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_CTX_end、BN_rand，操作全局量 LAB_0021d548、LAB_0021d44c，根据条件分支处理，包含循环遍历。
 // 名称：BN_generate_prime_ex
 // 地址：0x21d3c4
 // 组件：libECSDK.so

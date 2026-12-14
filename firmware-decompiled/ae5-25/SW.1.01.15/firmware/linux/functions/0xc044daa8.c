@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：alarmtimer 挂起路径：取下一个 alarm 到期时间，换算为 RTC 时间并与当前 RTC 比较，配置/取消 RTC 定时器后返回挂起时长。
 // 名称：alarmtimer_suspend
 // 地址：0xc044daa8
 // 组件：Linux

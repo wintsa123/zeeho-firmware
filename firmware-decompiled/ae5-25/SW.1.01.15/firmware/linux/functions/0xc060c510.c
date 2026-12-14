@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：hidraw 字符设备 poll：环形缓冲非空时报告可读，设备断开时附加 POLLHUP，并调用 poll_wait。
 // 名称：hidraw_poll
 // 地址：0xc060c510
 // 组件：Linux

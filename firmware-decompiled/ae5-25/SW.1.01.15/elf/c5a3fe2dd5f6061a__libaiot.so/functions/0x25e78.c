@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 mbedtls_x509_key_size_helper：检查条件或比较数据并返回判断结果；调用 snprintf，使用字符串 "%s key size"，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_x509_key_size_helper
 // 地址：0x25e78
 // 组件：libaiot.so

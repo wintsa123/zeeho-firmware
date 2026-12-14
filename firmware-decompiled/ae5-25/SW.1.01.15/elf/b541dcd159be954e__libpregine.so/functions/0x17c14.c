@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreCreate 的调用。
+// 功能：实现 PEAVD_EVENT_Initialization：处理相关业务逻辑；调用 memset、GL_SemaphoreCreate，使用字符串 "AVD Event Semaphore"，根据条件分支处理，读写参数对象字段。
 // 名称：PEAVD_EVENT_Initialization
 // 地址：0x17c14
 // 组件：libpregine.so

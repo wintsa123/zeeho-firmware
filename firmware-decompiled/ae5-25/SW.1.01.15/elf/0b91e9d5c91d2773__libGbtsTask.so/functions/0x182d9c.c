@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
+// 功能：实现 CsrBtSppInitStateSppCancelConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrMessageQueuePop、CsrMessageQueuePush、__stack_chk_fail、CsrBtPortParDefault、CsrPmemAlloc，操作全局量 LAB_00182e16，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSppInitStateSppCancelConnectReqHandler
 // 地址：0x182d9c
 // 组件：libGbtsTask.so

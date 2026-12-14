@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_workqueue、kfree 的调用。
+// 功能：HID 解绑：若 hidg 设备存在工作队列则 destroy_workqueue 销毁，kfree 配置缓冲和字符设备缓冲，并按容器偏移释放 HID 设备实例（param_2-0x60）。
 // 名称：hidg_unbind
 // 地址：0xc05ddd9c
 // 组件：Linux

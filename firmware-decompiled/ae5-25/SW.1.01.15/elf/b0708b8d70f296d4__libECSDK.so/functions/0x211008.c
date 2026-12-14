@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、i2a_ASN1_OBJECT 的调用。
+// 功能：实现 X509_signature_print：输出日志或调试信息；调用 BIO_puts、i2a_ASN1_OBJECT、OBJ_obj2nid、OBJ_find_sigid_algs、EVP_PKEY_asn1_find，使用字符串 "Signature Algorithm:"，根据条件分支处理，读写参数对象字段。
 // 名称：X509_signature_print
 // 地址：0x211008
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::string 的调用。
+// 功能：向传输句柄的元数据映射添加条目：加锁后查找 string 键，存在则覆盖对应值，否则分配节点插入键值对。
 // 名称：AddMetadataEntry
 // 地址：0x3ee4c
 // 组件：libvehiclesignalmodule.so

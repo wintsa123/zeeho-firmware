@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_probe_is_wholedisk、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 blkid_probe_is_wholedisk、FUN_00019e60、__errno_location、FUN_0001a764、FUN_000260a4，使用字符串 "%u.%u"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000255cc
 // 地址：0x255cc
 // 组件：libblkid.so.1.1.0

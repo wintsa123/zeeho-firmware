@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_ref_count_release 的调用。
+// 功能：递减客户端引导对象引用计数，归零时销毁
 // 名称：aws_client_bootstrap_release
 // 地址：0x454dec
 // 组件：libaws-cpp-sdk-core.so

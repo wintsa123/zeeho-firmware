@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseDocTypeDecl：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、xmlSkipBlankChars、xmlParseName，使用字符串 "xmlParseDocTypeDecl : no DOCTYPE name ! "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlParseDocTypeDecl
 // 地址：0x3f838
 // 组件：libxml2.so.2.9.4

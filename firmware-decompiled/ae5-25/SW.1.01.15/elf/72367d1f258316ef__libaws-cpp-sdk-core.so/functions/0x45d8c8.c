@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_cache_find 的调用。
+// 功能：从两个 LRU 缓存之一按主机键查找地址列表
 // 名称：FUN_0045d8c8
 // 地址：0x45d8c8
 // 组件：libaws-cpp-sdk-core.so

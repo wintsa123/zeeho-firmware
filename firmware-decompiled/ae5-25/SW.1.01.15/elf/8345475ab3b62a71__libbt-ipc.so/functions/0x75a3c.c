@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：向 H5 接收 FIFO 写入单字节，空间不足时记录 "h5 rx fifo overflow" 并清空 FIFO。
 // 名称：FUN_00075a3c
 // 地址：0x75a3c
 // 组件：libbt-ipc.so

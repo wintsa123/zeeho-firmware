@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QtMetaTypePrivate::QMetaTypeFunctionHelper::Destruct。
+// 功能：Qt 共享指针外部引用计数释放辅助：原子减计数，归零时调用删除器并释放控制块。
 // 名称：FUN_00082382
 // 地址：0x82382
 // 组件：libcfeasyconnect.so

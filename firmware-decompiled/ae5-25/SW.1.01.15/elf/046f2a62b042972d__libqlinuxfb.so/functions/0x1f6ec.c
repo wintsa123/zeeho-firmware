@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shouldUseDesignMetrics、unlockFace 的调用。
+// 功能：实现 recalcAdvances：处理相关业务逻辑；调用 QFontEngineFT::recalcAdvances、shouldUseDesignMetrics、unlockFace、lockFace、loadGlyph，操作全局量 LAB_0001f7a0、LAB_0001f7aa，根据条件分支处理，包含循环遍历。
 // 名称：recalcAdvances
 // 地址：0x1f6ec
 // 组件：libqlinuxfb.so

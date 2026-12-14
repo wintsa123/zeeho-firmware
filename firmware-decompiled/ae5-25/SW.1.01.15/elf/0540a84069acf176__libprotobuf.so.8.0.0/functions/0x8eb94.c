@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、io::Tokenizer::Next 的调用。
+// 功能：实现 Consume：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::Consume、memcmp、io::Tokenizer::Next、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "Expected ""，根据条件分支处理，读写参数对象字段。
 // 名称：Consume
 // 地址：0x8eb94
 // 组件：libprotobuf.so.8.0.0

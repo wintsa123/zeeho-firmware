@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::QWidget、QString::fromLatin1_helper 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QAbstractScrollAreaPrivate::init、operator_new、QWidget::QWidget、QString::fromLatin1_helper、QObject::setObjectName，使用字符串 "qt_scrollarea_viewport"，并访问全局量 PTR_LAB_4190534c_1_41a2bf20，根据条件分支处理。
 // 名称：init
 // 地址：0x41906178
 // 组件：libQt5Widgets.so.5.3.2

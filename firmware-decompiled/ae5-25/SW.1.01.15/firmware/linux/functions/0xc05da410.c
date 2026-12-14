@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__aeabi_uidivmod 的调用。
+// 功能：计算 gserial 写可用空间：关闭中断读取端口 TX 缓冲计数，按剩余空间公式（请求长度+偏移-已用）计算并返回可用字节数。
 // 名称：gs_write_room
 // 地址：0xc05da410
 // 组件：Linux

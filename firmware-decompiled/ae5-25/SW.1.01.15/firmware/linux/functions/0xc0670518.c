@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x10 写入 param_1 偏移 0x6e 处的操作。
+// 功能：完成 TCP GRO 聚合：设置 gso_type 为 SKB_GSO_TCPV4/TCPV6，并校验聚合后的网络头偏移与 gso_size。
 // 名称：tcp_gro_complete
 // 地址：0xc0670518
 // 组件：Linux

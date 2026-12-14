@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_request_init），调用 __memzero、__init_waitqueue_head。
+// 功能：清零并初始化 fuse_req 基本字段：建立请求与参数链表、初始化 waitq、保存参数和页数组指针，置内部错误标志与引用计数 1。
 // 名称：fuse_request_init
 // 地址：0xc04de854
 // 组件：Linux

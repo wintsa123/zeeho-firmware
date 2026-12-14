@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00340694、memset、software_udf、av_log、FUN_0025f144，使用字符串 "maxband %d too large "，并访问全局量 DAT_004a0819，按多分支选择处理路径。
 // 名称：FUN_0025ffac
 // 地址：0x25ffac
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把SIT隧道从哈希桶链表摘除：按remote/local地址定位net->tunnels中的桶并更新链表指针。
 // 名称：ipip6_tunnel_unlink
 // 地址：0xc06bcc44
 // 组件：Linux

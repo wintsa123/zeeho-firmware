@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：清理页的缓冲区：若页具备 buffers 且未被私有清理标志屏蔽，则遍历页的 buffer_head 链表清除 BH_Dirty 位（需 n=param_2 个）；并在 buffer 引用计数归零且页有私有 buffer 时调用 try_to_free_buffers 释放
 // 名称：clean_buffers
 // 地址：0xc04b7d14
 // 组件：Linux

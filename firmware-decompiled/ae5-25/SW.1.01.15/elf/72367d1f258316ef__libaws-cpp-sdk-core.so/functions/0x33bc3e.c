@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：__normal_iterator<unique_ptr<MonitoringInterface>*> 差值运算：两迭代器裸指针相减后右移 2 位（元素大小 4 字节），得到元素个数。
 // 名称：operator-
 // 地址：0x33bc3e
 // 组件：libaws-cpp-sdk-core.so

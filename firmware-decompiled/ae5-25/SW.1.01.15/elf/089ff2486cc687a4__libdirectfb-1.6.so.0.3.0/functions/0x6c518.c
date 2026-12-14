@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 RenderTo：处理相关业务逻辑；调用 DirectFB::IImageProvider_Real::RenderTo、direct_calloc、direct_messages_warn、IDirectFBSurface_Construct，使用字符串 "RenderTo"，根据条件分支处理，返回处理结果。
 // 名称：RenderTo
 // 地址：0x6c518
 // 组件：libdirectfb-1.6.so.0.3.0

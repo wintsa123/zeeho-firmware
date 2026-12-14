@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0008b864、FUN_000986b4、FUN_000859b8、FUN_0008b6e8、software_interrupt，操作全局量 DAT_000c6b17、LAB_0009c52c_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0008a3e4
 // 地址：0x8a3e4
 // 组件：busybox

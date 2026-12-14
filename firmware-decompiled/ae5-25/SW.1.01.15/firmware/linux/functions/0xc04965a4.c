@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、kernel_read_file 的调用。
+// 功能：按 fd 读取整个文件：__fdget 获取 file 后调用 kernel_read_file，带引用时 fput
 // 名称：kernel_read_file_from_fd
 // 地址：0xc04965a4
 // 组件：Linux

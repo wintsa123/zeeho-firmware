@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_get0_key 的调用。
+// 功能：读取 DH 的公钥：调用 DH_get0_key(*param_1,&pub,0)，返回局部变量中的公钥指针。
 // 名称：FUN_005026dc
 // 地址：0x5026dc
 // 组件：libaws-cpp-sdk-core.so

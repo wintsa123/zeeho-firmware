@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 igmp6_group_dropped、mld_ifc_stop_timer 的调用。
+// 功能：设备down时停止IPv6组播：逐组igmp6_group_dropped，并用mld_ifc_stop_timer/mld_gq_stop_timer及del_timer停止各组定时器。
 // 名称：ipv6_mc_down
 // 地址：0xc06b4398
 // 组件：Linux

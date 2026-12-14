@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：分配下一个 HTTP/1.1 流 ID：读取 connection+0x2c 的当前值，若小于 0x80000000 则加 2 并返回旧值，否则记录流 ID 耗尽日志、报错误码 0x81b 并返回 0。
 // 名称：aws_http_connection_get_next_stream_id
 // 地址：0x42432c
 // 组件：libaws-cpp-sdk-core.so

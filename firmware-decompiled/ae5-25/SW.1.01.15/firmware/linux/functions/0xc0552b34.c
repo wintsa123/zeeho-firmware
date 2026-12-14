@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 tty 文件的私有数据：取出 file->private_data，清空字段后 kfree
 // 名称：tty_free_file
 // 地址：0xc0552b34
 // 组件：Linux

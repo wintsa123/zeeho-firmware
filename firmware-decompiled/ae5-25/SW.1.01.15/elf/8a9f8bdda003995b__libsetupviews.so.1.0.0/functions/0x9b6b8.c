@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupRearFilter::reutrnBtnClicked：关闭后置滤波器界面并打印退出日志。
 // 名称：reutrnBtnClicked
 // 地址：0x9b6b8
 // 组件：libsetupviews.so.1.0.0

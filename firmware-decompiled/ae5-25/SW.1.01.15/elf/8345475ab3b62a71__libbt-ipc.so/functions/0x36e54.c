@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注销电话本回调：参数非空时把 mBTPhonebookCBK 清零，否则仅记录 null。
 // 名称：BTPhoneMgr_BTPhonebook_unregPhonebookCallback
 // 地址：0x36e54
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::EndpointParameter 的调用。
+// 功能：复制构造 BuiltInParameters 设置传入的 EndpointParameter 并返回地址，用于插入参数表。
 // 名称：FUN_003841d0
 // 地址：0x3841d0
 // 组件：libaws-cpp-sdk-core.so

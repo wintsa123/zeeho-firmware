@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_writeable、regcache_write 的调用。
+// 功能：写入寄存器内部实现：可写时根据 cache_bypass 更新缓存或调用底层 write。
 // 名称：_regmap_write
 // 地址：0xc058d5f4
 // 组件：Linux

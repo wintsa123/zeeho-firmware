@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DIALOG_INFO::DIALOG_INFO、showFaultDialog 的调用。
+// 功能：BaseDialog::slot_debugtimer：调试定时器槽，构造空的 DIALOG_INFO（类型字段低位为 0x100）并调用 showFaultDialog 弹出故障对话框。
 // 名称：slot_debugtimer
 // 地址：0x5814c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、rtw_get_stainfo 的调用。
+// 功能：实现 rtw_ap_rx_msdu_act_check：检查条件或比较数据并返回判断结果；调用 _rtw_memcmp、rtw_get_stainfo、rtw_os_recv_select_queue、_rtw_init_listhead、FUN_0004f0f4，操作全局量 LAB_00055264、LAB_00055246，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ap_rx_msdu_act_check
 // 地址：0x550f4
 // 组件：8821cs.ko

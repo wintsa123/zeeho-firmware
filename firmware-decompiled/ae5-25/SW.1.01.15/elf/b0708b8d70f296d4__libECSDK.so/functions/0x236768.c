@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、std::terminate 的调用。
+// 功能：实现 __cxa_deleted_virtual：处理相关业务逻辑；调用 write、std::terminate，使用字符串 "deleted virtual method called "。
 // 名称：__cxa_deleted_virtual
 // 地址：0x236768
 // 组件：libECSDK.so

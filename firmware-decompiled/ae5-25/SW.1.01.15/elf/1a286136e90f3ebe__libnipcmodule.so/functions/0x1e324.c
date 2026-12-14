@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_get_dataFromMCU 的调用。
+// 功能：ipc_data：直接转调 ipc_get_dataFromMCU 执行一次 MCU 数据刷新。
 // 名称：ipc_data
 // 地址：0x1e324
 // 组件：libnipcmodule.so

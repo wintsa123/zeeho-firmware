@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0xe3f。
+// 功能：实现 properties：处理相关业务逻辑；调用 QUnicodeTables::properties，操作全局量 DAT_416216d0、DAT_41639bc4，根据条件分支处理，返回处理结果。
 // 名称：properties
 // 地址：0x4150ca0a
 // 组件：libQt5Core.so.5.3.2

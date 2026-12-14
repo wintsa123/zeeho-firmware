@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录使用壁纸调试日志，并把收到的 std::string 参数转发为 signal_usedWallpaper 信号。
 // 名称：slots_useWallpaper
 // 地址：0x18448
 // 组件：libotamodule.so

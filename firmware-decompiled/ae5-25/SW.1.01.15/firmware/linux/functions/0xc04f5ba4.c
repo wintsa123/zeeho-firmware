@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：打开 checkpoint 数据流：校验读写回调后按读/写方向初始化扫描游标与缓冲（写方向还创建缓冲区并擦除 checkpoint 块；读方向按块范围估算 checkpoint 块列表长度），返回是否成功。
 // 名称：yaffs2_checkpt_open
 // 地址：0xc04f5ba4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、_M_get_insert_unique_pos 的调用。
+// 功能：实现 base64_decode_http：解析输入并执行相应处理流程；调用 CarbitECSDK::Base64::base64_decode_http、_M_erase、operator_new、_M_get_insert_unique_pos、operator_delete，操作全局量 LAB_0018161e、LAB_00181640，根据条件分支处理，包含循环遍历。
 // 名称：base64_decode_http
 // 地址：0x181538
 // 组件：libECSDK.so

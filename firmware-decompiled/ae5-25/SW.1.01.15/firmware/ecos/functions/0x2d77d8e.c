@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x48 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d75466、FUN_ram_02d77d3e、FUN_ram_02d7ab4c、FUN_ram_02d7ab92、FUN_ram_02d751de，使用字符串 "PlayTrack IDX \t\t [%d] "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d77d8e
 // 地址：0x2d77d8e
 // 组件：eCos

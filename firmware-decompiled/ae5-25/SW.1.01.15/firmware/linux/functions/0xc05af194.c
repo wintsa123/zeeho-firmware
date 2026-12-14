@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：默认坏块标记实现：定位坏块页并把坏块标记（0x00）写入 OOB，必要时先擦除该块。
 // 名称：nand_default_block_markbad
 // 地址：0xc05af194
 // 组件：Linux

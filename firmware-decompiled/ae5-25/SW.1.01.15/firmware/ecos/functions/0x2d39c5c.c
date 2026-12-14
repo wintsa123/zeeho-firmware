@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d31168、FUN_ram_02d10ba6。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d10ba6、FUN_ram_02d3a4c6、FUN_ram_02d39d8a、FUN_ram_02d3a742，使用字符串 "assertion failed: inLen >= S->Fs_in_kHz"，并访问全局量 LAB_ram_02d39ca6，根据条件分支处理。
 // 名称：FUN_ram_02d39c5c
 // 地址：0x2d39c5c
 // 组件：eCos

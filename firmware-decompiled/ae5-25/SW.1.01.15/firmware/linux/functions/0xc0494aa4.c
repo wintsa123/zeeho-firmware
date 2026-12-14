@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：遍历全部活跃超级块：获取临时引用与 s_umount 读锁后对 SB_ACTIVE 项调用回调，结束后释放锁并递减引用
 // 名称：iterate_supers
 // 地址：0xc0494aa4
 // 组件：Linux

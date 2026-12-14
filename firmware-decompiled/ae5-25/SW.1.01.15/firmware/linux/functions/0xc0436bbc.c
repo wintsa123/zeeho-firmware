@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、wakeup_preempt_entity 的调用。
+// 功能：从 cfs_rq 红黑树选出下一个调度实体：优先比较 last、skip buddy 与最左节点，并用 wakeup_preempt_entity 判断新唤醒实体能否抢占当前，返回选中的 se。
 // 名称：pick_next_entity
 // 地址：0xc0436bbc
 // 组件：Linux

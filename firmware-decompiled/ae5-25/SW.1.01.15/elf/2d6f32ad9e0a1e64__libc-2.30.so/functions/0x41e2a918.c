@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 getutid_r：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、FUN_41d88d10，操作全局量 DAT_41e64768、LAB_41e2a944，根据条件分支处理，包含循环遍历。
 // 名称：getutid_r
 // 地址：0x41e2a918
 // 组件：libc-2.30.so

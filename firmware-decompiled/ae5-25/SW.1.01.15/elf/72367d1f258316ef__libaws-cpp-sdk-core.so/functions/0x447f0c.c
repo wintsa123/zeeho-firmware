@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_io_library_init、aws_compression_library_init 的调用。
+// 功能：全局初始化 aws-c-http 库（仅一次）：初始化 IO 与压缩库、注册错误与日志主题、构建方法/头/版本名称表并初始化 HPACK 静态表
 // 名称：aws_http_library_init
 // 地址：0x447f0c
 // 组件：libaws-cpp-sdk-core.so

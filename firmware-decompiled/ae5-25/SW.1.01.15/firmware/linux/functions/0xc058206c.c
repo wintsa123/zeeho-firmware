@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、snprintf 的调用。
+// 功能：分配 connector 队列设备结构：初始化名称、回调链表头和 netlink 绑定。
 // 名称：cn_queue_alloc_dev
 // 地址：0xc058206c
 // 组件：Linux

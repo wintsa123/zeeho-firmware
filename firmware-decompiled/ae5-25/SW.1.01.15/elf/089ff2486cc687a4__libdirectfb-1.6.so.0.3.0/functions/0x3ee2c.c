@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、fusion_object_catch 的调用。
+// 功能：实现 GetSurface：查询、读取或获取所需数据；调用 DirectFB::ILayerRegion_Requestor::GetSurface、fusion_call_execute3、fusion_object_catch、direct_messages_derror、CoreLayerRegion_Call，使用字符串 "%s: Catching surface by ID %u failed! "，根据条件分支处理，读写参数对象字段。
 // 名称：GetSurface
 // 地址：0x3ee2c
 // 组件：libdirectfb-1.6.so.0.3.0

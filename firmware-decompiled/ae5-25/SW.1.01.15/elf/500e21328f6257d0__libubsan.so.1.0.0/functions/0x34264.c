@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_cplus_demangle_type、__asan_internal_strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002e7a8、FUN_000357e8、FUN_0002ea84、__asan_cplus_demangle_type、FUN_00033f24，使用字符串 "st"，并访问全局量 LAB_00034358，按多分支选择处理路径。
 // 名称：FUN_00034264
 // 地址：0x34264
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::device、QTextStream::string 的调用。
+// 功能：实现 fetchData：查询、读取或获取所需数据；调用 QXmlInputSource::fetchData、QTextStream::device、QTextStream::string、QByteArray::QByteArray、FUN_00021e38，操作全局量 LAB_00022df8、LAB_00022e04，根据条件分支处理，包含循环遍历。
 // 名称：fetchData
 // 地址：0x22d7a
 // 组件：libQt5Xml.so.5.3.2

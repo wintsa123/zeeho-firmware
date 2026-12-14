@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_EncodeCDATASection_abi_cxx11_、EscapeText_abi_cxx11_ 的调用。
+// 功能：实现 x_SetData：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::x_SetData、x_EncodeCDATASection_abi_cxx11_、EscapeText_abi_cxx11_、operator_delete、std::__cxx11::string::_M_assign，操作全局量 LAB_0018d07e、LAB_0018d16c，根据条件分支处理，读写参数对象字段。
 // 名称：x_SetData
 // 地址：0x18d054
 // 组件：libECSDK.so

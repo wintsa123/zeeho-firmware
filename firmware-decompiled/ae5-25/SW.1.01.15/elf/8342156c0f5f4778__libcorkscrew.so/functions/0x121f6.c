@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rewind_pc_arch、add_backtrace_entry 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rewind_pc_arch、add_backtrace_entry、__gnu_Unwind_Find_exidx、find_map_info、try_get_word，操作全局量 LAB_00012214、LAB_00012266，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000121f6
 // 地址：0x121f6
 // 组件：libcorkscrew.so

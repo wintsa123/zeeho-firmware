@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_init、link_path_walk 的调用。
+// 功能：查找路径并返回最终 struct path：path_init、link_path_walk 走后处理末段挂载/trailing_symlink（LOOKUP_FOLLOW）与 complete_walk，PATH 输出到调用者 buffer。
 // 名称：path_lookupat
 // 地址：0xc049a490
 // 组件：Linux

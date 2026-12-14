@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::replace 的调用。
+// 功能：实现 qt_accStripAmp：处理相关业务逻辑；调用 FUN_4186dff2、QString::replace、FUN_4186e0ca，操作全局量 DAT_419983dc、DAT_419983dd，返回处理结果。
 // 名称：qt_accStripAmp
 // 地址：0x419229e2
 // 组件：libQt5Widgets.so.5.3.2

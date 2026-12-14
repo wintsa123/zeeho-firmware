@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_init_proc 的调用。
+// 功能：初始化加密算法 API 的 proc 接口，调用 crypto_init_proc 创建 /proc/crypto 展示已注册算法。
 // 名称：crypto_algapi_init
 // 地址：0xc07e8ef4
 // 组件：Linux

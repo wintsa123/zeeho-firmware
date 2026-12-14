@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：问题反馈页上键：反馈列表模式下上移选中行（首行回绕）；特定模式（0xb4==4、0xbc==0x66）下切回 SystemSet 页面并设置页码。
 // 名称：UpOperator
 // 地址：0x1494e0
 // 组件：libdashclustoractivity.so

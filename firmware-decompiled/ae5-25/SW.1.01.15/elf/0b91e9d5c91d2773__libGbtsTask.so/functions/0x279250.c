@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_disconnect、timer_cancel 的调用。
+// 功能：实现 att_pend_check：检查条件或比较数据并返回判断结果；调用 att_disconnect、timer_cancel、att_timer_start、__stack_chk_fail，操作全局量 LAB_0027927c、LAB_0027927a，根据条件分支处理，读写参数对象字段。
 // 名称：att_pend_check
 // 地址：0x279250
 // 组件：libGbtsTask.so

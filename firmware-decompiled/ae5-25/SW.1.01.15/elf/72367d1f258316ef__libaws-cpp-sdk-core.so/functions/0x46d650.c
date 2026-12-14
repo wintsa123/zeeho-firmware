@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：创建标准重试策略对象，初始化分区桶哈希表、互斥锁与指数退避策略
 // 名称：aws_retry_strategy_new_standard
 // 地址：0x46d650
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType 的调用。
+// 功能：实现 gcoOS_GetBaseAddress：查询、读取或获取所需数据；调用 gcoHAL_GetHardwareType，操作全局量 DAT_00055498，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_GetBaseAddress
 // 地址：0x35b58
 // 组件：libGAL.so

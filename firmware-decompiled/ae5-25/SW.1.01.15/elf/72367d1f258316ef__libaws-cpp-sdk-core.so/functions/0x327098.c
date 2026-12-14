@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_init、Utils::Logging::GetLogSystem 的调用。
+// 功能：调用 curl_easy_init 创建句柄并设置默认选项，随后放回资源池
 // 名称：CreateCurlHandleInPool
 // 地址：0x327098
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy、dm_acl_find_physical_transport_by_flags 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 tbdaddr_copy、dm_acl_find_physical_transport_by_flags、dm_acl_find_by_tbdaddr_acl_type、dm_acl_is_ble、dm_sm_current_security_acceptable，操作全局量 LAB_00279e36、LAB_00279e3e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00279dd0
 // 地址：0x279dd0
 // 组件：libGbtsTask.so

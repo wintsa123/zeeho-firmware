@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：TouchCalibration 信号分发器：按键按下/释放控制返回或上一点，initLater 初始化 5 点触控校准（TcCalibrationCalc::init、TcTouchConfig::init/LoadDevice、SetOldCal、按 5 个校准点计算固定坐标 SetFixedXY、设置 TouchLight 位置并启动定时器），index 3 为定时点显示/逐点推进状态切换。
 // 名称：FUN_000a57ec
 // 地址：0xa57ec
 // 组件：libsetupviews.so.1.0.0

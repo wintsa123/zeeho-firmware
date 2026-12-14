@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：解除 loop 与 backing file 的绑定：清状态与偏移/密钥，释放 xfer 和 bdev，清容量、移除 sysfs 组、停 worker 并 fput。
 // 名称：loop_clr_fd
 // 地址：0xc0591028
 // 组件：Linux

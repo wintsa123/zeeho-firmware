@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：getsockopt读取套接字flowlabel信息：把fl的label、目的地址与选项导出到用户in6_flowlabel_req结构。
 // 名称：ipv6_flowlabel_opt_get
 // 地址：0xc06b9e68
 // 组件：Linux

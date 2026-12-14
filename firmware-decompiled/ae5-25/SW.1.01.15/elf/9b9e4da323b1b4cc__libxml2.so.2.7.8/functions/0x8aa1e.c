@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 xmlSchemaFreeValue：清理、释放相关资源或注销对象；按多分支选择处理路径，包含循环遍历。
 // 名称：xmlSchemaFreeValue
 // 地址：0x8aa1e
 // 组件：libxml2.so.2.7.8

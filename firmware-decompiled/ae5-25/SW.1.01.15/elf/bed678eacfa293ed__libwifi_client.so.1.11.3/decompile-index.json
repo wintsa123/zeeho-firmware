@@ -9,7 +9,7 @@
     "external": 36,
     "entries": 219,
     "functions": 183,
-    "unconfirmed": 14,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -580,9 +580,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15650.c",
-      "sha256": "ebe4fe28e2535cf0764e8b84f062e8399f43a90d19afc6cc5a10a1c9be90af44",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d82c77c2584027df7667a1602da878448ff51ae5983c474ffec79cf30c8a459",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00015488、DAT_0002b154"
     },
     {
       "address": "0x15680",
@@ -638,9 +639,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiServiceInfo::servicename",
       "relative_path": "functions/0x15748.c",
-      "sha256": "016cd812424e8be2596d802b241abcc39ab92058dc96bcc8b07b75979fe4834a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48acf5adba92bbaf613fbb2dc63f915d6f87444a3cdda3bd1bec417fc7702d79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiServiceInfo::servicename；使用字符串 \"wifi.accessory.manager\"；返回处理结果"
     },
     {
       "address": "0x15754",
@@ -659,9 +661,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiServiceInfo::protocol",
       "relative_path": "functions/0x1576e.c",
-      "sha256": "6c72587bcf7f3e5cf7f040f46f12714a4c918127ab938783ecf1154c9d45306d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2325658d3802c4c77035e168a8fa2a0019dad2203c6521ba8d611ba9285cbb24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiServiceInfo::protocol、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1578c",
@@ -669,9 +672,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1578c.c",
-      "sha256": "9852d2424e3f6a612a4a5d2ae9f91973abb832a9119522ebb3676de9591cc49a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "305b24f95d4fdd177a2c503bf2ca9fcfab149d81c06401a9be754c89d2709398",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_S_copy_chars；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x157fc",
@@ -909,9 +913,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b90.c",
-      "sha256": "a54dab0bd83cf489d9da644118ce226fb2449ffe30e0cc699616babe23cce21b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04b20771115801f58db93074b6a2c3087d182ebf6ed147324ec4c9b8cd1e5ec4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、gettimeofday、__android_log_print、__assert_fail、NetworkAutoTrace::NetworkAutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x15c74",
@@ -919,9 +924,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c74.c",
-      "sha256": "ec7bca4a9c3e87c4b2351576d45f366a766ffa032f4bbb934c8f3f7e96a8fe42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b9728fd83b24eb878f8fd078b742c48805af2b2c63461e43dd4751813320251",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、__android_log_print、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] time[%lds][%ldus] duration[%…\"；根据条件分支处理"
     },
     {
       "address": "0x15cd0",
@@ -1160,9 +1166,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::self",
       "relative_path": "functions/0x1665c.c",
-      "sha256": "a35d4190a4cf75813ed8c844b56b57be3f168b97ad8d0bcff68b3c5b55378484",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cb9b972a0c2a56c9e77ea40e36eb3ec50a1b2ab82ef5361e7d6d59c4c50bc21",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::self、operator_new、WifiManager、android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x166c8",
@@ -1191,9 +1198,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::getVersion[abi:cxx11]",
       "relative_path": "functions/0x166fc.c",
-      "sha256": "f72fad5a1ae7b8383bbd58dd41198319f93a18b470c98536d9d1943361d31d4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3d9cf642e997c2e4a8142e13cd2a26c2641b6f9cfd9ed80a908d391d728ed8ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::getVersion_abi_cxx11_、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、android::RefBase::incStrong；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x167e8",
@@ -1422,9 +1430,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::staScan",
       "relative_path": "functions/0x171d8.c",
-      "sha256": "a04bb620bf54632a4e8a82f46fa476f166ac4a81377996e8547e451ae1835e7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b84eb1054ad6e25276812cc8da816440f3066a75c3ae7ab6638d4c82f483a475",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::staScan、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x172d8",
@@ -1443,9 +1452,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::staConnect",
       "relative_path": "functions/0x172ec.c",
-      "sha256": "57665bcc09e1200fd4829cedc31482419375533ebcc70312236a70ae35bd5124",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "598b18d8babd209b4c3c598db9c74455231f22a4458dccdfa781baf72b43b331",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::staConnect、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x17410",
@@ -1464,9 +1474,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::staDisconnect",
       "relative_path": "functions/0x17424.c",
-      "sha256": "e09759221b13bdb3cb37d182b5956babbb15beffd2d3d28f892ba74dc033d019",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9aa47f3416602312fae387ae74fc286708f65608e5a71d0f3c41dec6cf2f5f06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::staDisconnect、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x17524",
@@ -1485,9 +1496,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::staIgnoreNetwork",
       "relative_path": "functions/0x17538.c",
-      "sha256": "2a2c54bcf2c9eefd8304336f962a5a02a38d0a8842a287dd219af4cccb5dfc97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "252f984bd93b9dd239b5ff0bf7d83f2a067d42c5ed60ff71f045bcd031f2275e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::staIgnoreNetwork、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x17644",
@@ -1686,9 +1698,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::p2pConnect",
       "relative_path": "functions/0x18014.c",
-      "sha256": "f05be7e46982147bfb91fee089e99d571c0fbc0cb44864f1d6d6f017bb49bf63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba5e6fc59d9bdf22e5e51dea102921c8a8ee334f65d6b760c4ce118c21b58baf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::p2pConnect、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x18120",
@@ -1707,9 +1720,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WifiManager::p2pDisconnect",
       "relative_path": "functions/0x18134.c",
-      "sha256": "87ed749c13b06c2863bf72fc21d9cc0c607bbc15409c7b43d1447c0a40eafcdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90b80814193808145cdb0b4ccadaea68aed926e7d9fdada32a8cef28dd466e22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WifiManager::p2pDisconnect、FUN_00015b90、operator_new、WMSItemCommon::WMSItemCommon、sp；使用字符串 \"WifiManager\"；根据条件分支处理"
     },
     {
       "address": "0x18234",

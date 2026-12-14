@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_fdatawait_range 的调用。
+// 功能：等待整个 address_space 的回写完成：按 i_size/nrpages 计算末页范围并调用 filemap_fdatawait_range。
 // 名称：filemap_fdatawait
 // 地址：0xc0461700
 // 组件：Linux

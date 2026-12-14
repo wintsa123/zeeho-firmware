@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strrchr、curl_maprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strrchr、FUN_00029e68、FUN_00029e80、FUN_000274cc、FUN_00020e30，使用字符串 "Wildcard - Parsing started"，并访问全局量 DAT_0007587c，按多分支选择处理路径。
 // 名称：FUN_000292d0
 // 地址：0x292d0
 // 组件：libcurl.so

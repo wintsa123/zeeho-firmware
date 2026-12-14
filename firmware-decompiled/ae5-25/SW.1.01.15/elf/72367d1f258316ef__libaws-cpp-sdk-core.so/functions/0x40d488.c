@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_reserve_relative、aws_byte_buf_append_with_lookup 的调用。
+// 功能：预分配足够空间后按 lookup 表编码追加字节游标。
 // 名称：FUN_0040d488
 // 地址：0x40d488
 // 组件：libaws-cpp-sdk-core.so

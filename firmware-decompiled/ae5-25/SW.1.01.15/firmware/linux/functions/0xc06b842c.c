@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_cmsg_send、__ipv6_addr_type 的调用。
+// 功能：解析IPv6数据报sendmsg控制消息：处理源地址/接口、TCLASS、HOPLIMIT、扩展头、时间戳等cmsg，校验权限与地址合法性并更新fl6和套接字选项。
 // 名称：ip6_datagram_send_ctl
 // 地址：0xc06b842c
 // 组件：Linux

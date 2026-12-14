@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_clean_all、fib6_ifdown 的调用。
+// 功能：设备下线时清理 IPv6 路由：遍历 FIB 删除指向该设备的 nexthop 与克隆，释放目的项并更新邻居。
 // 名称：rt6_ifdown
 // 地址：0xc06a6c58
 // 组件：Linux

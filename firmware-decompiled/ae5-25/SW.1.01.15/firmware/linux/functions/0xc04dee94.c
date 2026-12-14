@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_one），调用 fuse_copy_fill、fuse_copy_do。
+// 功能：拷贝一段连续数据：循环在拷贝状态的页缓冲耗尽时调用 fuse_copy_fill 补充，再用 fuse_copy_do 分段搬运，直到剩余长度为 0 或出错。
 // 名称：fuse_copy_one
 // 地址：0xc04dee94
 // 组件：Linux

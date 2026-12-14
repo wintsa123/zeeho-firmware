@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的关闭路径（uart_close），调用 tty_port_close。
+// 功能：串口 tty 关闭：禁用中断相关状态并调用 tty_port_close 执行关闭流程。
 // 名称：uart_close
 // 地址：0xc05666cc
 // 组件：Linux

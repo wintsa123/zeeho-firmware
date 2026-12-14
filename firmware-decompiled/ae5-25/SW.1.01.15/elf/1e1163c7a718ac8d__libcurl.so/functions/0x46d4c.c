@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、__xpg_strerror_r 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、__xpg_strerror_r、curl_msnprintf、strrchr，使用字符串 "Unknown error %d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00046d4c
 // 地址：0x46d4c
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、printk 的调用。
+// 功能：调试命令配置 TRB 转储参数：解析 type（0=aes/1=hash）、offset 与 number，写入全局转储控制变量。
 // 名称：trb_dump_set
 // 地址：0xc05f4652
 // 组件：Linux

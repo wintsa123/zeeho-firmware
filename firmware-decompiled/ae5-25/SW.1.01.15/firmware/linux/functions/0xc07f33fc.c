@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_sysctl、register_pernet_subsys 的调用。
+// 功能：初始化网络 sysctl 核心：注册根 sysctl 表、pernet 子系统和 sysctl root，失败时回滚。
 // 名称：net_sysctl_init
 // 地址：0xc07f33fc
 // 组件：Linux

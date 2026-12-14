@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SOBJ_Finalize 的调用。
+// 功能：实现 IPC_SobjCallBk_FinalizeFunc_Handler：清理、释放相关资源或注销对象；调用 SOBJ_Finalize，读写参数对象字段。
 // 名称：IPC_SobjCallBk_FinalizeFunc_Handler
 // 地址：0x1ef4c
 // 组件：libpregine.so

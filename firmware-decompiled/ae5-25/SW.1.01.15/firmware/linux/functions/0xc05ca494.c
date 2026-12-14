@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_unregister_notify、cdev_del 的调用。
+// 功能：usbfs 字符设备清理：注销通知链、删除 cdev 并释放主设备号区域。
 // 名称：usb_devio_cleanup
 // 地址：0xc05ca494
 // 组件：Linux

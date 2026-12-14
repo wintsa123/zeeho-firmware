@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：校验认证标签长度不超过算法 maxauthsize，若算法提供 setauthsize 回调则先调用，成功后将标签长度写入 tfm 状态。
 // 名称：crypto_aead_setauthsize
 // 地址：0xc05069e4
 // 组件：Linux

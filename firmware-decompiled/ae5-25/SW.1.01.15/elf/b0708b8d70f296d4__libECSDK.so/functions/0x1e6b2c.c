@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_REVOKED_get_ext_by_critical：查询、读取或获取所需数据；操作全局量 LAB_000dda8c，返回处理结果。
 // 名称：X509_REVOKED_get_ext_by_critical
 // 地址：0x1e6b2c
 // 组件：libECSDK.so

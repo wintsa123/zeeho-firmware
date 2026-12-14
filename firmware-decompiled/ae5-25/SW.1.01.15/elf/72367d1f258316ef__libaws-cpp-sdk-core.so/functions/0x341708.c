@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 nanoseconds duration 转换为 milliseconds duration（按 1e6 纳秒/毫秒计算），返回转换结果。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0x341708
 // 组件：libaws-cpp-sdk-core.so

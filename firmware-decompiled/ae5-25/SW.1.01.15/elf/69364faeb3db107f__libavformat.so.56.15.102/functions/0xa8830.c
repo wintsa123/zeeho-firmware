@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、VectorShiftRight、av_log、SBORROW4、FUN_000a8444，使用字符串 "unknown guid %02x%02x%02x%02x%02x%02x%02x%02x…"，并访问全局量 DAT_000cc978，根据条件分支处理。
 // 名称：FUN_000a8830
 // 地址：0xa8830
 // 组件：libavformat.so.56.15.102

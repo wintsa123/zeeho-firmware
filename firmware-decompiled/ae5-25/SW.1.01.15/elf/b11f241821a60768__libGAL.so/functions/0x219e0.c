@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Get2DEngine、gco2D_SetGenericTarget 的调用。
+// 功能：实现 gcoSURF_Set2DTarget：设置、写入或发送数据；调用 gcoHAL_Get2DEngine、gco2D_SetGenericTarget、gco2D_SetTargetTileStatus、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534、LAB_00021a6a，根据条件分支处理，读写参数对象字段。
 // 名称：gcoSURF_Set2DTarget
 // 地址：0x219e0
 // 组件：libGAL.so

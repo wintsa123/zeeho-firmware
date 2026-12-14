@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mutex_lock 的调用。
+// 功能：在指定超时内等待 future 完成并返回是否等待成功
 // 名称：aws_future_impl_wait
 // 地址：0x45ac8e
 // 组件：libaws-cpp-sdk-core.so

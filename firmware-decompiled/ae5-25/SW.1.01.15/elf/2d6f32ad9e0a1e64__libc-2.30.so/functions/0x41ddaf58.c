@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、settimeofday 的调用。
+// 功能：实现 stime：处理相关业务逻辑；调用 coprocessor_movefromRt、settimeofday，根据条件分支处理，返回处理结果。
 // 名称：stime
 // 地址：0x41ddaf58
 // 组件：libc-2.30.so

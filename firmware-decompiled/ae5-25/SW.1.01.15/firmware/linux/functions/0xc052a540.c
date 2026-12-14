@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：重置 blkcg 统计：加锁并关中断遍历该 cgroup 下所有 blkg，将各 policy 的 stat/rwstat 清零。
 // 名称：blkcg_reset_stats
 // 地址：0xc052a540
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::InitConfigList：输出调试日志，并向 this+0x224 回调列表追加 NewCCSLight 创建回调。
 // 名称：InitConfigList
 // 地址：0x4c878
 // 组件：libcfeasyconnect.so

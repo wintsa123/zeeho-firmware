@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的更新路径（fuse_update_ctime），调用 fuse_update_ctime_part_0。
+// 功能：更新 inode ctime：若 inode 带 I_DIRTY 标志则直接返回，否则刷新 ctime 为当前时间并调用 fuse_update_ctime_part_0 标记 inode 脏。
 // 名称：fuse_update_ctime
 // 地址：0xc04e27a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：解析无分隔符的 ISO8601 基本格式（YYYYMMDDTHHMMSS，可带 Z 或 ±hhmm 时区）：逐位读取 4/2/2/2/2/2 位数字字段并做范围检查，失败置错误标志。
 // 名称：FUN_0033fee0
 // 地址：0x33fee0
 // 组件：libaws-cpp-sdk-core.so

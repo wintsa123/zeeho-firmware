@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_cleanup、EVP_PBE_cleanup 的调用。
+// 功能：实现 EVP_cleanup：清理、释放相关资源或注销对象；调用 OBJ_NAME_cleanup、EVP_PBE_cleanup、OBJ_cleanup、sk_pop_free、sk_free，操作全局量 DAT_001f3f7d，根据条件分支处理。
 // 名称：EVP_cleanup
 // 地址：0x1d31e8
 // 组件：libECSDK.so

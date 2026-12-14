@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error 的调用。
+// 功能：获取当前 AWS 错误码：若 last_error 为 0 则返回默认错误码 3。
 // 名称：FUN_0041f7f2
 // 地址：0x41f7f2
 // 组件：libaws-cpp-sdk-core.so

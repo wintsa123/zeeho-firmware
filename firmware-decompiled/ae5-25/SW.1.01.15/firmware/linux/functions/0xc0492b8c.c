@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget_pos、vfs_writev 的调用。
+// 功能：writev 系统调用：__fdget_pos 取 file 并锁 pos，vfs_writev 执行写，成功后更新文件位置与统计，释放锁与引用
 // 名称：do_writev
 // 地址：0xc0492b8c
 // 组件：Linux

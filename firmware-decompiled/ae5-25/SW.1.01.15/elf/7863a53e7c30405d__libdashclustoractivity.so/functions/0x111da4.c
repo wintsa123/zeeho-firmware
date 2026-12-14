@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、allocate 的调用。
+// 功能：QVector<TextElement> 写时复制 detach：共享时按当前元素数重分配数据块；容量为 0 时改为分配空 QTypedArrayData。
 // 名称：detach
 // 地址：0x111da4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nla_put_u8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004c084、nla_nest_start、nla_put_u8、nla_put_u16、nla_nest_end，使用字符串 "nl80211: TX queue param set: queue=%d aifs=%d…"，并访问全局量 LAB_0004c9c4，按多分支选择处理路径。
 // 名称：FUN_0004c8ec
 // 地址：0x4c8ec
 // 组件：hostapd

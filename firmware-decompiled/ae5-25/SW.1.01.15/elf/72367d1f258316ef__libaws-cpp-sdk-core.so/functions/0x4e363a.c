@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 1.3 CertificateVerify：生成待签名的 TLS 1.3 CertificateVerify 内容；主要调用 FUN_004e3f94、FUN_004ab692、FUN_004fbab4、FUN_00512938；返回计算结果或状态码。
 // 名称：FUN_004e363a
 // 地址：0x4e363a
 // 组件：libaws-cpp-sdk-core.so

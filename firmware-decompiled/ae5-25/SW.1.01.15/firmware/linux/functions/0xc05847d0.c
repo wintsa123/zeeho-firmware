@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、sysfs_create_file_ns 的调用。
+// 功能：在总线 sysfs 目录下创建属性文件，期间对总线 kobject 做引用计数保护。
 // 名称：bus_create_file
 // 地址：0xc05847d0
 // 组件：Linux

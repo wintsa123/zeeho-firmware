@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、bd_addr_to_str 的调用。
+// 功能：读取本地蓝牙地址（数据库偏移 0x18）并以反序字节写入输出缓冲。
 // 名称：BTSrv_getLocalBtAddr
 // 地址：0x35010
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0017f506、shared_ptr，返回处理结果。
 // 名称：FUN_0017dd9e
 // 地址：0x17dd9e
 // 组件：libalibabacloud-oss-cpp-sdk.so

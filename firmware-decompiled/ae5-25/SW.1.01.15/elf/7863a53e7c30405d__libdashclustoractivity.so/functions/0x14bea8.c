@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemInfo UpOperator 中可见请求重绘。
+// 功能：系统信息页上操作：若存在下一页（getHaveNextPage）且当前页状态为 1，则切回状态 0，并刷新界面。
 // 名称：UpOperator
 // 地址：0x14bea8
 // 组件：libdashclustoractivity.so

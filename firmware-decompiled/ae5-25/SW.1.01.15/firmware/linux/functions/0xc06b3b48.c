@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：关闭套接字时清理IPv6组播成员：遍历sock_mc_list，逐个ip6_mc_leave_src与__ipv6_dev_mc_dec递减引用，call_rcu_sched归还节点。
 // 名称：__ipv6_sock_mc_close
 // 地址：0xc06b3b48
 // 组件：Linux

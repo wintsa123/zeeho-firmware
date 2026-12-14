@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：set<string> 红黑树的 _M_drop_node：先 _M_destroy_node 销毁节点值，再 _M_put_node 释放节点内存。
 // 名称：_M_drop_node
 // 地址：0xc9892
 // 组件：libtesting-resources.so

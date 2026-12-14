@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、abort 的调用。
+// 功能：实现 __subvdi3：中止执行流程或报告断言失败；调用 SBORROW4、abort，根据条件分支处理。
 // 名称：__subvdi3
 // 地址：0x420d13dc
 // 组件：libgcc_s.so.1

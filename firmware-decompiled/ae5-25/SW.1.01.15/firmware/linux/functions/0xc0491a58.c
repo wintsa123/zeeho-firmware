@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的读取路径（vfs_iter_read），调用 software_udf。
+// 功能：通用迭代读 vfs_iter_read：校验 read_iter 回调与 O_DIRECT 等模式标志，构造 kiocb 与 iov_iter 调用 file->f_op->read_iter，并更新文件偏移
 // 名称：vfs_iter_read
 // 地址：0xc0491a58
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_AddFarendToDigital 的调用。
+// 功能：把远端语音分帧送入 AGC 的数字 VAD：按采样率选择 0x50 或 0xa0 样本块循环处理。
 // 名称：WebRtcAgc_AddFarend
 // 地址：0x86730
 // 组件：libbt-ipc.so

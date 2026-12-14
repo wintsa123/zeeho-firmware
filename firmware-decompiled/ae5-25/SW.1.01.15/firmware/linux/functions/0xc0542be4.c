@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：初始化 Boyer-Moore 算法：校验 flags 与模式索引范围，__kmalloc 分配 0x418 大小结构并 mmiocpy 复制模式，构建坏字符与好后缀移位表，失败返回错误码。
 // 名称：bm_init
 // 地址：0xc0542be4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateArray、GetLength 的调用。
+// 功能：Document::AsArray(Array<Document>&&)：释放旧根，遍历右值数组把每个 Document 的 cJSON 节点挂入新数组并接管为根。
 // 名称：AsArray
 // 地址：0x346a68
 // 组件：libaws-cpp-sdk-core.so

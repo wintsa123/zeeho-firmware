@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418e382c。
+// 功能：实现 tabPosition：处理相关业务逻辑；调用 QMainWindow::tabPosition、FUN_418e382c，使用字符串 "QMainWindow::tabPosition"，并访问全局量 DAT_419a816f，根据条件分支处理。
 // 名称：tabPosition
 // 地址：0x418e4016
 // 组件：libQt5Widgets.so.5.3.2

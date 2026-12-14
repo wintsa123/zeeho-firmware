@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTabBar::tabText 的调用。
+// 功能：实现 tabText：处理相关业务逻辑；调用 QTabWidget::tabText、QTabBar::tabText，返回处理结果。
 // 名称：tabText
 // 地址：0x418fada0
 // 组件：libQt5Widgets.so.5.3.2

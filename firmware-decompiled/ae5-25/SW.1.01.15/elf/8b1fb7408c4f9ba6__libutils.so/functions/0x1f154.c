@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getForThread、Looper 的调用。
+// 功能：实现 prepare：处理相关业务逻辑；调用 android::Looper::prepare、getForThread、operator_new、Looper、RefBase::incStrong，使用字符串 "Looper"，根据条件分支处理，返回处理结果。
 // 名称：prepare
 // 地址：0x1f154
 // 组件：libutils.so

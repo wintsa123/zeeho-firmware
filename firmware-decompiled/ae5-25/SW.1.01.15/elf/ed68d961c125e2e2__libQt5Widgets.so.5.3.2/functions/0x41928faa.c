@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::focusInEvent、selectionModel 的调用。
+// 功能：实现 focusInEvent：处理相关业务逻辑；调用 QAbstractItemView::focusInEvent、QWidget::focusInEvent、selectionModel、currentIndex、FUN_418cd85a，操作全局量 LAB_41929050、LAB_41929028，根据条件分支处理，读写参数对象字段。
 // 名称：focusInEvent
 // 地址：0x41928faa
 // 组件：libQt5Widgets.so.5.3.2

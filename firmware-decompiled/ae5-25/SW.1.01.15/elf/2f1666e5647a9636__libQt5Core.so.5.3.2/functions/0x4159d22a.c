@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 absoluteSignalCount：执行同步、等待或加解锁操作；调用 QMetaObjectPrivate::absoluteSignalCount，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：absoluteSignalCount
 // 地址：0x4159d22a
 // 组件：libQt5Core.so.5.3.2

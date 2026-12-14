@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障、同步指令流的操作。
+// 功能：内核态 socket ioctl：临时清空当前线程地址限制以允许内核指针，调用 sock->ops->ioctl(sock,cmd,arg)，随后恢复原地址限制。
 // 名称：kernel_sock_ioctl
 // 地址：0xc061638c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_dst_lookup_tail、xfrm_lookup_route 的调用。
+// 功能：为流解析 IPv6 dst 并通过 xfrm_lookup_route 做策略查找。
 // 名称：ip6_dst_lookup_flow
 // 地址：0xc06995b8
 // 组件：Linux

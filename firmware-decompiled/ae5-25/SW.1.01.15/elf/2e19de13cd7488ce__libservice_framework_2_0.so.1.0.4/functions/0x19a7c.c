@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、std::_Rb_tree_rebalance_for_erase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Rb_tree_increment、std::_Rb_tree_rebalance_for_erase、FUN_00019884、operator_delete，读写参数对象字段，返回处理结果。
 // 名称：FUN_00019a7c
 // 地址：0x19a7c
 // 组件：libservice_framework_2_0.so.1.0.4

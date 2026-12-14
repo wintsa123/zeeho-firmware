@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、mutex_lock 的调用。
+// 功能：css 销毁工作项：在 cgroup_mutex 下调用 offlining/free 回调，清除 online 标记并从父级子系统数组摘除，唤醒等待者并递减引用。
 // 名称：css_killed_work_fn
 // 地址：0xc0456ea8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar5 偏移 0x2c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7f906、FUN_ram_02e6869e、FUN_ram_02e66110、FUN_ram_02e20302、FUN_ram_02e663d4，使用字符串 "[DBG] pTsfVar->WorkingPg.usVideoPid[0] : %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e20324
 // 地址：0x2e20324
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_exception_partial、match_exception 的调用。
+// 功能：设备 cgroup 权限最终判定：取当前任务的 devcgroup（cred+0x418 路径），行为为 1 时取 match_exception_partial 结果（允许列表取反），否则 match_exception 取反，返回 0 或 -EPERM。
 // 名称：__devcgroup_check_permission
 // 地址：0xc05046f0
 // 组件：Linux

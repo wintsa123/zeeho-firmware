@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、aws_byte_cursor_is_valid 的调用。
+// 功能：从 C 字符串构造字节游标：字符串为空指针时长度0，否则用 strlen 求长度，配合原指针组成游标。
 // 名称：aws_byte_cursor_from_c_str
 // 地址：0x55e230
 // 组件：libaws-cpp-sdk-core.so

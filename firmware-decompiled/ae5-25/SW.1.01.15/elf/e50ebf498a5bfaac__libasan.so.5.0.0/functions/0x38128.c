@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：实现 __asan_locate_address：处理相关业务逻辑；调用 FUN_000398dc、FUN_000ed6e4、FUN_000e44b8、FUN_000e0fd4、IsPowerOfTwo，使用字符串 "shadow gap"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：__asan_locate_address
 // 地址：0x38128
 // 组件：libasan.so.5.0.0

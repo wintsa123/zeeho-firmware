@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、fixed_size_llseek 的调用。
+// 功能：块设备 llseek：持 bdev inode 的 i_rwsem 写锁调用 fixed_size_llseek 按设备大小定位文件偏移，解锁后返回新的 64 位偏移或错误码
 // 名称：block_llseek
 // 地址：0xc04b39b0
 // 组件：Linux

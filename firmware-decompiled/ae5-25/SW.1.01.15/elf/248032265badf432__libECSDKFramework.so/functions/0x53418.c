@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、Json::Value::Value 的调用。
+// 功能：读取音效配置：未初始化返回默认值，否则复制标量字段与键值映射。
 // 名称：getSEConfig[abi:cxx11]
 // 地址：0x53418
 // 组件：libECSDKFramework.so

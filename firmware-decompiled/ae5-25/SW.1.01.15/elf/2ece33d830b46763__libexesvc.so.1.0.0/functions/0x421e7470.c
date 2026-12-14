@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：ExeSvcControl::resumeStageRun：非恢复模式(this+0xc为空或 this+8 的 bit1 未置位)时记录 “not in resume mode” 返回；否则获取 ModuleManager/ActivityManager，置 ro.sdkstep0.start=1，遍历恢复模式活动名列表启动依赖服务与模块，最后通知 ActivityManager 启动恢复活动并置恢复标志。
 // 名称：resumeStageRun
 // 地址：0x421e7470
 // 组件：libexesvc.so.1.0.0

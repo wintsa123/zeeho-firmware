@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_fwoffload_ability_clear、rtw_sctx_init 的调用。
+// 功能：实现 rtw_hal_update_iqk_fw_offload_cap：设置、写入或发送数据；调用 phydm_fwoffload_ability_clear、rtw_sctx_init、phydm_fwoffload_ability_init、printk、rtw_mi_check_status，使用字符串 "enable"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_update_iqk_fw_offload_cap
 // 地址：0xa62ca
 // 组件：8821cs.ko

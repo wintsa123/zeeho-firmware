@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mmiocpy 的调用。
+// 功能：配件 SET_HID_REPORT_DESC 控制请求完成回调：请求失败时打印错误并返回；成功时 mmiocpy 把请求中的报告描述符追加到 HID 设备缓冲（偏移 +0x14 加已写长度 +0x1c），累加已写长度；当长度达到总长 +0x18 时 queue_work_on 调度工作队列触发报告描述符解析。
 // 名称：acc_complete_set_hid_report_desc
 // 地址：0xc05ddd18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_DataReadInd、timer_cancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 L2CA_DataReadInd、timer_cancel、CsrMblkGetLength、L2CA_FreePrimitive、CsrBtMblkReadHead16，操作全局量 LAB_0027707e、LAB_00277082，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00276fec
 // 地址：0x276fec
 // 组件：libGbtsTask.so

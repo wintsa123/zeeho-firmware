@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_snprintf、PEM_ASN1_write_bio 的调用。
+// 功能：实现 PEM_write_bio_PrivateKey_traditional：设置、写入或发送数据；调用 BIO_snprintf、PEM_ASN1_write_bio，使用字符串 "%s PRIVATE KEY"，读写参数对象字段。
 // 名称：PEM_write_bio_PrivateKey_traditional
 // 地址：0x128170
 // 组件：libcrypto.so.1.1

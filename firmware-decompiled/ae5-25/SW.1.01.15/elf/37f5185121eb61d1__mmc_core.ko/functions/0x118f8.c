@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1a3 处的操作。
+// 功能：实现 __mmc_set_signal_voltage：执行同步、等待或加解锁操作；根据条件分支处理，读写参数对象字段，使用常量 0x1a3、0x144、0x198，返回处理结果。
 // 名称：__mmc_set_signal_voltage
 // 地址：0x118f8
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy<const char* const*,string*>，把 C 字符串区间逐个构造为未初始化 string 并返回尾指针。
 // 名称：__uninitialized_copy_a<char_const*const*,std::__cxx11::string*,std::__cxx11::string>
 // 地址：0xcf064
 // 组件：libtesting-resources.so

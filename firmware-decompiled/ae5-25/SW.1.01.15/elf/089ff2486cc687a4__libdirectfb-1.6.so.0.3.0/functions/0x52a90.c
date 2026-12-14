@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 dfb_layer_get_primary_context：查询、读取或获取所需数据；调用 fusion_skirmish_prevail、fusion_skirmish_dismiss、dfb_layer_create_context、fusion_ref_down、fusion_ref_up，操作全局量 LAB_00052ac2，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_layer_get_primary_context
 // 地址：0x52a90
 // 组件：libdirectfb-1.6.so.0.3.0

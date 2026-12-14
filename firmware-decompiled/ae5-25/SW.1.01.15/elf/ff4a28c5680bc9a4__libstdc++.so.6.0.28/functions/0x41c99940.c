@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __throw_concurrence_unlock_error：构造异常对象并抛出异常；调用 __gnu_cxx::__throw_concurrence_unlock_error、__cxa_allocate_exception、__cxa_throw，操作全局量 PTR____concurrence_unlock_error_41d632f0，返回处理结果。
 // 名称：__throw_concurrence_unlock_error
 // 地址：0x41c99940
 // 组件：libstdc++.so.6.0.28

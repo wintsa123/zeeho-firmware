@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_create_ex、__dev_set_rx_mode 的调用。
+// 功能：以独占方式向设备多播地址列表添加地址，已存在时返回 -EEXIST；成功后触发设备通知。
 // 名称：dev_mc_add_excl
 // 地址：0xc062dd14
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Client::ClientConfiguration::ClientConfiguration、shared_ptr 的调用。
+// 功能：构造 AWSHttpResourceClient 默认配置：设置连接/请求超时 1000ms、清空代理与证书相关字符串并安装 DefaultRetryStrategy(1,1000)
 // 名称：FUN_0032d4e0
 // 地址：0x32d4e0
 // 组件：libaws-cpp-sdk-core.so

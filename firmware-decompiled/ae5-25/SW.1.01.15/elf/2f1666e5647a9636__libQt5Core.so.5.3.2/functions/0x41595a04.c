@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QUuid::toString、QString::QString、FUN_41596160、FUN_4159619c，使用字符串 "0123456789abcdef"，包含循环遍历，读写参数对象字段。
 // 名称：toString
 // 地址：0x41595a04
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、ERR_put_error 的调用。
+// 功能：实现 PKCS5_v2_PBKDF2_keyivgen：处理相关业务逻辑；调用 EVP_CIPHER_CTX_cipher、ERR_put_error、EVP_CIPHER_CTX_key_length、OpenSSLDie、d2i_PBKDF2PARAM，使用字符串 "p5_crpt2.c"，并访问全局量 LAB_001d4ef0，根据条件分支处理。
 // 名称：PKCS5_v2_PBKDF2_keyivgen
 // 地址：0x1d4eac
 // 组件：libECSDK.so

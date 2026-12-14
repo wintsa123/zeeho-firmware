@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDataStream::QDataStream、QWidgetPrivate::adjustedSize 的调用。
+// 功能：实现 restoreGeometry：处理相关业务逻辑；调用 QWidget::restoreGeometry、QDataStream::QDataStream、FUN_4188a94c、FUN_41876a1c、FUN_41876a52，操作全局量 LAB_41885612，根据条件分支处理，读写参数对象字段。
 // 名称：restoreGeometry
 // 地址：0x418855e2
 // 组件：libQt5Widgets.so.5.3.2

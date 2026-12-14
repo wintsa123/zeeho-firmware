@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、disableIRQinterrupts 的调用。
+// 功能：处理 stable_secret sysctl 的读写：写入时用 in6_pton 解析 128 位密钥并保存，读取时用 snprintf 的 %pI6 格式化为 IPv6 字符串输出。
 // 名称：addrconf_sysctl_stable_secret
 // 地址：0xc069d7b0
 // 组件：Linux

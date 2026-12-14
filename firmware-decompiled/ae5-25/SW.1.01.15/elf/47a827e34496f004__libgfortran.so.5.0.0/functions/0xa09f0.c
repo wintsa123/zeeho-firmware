@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 _gfortran_adjustr_char4：处理相关业务逻辑；调用 memcpy，操作全局量 LAB_000a0a10，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_adjustr_char4
 // 地址：0xa09f0
 // 组件：libgfortran.so.5.0.0

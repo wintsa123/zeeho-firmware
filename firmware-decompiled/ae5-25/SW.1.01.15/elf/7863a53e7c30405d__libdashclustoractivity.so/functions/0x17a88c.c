@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：QRcode_encodeString8bitStructured：对 C 字符串按 8 位字节模式创建指定版本 QRinput，追加后调用结构化编码 FUN_0017a826。
 // 名称：QRcode_encodeString8bitStructured
 // 地址：0x17a88c
 // 组件：libdashclustoractivity.so

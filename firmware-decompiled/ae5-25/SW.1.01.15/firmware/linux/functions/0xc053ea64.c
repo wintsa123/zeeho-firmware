@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dev_err 的调用。
+// 功能：解析并映射设备的 struct resource：拒绝 IORESOURCE_MEM 之外的类型，用 __devm_request_region 申请区域再 devm_ioremap 映射，出错时 dev_err 打印并用 __devm_release_region 释放。
 // 名称：devm_ioremap_resource
 // 地址：0xc053ea64
 // 组件：Linux

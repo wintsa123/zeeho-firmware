@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_check_address、flush_cache_page 的调用。
+// 功能：对指定 VMA/地址的 PTE 做写保护清理：若 PTE 可写/脏，先 flush_cache_page 再 ptep_clear_flush 清除 dirty/写位并重建只读 PTE，必要时处理 icache 一致性，统计清理数并返回继续标志。
 // 名称：page_mkclean_one
 // 地址：0xc0481888
 // 组件：Linux

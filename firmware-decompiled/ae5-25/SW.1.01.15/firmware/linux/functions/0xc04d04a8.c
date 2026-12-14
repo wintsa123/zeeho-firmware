@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_get_name、strcmp 的调用。
+// 功能：configfs 目录查找：遍历 dirent 链表按名称比较，命中时返回已有 dentry；未命中且目录可动态创建时调用 configfs_create 建立属性/子项。
 // 名称：configfs_lookup
 // 地址：0xc04d04a8
 // 组件：Linux

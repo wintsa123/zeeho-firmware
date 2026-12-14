@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 shared_ptr 控制块并用给定 const string& 底串构造 Aws::Utils::Crypto::PrecalculatedHash（预计算摘要哈希对象），返回共享指针。
 // 名称：allocate_shared<Aws::Utils::Crypto::PrecalculatedHash,std::allocator<Aws::Utils::Crypto::PrecalculatedHash>,std::__cxx11::string_const&>
 // 地址：0x3c1aaa
 // 组件：libaws-cpp-sdk-core.so

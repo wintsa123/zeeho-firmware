@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、Descriptor::FindFieldByName 的调用。
+// 功能：实现 ParseOption：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseOption、std::__cxx11::string::_M_create、Descriptor::FindFieldByName、operator_delete、internal::LogMessage::LogMessage，使用字符串 "google/protobuf/compiler/parser.cc"，并访问全局量 DAT_00000014，按多分支选…
 // 名称：ParseOption
 // 地址：0x9b1cc
 // 组件：libprotobuf.so.8.0.0

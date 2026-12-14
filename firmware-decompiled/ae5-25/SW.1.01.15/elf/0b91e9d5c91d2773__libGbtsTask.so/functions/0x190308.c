@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
+// 功能：实现 CsrBtSdSdpQueueHandler：处理相关业务逻辑；调用 CsrMessageQueuePop、__stack_chk_fail、CsrMessageQueuePush、CsrPmemFree，操作全局量 LAB_0019033e、LAB_001903ca，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtSdSdpQueueHandler
 // 地址：0x190308
 // 组件：libGbtsTask.so

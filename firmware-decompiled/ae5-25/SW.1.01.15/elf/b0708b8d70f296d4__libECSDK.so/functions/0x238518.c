@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtold_l 的调用。
+// 功能：实现 __convert_to_v<long_double>：转换、编码或序列化数据；调用 std::__convert_to_v<long double>、std::__convert_to_v<long_double>、strtold_l，根据条件分支处理，读写参数对象字段。
 // 名称：__convert_to_v<long_double>
 // 地址：0x238518
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__android_log_print 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、volume::VolumeDetectorImpl::probePartition、__android_log_print、operator_new、volume::Volume::Volume，使用字符串 "pr"，并访问全局量 LAB_0002504a，根据条件分支处理。
 // 名称：FUN_00024fac
 // 地址：0x24fac
 // 组件：device_server

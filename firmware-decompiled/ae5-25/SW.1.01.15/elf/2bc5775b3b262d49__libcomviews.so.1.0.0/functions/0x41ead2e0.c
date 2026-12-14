@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ComPassWord::inputFinished、QMetaObject::activate 的调用。
+// 功能：Qt 信号槽分发器（ComPassWord）：转发 inputFinished/exit/clickNumBtn/clickDeleteBtn/delaySendFinished 等信号到对应槽实现。
 // 名称：FUN_41ead2e0
 // 地址：0x41ead2e0
 // 组件：libcomviews.so.1.0.0

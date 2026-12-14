@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 < 0。
+// 功能：执行全通 QMF 滤波：对子带样本做状态更新、系数乘加和饱和处理。
 // 名称：WebRtcSpl_AllPassQMF
 // 地址：0x8ec5c
 // 组件：libbt-ipc.so

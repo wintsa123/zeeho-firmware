@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly：处理相关业务逻辑；调用 spbt::BpBlueToothImpl::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使…
 // 名称：btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
 // 地址：0x3ccf0
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：QWeakPointer<QObject>::assign：为新 QObject 获取共享控制块（getAndRef），引用计数加一后替换旧控制块并对旧控制块递减释放，同时保存对象指针。
 // 名称：assign<QObject>
 // 地址：0x303a2
 // 组件：libeasyconnectmodule.so

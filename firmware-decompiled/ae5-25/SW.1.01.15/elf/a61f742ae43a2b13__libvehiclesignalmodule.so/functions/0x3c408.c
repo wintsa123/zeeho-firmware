@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 function、__shared_count 的调用。
+// 功能：在 0x194 字节堆对象中组装 ListObjectsV2 异步调用状态（客户端、请求、回调和上下文），设置函数管理器并提交到执行器执行。
 // 名称：FUN_0003c408
 // 地址：0x3c408
 // 组件：libvehiclesignalmodule.so

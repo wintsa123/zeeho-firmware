@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CompressedDomainNameLength、DomainNameLengthLimit 的调用。
+// 功能：实现 GetRDLength：检查条件或比较数据并返回判断结果；调用 CompressedDomainNameLength、DomainNameLengthLimit、debugf_，使用字符串 "Warning! Don\'t know how to get length of res…"，并访问全局量 LAB_00152d70，根据条件分支处理。
 // 名称：GetRDLength
 // 地址：0x152cd4
 // 组件：libECSDK.so

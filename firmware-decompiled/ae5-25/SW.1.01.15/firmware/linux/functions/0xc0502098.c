@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyring_alloc 的调用。
+// 功能：为凭据安装进程 keyring 的实际实现：若 cred->process_keyring 为空则调用 keyring_alloc 创建并实例化新进程 keyring 后挂入 cred，已存在则返回 0。
 // 名称：install_process_keyring_to_cred.part.0
 // 地址：0xc0502098
 // 组件：Linux

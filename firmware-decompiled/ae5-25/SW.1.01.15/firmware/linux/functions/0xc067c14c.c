@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：网卡关闭(ip_mc_down)处理：移除该设备的组播硬件过滤，并逐组ip_mc_dec_group递减引用计数。
 // 名称：ip_mc_down
 // 地址：0xc067c14c
 // 组件：Linux

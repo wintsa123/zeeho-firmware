@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filename_parentat、mnt_want_write 的调用。
+// 功能：为创建操作解析路径并返回父目录：filename_parentat 得 parent，mnt_want_write 取得写权限，down_write 父目录，__lookup_hash 查找/分配最后组件 dentry；失败逐级回滚写标志与锁。
 // 名称：filename_create
 // 地址：0xc049c0a0
 // 组件：Linux

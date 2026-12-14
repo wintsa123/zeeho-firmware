@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：BaseWidget::update_side_stand：脚撑状态更新——参数为 1 时调用仪表对象虚表 +0x298 槽，否则调用 +0x29c 槽。
 // 名称：update_side_stand
 // 地址：0x642de
 // 组件：libcfeasyconnect.so

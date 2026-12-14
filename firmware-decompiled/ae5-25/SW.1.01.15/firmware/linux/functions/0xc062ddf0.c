@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_add_ex 的调用。
+// 功能：把源列表中的一条地址同步到目标列表：调用 __hw_addr_add_ex 尝试共享添加，新增成功时递增源条目的 refcount/sync 计数，已存在则忽略。
 // 名称：__hw_addr_sync_one
 // 地址：0xc062ddf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_tx_power_ext_info 的调用。
+// 功能：实现 proc_get_tx_power_ext_info：查询、读取或获取所需数据；调用 dump_tx_power_ext_info，读写参数对象字段。
 // 名称：proc_get_tx_power_ext_info
 // 地址：0x87858
 // 组件：8733bs.ko

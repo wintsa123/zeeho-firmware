@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_set_ctx、X509V3_EXT_conf_nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509V3_set_ctx、X509V3_EXT_conf_nid、X509_add_ext、X509_EXTENSION_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_00022ef0
 // 地址：0x22ef0
 // 组件：libimobiledevice-1.0.so.6.0.1

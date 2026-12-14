@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::doneMEMSWakeupTask 槽：打印任务日志，当前状态 this+0x4c==2 时调用 shutDown(this)。
 // 名称：doneMEMSWakeupTask
 // 地址：0x158b4
 // 组件：libpowermanagermodule.so

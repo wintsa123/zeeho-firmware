@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、page_mapping 的调用。
+// 功能：尝试隔离单个 LRU 页：校验页标志与引用计数，成功则从链表删除并返回 1。
 // 名称：__isolate_lru_page
 // 地址：0xc046dbbc
 // 组件：Linux

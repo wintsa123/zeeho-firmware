@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_descriptor_get、av_log 的调用。
+// 功能：实现 avcodec_get_name：查询、读取或获取所需数据；调用 avcodec_descriptor_get、av_log、avcodec_find_decoder、avcodec_find_encoder，使用字符串 "none"，根据条件分支处理，返回处理结果。
 // 名称：avcodec_get_name
 // 地址：0x342334
 // 组件：libavcodec.so.56.13.100

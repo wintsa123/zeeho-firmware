@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wext_proc_exit、remove_proc_entry 的调用。
+// 功能：退出设备 proc 统计：先调用 wext_proc_exit 移除无线扩展 proc 条目，再删除 /proc/net 下 "ptype"、"softnet_stat" 以及全局名称指针 DAT_c077bc4c 对应条目(dev)。
 // 名称：dev_proc_net_exit
 // 地址：0xc06cc368
 // 组件：Linux

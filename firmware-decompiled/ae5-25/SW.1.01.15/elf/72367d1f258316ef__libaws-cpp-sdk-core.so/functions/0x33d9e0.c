@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength 的调用。
+// 功能：CryptoBuffer::operator^：取两缓冲区长度的较小值，逐字节对 this 与参数字节做异或并写回 this，返回 this。
 // 名称：operator^
 // 地址：0x33d9e0
 // 组件：libaws-cpp-sdk-core.so

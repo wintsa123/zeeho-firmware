@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、rtw_clear_scan_deny 的调用。
+// 功能：实现 rtw_cancel_all_timer：处理相关业务逻辑；调用 del_timer、rtw_clear_scan_deny、rtw_hal_dm_deinit，读写参数对象字段。
 // 名称：rtw_cancel_all_timer
 // 地址：0x6a114
 // 组件：8733bs.ko

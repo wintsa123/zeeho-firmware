@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_SBC_ReadHeader、OI_SBC_ReadHeader_mSBC 的调用。
+// 功能：SBC 解码一帧：定位同步字节、解析标准/mSBC 头、校验 CRC、读取 scale factor/位分配/样本并合成为 PCM，处理多帧与错误码。
 // 名称：OI_CODEC_SBC_DecodeFrame
 // 地址：0x7dd38
 // 组件：libbt-ipc.so

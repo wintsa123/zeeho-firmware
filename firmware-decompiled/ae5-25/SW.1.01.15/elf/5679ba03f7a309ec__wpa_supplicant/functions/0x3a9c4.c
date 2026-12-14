@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xfb4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000c7c1c、FUN_0003a934、FUN_00021874、FUN_0002c918、free，使用字符串 "DPP: No configuration request data available"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003a9c4
 // 地址：0x3a9c4
 // 组件：wpa_supplicant

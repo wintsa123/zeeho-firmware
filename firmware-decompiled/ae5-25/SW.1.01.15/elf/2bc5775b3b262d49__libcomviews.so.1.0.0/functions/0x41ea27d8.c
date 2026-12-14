@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：更新日志上传进度文本：进度 0x65 显示失败、0x66 显示完成，其余显示 "upload log...N%"。
 // 名称：uploadLogProgessUpdate
 // 地址：0x41ea27d8
 // 组件：libcomviews.so.1.0.0

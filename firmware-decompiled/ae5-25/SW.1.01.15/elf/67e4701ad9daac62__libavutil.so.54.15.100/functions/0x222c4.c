@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_image_check_size、av_image_fill_linesizes 的调用。
+// 功能：实现 av_image_fill_arrays：处理相关业务逻辑；调用 av_image_check_size、av_image_fill_linesizes、av_image_fill_pointers，根据条件分支处理，读写参数对象字段。
 // 名称：av_image_fill_arrays
 // 地址：0x222c4
 // 组件：libavutil.so.54.15.100

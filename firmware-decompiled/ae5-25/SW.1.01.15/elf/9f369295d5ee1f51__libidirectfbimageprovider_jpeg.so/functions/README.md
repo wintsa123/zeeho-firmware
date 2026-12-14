@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 38 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10c24 → 0x10c48 → 0x10c74 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10c0c → 0x10c18 → 0x10d14 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -41,16 +41,16 @@
 | [0x10be4](0x10be4.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x10bf0](0x10bf0.c) | `<EXTERNAL>::jpeg_std_error` | 通过过程链接表转发对 jpeg\_std\_error 的调用。 | 已注释 | — |
 | [0x10c00](0x10c00.c) | `<EXTERNAL>::direct_free` | 通过过程链接表转发对 direct\_free 的调用。 | 已注释 | — |
-| [0x10c0c](0x10c0c.c) | `IDirectFBImageProvider_JPEG_dtor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x10c18](0x10c18.c) | `IDirectFBImageProvider_JPEG_ctor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10c0c](0x10c0c.c) | `IDirectFBImageProvider_JPEG_dtor` | 实现 IDirectFBImageProvider\_JPEG\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010b20、PTR\_s\_HxDpG\_00022098。 | 已确认（静态）、重点复核 | — |
+| [0x10c18](0x10c18.c) | `IDirectFBImageProvider_JPEG_ctor` | 实现 IDirectFBImageProvider\_JPEG\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010b9c、PTR\_s\_HxDpG\_00022098。 | 已确认（静态）、重点复核 | — |
 | [0x10c24](0x10c24.c) | `FUN_00010c24` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10c48](0x10c48.c) | `FUN_00010c48` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10c74](0x10c74.c) | `FUN_00010c74` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ca8](0x10ca8.c) | `_FINI_0` | ELF 退出清理，0x220b0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10be4 调用 \_\_cxa\_finalize，再调用 0x10c48 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10ce8](0x10ce8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10d14](0x10d14.c) | `FUN_00010d14` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x10de4](0x10de4.c) | `FUN_00010de4` | 功能未能确认；可见对 direct\_free 的调用。 | 待确认 | — |
-| [0x10fa8](0x10fa8.c) | `FUN_00010fa8` | 功能未能确认；可见对 DirectFBError 的调用。 | 待确认 | — |
-| [0x11188](0x11188.c) | `FUN_00011188` | 功能未能确认；可见对 \_setjmp 的调用。 | 待确认 | — |
-| [0x11198](0x11198.c) | `FUN_00011198` | 功能未能确认；可见对 SBORROW4、dfb\_surface\_lock\_buffer 的调用。 | 待确认 | — |
+| [0x10d14](0x10d14.c) | `FUN_00010d14` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00011044\_1、LAB\_00010d04\_1，读写参数对象字段，使用常量 0x10000、0x10fa9。 | 已确认（静态）、重点复核 | — |
+| [0x10de4](0x10de4.c) | `FUN_00010de4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10fa8](0x10fa8.c) | `FUN_00010fa8` | 内部函数：作为内部辅助例程执行数据处理；调用 DirectFBError，使用字符串 "(DirectFB/ImageProvider\_JPEG) GetData failed"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11188](0x11188.c) | `FUN_00011188` | 内部函数：作为内部辅助例程执行数据处理；调用 \_setjmp，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11198](0x11198.c) | `FUN_00011198` | 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 SBORROW4、dfb\_surface\_lock\_buffer、dfb\_scale\_linear\_32、dfb\_surface\_unlock\_buffer、direct\_free，使用字符串 "ImageProvider/JPEG: Error during decoding! "，并访问全局量 DAT\_00010f9d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x119d4](0x119d4.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

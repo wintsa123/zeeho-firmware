@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、ethtool_get_per_queue_coalesce 的调用。
+// 功能：处理 ETHTOOL_PER_QUEUE 请求：拷贝 0x208 字节队列命令，校验 cmd 字段后分发到 get/set per-queue coalesce（0xe/0xf）。
 // 名称：ethtool_set_per_queue
 // 地址：0xc062b5dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Threading::ReaderLockGuard::ReaderLockGuard、Get 的调用。
+// 功能：实现 Get：查询、读取或获取所需数据；调用 Threading::ReaderLockGuard::ReaderLockGuard、Threading::ReaderLockGuard::~ReaderLockGuard。
 // 名称：Get
 // 地址：0x2bcbfa
 // 组件：libaws-cpp-sdk-s3.so

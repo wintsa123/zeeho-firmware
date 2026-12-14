@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteComment 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatComment：转换、编码或序列化数据；调用 FUN_0009d138、FUN_0009d1c0、xmlTextWriterWriteComment，使用字符串 "xmlTextWriterWriteVFormatComment : invalid wr…"，根据条件分支处理，返回处理结果。
 // 名称：xmlTextWriterWriteVFormatComment
 // 地址：0x9e228
 // 组件：libxml2.so.2.7.8

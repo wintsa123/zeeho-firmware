@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tolower 的调用。
+// 功能：实现 translate_nocase：转换、编码或序列化数据；调用 std::use_facet<std::ctype<char>>、tolower，返回处理结果。
 // 名称：translate_nocase
 // 地址：0x2404f0
 // 组件：libalibabacloud-oss-cpp-sdk.so

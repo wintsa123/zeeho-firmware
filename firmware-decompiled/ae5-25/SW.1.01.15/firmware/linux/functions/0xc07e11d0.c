@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture、coprocessor_movefromRt 的调用。
+// 功能：建立 ARM 启动页表与内存映射：读取 CPU 架构和缓存寄存器配置页表属性，为内核区创建映射，设置 memblock 上限并重映射 DMA 连续区，分配早期页表、初始化异常向量与 bootmem，刷新缓存。
 // 名称：paging_init
 // 地址：0xc07e11d0
 // 组件：Linux

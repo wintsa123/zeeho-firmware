@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 bleGattMgr_Disconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueToothImpl::bleGattMgr_Disconnect、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IBlueTooth"，根据条件分支处理，读写参数对象字段。
 // 名称：bleGattMgr_Disconnect
 // 地址：0x3e770
 // 组件：libspbluetooth.so

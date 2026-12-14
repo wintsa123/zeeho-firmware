@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_fopen 的调用。
+// 功能：初始化文件日志写入器：校验文件路径与传入 FILE 参数恰有一个有效，分配 8 字节状态，按路径 fopen 并记录是否拥有文件句柄，设置 vtable
 // 名称：FUN_0057876a
 // 地址：0x57876a
 // 组件：libaws-cpp-sdk-core.so

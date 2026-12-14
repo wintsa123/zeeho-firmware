@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 _INIT_1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017eb4、FUN_00019fb0，使用字符串 "Invalid value for environment variable %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000183f4
 // 地址：0x183f4
 // 组件：libgomp.so.1.0.0

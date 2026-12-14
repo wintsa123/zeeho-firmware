@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 webrtc::intelligibility::VarianceArray::InfiniteStep。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005079c，返回处理结果。
 // 名称：FUN_000507d4
 // 地址：0x507d4
 // 组件：gocsdk

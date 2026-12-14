@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、rtw_hal_macid_wakeup_all_used 的调用。
+// 功能：实现 rtw_back_opch：处理相关业务逻辑；调用 mutex_lock_interruptible、rtw_hal_macid_wakeup_all_used、rtw_ps_annc、rtw_mi_os_xmit_schedule、mutex_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_back_opch
 // 地址：0x393a0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 _dump_trx_nss：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "%s%sRTW: [TRX_Nss] HALSPEC - tx_nss:%d, rx_ns…"，根据条件分支处理，读写参数对象字段。
 // 名称：_dump_trx_nss
 // 地址：0x90820
 // 组件：8733bs.ko

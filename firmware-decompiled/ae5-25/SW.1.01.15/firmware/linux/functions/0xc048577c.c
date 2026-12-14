@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、memblock_find_in_range 的调用。
+// 功能：扩容 expandable memblock 区域数组：若请求的 new_array_size 超过可扩展上限返回 -ENOMEM；检查是否可用 slab/vmalloc 或从 memblock 自身分配，分配新数组、拷贝旧 regions 并释放旧数组，返回错误码。
 // 名称：memblock_double_array
 // 地址：0xc048577c
 // 组件：Linux

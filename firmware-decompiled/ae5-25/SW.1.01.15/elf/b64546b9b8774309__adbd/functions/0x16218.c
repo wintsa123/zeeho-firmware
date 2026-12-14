@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、fcntl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 socketpair、FUN_00012a14、fcntl、FUN_00014770、FUN_000149dc，使用字符串 "cannot open transport registration socketpair"，并访问全局量 DAT_000e2298，根据条件分支处理。
 // 名称：FUN_00016218
 // 地址：0x16218
 // 组件：adbd

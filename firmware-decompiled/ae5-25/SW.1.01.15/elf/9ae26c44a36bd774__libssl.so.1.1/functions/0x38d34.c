@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 SSL_CTX_use_certificate_file：处理相关业务逻辑；调用 BIO_s_file、BIO_new、ERR_put_error、BIO_ctrl、d2i_X509_bio，使用字符串 "ssl/ssl_rsa.c"，并访问全局量 LAB_00038d78，根据条件分支处理。
 // 名称：SSL_CTX_use_certificate_file
 // 地址：0x38d34
 // 组件：libssl.so.1.1

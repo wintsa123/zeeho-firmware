@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、ToString_abi_cxx11_ 的调用。
+// 功能：实现 Replace：处理相关业务逻辑；调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、ToString_abi_cxx11_、FUN_0001492c、operator_delete，使用字符串 "basic_string::append"，并访问全局量 LAB_00019026，根据条件分支处理。
 // 名称：Replace
 // 地址：0x18e08
 // 组件：libCJsonObject.so.1.0.0

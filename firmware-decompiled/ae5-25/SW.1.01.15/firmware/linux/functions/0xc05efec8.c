@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__get_user_4 的调用。
+// 功能：watchdog ioctl 实现：处理 WDIOC_SETOPTIONS/GETSTATUS/GETTIMEOUT/SETTIMEOUT/KEEPALIVE 等命令，按需停止、启动、喂狗并回传状态与超时。
 // 名称：watchdog_ioctl
 // 地址：0xc05efec8
 // 组件：Linux

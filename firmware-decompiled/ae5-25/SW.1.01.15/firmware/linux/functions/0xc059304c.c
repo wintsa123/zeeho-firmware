@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoint、mutex_lock 的调用。
+// 功能：hot_remove sysfs：解析设备编号，从 zram idr 查找并在 zram_remove 成功后移除编号。
 // 名称：hot_remove_store
 // 地址：0xc059304c
 // 组件：Linux

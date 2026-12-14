@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：递归解释执行 ematch 树：按 match 顺序取 ops->match 的结果，依据 flags 做取反及 AND/OR 短路，遇到容器（ops 为空）压栈递归其 children，直到整棵树计算完并返回布尔结果。
 // 名称：__tcf_em_tree_match
 // 地址：0xc064553c
 // 组件：Linux

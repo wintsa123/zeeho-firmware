@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：收缩 kmem_cache：先用 on_each_cpu 排空各 CPU 缓存，再排空 node partial 链表与 per-CPU 数组，尝试释放空闲 slab 并返回是否仍占用
 // 名称：__kmem_cache_shrink
 // 地址：0xc048b360
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_idx、listening_get_next 的调用。
+// 功能：seq_file 下一项迭代：递增 pos 后先尝试下一个监听套接字，再遍历已建立连接，均无结果时返回 NULL 结束输出。
 // 名称：tcp_seq_next
 // 地址：0xc066b674
 // 组件：Linux

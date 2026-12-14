@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、operator_delete 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QSqlRecord::detach、operator_new、FUN_00021870、FUN_0001f478、FUN_00021c94，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x21880
 // 组件：libQt5Sql.so.5.3.2

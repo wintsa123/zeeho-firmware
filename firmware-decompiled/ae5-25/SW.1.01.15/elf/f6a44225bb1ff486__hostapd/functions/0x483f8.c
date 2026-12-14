@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_socket_alloc_cb、genl_connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nl_socket_alloc_cb、FUN_000337a0、callbacks、genl_connect、netlink，使用字符串 "nl80211: Failed to allocate netlink callbacks…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000483f8
 // 地址：0x483f8
 // 组件：hostapd

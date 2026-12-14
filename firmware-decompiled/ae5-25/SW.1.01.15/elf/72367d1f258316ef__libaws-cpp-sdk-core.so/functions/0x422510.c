@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：HTTP/2 发送 PING 帧：断言对象/vtable/版本后转发 vtable 槽 +0x50。
 // 名称：aws_http2_connection_ping
 // 地址：0x422510
 // 组件：libaws-cpp-sdk-core.so

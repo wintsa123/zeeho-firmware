@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、__do_SAK 的调用。
+// 功能：在 console_lock 下对指定虚拟控制台执行 Secure Attention Key：若关联 tty 存在则 __do_SAK 终止会话进程并 reset_vc 重置终端。
 // 名称：vc_SAK
 // 地址：0xc055b538
 // 组件：Linux

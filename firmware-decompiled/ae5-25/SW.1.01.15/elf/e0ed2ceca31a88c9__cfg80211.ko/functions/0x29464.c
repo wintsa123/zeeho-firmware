@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__kmalloc 的调用。
+// 功能：实现 cfg80211_disconnected：处理相关业务逻辑；调用 software_udf、__kmalloc、memcpy、disableIRQinterrupts、queue_work_on，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_disconnected
 // 地址：0x29464
 // 组件：cfg80211.ko

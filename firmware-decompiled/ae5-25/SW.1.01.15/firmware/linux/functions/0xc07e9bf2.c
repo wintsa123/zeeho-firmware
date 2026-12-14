@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_virt_alloc_try_nid_nopanic、memblock_virt_alloc_try_nid 的调用。
+// 功能：使用指定 TLB 缓冲初始化 SWIOTLB：设置槽位区间，分配 orig_addr 与映射位图表并初始化链表，失败返回 -ENOMEM，成功打印缓冲区信息。
 // 名称：swiotlb_init_with_tbl
 // 地址：0xc07e9bf2
 // 组件：Linux

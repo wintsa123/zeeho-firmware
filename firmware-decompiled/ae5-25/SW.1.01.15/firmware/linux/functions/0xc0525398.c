@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、disk_block_events 的调用。
+// 功能：sysfs poll_msecs 写回调：sscanf 解析毫秒数，阻塞事件并更新 ev->poll_msecs，再按条件恢复事件处理。
 // 名称：disk_events_poll_msecs_store
 // 地址：0xc0525398
 // 组件：Linux

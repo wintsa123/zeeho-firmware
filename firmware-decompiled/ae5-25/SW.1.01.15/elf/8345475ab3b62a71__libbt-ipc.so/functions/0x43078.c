@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：cJSON 解析入口：以允许尾部多余字符模式调用 cJSON_ParseWithOpts。
 // 名称：cJSON_Parse
 // 地址：0x43078
 // 组件：libbt-ipc.so

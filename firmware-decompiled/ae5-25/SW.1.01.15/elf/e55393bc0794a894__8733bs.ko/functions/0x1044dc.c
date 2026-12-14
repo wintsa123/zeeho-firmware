@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_iqk_information_8733b 的调用。
+// 功能：实现 _phy_iq_calibrate_8733b：处理相关业务逻辑；调用 printk、_iqk_information_8733b、_iqk_backup_mac_bb_8733b、_iqk_backup_rf_8733b、_iqk_afe_setting_8733b，使用字符串 "%s%sRTW: [RF] [IQK]==========IQK strat!!!!!==…"，并访问全局量 LAB_001045e2，根据条件分支处理。
 // 名称：_phy_iq_calibrate_8733b
 // 地址：0x1044dc
 // 组件：8733bs.ko

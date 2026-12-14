@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414f34f0。
+// 功能：实现 toMSecsSinceEpoch：处理相关业务逻辑；调用 QDateTime::toMSecsSinceEpoch、FUN_414f34f0，返回处理结果。
 // 名称：toMSecsSinceEpoch
 // 地址：0x414f3a20
 // 组件：libQt5Core.so.5.3.2

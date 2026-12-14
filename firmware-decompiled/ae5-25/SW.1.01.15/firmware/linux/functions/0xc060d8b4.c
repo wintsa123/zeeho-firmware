@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_next_entry_by_uid 的调用。
+// 功能：logger poll：有未读日志时报告可读且可写，无新记录时仅报告可写，并注册等待队列回调。
 // 名称：logger_poll
 // 地址：0xc060d8b4
 // 组件：Linux

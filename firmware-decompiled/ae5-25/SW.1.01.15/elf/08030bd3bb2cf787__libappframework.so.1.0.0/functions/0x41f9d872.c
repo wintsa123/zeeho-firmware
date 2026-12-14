@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41f9d844。
+// 功能：ModuleProperty::getDependServices：返回依赖服务列表 QSharedPointer<QStringList>（this+0xc），并递增引用计数。
 // 名称：getDependServices
 // 地址：0x41f9d872
 // 组件：libappframework.so.1.0.0

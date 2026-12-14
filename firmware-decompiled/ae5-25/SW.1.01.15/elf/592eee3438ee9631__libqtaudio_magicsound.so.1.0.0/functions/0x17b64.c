@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMagicsoundAudioDeviceInfo::availableDevices 的调用。
+// 功能：实现 availableDevices：处理相关业务逻辑；调用 QMagicsoundPlugin::availableDevices、QMagicsoundAudioDeviceInfo::availableDevices，返回处理结果。
 // 名称：availableDevices
 // 地址：0x17b64
 // 组件：libqtaudio_magicsound.so.1.0.0

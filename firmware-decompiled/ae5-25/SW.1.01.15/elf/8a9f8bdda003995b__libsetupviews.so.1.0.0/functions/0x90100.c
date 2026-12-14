@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、at 的调用。
+// 功能：SetupBongioviModel::getLightStr：返回当前选中行（this+0xc）对应的字符串，越界时返回翻译后的默认文案。
 // 名称：getLightStr
 // 地址：0x90100
 // 组件：libsetupviews.so.1.0.0

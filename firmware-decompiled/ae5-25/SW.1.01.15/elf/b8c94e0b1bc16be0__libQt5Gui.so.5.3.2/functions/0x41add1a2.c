@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、memcpy 的调用。
+// 功能：内部函数：设置、写入或发送数据；调用 FUN_41ad6a76、QListData::detach、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41add1a2
 // 地址：0x41add1a2
 // 组件：libQt5Gui.so.5.3.2

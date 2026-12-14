@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_schedule_balance_work_part_0 的调用。
+// 功能：判断 percpu chunk 是否需要扩展：比较大小、空闲量与扩展阈值。
 // 名称：pcpu_need_to_extend
 // 地址：0xc0475bcc
 // 组件：Linux

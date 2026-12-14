@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：SysRq 日志级别处理：把 console_loglevel 临时设为 7 打印级别变更信息，再恢复为按键值减 '0' 的新级别。
 // 名称：sysrq_handle_loglevel
 // 地址：0xc0613902
 // 组件：Linux

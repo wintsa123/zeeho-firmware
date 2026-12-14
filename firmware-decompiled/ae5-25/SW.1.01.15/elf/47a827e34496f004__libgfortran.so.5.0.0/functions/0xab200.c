@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、getpagesize、munmap，操作全局量 LAB_000ab22a、LAB_000ab248，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000ab200
 // 地址：0xab200
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_instance 的调用。
+// 功能：注册 akcipher 实例：设置实例类型指针与 flags 后调用 crypto_register_instance。
 // 名称：akcipher_register_instance
 // 地址：0xc05096e0
 // 组件：Linux

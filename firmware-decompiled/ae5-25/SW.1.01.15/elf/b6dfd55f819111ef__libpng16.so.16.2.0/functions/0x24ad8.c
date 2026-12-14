@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_write_info、png_set_invert_mono 的调用。
+// 功能：实现 png_write_png：设置、写入或发送数据；调用 png_write_info、png_set_invert_mono、png_set_shift、png_set_packing、png_set_swap_alpha，操作全局量 LAB_00024b2e，根据条件分支处理，读写参数对象字段。
 // 名称：png_write_png
 // 地址：0x24ad8
 // 组件：libpng16.so.16.2.0

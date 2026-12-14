@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StatisticsManager::getInstance、StatisticsManager::getInfo 的调用。
+// 功能：实现 getInfo[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::StatisticsTool::getInfo_abi_cxx11_、StatisticsManager::getInstance、StatisticsManager::getInfo，返回处理结果。
 // 名称：getInfo[abi:cxx11]
 // 地址：0x193c4c
 // 组件：libECSDK.so

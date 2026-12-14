@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_SemaphoreTake、logsystem_get_level 的调用。
+// 功能：实现 BT_NVM_FS_Write：设置、写入或发送数据；调用 BT_GL_SemaphoreTake、logsystem_get_level、printf、open64、puts，使用字符串 "[Bt_Stack][BT_NVMFS]parameter Err! dSize:%d,p…"，并访问全局量 DAT_00022080，根据条件分支处理。
 // 名称：BT_NVM_FS_Write
 // 地址：0x10ad0
 // 组件：libbt_storage.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_pages 的调用。
+// 功能：释放 xfrm 哈希表：小内存 kfree，大页分配用 free_pages。
 // 名称：xfrm_hash_free
 // 地址：0xc069044c
 // 组件：Linux

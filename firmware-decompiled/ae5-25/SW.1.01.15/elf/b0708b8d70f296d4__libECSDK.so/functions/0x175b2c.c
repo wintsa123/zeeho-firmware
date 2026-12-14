@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_data_aux、readValue 的调用。
+// 功能：实现 parse：解析输入并执行相应处理流程；调用 Json::Reader::parse、_M_destroy_data_aux、operator_delete、std::allocator<Json::Value*>>::emplace_back<Json::Value*>、readValue，使用字符串 "A valid JSON document must be either an array…"，并访问全局量 LAB_00175be0，根据条件分支处理。
 // 名称：parse
 // 地址：0x175b2c
 // 组件：libECSDK.so

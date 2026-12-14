@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitializePartsForDownload、TransferHandle::UpdateStatus 的调用。
+// 功能：TransferManager::DoDownload：初始化分片后更新状态为下载中；单分片直接下载，多分片则遍历队列为每个分片申请缓冲、构造带 Range 的 GetObjectRequest 并异步下发 GetObject，未发出的分片标记失败。
 // 名称：DoDownload
 // 地址：0x3acc4
 // 组件：libvehiclesignalmodule.so

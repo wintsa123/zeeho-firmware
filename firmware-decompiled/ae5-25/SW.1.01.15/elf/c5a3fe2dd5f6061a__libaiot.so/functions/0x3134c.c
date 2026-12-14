@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_init、mbedtls_mpi_fill_random 的调用。
+// 功能：实现 mbedtls_mpi_gen_prime：处理相关业务逻辑；调用 mbedtls_mpi_init、mbedtls_mpi_fill_random、mbedtls_mpi_shift_r、mbedtls_mpi_mod_int、mbedtls_mpi_add_int，操作全局量 LAB_00031462、LAB_000313e0，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_mpi_gen_prime
 // 地址：0x3134c
 // 组件：libaiot.so

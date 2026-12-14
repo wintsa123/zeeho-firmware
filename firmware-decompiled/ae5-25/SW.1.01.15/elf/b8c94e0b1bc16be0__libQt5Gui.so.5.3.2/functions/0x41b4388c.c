@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat、QTextFormat::clearProperty 的调用。
+// 功能：实现 insertRows：设置、写入或发送数据；调用 QTextTable::insertRows、FUN_41b436b0、FUN_41b2ff10、FUN_41b27422、FUN_41b1d890，操作全局量 LAB_41b43968，根据条件分支处理，包含循环遍历。
 // 名称：insertRows
 // 地址：0x41b4388c
 // 组件：libQt5Gui.so.5.3.2

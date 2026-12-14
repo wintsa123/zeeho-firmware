@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(param_2 + 0xa4) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d82f2c、FUN_ram_02d7f4ee、FUN_ram_02d8dd90、FUN_ram_02d9281a、FUN_ram_02d979e4，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：FUN_ram_02d7f504
 // 地址：0x2d7f504
 // 组件：eCos

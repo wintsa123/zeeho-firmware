@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_next_descendant_post_part_0、css_next_child 的调用。
+// 功能：css 子树后序遍历：返回 param_1 之后的下一个节点；若 param_1 为空则从 param_2 的后序左端开始，有子节点时先返回其首个子节点。
 // 名称：css_next_descendant_post
 // 地址：0xc0458960
 // 组件：Linux

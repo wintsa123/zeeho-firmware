@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d75334、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d75334、FUN_ram_02e6869e、FUN_ram_02db2b40、FUN_ram_02d75ab4，使用字符串 "[CDDA] Msg Stop PE "，根据条件分支处理。
 // 名称：FUN_ram_02d75d82
 // 地址：0x2d75d82
 // 组件：eCos

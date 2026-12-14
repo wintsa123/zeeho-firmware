@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare、QMetaObject::tr 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::compare、QMetaObject::tr，使用字符串 "audio/pcm"，并访问全局量 PTR_staticMetaObject_00028b64，根据条件分支处理。
 // 名称：FUN_00014b92
 // 地址：0x14b92
 // 组件：libqtmedia_audioengine.so

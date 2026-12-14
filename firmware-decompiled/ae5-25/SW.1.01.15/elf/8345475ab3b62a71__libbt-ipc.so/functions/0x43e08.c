@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、cJSON_Delete 的调用。
+// 功能：复制 cJSON 节点树：递归复制类型、值、键名及子节点链表，失败时释放已复制部分。
 // 名称：cJSON_Duplicate
 // 地址：0x43e08
 // 组件：libbt-ipc.so

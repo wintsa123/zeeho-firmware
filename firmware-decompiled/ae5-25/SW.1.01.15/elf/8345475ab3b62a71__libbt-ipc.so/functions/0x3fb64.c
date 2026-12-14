@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、str2dec 的调用。
+// 功能：AVRCP 封面图句柄指示：将十进制句柄输出为 0x3a 号 AT，拼出 "<路径><句柄>.jpg" 文件路径并通过 mBTAudioCbk 上报 EVENT_AUDIO_AVRCP_COVER_IND。
 // 名称：AT_INDICATE_AVRC_COVERART_HANDLE
 // 地址：0x3fb64
 // 组件：libbt-ipc.so

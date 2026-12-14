@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::rfind、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 FileClassName[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::java::FileClassName_abi_cxx11_、std::__cxx11::string::rfind、std::__cxx11::string::_M_assign、std::__throw_out_of_range_fmt、__pos，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，并访问全局量 …
 // 名称：FileClassName[abi:cxx11]
 // 地址：0x5a690
 // 组件：libprotoc.so.8.0.0

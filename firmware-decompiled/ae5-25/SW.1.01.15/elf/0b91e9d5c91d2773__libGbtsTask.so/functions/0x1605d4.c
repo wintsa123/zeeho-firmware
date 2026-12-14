@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrBtCmL2caDataAbortReq_struct 的调用。
+// 功能：实现 ObexUtilPutContinueRequestEx：设置、写入或发送数据；调用 CsrPmemFree、CsrBtCmL2caDataAbortReq_struct、CsrBtCmPutMessageDownstream、FUN_0015a2bc、FUN_0015c830，操作全局量 LAB_0016066e、LAB_0016060a，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilPutContinueRequestEx
 // 地址：0x1605d4
 // 组件：libGbtsTask.so

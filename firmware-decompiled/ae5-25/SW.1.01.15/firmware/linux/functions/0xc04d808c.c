@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：按 FAT 项宽计算所在磁盘块号：根据 fat_bits 换算，带边界 WARN。
 // 名称：fat_ent_blocknr
 // 地址：0xc04d808c
 // 组件：Linux

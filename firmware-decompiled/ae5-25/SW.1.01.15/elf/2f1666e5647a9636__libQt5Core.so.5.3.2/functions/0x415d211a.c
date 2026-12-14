@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 processingInstructionData：处理相关业务逻辑；调用 QXmlStreamReader::processingInstructionData，返回处理结果。
 // 名称：processingInstructionData
 // 地址：0x415d211a
 // 组件：libQt5Core.so.5.3.2

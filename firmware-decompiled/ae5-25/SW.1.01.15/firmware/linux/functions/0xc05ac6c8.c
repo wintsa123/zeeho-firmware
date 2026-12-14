@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blktrans_dev_get、mutex_lock 的调用。
+// 功能：块转换设备几何参数回调：取 blktrans_dev 引用，持锁调用驱动 getgeo 回调获取 CHS 几何参数。
 // 名称：blktrans_getgeo
 // 地址：0xc05ac6c8
 // 组件：Linux

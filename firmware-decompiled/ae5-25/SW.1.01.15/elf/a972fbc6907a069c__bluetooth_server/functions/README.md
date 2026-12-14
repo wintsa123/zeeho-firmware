@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 52 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 52 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x115e4 → 0x1181c → 0x11836 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x115e4 → 0x11350 → 0x1186c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -55,7 +55,7 @@
 | [0x1132c](0x1132c.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
 | [0x11338](0x11338.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x11344](0x11344.c) | `<EXTERNAL>::fputs` | 通过过程链接表转发对 fputs 的调用。 | 已注释 | — |
-| [0x11350](0x11350.c) | `FUN_00011350` | 功能未能确认；可见对 getopt\_long、signal 的调用。 | 待确认 | — |
+| [0x11350](0x11350.c) | `FUN_00011350` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 getopt\_long、signal、\_\_android\_log\_print、memset、sigaction，使用字符串 "hb:d:"，并访问全局量 DAT\_000230b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x115e4](0x115e4.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x11614](0x11614.c) | `FUN_00011614` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x11638](0x11638.c) | `FUN_00011638` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -65,6 +65,6 @@
 | [0x1181c](0x1181c.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11836](0x11836.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11850](0x11850.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1186c](0x1186c.c) | `FUN_0001186c` | 功能未能确认；可见对 spbt::BlueToothIBinderOperationFactory::createOperate、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x119dc](0x119dc.c) | `FUN_000119dc` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x1186c](0x1186c.c) | `FUN_0001186c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 spbt::BlueToothIBinderOperationFactory::createOperate、spbt::BlueToothIBinderOperationFactory::getServiceName\_abi\_cxx11\_、\_\_android\_log\_print、android::defaultServiceManager、android::String16::String16，使用字符串 "BluetoothServer"，根据条件分支… | 已确认（静态）、重点复核 | — |
+| [0x119dc](0x119dc.c) | `FUN_000119dc` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11a20](0x11a20.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

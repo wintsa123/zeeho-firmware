@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、___ratelimit 的调用。
+// 功能：沿 FAT 簇链查找目标簇：先查 inode 的簇缓存，未命中则逐项 fat_ent_read 遍历 FAT，记录损坏链并更新缓存，返回下一簇或 EOF/0。
 // 名称：fat_get_cluster
 // 地址：0xc04d5b34
 // 组件：Linux

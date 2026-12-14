@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_system_environment_destroy_platform_impl、aws_mem_release 的调用。
+// 功能：系统环境对象销毁回调：对象非空时先调用 aws_system_environment_destroy_platform_impl 清理平台相关字段，再按对象首字段保存的分配器调用 aws_mem_release 释放自身。
 // 名称：s_destroy_env
 // 地址：0x56ea04
 // 组件：libaws-cpp-sdk-core.so

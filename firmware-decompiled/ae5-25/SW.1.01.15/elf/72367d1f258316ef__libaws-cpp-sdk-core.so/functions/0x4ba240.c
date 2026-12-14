@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、__tls_get_addr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：为基于 EVP_PKEY 的 TLS P_hash 分配上下文；主要调用 EVP_MD_CTX_new；返回计算结果或状态码。
 // 名称：FUN_004ba240
 // 地址：0x4ba240
 // 组件：libaws-cpp-sdk-core.so

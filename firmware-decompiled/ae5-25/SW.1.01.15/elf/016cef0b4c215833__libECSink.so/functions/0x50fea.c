@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<std::shared_ptr<OALServiceBase>,std::move_iterator<std::shared_p…：复制、移动或整理数据；调用 std::move_iterator<std::shared_ptr<OALServiceBase>*> >、std::move_iterator<std::shared_ptr<OALServiceBase>*>>、move_iterator。
 // 名称：__make_move_if_noexcept_iterator<std::shared_ptr<OALServiceBase>,std::move_iterator<std::shared_ptr<OALServiceBase>*>>
 // 地址：0x50fea
 // 组件：libECSink.so

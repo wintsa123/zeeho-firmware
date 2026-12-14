@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_feof、avio_skip、FUN_000a4dfc、av_log、av_get_packet，使用字符串 "unknown packet type %d "，并访问全局量 LAB_000a4f12，根据条件分支处理。
 // 名称：FUN_000a4ec4
 // 地址：0xa4ec4
 // 组件：libavformat.so.56.15.102

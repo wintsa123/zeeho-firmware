@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x110000。
+// 功能：实现 unicodeVersion：处理相关业务逻辑；调用 QChar::unicodeVersion、FUN_4150c068，根据条件分支处理，返回处理结果。
 // 名称：unicodeVersion
 // 地址：0x4150cd4c
 // 组件：libQt5Core.so.5.3.2

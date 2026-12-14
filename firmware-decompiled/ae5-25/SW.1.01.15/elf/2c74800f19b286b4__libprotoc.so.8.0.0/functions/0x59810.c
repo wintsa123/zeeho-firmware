@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetType、google::protobuf::internal::LogMessage::LogMessage 的调用。
+// 功能：实现 GetJavaType：查询、读取或获取所需数据；调用 google::protobuf::compiler::java::GetJavaType、GetType、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "Can\'t get here."，并访问全局量 DAT_000803b8，根据条件分支处理。
 // 名称：GetJavaType
 // 地址：0x59810
 // 组件：libprotoc.so.8.0.0

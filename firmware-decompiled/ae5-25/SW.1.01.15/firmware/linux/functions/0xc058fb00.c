@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 flat 缓存数组写入寄存器值：按 cache_reg_shift 右移寄存器索引后写入 32 位字。
 // 名称：regcache_flat_write
 // 地址：0xc058fb00
 // 组件：Linux

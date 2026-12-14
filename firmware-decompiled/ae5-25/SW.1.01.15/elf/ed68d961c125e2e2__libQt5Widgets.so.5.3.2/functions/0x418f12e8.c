@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::ensurePolished、QStyleOptionButton::QStyleOptionButton 的调用。
+// 功能：实现 sizeHint：检查条件或比较数据并返回判断结果；调用 QRadioButton::sizeHint、QWidget::ensurePolished、QStyleOptionButton::QStyleOptionButton、initStyleOption、QWidget::style，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sizeHint
 // 地址：0x418f12e8
 // 组件：libQt5Widgets.so.5.3.2

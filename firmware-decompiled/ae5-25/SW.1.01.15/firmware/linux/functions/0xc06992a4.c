@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_dev_get_saddr、ip6_route_output_flags 的调用。
+// 功能：IPv6 目的路由解析收尾：选择源地址、调用 ip6_route_output_flags 输出路由并检查源地址。
 // 名称：ip6_dst_lookup_tail
 // 地址：0xc06992a4
 // 组件：Linux

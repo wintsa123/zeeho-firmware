@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ntp_validate_timex、timekeeping_inject_offset 的调用。
+// 功能：adjtimex 系统调用主流程：校验 timex、按 ADJ_SETOFFSET 注入偏移、读取当前墙上时间、执行 __do_adjtimex 更新 TAI 并刷新 timekeeping 与 CMOS 同步定时器。
 // 名称：do_adjtimex
 // 地址：0xc044b0f4
 // 组件：Linux

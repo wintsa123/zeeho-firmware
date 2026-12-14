@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vt_kbd_con_stop 的调用。
+// 功能：停止控制台输出：调用 vt_kbd_con_stop 并标记当前 VC。
 // 名称：con_stop
 // 地址：0xc055fb08
 // 组件：Linux

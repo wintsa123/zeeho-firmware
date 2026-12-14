@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 SHA-256 摘要对象并用分配器标签参数构造，返回带 Deleter 的 unique_ptr。
 // 名称：MakeUnique<Aws::Utils::Crypto::Sha256>
 // 地址：0x3b0604
 // 组件：libaws-cpp-sdk-core.so

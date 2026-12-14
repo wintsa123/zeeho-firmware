@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设备IPv6组播组引用递减：在mc_list找到组，引用归零时igmp6_group_dropped停用，ip6_mc_clear_src清源列表并ma_put释放组条目。
 // 名称：__ipv6_dev_mc_dec
 // 地址：0xc06b3480
 // 组件：Linux

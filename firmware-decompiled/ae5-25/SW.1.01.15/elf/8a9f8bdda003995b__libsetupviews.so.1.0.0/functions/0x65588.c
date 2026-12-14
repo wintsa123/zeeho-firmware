@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace 的调用。
+// 功能：QDebug 输出 QList<QString>：以 (a, b, ...) 的括号逗号分之一格式打印字符串列表。
 // 名称：operator<<
 // 地址：0x65588
 // 组件：libsetupviews.so.1.0.0

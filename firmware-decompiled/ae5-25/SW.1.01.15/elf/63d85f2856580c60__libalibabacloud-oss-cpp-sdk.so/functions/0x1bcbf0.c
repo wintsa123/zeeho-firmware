@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 SBORROW4、FUN_001bbf30、std::min<unsigned_int>、__assert_fail、memcmp，使用字符串 "this_str && other_str"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001bcbf0
 // 地址：0x1bcbf0
 // 组件：libalibabacloud-oss-cpp-sdk.so

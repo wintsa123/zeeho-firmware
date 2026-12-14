@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：读取消息 headers：由缓冲取得 headers 长度后，调用 aws_event_stream_read_headers_from_buffer 解析出 headers 指针。
 // 名称：aws_event_stream_message_headers
 // 地址：0x40390e
 // 组件：libaws-cpp-sdk-core.so

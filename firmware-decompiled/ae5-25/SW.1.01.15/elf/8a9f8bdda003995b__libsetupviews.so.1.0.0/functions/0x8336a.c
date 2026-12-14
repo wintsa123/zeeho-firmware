@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QLabel::setText 的调用。
+// 功能：SetupDisplayView::nextBtnClicked：显示项目索引减 1（小于 0 回绕为末项），并刷新标签与进度条显示当前参数。
 // 名称：nextBtnClicked
 // 地址：0x8336a
 // 组件：libsetupviews.so.1.0.0

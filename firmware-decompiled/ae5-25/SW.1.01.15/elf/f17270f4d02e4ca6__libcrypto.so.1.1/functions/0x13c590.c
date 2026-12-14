@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、BN_dup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、BN_dup、CRYPTO_free、CRYPTO_memdup，使用字符串 "crypto/rsa/rsa_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0013c590
 // 地址：0x13c590
 // 组件：libcrypto.so.1.1

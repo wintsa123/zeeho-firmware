@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、pthread_cond_broadcast 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、calloc、pthread_mutex_lock、pthread_mutex_unlock、pthread_cond_broadcast，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009cf64
 // 地址：0x9cf64
 // 组件：libgfortran.so.5.0.0

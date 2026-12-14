@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、dbus_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf、dbus_malloc、dbus_free，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_4202fe48
 // 地址：0x4202fe48
 // 组件：libdbus-1.so.3.8.12

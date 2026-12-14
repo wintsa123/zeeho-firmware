@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtmsg_ifinfo_part_0 的调用。
+// 功能：netdevice 通知链回调：监听 NETDEV_REGISTER/UNREGISTER/UP/DOWN/CHANGE 等事件，对需要上报的事件调用 rtmsg_ifinfo_part_0 生成并发送 RTM_NEWLINK/DELLINK 通知。
 // 名称：rtnetlink_event
 // 地址：0xc06361e8
 // 组件：Linux

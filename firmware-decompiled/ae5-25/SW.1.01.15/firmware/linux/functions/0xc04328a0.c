@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、enableIRQinterrupts 的调用。
+// 功能：任务切换收尾：开中断并校验抢占计数，清理 prev 任务的阻塞与迁移状态，释放其 mm 与 task_struct 引用，返回可运行任务。
 // 名称：finish_task_switch
 // 地址：0xc04328a0
 // 组件：Linux

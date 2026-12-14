@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen16to8、strncpy16to8 的调用。
+// 功能：实现 strndup16to8：处理相关业务逻辑；调用 strnlen16to8、malloc、strncpy16to8，根据条件分支处理，返回处理结果。
 // 名称：strndup16to8
 // 地址：0x4218427c
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、cdrom_read_mech_status 的调用。
+// 功能：查询驱动器槽位数量：分配状态缓冲，读取机械状态并解析槽位数。
 // 名称：cdrom_number_of_slots
 // 地址：0xc05b6e84
 // 组件：Linux

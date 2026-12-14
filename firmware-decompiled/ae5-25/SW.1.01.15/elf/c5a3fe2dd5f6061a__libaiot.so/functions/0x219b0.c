@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_check_pubkey、mbedtls_rsa_validate_params 的调用。
+// 功能：实现 mbedtls_rsa_check_privkey：检查条件或比较数据并返回判断结果；调用 mbedtls_rsa_check_pubkey、FUN_000213a4、mbedtls_rsa_validate_params、mbedtls_rsa_validate_crt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_rsa_check_privkey
 // 地址：0x219b0
 // 组件：libaiot.so

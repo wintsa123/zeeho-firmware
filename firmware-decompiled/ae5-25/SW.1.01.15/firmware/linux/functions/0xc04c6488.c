@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_task、find_task_by_pid_ns 的调用。
+// 功能：读取 /proc/pid/task 目录：输出 . 与 ..，用 pid_task 根据 pid 取 task，再由 task->thread_group 链表枚举各线程；根据保存的读取位置（file+0x70/0x74）通过 find_task_by_pid_ns 恢复进度，为每个线程用 snprintf("%d", tid) 生成名字并 proc_fill_cache(proc_task_instantiate) 输出；空间不足时记录当前线程位置供下次继续。
 // 名称：proc_task_readdir
 // 地址：0xc04c6488
 // 组件：Linux

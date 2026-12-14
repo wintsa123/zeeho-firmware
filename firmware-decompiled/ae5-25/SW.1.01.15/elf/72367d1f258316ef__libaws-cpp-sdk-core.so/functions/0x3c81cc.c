@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc 的调用。
+// 功能：分配 const char* 指针数组：通过 Aws::Malloc/NewArray 分配存储，按 ShouldConstructArrayMembers 构造元素，返回数组指针（用于文件名等字符串指针列表）。
 // 名称：NewArray<char_const*>
 // 地址：0x3c81cc
 // 组件：libaws-cpp-sdk-core.so

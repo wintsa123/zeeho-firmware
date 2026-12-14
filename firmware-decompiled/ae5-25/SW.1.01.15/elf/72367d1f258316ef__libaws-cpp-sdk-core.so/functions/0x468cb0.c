@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_on_drive_tls_negotiation 的调用。
+// 功能：驱动 s2n TLS 协商：处理握手 IO 与密钥操作并推进状态
 // 名称：FUN_00468cb0
 // 地址：0x468cb0
 // 组件：libaws-cpp-sdk-core.so

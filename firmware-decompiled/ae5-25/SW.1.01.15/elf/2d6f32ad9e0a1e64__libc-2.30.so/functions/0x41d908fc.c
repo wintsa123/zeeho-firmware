@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、strcmp 的调用。
+// 功能：实现 setlocale：处理相关业务逻辑；调用 coprocessor_movefromRt、strcmp、getenv、argz_create_sep、argz_add_sep，使用字符串 "LOCPATH"，并访问全局量 DAT_41e620d0，根据条件分支处理。
 // 名称：setlocale
 // 地址：0x41d908fc
 // 组件：libc-2.30.so

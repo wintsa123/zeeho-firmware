@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：在 USB 配置/设备描述符中的 extra 区域按描述符类型与子类型查找扩展描述符。
 // 名称：__usb_get_extra_descriptor
 // 地址：0xc05b8c64
 // 组件：Linux

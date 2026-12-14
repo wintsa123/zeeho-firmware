@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __arm_ioremap_caller 的调用。
+// 功能：建立可执行 ioremap 映射：按是否可执行选择设备或可执行内存属性并调用 __arm_ioremap_caller
 // 名称：__arm_ioremap_exec
 // 地址：0xc04134dc
 // 组件：Linux

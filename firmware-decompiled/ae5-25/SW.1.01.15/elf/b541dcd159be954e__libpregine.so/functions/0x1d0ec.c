@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 SOBJ_Check_SourceHandle_Exist：解析输入并执行相应处理流程；调用 GL_SemaphoreTake、GL_SemaphoreGive，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SOBJ_Check_SourceHandle_Exist
 // 地址：0x1d0ec
 // 组件：libpregine.so

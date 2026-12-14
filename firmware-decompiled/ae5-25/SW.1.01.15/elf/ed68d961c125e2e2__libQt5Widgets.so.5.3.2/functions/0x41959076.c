@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mapRectFromScene、itemTransform 的调用。
+// 功能：实现 mapRectFromItem：处理相关业务逻辑；调用 QGraphicsItem::mapRectFromItem、mapRectFromScene、itemTransform、QTransform::mapRect，根据条件分支处理，返回处理结果。
 // 名称：mapRectFromItem
 // 地址：0x41959076
 // 组件：libQt5Widgets.so.5.3.2

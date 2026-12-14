@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_directory_traverse 的调用。
+// 功能：创建目录条目迭代器：分配0x18字节并初始化内嵌链表，调用 aws_directory_traverse 遍历目录并传入条目回调；成功且非空时当前节点指向首节点，失败释放并返回空。
 // 名称：aws_directory_entry_iterator_new
 // 地址：0x56456e
 // 组件：libaws-cpp-sdk-core.so

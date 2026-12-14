@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 size：检查条件或比较数据并返回判断结果；调用 QRasterPaintEngine::size，返回处理结果。
 // 名称：size
 // 地址：0x41b7eb30
 // 组件：libQt5Gui.so.5.3.2

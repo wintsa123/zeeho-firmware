@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disable_irq_nosync 的调用。
+// 功能：按 runtime PM 状态按需禁用 wake IRQ：必要时调用 disable_irq_nosync。
 // 名称：dev_pm_disable_wake_irq_check
 // 地址：0xc058b608
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sb_set_blocksize 的调用。
+// 功能：以设备逻辑块大小为下限设置超级块块大小：从块设备请求队列取 logical_block_size（队列项 0x314，未提供时按 512），与请求值取较大者再调用 sb_set_blocksize
 // 名称：sb_min_blocksize
 // 地址：0xc04b3cb8
 // 组件：Linux

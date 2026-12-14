@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00548b98。
+// 功能：向 DER 编码器写入无符号整数 TLV，按最小编码长度并处理前导符号位；入参 param_1、param_2、param_3，主要调用 FUN_00548b98，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_encoder_write_unsigned_integer
 // 地址：0x548f5c
 // 组件：libaws-cpp-sdk-core.so

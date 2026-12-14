@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把模块参数数组批量保存到 galcore 的全局配置变量，供 probe 和 HAL 读取。
 // 名称：_UpdateModuleParam
 // 地址：0xc0570470
 // 组件：Linux

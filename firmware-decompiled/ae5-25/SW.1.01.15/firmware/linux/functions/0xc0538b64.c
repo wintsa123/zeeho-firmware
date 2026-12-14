@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：回收 flex_array 中全部被 0x6c 填充的空闲分页 part：逐字节扫描每个 part 是否仍为填充值，是则 kfree 并清零槽位，返回释放的页数。
 // 名称：flex_array_shrink
 // 地址：0xc0538b64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：计算 mark 链表的事件掩码总和：遍历 inode/vfsmount 对象上的 fsnotify mark 链表，把所有 mark->mask 做按位或后返回
 // 名称：fsnotify_recalc_mask
 // 地址：0xc04b9068
 // 组件：Linux

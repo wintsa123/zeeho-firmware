@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换函子：convert 将 QList<int> 包装为 QSequentialIterableImpl，填入数据指针、类型标记及 size/at/迭代/取元素等函数指针并返回 1。
 // 名称：convert
 // 地址：0x41fee5a4
 // 组件：libcomwidgets.so.1.0.0

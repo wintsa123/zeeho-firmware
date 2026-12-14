@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSendReadServiceRecordCfm、CsrBtSdUtilGo2Idle 的调用。
+// 功能：实现 CsrBtSdReadServiceRecordReqIdleState：查询、读取或获取所需数据；调用 CsrBtSdSendReadServiceRecordCfm、CsrBtSdUtilGo2Idle、CsrBtSdUtilDLAddFromAddrOnly、CsrBtUtilBllCreateNewEntry、CsrBtUtilSdcSearchStart，使用字符串 "Changing mainInst->appState state from %d to …"，并访问全局量 DAT_002f…
 // 名称：CsrBtSdReadServiceRecordReqIdleState
 // 地址：0x18cbd4
 // 组件：libGbtsTask.so

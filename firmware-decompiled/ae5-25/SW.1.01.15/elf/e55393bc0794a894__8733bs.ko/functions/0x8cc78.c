@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、CARRY4 的调用。
+// 功能：实现 rtw_mp_get_tsside：查询、读取或获取所需数据；调用 _rtw_memset、CARRY4、arm_copy_from_user、__memzero、sscanf，使用字符串 "%hhu %7s"，并访问全局量 LAB_0008cd26，根据条件分支处理。
 // 名称：rtw_mp_get_tsside
 // 地址：0x8cc78
 // 组件：8733bs.ko

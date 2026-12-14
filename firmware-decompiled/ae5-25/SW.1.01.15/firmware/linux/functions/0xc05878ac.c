@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree 的调用。
+// 功能：释放资源节点链表：逐个取出节点调用其 release 回调并回收节点内存，返回首个错误码。
 // 名称：release_nodes
 // 地址：0xc05878ac
 // 组件：Linux

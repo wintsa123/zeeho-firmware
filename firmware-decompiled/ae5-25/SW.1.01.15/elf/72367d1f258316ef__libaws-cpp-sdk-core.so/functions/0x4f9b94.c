@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：操作线程随机状态的熵源：调用 FUN_00506d3c(tls_ctx+8, param_1)，成功返回 0，失败返回 -1。
 // 名称：FUN_004f9b94
 // 地址：0x4f9b94
 // 组件：libaws-cpp-sdk-core.so

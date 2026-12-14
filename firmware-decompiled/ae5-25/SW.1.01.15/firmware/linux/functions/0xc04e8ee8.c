@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_invalidate 的调用。
+// 功能：overlayfs dentry 重验证：逐层对带重验证操作的底层 dentry 调用 d_revalidate，返回负值即返回错误，返回 0 时按标志返回 -ESTALE 并调用 d_invalidate。
 // 名称：ovl_dentry_revalidate
 // 地址：0xc04e8ee8
 // 组件：Linux

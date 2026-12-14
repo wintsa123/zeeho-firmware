@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_bin、std::__throw_length_error 的调用。
+// 功能：实现 ToBin：处理相关业务逻辑；调用 PList::Structure::ToBin、plist_to_bin、std::__throw_length_error、max_size、operator_delete，使用字符串 "cannot create std::vector larger than max_siz…"，根据条件分支处理，返回处理结果。
 // 名称：ToBin
 // 地址：0x16188
 // 组件：libplist++-2.0.so.3.3.0

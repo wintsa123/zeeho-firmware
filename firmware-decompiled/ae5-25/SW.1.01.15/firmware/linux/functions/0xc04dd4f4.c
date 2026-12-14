@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MSDOS 挂载回调 setup：安装 MSDOS dentry 操作表到 sbi->s_dops 与超级块 s_d_op，并给超级块 s_flags 或上 MS_NOATIME(0x400)。
 // 名称：setup
 // 地址：0xc04dd4f4
 // 组件：Linux

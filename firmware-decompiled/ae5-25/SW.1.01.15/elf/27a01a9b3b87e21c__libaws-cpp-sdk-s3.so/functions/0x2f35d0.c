@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、function 的调用。
+// 功能：实现 _M_init_functor：初始化、分配或创建对象并建立所需关联；调用 Value、operator_new、function。
 // 名称：_M_init_functor
 // 地址：0x2f35d0
 // 组件：libaws-cpp-sdk-s3.so

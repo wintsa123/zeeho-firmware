@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：实现 _gfortran_st_open：初始化、分配或创建对象并建立所需关联；调用 FUN_00091a8c、FUN_00022afc、FUN_0002376c、FUN_00023b80、_gfortran_generate_error，使用字符串 "Bad ACCESS parameter in OPEN statement"，并访问全局量 DAT_000c3b30，根据条件分支处理。
 // 名称：_gfortran_st_open
 // 地址：0x923e0
 // 组件：libgfortran.so.5.0.0

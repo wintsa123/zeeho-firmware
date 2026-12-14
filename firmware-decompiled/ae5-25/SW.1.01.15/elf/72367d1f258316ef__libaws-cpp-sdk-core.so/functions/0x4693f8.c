@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_send、aws_logger_get 的调用。
+// 功能：TLS 处理程序写消息：将待写数据送入 s2n
 // 名称：FUN_004693f8
 // 地址：0x4693f8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：通过 AT+HFPVR=0 关闭语音识别并返回失败标志。
 // 名称：BTPhoneMgr_BTPhone_deactivateVoiceRecognition
 // 地址：0x369d0
 // 组件：libbt-ipc.so

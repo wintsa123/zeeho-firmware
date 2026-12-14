@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建 NTLM 隧道代理策略：校验分配器与 NTLM 配置及其中关键字段，分配 0x28 字节结构、初始化引用计数与虚表，保存分配器及配置字段并返回
 // 名称：aws_http_proxy_strategy_new_tunneling_ntlm
 // 地址：0x44c212
 // 组件：libaws-cpp-sdk-core.so

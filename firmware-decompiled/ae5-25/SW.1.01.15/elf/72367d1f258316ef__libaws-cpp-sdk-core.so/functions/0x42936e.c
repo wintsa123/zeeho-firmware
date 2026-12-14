@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验链表节点反向链接：节点非空、node->next 非空且 node->next->prev 指回该节点，成立返回 1
 // 名称：FUN_0042936e
 // 地址：0x42936e
 // 组件：libaws-cpp-sdk-core.so

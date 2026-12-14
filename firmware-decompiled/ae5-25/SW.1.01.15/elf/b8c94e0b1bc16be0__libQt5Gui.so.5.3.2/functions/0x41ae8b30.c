@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 ^ 0x2000000。
+// 功能：实现 modifiers：处理相关业务逻辑；调用 QKeyEvent::modifiers，根据条件分支处理，返回处理结果。
 // 名称：modifiers
 // 地址：0x41ae8b30
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _setjmp、FT_Outline_Decompose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _setjmp、FT_Outline_Decompose、FUN_000499fc，操作全局量 PTR_FUN_0004a364_1_00075914，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00049a6c
 // 地址：0x49a6c
 // 组件：libfreetype.so.6.11.1

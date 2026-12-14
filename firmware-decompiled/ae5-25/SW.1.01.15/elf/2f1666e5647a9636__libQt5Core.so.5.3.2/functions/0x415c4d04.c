@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、selectTransitions 的调用。
+// 功能：实现 _q_process：解析输入并执行相应处理流程；调用 QStateMachinePrivate::_q_process、operator_new、QEvent::QEvent、selectTransitions、FUN_415c63fc，操作全局量 LAB_415c4d2a，根据条件分支处理，包含循环遍历。
 // 名称：_q_process
 // 地址：0x415c4d04
 // 组件：libQt5Core.so.5.3.2

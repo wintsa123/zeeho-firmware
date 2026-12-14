@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString> 节点复制辅助：把源区间指针数组逐个复制到目标区间，并对每个 QString 共享数据调用 RefCount::ref。
 // 名称：FUN_00119c00
 // 地址：0x119c00
 // 组件：libdashclustoractivity.so

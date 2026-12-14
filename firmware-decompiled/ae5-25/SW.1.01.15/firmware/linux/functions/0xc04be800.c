@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：分配并初始化 file_lock：从缓存 DAT_c0800a24 分配（标志 0x24080c0），成功后把两组链表头（+4/+8、+0x14/+0x18）设为自指、清 +0xc/+0x10，并用 __init_waitqueue_head 初始化 fl_wait（+0x34，名 "&fl->fl_wait"）；返回指针或 NULL
 // 名称：locks_alloc_lock
 // 地址：0xc04be800
 // 组件：Linux

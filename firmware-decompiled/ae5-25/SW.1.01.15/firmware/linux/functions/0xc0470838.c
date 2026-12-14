@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、printk 的调用。
+// 功能：解析 shmem 挂载选项字符串：支持 size/nr_blocks/nr_inodes/mode/uid/gid 等键值，返回解析结果。
 // 名称：shmem_parse_options
 // 地址：0xc0470838
 // 组件：Linux

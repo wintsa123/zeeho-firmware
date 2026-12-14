@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__niter_base 对 insert_iterator<vector<string>>：把容器指针与迭代器两个字段拷贝到输出对象并返回。
 // 名称：__niter_base<std::insert_iterator<std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xca238
 // 组件：libtesting-resources.so

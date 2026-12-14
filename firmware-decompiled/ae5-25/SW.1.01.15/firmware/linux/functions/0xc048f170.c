@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、bitmap_clear 的调用。
+// 功能：清除 CMA 区域位图：按对齐粒度计算 bit 范围，在区域 mutex 保护下 bitmap_clear 归还分配标记
 // 名称：cma_clear_bitmap
 // 地址：0xc048f170
 // 组件：Linux

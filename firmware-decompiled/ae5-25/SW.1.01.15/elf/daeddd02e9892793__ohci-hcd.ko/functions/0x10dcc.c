@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、printk 的调用。
+// 功能：实现 ohci_irq_tasklet：处理相关业务逻辑；调用 DataSynchronizationBarrier、printk、complete，根据条件分支处理，读写参数对象字段。
 // 名称：ohci_irq_tasklet
 // 地址：0x10dcc
 // 组件：ohci-hcd.ko

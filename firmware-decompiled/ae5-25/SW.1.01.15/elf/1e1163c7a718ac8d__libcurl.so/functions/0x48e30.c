@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendto、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048ad0、FUN_00020e30、FUN_00020dc4、sendto、__errno_location，使用字符串 "Received ACK for block %d, expecting %d"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00048e30
 // 地址：0x48e30
 // 组件：libcurl.so

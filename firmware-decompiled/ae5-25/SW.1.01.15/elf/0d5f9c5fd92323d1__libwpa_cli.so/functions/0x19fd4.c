@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printf_encode 的调用。
+// 功能：实现 wpa_ssid_txt：处理相关业务逻辑；调用 printf_encode，操作全局量 DAT_000342f4，根据条件分支处理，返回处理结果。
 // 名称：wpa_ssid_txt
 // 地址：0x19fd4
 // 组件：libwpa_cli.so

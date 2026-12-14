@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：尝试立即获取 rt_mutex：快路径检查 owner 为空直接占有；若已有 owner 则做 pending waiter/PI 链调整，失败返回 0。
 // 名称：try_to_take_rt_mutex
 // 地址：0xc043ae94
 // 组件：Linux

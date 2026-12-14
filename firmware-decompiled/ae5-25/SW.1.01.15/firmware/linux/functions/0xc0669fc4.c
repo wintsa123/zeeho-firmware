@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、disableIRQinterrupts 的调用。
+// 功能：主动发送 TCP RST：分配 skb 并记录高精度发送时间，按连接状态设置 RST 与 ACK 标志，经 __tcp_transmit_skb 发送后释放 skb。
 // 名称：tcp_send_active_reset
 // 地址：0xc0669fc4
 // 组件：Linux

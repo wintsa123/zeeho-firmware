@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_extractkeys、crypto_ahash_setkey 的调用。
+// 功能：ESN setkey：提取复合密钥并分别设置 ahash 与 skcipher 的密钥，失败时用 memzero_explicit 清除栈上密钥临时副本并返回错误码。
 // 名称：crypto_authenc_esn_setkey
 // 地址：0xc05105c8
 // 组件：Linux

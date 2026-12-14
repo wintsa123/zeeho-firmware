@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：写入 NAND chunk 数据与标签：递增写入统计，填充 tags 序号字段后调用 dev 的写回调，并把该 chunk 的标签加入 summary 缓存。
 // 名称：yaffs_wr_chunk_tags_nand
 // 地址：0xc04f6310
 // 组件：Linux

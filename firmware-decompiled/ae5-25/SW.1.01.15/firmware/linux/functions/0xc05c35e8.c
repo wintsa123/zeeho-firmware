@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_set_configuration 的调用。
+// 功能：处理驱动请求的配置切换工作：加设备锁、摘除自身队列节点、调用 usb_set_configuration 切换配置，解锁后释放设备引用和内存。
 // 名称：driver_set_config_work
 // 地址：0xc05c35e8
 // 组件：Linux

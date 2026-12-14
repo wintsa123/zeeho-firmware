@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::thread::id::id、std::thread::_M_start_thread 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 std::thread::id::id、FUN_0022258c、FUN_00222636、FUN_0022265a、std::thread::_M_start_thread，返回处理结果。
 // 名称：FUN_002224fe
 // 地址：0x2224fe
 // 组件：libalibabacloud-oss-cpp-sdk.so

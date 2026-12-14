@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 WaitPEAVDIdle：执行同步、等待或加解锁操作；调用 spfileplayer::FilePlayer::WaitPEAVDIdle，操作全局量 LAB_00023714，返回处理结果。
 // 名称：WaitPEAVDIdle
 // 地址：0x2d0b0
 // 组件：libfileplayer_service.so

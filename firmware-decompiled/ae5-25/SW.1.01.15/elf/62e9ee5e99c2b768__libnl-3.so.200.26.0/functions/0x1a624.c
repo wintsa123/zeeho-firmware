@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_geterror 的调用。
+// 功能：实现 nl_perror：处理相关业务逻辑；调用 nl_geterror、fprintf，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。
 // 名称：nl_perror
 // 地址：0x1a624
 // 组件：libnl-3.so.200.26.0

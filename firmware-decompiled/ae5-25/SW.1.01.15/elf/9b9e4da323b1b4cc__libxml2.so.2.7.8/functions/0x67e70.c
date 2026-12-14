@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、xmlNanoHTTPScanProxy 的调用。
+// 功能：实现 xmlNanoHTTPInit：初始化、分配或创建对象并建立所需关联；调用 getenv、xmlNanoHTTPScanProxy，使用字符串 "no_proxy"，并访问全局量 DAT_000d71fc，根据条件分支处理。
 // 名称：xmlNanoHTTPInit
 // 地址：0x67e70
 // 组件：libxml2.so.2.7.8

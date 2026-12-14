@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：注册阻塞型通知链回调：down_write 写锁下按优先级插入 notifier_block，然后 up_write 解锁返回。
 // 名称：blocking_notifier_chain_register
 // 地址：0xc04307ec
 // 组件：Linux

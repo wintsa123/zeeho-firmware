@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlBufResize 的调用。
+// 功能：实现 xmlBufAdd：设置、写入或发送数据；调用 xmlStrlen、FUN_00081f7c、xmlBufResize、memmove，使用字符串 "buffer error: text too long "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlBufAdd
 // 地址：0x828d0
 // 组件：libxml2.so.2.9.4

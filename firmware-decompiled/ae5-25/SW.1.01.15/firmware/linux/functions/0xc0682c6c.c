@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_scrub_packet、__memzero 的调用。
+// 功能：通用IP隧道发送封装：设置内层协议，skb_scrub_packet后push外层IP头，计算tos/ttl/id并调用ip_local_out输出。
 // 名称：iptunnel_xmit
 // 地址：0xc0682c6c
 // 组件：Linux

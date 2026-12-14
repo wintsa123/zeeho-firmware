@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_make_skb、ip_send_skb 的调用。
+// 功能：把 cork 中的待发数据组包并发送：调用 __ip_make_skb 生成 skb，再经 ip_send_skb 发出。
 // 名称：ip_push_pending_frames
 // 地址：0xc06573e4
 // 组件：Linux

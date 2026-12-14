@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlErrMemory 的调用。
+// 功能：实现 xmlParsePubidLiteral：解析输入并执行相应处理流程；调用 FUN_00037b98、xmlNextChar、FUN_00035ac8、xmlErrMemory、FUN_00037af0，使用字符串 "Public ID"，并访问全局量 LAB_000380c8，根据条件分支处理。
 // 名称：xmlParsePubidLiteral
 // 地址：0x37f4c
 // 组件：libxml2.so.2.9.4

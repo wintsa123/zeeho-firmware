@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、write 的调用。
+// 功能：实现 wpa_cli_exec_command：处理相关业务逻辑；调用 wpa_printf、write、__errno_location、strerror、read，使用字符串 "Invalid parameter, wpa cmd exec break!"，根据条件分支处理，读写参数对象字段。
 // 名称：wpa_cli_exec_command
 // 地址：0x18b0c
 // 组件：libwpa_cli.so

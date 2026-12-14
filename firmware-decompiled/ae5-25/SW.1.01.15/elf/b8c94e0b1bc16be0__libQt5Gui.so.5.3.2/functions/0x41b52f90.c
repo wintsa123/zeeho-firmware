@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_idiv、VectorShiftRight、__aeabi_ldivmod、FUN_41b52ee8、FUN_41b52f3c，操作全局量 LAB_41b5326e，根据条件分支处理。
 // 名称：FUN_41b52f90
 // 地址：0x41b52f90
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 equal<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<…：检查条件或比较数据并返回判断结果；调用 std::vector<unsigned char, std::allocator<unsigned char> > > >、std::vector<unsigned_char,std::allocator<unsigned_char>>>>、std::vector<u…
 // 名称：equal<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>
 // 地址：0x1b5d34
 // 组件：libalibabacloud-oss-cpp-sdk.so

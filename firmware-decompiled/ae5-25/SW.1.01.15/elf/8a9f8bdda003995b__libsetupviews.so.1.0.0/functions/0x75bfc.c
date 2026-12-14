@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、exeTESTMode 的调用。
+// 功能：SetupFactoryPage::setupSetFunc：分派厂测页设置：setupAECQuality 走 exeAECQuality，setupU0BCMode/setupU1BCMode 走 exeBCMode，setupTestMode 走 exeTESTMode，固定返回 1。
 // 名称：setupSetFunc
 // 地址：0x75bfc
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：输出 libqrencode API 版本号（主/次/修订为 3/3/1）。
 // 名称：QRcode_APIVersion
 // 地址：0x41ea8b32
 // 组件：libcomviews.so.1.0.0

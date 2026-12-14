@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_s3_get_recommended_platforms 的调用。
+// 功能：读取带推荐配置的平台列表：转调 aws_s3_get_platforms_with_recommended_config 并调用 aws_s3_get_recommended_platforms。
 // 名称：aws_s3_get_platforms_with_recommended_config
 // 地址：0x405e54
 // 组件：libaws-cpp-sdk-core.so

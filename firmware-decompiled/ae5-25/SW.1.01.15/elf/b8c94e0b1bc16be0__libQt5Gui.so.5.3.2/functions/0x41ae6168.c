@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QWindow 的调用。
+// 功能：实现 fromWinId：处理相关业务逻辑；调用 QWindow::fromWinId、QMessageLogger::warning、FUN_41ad6b32、FUN_41ad6ecc、operator_new，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。
 // 名称：fromWinId
 // 地址：0x41ae6168
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、generic_fillattr 的调用。
+// 功能：sysctl inode 的 getattr：grab_header 取 header，调用 generic_fillattr 填充属性；若存在 ctl_table，则用 table->mode 覆盖 stat 的 st_mode 低 12 位（保留文件类型位），随后 sysctl_head_finish 释放 header 并返回 0；失败返回 grab_header 的错误码。
 // 名称：proc_sys_getattr
 // 地址：0xc04cb200
 // 组件：Linux

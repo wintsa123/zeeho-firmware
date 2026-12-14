@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_one_id 的调用。
+// 功能：遍历驱动 id_table 数组查找首个匹配项，遇全零终止项停止，返回匹配的 usb_device_id 指针。
 // 名称：usb_match_id.part.0
 // 地址：0xc05c40d0
 // 组件：Linux

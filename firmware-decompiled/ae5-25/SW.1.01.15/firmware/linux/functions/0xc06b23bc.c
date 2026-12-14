@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、add_grec 的调用。
+// 功能：发送MLD组成员报告：在关闭BH的情况下遍历组播组，用add_grec生成报告记录并由mld_sendpack发出，按MLDv1/v2模式选择记录格式。
 // 名称：mld_send_report
 // 地址：0xc06b23bc
 // 组件：Linux

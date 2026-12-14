@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_request_can_send_now 的调用。
+// 功能：启用 AVRCP 事件通知：检查该事件尚未挂起/已启用后置位通知位并请求发送注册命令。
 // 名称：lib_avctp_controller_enable_notification
 // 地址：0x64f54
 // 组件：libbt-ipc.so

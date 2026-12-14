@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、snprintf 的调用。
+// 功能：实现 forwardNetLinkPorts：处理相关业务逻辑；调用 CarbitECSDK::NetLinkManager::forwardNetLinkPorts、ecLog、snprintf、strlen、std::__cxx11::string::_M_create，使用字符串 "DEBUG"，并访问全局量 LAB_00131d7c，根据条件分支处理。
 // 名称：forwardNetLinkPorts
 // 地址：0x131b94
 // 组件：libECSDK.so

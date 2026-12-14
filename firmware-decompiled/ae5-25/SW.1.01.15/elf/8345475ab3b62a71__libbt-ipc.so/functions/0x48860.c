@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avbp_ct_init、MessageSendLater 的调用。
+// 功能：切换 AVRCP 浏览状态：更新状态字段、取消/投递超时消息并调用 lib_avbp_ct_init。
 // 名称：browsing_set_state
 // 地址：0x48860
 // 组件：libbt-ipc.so

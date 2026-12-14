@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_msecs、__msecs_to_jiffies 的调用。
+// 功能：毫秒与 jiffies 转换：读时 jiffies_to_msecs，写时 __msecs_to_jiffies，返回值表示是否越界。
 // 名称：do_proc_dointvec_ms_jiffies_conv
 // 地址：0xc0422928
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_create_cert、X509_alias_get0 的调用。
+// 功能：实现 PKCS12_add_cert：设置、写入或发送数据；调用 PKCS12_SAFEBAG_create_cert、X509_alias_get0、PKCS12_add_friendlyname_utf8、X509_keyid_get0、PKCS12_add_localkeyid，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_add_cert
 // 地址：0x12a16c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取模块当前公共蓝牙地址（BD_ADDR），复制 HCI 栈上下文 +0x30 的 6 字节。
 // 名称：lib_gap_local_bd_addr
 // 地址：0x56e4c
 // 组件：libbt-ipc.so

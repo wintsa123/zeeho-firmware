@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strdup 的调用。
+// 功能：实现 __loc_ntoa：处理相关业务逻辑；调用 builtin_strncpy、FUN_0001262c、strdup、sprintf、free，使用字符串 "; error: unknown LOC RR version"，并访问全局量 DAT_0002c1e8，根据条件分支处理。
 // 名称：__loc_ntoa
 // 地址：0x13758
 // 组件：libresolv-2.30.so

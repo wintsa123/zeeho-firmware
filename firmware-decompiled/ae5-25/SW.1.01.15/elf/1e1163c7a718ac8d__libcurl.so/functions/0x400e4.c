@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、memchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memmove、memchr、FUN_0003bd58、FUN_00020dc4、FUN_0002b87c，使用字符串 "Write callback asked for PAUSE when not suppo…"，并访问全局量 LAB_0004010a，根据条件分支处理。
 // 名称：FUN_000400e4
 // 地址：0x400e4
 // 组件：libcurl.so

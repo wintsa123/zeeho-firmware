@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_key_right 中可见启动定时器。
+// 功能：BaseWidget::app_key_right：右键按下处理；启动 this+0x94 与 this+0xa8 两个 QTimer（长按/连发计时），并输出带时间戳的 [BaseWidget] ... app_key_right 调试日志。
 // 名称：app_key_right
 // 地址：0xfccf0
 // 组件：libdashclustoractivity.so

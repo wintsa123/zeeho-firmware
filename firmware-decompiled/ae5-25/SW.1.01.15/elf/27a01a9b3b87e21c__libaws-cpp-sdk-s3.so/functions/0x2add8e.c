@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：内部函数：设置、写入或发送数据；调用 std::_Function_base::_Function_base、FUN_002ae40c、FUN_002ae422、FUN_002ae438，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_002add8e
 // 地址：0x2add8e
 // 组件：libaws-cpp-sdk-s3.so

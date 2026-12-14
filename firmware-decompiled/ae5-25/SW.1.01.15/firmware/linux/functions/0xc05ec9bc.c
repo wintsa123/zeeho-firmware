@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的读取路径（i2c_smbus_read_i2c_block_data_or_emulated），调用 i2c_smbus_read_i2c_block_data、i2c_smbus_read_word_data、i2c_smbus_read_byte_data。
+// 功能：读取 I2C 块数据的兼容封装：适配器支持原生 I2C 块读时直接读取；否则先读首字节，再按字事务拼接剩余数据。
 // 名称：i2c_smbus_read_i2c_block_data_or_emulated
 // 地址：0xc05ec9bc
 // 组件：Linux

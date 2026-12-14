@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetQueryStringParameters_abi_cxx11_、SUB41 的调用。
+// 功能：读取查询参数并按键值排序和编码规则重写查询串，生成规范化 query string
 // 名称：CanonicalizeQueryString
 // 地址：0x323f3c
 // 组件：libaws-cpp-sdk-core.so

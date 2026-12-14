@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、std::random_device::random_device 的调用。
+// 功能：UUID 伪随机源惰性初始化：首次以 random_device 生成全局种子构造 mt19937_64，并在互斥锁下用当前线程 id 的哈希重新播种线程局部引擎。
 // 名称：FUN_0034e27c
 // 地址：0x34e27c
 // 组件：libaws-cpp-sdk-core.so

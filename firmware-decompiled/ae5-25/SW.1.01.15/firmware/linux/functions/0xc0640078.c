@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_ns_capable、nla_parse 的调用。
+// 功能：处理 RTM_NEWQDISC：检查 CAP_NET_ADMIN，解析属性并按 ifindex 找设备；根据 tcm_parent/tcm_handle 定位或新建 qdisc，校验 kind/flags/handle 与循环挂接，处理已有 qdisc 的 stab/estimator 更新或通过 qdisc_create 创建新 qdisc，最后调用 qdisc_graft 完成替换；过程中遇 -EAGAIN 重新解析（模块加载后重试）。
 // 名称：tc_modify_qdisc
 // 地址：0xc0640078
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1[2] 分派处理分支。
+// 功能：实现 _gfortran_unpack0：处理相关业务逻辑；调用 FUN_000a23d8、FUN_0006d008、FUN_0006d4b4、FUN_0006d960、FUN_0006de24，操作全局量 DAT_000c49cc、LAB_000a26c4，按多分支选择处理路径，读写参数对象字段。
 // 名称：_gfortran_unpack0
 // 地址：0xa2624
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_fragment_constprop_0、skb_gso_validate_mtu 的调用。
+// 功能：IPv4 输出完成路径：处理 GSO/TSO 报文分段，控制 MTU 与分片，最终交给 ip_finish_output2 发送到链路层。
 // 名称：ip_finish_output
 // 地址：0xc06564b0
 // 组件：Linux

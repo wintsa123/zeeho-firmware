@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLatin1_helper、QByteArray::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toLatin1_helper、FUN_00022f3c、FUN_00022ea8、QByteArray::append、FUN_00034b94，使用字符串 "org.freedesktop.DBus.Method.NoReply"，并访问全局量 LAB_00034f22，根据条件分支处理。
 // 名称：FUN_00034ef4
 // 地址：0x34ef4
 // 组件：libQt5DBus.so.5.3.2

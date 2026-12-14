@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d402d6、FUN_ram_02d31168，使用字符串 "assertion failed: _k>0"，并访问全局量 PTR_DAT_ram_02e8c0a4_ram_02e8c068，根据条件分支处理。
 // 名称：FUN_ram_02d45d9e
 // 地址：0x2d45d9e
 // 组件：eCos

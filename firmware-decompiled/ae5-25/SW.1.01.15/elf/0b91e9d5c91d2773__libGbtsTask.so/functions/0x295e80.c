@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrHciInitScoHandle：解析输入并执行相应处理流程；调用 CsrPmemFree，操作全局量 DAT_00485c18，包含循环遍历。
 // 名称：CsrHciInitScoHandle
 // 地址：0x295e80
 // 组件：libGbtsTask.so

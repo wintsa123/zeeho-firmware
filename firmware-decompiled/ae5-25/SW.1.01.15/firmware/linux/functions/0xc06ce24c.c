@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实时互斥锁快速加锁(rt_mutex_lock)：原子 CAS 判断 owner==0 并写入当前任务，成功直接返回；否则调用 rt_mutex_slowlock 以 TASK_UNINTERRUPTIBLE(2)、无超时模式阻塞等待。
 // 名称：rt_mutex_lock
 // 地址：0xc06ce24c
 // 组件：Linux

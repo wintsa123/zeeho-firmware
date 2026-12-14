@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8codepoint、utf8codepointsize 的调用。
+// 功能：实现 utf8ncasecmp：处理相关业务逻辑；调用 utf8codepoint、utf8codepointsize、utf8lwrcodepoint、utf8uprcodepoint，操作全局量 LAB_0014379c、LAB_0014378c，根据条件分支处理，包含循环遍历。
 // 名称：utf8ncasecmp
 // 地址：0x1436d8
 // 组件：libECSDK.so

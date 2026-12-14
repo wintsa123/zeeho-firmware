@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Get2DEngine、gco2D_GetBrushCache 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL_Get2DEngine、gco2D_GetBrushCache、FUN_00018b7c、gcoBRUSH_CACHE_GetBrushID、gcoBRUSH_CACHE_GetBrush，操作全局量 DAT_000554f4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00018ccc
 // 地址：0x18ccc
 // 组件：libGAL.so

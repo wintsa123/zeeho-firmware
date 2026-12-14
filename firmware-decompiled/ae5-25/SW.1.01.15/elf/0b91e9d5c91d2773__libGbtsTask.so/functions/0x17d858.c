@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、getUsedHfConnections 的调用。
+// 功能：实现 CsrBtHfSdcSelectServiceHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、getUsedHfConnections、CsrBtUtilSdrGetServiceUuid32AndResult、ap_is_log_enable、getUsedHsConnections，使用字符串 "%04X%02X%06X"，并访问全局量 LAB_0017d8a6，根据条件分支处理。
 // 名称：CsrBtHfSdcSelectServiceHandler
 // 地址：0x17d858
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_write_fn 的调用。
+// 功能：实现 png_create_write_struct_2：初始化、分配或创建对象并建立所需关联；调用 FUN_42054e1c、png_set_write_fn，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：png_create_write_struct_2
 // 地址：0x42066ed8
 // 组件：libpng16.so.16.37.0

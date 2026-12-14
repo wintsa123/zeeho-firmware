@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0008a950、FUN_00069afc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008a950、FUN_00069afc、FUN_00069ae4，使用字符串 "\r Entering %s mode\r Escape character is \'^…"，并访问全局量 DAT_000d922c，根据条件分支处理。
 // 名称：FUN_00069b14
 // 地址：0x69b14
 // 组件：busybox

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::MakeHttpRequest、AWSClient::DoesResponseGenerateError 的调用。
+// 功能：JSON 事件流请求实现：构造请求并经 AttemptExhaustively 发送，返回可逐事件读取的响应流结果。
 // 名称：MakeEventStreamRequest
 // 地址：0x39cc58
 // 组件：libaws-cpp-sdk-core.so

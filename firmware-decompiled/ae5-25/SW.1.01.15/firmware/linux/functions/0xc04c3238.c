@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、arch_vma_name 的调用。
+// 功能：show_map_vma.constprop.0：格式化 /proc/pid/maps 单行；输出地址范围、rwxps 权限位（由 vm_flags 拼字符）、文件偏移、设备号、inode，再对文件映射用 seq_file_path 输出路径，匿名 VMA 用 arch_vma_name 或 [heap]/[stack]/[vdso] 名称。
 // 名称：show_map_vma.constprop.0
 // 地址：0xc04c3238
 // 组件：Linux

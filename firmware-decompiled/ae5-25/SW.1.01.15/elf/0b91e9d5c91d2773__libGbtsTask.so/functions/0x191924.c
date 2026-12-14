@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtSdSearchInquiryStart 的调用。
+// 功能：实现 CsrBtSdSearchInquiryIntervalTimeout：执行同步、等待或加解锁操作；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtSdSearchInquiryStart、CsrSchedTimerCancel，使用字符串 "*********************************************…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdSearchInquiryIntervalTimeout
 // 地址：0x191924
 // 组件：libGbtsTask.so

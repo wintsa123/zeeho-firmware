@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getauxval 的调用。
+// 功能：读取进程辅助向量：用 getauxval 获取 AT_HWCAP(0x10) 与 AT_HWCAP2(0x1a) 并保存到全局变量，同时标记已初始化。
 // 名称：FUN_00559f20
 // 地址：0x559f20
 // 组件：libaws-cpp-sdk-core.so

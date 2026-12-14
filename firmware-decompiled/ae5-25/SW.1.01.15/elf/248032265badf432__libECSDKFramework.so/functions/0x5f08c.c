@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、ecLog 的调用。
+// 功能：ECSDKFrameworkImpl::start，启动已初始化的框架并拉起事件线程。
 // 名称：start
 // 地址：0x5f08c
 // 组件：libECSDKFramework.so

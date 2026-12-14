@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *psVar5 分派处理分支。
+// 功能：按 POSIX ACL 判定访问权限：遍历条目（8 字节，e_tag/e_perm/e_id），USER_OBJ(1) 用 cred 的 fsuid 与 inode uid 比较，匹配则按 mask&0x87&~e_perm==0 判允许否则 -EACCES；NAMED_USER(2) 继续匹配 uid；GROUP_OBJ(4) 用 in_group_p(inode gid) 匹配；NAMED_GROUP(8) 用 in_group_p(e_id) 匹配；MASK(0x10) 记录并用于组权限检查；匹配到的组权限不足时置 denied 继续查找其他组条目；OTHER(0x20) 在无 denied 时按自身 perm 判定；找到匹配且权限足够返回 0，权限不足返回 -EACCES(0xfffffff3)，未找到合法条目返回 -EINVAL(0xfffffffb)
 // 名称：posix_acl_permission
 // 地址：0xc04c2540
 // 组件：Linux

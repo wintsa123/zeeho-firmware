@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、QImage 的调用。
+// 功能：实现 unlockAlphaMapForGlyph：执行同步、等待或加解锁操作；调用 QFontEngine::unlockAlphaMapForGlyph、QImage::QImage、QImage::~QImage，读写参数对象字段，返回处理结果。
 // 名称：unlockAlphaMapForGlyph
 // 地址：0x41b0ca9a
 // 组件：libQt5Gui.so.5.3.2

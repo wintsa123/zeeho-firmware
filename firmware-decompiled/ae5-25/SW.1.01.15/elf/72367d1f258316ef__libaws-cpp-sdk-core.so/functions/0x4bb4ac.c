@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：使用 libcrypto 实现 TLS P_hash 伪随机函数；失败返回 -1。
 // 名称：FUN_004bb4ac
 // 地址：0x4bb4ac
 // 组件：libaws-cpp-sdk-core.so

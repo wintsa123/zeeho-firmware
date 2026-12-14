@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：状态 6：在 chunk 数据后追加 CRLF，写完后记录 "Chunk complete"、完成销毁当前块并回到状态 3 等下一块
 // 名称：FUN_00431630
 // 地址：0x431630
 // 组件：libaws-cpp-sdk-core.so

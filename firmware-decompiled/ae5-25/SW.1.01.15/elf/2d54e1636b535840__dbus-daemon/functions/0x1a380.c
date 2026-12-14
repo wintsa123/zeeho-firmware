@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、inotify_rm_watch 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002fb48、strcmp、inotify_rm_watch、FUN_000305a8、inotify_add_watch，使用字符串 "Cannot setup inotify for \'%s\'; error \'%s\'…"，并访问全局量 DAT_000593a8，根据条件分支处理。
 // 名称：FUN_0001a380
 // 地址：0x1a380
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobj_ns_current_may_mount、kobj_ns_grab_current 的调用。
+// 功能：挂载 sysfs：非内核挂载时检查当前用户命名空间挂载许可，kobj_ns_grab_current 获取标签后 kernfs_mount_ns，成功则标记超级块 userns 可见，失败释放标签。
 // 名称：sysfs_mount
 // 地址：0xc04cedc8
 // 组件：Linux

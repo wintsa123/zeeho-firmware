@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_max_write_same_sectors 的调用。
+// 功能：配置 WRITE SAME 能力：依据设备 scsi_level、write_same 能力和保护类型设置 max_write_same_sectors 队列限制，不支持时清零能力标志。
 // 名称：sd_config_write_same
 // 地址：0xc059fb2c
 // 组件：Linux

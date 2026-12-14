@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、device_initialize 的调用。
+// 功能：分配并初始化 input_dev：从缓存分配结构，初始化 device、mutex、定时器，设置 inputN 名称并增加模块引用。
 // 名称：input_allocate_device
 // 地址：0xc05e5228
 // 组件：Linux

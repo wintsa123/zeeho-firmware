@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 FILE_MP3_GetID3Info_EXT：查询、读取或获取所需数据；调用 BpFilePlayer::FILE_MP3_GetID3Info_EXT、android::Parcel::Parcel、memset、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：FILE_MP3_GetID3Info_EXT
 // 地址：0x29c1c
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：事件循环 future 回调任务完成：调用回调后释放任务包装
 // 名称：FUN_0045a608
 // 地址：0x45a608
 // 组件：libaws-cpp-sdk-core.so

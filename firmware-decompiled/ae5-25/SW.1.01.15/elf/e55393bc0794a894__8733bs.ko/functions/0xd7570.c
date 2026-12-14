@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_memory_set 的调用。
+// 功能：实现 phydm_ra_offline：处理相关业务逻辑；调用 printk、odm_memory_set、phydm_ra_h2c，使用字符串 "%s%sRTW: [PHYDM] [Warning] %s invalid STA "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_ra_offline
 // 地址：0xd7570
 // 组件：8733bs.ko

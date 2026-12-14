@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock 的调用。
+// 功能：锁定模块参数：调用 mutex_lock 对模块的 param_lock 加锁，保护参数读写并发。
 // 名称：kernel_param_lock
 // 地址：0xc042ee58
 // 组件：Linux

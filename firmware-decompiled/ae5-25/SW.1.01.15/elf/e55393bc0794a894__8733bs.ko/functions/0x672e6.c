@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_alloc_skb 的调用。
+// 功能：实现 _rtw_skb_alloc：初始化、分配或创建对象并建立所需关联；调用 __netdev_alloc_skb，根据条件分支处理。
 // 名称：_rtw_skb_alloc
 // 地址：0x672e6
 // 组件：8733bs.ko

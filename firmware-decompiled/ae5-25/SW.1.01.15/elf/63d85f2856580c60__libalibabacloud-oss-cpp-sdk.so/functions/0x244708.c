@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 _M_transform：转换、编码或序列化数据；调用 allocator、std::__cxx11::string::string、std::__cxx11::string::begin、std::__cxx11::string::end、transform<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>。
 // 名称：_M_transform
 // 地址：0x244708
 // 组件：libalibabacloud-oss-cpp-sdk.so

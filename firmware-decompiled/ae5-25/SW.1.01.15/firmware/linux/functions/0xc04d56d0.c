@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_inode、get_next_ino 的调用。
+// 功能：创建 ramfs inode：new_inode 分配后设置 inode 号、操作表与模式权限，按类型初始化（目录链接数、字符/块/管道/FIFO 设备）。
 // 名称：ramfs_get_inode
 // 地址：0xc04d56d0
 // 组件：Linux

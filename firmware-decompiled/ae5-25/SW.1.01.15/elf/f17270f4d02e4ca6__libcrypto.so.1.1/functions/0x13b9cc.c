@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_clear_free、CRYPTO_zalloc 的调用。
+// 功能：实现 RSA_padding_check_PKCS1_type_2：检查条件或比较数据并返回判断结果；调用 CRYPTO_clear_free、CRYPTO_zalloc、ERR_put_error、memcpy，使用字符串 "crypto/rsa/rsa_pk1.c"，根据条件分支处理，包含循环遍历。
 // 名称：RSA_padding_check_PKCS1_type_2
 // 地址：0x13b9cc
 // 组件：libcrypto.so.1.1

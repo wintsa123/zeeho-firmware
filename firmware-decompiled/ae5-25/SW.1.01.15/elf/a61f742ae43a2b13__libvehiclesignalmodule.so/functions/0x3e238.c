@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：请求取消传输：记录取消日志并使用内存屏障把 TransferHandle 的 +0x1f0 取消标志置 1。
 // 名称：Cancel
 // 地址：0x3e238
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsm_16bit_run 的调用。
+// 功能：实现 SDC_Close_Search_Request：查询、读取或获取所需数据；调用 fsm_16bit_run、__stack_chk_fail，操作全局量 DAT_0047f339、DAT_0047f33c，根据条件分支处理。
 // 名称：SDC_Close_Search_Request
 // 地址：0x255ff8
 // 组件：libGbtsTask.so

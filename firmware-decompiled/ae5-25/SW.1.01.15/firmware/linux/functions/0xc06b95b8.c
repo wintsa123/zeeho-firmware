@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_datagram_recv_common_ctl、ip6_datagram_recv_specific_ctl 的调用。
+// 功能：IPv6数据报recvmsg控制信息输出入口：依次调用ip6_datagram_recv_common_ctl与ip6_datagram_recv_specific_ctl。
 // 名称：ip6_datagram_recv_ctl
 // 地址：0xc06b95b8
 // 组件：Linux

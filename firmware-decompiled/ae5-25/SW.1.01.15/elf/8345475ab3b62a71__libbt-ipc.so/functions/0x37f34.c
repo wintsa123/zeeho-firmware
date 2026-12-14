@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：建立 BLE GATT 连接：将目标蓝牙地址转字符串并发送 AT+LECONN=<地址>,0。
 // 名称：BleGattMgr_Connect
 // 地址：0x37f34
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、physicalSize 的调用。
+// 功能：实现 physicalDotsPerInch：处理相关业务逻辑；调用 QScreen::physicalDotsPerInch、size、physicalSize、VectorSignedToFloat，返回处理结果。
 // 名称：physicalDotsPerInch
 // 地址：0x41aee400
 // 组件：libQt5Gui.so.5.3.2

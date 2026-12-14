@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 consume_skb 的调用。
+// 功能：复位并复用 NAPI 的接收 skb：pfmemalloc 标记的 skb 直接 consume_skb 丢弃，否则拉掉线性数据、调整 headroom、清空 frag_list 与 GSO 字段后挂回 napi->skb 供下次接收。
 // 名称：napi_reuse_skb
 // 地址：0xc0624f48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ctr_drbg_reseed、mbedtls_aes_crypt_ecb 的调用。
+// 功能：实现 mbedtls_ctr_drbg_random_with_add：设置、写入或发送数据；调用 mbedtls_ctr_drbg_reseed、FUN_00020bd0、FUN_00020d4c、mbedtls_aes_crypt_ecb、memcpy，操作全局量 LAB_00020f72，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_ctr_drbg_random_with_add
 // 地址：0x20f28
 // 组件：libaiot.so

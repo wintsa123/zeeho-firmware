@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00023ba0、FUN_00036e18。
+// 功能：实现 curl_mvaprintf：处理相关业务逻辑；调用 FUN_00023ba0、FUN_00036e18、FUN_00023bac、FUN_00023c74、FUN_00023c6c，操作全局量 DAT_0007587c、DAT_00061b48，根据条件分支处理，返回处理结果。
 // 名称：curl_mvaprintf
 // 地址：0x37f6c
 // 组件：libcurl.so

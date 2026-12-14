@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusError::name、QDBusError::message 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusError::name、QDBusError::message、QDBusMessage::createError、FUN_00022f08，返回处理结果。
 // 名称：FUN_0002acf8
 // 地址：0x2acf8
 // 组件：libQt5DBus.so.5.3.2

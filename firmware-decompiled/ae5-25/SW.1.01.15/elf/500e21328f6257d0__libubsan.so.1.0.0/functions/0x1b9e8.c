@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_000c2a94 的操作。
+// 功能：实现 __sanitizer_cov_trace_pc_guard_init：输出日志或调试信息；调用 FUN_00018e14、FUN_0002a528、FUN_000212fc、FUN_0001ddd8、IsPowerOfTwo，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_000c2a94，根据条件分支处理。
 // 名称：__sanitizer_cov_trace_pc_guard_init
 // 地址：0x1b9e8
 // 组件：libubsan.so.1.0.0

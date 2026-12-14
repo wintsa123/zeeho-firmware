@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、SBORROW4 的调用。
+// 功能：实现 __aeabi_fdiv：处理相关业务逻辑；调用 SCARRY4、SBORROW4，操作全局量 LAB_420d0e6e、LAB_420d0e24，根据条件分支处理，包含循环遍历。
 // 名称：__aeabi_fdiv
 // 地址：0x420d0e78
 // 组件：libgcc_s.so.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：析构 vector<string> 从 pos 到 finish 的元素，并把 finish 指针更新为 pos，从而缩短容器。
 // 名称：_M_erase_at_end
 // 地址：0xcd2b0
 // 组件：libtesting-resources.so

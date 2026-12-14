@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_nlink 的调用。
+// 功能：把下层 inode 的全部属性复制到上层 inode：依次拷贝 i_mode(0x0 两字节)、i_uid/i_gid、i_rdev? 、i_size、i_atime/i_mtime/i_ctime 时间戳以及 i_blocks，最后用 set_nlink 设置链接数。
 // 名称：fsstack_copy_attr_all
 // 地址：0xc04ae704
 // 组件：Linux

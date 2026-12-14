@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、memcpy 的调用。
+// 功能：实现 nl80211_set_qos_map：设置、写入或发送数据；调用 kmem_cache_alloc、memcpy、kfree、mutex_lock、mutex_unlock，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：nl80211_set_qos_map
 // 地址：0x1deec
 // 组件：cfg80211.ko

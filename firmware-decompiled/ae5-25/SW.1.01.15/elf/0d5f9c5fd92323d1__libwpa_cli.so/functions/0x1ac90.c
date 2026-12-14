@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access 的调用。
+// 功能：实现 os_file_exists：处理相关业务逻辑；调用 access，返回处理结果。
 // 名称：os_file_exists
 // 地址：0x1ac90
 // 组件：libwpa_cli.so

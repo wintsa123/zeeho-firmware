@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、lineTo 的调用。
+// 功能：实现 arcTo：处理相关业务逻辑；调用 QPainterPath::arcTo、FUN_41b8f290、FUN_41b930aa、FUN_41b93282、detach，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：arcTo
 // 地址：0x41b90f5e
 // 组件：libQt5Gui.so.5.3.2

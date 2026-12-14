@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse 的调用。
+// 功能：实现 BN_clear：清理、释放相关资源或注销对象；调用 OPENSSL_cleanse，根据条件分支处理。
 // 名称：BN_clear
 // 地址：0x1c138c
 // 组件：libECSDK.so

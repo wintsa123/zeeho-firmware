@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_5 偏移 8 处的操作。
+// 功能：实现 do_put：设置、写入或发送数据；调用 operator、memset、_M_insert_int<long>，操作全局量 LAB_41cf68b8、LAB_41cf6848，根据条件分支处理，读写参数对象字段。
 // 名称：do_put
 // 地址：0x41cf6804
 // 组件：libstdc++.so.6.0.28

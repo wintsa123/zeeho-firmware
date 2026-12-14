@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_log_domain_log、direct_gettid 的调用。
+// 功能：实现 direct_trap：处理相关业务逻辑；调用 direct_log_domain_log、direct_gettid、sigqueue、tgkill、s，使用字符串 "direct_trap"，并访问全局量 PTR_s_Direct_Trap_000354c8。
 // 名称：direct_trap
 // 地址：0x200a8
 // 组件：libdirect-1.6.so.0.3.0

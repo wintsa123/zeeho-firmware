@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mount_pseudo_xattr 的调用。
+// 功能：挂载 aio 伪文件系统：调用 mount_pseudo_xattr 以类型名 DAT_c075698c 和 aio 文件系统类型创建伪挂载（mount_flags 0xa10a10a1）；成功时把返回的根对象 flags（+0x38）置位 0x2
 // 名称：aio_mount
 // 地址：0xc04bcb50
 // 组件：Linux

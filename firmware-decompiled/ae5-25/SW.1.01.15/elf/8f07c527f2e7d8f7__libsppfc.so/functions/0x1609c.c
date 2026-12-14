@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 Stop_Animation_Logo：清理、释放相关资源或注销对象；调用 spplfctrl::SPPlatformControlImpl::Stop_Animation_Logo、__android_log_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 // 名称：Stop_Animation_Logo
 // 地址：0x1609c
 // 组件：libsppfc.so

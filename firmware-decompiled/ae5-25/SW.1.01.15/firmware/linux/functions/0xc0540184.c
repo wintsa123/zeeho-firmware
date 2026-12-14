@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：创建通用分配池：用 kmem_cache_alloc 分配 gen_pool 结构，初始化自旋锁与 chunks 链表，默认分配算法为 gen_pool_first_fit，失败返回 NULL。
 // 名称：gen_pool_create
 // 地址：0xc0540184
 // 组件：Linux

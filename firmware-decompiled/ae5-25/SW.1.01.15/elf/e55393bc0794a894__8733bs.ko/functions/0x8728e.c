@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTW_GET_SCAN_BAND_SKIP、printk 的调用。
+// 功能：实现 proc_get_skip_band：查询、读取或获取所需数据；调用 RTW_GET_SCAN_BAND_SKIP、printk、seq_printf，使用字符串 "%s%sRTW: bandskip:0x%02x "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_skip_band
 // 地址：0x8728e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 aws_host_address 区间异常安全搬到未初始化存储：用 move_if_noexcept 遍历并返回目标尾。
 // 名称：__uninitialized_move_if_noexcept_a<aws_host_address*,aws_host_address*,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3fecfc
 // 组件：libaws-cpp-sdk-core.so

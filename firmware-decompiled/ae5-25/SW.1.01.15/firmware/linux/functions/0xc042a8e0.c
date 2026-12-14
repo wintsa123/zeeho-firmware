@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：为 flush_workqueue 准备各 pwq：遍历工作队列的 pwq 链表，设置 flush 颜色、统计待完成工作并返回是否已有刷新在进行，必要时 complete 唤醒。
 // 名称：flush_workqueue_prep_pwqs
 // 地址：0xc042a8e0
 // 组件：Linux

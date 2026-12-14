@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FilterRule 的调用。
+// 功能：实现 _Destroy<Aws::S3::Model::FilterRule>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::FilterRule>、Aws::S3::Model::FilterRule::~FilterRule，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::FilterRule>
 // 地址：0x2f7bb6
 // 组件：libaws-cpp-sdk-s3.so

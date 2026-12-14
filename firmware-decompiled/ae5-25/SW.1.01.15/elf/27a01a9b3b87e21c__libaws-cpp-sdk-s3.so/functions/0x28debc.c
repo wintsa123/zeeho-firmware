@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Function_base::_Function_base、FUN_0029667c、FUN_00296692、FUN_002966a8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0028debc
 // 地址：0x28debc
 // 组件：libaws-cpp-sdk-s3.so

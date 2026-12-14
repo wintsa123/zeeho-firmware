@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：QMapNode<QString,QMap<QString,QVariant>>::copy：深拷贝键为 QString、值为嵌套 QMap 的节点，递归复制子树并修正父指针与颜色位。
 // 名称：copy
 // 地址：0x41f99190
 // 组件：libappframework.so.1.0.0

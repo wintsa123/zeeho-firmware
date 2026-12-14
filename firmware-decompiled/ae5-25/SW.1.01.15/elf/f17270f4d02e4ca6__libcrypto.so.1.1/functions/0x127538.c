@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_secure_clear_free、PEM_read_bio_ex 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_secure_clear_free、PEM_read_bio_ex、ERR_peek_error、ERR_add_error_data、strcmp，使用字符串 "crypto/pem/pem_lib.c"，并访问全局量 LAB_00127582，根据条件分支处理。
 // 名称：FUN_00127538
 // 地址：0x127538
 // 组件：libcrypto.so.1.1

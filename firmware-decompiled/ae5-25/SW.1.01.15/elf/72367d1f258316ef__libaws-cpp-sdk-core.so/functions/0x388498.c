@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::Value 的调用。
+// 功能：定位元素首个子节点并确认其为文本节点，随后用 XMLUtil::ToInt 解析文本；无文本节点返回 19，解析失败返回 18，成功为 0。
 // 名称：QueryIntText
 // 地址：0x388498
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、Json::Value::Value 的调用。
+// 功能：实现 uploadNetLinkServiceInfo：处理相关业务逻辑；调用 CarbitECSDK::C2PService::uploadNetLinkServiceInfo、pthread_mutex_lock、std::__throw_system_error、Json::Value::Value、Json::Value::~Value，使用字符串 "state"，并访问全局量 DAT_0029ecec，根据条件分支处理。
 // 名称：uploadNetLinkServiceInfo
 // 地址：0x1065c8
 // 组件：libECSDK.so

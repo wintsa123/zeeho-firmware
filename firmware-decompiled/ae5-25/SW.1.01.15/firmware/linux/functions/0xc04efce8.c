@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、iget_locked 的调用。
+// 功能：按 inode 号获取 YAFFS VFS inode：iget_locked 分配或取回 inode，若为新 inode 则持全局锁 yaffs_find_by_number 找对象并 yaffs_fill_inode_from_obj 填充，最后 unlock_new_inode。
 // 名称：yaffs_iget
 // 地址：0xc04efce8
 // 组件：Linux

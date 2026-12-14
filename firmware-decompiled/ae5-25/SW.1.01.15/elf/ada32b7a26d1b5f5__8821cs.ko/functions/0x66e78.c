@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、aes_ctr_encrypt 的调用。
+// 功能：实现 aes_siv_decrypt：处理相关业务逻辑；调用 _rtw_memcpy、aes_ctr_encrypt、FUN_00066c10、os_memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：aes_siv_decrypt
 // 地址：0x66e78
 // 组件：8821cs.ko

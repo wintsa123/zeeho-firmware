@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapNodeBase::previousNode、QMapDataBase::createNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4150ac72、QMapNodeBase::previousNode、FUN_4150af72、QMapDataBase::createNode、FUN_41509fd4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4150b018
 // 地址：0x4150b018
 // 组件：libQt5Core.so.5.3.2

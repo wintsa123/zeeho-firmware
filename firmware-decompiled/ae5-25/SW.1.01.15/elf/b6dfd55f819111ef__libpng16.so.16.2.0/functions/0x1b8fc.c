@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_read_info、png_error 的调用。
+// 功能：实现 png_read_png：查询、读取或获取所需数据；调用 png_read_info、png_error、png_set_scale_16、png_set_strip_16、png_set_strip_alpha，使用字符串 "Image is too high to process with png_read_pn…"，根据条件分支处理，包含循环遍历。
 // 名称：png_read_png
 // 地址：0x1b8fc
 // 组件：libpng16.so.16.2.0

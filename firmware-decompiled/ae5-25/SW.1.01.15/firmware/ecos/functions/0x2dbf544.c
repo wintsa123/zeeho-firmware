@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x3e0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02dbe9d8、FUN_ram_02d7f378、FUN_ram_02e446b4、FUN_ram_02d83210，使用字符串 "[PE][PE]: AVD Open Fail "，并访问全局量 PTR_FUN_ram_02de8c02_ram_02ea6dd8，根据条件分支处理。
 // 名称：FUN_ram_02dbf544
 // 地址：0x2dbf544
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_filp_open、HintPreloadData 的调用。
+// 功能：打开待执行文件 do_open_execat：校验 flags（O_CLOEXEC/O_NOFOLLOW/O_PATH 组合），do_filp_open 打开，非普通文件拒绝并处理 deny_write_access
 // 名称：do_open_execat
 // 地址：0xc049611c
 // 组件：Linux

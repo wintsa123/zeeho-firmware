@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：实现 _nss_files_parse_sgent：解析输入并执行相应处理流程；调用 strlen、strchr、coprocessor_movefromRt，操作全局量 LAB_41e0d3f8、LAB_41e0d43a，根据条件分支处理，包含循环遍历。
 // 名称：_nss_files_parse_sgent
 // 地址：0x41e0d26c
 // 组件：libc-2.30.so

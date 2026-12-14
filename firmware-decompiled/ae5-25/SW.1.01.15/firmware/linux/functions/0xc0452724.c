@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：以原子读改写方式将模块引用计数（+0x164）加一，不判断模块当前是否可用。
 // 名称：__module_get
 // 地址：0xc0452724
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock 的调用。
+// 功能：实现 CRYPTO_secure_actual_size：检查条件或比较数据并返回判断结果；调用 CRYPTO_THREAD_write_lock、FUN_00116c60、CRYPTO_THREAD_unlock，操作全局量 DAT_001de17c，返回处理结果。
 // 名称：CRYPTO_secure_actual_size
 // 地址：0x11788c
 // 组件：libcrypto.so.1.1

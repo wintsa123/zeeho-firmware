@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 curl_formadd：处理相关业务逻辑；调用 FUN_000368b0、strlen、FUN_00046638，使用字符串 "application/octet-stream"，并访问全局量 DAT_00075880，按多分支选择处理路径。
 // 名称：curl_formadd
 // 地址：0x259d0
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_parse_descriptor_item 的调用。
+// 功能：预扫描 HID 报告描述符：逐项解析并累计 Report Size/Count 等字段，更新解析器上下文中的报告 ID/位宽/字段状态。
 // 名称：FUN_00077d98
 // 地址：0x77d98
 // 组件：libbt-ipc.so

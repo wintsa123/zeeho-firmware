@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::QTextFormat 的调用。
+// 功能：实现 headerTextFormat：转换、编码或序列化数据；调用 QCalendarWidget::headerTextFormat、QTextFormat::QTextFormat，返回处理结果。
 // 名称：headerTextFormat
 // 地址：0x418c4f46
 // 组件：libQt5Widgets.so.5.3.2

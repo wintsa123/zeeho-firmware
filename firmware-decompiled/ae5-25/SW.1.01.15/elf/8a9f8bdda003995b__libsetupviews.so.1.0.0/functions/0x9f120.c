@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupNcmTest::clickedClient：先重置客户端按钮状态，再按按钮文本 C_UPD50/C_UPD100/C_TCP/C_STOP 分发调用 NCM 控制对象的虚方法（vtable+0xa4/+0xa8/+0xac/+0xa0），成功时清空日志框并读取 /var/ipt.log（最多 2000 字节）显示到日志框，失败时打印对应 ok/faile 提示；C_STOP 时清空显示。
 // 名称：clickedClient
 // 地址：0x9f120
 // 组件：libsetupviews.so.1.0.0

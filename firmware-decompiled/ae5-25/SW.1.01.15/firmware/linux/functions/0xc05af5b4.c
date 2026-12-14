@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_write），调用 nand_get_device、__memzero、nand_do_write_ops。
+// 功能：MTD 写入口：清零 OOB 参数后获取设备，调用 nand_do_write_ops 写入数据并返回写入字节数。
 // 名称：nand_write
 // 地址：0xc05af5b4
 // 组件：Linux

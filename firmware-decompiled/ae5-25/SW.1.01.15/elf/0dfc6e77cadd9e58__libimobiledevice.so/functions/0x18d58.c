@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、VectorSignedToFloat 的调用。
+// 功能：实现 string_format_size：转换、编码或序列化数据；调用 sprintf、VectorSignedToFloat、FUN_00024694、strdup，使用字符串 "%d Bytes"，并访问全局量 LAB_00018d8e，根据条件分支处理。
 // 名称：string_format_size
 // 地址：0x18d58
 // 组件：libimobiledevice.so

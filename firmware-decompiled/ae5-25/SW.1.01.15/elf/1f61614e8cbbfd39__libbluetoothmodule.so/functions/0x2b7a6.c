@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::data、QMessageLogger::debug 的调用。
+// 功能：注册 HID 描述符：取 QByteArray 数据指针和长度，调用底层 BTIMPL_RegHidDescriptor 并打印错误。
 // 名称：btRegHidDescriptor
 // 地址：0x2b7a6
 // 组件：libbluetoothmodule.so

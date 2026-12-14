@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::boundValues、QVariant 的调用。
+// 功能：实现 boundValues：处理相关业务逻辑；调用 QSqlQuery::boundValues、QSqlResult::boundValues、FUN_0001f3f2、FUN_0001f492、QVariant::~QVariant，操作全局量 LAB_0001eb04，根据条件分支处理，包含循环遍历。
 // 名称：boundValues
 // 地址：0x1eab8
 // 组件：libQt5Sql.so.5.3.2

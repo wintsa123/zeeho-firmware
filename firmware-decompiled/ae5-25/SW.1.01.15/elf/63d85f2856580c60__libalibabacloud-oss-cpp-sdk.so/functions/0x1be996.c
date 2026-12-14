@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::data、std::__cxx11::string::length 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::data、std::__cxx11::string::length、FUN_001be85c、FUN_001bbcec，根据条件分支处理，返回处理结果。
 // 名称：FUN_001be996
 // 地址：0x1be996
 // 组件：libalibabacloud-oss-cpp-sdk.so

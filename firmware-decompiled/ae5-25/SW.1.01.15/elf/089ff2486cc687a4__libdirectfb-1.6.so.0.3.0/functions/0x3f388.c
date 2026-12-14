@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IPalette_Real::SetEntries、DirectFB::IPalette_Requestor::SetEntries 的调用。
+// 功能：实现 CorePalette_SetEntries：设置、写入或发送数据；调用 DirectFB::IPalette_Real::SetEntries、DirectFB::IPalette_Requestor::SetEntries，操作全局量 PTR_SetEntries_000bda40、PTR_SetEntries_000bda24，根据条件分支处理，读写参数对象字段。
 // 名称：CorePalette_SetEntries
 // 地址：0x3f388
 // 组件：libdirectfb-1.6.so.0.3.0

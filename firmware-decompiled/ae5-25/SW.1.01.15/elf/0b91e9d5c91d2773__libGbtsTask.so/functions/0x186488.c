@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScCmSmRepairIndHandler、CsrBtScCancelAcceptBondIndHandler 的调用。
+// 功能：实现 CsrBtScCmPrimHandler：处理相关业务逻辑；调用 CsrBtScCmSmRepairIndHandler、CsrBtScCancelAcceptBondIndHandler、CsrBtCml2caCancelConnectAcceptReq_struct、CsrBtCmPutMessageDownstream、CsrSchedTimerSet，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScCmPrimHandler
 // 地址：0x186488
 // 组件：libGbtsTask.so

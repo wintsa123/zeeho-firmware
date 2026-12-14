@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrBtSppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、FUN_0017f8c0、CsrBtSppConnectedStateCmPortnegIndHandler、CsrBtSppInitStateSdsRegisterCfmHandler，操作全局量 PTR_CsrBtSppSaveMessage_004670f4、LAB_0017fd34，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtSppHandler
 // 地址：0x17fcdc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString 的调用。
+// 功能：QDebug 流式输出 char const*：以 UTF-8 转为临时 QString 写入文本流，随后释放临时对象并调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x41f986c0
 // 组件：libappframework.so.1.0.0

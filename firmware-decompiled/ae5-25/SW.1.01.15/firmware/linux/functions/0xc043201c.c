@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：减少 ucounts 引用计数：关中断原子递减，归零时从全局哈希表摘除并 kfree 结构。
 // 名称：put_ucounts
 // 地址：0xc043201c
 // 组件：Linux

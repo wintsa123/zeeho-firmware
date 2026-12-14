@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、rtw_get_stainfo 的调用。
+// 功能：实现 ap2sta_data_frame：处理相关业务逻辑；调用 _rtw_memcpy、rtw_get_stainfo、_rtw_memcmp、_rtw_get_passing_time_ms、_rtw_get_current_time，使用字符串 "%s%sRTW: issue_deauth to the ap=%02x:%02x:%02…"，并访问全局量 DAT_001c62cc，根据条件分支处理。
 // 名称：ap2sta_data_frame
 // 地址：0x4aaec
 // 组件：8733bs.ko

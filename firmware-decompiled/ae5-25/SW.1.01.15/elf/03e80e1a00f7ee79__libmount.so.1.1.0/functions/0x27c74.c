@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、__errno_location 的调用。
+// 功能：实现 mnt_context_set_target_ns：设置、写入或发送数据；调用 getpid、fprintf、FUN_000264f4、FUN_0002668c、__errno_location，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_context_set_target_ns
 // 地址：0x27c74
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextBlock::layout、QTextLayout::lineCount 的调用。
+// 功能：实现 blockLayout：处理相关业务逻辑；调用 QTextCursorPrivate::blockLayout、QTextBlock::layout、QTextLayout::lineCount，根据条件分支处理，返回处理结果。
 // 名称：blockLayout
 // 地址：0x41b3cf9c
 // 组件：libQt5Gui.so.5.3.2

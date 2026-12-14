@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 printk，使用字符串 "[BTCoex], turn off Leak-AP Rx Protection!! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0010eaf4
 // 地址：0x10eaf4
 // 组件：8733bs.ko

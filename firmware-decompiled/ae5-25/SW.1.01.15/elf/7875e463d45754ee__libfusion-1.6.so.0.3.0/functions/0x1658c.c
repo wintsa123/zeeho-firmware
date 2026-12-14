@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 fusion_hash_should_resize：检查条件或比较数据并返回判断结果；调用 SBORROW4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_hash_should_resize
 // 地址：0x1658c
 // 组件：libfusion-1.6.so.0.3.0

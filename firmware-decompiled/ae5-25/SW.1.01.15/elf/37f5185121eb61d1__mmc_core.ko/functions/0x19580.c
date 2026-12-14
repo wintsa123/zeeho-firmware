@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_claim_host、mmc_release_host 的调用。
+// 功能：实现 sdio_run_irqs：解析输入并执行相应处理流程；调用 __mmc_claim_host、FUN_00019494、mmc_release_host，读写参数对象字段。
 // 名称：sdio_run_irqs
 // 地址：0x19580
 // 组件：mmc_core.ko

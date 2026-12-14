@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 watchdog_dev_init、mutex_lock 的调用。
+// 功能：初始化看门狗设备层：先初始化 watchdog 设备核心，再持锁遍历看门狗设备链表逐个注册设备。
 // 名称：watchdog_init
 // 地址：0xc07ed024
 // 组件：Linux

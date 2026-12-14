@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、legitimize_path 的调用。
+// 功能：把 nameidata 从 RCU-walk 升级为普通 ref-walk：对当前 path 与栈中每一条 symlink link 调用 legitimize_path 将其引用化，失败则释放已持有引用并返回 -ECHILD。
 // 名称：unlazy_walk
 // 地址：0xc0498e5c
 // 组件：Linux

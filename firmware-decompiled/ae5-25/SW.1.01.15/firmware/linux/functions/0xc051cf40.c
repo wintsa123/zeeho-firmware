@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sysfs 设置队列随机性标志：解析布尔值，非零置位 QUEUE_FLAG_RANDOM，零时清除。
 // 名称：queue_store_random
 // 地址：0xc051cf40
 // 组件：Linux

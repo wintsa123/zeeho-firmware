@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、dbg_rtw_mfree 的调用。
+// 功能：实现 rtw_enable_hw_update_tsf_cmd：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "rtw_enable_hw_update_tsf_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_enable_hw_update_tsf_cmd
 // 地址：0x11fc4
 // 组件：8821cs.ko

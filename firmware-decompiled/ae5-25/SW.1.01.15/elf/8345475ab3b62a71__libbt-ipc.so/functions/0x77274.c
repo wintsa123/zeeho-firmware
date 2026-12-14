@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_report_id_declared、btstack_hid_get_report_size_for_id 的调用。
+// 功能：校验 HID 报告 ID/长度是否匹配：根据描述符是否声明 Report ID、给定报告类型和缓冲，检查 ID 有效性和报告长度。
 // 名称：FUN_00077274
 // 地址：0x77274
 // 组件：libbt-ipc.so

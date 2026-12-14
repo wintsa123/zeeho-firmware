@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_sdio_set_irq_thd 的调用。
+// 功能：实现 sd_sync_int_hdl：执行同步、等待或加解锁操作；调用 printk、rtw_sdio_set_irq_thd、sd_int_hdl，使用字符串 "%s%sRTW: %s primary adapter == NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：sd_sync_int_hdl
 // 地址：0x6b3a4
 // 组件：8733bs.ko

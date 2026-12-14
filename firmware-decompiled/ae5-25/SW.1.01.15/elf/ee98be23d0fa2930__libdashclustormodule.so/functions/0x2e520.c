@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 CAN 传来的 BLE 地址匹配：当 vector 正好 8 字节时拆成两个 4 字节地址交给 BleControl::setAddr 配置前后轮。
 // 名称：dashclustorModule_canBleAddrMatch
 // 地址：0x2e520
 // 组件：libdashclustormodule.so

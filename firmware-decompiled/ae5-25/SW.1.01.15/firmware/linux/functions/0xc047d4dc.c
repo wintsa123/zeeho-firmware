@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 follow_page_mask、__get_locked_pte 的调用。
+// 功能：遍历 VMA [start,end) 的页表：对已映射页通过 __munlock_pagevec 批量解除 mlocked 标记，处理缺页与大页，结束后修正 mm->locked_vm 统计。
 // 名称：munlock_vma_pages_range
 // 地址：0xc047d4dc
 // 组件：Linux

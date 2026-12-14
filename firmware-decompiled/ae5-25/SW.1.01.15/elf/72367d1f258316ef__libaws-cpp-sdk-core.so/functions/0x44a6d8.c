@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_client_bootstrap_release、aws_mem_release 的调用。
+// 功能：释放代理套接字通道回调上下文：非空时释放保存的 client bootstrap 引用并归还上下文内存
 // 名称：FUN_0044a6d8
 // 地址：0x44a6d8
 // 组件：libaws-cpp-sdk-core.so

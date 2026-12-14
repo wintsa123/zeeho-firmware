@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,667 · 未确认 1,202 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 1,667 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/rootfs/lib/libgfortran.so.5.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · fegetenv、fesetenv。以下功能依据静态注释推断。
+共享库 · thunk\_FUN\_000240ec、CFI\_address、CFI\_allocate。以下功能依据静态注释推断。
 
-- [0x2415c](functions/0x2415c.c) 将调用转发给外部函数 fegetenv。
-- [0x24160](functions/0x24160.c) 将调用转发给外部函数 fesetenv。
-- [0x22278](functions/0x22278.c) 将调用转交给 pthread\_key\_delete。
+- [0x24104](functions/0x24104.c) 实现 thunk\_FUN\_000240ec：处理相关业务逻辑；根据条件分支处理，返回处理结果。
+- [0x8952c](functions/0x8952c.c) 实现 CFI\_address：处理相关业务逻辑；调用 fwrite、fprintf，使用字符串 "CFI\_address: base address of C Descriptor mus…"，并访问全局量 DAT\_000c49cc，根据条件分支处理。
+- [0x895cc](functions/0x895cc.c) 实现 CFI\_allocate：初始化、分配或创建对象并建立所需关联；调用 fwrite、fprintf、rank、calloc，使用字符串 "CFI\_allocate: C Descriptor is NULL. "，并访问全局量 DAT\_000c49cc，根据条件分支处理。
 
 ## 调用线索
 

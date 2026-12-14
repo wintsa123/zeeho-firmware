@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。
+// 功能：实现 subtitleAttr：处理相关业务逻辑；调用 playback::ClientMetaData::subtitleAttr、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "<4>[-lplayback][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：subtitleAttr
 // 地址：0x13b40
 // 组件：libplayback.so

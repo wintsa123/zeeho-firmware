@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > >> 的静态销毁入口：对 Crt string_view 指针调用分配器的 destroy，执行元素析构（空析构时仅转发到 new_allocator::destroy）。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>,Aws::Crt::basic_string_view<char,std::char_traits<char>>>
 // 地址：0x3e2568
 // 组件：libaws-cpp-sdk-core.so

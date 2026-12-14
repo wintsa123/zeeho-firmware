@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_AtomDecrement、gcoOS_FreeThreadData 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 gcoOS_AtomDecrement、FUN_000368c4、gcoOS_FreeThreadData，操作全局量 DAT_000554d0、DAT_000554dc，根据条件分支处理。
 // 名称：entry
 // 地址：0x18a78
 // 组件：libGAL.so

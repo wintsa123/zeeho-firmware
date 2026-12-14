@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_indent、BIO_puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_indent、BIO_puts、sha1、i2a_ASN1_OBJECT、BIO_printf，使用字符串 "(INVALID PSS PARAMETERS) "，并访问全局量 LAB_00136994，根据条件分支处理。
 // 名称：FUN_00136868
 // 地址：0x136868
 // 组件：libcrypto.so.1.1

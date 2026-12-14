@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的挂起路径（usb_port_runtime_suspend），调用 usb_hub_to_struct_hub、dev_pm_qos_flags、usb_autopm_get_interface。
+// 功能：USB 端口运行时挂起：检查 PM QoS 断电限制，获取 hub 接口后关闭端口电源、清除特性并释放引用。
 // 名称：usb_port_runtime_suspend
 // 地址：0xc05cb2f0
 // 组件：Linux

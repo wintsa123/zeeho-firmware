@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__aeabi_uidivmod 的调用。
+// 功能：实现 get：查询、读取或获取所需数据；调用 OALCirculationBuffer::get、pthread_mutex_lock、memcpy、__aeabi_uidivmod、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：get
 // 地址：0x58f7a
 // 组件：libECSink.so

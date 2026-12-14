@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_find_obj、kmem_cache_alloc 的调用。
+// 功能：定位或创建模块的 sysfs kobject：按名称在 module_kset 中查找，未命中时分配 module_kobject 并初始化、挂载父节点与属性文件。
 // 名称：locate_module_kobject
 // 地址：0xc07e2d0e
 // 组件：Linux

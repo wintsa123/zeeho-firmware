@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a4444。
+// 功能：实现 _gfortran_link_i4_sub：处理相关业务逻辑；调用 FUN_000a4444，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_link_i4_sub
 // 地址：0xa4480
 // 组件：libgfortran.so.5.0.0

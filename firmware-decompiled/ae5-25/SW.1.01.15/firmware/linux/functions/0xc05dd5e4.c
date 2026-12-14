@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ADB 字符设备写：全局 ADB 设备未打开返回 -ENODEV；拷贝用户数据到发送缓冲，等待发送队列空闲（+0x84 计数与等待队列），清零并封装 usb_request 后 usb_ep_queue 到 IN 端点，等待完成或取消请求，返回已发送字节数。
 // 名称：adb_write
 // 地址：0xc05dd5e4
 // 组件：Linux

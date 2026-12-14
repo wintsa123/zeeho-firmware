@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::horizontalScrollBar、QAbstractSlider::maximum 的调用。
+// 功能：实现 horizontalScrollbarValueChanged：处理相关业务逻辑；调用 QAbstractItemView::horizontalScrollbarValueChanged、QAbstractScrollArea::horizontalScrollBar、QAbstractSlider::maximum、QPersistentModelIndex::operator_cast_to_QModelIndex_、QAbstractScrollArea::viewport，根据条件分支处理，返…
 // 名称：horizontalScrollbarValueChanged
 // 地址：0x419244ea
 // 组件：libQt5Widgets.so.5.3.2

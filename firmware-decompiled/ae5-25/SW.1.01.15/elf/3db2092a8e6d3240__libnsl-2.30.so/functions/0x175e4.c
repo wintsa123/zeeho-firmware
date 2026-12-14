@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_uint32_t、xdr_string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xdr_uint32_t、xdr_string、xdr_u_int、xdr_enum、FUN_00017570，操作全局量 DAT_0001741d、LAB_00017704，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000175e4
 // 地址：0x175e4
 // 组件：libnsl-2.30.so

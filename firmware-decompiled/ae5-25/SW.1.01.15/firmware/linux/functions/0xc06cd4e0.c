@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule 的调用。
+// 功能：位等待的普通睡眠动作(bit_wait)：调用 schedule() 让出 CPU，醒来后按唤醒模式(param_2 & 0x81)与任务 thread_info flags 判断，若存在待处理信号且模式可中断则返回 -EINTR(-4)，否则返回0。
 // 名称：bit_wait
 // 地址：0xc06cd4e0
 // 组件：Linux

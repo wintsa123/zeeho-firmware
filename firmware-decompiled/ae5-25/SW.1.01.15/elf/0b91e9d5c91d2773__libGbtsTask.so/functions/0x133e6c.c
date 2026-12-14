@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 gap_set_link_policy：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、CsrBtCmMsgTransport，使用字符串 "gocgap"，根据条件分支处理，读写参数对象字段。
 // 名称：gap_set_link_policy
 // 地址：0x133e6c
 // 组件：libGbtsTask.so

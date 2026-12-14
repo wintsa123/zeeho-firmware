@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_decoder_bitunpacking 的调用。
+// 功能：实现 sbc_decoder：处理相关业务逻辑；调用 sbc_decoder_bitunpacking、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sbc_decoder
 // 地址：0x2f5a50
 // 组件：libGbtsTask.so

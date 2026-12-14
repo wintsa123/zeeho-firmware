@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 driver_get_module、memcmp，操作全局量 LAB_00030ad8、LAB_00030af8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000309e8
 // 地址：0x309e8
 // 组件：libGbtsDriver.so

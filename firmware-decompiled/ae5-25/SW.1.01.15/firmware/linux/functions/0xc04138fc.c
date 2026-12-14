@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid 的调用。
+// 功能：phys_mem_access 映射保护检查：非 RAM 页面保持原 prot，映射含可执行属性时清理 prot
 // 名称：phys_mem_access_prot
 // 地址：0xc04138fc
 // 组件：Linux

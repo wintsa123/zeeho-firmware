@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：登记 GIC 的 KVM 信息：若 _DAT_c0848110 已有值则调用 software_udf(2) 触发异常，否则把传入的指针保存到 _DAT_c0848110。
 // 名称：gic_set_kvm_info
 // 地址：0xc05455f8
 // 组件：Linux

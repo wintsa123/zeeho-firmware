@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trylock_zspage、queue_work_on 的调用。
+// 功能：释放无对象的 zspage：trylock_zspage 失败则 queue_work_on 延迟异步释放；成功则从链表摘除、扣减 class 计数并 __free_zspage
 // 名称：free_zspage
 // 地址：0xc048ebcc
 // 组件：Linux

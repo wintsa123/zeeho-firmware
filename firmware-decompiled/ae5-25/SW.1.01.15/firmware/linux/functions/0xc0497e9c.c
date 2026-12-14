@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 pipe_inode_info：遍历所有缓冲区调用 ops->release 释放页，销毁 tmp_page，归还用户管道页计数并释放 buffer 数组、uid 记录和 pipe 结构本身。
 // 名称：free_pipe_info
 // 地址：0xc0497e9c
 // 组件：Linux

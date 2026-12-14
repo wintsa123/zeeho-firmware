@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：Qt 共享指针控制块释放：弱计数归零时调用自定义销毁回调，强计数归零时删除控制块内存。
 // 名称：FUN_41e94dd2
 // 地址：0x41e94dd2
 // 组件：libcomviews.so.1.0.0

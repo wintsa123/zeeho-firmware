@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_InitAec、WebRtcAec_InitResampler 的调用。
+// 功能：初始化 AEC 实例：校验采样率与频率并初始化 AEC 核心、重采样器、环形缓冲及配置。
 // 名称：WebRtcAec_Init
 // 地址：0x7f7c4
 // 组件：libbt-ipc.so

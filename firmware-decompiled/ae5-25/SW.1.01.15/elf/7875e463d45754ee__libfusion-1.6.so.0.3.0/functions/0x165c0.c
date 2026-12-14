@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shcalloc、direct_calloc 的调用。
+// 功能：实现 fusion_hash_resize：处理相关业务逻辑；调用 fusion_shcalloc、direct_calloc、FUN_00016f9c、fusion_shfree、direct_free，使用字符串 "fusion_hash_insert"，并访问全局量 DAT_000179f0，根据条件分支处理。
 // 名称：fusion_hash_resize
 // 地址：0x165c0
 // 组件：libfusion-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、__android_log_print 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 spplfctrl::BackGroundTransparencyThread::threadLoop、getpid、pthread_mutex_lock、__android_log_print、fcntl64，使用字符串 "PlatformControlImpl"，并访问全局量 LAB_00020232，根据条件分支处理。
 // 名称：threadLoop
 // 地址：0x201fc
 // 组件：libpfc_service.so

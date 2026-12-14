@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_destruct、reuseport_detach_sock 的调用。
+// 功能：socket 析构调度：若挂有 reuseport 组先分离；对于 RCU 释放类型通过 call_rcu_sched 延迟调用回调，否则直接调用 __sk_destruct。
 // 名称：sk_destruct
 // 地址：0xc0619ef8
 // 组件：Linux

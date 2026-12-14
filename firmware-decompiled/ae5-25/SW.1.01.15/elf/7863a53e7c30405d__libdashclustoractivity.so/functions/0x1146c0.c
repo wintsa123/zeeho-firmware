@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>>::detach：共享计数大于 1 时分离并复制节点，释放旧共享块。
 // 名称：detach
 // 地址：0x1146c0
 // 组件：libdashclustoractivity.so

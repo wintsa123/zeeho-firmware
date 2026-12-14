@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strstr、FUN_00032b4c、strtol、atoi、strchr，使用字符串 "neighbor="，并访问全局量 LAB_00035cb4，根据条件分支处理。
 // 名称：FUN_00035c84
 // 地址：0x35c84
 // 组件：hostapd

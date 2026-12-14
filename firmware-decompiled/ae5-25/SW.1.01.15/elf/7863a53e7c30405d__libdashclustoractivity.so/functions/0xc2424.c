@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getBtPhoneState、QMessageLogger::debug 的调用。
+// 功能：DashTheme01::clickLongEnter：仅当页面状态 this+0x748 为 10 时处理长按确认键；蓝牙电话状态为 7 时调用 Api_BtPhone::playPauseSig 暂停播放，状态为 8 时调用 Api_BtPhone::playStartSig 开始播放，均返回 1；其它状态返回 0。
 // 名称：clickLongEnter
 // 地址：0xc2424
 // 组件：libdashclustoractivity.so

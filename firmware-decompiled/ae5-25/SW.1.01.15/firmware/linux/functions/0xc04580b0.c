@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：对外可用的 cgroup 路径查询：获取 cgroup_mutex 并关中断，调用 cgroup_path_ns_locked 写入缓冲区，随后恢复中断并释放锁。
 // 名称：cgroup_path_ns
 // 地址：0xc04580b0
 // 组件：Linux

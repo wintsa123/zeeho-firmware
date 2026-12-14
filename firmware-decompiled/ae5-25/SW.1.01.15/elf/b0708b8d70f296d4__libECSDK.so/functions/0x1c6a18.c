@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_clear_free、CRYPTO_free 的调用。
+// 功能：实现 BN_MONT_CTX_free：清理、释放相关资源或注销对象；调用 BN_clear_free、CRYPTO_free，根据条件分支处理。
 // 名称：BN_MONT_CTX_free
 // 地址：0x1c6a18
 // 组件：libECSDK.so

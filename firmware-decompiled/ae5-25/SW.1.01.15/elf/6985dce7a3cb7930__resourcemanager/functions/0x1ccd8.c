@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::setTo 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000145a8、FUN_00020bbc、operator_new、FUN_0001a2fc、FUN_0001cc88，使用字符串 "unborrow"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ccd8
 // 地址：0x1ccd8
 // 组件：resourcemanager

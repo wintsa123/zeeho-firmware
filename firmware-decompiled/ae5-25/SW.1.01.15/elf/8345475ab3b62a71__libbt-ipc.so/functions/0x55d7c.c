@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：向所有已注册的 HCI 事件处理器分发事件。
 // 名称：hci_emit_event
 // 地址：0x55d7c
 // 组件：libbt-ipc.so

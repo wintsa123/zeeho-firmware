@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000174f0。
+// 功能：释放 QSharedPointer<spappframework::ModuleProperty> 的控制块引用，空控制块直接返回。
 // 名称：deref
 // 地址：0x17700
 // 组件：libotamodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_copy_buffer_32、dfb_clip_stretchblit 的调用。
+// 功能：实现 dfb_scale_linear_32：处理相关业务逻辑；调用 dfb_copy_buffer_32、dfb_clip_stretchblit、VectorSignedToFloat、FUN_00070c68、direct_free，操作全局量 LAB_000718e2、LAB_00071df0，按多分支选择处理路径，包含循环遍历。
 // 名称：dfb_scale_linear_32
 // 地址：0x71740
 // 组件：libdirectfb-1.6.so.0.3.0

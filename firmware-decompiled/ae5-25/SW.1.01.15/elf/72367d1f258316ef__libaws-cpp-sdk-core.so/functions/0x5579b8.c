@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy 的调用。
+// 功能：遍历数组列表并释放元素内的字符串：对类型标记为6的元素调用 aws_string_destroy。
 // 名称：FUN_005579b8
 // 地址：0x5579b8
 // 组件：libaws-cpp-sdk-core.so

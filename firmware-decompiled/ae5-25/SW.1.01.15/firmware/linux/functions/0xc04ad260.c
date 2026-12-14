@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、splice_from_pipe_next 的调用。
+// 功能：splice 从 pipe 抽取数据的核心循环：反复调用 splice_from_pipe_next 等待数据，取出当前 pipe_buffer 后先调 ops->confirm 校验，再调用传入的 actor 处理；成功后推进 buffer 的 offset/len，消费完则调 ops->release 释放并把 pipe_buffer 环形队列指针前移、递减 nrbufs；循环直到传输字节数满足或遇到错误，返回累计处理字节数。
 // 名称：__splice_from_pipe
 // 地址：0xc04ad260
 // 组件：Linux

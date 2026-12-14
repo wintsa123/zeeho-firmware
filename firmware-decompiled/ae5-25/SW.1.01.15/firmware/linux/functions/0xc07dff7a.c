@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_timer_get_rate、register_current_timer_delay 的调用。
+// 功能：注册架构定时器作为内核延时(udelay)时钟源：arch_timer_get_rate 读取计数频率，为0返回 -ENODEV(-6=0xfffffffa)；否则把读计数器函数指针 0xc0410fe5 与频率写入全局延时源结构(_DAT_c08361e8/_DAT_c08361ec) 并 register_current_timer_delay 注册，返回0。
 // 名称：arch_timer_arch_init
 // 地址：0xc07dff7a
 // 组件：Linux

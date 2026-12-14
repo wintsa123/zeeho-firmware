@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0035426c。
+// 功能：SetAES_CTRFactory：调用 FUN_0035426c 获取全局 AES-CTR 工厂槽位并赋值传入的 shared_ptr<SymmetricCipherFactory>。
 // 名称：SetAES_CTRFactory
 // 地址：0x354e7c
 // 组件：libaws-cpp-sdk-core.so

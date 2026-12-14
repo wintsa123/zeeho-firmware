@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、nl_addr_cmp_prefix 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、nl_addr_cmp_prefix、nl_addr_cmp、memcmp，操作全局量 LAB_0002808c、LAB_0002813e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00028058
 // 地址：0x28058
 // 组件：libnl-route-3.so.200.26.0

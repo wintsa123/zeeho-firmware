@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：非一致性 DMA 缓冲释放入口：执行与通用释放相同的查表/释放流程，供 dma_ops 的 free 回调使用
 // 名称：arm_dma_free
 // 地址：0xc041265c
 // 组件：Linux

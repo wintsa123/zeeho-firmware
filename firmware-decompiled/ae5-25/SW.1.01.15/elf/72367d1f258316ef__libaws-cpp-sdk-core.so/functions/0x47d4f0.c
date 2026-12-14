@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用 RSA PKCS#1 v1.5 对摘要进行签名
 // 名称：FUN_0047d4f0
 // 地址：0x47d4f0
 // 组件：libaws-cpp-sdk-core.so

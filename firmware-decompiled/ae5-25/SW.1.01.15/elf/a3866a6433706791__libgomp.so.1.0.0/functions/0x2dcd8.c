@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、acc_is_present 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、acc_is_present、FUN_00019f2c、FUN_00028854、ExclusiveAccess，使用字符串 "%s: prepare mappings "，并访问全局量 DAT_00042428，根据条件分支处理。
 // 名称：FUN_0002dcd8
 // 地址：0x2dcd8
 // 组件：libgomp.so.1.0.0

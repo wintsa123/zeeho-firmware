@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 _DAT_0006ba50 的操作。
+// 功能：实现 BTPhonebookParser_init：初始化、分配或创建对象并建立所需关联；调用 malloc，操作全局量 DAT_0006ba48、DAT_0006ba54，根据条件分支处理，返回处理结果。
 // 名称：BTPhonebookParser_init
 // 地址：0x3df7c
 // 组件：libbluetooth_service.so

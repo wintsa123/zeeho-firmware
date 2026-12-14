@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _List::_List、has_relative_path 的调用。
+// 功能：实现 parent_path：处理相关业务逻辑；调用 std::filesystem::__cxx11::path::parent_path、_List::_List、has_relative_path、_List::end、std::__cxx11::string::_M_construct<char_const*>，操作全局量 LAB_41d26fa8，根据条件分支处理，读写参数对象字段。
 // 名称：parent_path
 // 地址：0x41d26ec8
 // 组件：libstdc++.so.6.0.28

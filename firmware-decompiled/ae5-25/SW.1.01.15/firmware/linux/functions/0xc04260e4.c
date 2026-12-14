@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：获取任务 sighand 并加锁：禁用中断后确认 sighand 存在，使用 spinlock 或引用计数返回 sighand 指针，失败返回空。
 // 名称：__lock_task_sighand
 // 地址：0xc04260e4
 // 组件：Linux

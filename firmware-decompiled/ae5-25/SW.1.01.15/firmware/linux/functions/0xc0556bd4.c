@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、disableIRQinterrupts 的调用。
+// 功能：对 tty 实施输入流控：持 termios 写锁，置 TTY_THROTTLED 标志，首次置位时调用 driver->throttle 回调并清 flow_change
 // 名称：tty_throttle
 // 地址：0xc0556bd4
 // 组件：Linux

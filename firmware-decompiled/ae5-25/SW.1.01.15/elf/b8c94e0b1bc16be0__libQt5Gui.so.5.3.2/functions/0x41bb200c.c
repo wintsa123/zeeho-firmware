@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QValidator::locale、QLocaleData::validateChars 的调用。
+// 功能：实现 fixup：处理相关业务逻辑；调用 QIntValidator::fixup、QValidator::locale、FUN_41bb215c、QLocaleData::validateChars、QLocale::~QLocale，根据条件分支处理，返回处理结果。
 // 名称：fixup
 // 地址：0x41bb200c
 // 组件：libQt5Gui.so.5.3.2

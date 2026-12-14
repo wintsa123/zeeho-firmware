@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_new、ERR_put_error 的调用。
+// 功能：实现 PKCS12_init：初始化、分配或创建对象并建立所需关联；调用 PKCS12_new、ERR_put_error、ASN1_INTEGER_set、OBJ_nid2obj、ASN1_OCTET_STRING_new，使用字符串 "crypto/pkcs12/p12_init.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_init
 // 地址：0x12a844
 // 组件：libcrypto.so.1.1

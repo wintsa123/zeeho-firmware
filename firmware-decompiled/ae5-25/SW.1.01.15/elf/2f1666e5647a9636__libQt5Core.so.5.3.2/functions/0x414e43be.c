@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray、truncate 的调用。
+// 功能：实现 fromBase64：处理相关业务逻辑；调用 QByteArray::fromBase64、QByteArray、truncate、FUN_414e51be，操作全局量 LAB_414e440e、LAB_414e441e，根据条件分支处理，包含循环遍历。
 // 名称：fromBase64
 // 地址：0x414e43be
 // 组件：libQt5Core.so.5.3.2

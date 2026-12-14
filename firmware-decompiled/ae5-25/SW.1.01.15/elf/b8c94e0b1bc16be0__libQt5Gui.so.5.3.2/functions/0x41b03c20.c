@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QIconLoader::findIconHelper。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad6a76、FUN_41ad6ade，操作全局量 DAT_41bf1ab8，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b03c20
 // 地址：0x41b03c20
 // 组件：libQt5Gui.so.5.3.2

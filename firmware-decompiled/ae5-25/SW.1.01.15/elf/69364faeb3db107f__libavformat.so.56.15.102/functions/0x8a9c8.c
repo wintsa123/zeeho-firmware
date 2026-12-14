@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 strcmp、av_log、strtol、strlen、av_malloc，使用字符串 "sampling"，并访问全局量 LAB_0008ac06，根据条件分支处理。
 // 名称：FUN_0008a9c8
 // 地址：0x8a9c8
 // 组件：libavformat.so.56.15.102

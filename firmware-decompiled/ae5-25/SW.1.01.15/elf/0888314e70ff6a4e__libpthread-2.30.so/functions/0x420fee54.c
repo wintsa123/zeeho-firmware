@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_dlopen_mode、__libc_dlsym 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 __libc_dlopen_mode、__libc_dlsym、__libc_fatal、DataMemoryBarrier，使用字符串 "libgcc_s.so.1"，并访问全局量 DAT_42114314，根据条件分支处理。
 // 名称：FUN_420fee54
 // 地址：0x420fee54
 // 组件：libpthread-2.30.so

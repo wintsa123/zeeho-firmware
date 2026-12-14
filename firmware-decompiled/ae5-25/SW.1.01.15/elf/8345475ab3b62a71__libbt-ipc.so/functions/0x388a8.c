@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、app_stop_watchdog 的调用。
+// 功能：按位掩码清除 APP 状态：逐位执行停止看门狗、断开/通知消息、HAL_BTCHIP_Enable 及关闭可发现/可连接/查询/LE 广播/LE 扫描控制并上报状态变化。
 // 名称：app_reset_state
 // 地址：0x388a8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：任务退出时清理凭据：从 task 取下 cred 并递减引用，归零时释放组信息、keyring 和 uid 计数，避免退出后资源泄漏。
 // 名称：exit_creds
 // 地址：0xc0430f0c
 // 组件：Linux

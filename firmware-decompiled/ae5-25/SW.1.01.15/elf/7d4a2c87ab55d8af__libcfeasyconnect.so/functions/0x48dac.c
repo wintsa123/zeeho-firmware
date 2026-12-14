@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QtPrivate::RefCount::ref：原子引用计数加一的循环 CAS 实现，计数为 0 视为静态对象、返回 0，为 -1 视为永久对象、不加计数。
 // 名称：ref
 // 地址：0x48dac
 // 组件：libcfeasyconnect.so

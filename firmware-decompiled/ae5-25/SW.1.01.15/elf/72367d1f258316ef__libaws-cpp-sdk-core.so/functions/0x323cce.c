@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 equal_range、_Rb_tree_const_iterator 的调用。
+// 功能：向 multimap 中插入参数：先用 equal_range 定位同名键区间，按值顺序寻找插入点并 emplace_hint，保持同名参数有序
 // 名称：InsertValueOrderedParameter
 // 地址：0x323cce
 // 组件：libaws-cpp-sdk-core.so

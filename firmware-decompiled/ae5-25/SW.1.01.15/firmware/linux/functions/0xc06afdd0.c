@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_dst_lookup、dst_release 的调用。
+// 功能：ICMPv6 回复路由查找：按 flowi6 查目的路由并执行 XFRM 策略查找，失败时释放并返回错误。
 // 名称：icmpv6_route_lookup.constprop.0
 // 地址：0xc06afdd0
 // 组件：Linux

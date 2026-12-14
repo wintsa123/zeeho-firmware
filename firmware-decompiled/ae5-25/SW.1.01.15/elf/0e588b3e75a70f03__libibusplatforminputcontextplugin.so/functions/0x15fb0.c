@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMetaObject::normalizedType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 DataMemoryBarrier、QMetaObject::normalizedType、QMetaType::registerNormalizedType、FUN_000146fe、QDBusPendingReplyData::setMetaTypes，操作全局量 DAT_000292a0、LAB_000147ce_1，根据条件分支处理。
 // 名称：FUN_00015fb0
 // 地址：0x15fb0
 // 组件：libibusplatforminputcontextplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02d10b6c、RATIO_OV_FULL、RATIO_OV_NORMAL、RATIO_OV_ZOOM、RATIO_OV_CAPTIONS，使用字符串 "Panel"，并访问全局量 LAB_ram_02e447b8，按多分支选择处理路径。
 // 名称：FUN_ram_02e446b4
 // 地址：0x2e446b4
 // 组件：eCos

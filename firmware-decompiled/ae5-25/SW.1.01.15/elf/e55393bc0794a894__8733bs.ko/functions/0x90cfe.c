@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_mgntframe_attrib_addr、update_mgntframe_subtype 的调用。
+// 功能：实现 rtw_hal_mgnt_xmit：处理相关业务逻辑；调用 update_mgntframe_attrib_addr、update_mgntframe_subtype、rtw_mgmt_xmitframe_coalesce、mgmt_xmitframe_enqueue_for_sleeping_sta、__local_bh_enable_ip，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_hal_mgnt_xmit
 // 地址：0x90cfe
 // 组件：8733bs.ko

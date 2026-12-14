@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__ktime_divns 的调用。
+// 功能：把 hrtimer 的到期时间按 interval 整数倍向前推进，返回推进次数并防止时间溢出
 // 名称：hrtimer_forward
 // 地址：0xc0444c10
 // 组件：Linux

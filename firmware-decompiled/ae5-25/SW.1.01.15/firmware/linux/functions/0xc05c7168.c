@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的创建路径（usb_create_ep_devs），调用 kmem_cache_alloc、dev_set_name、device_register。
+// 功能：为接口下的端点创建 sysfs 子设备 ep_%02x 并注册，保存到 ep->ep_dev。
 // 名称：usb_create_ep_devs
 // 地址：0xc05c7168
 // 组件：Linux

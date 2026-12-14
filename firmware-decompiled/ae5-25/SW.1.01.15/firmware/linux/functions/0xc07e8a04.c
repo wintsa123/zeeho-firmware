@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的初始化路径（fuse_init），调用 kmem_cache_create、register_filesystem、fuse_dev_init。
+// 功能：初始化 FUSE 文件系统：创建 fuse_inode 缓存、注册 fuse 文件系统与 fuse 设备，建立 sysfs 的 fuse 控制目录及 mount 点，初始化 ctl 接口，失败时逐项清理。
 // 名称：fuse_init
 // 地址：0xc07e8a04
 // 组件：Linux

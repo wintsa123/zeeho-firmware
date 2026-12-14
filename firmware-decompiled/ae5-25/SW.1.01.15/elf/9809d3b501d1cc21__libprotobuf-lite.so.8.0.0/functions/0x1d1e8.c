@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 GetBool：查询、读取或获取所需数据；调用 google::protobuf::internal::ExtensionSet::GetBool，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GetBool
 // 地址：0x1d1e8
 // 组件：libprotobuf-lite.so.8.0.0

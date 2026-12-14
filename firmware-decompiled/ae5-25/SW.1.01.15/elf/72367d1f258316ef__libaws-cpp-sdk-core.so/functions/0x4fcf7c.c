@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：整数集合：读取整数集合指定下标元素；先检查 param_3 是否为空；主要调用 FUN_004fc9a0、FUN_004fbab4、FUN_004f29f4；返回计算结果或状态码。
 // 名称：FUN_004fcf7c
 // 地址：0x4fcf7c
 // 组件：libaws-cpp-sdk-core.so

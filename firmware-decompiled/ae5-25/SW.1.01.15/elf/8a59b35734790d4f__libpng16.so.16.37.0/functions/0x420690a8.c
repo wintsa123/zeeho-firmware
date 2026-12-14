@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_write_chunk_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42065d3c、png_error、FUN_42068928、png_write_chunk_data、png_save_uint_16，使用字符串 "sPLT: invalid keyword"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420690a8
 // 地址：0x420690a8
 // 组件：libpng16.so.16.37.0

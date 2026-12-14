@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 at_sender_cancel：处理相关业务逻辑；调用 pthread_mutex_lock、CsrPmemFree、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_0047dac0、DAT_0047dad8，根据条件分支处理，包含循环遍历。
 // 名称：at_sender_cancel
 // 地址：0x12f4a8
 // 组件：libGbtsTask.so

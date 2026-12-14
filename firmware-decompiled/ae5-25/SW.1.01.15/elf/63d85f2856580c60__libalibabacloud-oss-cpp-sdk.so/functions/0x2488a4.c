@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<char*,char*,std::allocator<char>>：处理相关业务逻辑；调用 std::__relocate_a<char*, char*, std::allocator<char> >、std::__relocate_a<char*,char*,std::allocator<char>>、__niter_base<char*>、__relocate_a_1<char,char>。
 // 名称：__relocate_a<char*,char*,std::allocator<char>>
 // 地址：0x2488a4
 // 组件：libalibabacloud-oss-cpp-sdk.so

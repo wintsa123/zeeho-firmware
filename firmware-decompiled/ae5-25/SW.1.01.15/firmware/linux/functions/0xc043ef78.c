@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_vcpu_affinity），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
+// 功能：持描述符锁调用 irq_chip 的 irq_set_vcpu_affinity 回调，配置中断向目标 vCPU 的亲和性，无回调返回 -ENOSYS
 // 名称：irq_set_vcpu_affinity
 // 地址：0xc043ef78
 // 组件：Linux

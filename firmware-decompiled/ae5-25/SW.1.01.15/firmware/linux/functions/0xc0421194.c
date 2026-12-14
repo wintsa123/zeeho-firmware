@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：高优先级 tasklet 处理的异常陷阱入口：直接执行未定义指令 UDF（异常路径占位）。
 // 名称：tasklet_hi_action.part.0
 // 地址：0xc0421194
 // 组件：Linux

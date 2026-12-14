@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_isalnum 的调用。
+// 功能：判断 DNS 主机标签是否合法（长度、字符集与连字符）；入参 param_1、param_2、param_3，主要调用 aws_isalnum，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_is_valid_host_label
 // 地址：0x554d28
 // 组件：libaws-cpp-sdk-core.so

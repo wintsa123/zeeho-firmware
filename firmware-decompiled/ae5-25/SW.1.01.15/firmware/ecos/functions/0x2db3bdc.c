@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *piVar2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1adfc、FUN_ram_02d1adb8、FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d1a7ec，使用字符串 "PE_Queue"，并访问全局量 DAT_ram_02e9f2ec，按多分支选择处理路径。
 // 名称：FUN_ram_02db3bdc
 // 地址：0x2db3bdc
 // 组件：eCos

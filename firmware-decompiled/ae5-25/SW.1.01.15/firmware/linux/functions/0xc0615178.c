@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：HID function 实例清理：释放实例 +4 指向的私有结构并置空。
 // 名称：hid_function_cleanup
 // 地址：0xc0615178
 // 组件：Linux

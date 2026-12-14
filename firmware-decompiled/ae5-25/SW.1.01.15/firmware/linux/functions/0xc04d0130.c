@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_get 的调用。
+// 功能：把 config_item 加入父 fragment 的哈希桶：config_item_get 增加引用，插入双向哈希链表。
 // 名称：link_obj
 // 地址：0xc04d0130
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_wm_set_active 的调用。
+// 功能：实现 dfb_wm_close_stack：清理、释放相关资源或注销对象；调用 dfb_wm_set_active，操作全局量 DAT_000c0f24、DAT_000c0f20，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_wm_close_stack
 // 地址：0x5fd88
 // 组件：libdirectfb-1.6.so.0.3.0

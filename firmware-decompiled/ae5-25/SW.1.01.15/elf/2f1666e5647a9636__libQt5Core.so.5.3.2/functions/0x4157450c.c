@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QFileSelectorPrivate::updateSelectors 的调用。
+// 功能：实现 allSelectors：处理相关业务逻辑；调用 QFileSelector::allSelectors、QMutex::lock、QFileSelectorPrivate::updateSelectors、FUN_415741c2、FUN_414e5ca0，操作全局量 DAT_4178d6b8，返回处理结果。
 // 名称：allSelectors
 // 地址：0x4157450c
 // 组件：libQt5Core.so.5.3.2

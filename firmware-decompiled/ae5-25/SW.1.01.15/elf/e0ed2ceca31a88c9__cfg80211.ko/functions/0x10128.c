@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__cfg80211_stop_sched_scan 的调用。
+// 功能：实现 cfg80211_sched_scan_stop_wk：清理、释放相关资源或注销对象；调用 rtnl_lock、__cfg80211_stop_sched_scan、rtnl_unlock，读写参数对象字段。
 // 名称：cfg80211_sched_scan_stop_wk
 // 地址：0x10128
 // 组件：cfg80211.ko

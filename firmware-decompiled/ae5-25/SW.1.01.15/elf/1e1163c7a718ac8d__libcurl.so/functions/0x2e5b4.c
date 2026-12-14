@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、curl_strnequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strchr、curl_strnequal、FUN_00023da4、FUN_00051e60、strlen，使用字符串 "Content-Type:"，并访问全局量 LAB_0002e5de，根据条件分支处理。
 // 名称：FUN_0002e5b4
 // 地址：0x2e5b4
 // 组件：libcurl.so

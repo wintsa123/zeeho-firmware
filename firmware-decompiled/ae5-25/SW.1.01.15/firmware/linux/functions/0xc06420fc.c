@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：从 qdisc 的 skb 队列头部取出一个报文：更新队头指针与 qlen，队列空时清空队尾，清空 skb->next，按 skb 长度扣减 back log，并按 skb 长度与 GSO 段数累加 bytes/packets 统计。
 // 名称：qdisc_dequeue_head
 // 地址：0xc06420fc
 // 组件：Linux

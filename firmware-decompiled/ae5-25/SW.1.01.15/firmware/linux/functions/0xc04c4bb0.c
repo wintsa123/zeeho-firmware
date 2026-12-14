@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 oom_badness、__udivsi3 的调用。
+// 功能：proc_oom_score：输出 /proc/pid/oom_score；调用 oom_badness(task,0,0,totalpages) 得到 badness 分数，按 totalpages*1000 折算成千分比后 seq_printf 打印。
 // 名称：proc_oom_score
 // 地址：0xc04c4bb0
 // 组件：Linux

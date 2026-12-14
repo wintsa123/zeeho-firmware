@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：解析 EC2 实例信息 JSON：提取 accountId、architecture、availabilityZone、billingProducts、marketplaceProductCodes、imageId、instanceId、instanceType、kernelId、privateIp、ramdiskId、region、version、pendingTime 等字段。
 // 名称：FUN_0040a5cc
 // 地址：0x40a5cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_rf_reg 的调用。
+// 功能：实现 _dpk_calibrate_8733b：处理相关业务逻辑；调用 printk、odm_get_rf_reg、_dpk_gainloss_8733b、_dpk_one_path_8733b、_dpk_check_fail_8733b，使用字符串 "%s%sRTW: [RF] [DPK] =========== S%d DPK Start…"，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_calibrate_8733b
 // 地址：0x10a914
 // 组件：8733bs.ko

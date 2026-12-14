@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar4 偏移 0x388 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020888、Response、FUN_0002e5d4、FUN_000a0f38，使用字符串 "DPP: No matching exchange in progress"，并访问全局量 LAB_000a123c，根据条件分支处理。
 // 名称：FUN_000a11fc
 // 地址：0xa11fc
 // 组件：wpa_supplicant

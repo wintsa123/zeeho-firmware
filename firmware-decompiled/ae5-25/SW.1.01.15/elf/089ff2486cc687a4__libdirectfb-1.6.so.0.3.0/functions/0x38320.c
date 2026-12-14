@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 AllowSurface：处理相关业务逻辑；调用 DirectFB::ICore_Real::AllowSurface，操作全局量 LAB_00030228，返回处理结果。
 // 名称：AllowSurface
 // 地址：0x38320
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、__memzero 的调用。
+// 功能：devcgroup.access 的 seq show：behavior==1 时输出 “a rwm” 汇总行；否则遍历异常规则链表，按 type（c/b）、major:minor（含 * 通配）和 rwm 权限位用 seq_printf 逐条打印。
 // 名称：devcgroup_seq_show
 // 地址：0xc0504d28
 // 组件：Linux

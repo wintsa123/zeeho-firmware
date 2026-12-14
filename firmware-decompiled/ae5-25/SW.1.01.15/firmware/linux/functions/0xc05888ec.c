@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：根据 cache 信息字段是否有效决定 cache sysfs 属性可见性：针对 size/level/shared_cpu_list 等属性逐项返回 mode 或 0。
 // 名称：cache_default_attrs_is_visible
 // 地址：0xc05888ec
 // 组件：Linux

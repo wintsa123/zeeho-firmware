@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：退出队列临界区：递减队列 percpu_ref 计数器，引用归零时执行释放回调。
 // 名称：blk_queue_exit
 // 地址：0xc051b2c8
 // 组件：Linux

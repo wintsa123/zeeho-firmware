@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::startsWith、QString::indexOf 的调用。
+// 功能：实现 suffixes：处理相关业务逻辑；调用 QMimeType::suffixes、FUN_415ca3f8、FUN_415ca486、FUN_414e7a20、FUN_414e78b8，操作全局量 DAT_416f90ef，根据条件分支处理，包含循环遍历。
 // 名称：suffixes
 // 地址：0x415cba5c
 // 组件：libQt5Core.so.5.3.2

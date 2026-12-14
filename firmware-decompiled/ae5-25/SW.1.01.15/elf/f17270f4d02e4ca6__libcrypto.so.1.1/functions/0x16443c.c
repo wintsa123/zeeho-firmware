@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、CRYPTO_zalloc 的调用。
+// 功能：实现 X509_policy_check：检查条件或比较数据并返回判断结果；调用 OPENSSL_sk_num、CRYPTO_zalloc、ERR_put_error、CRYPTO_free、OBJ_nid2obj，使用字符串 "crypto/x509v3/pcy_tree.c"，并访问全局量 LAB_00164710，根据条件分支处理。
 // 名称：X509_policy_check
 // 地址：0x16443c
 // 组件：libcrypto.so.1.1

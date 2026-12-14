@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::staticEmptyModel 的调用。
+// 功能：实现 sourceModel：处理相关业务逻辑；调用 QAbstractProxyModel::sourceModel、QAbstractItemModelPrivate::staticEmptyModel，根据条件分支处理，返回处理结果。
 // 名称：sourceModel
 // 地址：0x4158140a
 // 组件：libQt5Core.so.5.3.2

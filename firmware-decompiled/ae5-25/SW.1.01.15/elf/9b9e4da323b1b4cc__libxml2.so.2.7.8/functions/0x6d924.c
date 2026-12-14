@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlIsMainThread、xmlGetGlobalState 的调用。
+// 功能：实现 __xmlLoadExtDtdDefaultValue：查询、读取或获取所需数据；调用 xmlIsMainThread、xmlGetGlobalState，根据条件分支处理，返回处理结果。
 // 名称：__xmlLoadExtDtdDefaultValue
 // 地址：0x6d924
 // 组件：libxml2.so.2.7.8

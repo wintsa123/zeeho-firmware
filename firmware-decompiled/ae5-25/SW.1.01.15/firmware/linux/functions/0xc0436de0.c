@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_cfs_bandwidth_part_0、resched_curr 的调用。
+// 功能：扣减 cfs_rq 的剩余运行配额：减少 cfs_rq->runtime_remaining，若已耗尽且条件满足则启动带宽定时器并 resched_curr 把当前实体踢出运行队列。
 // 名称：__account_cfs_rq_runtime
 // 地址：0xc0436de0
 // 组件：Linux

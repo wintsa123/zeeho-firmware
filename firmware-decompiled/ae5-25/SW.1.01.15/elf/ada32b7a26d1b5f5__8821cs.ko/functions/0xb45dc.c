@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8821c_hal_init、rtw_hal_get_def_var 的调用。
+// 功能：实现 rtl8821cs_hal_init：初始化、分配或创建对象并建立所需关联；调用 rtl8821c_hal_init、rtw_hal_get_def_var、_rtw_read16、__aeabi_uidiv、rtw_halmac_get_oqt_size，使用字符串 "%s%sRTW: WARN %s: Fail to get Max OQT size! u…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821cs_hal_init
 // 地址：0xb45dc
 // 组件：8821cs.ko

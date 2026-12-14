@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验操作已执行且连接与状态匹配，调用 apply 回调写回连接，置已应用标志并释放操作资源
 // 名称：s2n_async_pkey_op_apply
 // 地址：0x49242c
 // 组件：libaws-cpp-sdk-core.so

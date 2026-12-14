@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、av_get_channel_layout_string 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、FUN_000116f6、VectorShiftRight、FUN_00011660、av_get_channel_layout_string，使用字符串 "Input channel layout \'%s\' is not supported "，并访问全局量 DAT_00019f8c，根据条件分支处理。
 // 名称：FUN_00011748
 // 地址：0x11748
 // 组件：libswresample.so.1.1.100

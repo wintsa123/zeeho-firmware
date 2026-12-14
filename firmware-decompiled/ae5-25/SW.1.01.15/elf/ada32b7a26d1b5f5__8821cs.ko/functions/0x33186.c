@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、printk 的调用。
+// 功能：实现 issue_asocrsp：处理相关业务逻辑；调用 rtw_rfctl_is_tx_blocked_by_ch_waiting、printk、_alloc_mgtxmitframe、update_mgntframe_attrib、_rtw_memset，使用字符串 "%s%sRTW: %s to %02x:%02x:%02x:%02x:%02x:%02x …"，并访问全局量 LAB_0003362e，根据条件分支处理。
 // 名称：issue_asocrsp
 // 地址：0x33186
 // 组件：8821cs.ko

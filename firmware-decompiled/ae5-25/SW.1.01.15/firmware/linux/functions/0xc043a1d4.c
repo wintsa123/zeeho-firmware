@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：带唤醒标记的唤醒回调：设置 WQ_FLAG_WOKEN 标志后调用 default_wake_function 唤醒任务。
 // 名称：woken_wake_function
 // 地址：0xc043a1d4
 // 组件：Linux

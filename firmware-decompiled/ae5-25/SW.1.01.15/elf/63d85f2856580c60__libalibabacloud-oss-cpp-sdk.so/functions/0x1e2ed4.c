@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier_const*,st…：复制、移动或整理数据；使用常量 0x001e2ee8。
 // 名称：__uninitialized_copy_a<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier_const*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>,AlibabaCloud::OSS::ObjectIdentifier*,AlibabaCloud::OSS::ObjectIdentifier>
 // 地址：0x1e2ed4
 // 组件：libalibabacloud-oss-cpp-sdk.so

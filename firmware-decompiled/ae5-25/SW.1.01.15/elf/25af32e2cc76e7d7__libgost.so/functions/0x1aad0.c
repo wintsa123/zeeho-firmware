@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_indent、BIO_printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_indent、BIO_printf、gost_get0_priv_key、BN_print、EVP_PKEY_get0，使用字符串 "Private key:"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001aad0
 // 地址：0x1aad0
 // 组件：libgost.so

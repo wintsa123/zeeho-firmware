@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMetaObject::indexOfEnumerator 的调用。
+// 功能：实现 qAccessibleRoleString：处理相关业务逻辑；调用 DataMemoryBarrier、__cxa_guard_acquire、QMetaObject::indexOfEnumerator、__cxa_guard_release、QMetaObject::enumerator，操作全局量 DAT_41bfa704、DAT_41bfa708，根据条件分支处理，返回处理结果。
 // 名称：qAccessibleRoleString
 // 地址：0x41ad5e4a
 // 组件：libQt5Gui.so.5.3.2

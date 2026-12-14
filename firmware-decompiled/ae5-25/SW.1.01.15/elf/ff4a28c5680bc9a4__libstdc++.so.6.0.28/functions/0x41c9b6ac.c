@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 __cxa_free_exception：清理、释放相关资源或注销对象；调用 FUN_41c9b4bc、free，操作全局量 DAT_41d691c0、DAT_41d691c4，根据条件分支处理，读写参数对象字段。
 // 名称：__cxa_free_exception
 // 地址：0x41c9b6ac
 // 组件：libstdc++.so.6.0.28

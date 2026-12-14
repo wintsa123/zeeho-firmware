@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的打开路径（fuse_do_open），调用 fuse_file_alloc、__memzero、fuse_simple_request。
+// 功能：打开 FUSE 文件或目录：分配文件对象，按目录/普通文件构造 FUSE_OPEN/FUSE_OPENDIR 请求并携带 flags，发送后保存返回的文件句柄并设置非 seekable 等状态。
 // 名称：fuse_do_open
 // 地址：0xc04e4b50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCommonStyle::hitTestComplexControl、QRect::contains 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418a9454、FUN_418b4e60、FUN_418ac760、FUN_418b5010、FUN_418b80d8，操作全局量 DAT_41a3a5f0、LAB_418b3a58，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_418b38e0
 // 地址：0x418b38e0
 // 组件：libQt5Widgets.so.5.3.2

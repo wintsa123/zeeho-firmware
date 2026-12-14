@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找字符串中的字符、计算字符串长度的操作。
+// 功能：实现 DelocalizeRadix：处理相关业务逻辑；调用 google::protobuf::DelocalizeRadix、strchr、strlen、memmove，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：DelocalizeRadix
 // 地址：0x5db18
 // 组件：libprotobuf.so.8.0.0

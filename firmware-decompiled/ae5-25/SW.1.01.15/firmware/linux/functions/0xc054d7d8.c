@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的启用路径（clk_core_enable_lock），调用 clk_enable_lock、clk_core_enable、clk_enable_unlock。
+// 功能：持 clk_enable_lock 调用 clk_core_enable，随后 clk_enable_unlock 释放锁并恢复中断，返回启用结果错误码。
 // 名称：clk_core_enable_lock
 // 地址：0xc054d7d8
 // 组件：Linux

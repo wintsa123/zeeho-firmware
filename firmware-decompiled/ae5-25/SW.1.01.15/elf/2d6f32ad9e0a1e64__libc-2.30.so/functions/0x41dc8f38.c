@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secure_getenv、fopen 的调用。
+// 功能：实现 mtrace：初始化全局对象并登记析构回调；调用 secure_getenv、malloc、fopen、free、setvbuf，使用字符串 "MALLOC_TRACE"，并访问全局量 DAT_41e62ecc，根据条件分支处理。
 // 名称：mtrace
 // 地址：0x41dc8f38
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向 FIB6 树插入 IPv6 路由的核心逻辑：定位或创建节点、处理克隆与多路径、提交 metrics、通知路由变化，失败时回滚并修复树。
 // 名称：fib6_add
 // 地址：0xc06a7aa4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_create_read_struct、png_create_info_struct 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_create_read_struct、memset、png_create_info_struct、png_malloc_warn、png_destroy_info_struct，使用字符串 "png_image_read: out of memory"，并访问全局量 DAT_4206b188，根据条件分支处理。
 // 名称：FUN_4205ccdc
 // 地址：0x4205ccdc
 // 组件：libpng16.so.16.37.0

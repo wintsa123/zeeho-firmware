@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按自定义 test 函数插入 inode：以 hashval 入桶并置 I_NEW，若 test 命中已有 inode 则等待并 iput 现有者，成功返回 0。
 // 名称：insert_inode_locked4
 // 地址：0xc04a33a0
 // 组件：Linux

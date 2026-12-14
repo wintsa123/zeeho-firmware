@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toString 的调用。
+// 功能：实现 url：处理相关业务逻辑；调用 QUrl::url、toString，返回处理结果。
 // 名称：url
 // 地址：0x4156507c
 // 组件：libQt5Core.so.5.3.2

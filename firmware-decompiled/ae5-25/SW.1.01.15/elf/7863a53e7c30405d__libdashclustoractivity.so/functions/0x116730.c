@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：QMapData<QString,QSharedPointer<OperatorWidget>>::destroy：销毁红黑树节点子树并释放树节点内存，最后释放 QMap 数据块。
 // 名称：destroy
 // 地址：0x116730
 // 组件：libdashclustoractivity.so

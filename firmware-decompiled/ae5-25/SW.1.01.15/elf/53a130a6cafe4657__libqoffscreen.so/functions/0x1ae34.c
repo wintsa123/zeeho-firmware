@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QFontEngineFT::QFontEngineFT。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00019460、FUN_0001a312，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001ae34
 // 地址：0x1ae34
 // 组件：libqoffscreen.so

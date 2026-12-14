@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferCreateSize、xmlNodeListGetString 的调用。
+// 功能：实现 xmlNodeGetContent：查询、读取或获取所需数据；调用 xmlBufferCreateSize、xmlNodeListGetString、xmlStrdup、xmlGetDocEntity、xmlBufferCreate，操作全局量 LAB_000454fa、LAB_00041872，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlNodeGetContent
 // 地址：0x45482
 // 组件：libxml2.so.2.7.8

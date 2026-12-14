@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2、CsrBtCmDmWriteLpSettingsOnlyMssMsgSend 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtCmRfcFindRfcConnElementFromDeviceAddrState1OrState2、CsrBtCmDmWriteLpSettingsOnlyMssMsgSend、CsrBtBdAddrEq、CsrBtCmSdcStartHandler、CsrBtCmDmLocalQueueHandler，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 LAB_0019d912，根…
 // 名称：FUN_0019d8bc
 // 地址：0x19d8bc
 // 组件：libGbtsTask.so

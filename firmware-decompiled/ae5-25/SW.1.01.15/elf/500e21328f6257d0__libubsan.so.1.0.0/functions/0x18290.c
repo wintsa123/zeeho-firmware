@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __ubsan_handle_cfi_bad_type：解析输入并执行相应处理流程；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000177dc、FUN_000154b4，使用字符串 "virtual call"，按多分支选择处理路径，包含循环遍历。
 // 名称：__ubsan_handle_cfi_bad_type
 // 地址：0x18290
 // 组件：libubsan.so.1.0.0

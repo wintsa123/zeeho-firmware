@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：生成接口 uevent 环境变量：INTERFACE=class/subclass/protocol 与含接口号的 MODALIAS，分配失败返回 -ENOMEM。
 // 名称：usb_if_uevent
 // 地址：0xc05c283c
 // 组件：Linux

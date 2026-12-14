@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、rtw_msleep_os 的调用。
+// 功能：实现 rtw_lps_state_chk：处理相关业务逻辑；调用 _rtw_read8、rtw_msleep_os、printk、s，使用字符串 "%s%sRTW: WARN %s(%s) Power Bit Control is sti…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_lps_state_chk
 // 地址：0x9825c
 // 组件：8821cs.ko

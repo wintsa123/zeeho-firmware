@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_TripInfo_total、MCUCOMModule::mcucom_get_TripInfo_1 的调用。
+// 功能：组合仪表全量刷新：从 MCU 读取行程、车辆信息、指示灯、电池、巡航/ACC 与故障列表，更新里程/油耗/温度/胎压/各类指示灯及警告视图，并同步蓝牙电话状态。
 // 名称：refreshData
 // 地址：0x778b4
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：EMS 扩展缺失时检查连接 EMS 标志，若已要求 EMS 则返回缺失错误
 // 名称：FUN_0048ad68
 // 地址：0x48ad68
 // 组件：libaws-cpp-sdk-core.so

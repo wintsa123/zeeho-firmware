@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::QPersistentModelIndex、QDirModel::filePath 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41948060、FUN_4186dff2、FUN_41948124、QPersistentModelIndex::QPersistentModelIndex、QDirModel::filePath，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41946960
 // 地址：0x41946960
 // 组件：libQt5Widgets.so.5.3.2

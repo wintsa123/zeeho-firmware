@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回哈希表节点分配器：_Hashtable_alloc::_M_node_allocator 取得 EBO 保存的 StlAllocator<_Hash_node> 引用。
 // 名称：_M_node_allocator
 // 地址：0x3f4722
 // 组件：libaws-cpp-sdk-core.so

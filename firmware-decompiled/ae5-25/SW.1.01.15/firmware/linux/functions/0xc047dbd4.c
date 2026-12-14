@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_uid 的调用。
+// 功能：SHM 解锁记账：把 len 折算为页数，从 user->locked_shm 中扣除并释放对 user_struct 的引用（free_uid）。
 // 名称：user_shm_unlock
 // 地址：0xc047dbd4
 // 组件：Linux

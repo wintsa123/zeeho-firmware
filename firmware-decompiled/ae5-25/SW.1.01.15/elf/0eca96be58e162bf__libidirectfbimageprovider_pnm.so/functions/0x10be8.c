@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFBErrorString、direct_messages_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DirectFBErrorString、direct_messages_error，使用字符串 "DirectFB/ImageProvider_PNM: couldn\'t get %i …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00010be8
 // 地址：0x10be8
 // 组件：libidirectfbimageprovider_pnm.so

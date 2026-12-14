@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：缓存写入入口：断言缓存非空，调用虚函数表偏移8的 put 回调保存键值对。
 // 名称：aws_cache_put
 // 地址：0x55fa00
 // 组件：libaws-cpp-sdk-core.so

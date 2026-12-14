@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spplfctrl::SPPlatformControl::GetInstance、QMessageLogger::debug 的调用。
+// 功能：OTAControl::verifyUpdateFile()：调用 SPPlatformControl 虚函数（vtable+0x44）对 /media/flash/userdata/GEMINI_PACK.BIN 做校验（参数 0x25），返回 0 表示校验成功，-9 表示未找到校验和，其余失败；单例为空返回 -1。
 // 名称：verifyUpdateFile
 // 地址：0x37918
 // 组件：libapis.so.1.0.0

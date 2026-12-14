@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_bio），调用 blk_queue_split、blk_attempt_plug_merge、elv_merge。
+// 功能：legacy 队列的 bio 入队主流程：处理 bio 拆分，尝试 plug 合并与调度器合并，合并未命中时分配请求、从 bio 填充请求字段，并决定挂入 plug 或直接排队派发。
 // 名称：blk_queue_bio
 // 地址：0xc051c484
 // 组件：Linux

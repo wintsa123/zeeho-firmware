@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、push_back 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 unique_lock、push_back、unlock、std::condition_variable::notify_one，读写参数对象字段。
 // 名称：FUN_001d6b3c
 // 地址：0x1d6b3c
 // 组件：libalibabacloud-oss-cpp-sdk.so

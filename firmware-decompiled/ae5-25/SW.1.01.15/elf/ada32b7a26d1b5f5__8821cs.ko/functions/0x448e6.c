@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_pm_set_ips：设置、写入或发送数据；调用 printk、ATOMIC_READ、_rtw_pwr_wakeup，使用字符串 "IPS_NORMAL"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_pm_set_ips
 // 地址：0x448e6
 // 组件：8821cs.ko

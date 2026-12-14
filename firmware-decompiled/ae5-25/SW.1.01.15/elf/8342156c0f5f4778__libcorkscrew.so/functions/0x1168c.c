@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettid、unwind_backtrace 的调用。
+// 功能：实现 unwind_backtrace_thread：处理相关业务逻辑；调用 gettid、unwind_backtrace、memset、sigemptyset、pthread_mutex_lock，操作全局量 DAT_00023124、LAB_0001175c，根据条件分支处理，包含循环遍历。
 // 名称：unwind_backtrace_thread
 // 地址：0x1168c
 // 组件：libcorkscrew.so

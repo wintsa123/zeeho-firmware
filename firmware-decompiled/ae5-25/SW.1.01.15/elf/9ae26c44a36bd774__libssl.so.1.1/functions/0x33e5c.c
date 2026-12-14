@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASYNC_get_current_job 的调用。
+// 功能：实现 SSL_peek：查询、读取或获取所需数据；调用 ERR_put_error、ASYNC_get_current_job、FUN_00032d80，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00032cf8_1，根据条件分支处理。
 // 名称：SSL_peek
 // 地址：0x33e5c
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg 的调用。
+// 功能：实现 _iqk_check_if_reload：检查条件或比较数据并返回判断结果；调用 odm_get_bb_reg，读写参数对象字段。
 // 名称：_iqk_check_if_reload
 // 地址：0xe9fc4
 // 组件：8821cs.ko

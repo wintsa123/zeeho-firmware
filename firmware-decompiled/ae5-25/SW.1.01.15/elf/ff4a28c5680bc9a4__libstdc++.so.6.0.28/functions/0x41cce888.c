@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_M_mutate 的调用。
+// 功能：实现 _M_leak_hard：处理相关业务逻辑；调用 std::wstring::_M_leak_hard、DataMemoryBarrier、_M_mutate，根据条件分支处理，返回处理结果。
 // 名称：_M_leak_hard
 // 地址：0x41cce888
 // 组件：libstdc++.so.6.0.28

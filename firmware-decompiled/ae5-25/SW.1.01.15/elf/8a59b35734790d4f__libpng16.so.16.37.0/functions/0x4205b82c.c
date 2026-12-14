@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_expand、png_set_rgb_to_gray_fixed 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_set_expand、FUN_42059d58、png_set_rgb_to_gray_fixed、png_set_gray_to_rgb、png_set_alpha_mode_fixed，使用字符串 "png_read_image: unsupported transformation"，并访问全局量 LAB_4205bb04，根据条件分支处理。
 // 名称：FUN_4205b82c
 // 地址：0x4205b82c
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_dev_mc_dec 的调用。
+// 功能：离开接口地址对应的 solicited-node 组播组，调用 __ipv6_dev_mc_dec 递减设备组播成员计数。
 // 名称：addrconf_leave_solict.part.0
 // 地址：0xc069dc48
 // 组件：Linux

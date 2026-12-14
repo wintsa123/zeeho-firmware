@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算定点平方根的局部修正项：以高 16 位乘加迭代逼近 sqrt 结果。
 // 名称：WebRtcSpl_SqrtLocal
 // 地址：0x8fd7c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit 的调用。
+// 功能：实现 _gfortran_stop_string：清理、释放相关资源或注销对象；调用 FUN_00024260、FUN_000237c4、exit，使用字符串 "STOP"，根据条件分支处理。
 // 名称：_gfortran_stop_string
 // 地址：0x24394
 // 组件：libgfortran.so.5.0.0

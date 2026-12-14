@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OALWorkQueue::shutdown、switchToPrivate 的调用。
+// 功能：实现 shutdown：清理、释放相关资源或注销对象；调用 ECStateMachine::shutdown、OALWorkQueue::shutdown，返回处理结果。
 // 名称：shutdown
 // 地址：0x52ee4
 // 组件：libECSink.so

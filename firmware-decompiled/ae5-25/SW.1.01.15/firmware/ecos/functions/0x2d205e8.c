@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02e6869e、FUN_ram_02d1adb8、FUN_ram_02d20132、FUN_ram_02d2b28e，使用字符串 "[drv_vin][%s:%d] Video streaming on %s is alr…"，并访问全局量 LAB_ram_02d20616，根据条件分支处理。
 // 名称：FUN_ram_02d205e8
 // 地址：0x2d205e8
 // 组件：eCos

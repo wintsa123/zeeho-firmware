@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::pos、QPainter::setClipRect 的调用。
+// 功能：ClipQGraphicsTextItem::paint：按坐标裁剪文本绘制区域：当 item 的 pos() 超出 y=78..258 范围时计算偏移裁剪矩形并 QPainter::setClipRect，最后调用 QGraphicsTextItem::paint。
 // 名称：paint
 // 地址：0x17d5c4
 // 组件：libdashclustoractivity.so

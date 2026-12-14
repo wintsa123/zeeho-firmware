@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete、cJSON_Duplicate 的调用。
+// 功能：深拷贝 cJSON 节点：复制类型、数值、字符串和键名，按 recurse 参数递归复制子链表并串联，失败释放部分结果
 // 名称：cJSON_Duplicate
 // 地址：0x576926
 // 组件：libaws-cpp-sdk-core.so

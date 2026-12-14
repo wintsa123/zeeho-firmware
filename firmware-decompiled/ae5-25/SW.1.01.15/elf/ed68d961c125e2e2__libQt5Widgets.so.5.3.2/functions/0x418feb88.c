@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::isRelative、QUrl::QUrl 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::isRelative、QUrl::QUrl、QUrl::scheme、QUrl::toLocalFile、QFileInfo::QFileInfo，操作全局量 DAT_419ab0f8、LAB_418fec02，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418feb88
 // 地址：0x418feb88
 // 组件：libQt5Widgets.so.5.3.2

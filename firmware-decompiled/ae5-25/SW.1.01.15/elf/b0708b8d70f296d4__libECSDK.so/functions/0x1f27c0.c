@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_asc2uni、ERR_put_error 的调用。
+// 功能：实现 PKCS12_key_gen_asc：处理相关业务逻辑；调用 OPENSSL_asc2uni、ERR_put_error、PKCS12_key_gen_uni、OPENSSL_cleanse、CRYPTO_free，使用字符串 "p12_key.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_key_gen_asc
 // 地址：0x1f27c0
 // 组件：libECSDK.so

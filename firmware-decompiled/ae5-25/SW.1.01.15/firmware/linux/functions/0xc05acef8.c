@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_mtd_blktrans_dev、free_map 的调用。
+// 功能：卸载 blockrom 转换设备：调用 del_mtd_blktrans_dev 注销块设备并调用 free_map 释放映射资源。
 // 名称：blockrom_remove_dev
 // 地址：0xc05acef8
 // 组件：Linux

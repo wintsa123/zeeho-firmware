@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::GetGlobalTestPartResultReporter 的调用。
+// 功能：ScopedFakeTestPartResultReporter::Init：保存并替换当前的作用域测试结果报告器。
 // 名称：Init
 // 地址：0xa7724
 // 组件：libtesting-resources.so

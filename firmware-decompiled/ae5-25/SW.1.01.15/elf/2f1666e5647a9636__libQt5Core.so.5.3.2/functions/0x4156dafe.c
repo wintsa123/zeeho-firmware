@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4156b390、FUN_414d5462。
+// 功能：实现 beginGroup：处理相关业务逻辑；调用 QSettings::beginGroup、FUN_4156b390、FUN_414d5462、FUN_4156daac、FUN_414d7bdc，读写参数对象字段，返回处理结果。
 // 名称：beginGroup
 // 地址：0x4156dafe
 // 组件：libQt5Core.so.5.3.2

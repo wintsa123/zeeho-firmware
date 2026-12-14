@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000355e4、FUN_000554bc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000355e4、FUN_000554bc、FUN_00026424，使用字符串 "temporary storage cannot be changed from with…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00055b60
 // 地址：0x55b60
 // 组件：libsqlite3.so.0.8.6

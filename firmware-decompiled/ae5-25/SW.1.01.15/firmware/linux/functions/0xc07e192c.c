@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、cpu_architecture 的调用。
+// 功能：初始化 CPU 对齐异常：创建 /proc/cpu/alignment，按架构配置协处理器对齐检查位，注册 alignment exception 故障钩子并初始化用户态对齐修复辅助逻辑。
 // 名称：alignment_init
 // 地址：0xc07e192c
 // 组件：Linux

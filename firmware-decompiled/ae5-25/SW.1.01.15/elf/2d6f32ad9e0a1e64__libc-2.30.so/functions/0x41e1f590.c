@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clntudp_bufcreate、dcgettext 的调用。
+// 功能：实现 pmap_set：设置、写入或发送数据；调用 FUN_41e1f518、clntudp_bufcreate、dcgettext、clnt_perror，使用字符串 "Cannot register service"，根据条件分支处理，返回处理结果。
 // 名称：pmap_set
 // 地址：0x41e1f590
 // 组件：libc-2.30.so

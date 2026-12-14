@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、free_contig_range 的调用。
+// 功能：释放 CMA 连续内存块：检查页号属于该区域，free_contig_range/gcma_free_contig 归还页，cma_clear_bitmap 清位图，非法范围打印提示
 // 名称：cma_release
 // 地址：0xc048f30c
 // 组件：Linux

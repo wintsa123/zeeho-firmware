@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetError 的调用。
+// 功能：调用重试判定：从上下文取 retryStrategy(+0x3c)，用 Outcome::GetError() 与额外参数调用其虚表 +0xc 的 ShouldRetry。
 // 名称：FUN_00394b8c
 // 地址：0x394b8c
 // 组件：libaws-cpp-sdk-core.so

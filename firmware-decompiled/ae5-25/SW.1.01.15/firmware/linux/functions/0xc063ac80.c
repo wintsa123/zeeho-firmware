@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1e8 处的操作。
+// 功能：设置设备的 GRO flush 超时：把传入的 timeout 值写入 net_device 对应字段并返回 0。
 // 名称：change_gro_flush_timeout
 // 地址：0xc063ac80
 // 组件：Linux

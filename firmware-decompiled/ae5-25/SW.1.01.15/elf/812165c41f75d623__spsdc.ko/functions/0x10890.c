@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、sp_clk_get 的调用。
+// 功能：实现 config_bus_clock_show：处理相关业务逻辑；调用 DataSynchronizationBarrier、sp_clk_get、__aeabi_uidiv、sprintf、d，使用字符串 "*bus_clock: %d (%u/%d) "，读写参数对象字段。
 // 名称：config_bus_clock_show
 // 地址：0x10890
 // 组件：spsdc.ko

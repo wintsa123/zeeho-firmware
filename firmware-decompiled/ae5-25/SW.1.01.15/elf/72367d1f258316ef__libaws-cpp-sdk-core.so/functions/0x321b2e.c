@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：用 std::allocate_shared 为 std::stringstream 一次性分配控制块与对象并构造返回 shared_ptr
 // 名称：allocate_shared<std::__cxx11::stringstream,std::allocator<std::__cxx11::stringstream>,char_const(&)[1]>
 // 地址：0x321b2e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、sendto 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004d188、FUN_000342d6、memcpy、FUN_00056558、FUN_000337a0，使用字符串 "hapd_send_eapol - packet len: %lu - failed"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004d27c
 // 地址：0x4d27c
 // 组件：hostapd

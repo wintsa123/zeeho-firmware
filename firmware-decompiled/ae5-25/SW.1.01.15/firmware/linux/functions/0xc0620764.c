@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum、netdev_rx_csum_fault 的调用。
+// 功能：计算 skb 线性头部 len 字节的校验和：调用 skb_checksum 得到 16 位反码和，若与 skb->csum 不符则 netdev_rx_csum_fault 记录错误，并返回校验和。
 // 名称：__skb_checksum_complete_head
 // 地址：0xc0620764
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHidhConnectCfmSend、freeSubInst 的调用。
+// 功能：实现 CsrBtHidhCmSdcCloseInd：清理、释放相关资源或注销对象；调用 CsrBtHidhConnectCfmSend、freeSubInst、CsrBtCml2caConnectReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，操作全局量 LAB_000e7020、LAB_0014a670，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhCmSdcCloseInd
 // 地址：0x14a5c8
 // 组件：libGbtsTask.so

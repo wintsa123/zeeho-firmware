@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsArray、cJSON_GetArraySize 的调用。
+// 功能：查询 JSON 数组大小：先用 cJSON_IsArray 校验节点类型，类型不符时上报错误 0x22 并返回 0，否则返回 cJSON_GetArraySize 统计的元素个数。
 // 名称：aws_json_get_array_size
 // 地址：0x5685d8
 // 组件：libaws-cpp-sdk-core.so

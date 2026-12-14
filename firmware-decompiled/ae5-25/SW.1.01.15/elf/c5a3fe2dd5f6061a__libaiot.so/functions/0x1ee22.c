@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_asn1_get_tag、mbedtls_calloc 的调用。
+// 功能：实现 mbedtls_asn1_get_sequence_of：查询、读取或获取所需数据；调用 mbedtls_asn1_get_tag、mbedtls_calloc，操作全局量 LAB_0001ee44，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_asn1_get_sequence_of
 // 地址：0x1ee22
 // 组件：libaiot.so

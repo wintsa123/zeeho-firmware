@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、lock_sock_nested 的调用。
+// 功能：实现 IP 层 setsockopt 各选项：处理 TTL、TOS、选项、源路由、组播成员/过滤、组播接口、保留路由等，包含权限检查、用户态拷贝与组播状态更新。
 // 名称：do_ip_setsockopt.constprop.0
 // 地址：0xc065812c
 // 组件：Linux

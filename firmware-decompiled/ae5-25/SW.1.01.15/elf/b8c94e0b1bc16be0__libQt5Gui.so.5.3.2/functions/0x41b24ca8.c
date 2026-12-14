@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::userType、QVariant::constData、FUN_41adc2e8、FUN_41b24bf8、QVariant::convert，操作全局量 LAB_41b24b60_1、LAB_41b24b3a_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_41b24ca8
 // 地址：0x41b24ca8
 // 组件：libQt5Gui.so.5.3.2

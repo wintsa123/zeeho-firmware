@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_diag_lock_handler、mutex_unlock 的调用。
+// 功能：执行inet_diag精确定位命令：调用handler的get_exact回调查询单个socket并解锁。
 // 名称：inet_diag_cmd_exact
 // 地址：0xc06877e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、software_udf 的调用。
+// 功能：初始化 pernet 私有数据：按 ops->size 用 __kmalloc 分配私有区并清零，调用 ops->init(net) 初始化；失败时 kfree 并返回其错误码（异常返回走 software_udf）。
 // 名称：ops_init.constprop.0
 // 地址：0xc0622380
 // 组件：Linux

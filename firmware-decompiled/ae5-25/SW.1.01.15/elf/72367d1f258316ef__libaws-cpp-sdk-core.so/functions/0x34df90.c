@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、std::__cxx11::string::string 的调用。
+// 功能：字符串拼接移动重载：把 const string 追加到移动得到的字符串末尾，再 move 构造返回值。
 // 名称：operator+
 // 地址：0x34df90
 // 组件：libaws-cpp-sdk-core.so

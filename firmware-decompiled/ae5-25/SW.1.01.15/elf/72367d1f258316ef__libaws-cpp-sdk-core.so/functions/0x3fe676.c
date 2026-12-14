@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、Io::DefaultHostResolveArgs::DefaultHostResolveArgs 的调用。
+// 功能：创建 DefaultHostResolveArgs：aws_mem_acquire 申请 0x1c 字节，placement 构造并初始化字段后返回，失败返回空。
 // 名称：New<Aws::Crt::Io::DefaultHostResolveArgs>
 // 地址：0x3fe676
 // 组件：libaws-cpp-sdk-core.so

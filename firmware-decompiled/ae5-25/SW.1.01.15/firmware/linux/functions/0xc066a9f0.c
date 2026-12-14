@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、inet_rtx_syn_ack 的调用。
+// 功能：TCP 重传核心定时器：检查超时重传次数与 SYN 重传，进入丢失状态并重传队列；处理快速打开缓存、零窗口探测、资源不足与超时终止，并重设写定时器。
 // 名称：tcp_retransmit_timer
 // 地址：0xc066a9f0
 // 组件：Linux

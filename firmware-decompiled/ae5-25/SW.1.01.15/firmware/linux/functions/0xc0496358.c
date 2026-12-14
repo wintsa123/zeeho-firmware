@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 commit_creds、mutex_unlock 的调用。
+// 功能：安装 exec 产生的新凭据：commit_creds 提交 bprm->cred，清空 cred 指针并解锁 cred_guard_mutex
 // 名称：install_exec_creds
 // 地址：0xc0496358
 // 组件：Linux

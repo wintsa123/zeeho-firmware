@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_proxy_strategy_new_tunneling_one_time_identity、aws_http_proxy_strategy_new_tunneling_kerberos 的调用。
+// 功能：创建自适应代理策略序列：依次构造一次性身份、可选 Kerberos、可选 NTLM 凭据及 NTLM 策略，放入最多四元素的数组后创建顺序策略，并释放临时引用
 // 名称：aws_http_proxy_strategy_new_tunneling_adaptive
 // 地址：0x44c4e8
 // 组件：libaws-cpp-sdk-core.so

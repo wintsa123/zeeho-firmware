@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_cache_lookup、dst_release 的调用。
+// 功能：xfrm 查找主流程：解析套接字策略和全局策略，创建/复用 bundle，缓存结果并返回目的路由或错误码。
 // 名称：xfrm_lookup
 // 地址：0xc068c138
 // 组件：Linux

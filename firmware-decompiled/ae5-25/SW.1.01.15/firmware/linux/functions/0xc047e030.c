@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_mmap_addr 的调用。
+// 功能：为映射选择尚未占用的地址：匿名共享映射交给 shmem_get_unmapped_area，文件映射调用 f_op->get_unmapped_area，否则用 mm 默认分配；随后检查范围/对齐与 mmap_addr 限制。
 // 名称：get_unmapped_area.part.0
 // 地址：0xc047e030
 // 组件：Linux

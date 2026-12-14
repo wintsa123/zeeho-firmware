@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_pk_can_do 的调用。
+// 功能：实现 mbedtls_ssl_sig_from_pk：处理相关业务逻辑；调用 mbedtls_pk_can_do。
 // 名称：mbedtls_ssl_sig_from_pk
 // 地址：0x27b0a
 // 组件：libaiot.so

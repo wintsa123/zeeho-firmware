@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListObjectVersionsRequest::ListObjectVersionsRequest、ListObjectVersionsRequest::setPrefix 的调用。
+// 功能：实现 ListObjectVersions：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListObjectVersions、ListObjectVersionsRequest::ListObjectVersionsRequest、ListObjectVersionsRequest::setPrefix、FUN_0017cf3a、FUN_0018cc94，读写参数对象字段，返回处理结果。
 // 名称：ListObjectVersions
 // 地址：0x1704b4
 // 组件：libalibabacloud-oss-cpp-sdk.so

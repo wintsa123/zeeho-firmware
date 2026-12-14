@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_add_offload、inet6_del_offload 的调用。
+// 功能：注册 IPv6 扩展头 offload 处理：为 Routing(0x2b) 与 Destination Options(0x3c) 注册 inet6 offload，失败时撤销第一步。
 // 名称：ipv6_exthdrs_offload_init
 // 地址：0xc07f31f4
 // 组件：Linux

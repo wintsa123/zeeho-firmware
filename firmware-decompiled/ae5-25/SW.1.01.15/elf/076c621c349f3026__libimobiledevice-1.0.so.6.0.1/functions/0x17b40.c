@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_unsubscribe 的调用。
+// 功能：实现 idevice_event_unsubscribe：处理相关业务逻辑；调用 usbmuxd_unsubscribe，操作全局量 DAT_000394b0，根据条件分支处理，返回处理结果。
 // 名称：idevice_event_unsubscribe
 // 地址：0x17b40
 // 组件：libimobiledevice-1.0.so.6.0.1

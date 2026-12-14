@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItemModel::item、QStandardItemModel::indexFromItem 的调用。
+// 功能：为模型每个条目创建并挂载 ComListViewItem，再恢复或回退设置当前索引。
 // 名称：refreshItemAll
 // 地址：0x41ea6b36
 // 组件：libcomviews.so.1.0.0

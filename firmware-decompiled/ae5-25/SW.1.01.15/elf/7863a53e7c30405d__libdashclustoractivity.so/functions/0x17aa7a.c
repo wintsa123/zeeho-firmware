@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：QRinput_free：遍历并释放 QRinput 各输入段链表，再 free 输入结构本身，空指针直接返回。
 // 名称：QRinput_free
 // 地址：0x17aa7a
 // 组件：libdashclustoractivity.so

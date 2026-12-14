@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 signable 属性：断言 signable、vtable 与 get_property 槽非空后把请求转发给 vtable 第一个函数。
 // 名称：aws_signable_get_property
 // 地址：0x41ebd4
 // 组件：libaws-cpp-sdk-core.so

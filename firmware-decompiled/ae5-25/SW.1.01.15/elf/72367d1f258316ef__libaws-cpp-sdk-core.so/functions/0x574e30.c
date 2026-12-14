@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00575088。
+// 功能：在预分配缓冲中打印 JSON：校验缓冲非空和长度非负，设置 no_alloc 标志与调用方缓冲，调用内部打印
 // 名称：cJSON_PrintPreallocated
 // 地址：0x574e30
 // 组件：libaws-cpp-sdk-core.so

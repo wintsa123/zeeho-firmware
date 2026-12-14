@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 pkey_get：查询、读取或获取所需数据；调用 coprocessor_movefromRt，返回处理结果。
 // 名称：pkey_get
 // 地址：0x41e089ec
 // 组件：libc-2.30.so

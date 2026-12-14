@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、strlen 的调用。
+// 功能：StringUtils::ToUpper(const char*)：复制 C 字符串并 resize，再用 FUN_0034c960 逐字符转换为大写返回。
 // 名称：ToUpper[abi:cxx11]
 // 地址：0x34bd58
 // 组件：libaws-cpp-sdk-core.so

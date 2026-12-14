@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：MenuSet::RightOperator：复制配置项列表并取当前行，若行号小于列表项数：对未创建控件且标题非空的项——标题为 "Connection" 时从 Menu::GetWidget("Connection") 取控件并写入该项；否则用 ReflectFactory::newInstance(标题 utf8, 父控件 Menu::GetWidget("MainMenu")) 动态创建对应设置页，设几何尺寸、存入该项共享指针、调用其虚函数 +0x128 初始化并 Menu::RegisetWidget 注册；最后以该项控件调用 Menu::SetCurrentWidget 进入设置页；过程中打印行号/列表长度/标题日志。
 // 名称：RightOperator
 // 地址：0x137e14
 // 组件：libdashclustoractivity.so

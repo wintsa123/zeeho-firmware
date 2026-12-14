@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::Passed、FormatBool_abi_cxx11_ 的调用。
+// 功能：发送携带通过状态与耗时的 "event=TestIterationEnd&passed=...&elapsed_time=..." 行。
 // 名称：OnTestIterationEnd
 // 地址：0xbc4dc
 // 组件：libtesting-resources.so

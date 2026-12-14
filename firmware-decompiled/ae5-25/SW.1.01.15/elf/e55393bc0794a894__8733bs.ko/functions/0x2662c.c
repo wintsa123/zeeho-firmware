@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_update_iface_status 的调用。
+// 功能：实现 rtw_scan_timeout_handler：执行同步、等待或加解锁操作；调用 printk、s、rtw_mi_update_iface_status、__local_bh_enable_ip、rtw_cfg80211_surveydone_event_callback，使用字符串 "%s%sRTW: %s(%s) fw_state=%x "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_scan_timeout_handler
 // 地址：0x2662c
 // 组件：8733bs.ko

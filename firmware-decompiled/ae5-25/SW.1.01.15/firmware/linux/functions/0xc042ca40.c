@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_data、warn_slowpath_null 的调用。
+// 功能：worker 被唤醒时更新池统计：取 kthread 数据，校验 worker 尚未运行后把 idle 计数减一、running 计数加一并更新 worker 状态。
 // 名称：wq_worker_waking_up
 // 地址：0xc042ca40
 // 组件：Linux

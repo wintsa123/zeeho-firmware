@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 _Sp_counted_deleter<smithy::components::tracing::TelemetryProvider*, Aws::Deleter<smithy::components::tracing::TelemetryProvider>, allocator<void>> 的 _Impl 中保存的 allocator<void> 分配器引用，供共享指针释放控制块时归还内存。
 // 名称：_M_alloc
 // 地址：0x3e6514
 // 组件：libaws-cpp-sdk-core.so

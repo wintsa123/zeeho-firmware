@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssError::OssError、vector 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 AlibabaCloud::OSS::OssError::OssError、vector、FUN_00215e14、FUN_00217438、AlibabaCloud::OSS::OssResumableBaseRequest::ThreadNum，使用字符串 "x-oss-object-acl"，并访问全局量 LAB_00214b90，根据条件分支处理。
 // 名称：FUN_002144dc
 // 地址：0x2144dc
 // 组件：libalibabacloud-oss-cpp-sdk.so

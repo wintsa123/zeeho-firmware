@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：AWSAuthV4Signer::SignRequest 执行 SigV4 请求签名：按需规范化并排序请求头与查询参数，计算 payload/规范请求哈希，由凭据、区域、服务与服务特定参数派生签名密钥，最后把签名写入 authorization 头并设置 x-amz-security-token 等会话令牌头。
 // 名称：SignRequest
 // 地址：0x3761cc
 // 组件：libaws-cpp-sdk-core.so

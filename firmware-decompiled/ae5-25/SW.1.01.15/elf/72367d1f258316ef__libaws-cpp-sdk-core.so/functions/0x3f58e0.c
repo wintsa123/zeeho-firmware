@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐元素重定位 string_view 区间：循环调用 __relocate_object_a 并返回新存储尾。
 // 名称：__relocate_a_1<Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::basic_string_view<char,std::char_traits<char>>*,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>
 // 地址：0x3f58e0
 // 组件：libaws-cpp-sdk-core.so

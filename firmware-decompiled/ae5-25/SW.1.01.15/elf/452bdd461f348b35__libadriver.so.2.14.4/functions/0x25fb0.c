@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioAutoDump::suspend、audioPrint 的调用。
+// 功能：实现 dumpDataStop：清理、释放相关资源或注销对象；调用 SpRiscFifo::dumpDataStop、AudioAutoDump::suspend、audioPrint，使用字符串 "<1>[%s %s %s %d] INF:"，返回处理结果。
 // 名称：dumpDataStop
 // 地址：0x25fb0
 // 组件：libadriver.so.2.14.4

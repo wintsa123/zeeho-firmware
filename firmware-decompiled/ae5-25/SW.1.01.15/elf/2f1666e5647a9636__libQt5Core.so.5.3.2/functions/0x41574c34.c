@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 0x18 处的操作。
+// 功能：实现 installFilter：处理相关业务逻辑；调用 QLoggingCategory::installFilter、FUN_41574fa4、FUN_414de02c、FUN_41575e3c、FUN_41575a2e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：installFilter
 // 地址：0x41574c34
 // 组件：libQt5Core.so.5.3.2

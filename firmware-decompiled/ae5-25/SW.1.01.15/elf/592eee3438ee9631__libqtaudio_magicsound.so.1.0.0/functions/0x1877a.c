@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateLists、QList 的调用。
+// 功能：实现 supportedSampleSizes：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::supportedSampleSizes、updateLists、QList，返回处理结果。
 // 名称：supportedSampleSizes
 // 地址：0x1877a
 // 组件：libqtaudio_magicsound.so.1.0.0

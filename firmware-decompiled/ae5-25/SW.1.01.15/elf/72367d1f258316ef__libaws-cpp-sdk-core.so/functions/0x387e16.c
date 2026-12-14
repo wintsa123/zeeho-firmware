@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、XMLUtil::ToUnsigned 的调用。
+// 功能：XMLAttribute 的 QueryUnsignedValue 实现：把 XML 属性文本解析为 unsigned 并返回解析状态。
 // 名称：QueryUnsignedValue
 // 地址：0x387e16
 // 组件：libaws-cpp-sdk-core.so

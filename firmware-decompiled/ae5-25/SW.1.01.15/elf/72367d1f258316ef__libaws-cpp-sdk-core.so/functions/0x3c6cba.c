@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：在 SsoSession 映射中按提示位置唯一插入新建节点：检查提示键与左右边界并返回最终插入位置。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x3c6cba
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、iterate_supers 的调用。
+// 功能：drop_caches_sysctl_handler：/proc/sys/vm/drop_caches 的写处理函数；proc_dointvec_minmax 读取写入值后，按位调用 iterate_supers 回收页缓存、drop_slab 回收 slab 对象，并用 printk 打印释放页面数统计。
 // 名称：drop_caches_sysctl_handler
 // 地址：0xc04c2784
 // 组件：Linux

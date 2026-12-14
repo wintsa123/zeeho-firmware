@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x14 处的函数指针间接调用。
+// 功能：Sha256::GetHash：通过内部 Hash 实现虚表偏移 0x14 的 GetHash 读取并返回当前 SHA-256 摘要。
 // 名称：GetHash
 // 地址：0x353c30
 // 组件：libaws-cpp-sdk-core.so

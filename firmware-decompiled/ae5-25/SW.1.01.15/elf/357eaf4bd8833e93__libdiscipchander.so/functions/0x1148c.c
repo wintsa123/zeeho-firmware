@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiCheckSrDeviceNodeExist 的调用。
+// 功能：实现 IPC_Disc_ATAPI_GetDeviceExist_Handler：查询、读取或获取所需数据；调用 atapiCheckSrDeviceNodeExist，读写参数对象字段，返回处理结果。
 // 名称：IPC_Disc_ATAPI_GetDeviceExist_Handler
 // 地址：0x1148c
 // 组件：libdiscipchander.so

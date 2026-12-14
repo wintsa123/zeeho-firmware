@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strstr 的调用。
+// 功能：实现 __nis_default_owner：处理相关业务逻辑；调用 getenv、strstr、nis_local_principal、FUN_00018ec0、strlen，使用字符串 "NIS_DEFAULTS"，根据条件分支处理，返回处理结果。
 // 名称：__nis_default_owner
 // 地址：0x19484
 // 组件：libnsl-2.30.so

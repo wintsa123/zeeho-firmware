@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 518 · 未确认 482 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 518 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/cfg80211.ko`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-内核模块 · nl80211\_set\_tx\_bitrate\_mask、nl80211\_set\_wiphy。以下功能依据静态注释推断。
+内核模块 · cfg80211\_event\_work、cfg80211\_sched\_scan\_stop\_wk、wiphy\_new\_nm。以下功能依据静态注释推断。
 
-- [0x1eb9c](functions/0x1eb9c.c) 构造 108 字节的发送速率掩码，解析成功后调用驱动表的设置回调，缺少回调返回 -95。
-- [0x242a4](functions/0x242a4.c) 处理 nl80211 无线设备配置，解析队列参数并按四字节对齐逐项调用驱动，任一项出错即返回。
-- [0x1e890](functions/0x1e890.c) 构造按频段划分的发送速率掩码，核对传统速率和 HT、VHT 选择，超出设备能力的索引返回 -22。
+- [0x10110](functions/0x10110.c) 实现 cfg80211\_event\_work：处理相关业务逻辑；调用 rtnl\_lock、cfg80211\_process\_rdev\_events、rtnl\_unlock，读写参数对象字段。
+- [0x10128](functions/0x10128.c) 实现 cfg80211\_sched\_scan\_stop\_wk：清理、释放相关资源或注销对象；调用 rtnl\_lock、\_\_cfg80211\_stop\_sched\_scan、rtnl\_unlock，读写参数对象字段。
+- [0x10140](functions/0x10140.c) 实现 wiphy\_new\_nm：初始化、分配或创建对象并建立所需关联；调用 warn\_slowpath\_null、\_\_kmalloc、HintPreloadData、ExclusiveAccess、hasExclusiveAccess，使用字符串 "net/wireless/core.c"，并访问全局量 LAB\_000102aa，根据条件分支处理。
 
 ## 调用线索
 
-[0x1eb9c](functions/0x1eb9c.c) → [0x1e890](functions/0x1e890.c) · [0x242a4](functions/0x242a4.c) → [0x241b0](functions/0x241b0.c) · [0x242a4](functions/0x242a4.c) → [0x10f44](functions/0x10f44.c) · [0x242a4](functions/0x242a4.c) → [0x20648](functions/0x20648.c) · [0x10110](functions/0x10110.c) → [0x13530](functions/0x13530.c)
+[0x10110](functions/0x10110.c) → [0x13530](functions/0x13530.c) · [0x10128](functions/0x10128.c) → [0x16ef8](functions/0x16ef8.c) · [0x10140](functions/0x10140.c) → [0x10038](functions/0x10038.c) · [0x1060c](functions/0x1060c.c) → [0x25f88](functions/0x25f88.c) · [0x1060c](functions/0x1060c.c) → [0x15bd0](functions/0x15bd0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __elevator_change、printk 的调用。
+// 功能：处理调度器 sysfs 的写操作：把用户写入的调度器名称交给 __elevator_change 切换，失败时打印日志并返回错误码。
 // 名称：elv_iosched_store
 // 地址：0xc05198ec
 // 组件：Linux

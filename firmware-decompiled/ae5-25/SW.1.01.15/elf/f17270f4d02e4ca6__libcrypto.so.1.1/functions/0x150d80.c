@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_setspecific 的调用。
+// 功能：实现 CRYPTO_THREAD_set_local：设置、写入或发送数据；调用 pthread_setspecific，返回处理结果。
 // 名称：CRYPTO_THREAD_set_local
 // 地址：0x150d80
 // 组件：libcrypto.so.1.1

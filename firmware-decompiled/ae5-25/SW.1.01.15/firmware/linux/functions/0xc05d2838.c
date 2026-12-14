@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：UDC 的 VBUS 状态通知处理：把 VBUS 状态写入 udc 偏移 0x148，并据此驱动 gadget 的 pullup 连接或断开逻辑。
 // 名称：usb_udc_vbus_handler
 // 地址：0xc05d2838
 // 组件：Linux

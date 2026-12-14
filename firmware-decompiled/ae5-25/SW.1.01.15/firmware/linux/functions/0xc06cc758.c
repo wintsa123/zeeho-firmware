@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table 的调用。
+// 功能：退出 IPv4 xfrm sysctl：若 net+0x130 的 sysctl 头非空则 unregister_net_sysctl_table 注销；为空时直接返回。
 // 名称：xfrm4_net_sysctl_exit
 // 地址：0xc06cc758
 // 组件：Linux

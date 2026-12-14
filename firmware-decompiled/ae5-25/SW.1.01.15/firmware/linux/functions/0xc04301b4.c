@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的入队路径（__kthread_queue_delayed_work），调用 warn_slowpath_null、kthread_insert_work、kthread_insert_work_sanity_check。
+// 功能：把延迟工作排入 kthread_worker：校验状态后设置定时器，delay 为零时直接 kthread_insert_work，否则 add_timer 并标记 pending。
 // 名称：__kthread_queue_delayed_work
 // 地址：0xc04301b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lgammaf_r_finite、ABS 的调用。
+// 功能：实现 lgammaf32：处理相关业务逻辑；调用 __lgammaf_r_finite、ABS、floorf、FUN_41f1b7b4，根据条件分支处理，返回处理结果。
 // 名称：lgammaf32
 // 地址：0x41f1b608
 // 组件：libm-2.30.so

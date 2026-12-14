@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_tx_aclt_force_val：输出日志或调试信息；调用 printk、vo_vi、be_bk、seq_printf、snprintf，使用字符串 "%s%sRTW: unit:%uus, maximum:%uus "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_tx_aclt_force_val
 // 地址：0x96968
 // 组件：8821cs.ko

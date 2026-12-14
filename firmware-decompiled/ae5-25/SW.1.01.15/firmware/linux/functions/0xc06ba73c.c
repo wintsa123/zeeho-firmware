@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fl6_update_dst 的调用。
+// 功能：为IPv6 TCP套接字查路由：校验绑定设备与dst，按fl6和peer查ip6_dst_lookup_flow并sk_setup_caps更新dst。
 // 名称：inet6_csk_route_socket
 // 地址：0xc06ba73c
 // 组件：Linux

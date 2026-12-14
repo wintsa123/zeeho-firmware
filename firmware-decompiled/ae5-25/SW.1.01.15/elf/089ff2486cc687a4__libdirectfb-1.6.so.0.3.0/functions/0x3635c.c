@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_num、dfb_layer_at_translated 的调用。
+// 功能：实现 IDirectFB_InitLayers：初始化、分配或创建对象并建立所需关联；调用 dfb_layer_num、dfb_layer_at_translated、CoreLayer_GetPrimaryContext、direct_messages_derror、dfb_layer_context_windowstack，使用字符串 "InitLayers: Could not get context of layer %d…"，并访问全局量 LAB_000367de，根据条件分支处理。
 // 名称：IDirectFB_InitLayers
 // 地址：0x3635c
 // 组件：libdirectfb-1.6.so.0.3.0

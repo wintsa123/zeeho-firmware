@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 patternForStyle：处理相关业务逻辑；调用 QDashStroker::patternForStyle、FUN_41b9965e，操作全局量 LAB_41ba1d48、LAB_41ba1d26，按多分支选择处理路径，返回处理结果。
 // 名称：patternForStyle
 // 地址：0x41ba1cee
 // 组件：libQt5Gui.so.5.3.2

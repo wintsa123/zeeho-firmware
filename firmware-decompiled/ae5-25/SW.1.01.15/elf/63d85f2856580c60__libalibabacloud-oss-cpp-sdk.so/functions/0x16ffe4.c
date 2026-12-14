@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketStatRequest::GetBucketStatRequest、GetBucketStatRequest 的调用。
+// 功能：实现 GetBucketStat：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketStat、FUN_0017cf3a、GetBucketStatRequest::GetBucketStatRequest、FUN_0018b040、GetBucketStatRequest::~GetBucketStatRequest，返回处理结果。
 // 名称：GetBucketStat
 // 地址：0x16ffe4
 // 组件：libalibabacloud-oss-cpp-sdk.so

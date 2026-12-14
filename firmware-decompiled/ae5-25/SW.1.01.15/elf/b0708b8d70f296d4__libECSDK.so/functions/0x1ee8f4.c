@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、X509_digest 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_sha1、X509_digest、ASN1_INTEGER_get、X509_get_ext_d2i、BASIC_CONSTRAINTS_free，使用字符串 "v3_purp.c"，并访问全局量 LAB_001eecd2，根据条件分支处理。
 // 名称：FUN_001ee8f4
 // 地址：0x1ee8f4
 // 组件：libECSDK.so

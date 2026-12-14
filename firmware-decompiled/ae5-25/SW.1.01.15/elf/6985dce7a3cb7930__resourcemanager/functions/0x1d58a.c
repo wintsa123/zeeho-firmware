@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、Autolock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::Mutex::lock、android::Mutex::Autolock::~Autolock，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001d58a
 // 地址：0x1d58a
 // 组件：resourcemanager

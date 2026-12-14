@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的分配路径（scsi_mq_alloc_queue），调用 blk_mq_init_queue、__scsi_init_queue。
+// 功能：分配多队列 SCSI 请求队列：blk_mq_init_queue 并设置 queuedata 与队列限制。
 // 名称：scsi_mq_alloc_queue
 // 地址：0xc059b108
 // 组件：Linux

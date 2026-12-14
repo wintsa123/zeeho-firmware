@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSServiceRefSockFD、select 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 DNSServiceRefSockFD、select、FUN_00012d6c、__errno_location、strerror，使用字符串 "select() returned %d errno %d %s "，并访问全局量 DAT_0002a134，根据条件分支处理。
 // 名称：FUN_00014352
 // 地址：0x14352
 // 组件：dns-sd

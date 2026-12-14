@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_getpage_gfp_constprop_0、unlock_page 的调用。
+// 功能：读取 shmem 符号链接：取符号链接页并返回其页内地址。
 // 名称：shmem_get_link
 // 地址：0xc04725ac
 // 组件：Linux

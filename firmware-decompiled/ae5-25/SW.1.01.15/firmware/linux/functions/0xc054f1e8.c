@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的归还路径（__clk_put），调用 warn_slowpath_null、clk_prepare_lock、clk_core_set_rate_nolock。
+// 功能：释放 clk 引用：从 core 的 clk 链表摘除，若当前速率超出限制范围则用 clk_core_set_rate_nolock 恢复，递减引用并 module_put，必要时释放 clk
 // 名称：__clk_put
 // 地址：0xc054f1e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::copy、QPixmap::fromImageInPlace 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00019d72、QImage::copy、QPixmap::fromImageInPlace、QImage::~QImage、QPixmap::QPixmap，操作全局量 LAB_000199e4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000199c2
 // 地址：0x199c2
 // 组件：libqoffscreen.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cb74、FUN_0002f4dc、dbus_type_is_valid，使用字符串 "dbus_type_is_basic"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_0002cc84
 // 地址：0x2cc84
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_buf_alloc、kvfree 的调用。
+// 功能：seq_file 定位辅助：从指定 64 位位置 position 开始反复调用 start/show/next 直到越过 position，跳过 show 输出、在缓冲区将满时倍增扩容（返回 -ENOMEM 或扩容重试 -EAGAIN），到达目标后把已消费长度暂留在 seq->count/from，记录新位置
 // 名称：traverse
 // 地址：0xc04a7f58
 // 组件：Linux

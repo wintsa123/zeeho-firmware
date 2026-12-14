@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ImplicitRuleManagerImpl::self、ImplicitRuleManagerImpl::trigger 的调用。
+// 功能：隐式规则触发器回调：取 ImplicitRuleManagerImpl 单例，存在则把规则触发参数转交其 trigger 处理并返回 0，单例为空返回 -1。
 // 名称：trigger
 // 地址：0x41fa4780
 // 组件：libappframework.so.1.0.0

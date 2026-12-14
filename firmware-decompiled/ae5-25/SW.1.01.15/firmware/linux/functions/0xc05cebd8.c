@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x60 处的操作。
+// 功能：从 composite 配置中移除函数：调用函数释放回调、摘除函数链表并清零函数指针，最后调用 free_func 释放。
 // 名称：usb_remove_function
 // 地址：0xc05cebd8
 // 组件：Linux

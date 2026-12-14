@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：通知 KM 地址映射变更：调用 KM 的 mapping 回调，没有 KM 返回 -EINVAL。
 // 名称：km_new_mapping
 // 地址：0xc068d780
 // 组件：Linux

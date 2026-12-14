@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::PutObjectRequest::PutObjectRequest、function 的调用。
+// 功能：实现 PutObjectAsync：设置、写入或发送数据；调用 Aws::S3::S3Client::PutObjectAsync、Model::PutObjectRequest::PutObjectRequest、function、shared_ptr、FUN_0028f6f6，返回处理结果。
 // 名称：PutObjectAsync
 // 地址：0x27e6d6
 // 组件：libaws-cpp-sdk-s3.so

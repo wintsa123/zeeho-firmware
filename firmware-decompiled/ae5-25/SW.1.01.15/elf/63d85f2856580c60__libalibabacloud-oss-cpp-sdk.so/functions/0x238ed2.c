@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、_Executor 的调用。
+// 功能：实现 _M_lookahead：处理相关业务逻辑；调用 vector、_Executor、_M_search_from_first、size，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_lookahead
 // 地址：0x238ed2
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、clk_prepare_lock 的调用。
+// 功能：在 debugfs 中导出整棵时钟树：持 clk_prepare_lock，遍历 clk_root_list，对每个根调用 clk_dump_subtree 输出 JSON 风格文本，节点间输出逗号并收尾
 // 名称：clk_dump
 // 地址：0xc054e7f8
 // 组件：Linux

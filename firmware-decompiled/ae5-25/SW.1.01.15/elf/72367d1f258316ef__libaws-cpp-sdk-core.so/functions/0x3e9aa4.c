@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、GetJsonObjectCopy 的调用。
+// 功能：按键（CrtString）在 JsonView 对象中查找子对象并复制为 JsonObject：找到时用 aws_json_value* 构造 JsonObject，否则返回空 JsonObject。
 // 名称：GetJsonObjectCopy
 // 地址：0x3e9aa4
 // 组件：libaws-cpp-sdk-core.so

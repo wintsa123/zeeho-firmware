@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_do_endian_u32、yaffs2_checkpt_wr 的调用。
+// 功能：递归写出 tnode 树到 checkpoint：叶子层写出 tnode 编号并写 tnode 数据（大端时先拷贝到临时缓冲并做端序转换），非叶子层递归处理 8 个孩子项，返回是否全部成功。
 // 名称：yaffs2_checkpt_tnode_worker
 // 地址：0xc04f83e0
 // 组件：Linux

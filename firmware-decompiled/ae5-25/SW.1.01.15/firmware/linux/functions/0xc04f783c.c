@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的初始化路径（yaffs_attribs_init），调用 current_kernel_time64。
+// 功能：初始化对象属性：写入给定的 uid/gid 与 inode 值，并将 ctime、mtime、atime 三个时间戳全部置为 current_kernel_time64 获取的当前时间。
 // 名称：yaffs_attribs_init
 // 地址：0xc04f783c
 // 组件：Linux

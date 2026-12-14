@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_set_word、CRYPTO_malloc 的调用。
+// 功能：实现 BN_pseudo_rand：处理相关业务逻辑；调用 BN_set_word、CRYPTO_malloc、ERR_put_error、RAND_bytes、BN_bin2bn，使用字符串 "crypto/bn/bn_rand.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_pseudo_rand
 // 地址：0x953e0
 // 组件：libcrypto.so.1.1

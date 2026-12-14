@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined2 *)(iVar5 + -8) 分派处理分支。
+// 功能：校验 POSIX ACL 条目合法性：计算末尾 acl+0x10+a_count*8，检查长度溢出；逐条检查 8 字节条目 e_perm 高位（&0xfff8）须为 0；按状态机校验 e_tag 顺序：USER_OBJ(1)→NAMED_USER(2，id 非 -1)→GROUP_OBJ(4)→NAMED_GROUP(8，id 非 -1)→MASK(0x10)→OTHER(0x20)，只有含 GROUP_OBJ 才允许 MASK，NAMED_* 与 MASK 需按序，USER_OBJ/GROUP_OBJ 之外不能重复；遍历结束时状态须回到 0（已见 OTHER）否则返回 -EINVAL(0xffffffea)；成功返回 0
 // 名称：posix_acl_valid
 // 地址：0xc04c19ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：_Rb_tree 的 _M_get_node：调用节点分配器 allocate 申请一个 _Rb_tree_node 大小的内存。
 // 名称：_M_get_node
 // 地址：0x344cf8
 // 组件：libaws-cpp-sdk-core.so

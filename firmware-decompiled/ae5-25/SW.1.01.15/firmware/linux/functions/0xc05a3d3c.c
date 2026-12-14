@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_autopm_get_device、kmem_cache_alloc 的调用。
+// 功能：光盘驱动探测：自动 PM 取引用，分配 scsi_cd 与磁盘、分配编号并注册 srX 设备；发送 TEST UNIT READY 和 MODE SENSE 探测能力，读取型号与配置，初始化 cdrom_device_info，注册光盘设备并输出驱动信息。
 // 名称：sr_probe
 // 地址：0xc05a3d3c
 // 组件：Linux

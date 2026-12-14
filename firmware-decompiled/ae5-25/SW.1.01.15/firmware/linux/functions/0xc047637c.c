@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：percpu 平衡工作函数：回收空闲 chunk、扩展保留区 area map 并按需创建新 chunk。
 // 名称：pcpu_balance_workfn
 // 地址：0xc047637c
 // 组件：Linux

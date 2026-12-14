@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：DeleteArray<char>：非空时按字符数组语义析构（无操作）并按分配头定位后 Aws::Free 整块内存。
 // 名称：DeleteArray<char>
 // 地址：0x34b734
 // 组件：libaws-cpp-sdk-core.so

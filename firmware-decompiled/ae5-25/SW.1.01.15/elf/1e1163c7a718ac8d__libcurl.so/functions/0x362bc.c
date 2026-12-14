@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat64、access 的调用。
+// 功能：实现 curl_mime_filedata：处理相关业务逻辑；调用 __xstat64、access、__xpg_basename、curl_mime_filename，操作全局量 DAT_0007587c、LAB_000359c0_1，根据条件分支处理，读写参数对象字段。
 // 名称：curl_mime_filedata
 // 地址：0x362bc
 // 组件：libcurl.so

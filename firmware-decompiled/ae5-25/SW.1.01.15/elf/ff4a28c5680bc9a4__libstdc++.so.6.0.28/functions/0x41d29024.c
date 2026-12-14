@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_alloc、__aeabi_uidiv 的调用。
+// 功能：实现 _M_alloc_pools：初始化、分配或创建对象并建立所需关联；调用 std::pmr::__pool_resource::_M_alloc_pools、__throw_bad_alloc、__aeabi_uidiv、VectorUnsignedToFloat、VectorSignedToFloat，使用字符串 "NSt3pmr15memory_resourceE"，根据条件分支处理，包含循环遍历。
 // 名称：_M_alloc_pools
 // 地址：0x41d29024
 // 组件：libstdc++.so.6.0.28

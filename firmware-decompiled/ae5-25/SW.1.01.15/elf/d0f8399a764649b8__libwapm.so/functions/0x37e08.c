@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、__assert_fail 的调用。
+// 功能：实现 InterleaveTo：中止执行流程或报告断言失败；调用 webrtc::AudioBuffer::InterleaveTo、FUN_00037a5e、memcpy、__assert_fail，使用字符串 "data_ == frame->_payloadData"，并访问全局量 LAB_00037e2c，根据条件分支处理。
 // 名称：InterleaveTo
 // 地址：0x37e08
 // 组件：libwapm.so

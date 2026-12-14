@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BTPhone_init、BTPhone_deinit 的调用。
+// 功能：实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BtPhoneCallStatus::BTServiceCbk、BTPhone_init、BTPhone_deinit，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BTServiceCbk
 // 地址：0x3f8f0
 // 组件：libbluetooth_service.so

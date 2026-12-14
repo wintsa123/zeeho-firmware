@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_invert 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 EC_POINT_invert，返回处理结果。
 // 名称：FUN_000b1952
 // 地址：0xb1952
 // 组件：wpa_supplicant

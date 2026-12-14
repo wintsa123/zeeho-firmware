@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、CARRY4 的调用。
+// 功能：将当前 tick 设备的下次到期点设为 now + min_delta_ns；设备处于 shutdown 状态时直接返回，否则把差值换算成周期计数并调用 set_next_event 回调。
 // 名称：clockevents_program_min_delta
 // 地址：0xc044e308
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并释放 MemPoolT<52>::Block 对象，供池释放所有块时使用。
 // 名称：Delete<Aws::External::tinyxml2::MemPoolT<52>::Block>
 // 地址：0x3bfa3e
 // 组件：libaws-cpp-sdk-core.so

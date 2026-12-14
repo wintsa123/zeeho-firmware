@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_gmtime、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_gmtime、ERR_put_error、OPENSSL_gmtime_adj、ASN1_UTCTIME_adj、ASN1_GENERALIZEDTIME_adj，使用字符串 "a_time.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0020da30
 // 地址：0x20da30
 // 组件：libECSDK.so

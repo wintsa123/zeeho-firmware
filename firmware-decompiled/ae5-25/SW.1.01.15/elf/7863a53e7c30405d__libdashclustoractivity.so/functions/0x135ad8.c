@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_DialogConnect::setupUi：对象名为空时设置 qstring_literal 生成的对象名；按 0x258×0x400 设置控件尺寸，最小/最大尺寸均为 0x400 方向（反编译寄存器参数显示不全）；设置窗口标题字面量，最后 connectSlotsByName 自动连接槽。
 // 名称：setupUi
 // 地址：0x135ad8
 // 组件：libdashclustoractivity.so

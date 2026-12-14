@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback 的调用。
+// 功能：实现 ParseMessageSetItem：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::ParseMessageSetItem、io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback、ParseFieldMaybeLazily、io::CodedInputStream::~CodedInputStream，操作全局量 LAB_00083a…
 // 名称：ParseMessageSetItem
 // 地址：0x83a3c
 // 组件：libprotobuf.so.8.0.0

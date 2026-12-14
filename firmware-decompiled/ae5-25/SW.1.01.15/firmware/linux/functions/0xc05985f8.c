@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_eh_get_sense），调用 scsi_send_eh_cmnd、scsi_decide_disposition。
+// 功能：对失败但未取得 sense 的命令发 REQUEST SENSE，补齐 sense 后重新决定处置。
 // 名称：scsi_eh_get_sense
 // 地址：0xc05985f8
 // 组件：Linux

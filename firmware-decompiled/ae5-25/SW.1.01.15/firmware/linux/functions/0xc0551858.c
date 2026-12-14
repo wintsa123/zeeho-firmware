@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、put_pid 的调用。
+// 功能：为进程设置控制 tty：更新 tty 的 session/pgrp pid 引用与进程 signal->tty，处理进程组和会话关联
 // 名称：__proc_set_tty
 // 地址：0xc0551858
 // 组件：Linux

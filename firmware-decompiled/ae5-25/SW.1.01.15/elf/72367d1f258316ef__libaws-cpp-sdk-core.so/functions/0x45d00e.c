@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：停止默认主机解析器：无待处理引用时清理解析器本体
 // 名称：FUN_0045d00e
 // 地址：0x45d00e
 // 组件：libaws-cpp-sdk-core.so

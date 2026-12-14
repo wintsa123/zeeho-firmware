@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_driver），调用 warn_slowpath_null、driver_register、i2c_for_each_dev。
+// 功能：注册 I2C 驱动：初始化 driver 结构、设置 owner 与 probe/remove/match 回调并调用 driver_register，成功后遍历已有 I2C 设备触发匹配。
 // 名称：i2c_register_driver
 // 地址：0xc05ebc88
 // 组件：Linux

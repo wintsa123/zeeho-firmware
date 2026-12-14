@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、bitmap_find_next_zero_area_off 的调用。
+// 功能：固定地址分配算法：检查调用者指定的固定基址是否落在当前 chunk 内，再用 bitmap_find_next_zero_area_off 验证该区间空闲，否则 warn_slowpath_null 告警返回失败。
 // 名称：gen_pool_fixed_alloc
 // 地址：0xc05405fc
 // 组件：Linux

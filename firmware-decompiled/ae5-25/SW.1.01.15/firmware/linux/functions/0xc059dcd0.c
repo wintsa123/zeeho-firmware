@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：SCSI 总线 uevent 回调：对 SCSI 设备类型生成 MODALIAS=scsi:t-0x%02x 环境变量，供 udev 按设备类型匹配模块。
 // 名称：scsi_bus_uevent
 // 地址：0xc059dcd0
 // 组件：Linux

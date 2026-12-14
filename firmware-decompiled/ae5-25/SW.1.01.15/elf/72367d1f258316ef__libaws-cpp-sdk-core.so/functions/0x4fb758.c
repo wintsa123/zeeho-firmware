@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、pthread_setspecific 的调用。
+// 功能：清理线程局部随机状态：依次调用 FUN_00506b8c 处理控制块 +0x30 和 +8 的状态，清空偏移 +0x58 的标志，并在 TLS 键存在时把 pthread 特定值置空，失败返回 -1。
 // 名称：FUN_004fb758
 // 地址：0x4fb758
 // 组件：libaws-cpp-sdk-core.so

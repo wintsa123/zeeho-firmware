@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_GetTLS、direct_messages_warn 的调用。
+// 功能：实现 Core_PopIdentity：处理相关业务逻辑；调用 Core_GetTLS、direct_messages_warn、direct_messages_bug，使用字符串 "Core_PopIdentity"，根据条件分支处理，读写参数对象字段。
 // 名称：Core_PopIdentity
 // 地址：0x465ec
 // 组件：libdirectfb-1.6.so.0.3.0

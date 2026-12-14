@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、HashingUtils::HashString 的调用。
+// 功能：ContentCryptoSchemeMapper::GetContentCryptoSchemeForName：对名称做 HashString，与三个预置哈希比较返回 0/1/2（AES/CBC/PKCS5Padding、AES/CTR/NoPadding、AES/GCM/NoPadding），未知名称断言失败。
 // 名称：GetContentCryptoSchemeForName
 // 地址：0x34ff48
 // 组件：libaws-cpp-sdk-core.so

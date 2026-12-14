@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
+// 功能：解除蓝牙绑定：把地址转 hex 打印后调用 Api_BtPhone::app_btRemoveBond 并返回结果。
 // 名称：RemoveBTPhoneBound
 // 地址：0x153018
 // 组件：libdashclustoractivity.so

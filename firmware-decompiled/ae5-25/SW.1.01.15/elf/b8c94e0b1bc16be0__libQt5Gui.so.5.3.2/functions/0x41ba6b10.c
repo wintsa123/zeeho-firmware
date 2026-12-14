@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 frameStartIndex、frameEndIndex 的调用。
+// 功能：实现 draw：处理相关业务逻辑；调用 QPaintBuffer::draw、frameStartIndex、frameEndIndex、QPainter::isActive、QPainter::paintEngine，操作全局量 PTR_LAB_41baa0e4_1_41bf2e2c、PTR_LAB_41baa126_1_41bf2e40，根据条件分支处理，包含循环遍历。
 // 名称：draw
 // 地址：0x41ba6b10
 // 组件：libQt5Gui.so.5.3.2

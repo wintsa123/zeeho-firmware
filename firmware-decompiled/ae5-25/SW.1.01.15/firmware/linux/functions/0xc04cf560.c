@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：读取 configfs dirent 的名称指针，名称缺失时断言失败。
 // 名称：configfs_get_name
 // 地址：0xc04cf560
 // 组件：Linux

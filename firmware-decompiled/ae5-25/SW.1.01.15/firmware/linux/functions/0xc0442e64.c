@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在 SRCU 宽限期推进后重新安排 delayed work，避免丢失后续批次
 // 名称：srcu_reschedule
 // 地址：0xc0442e64
 // 组件：Linux

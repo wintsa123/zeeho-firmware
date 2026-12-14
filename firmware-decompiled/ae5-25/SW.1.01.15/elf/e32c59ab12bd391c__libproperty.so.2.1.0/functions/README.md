@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 50 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 50 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11814 → 0x1181a → 0x10b44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10be8 → 0x11018 → 0x11354 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -53,16 +53,16 @@
 | [0x10b70](0x10b70.c) | `FUN_00010b70` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ba4](0x10ba4.c) | `_FINI_0` | ELF 退出清理，0x220a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x109bc 调用 \_\_cxa\_finalize，再调用 0x10b44 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10be4](0x10be4.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10be8](0x10be8.c) | `whitespace_cb` | 功能未能确认；可见比较两个字符串、在给定长度内比较字符串的操作。 | 待确认 | — |
-| [0x10de4](0x10de4.c) | `FUN_00010de4` | 功能未能确认；可见对 strlen、PropertyLogError 的调用。 | 待确认 | — |
-| [0x10f14](0x10f14.c) | `FUN_00010f14` | 功能未能确认；可见对 PropertyLogError、strlen 的调用。 | 待确认 | — |
-| [0x11018](0x11018.c) | `PropertyOpen` | 功能未能确认；可见对 \_\_assert\_fail、strlen 的调用。 | 待确认 | — |
-| [0x11354](0x11354.c) | `PropertyClose` | 功能未能确认；可见对 \_\_assert\_fail、mxmlDelete 的调用。 | 待确认 | — |
-| [0x114f0](0x114f0.c) | `PropertySet` | 功能未能确认；可见对 \_\_assert\_fail、PropertyLogError 的调用。 | 待确认 | — |
-| [0x11604](0x11604.c) | `PropertySync` | 功能未能确认；可见对 \_\_assert\_fail、PropertyLogError 的调用。 | 待确认 | — |
-| [0x11668](0x11668.c) | `PropertyGet` | 功能未能确认；可见对 \_\_assert\_fail、PropertyLogError 的调用。 | 待确认 | — |
-| [0x11790](0x11790.c) | `PropertyLogTypeVNL` | 功能未能确认；可见对 vsnprintf、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x10be8](0x10be8.c) | `whitespace_cb` | 实现 whitespace\_cb：处理相关业务逻辑；调用 strcmp、strncmp，使用字符串 "html"，并访问全局量 DAT\_0001188f，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10de4](0x10de4.c) | `FUN_00010de4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、malloc、PropertyLogError、sprintf、fopen64，使用字符串 "Property"，并访问全局量 LAB\_00010e8c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10f14](0x10f14.c) | `FUN_00010f14` | 内部函数：作为内部辅助例程执行数据处理；调用 PropertyLogError、strlen、mxmlFindElement、PropertyLog、mxmlNewElement，使用字符串 "Property"，并访问全局量 LAB\_00010f58，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11018](0x11018.c) | `PropertyOpen` | 实现 PropertyOpen：中止执行流程或报告断言失败；调用 \_\_assert\_fail、strlen、PropertyLogError、access、PropertyLogWarn，使用字符串 "filename"，并访问全局量 LAB\_00011070，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11354](0x11354.c) | `PropertyClose` | 实现 PropertyClose：中止执行流程或报告断言失败；调用 \_\_assert\_fail、mxmlDelete、free、PropertyLogWarn、pthread\_mutex\_destroy，使用字符串 "property"，并访问全局量 LAB\_00011462，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x114f0](0x114f0.c) | `PropertySet` | 实现 PropertySet：中止执行流程或报告断言失败；调用 \_\_assert\_fail、PropertyLogError、PropertyLog、pthread\_mutex\_lock、FUN\_00010f14，使用字符串 "property"，并访问全局量 LAB\_0001150e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11604](0x11604.c) | `PropertySync` | 实现 PropertySync：中止执行流程或报告断言失败；调用 \_\_assert\_fail、FUN\_00010de4、PropertyLogError，使用字符串 "property"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11668](0x11668.c) | `PropertyGet` | 实现 PropertyGet：中止执行流程或报告断言失败；调用 \_\_assert\_fail、PropertyLogError、PropertyLog、pthread\_mutex\_lock、FUN\_00010f14，使用字符串 "property"，并访问全局量 LAB\_00011686，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11790](0x11790.c) | `PropertyLogTypeVNL` | 实现 PropertyLogTypeVNL：输出日志或调试信息；调用 malloc、vsnprintf、\_\_android\_log\_print、free，使用字符串 "%s"，并访问全局量 DAT\_00011d40，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11814](0x11814.c) | `PropertyLog` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1181a](0x1181a.c) | `PropertyLogWarn` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11820](0x11820.c) | `PropertyLogError` | 功能未能确认；可见对 PropertyLogTypeVNL 的调用。 | 待确认 | — |
+| [0x11820](0x11820.c) | `PropertyLogError` | 实现 PropertyLogError：输出日志或调试信息；调用 PropertyLogTypeVNL。 | 已确认（静态）、重点复核 | — |
 | [0x1183c](0x1183c.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

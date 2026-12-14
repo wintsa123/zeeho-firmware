@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：结束 H1 流并回收：取消首字节超时任务，按条件在升级成功时切换协议，忽略响应已收完/发完情况下的错误码，摘链并记录完成日志，最终按 Connection:close 关闭连接并更新流状态
 // 名称：FUN_0042a974
 // 地址：0x42a974
 // 组件：libaws-cpp-sdk-core.so

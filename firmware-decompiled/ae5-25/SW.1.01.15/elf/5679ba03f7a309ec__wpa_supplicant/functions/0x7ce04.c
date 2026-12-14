@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000c5680、FUN_000204c8、frame、FUN_000c5784、Length，使用字符串 "EAP-TNC: Invalid frame (pos=%p len=%lu)"，并访问全局量 LAB_0007ce60，按多分支选择处理路径。
 // 名称：FUN_0007ce04
 // 地址：0x7ce04
 // 组件：wpa_supplicant

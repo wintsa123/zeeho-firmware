@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EC_KEY_clear_flags：清理、释放相关资源或注销对象；读写参数对象字段。
 // 名称：EC_KEY_clear_flags
 // 地址：0x1c8e20
 // 组件：libECSDK.so

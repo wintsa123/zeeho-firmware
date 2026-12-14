@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_c_str 的调用。
+// 功能：解析端点规则引用 { ref: ... }：读取 ref 字符串并生成引用表达式节点；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054fda4
 // 地址：0x54fda4
 // 组件：libaws-cpp-sdk-core.so

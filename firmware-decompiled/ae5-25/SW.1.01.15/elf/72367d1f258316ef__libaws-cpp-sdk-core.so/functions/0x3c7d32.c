@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 string→string 哈希表当前桶数组是否指向对象内嵌的单桶存储，返回对应布尔值（用于避免错误释放内嵌桶）。
 // 名称：_M_uses_single_bucket
 // 地址：0x3c7d32
 // 组件：libaws-cpp-sdk-core.so

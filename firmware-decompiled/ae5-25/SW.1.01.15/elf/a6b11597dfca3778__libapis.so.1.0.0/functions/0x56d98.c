@@ -1,4 +1,4 @@
-// 功能：功能未能确认；无线连接 slots_refresh_scan 中可见停止定时器，间接调用目标待核。
+// 功能：刷新扫描槽：以 wlan0 构造 std::string 调用 this+8 处控制对象虚表 +0x10 的扫描方法，若 this+0xc 有定时器对象则停止它。
 // 名称：slots_refresh_scan
 // 地址：0x56d98
 // 组件：libapis.so.1.0.0

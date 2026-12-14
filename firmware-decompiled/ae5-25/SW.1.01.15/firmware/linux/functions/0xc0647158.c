@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：在 netlink 协议表中按 pid/端口号查找 socket：按 jhash(pid,portid) 定位哈希桶并遍历桶链表比较 sk_pid 与端口 ID，返回匹配 socket 或 NULL。
 // 名称：__netlink_lookup.constprop.0
 // 地址：0xc0647158
 // 组件：Linux

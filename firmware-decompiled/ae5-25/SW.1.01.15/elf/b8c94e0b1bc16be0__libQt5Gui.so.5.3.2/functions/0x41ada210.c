@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::processMouseEvent。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad9e36、FUN_41ada068，操作全局量 PTR_FUN_41ada210_1_41bf0bac，读写参数对象字段，返回处理结果。
 // 名称：FUN_41ada210
 // 地址：0x41ada210
 // 组件：libQt5Gui.so.5.3.2

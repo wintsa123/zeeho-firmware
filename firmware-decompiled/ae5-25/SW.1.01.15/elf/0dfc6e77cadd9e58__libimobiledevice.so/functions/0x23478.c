@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_receive_with_timeout、debug_info_real 的调用。
+// 功能：实现 property_list_service_receive_plist_with_timeout：查询、读取或获取所需数据；调用 service_receive_with_timeout、debug_info_real、malloc、service_receive、packet，使用字符串 "internal_plist_receive_timeout"，并访问全局量 LAB_00023288，根据条件分支处理。
 // 名称：property_list_service_receive_plist_with_timeout
 // 地址：0x23478
 // 组件：libimobiledevice.so

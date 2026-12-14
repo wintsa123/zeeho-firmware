@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qInitResources_res_qr、__aeabi_atexit 的调用。
+// 功能：库初始化入口：注册 res_qr 二维码资源，并登记进程退出时的静态对象析构。
 // 名称：_INIT_2
 // 地址：0x41e94730
 // 组件：libcomviews.so.1.0.0

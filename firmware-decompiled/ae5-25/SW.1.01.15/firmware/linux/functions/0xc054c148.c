@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fb_var_to_videomode、fb_mode_is_equal 的调用。
+// 功能：按显示变量查找匹配的 fb_videomode：调用 fb_var_to_videomode 把 var 转成 videomode，遍历模式链表用 fb_mode_is_equal 逐项比较，找到返回该模式指针，未找到返回 NULL。
 // 名称：fb_match_mode
 // 地址：0xc054c148
 // 组件：Linux

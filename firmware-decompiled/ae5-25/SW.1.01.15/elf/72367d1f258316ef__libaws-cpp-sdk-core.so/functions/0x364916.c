@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：释放一个含 EventHeaderValue 的红黑树节点：销毁节点值并归还节点内存。
 // 名称：_M_drop_node
 // 地址：0x364916
 // 组件：libaws-cpp-sdk-core.so

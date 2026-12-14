@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、__pageblock_pfn_to_page 的调用。
+// 功能：compaction 分配器回调：在 zone 内找空闲页块、隔离空闲页并映射后返回可分给迁移的页。
 // 名称：compaction_alloc
 // 地址：0xc04772a4
 // 组件：Linux

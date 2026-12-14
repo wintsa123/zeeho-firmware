@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le、_find_first_bit_le 的调用。
+// 功能：在节点位图中查找大于当前节点的下一个编号，到末尾后回绕找首个
 // 名称：__next_node_in
 // 地址：0xc0530f98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strlcpy 的调用。
+// 功能：处理 RTM_NEWLINK：解析属性与 kind，查找或创建 rtnl_link_ops；按 IFLA_IFNAME/IFINDEX 定位已有设备并 do_setlink，或按 ops 新建设备（处理 netns、name 唯一化、rtnl_create_link、register_netdevice），失败释放并返回错误。
 // 名称：rtnl_newlink
 // 地址：0xc0635a48
 // 组件：Linux

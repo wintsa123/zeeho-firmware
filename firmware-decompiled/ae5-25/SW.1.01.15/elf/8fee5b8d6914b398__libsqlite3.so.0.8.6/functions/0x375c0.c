@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001cfe0、FUN_0001d698、strlen、FUN_000355e4、memcpy，使用字符串 "foreign key on %s should reference only one c…"，并访问全局量 LAB_00037782，根据条件分支处理。
 // 名称：FUN_000375c0
 // 地址：0x375c0
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、func_0x00014b7c 的调用。
+// 功能：实现 mmc_detect：处理相关业务逻辑；调用 software_udf、func_0x00014b7c、mmc_get_card、_mmc_detect_card_removed、mmc_put_card，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_detect
 // 地址：0x14c08
 // 组件：mmc_core.ko

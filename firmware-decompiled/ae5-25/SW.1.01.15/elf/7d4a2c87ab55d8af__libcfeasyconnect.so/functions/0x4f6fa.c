@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：释放 QList<QString> 的共享数据：逆序析构区间内每个 QString 后 QListData::dispose。
 // 名称：FUN_0004f6fa
 // 地址：0x4f6fa
 // 组件：libcfeasyconnect.so

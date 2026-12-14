@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、regmap_precious 的调用。
+// 功能：根据用户传入偏移定位寄存器转储的起始寄存器号，兼容 cached/起始地址过滤。
 // 名称：regmap_debugfs_get_dump_start.part.0
 // 地址：0xc058fe24
 // 组件：Linux

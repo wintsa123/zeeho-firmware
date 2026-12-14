@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 nmea_parser_drop：中止执行流程或报告断言失败；调用 __assert_fail、free，使用字符串 "parser && parser->buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：nmea_parser_drop
 // 地址：0x14520
 // 组件：libnmea.so.0.5.3

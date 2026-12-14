@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_loop_group_release 的调用。
+// 功能：服务器引导销毁实现：释放事件循环组引用并释放引导对象内存
 // 名称：s_server_bootstrap_destroy_impl
 // 地址：0x456630
 // 组件：libaws-cpp-sdk-core.so

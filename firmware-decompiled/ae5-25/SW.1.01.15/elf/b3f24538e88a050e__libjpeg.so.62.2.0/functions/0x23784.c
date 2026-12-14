@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 jpeg_input_complete：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：jpeg_input_complete
 // 地址：0x23784
 // 组件：libjpeg.so.62.2.0

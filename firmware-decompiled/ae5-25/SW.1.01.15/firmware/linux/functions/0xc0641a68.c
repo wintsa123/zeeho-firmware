@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、strlen 的调用。
+// 功能：通用动作表遍历器：RTM_DELACTION(0x31) 时输出动作 kind 并遍历哈希表释放该类所有动作、统计删除数量并写回 TCA_ACT_COUNT；RTM_GETACTION(0x32) 时从 dump 上下文索引继续遍历哈希桶，用 tcf_action_dump_1 把动作输出到 skb（单次最多 32 个）并推进索引；其他命令告警返回 -EINVAL。
 // 名称：tcf_generic_walker
 // 地址：0xc0641a68
 // 组件：Linux

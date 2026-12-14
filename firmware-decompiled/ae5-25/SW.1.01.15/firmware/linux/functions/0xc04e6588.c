@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_range_is_writeback、fuse_writepage_locked 的调用。
+// 功能：FUSE 单页 writepage：若该页区间已在写回则重新置脏并解锁返回，否则交给 fuse_writepage_locked 排队并解锁。
 // 名称：fuse_writepage
 // 地址：0xc04e6588
 // 组件：Linux

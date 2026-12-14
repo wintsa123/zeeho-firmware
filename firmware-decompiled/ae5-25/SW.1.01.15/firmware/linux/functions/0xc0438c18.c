@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enqueue_rt_entity 的调用。
+// 功能：RT 类 enqueue_task 回调：调用 enqueue_rt_entity 把任务放入 rt_rq 并更新队列统计。
 // 名称：enqueue_task_rt
 // 地址：0xc0438c18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PasswordULFB70 VertifyPasswd 中可见启动定时器。
+// 功能：PasswordULFB70::VertifyPasswd(QString)：FB70 密码校验；要求 MCU 实例非空且输入长度 4：先取 MCU 上电密码状态，把 QString 的 4 个 UTF-16 单元截为字节（>0xff 置 0）逐位打印并发送 mcucom_tx_power_on_passwd，置等待标志 this[0x224]=1 并启动计时器，返回 1。
 // 名称：VertifyPasswd
 // 地址：0xde4c8
 // 组件：libdashclustoractivity.so

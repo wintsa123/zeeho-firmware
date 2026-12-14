@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strncmp、FUN_002bc680、software_udf、FUN_002bc0b0、VectorSignedToFloat，使用字符串 "null"，并访问全局量 LAB_002bc9e4，根据条件分支处理。
 // 名称：FUN_002bc8c0
 // 地址：0x2bc8c0
 // 组件：libGbtsTask.so

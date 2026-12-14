@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_shmpool、gGetDriverInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_core_shmpool、gGetDriverInfo、gGetDeviceInfo、dfb_system_videoram_length、dfb_system_auxram_length，使用字符串 "DirectFB/Graphics: %s %s %d.%d (%s) "，并访问全局量 LAB_000488a4，根据条件分支处理。
 // 名称：FUN_00048668
 // 地址：0x48668
 // 组件：libdirectfb-1.6.so.0.3.0

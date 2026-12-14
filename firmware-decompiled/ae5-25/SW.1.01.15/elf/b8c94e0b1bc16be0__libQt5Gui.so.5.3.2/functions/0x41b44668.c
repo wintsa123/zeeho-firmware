@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::hasComplexSelection、QTextCursor::selectedTableCells 的调用。
+// 功能：实现 mergeCells：复制、移动或整理数据；调用 QTextTable::mergeCells、QTextCursor::hasComplexSelection、QTextCursor::selectedTableCells，根据条件分支处理，返回处理结果。
 // 名称：mergeCells
 // 地址：0x41b44668
 // 组件：libQt5Gui.so.5.3.2

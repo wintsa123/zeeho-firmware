@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：握手后消息处理：接收并解析一条握手后消息；先检查 param_1 是否为空；主要调用 FUN_0048297c、FUN_004f3c00、FUN_00481d3c、FUN_004842d4；失败返回 -1。
 // 名称：FUN_004b89f4
 // 地址：0x4b89f4
 // 组件：libaws-cpp-sdk-core.so

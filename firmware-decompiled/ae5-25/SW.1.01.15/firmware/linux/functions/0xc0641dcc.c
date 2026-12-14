@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、tca_action_flush_constprop_0 的调用。
+// 功能：处理动作 GET/DEL 请求：解析动作属性数组，对带 NLM_F_ROOT 的 DEL 走 tca_action_flush 清空分支；否则逐个解析动作 kind，查找动作 ops 并调用其 get 回调（+0x30）取得动作对象、组织成链表，随后按命令构造响应消息（GET 用 rtnl_unicast 单播，DEL 用 rtnetlink_send 广播），最后销毁动作链表。
 // 名称：tca_action_gd.constprop.0
 // 地址：0xc0641dcc
 // 组件：Linux

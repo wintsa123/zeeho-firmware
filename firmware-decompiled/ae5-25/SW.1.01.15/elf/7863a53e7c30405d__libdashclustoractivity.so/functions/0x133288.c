@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::replace 的调用。
+// 功能：StatusDataInfo::cutUnitStr：若传入字符串 != "--"，依次把 "bar"、"kPa"、"psi" 以及常量串 DAT_001943f8、DAT_001943f4（各替换首个）替换成空串以剥离压力单位；最后把 param_3 的字符串数据移交给返回对象（param_3 置 shared_null）。
 // 名称：cutUnitStr
 // 地址：0x133288
 // 组件：libdashclustoractivity.so

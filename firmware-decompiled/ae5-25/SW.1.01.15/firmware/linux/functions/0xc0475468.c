@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、queue_delayed_work_on 的调用。
+// 功能：延迟唤醒 wb：以 5 秒延迟把 wb 工作排入系统工作队列。
 // 名称：wb_wakeup_delayed
 // 地址：0xc0475468
 // 组件：Linux

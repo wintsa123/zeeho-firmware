@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateURI、strlen 的调用。
+// 功能：实现 xmlBuildURI：处理相关业务逻辑；调用 xmlCreateURI、FUN_0004aeac、strlen、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlBuildURI: out of memory "，并访问全局量 LAB_0004b982，根据条件分支处理。
 // 名称：xmlBuildURI
 // 地址：0x4b674
 // 组件：libxml2.so.2.7.8

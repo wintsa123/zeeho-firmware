@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、strlen 的调用。
+// 功能：QString 拼接辅助：复制输入 QString，再把 UTF-8 字符串 param_3 追加到末尾并返回。
 // 名称：FUN_0007dd7a
 // 地址：0x7dd7a
 // 组件：libcfeasyconnect.so

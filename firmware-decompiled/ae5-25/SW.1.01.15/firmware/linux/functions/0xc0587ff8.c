@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出 CPU physical_package_id：当前构建固定输出 -1 并带换行。
 // 名称：physical_package_id_show
 // 地址：0xc0587ff8
 // 组件：Linux

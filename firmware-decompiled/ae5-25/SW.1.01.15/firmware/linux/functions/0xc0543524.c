@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、dev_warn 的调用。
+// 功能：尝试把单缓冲区映射为 DMA 地址：地址在设备掩码内时直接返回物理地址，否则调用 swiotlb_tbl_map_single 走反弹缓冲区；掩码不够时限速 dev_warn 打印 'Cannot do DMA to address' 并返回错误地址。
 // 名称：map_single
 // 地址：0xc0543524
 // 组件：Linux

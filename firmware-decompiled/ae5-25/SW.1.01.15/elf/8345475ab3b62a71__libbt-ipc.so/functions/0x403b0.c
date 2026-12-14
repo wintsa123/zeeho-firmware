@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：取当前单调时间戳：用 clock_gettime(CLOCK_MONOTONIC) 返回自启动起的毫秒数。
 // 名称：bw_tick_get
 // 地址：0x403b0
 // 组件：libbt-ipc.so

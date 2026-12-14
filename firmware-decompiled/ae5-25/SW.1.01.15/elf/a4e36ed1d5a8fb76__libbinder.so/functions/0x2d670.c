@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::closeFileDescriptors、self 的调用。
+// 功能：实现 freeBuffer：清理、释放相关资源或注销对象；调用 android::IPCThreadState::freeBuffer、Parcel::closeFileDescriptors、self、Parcel::writeInt32、Parcel::writePointer，根据条件分支处理，返回处理结果。
 // 名称：freeBuffer
 // 地址：0x2d670
 // 组件：libbinder.so

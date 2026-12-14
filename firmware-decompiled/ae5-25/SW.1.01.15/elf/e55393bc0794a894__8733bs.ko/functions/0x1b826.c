@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：实现 rtw_rx_dbg_ip_statistic_init：初始化、分配或创建对象并建立所需关联；调用 sscanf，使用字符串 "%hhu.%hhu.%hhu.%hhu:%hu %hhx"，读写参数对象字段。
 // 名称：rtw_rx_dbg_ip_statistic_init
 // 地址：0x1b826
 // 组件：8733bs.ko

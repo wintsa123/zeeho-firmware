@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_new_stream、avio_seek、FUN_0009f3ec、av_log、avpriv_set_pts_info，使用字符串 "invalid fps: %d "，并访问全局量 LAB_000a819c，根据条件分支处理。
 // 名称：FUN_000a806c
 // 地址：0xa806c
 // 组件：libavformat.so.56.15.102

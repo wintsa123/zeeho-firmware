@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、abort 的调用。
+// 功能：实现 BTConnectionCbk：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTConnectionCbk、__android_log_print、abort、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、FUN_000442fc，使用字符串 "ProfileConnectManager"，并访问全局量 LAB_000447b4，根据条件分支处理。
 // 名称：BTConnectionCbk
 // 地址：0x44788
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_wait_status_ready_constprop_0、nand_wait_ready 的调用。
+// 功能：大页 NAND 命令发送：写入命令字节、按大页格式发送列/页地址周期，并根据命令类型执行延时或等待就绪。
 // 名称：nand_command_lp
 // 地址：0xc05afeec
 // 组件：Linux

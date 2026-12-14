@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_compact_pages、get_page_from_freelist 的调用。
+// 功能：在直接回收路径中调用 try_to_compact_pages 尝试页面压缩，压缩成功后经 get_page_from_freelist 重试分配，并按压缩结果更新延迟压缩计数。
 // 名称：__alloc_pages_direct_compact
 // 地址：0xc0467220
 // 组件：Linux

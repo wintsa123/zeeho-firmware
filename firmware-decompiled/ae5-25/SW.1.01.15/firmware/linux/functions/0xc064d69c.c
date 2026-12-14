@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：分配 xtables 表信息结构：大小 size+0x40，检查尺寸上限与内存配额，小块（<0x8001）用 __kmalloc、大块用 vmalloc，清零头部并写入 size 字段，失败返回 NULL。
 // 名称：xt_alloc_table_info
 // 地址：0xc064d69c
 // 组件：Linux

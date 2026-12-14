@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_linkmsg、rtnl_link_get_net 的调用。
+// 功能：应用 RTM_NEWLINK 的设备属性修改：调用 validate_linkmsg，按 IFLA_IFNAME/MTU/TXQLEN/FLAGS/CHANGE/ADDRESS/BROADCAST/ALIAS/GROUP/MASTER/NET_NS/VFINFO 等逐项调用 setter，并在结束时发送状态变更通知，失败回滚部分修改。
 // 名称：do_setlink
 // 地址：0xc06345d4
 // 组件：Linux

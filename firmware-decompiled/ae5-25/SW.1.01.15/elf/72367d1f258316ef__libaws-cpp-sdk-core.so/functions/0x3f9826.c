@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在控制块内嵌存储构造 UnmanagedConnection：将 aws_http_connection* 与 aws_allocator* 参数传给其构造函数。
 // 名称：_S_construct<Aws::Crt::Http::UnmanagedConnection,aws_http_connection*&,aws_allocator*&>
 // 地址：0x3f9826
 // 组件：libaws-cpp-sdk-core.so

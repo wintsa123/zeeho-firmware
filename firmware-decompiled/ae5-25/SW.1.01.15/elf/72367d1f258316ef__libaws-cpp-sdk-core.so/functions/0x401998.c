@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_slot_downstream_read_window 的调用。
+// 功能：读取下游读窗口：调用 aws_channel_slot_downstream_read_window 返回窗口大小。
 // 名称：DownstreamReadWindow
 // 地址：0x401998
 // 组件：libaws-cpp-sdk-core.so

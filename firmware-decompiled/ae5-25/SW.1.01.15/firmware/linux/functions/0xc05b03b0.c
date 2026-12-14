@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的复位路径（nand_reset），调用 nand_get_default_data_interface、nand_setup_data_interface。
+// 功能：复位 NAND 芯片：调用芯片 reset 回调或 RESET 命令，取默认数据接口并配置当前时序。
 // 名称：nand_reset
 // 地址：0xc05b03b0
 // 组件：Linux

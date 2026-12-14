@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6a10c、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02e6a10c、FUN_ram_02e6869e，使用字符串 "[Memory Allocation Info] "。
 // 名称：FUN_ram_02d19c3c
 // 地址：0x2d19c3c
 // 组件：eCos

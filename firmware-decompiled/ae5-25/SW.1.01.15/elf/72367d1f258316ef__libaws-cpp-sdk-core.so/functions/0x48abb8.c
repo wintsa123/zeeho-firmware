@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：仅接受空 server_ems 扩展，校验通过后置位连接 +1 字节的 0x20 EMS 标志
 // 名称：FUN_0048abb8
 // 地址：0x48abb8
 // 组件：libaws-cpp-sdk-core.so

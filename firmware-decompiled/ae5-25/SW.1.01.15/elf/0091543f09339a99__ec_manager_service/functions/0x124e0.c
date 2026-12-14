@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getopt_long、signal 的调用。
+// 功能：程序主入口：解析 -h/-b/-d 命令行选项并按需安装崩溃信号处理，创建 EasyConnectManagerService 实例并向服务框架 Announcer 发布 "easyconnect.manager" Binder 服务。
 // 名称：FUN_000124e0
 // 地址：0x124e0
 // 组件：ec_manager_service

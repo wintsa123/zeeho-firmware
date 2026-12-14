@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 密钥更新接收；入参 param_1、param_2，主要调用 s2n_connection_is_quic_enabled、FUN_00484ba0、FUN_004f35f8、FUN_004e5078，并写入 p1+0xac、p1+0xcbc、p1+0x68 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005393b8
 // 地址：0x5393b8
 // 组件：libaws-cpp-sdk-core.so

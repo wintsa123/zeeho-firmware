@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：计算 ipc_ids 中当前最大的 IPC id：in_use 为 0 返回 -1，满额返回 0x7fff，否则遍历 idr 找最后一个有效槽位。
 // 名称：ipc_get_maxid
 // 地址：0xc04fb1b8
 // 组件：Linux

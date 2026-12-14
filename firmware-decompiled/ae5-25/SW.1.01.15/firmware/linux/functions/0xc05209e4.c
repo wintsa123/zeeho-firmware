@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的启动路径（blk_mq_start_request），调用 blk_add_timer。
+// 功能：启动 mq 请求：记录 start_time，设置 inflight 标志，调用 blk_add_timer 启动超时定时器，置 STARTED 位并清 COMPLETE 位。
 // 名称：blk_mq_start_request
 // 地址：0xc05209e4
 // 组件：Linux

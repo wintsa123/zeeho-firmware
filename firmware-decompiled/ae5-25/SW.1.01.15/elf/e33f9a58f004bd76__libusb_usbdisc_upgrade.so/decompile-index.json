@@ -9,7 +9,7 @@
     "external": 20,
     "entries": 61,
     "functions": 41,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -292,9 +292,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109dc.c",
-      "sha256": "caecf69ddf44eb1be1dad236b6288dde53626a3626d7a9c8a7601d40ce34951d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50708c5afd8a0b66f9efb0375bb01d6d8ac922746b3a23be3b92c4bf6603aead",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInitRequest、getODDdrv_fd、puts、ioctl、printf；使用字符串 \"open ODD drv fail.\"；根据条件分支处理"
     },
     {
       "address": "0x10a64",
@@ -302,9 +303,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a64.c",
-      "sha256": "9e009130d1f9cb55afcccbc560313833c56bcfff8aa862ff0772a0f3ed39b0ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1008efb96c4b7ea2df1f6cb56e7c202777a3f3ccc31e0fd964309d2d2fd2b52d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInitRequest、printf、getODDdrv_fd、puts、ioctl；使用字符串 \"Size= 0x %lx \"；根据条件分支处理"
     },
     {
       "address": "0x10aec",
@@ -312,9 +314,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10aec.c",
-      "sha256": "9b8cdf9a7df1d880f4519140a3ff2962764af6db995c0f5d7ca8821145d22142",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbf805a25f50e8294e892c960388b8d9287d721cc3e0ff12fde3499ffad475bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInitRequest、getODDdrv_fd、puts、ioctl；使用字符串 \"open ODD drv fail.\"；根据条件分支处理"
     },
     {
       "address": "0x10b6c",
@@ -322,9 +325,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b6c.c",
-      "sha256": "7d2018cd4a91895a01c21ca2bc1c2e8e23e7de7778cf30627629132ad3f12be3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf2b5db5e67ed2c031211a0b3890e3392813a3b607a24742445d42331010e5ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInitRequest、printf、getODDdrv_fd、puts、ioctl；使用字符串 \"Sectors= 0x %lx \"；根据条件分支处理"
     },
     {
       "address": "0x10bf4",
@@ -332,9 +336,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10bf4.c",
-      "sha256": "c833a512f10ec867ad4c6cb5c4feec30449383b1d0bf2974cb1b042420d32d29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f784a500fd17bf1405b6985b4f6221165acfc833901d86a1f87002e5a75b0b14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atapiInitRequest、getODDdrv_fd、puts、ioctl、printf；使用字符串 \"open ODD drv fail.\"；根据条件分支处理"
     },
     {
       "address": "0x10c60",
@@ -369,9 +374,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10de0.c",
-      "sha256": "5515a0fed2ee77553b6d698ec738458f6c34cc4aad334859f21e98acb36dfd28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b12eefa603c517ba34f0c4ae8dfa4bab978bd0dadd67acee709edf9c4a56b383",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fseek、ftell、printf；使用字符串 \"%s ,fseek failed \"；根据条件分支处理"
     },
     {
       "address": "0x10e38",
@@ -379,9 +385,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e38.c",
-      "sha256": "4466d3b603d205013256d59fd91991b93446a8c6fe03cc8f152890ee9ae9c83e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd12408152254fad175dc890fdf8a7e73a66874a849c6592e580352a00e3a737",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：返回处理结果"
     },
     {
       "address": "0x10e4c",
@@ -389,9 +396,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e4c.c",
-      "sha256": "844048e06c5b0bbf4fa6ae0a12caa577ae32628e309f4f03cbb0964dea66460a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "275724b05c9a4fefb96c0b056de9cda89e2720684e868736454a145883bab138",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：返回处理结果"
     },
     {
       "address": "0x10e60",
@@ -399,9 +407,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e60.c",
-      "sha256": "08e0916ee76cf5382efcbb526eeaa78734956615ec41b300ca5a10284deb2fd3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbb627a33f6040f1c2375bc419796ed46be2b05694e31b3a72b5a2e5ac81ce8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、puts、checkUSBPort、checkCARDPort、printf；使用字符串 \"malloc failed\"；并访问全局量 DAT_0001107c"
     },
     {
       "address": "0x11074",

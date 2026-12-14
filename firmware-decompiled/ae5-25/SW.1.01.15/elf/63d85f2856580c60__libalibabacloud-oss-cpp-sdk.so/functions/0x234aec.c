@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token、_M_try_char 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _M_match_token、_M_try_char、_M_bracket_expression、_M_insert_subexpr_begin、_StateSeq，使用字符串 "Parenthesis is not closed."，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00234aec
 // 地址：0x234aec
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::sender、__dynamic_cast 的调用。
+// 功能：SpSetupSliderContainer::valueChangeSlot：校验索引后把 sender 窗口位置与拖动点相加写入 QList<QPointF>，并同步 QList<int> 值、发出 valueChangeSig 后 update。
 // 名称：valueChangeSlot
 // 地址：0x41feb950
 // 组件：libcomwidgets.so.1.0.0

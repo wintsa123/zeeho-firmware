@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建转发身份代理策略：校验分配器，分配 0x1c 字节对象，初始化引用计数并绑定虚表 DAT_00673820，连接类型置为 1（转发）
 // 名称：aws_http_proxy_strategy_new_forwarding_identity
 // 地址：0x44b9ca
 // 组件：libaws-cpp-sdk-core.so

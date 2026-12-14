@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__throw_bad_alloc、operator_new、VectorUnsignedToFloat、FUN_0005fd44、FUN_0005fe90，操作全局量 PTR_LAB_000af2c0、PTR_LAB_000af2e8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004647c
 // 地址：0x4647c
 // 组件：gocsdk

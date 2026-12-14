@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 SBC 帧允许的最大 bitpool：根据声道数返回 blocks*16（单声道）或 blocks*32（双声道），非法时返回 0。
 // 名称：OI_SBC_MaxBitpool
 // 地址：0x7cd30
 // 组件：libbt-ipc.so

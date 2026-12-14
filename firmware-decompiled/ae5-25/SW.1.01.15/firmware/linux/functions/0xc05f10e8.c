@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_cpu_device、disableIRQinterrupts 的调用。
+// 功能：注册 cpufreq 驱动：校验 ops 组合、占位全局驱动指针、创建 boost 文件、注册 subsys 接口与 CPU 热插拔状态。
 // 名称：cpufreq_register_driver
 // 地址：0xc05f10e8
 // 组件：Linux

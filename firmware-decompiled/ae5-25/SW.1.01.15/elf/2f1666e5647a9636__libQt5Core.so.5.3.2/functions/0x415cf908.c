@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile::QFile、QDateTime::QDateTime 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFile::QFile、QDateTime::QDateTime、FUN_415cf880，读写参数对象字段，返回处理结果。
 // 名称：FUN_415cf908
 // 地址：0x415cf908
 // 组件：libQt5Core.so.5.3.2

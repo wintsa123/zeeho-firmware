@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的挂起路径（gpio_suspend），调用 kmem_cache_alloc。
+// 功能：GPIO 控制器挂起：分配寄存器快照缓冲区存到 _DAT_c0848140，保存 0x80 起 12 个寄存器、0x32e4 起 3 个寄存器、0x300/800/0x340 各 6 个 GPIO 寄存器当前值，返回 0。
 // 名称：gpio_suspend
 // 地址：0xc05488b8
 // 组件：Linux

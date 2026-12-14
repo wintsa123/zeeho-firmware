@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_internal_strlen、FUN_00032f08、FUN_00032f70、style、file，使用字符串 "..."，并访问全局量 DAT_00041778，根据条件分支处理。
 // 名称：FUN_00033010
 // 地址：0x33010
 // 组件：libubsan.so.1.0.0

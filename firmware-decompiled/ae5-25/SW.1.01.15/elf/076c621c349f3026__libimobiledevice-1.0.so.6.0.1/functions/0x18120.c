@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_read、usbmuxd_recv 的调用。
+// 功能：实现 idevice_connection_receive：查询、读取或获取所需数据；调用 SSL_read、usbmuxd_recv、FUN_00022cc0，操作全局量 LAB_00018136，根据条件分支处理，读写参数对象字段。
 // 名称：idevice_connection_receive
 // 地址：0x18120
 // 组件：libimobiledevice-1.0.so.6.0.1

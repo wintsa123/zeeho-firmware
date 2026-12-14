@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CIDME_LocalPsm、CIDME_RegistrationContext 的调用。
+// 功能：实现 CID_SendConnectCfm：初始化、分配或创建对象并建立所需关联；调用 CIDME_LocalPsm、CIDME_RegistrationContext、L2CA_ConnectCfm、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_SendConnectCfm
 // 地址：0x26ec58
 // 组件：libGbtsTask.so

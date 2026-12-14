@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreDFB_CreateSurface 的调用。
+// 功能：实现 dfb_surface_create_simple：初始化、分配或创建对象并建立所需关联；调用 CoreDFB_CreateSurface。
 // 名称：dfb_surface_create_simple
 // 地址：0x571dc
 // 组件：libdirectfb-1.6.so.0.3.0

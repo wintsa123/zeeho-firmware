@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_TM64_to_tm、mktime 的调用。
+// 功能：实现 mktime64：处理相关业务逻辑；调用 FUN_00013e9e、copy_TM64_to_tm、mktime、copy_tm_to_TM64、FUN_00013eec，操作全局量 DAT_00027ecc、DAT_00027ea0，根据条件分支处理，包含循环遍历。
 // 名称：mktime64
 // 地址：0x1428c
 // 组件：libplist.so

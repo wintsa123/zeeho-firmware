@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo ModeaddOperator 中可见请求重绘。
+// 功能：RideDataInfo::ModeaddOperator：两标志为 0 时打印 Key_Left 日志，列表多于 1 条时索引加一（越界回绕减长度），复制对应记录到 this+0x90 并刷新界面。
 // 名称：ModeaddOperator
 // 地址：0x12ca98
 // 组件：libdashclustoractivity.so

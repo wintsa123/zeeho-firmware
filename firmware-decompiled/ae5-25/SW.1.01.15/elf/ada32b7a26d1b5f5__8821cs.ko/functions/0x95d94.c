@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 c2h_mac_hidden_rpt_2_hdl：处理相关业务逻辑；调用 printk、len，使用字符串 "%s%sRTW: WARN %s len(%u) < %d "，根据条件分支处理，包含循环遍历。
 // 名称：c2h_mac_hidden_rpt_2_hdl
 // 地址：0x95d94
 // 组件：8821cs.ko

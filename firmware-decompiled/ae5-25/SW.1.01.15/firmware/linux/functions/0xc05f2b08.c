@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：从无序频率表中选择目标频率索引：按 relation 遍历表项并考虑 boost 标志与限制，越界打印告警。
 // 名称：cpufreq_table_index_unsorted
 // 地址：0xc05f2b08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造 XmlErrorMarshaller 的 unique_ptr（使用 Aws Deleter）
 // 名称：MakeUnique<Aws::Client::XmlErrorMarshaller>
 // 地址：0x332adc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(param_1 + 0x6f) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d73b5c、FUN_ram_02d60fcc、FUN_ram_02d5850a、FUN_ram_02d585c4、FUN_ram_02d558ea，使用字符串 "Locate VTSI Failed "，并访问全局量 LAB_ram_02d5a526，按多分支选择处理路径。
 // 名称：FUN_ram_02d5a188
 // 地址：0x2d5a188
 // 组件：eCos

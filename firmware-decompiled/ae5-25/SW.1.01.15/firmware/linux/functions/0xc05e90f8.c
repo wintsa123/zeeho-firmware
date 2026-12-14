@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn 的调用。
+// 功能：设置触摸轴参数：若目标 ABS 轴已在能力位图中启用，则把最大值和 fuzz 写入该轴的 input_absinfo；未启用时用 dev_warn 提示设备树为未配置的轴指定了参数。
 // 名称：touchscreen_set_params
 // 地址：0xc05e90f8
 // 组件：Linux

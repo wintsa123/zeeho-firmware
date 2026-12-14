@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 rtw_btc_ex_rx_rate_change_notify：处理相关业务逻辑；调用 snprintf、s、printk，使用字符串 "[BTCoex], %s(): rate id = %d, RTS_Rate = %d "，并访问全局量 LAB_00115ada，根据条件分支处理。
 // 名称：rtw_btc_ex_rx_rate_change_notify
 // 地址：0x115920
 // 组件：8733bs.ko

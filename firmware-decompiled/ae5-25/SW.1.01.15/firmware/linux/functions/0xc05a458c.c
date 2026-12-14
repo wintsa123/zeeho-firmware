@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_test_unit_ready、cdrom_get_media_event 的调用。
+// 功能：查询驱动器托盘与介质状态：发送 TEST UNIT READY 判断介质，或调用 cdrom_get_media_event 获取托盘事件，返回对应状态码。
 // 名称：sr_drive_status
 // 地址：0xc05a458c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、open 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free、strdup、FUN_00025212、FUN_000b3e40、FUN_000204c8，使用字符串 "random: Added entropy from %s (own_pool_ready…"，并访问全局量 DAT_001727cc，根据条件分支处理。
 // 名称：FUN_000b420c
 // 地址：0xb420c
 // 组件：wpa_supplicant

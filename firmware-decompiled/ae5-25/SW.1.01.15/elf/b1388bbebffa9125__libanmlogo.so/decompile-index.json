@@ -9,7 +9,7 @@
     "external": 6,
     "entries": 17,
     "functions": 11,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -107,9 +107,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1046c.c",
-      "sha256": "a8c0e4f1703d3dbfc79c0aa8473dc56ac66bf5e0dc3e880bd40ef1eb9c7a3cc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f85499d74335dc9dc6f1b1b5ef2355dcf196db59fdee68613b31b782fb131b3a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、IPC_FunctionCall；使用字符串 \"PFC_ANMLOGO\"；返回处理结果"
     },
     {
       "address": "0x104c0",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__aeabi_ldivmod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、FUN_00195738、__aeabi_ldivmod，使用字符串 "%5lld"，并访问全局量 LAB_001a2e56，根据条件分支处理。
 // 名称：FUN_001a2d80
 // 地址：0x1a2d80
 // 组件：libECSDK.so

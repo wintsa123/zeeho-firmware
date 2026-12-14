@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：数组列表按索引写入元素：先确保容量，成功 memcpy 到槽位，若索引超出当前 length 则扩展长度，失败返回 -1。
 // 名称：FUN_00421490
 // 地址：0x421490
 // 组件：libaws-cpp-sdk-core.so

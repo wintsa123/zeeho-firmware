@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unmap_single_vma 的调用。
+// 功能：批量解除 VMA 链上的用户映射：从 vma 起循环到 end_addr，逐段 unmap_single_vma 并累加释放统计，返回处理结束地址，处理截断边界。
 // 名称：unmap_vmas
 // 地址：0xc047b918
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、odm_get_bb_reg 的调用。
+// 功能：实现 halrf_iqk_info_dump：输出日志或调试信息；调用 snprintf、odm_get_bb_reg、odm_read_4byte，使用字符串 "%-20s "，并访问全局量 LAB_000ea652，根据条件分支处理。
 // 名称：halrf_iqk_info_dump
 // 地址：0xea632
 // 组件：8821cs.ko

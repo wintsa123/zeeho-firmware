@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：替换 shmem 页：分配新页并复制旧页内容，更新 radix 树项、迁移 LRU 并处理 swap 计数。
 // 名称：shmem_replace_page.constprop.0
 // 地址：0xc0471c98
 // 组件：Linux

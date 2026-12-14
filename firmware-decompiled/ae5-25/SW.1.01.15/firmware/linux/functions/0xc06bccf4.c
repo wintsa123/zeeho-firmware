@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x308 写入 param_1 偏移 0x154 处的操作。
+// 功能：初始化SIT隧道net_device：设置netdev_ops、type、addr_len、header_ops与headroom等字段。
 // 名称：ipip6_tunnel_setup
 // 地址：0xc06bccf4
 // 组件：Linux

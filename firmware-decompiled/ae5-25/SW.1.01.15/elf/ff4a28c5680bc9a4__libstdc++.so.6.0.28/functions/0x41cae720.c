@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 _Rb_tree_decrement：处理相关业务逻辑；调用 std::_Rb_tree_decrement，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_Rb_tree_decrement
 // 地址：0x41cae720
 // 组件：libstdc++.so.6.0.28

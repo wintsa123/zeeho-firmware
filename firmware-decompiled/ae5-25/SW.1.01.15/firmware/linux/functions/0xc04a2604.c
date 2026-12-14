@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、address_space_init_once 的调用。
+// 功能：初始化 inode 一次：memset 清零 inode 后调用 address_space_init_once 初始化 i_data，并初始化 i_devices/i_dentry 等链表与自旋锁。
 // 名称：inode_init_once
 // 地址：0xc04a2604
 // 组件：Linux

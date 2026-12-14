@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：获取扩展属性：构造 FUSE_GETXATTR（opcode 0x16），大小为 0 时仅取所需长度并封顶 64KB，否则读取属性值；ENOSYS 时置不支持标志并返回 EOPNOTSUPP。
 // 名称：fuse_getxattr
 // 地址：0xc04e868c
 // 组件：Linux

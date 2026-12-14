@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_swap_info、disableIRQinterrupts 的调用。
+// 功能：swap 槽释放通知（frontswap 路径）：PageSwapCache 页的 swap_info 启用前端存储/回调时，设置页标志并调用 ops 的槽位失效回调，通知 offset 对应前端存储条目已释放。
 // 名称：swap_slot_free_notify
 // 地址：0xc04861ec
 // 组件：Linux

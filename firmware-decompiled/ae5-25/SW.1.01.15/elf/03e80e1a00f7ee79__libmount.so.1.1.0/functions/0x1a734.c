@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 mnt_fs_set_source：设置、写入或发送数据；调用 strdup、FUN_0001a6d4、free，根据条件分支处理，返回处理结果。
 // 名称：mnt_fs_set_source
 // 地址：0x1a734
 // 组件：libmount.so.1.1.0

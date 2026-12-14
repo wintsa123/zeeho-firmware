@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断、执行数据同步屏障的操作。
+// 功能：设置 mux 父时钟：按 table 映射父索引，支持 INDEX_BIT/INDEX_ONE_BASED 等 flags 转换，读改写寄存器中 shift/width 位域写入编码值
 // 名称：clk_mux_set_parent
 // 地址：0xc0550124
 // 组件：Linux

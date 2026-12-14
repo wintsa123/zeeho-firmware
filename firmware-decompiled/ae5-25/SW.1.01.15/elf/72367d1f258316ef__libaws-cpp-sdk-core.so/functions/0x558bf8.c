@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_checksums_crc32c_sw。
+// 功能：CRC32C 4字节分组软件计算：前导对齐后按4字节查表处理 CRC32C 并取反返回。
 // 名称：FUN_00558bf8
 // 地址：0x558bf8
 // 组件：libaws-cpp-sdk-core.so

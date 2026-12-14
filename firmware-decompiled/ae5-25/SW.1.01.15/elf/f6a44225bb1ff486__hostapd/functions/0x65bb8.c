@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 4 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、FUN_000659a0、FUN_0005bbee、FUN_000659ec、FUN_000338a0，使用字符串 "DPP: TESTING - stop at PKEX Exchange Response"，并访问全局量 DAT_000d02f4，根据条件分支处理。
 // 名称：FUN_00065bb8
 // 地址：0x65bb8
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 tableName：处理相关业务逻辑；调用 QSqlTableModel::tableName、FUN_0001f3dc，返回处理结果。
 // 名称：tableName
 // 地址：0x267f6
 // 组件：libQt5Sql.so.5.3.2

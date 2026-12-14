@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_will_free_mem、___ratelimit 的调用。
+// 功能：选择并杀死 OOM 受害者：若任务可释放自身内存则标记 OOM 并唤醒 reaper；否则遍历进程/线程选 badness 最高的候选，打印 OOM 报告并发送 SIGKILL，标记/回收 mm。
 // 名称：oom_kill_process
 // 地址：0xc0464960
 // 组件：Linux

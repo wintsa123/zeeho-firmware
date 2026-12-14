@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：FUSE 重命名通用实现：填充 RENAME/RENAME2 请求（父目录、新旧名字与 flags）并发送，成功后失效新旧 dentry、更新目录 ctime 并按对象类型调整链接数。
 // 名称：fuse_rename_common
 // 地址：0xc04e1368
 // 组件：Linux

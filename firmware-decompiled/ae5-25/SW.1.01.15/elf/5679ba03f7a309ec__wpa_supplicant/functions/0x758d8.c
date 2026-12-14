@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00075350。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、Flags、FUN_00075350，使用字符串 "WPS: * Authentication Type Flags (0x%x)"，返回处理结果。
 // 名称：FUN_000758d8
 // 地址：0x758d8
 // 组件：wpa_supplicant

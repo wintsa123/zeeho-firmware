@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix::StrDup、strlen 的调用。
+// 功能：初始化 POSIX 扩展正则表达式：复制模式串、分别编译整串与子串两个 regex_t，并断言编译有效。
 // 名称：Init
 // 地址：0xa432c
 // 组件：libtesting-resources.so

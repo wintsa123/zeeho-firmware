@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004f500、FUN_000337a0、FUN_00046da0、s、FUN_00057cf8，使用字符串 "nl80211: Failed to create a P2P Device interf…"，并访问全局量 DAT_000a1778，根据条件分支处理。
 // 名称：FUN_0004f764
 // 地址：0x4f764
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/compiler/cpp/cpp_primitive_fi…"，并访问全局量 DAT_0007a24c，根据条件分支处理。
 // 名称：FUN_0004ef4c
 // 地址：0x4ef4c
 // 组件：libprotoc.so.8.0.0

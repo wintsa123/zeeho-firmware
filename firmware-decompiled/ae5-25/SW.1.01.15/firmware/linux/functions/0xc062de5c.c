@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__hw_addr_del_entry_part_0 的调用。
+// 功能：从硬件地址列表删除地址：按地址与可选类型匹配，处理 global/exclusive/sync 约束后调用删除条目例程，未找到返回 -ENOENT。
 // 名称：__hw_addr_del_ex
 // 地址：0xc062de5c
 // 组件：Linux

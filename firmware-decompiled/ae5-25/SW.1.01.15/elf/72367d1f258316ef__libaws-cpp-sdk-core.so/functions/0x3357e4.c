@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpRequest::HasAwsSessionToken、Aws::Http::HttpRequest::GetAwsSessionToken_abi_cxx11_ 的调用。
+// 功能：补充 CSM 请求上下文 JSON：写入 SessionToken、Region、AccessKey 以及响应头中的 AWS 请求 ID 字段
 // 名称：FUN_003357e4
 // 地址：0x3357e4
 // 组件：libaws-cpp-sdk-core.so

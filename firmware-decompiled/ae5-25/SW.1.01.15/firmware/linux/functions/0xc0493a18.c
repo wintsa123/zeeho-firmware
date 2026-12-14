@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：fput 入口：递减 file 引用计数 f_count，归零后按上下文用 task_work_add/llist 加入延迟释放，或调度 delayed_fput 工作队列
 // 名称：fput
 // 地址：0xc0493a18
 // 组件：Linux

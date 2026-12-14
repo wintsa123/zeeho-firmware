@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlHashLookup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00075bc0、FUN_00075b20、FUN_00075afc、FUN_00076268、FUN_0007bdf8，使用字符串 "The %s \'%s\' to be redefined could not be fo…"，并访问全局量 LAB_00085b70，按多分支选择处理路径。
 // 名称：FUN_00085af0
 // 地址：0x85af0
 // 组件：libxml2.so.2.7.8

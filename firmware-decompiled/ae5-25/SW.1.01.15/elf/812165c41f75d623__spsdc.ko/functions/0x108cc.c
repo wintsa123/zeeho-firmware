@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_clk_get、sprintf 的调用。
+// 功能：实现 config_controller_clock_show：处理相关业务逻辑；调用 sp_clk_get、sprintf，使用字符串 "controller clock: %u "。
 // 名称：config_controller_clock_show
 // 地址：0x108cc
 // 组件：spsdc.ko

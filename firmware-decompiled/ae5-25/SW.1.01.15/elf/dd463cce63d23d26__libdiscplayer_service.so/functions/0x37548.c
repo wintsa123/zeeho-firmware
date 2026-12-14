@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CDDA_ResetRootDirectory：清理、释放相关资源或注销对象；调用 spdiscplayer::DiscPlayer::CDDA_ResetRootDirectory，操作全局量 LAB_000297a0，返回处理结果。
 // 名称：CDDA_ResetRootDirectory
 // 地址：0x37548
 // 组件：libdiscplayer_service.so

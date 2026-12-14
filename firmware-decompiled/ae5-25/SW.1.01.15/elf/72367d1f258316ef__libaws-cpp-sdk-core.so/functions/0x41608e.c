@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_null_terminator、aws_byte_cursor_from_buf 的调用。
+// 功能：解析 ECS 凭证响应并结束请求：为缓冲补 NUL 后按 AccessKeyId/SecretAccessKey/Token/Expiration 解析 JSON，记录成功或失败并回调用户，最后清理上下文与凭证。
 // 名称：FUN_0041608e
 // 地址：0x41608e
 // 组件：libaws-cpp-sdk-core.so

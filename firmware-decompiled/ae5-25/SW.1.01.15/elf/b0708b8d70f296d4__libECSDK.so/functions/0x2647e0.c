@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __throw_bad_exception：构造异常对象并抛出异常；调用 std::__throw_bad_exception、__cxa_allocate_exception、__cxa_throw，操作全局量 PTR__bad_exception_00325ff4，返回处理结果。
 // 名称：__throw_bad_exception
 // 地址：0x2647e0
 // 组件：libECSDK.so

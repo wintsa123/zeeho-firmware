@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::ProfilePropertyAccessFunctions_const、_lambda 的调用。
+// 功能：在 10 项的 profile 属性访问函数静态表中按属性名查找匹配项，找到返回其地址，未找到返回空。
 // 名称：FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>
 // 地址：0x3b228c
 // 组件：libaws-cpp-sdk-core.so

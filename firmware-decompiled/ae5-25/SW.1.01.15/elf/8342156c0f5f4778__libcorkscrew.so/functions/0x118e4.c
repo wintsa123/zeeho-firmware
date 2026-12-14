@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 format_backtrace_line：转换、编码或序列化数据；调用 snprintf、s，使用字符串 "<unknown>"，根据条件分支处理。
 // 名称：format_backtrace_line
 // 地址：0x118e4
 // 组件：libcorkscrew.so

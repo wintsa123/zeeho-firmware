@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOf、mid 的调用。
+// 功能：实现 split：复制、移动或整理数据；调用 QByteArray::split、indexOf、mid、FUN_414e5288、FUN_414d7bbc，包含循环遍历，返回处理结果。
 // 名称：split
 // 地址：0x414e50b4
 // 组件：libQt5Core.so.5.3.2

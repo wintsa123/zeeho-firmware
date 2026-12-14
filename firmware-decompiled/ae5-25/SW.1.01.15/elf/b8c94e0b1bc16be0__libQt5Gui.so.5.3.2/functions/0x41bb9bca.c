@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dotProduct 的调用。
+// 功能：实现 distanceToPlane：处理相关业务逻辑；调用 QVector3D::distanceToPlane、FUN_41bb9e48、dotProduct，返回处理结果。
 // 名称：distanceToPlane
 // 地址：0x41bb9bca
 // 组件：libQt5Gui.so.5.3.2

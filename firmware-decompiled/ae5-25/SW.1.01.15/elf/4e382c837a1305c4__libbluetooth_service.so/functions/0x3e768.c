@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_MutexLock、BT_GL_MutexUnlock 的调用。
+// 功能：实现 BTPhone_sm_getState：查询、读取或获取所需数据；调用 BT_GL_MutexLock、BT_GL_MutexUnlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BTPhone_sm_getState
 // 地址：0x3e768
 // 组件：libbluetooth_service.so

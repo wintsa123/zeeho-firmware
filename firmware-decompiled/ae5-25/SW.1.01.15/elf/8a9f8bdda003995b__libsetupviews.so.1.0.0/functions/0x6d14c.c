@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupView::SetupView、QSharedPointer 的调用。
+// 功能：SetupViewImpl::creatSetupView：按 SetupRootPage 创建设置根视图：参数 1 创建空 SetupView 并用系统视图矩形定位、连接 exitSetupSig/changeLayoutSig/refreshBarSig；参数 3 创建以 SetupSysLanguage 为数据项的根视图。
 // 名称：creatSetupView
 // 地址：0x6d14c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_log_divisor、resize 的调用。
+// 功能：实现 spread_sort_rec<unsigned_int*,unsigned_int,unsigned_int>：复制、移动或整理数据；调用 boost::detail::spread_sort_rec<unsigned int*, unsigned int, unsigned int>、boost::detail::spread_sort_rec<unsigned_int*,unsigned_int,unsigned_int>、FUN_0003b638、get_log_divisor、resize，根…
 // 名称：spread_sort_rec<unsigned_int*,unsigned_int,unsigned_int>
 // 地址：0x40ecc
 // 组件：libwapm.so

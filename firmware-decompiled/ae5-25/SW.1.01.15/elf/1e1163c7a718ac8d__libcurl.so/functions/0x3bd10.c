@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar1 偏移 0x20 处的操作。
+// 功能：实现 curl_multi_assign：设置、写入或发送数据；调用 FUN_0002b530，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_multi_assign
 // 地址：0x3bd10
 // 组件：libcurl.so

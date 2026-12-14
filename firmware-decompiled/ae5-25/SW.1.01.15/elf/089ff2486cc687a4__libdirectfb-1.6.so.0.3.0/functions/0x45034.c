@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_skirmish_dismiss 的调用。
+// 功能：实现 dfb_clipboard_get：查询、读取或获取所需数据；调用 fusion_skirmish_prevail、fusion_skirmish_dismiss、strdup、malloc，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_clipboard_get
 // 地址：0x45034
 // 组件：libdirectfb-1.6.so.0.3.0

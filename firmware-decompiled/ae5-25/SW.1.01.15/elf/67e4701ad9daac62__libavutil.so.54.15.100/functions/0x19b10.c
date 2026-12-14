@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、av_malloc 的调用。
+// 功能：实现 av_asprintf：处理相关业务逻辑；调用 vsnprintf、av_malloc、av_freep，根据条件分支处理，返回处理结果。
 // 名称：av_asprintf
 // 地址：0x19b10
 // 组件：libavutil.so.54.15.100

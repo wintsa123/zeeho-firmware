@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__mmc_claim_host 的调用。
+// 功能：实现 mmc_sdio_power_restore：处理相关业务逻辑；调用 software_udf、__mmc_claim_host、sdio_reset、mmc_go_idle、mmc_send_if_cond，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_sdio_power_restore
 // 地址：0x17af8
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 contains：处理相关业务逻辑；调用 QRegion::contains，操作全局量 LAB_41b9d0d6、LAB_41b9d0fe，根据条件分支处理，包含循环遍历。
 // 名称：contains
 // 地址：0x41b9d062
 // 组件：libQt5Gui.so.5.3.2

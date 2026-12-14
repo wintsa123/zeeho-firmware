@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QString::append 的调用。
+// 功能：实现 qMessageFormatString：输出日志或调试信息；调用 QMutex::lock、FUN_414dc348、QString::append、QString::number、QByteArray::QByteArray，使用字符串 "%{endif}"，并访问全局量 DAT_4178d1cc，按多分支选择处理路径。
 // 名称：qMessageFormatString
 // 地址：0x414dc3e4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、CZString::index 的调用。
+// 功能：实现 size：中止执行流程或报告断言失败；调用 Json::Value::size、std::_Rb_tree_decrement、CZString::index、__assert_fail，使用字符串 "false"，按多分支选择处理路径，返回处理结果。
 // 名称：size
 // 地址：0x179b24
 // 组件：libECSDK.so

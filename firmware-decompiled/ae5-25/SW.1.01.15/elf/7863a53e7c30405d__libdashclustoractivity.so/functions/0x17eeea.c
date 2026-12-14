@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *in_r1 + 0xd4 处的函数指针间接调用。
+// 功能：BaseWidget::dialogPos：通过两个虚函数取得对话框左上角坐标，返回 QRect{x, y, x+266, y+59}。
 // 名称：dialogPos
 // 地址：0x17eeea
 // 组件：libdashclustoractivity.so

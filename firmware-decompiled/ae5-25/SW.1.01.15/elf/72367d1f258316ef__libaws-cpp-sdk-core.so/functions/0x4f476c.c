@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：库初始化：禁用 s2n 库退出时自动清理；返回计算结果或状态码。
 // 名称：s2n_disable_atexit
 // 地址：0x4f476c
 // 组件：libaws-cpp-sdk-core.so

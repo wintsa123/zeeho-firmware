@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：ecConnectingView 信号索引映射/派发：参数0时按子信号0/1激活对应信号，参数10时把 aboutSignal/returnSignal 映射为0/1。
 // 名称：FUN_00081550
 // 地址：0x81550
 // 组件：libcfeasyconnect.so

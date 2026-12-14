@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放模块参数 sysfs 属性组：遍历各属性 kfree 名称与属性结构，最后释放组内存。
 // 名称：free_module_param_attrs
 // 地址：0xc042ecb0
 // 组件：Linux

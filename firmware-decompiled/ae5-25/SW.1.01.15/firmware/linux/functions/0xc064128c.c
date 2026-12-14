@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_dump_kind、printk 的调用。
+// 功能：导出全部动作（RTM_GETACTION）：从请求上下文取 kind 属性并查找对应动作 ops，构造 nlmsghdr 与 TCA_ACT_KIND 属性后调用 ops 的 dump 遍历回调输出动作，成功回填消息长度并设置 NLM_F_MULTI，失败裁剪 skb，最后 module_put。
 // 名称：tc_dump_action
 // 地址：0xc064128c
 // 组件：Linux

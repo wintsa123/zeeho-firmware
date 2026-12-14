@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModelPrivate::allowMove、rowsAboutToBeMoved 的调用。
+// 功能：实现 beginMoveRows：复制、移动或整理数据；调用 QAbstractItemModel::beginMoveRows、QAbstractItemModelPrivate::allowMove、FUN_4157fc0e、FUN_4157fc50、FUN_4157fc28，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：beginMoveRows
 // 地址：0x4157e4e0
 // 组件：libQt5Core.so.5.3.2

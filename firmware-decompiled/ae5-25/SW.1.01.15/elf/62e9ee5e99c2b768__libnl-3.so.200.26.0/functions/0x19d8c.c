@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_close、nl_socket_free 的调用。
+// 功能：实现 nl_cache_mngr_free：清理、释放相关资源或注销对象；调用 nl_close、nl_socket_free、nl_cache_mngt_unprovide、nl_cache_free、free，使用字符串 "DBG<1>%20s:%-4u %s: Cache manager %p freed "，根据条件分支处理，包含循环遍历。
 // 名称：nl_cache_mngr_free
 // 地址：0x19d8c
 // 组件：libnl-3.so.200.26.0

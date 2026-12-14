@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_empty_filp、path_lookupat 的调用。
+// 功能：open(2) 的路径打开主流程：分配 struct file 并设置 flags，按 LOOKUP_OPEN/LOOKUP_CREAT 走 path_lookupat 或 path_init+link_path_walk；处理 O_CREAT 的最后组件创建、may_open、vfs_open/finish_open、O_DIRECT 检查，失败时 fput/清理 nameidata。
 // 名称：path_openat
 // 地址：0xc049b08c
 // 组件：Linux

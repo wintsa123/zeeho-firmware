@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2d4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000d58fc、FUN_000d5814，使用字符串 "DPP: Trying to connect to the new network"，读写参数对象字段。
 // 名称：FUN_00039438
 // 地址：0x39438
 // 组件：wpa_supplicant

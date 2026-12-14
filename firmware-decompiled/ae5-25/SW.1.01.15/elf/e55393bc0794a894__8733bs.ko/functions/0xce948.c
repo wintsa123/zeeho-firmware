@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_print_phystat_jgr3：输出日志或调试信息；调用 printk，使用字符串 "Phy Status Rpt: CCK "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_print_phystat_jgr3
 // 地址：0xce948
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_is_one 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000b1798、FUN_000b1930、FUN_000b1910、FUN_000b19c6、FUN_000b180c，使用字符串 "SAE: Failed to calculate K and k"，并访问全局量 LAB_0002b05e，根据条件分支处理。
 // 名称：FUN_0002afec
 // 地址：0x2afec
 // 组件：wpa_supplicant

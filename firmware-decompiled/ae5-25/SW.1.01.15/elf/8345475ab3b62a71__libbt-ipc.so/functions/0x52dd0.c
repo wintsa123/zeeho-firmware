@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fclose、bd_addr_to_str 的调用。
+// 功能：删除指定设备的电话本数据库文件（关闭当前文件并 unlink）。
 // 名称：phonebook_db_delete
 // 地址：0x52dd0
 // 组件：libbt-ipc.so

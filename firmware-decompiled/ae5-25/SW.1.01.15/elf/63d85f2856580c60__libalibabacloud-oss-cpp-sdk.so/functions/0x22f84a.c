@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::begin、std::__cxx11::string::end 的调用。
+// 功能：实现 regex_match<std::char_traits<char>,std::allocator<char>,char,std::__cxx11::regex_traits<char>>：检查条件或比较数据并返回判断结果；调用 std::allocator<char>, char, std::__cxx11::regex_traits<char> >、std::allocator<char>,char,std::__cxx11::regex_traits<char>>、std::__cxx11::st…
 // 名称：regex_match<std::char_traits<char>,std::allocator<char>,char,std::__cxx11::regex_traits<char>>
 // 地址：0x22f84a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_consume_input、jpeg_abort 的调用。
+// 功能：实现 jpeg_read_header：查询、读取或获取所需数据；调用 jpeg_consume_input、jpeg_abort，根据条件分支处理，返回处理结果。
 // 名称：jpeg_read_header
 // 地址：0x23740
 // 组件：libjpeg.so.62.2.0

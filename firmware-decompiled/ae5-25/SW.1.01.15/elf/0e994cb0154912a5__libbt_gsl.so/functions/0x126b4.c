@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、pthread_equal 的调用。
+// 功能：实现 GL_MutexUnlock：执行同步、等待或加解锁操作；调用 pthread_mutex_lock、pthread_self、pthread_equal、pthread_mutex_unlock，操作全局量 LAB_000126f2、LAB_000126c6，根据条件分支处理，读写参数对象字段。
 // 名称：GL_MutexUnlock
 // 地址：0x126b4
 // 组件：libbt_gsl.so

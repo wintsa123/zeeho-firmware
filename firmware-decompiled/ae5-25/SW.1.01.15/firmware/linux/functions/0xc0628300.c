@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、_cond_resched 的调用。
+// 功能：按 ifindex 获取设备名：遍历设备索引哈希桶查找匹配 ifindex 的 net_device，成功用 strcpy 复制名称到调用者缓冲；期间检测序列号变化重新遍历并 _cond_resched，未找到返回 -ENODEV。
 // 名称：netdev_get_name
 // 地址：0xc0628300
 // 组件：Linux

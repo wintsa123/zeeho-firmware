@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：自定义按键 IPC 更新槽：按 setItem4 数据刷新各按键项文案与状态，显隐相应行并写回属性。
 // 名称：slot_setItem4_updata
 // 地址：0x1458d4
 // 组件：libdashclustoractivity.so

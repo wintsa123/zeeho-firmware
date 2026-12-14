@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::SetTotalLength、Message::SetHeadersLength 的调用。
+// 功能：实现 SetMessageMetadata：中止执行流程或报告断言失败；调用 Aws::Utils::Event::EventStreamHandler::SetMessageMetadata、Message::SetTotalLength、Message::SetHeadersLength、Message::SetPayloadLength、__assert_fail，使用字符串 "totalLength == 12 + headersLength + payloadLe…"，根据条件分支处理，读写参数对象字段。
 // 名称：SetMessageMetadata
 // 地址：0x2b699c
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_vt_notifier、kfree 的调用。
+// 功能：释放 /dev/vcs 文件私有数据：注销 VT notifier 并 kfree poll 数据结构。
 // 名称：vcs_release
 // 地址：0xc055b630
 // 组件：Linux

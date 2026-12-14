@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、kill_fasync 的调用。
+// 功能：唤醒 pipe 写者：若 pipe->wr_wait 等待队列(pipe+0xc)非空则 __wake_up(pipe+0xc, TASK_NORMAL=1, nr=1, key=0)；随后 kill_fasync(&pipe->fasync_writers(0x40), SIGIO(0x1d), POLL_OUT 类事件 0x20002) 触发异步 IO 通知。
 // 名称：wakeup_pipe_writers
 // 地址：0xc04acbe8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、CARRY4 的调用。
+// 功能：为 4 字节元素向量在 param_2 位置插入扩容，搬移前后元素、写入新值并释放旧缓冲区。
 // 名称：FUN_00014be4
 // 地址：0x14be4
 // 组件：ec_manager_service

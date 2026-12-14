@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__asan_region_is_poisoned 的调用。
+// 功能：实现 __interceptor___aeabi_memmove8：处理相关业务逻辑；调用 FUN_000ed6e4、CARRY4、FUN_000e833c、FUN_000dbd74、FUN_000e88fc，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015e9ec，根据条件分支处理。
 // 名称：__interceptor___aeabi_memmove8
 // 地址：0x82470
 // 组件：libasan.so.5.0.0

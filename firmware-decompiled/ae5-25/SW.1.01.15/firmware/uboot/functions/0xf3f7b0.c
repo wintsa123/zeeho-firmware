@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f3f75c、FUN_00f19c9c。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_00f3f75c、FUN_00f19c9c，使用字符串 "EHCI failed to shut down host controller. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00f3f7b0
 // 地址：0xf3f7b0
 // 组件：U-Boot

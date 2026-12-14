@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、genQrCodeBmp 的调用。
+// 功能：实现 generateQrCodeBmp：处理相关业务逻辑；调用 CarbitECSDK::ECSDKImp::generateQrCodeBmp、ecLog、genQrCodeBmp、genQrCodeEnd，使用字符串 "DEBUG"，返回处理结果。
 // 名称：generateQrCodeBmp
 // 地址：0xec018
 // 组件：libECSDK.so

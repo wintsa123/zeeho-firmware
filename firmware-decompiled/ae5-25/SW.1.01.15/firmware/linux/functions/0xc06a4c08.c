@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理网络设备注册/注销事件：维护 IPv6 路由保存的 inet6_dev 引用，注销时递减引用并释放。
 // 名称：ip6_route_dev_notify
 // 地址：0xc06a4c08
 // 组件：Linux

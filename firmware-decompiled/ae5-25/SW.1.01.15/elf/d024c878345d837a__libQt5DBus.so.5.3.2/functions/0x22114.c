@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnectionInterface::QDBusConnectionInterface、QObject::connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QDBusConnectionInterface::QDBusConnectionInterface、FUN_00022eda、QObject::connect、QMetaObject::Connection::~Connection，使用字符串 "2callWithCallbackFailed(QDBusError,QDBusMessa…"，读写参数对象字段。
 // 名称：FUN_00022114
 // 地址：0x22114
 // 组件：libQt5DBus.so.5.3.2

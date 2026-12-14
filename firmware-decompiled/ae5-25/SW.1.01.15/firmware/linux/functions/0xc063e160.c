@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_deactivate_many 的调用。
+// 功能：停用单个网络设备调度：构造仅含该设备的临时链表节点并调用 dev_deactivate_many 完成队列停用与等待。
 // 名称：dev_deactivate
 // 地址：0xc063e160
 // 组件：Linux

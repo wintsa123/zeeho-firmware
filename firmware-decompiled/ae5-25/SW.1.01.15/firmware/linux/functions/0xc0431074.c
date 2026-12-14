@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、key_put 的调用。
+// 功能：为 exec 准备凭据：调用 prepare_creds 复制当前凭据，补充组信息并替换 thread keyring，失败时用 key_put 释放旧 key。
 // 名称：prepare_exec_creds
 // 地址：0xc0431074
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum_complete、HintPreloadData 的调用。
+// 功能：RAWv6 socket 接收单个 skb：必要时校验和检查，将报文排入 socket 接收队列，失败则释放。
 // 名称：rawv6_rcv_skb
 // 地址：0xc06ae6fc
 // 组件：Linux

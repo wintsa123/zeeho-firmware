@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strcat 的调用。
+// 功能：实现 db_playlist_add_or_update：中止执行流程或报告断言失败；调用 malloc、memset、__android_log_print、free、strcat，使用字符串 "db"，并访问全局量 LAB_0001883c，根据条件分支处理。
 // 名称：db_playlist_add_or_update
 // 地址：0x1881c
 // 组件：libmedialibrary.so.2.20.4

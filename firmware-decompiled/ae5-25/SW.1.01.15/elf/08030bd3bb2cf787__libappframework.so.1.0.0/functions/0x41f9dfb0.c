@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、SysEvent::SysEvent 的调用。
+// 功能：ActivityManagerImpl::stop：构造以 Activity 名为参数的 UserType 系统事件（类型 2）并通过 QCoreApplication::postEvent 异步投递给自身，返回 0。
 // 名称：stop
 // 地址：0x41f9dfb0
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_info、direct_messages_derror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_info、d、direct_messages_derror，使用字符串 "DirectFB/Graphics: %s %s %d.%d (%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00048140
 // 地址：0x48140
 // 组件：libdirectfb-1.6.so.0.3.0

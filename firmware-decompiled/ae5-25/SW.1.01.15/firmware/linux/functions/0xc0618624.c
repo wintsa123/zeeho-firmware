@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、net_ratelimit 的调用。
+// 功能：设置 socket 收发超时：从用户复制 timeval 并校验微秒<1e6，负值按 0 处理并告警，换算成 jiffies 写入接收或发送超时字段。
 // 名称：sock_set_timeout
 // 地址：0xc0618624
 // 组件：Linux

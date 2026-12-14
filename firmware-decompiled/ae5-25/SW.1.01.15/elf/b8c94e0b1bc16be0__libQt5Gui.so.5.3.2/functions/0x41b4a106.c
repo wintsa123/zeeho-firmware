@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 matchRule、QHashData::nextNode 的调用。
+// 功能：实现 styleRulesForNode：处理相关业务逻辑；调用 QCss::StyleSelector::styleRulesForNode、matchRule、FUN_41b4cab4、FUN_41b4cabe、FUN_41b4d348，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：styleRulesForNode
 // 地址：0x41b4a106
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按通用 sock 类型释放引用：TIME_WAIT 走 inet_twsk_free，请求套接字走 reqsk 释放，普通 sock 走 sk_free，并处理已死亡标记。
 // 名称：sock_gen_put
 // 地址：0xc0659980
 // 组件：Linux

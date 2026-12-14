@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_irq_set_freq），调用 rtc_update_hrtimer。
+// 功能：设置 RTC 周期中断频率：校验频率范围，关中断保护下更新 rtc->irq_freq 并调用 rtc_update_hrtimer 重新计算周期。
 // 名称：rtc_irq_set_freq
 // 地址：0xc05ea1d4
 // 组件：Linux

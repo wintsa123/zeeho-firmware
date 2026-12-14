@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_bb_ctrl_txagc_ofst：处理相关业务逻辑；调用 printk、odm_set_bb_reg，使用字符串 "[Warning][%s] Ofst=%d"，并访问全局量 LAB_000edfb2，根据条件分支处理。
 // 名称：phydm_bb_ctrl_txagc_ofst
 // 地址：0xedf90
 // 组件：8733bs.ko

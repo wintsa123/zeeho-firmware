@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、nl_cb_set 的调用。
+// 功能：实现 nl_cb_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc、nl_cb_set、nl_cb_err，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：nl_cb_alloc
 // 地址：0x1aac4
 // 组件：libnl-3.so.200.26.0

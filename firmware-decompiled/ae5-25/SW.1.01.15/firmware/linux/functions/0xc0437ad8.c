@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将任务从原 cfs_rq 分离：根据 on_rq 与队列状态判断是否调整 vruntime，保存旧队列基准，并把 se->vruntime 相对旧 cfs_rq 的 min_vruntime 重新归一。
 // 名称：detach_task_cfs_rq
 // 地址：0xc0437ad8
 // 组件：Linux

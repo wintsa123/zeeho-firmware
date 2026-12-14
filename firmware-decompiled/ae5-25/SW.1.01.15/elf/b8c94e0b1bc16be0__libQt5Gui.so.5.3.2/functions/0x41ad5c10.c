@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleCache::instance、QAccessibleCache::insert 的调用。
+// 功能：实现 uniqueId：处理相关业务逻辑；调用 QAccessible::uniqueId、QAccessibleCache::instance、QAccessibleCache::insert、QHashData::nextNode，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：uniqueId
 // 地址：0x41ad5c10
 // 组件：libQt5Gui.so.5.3.2

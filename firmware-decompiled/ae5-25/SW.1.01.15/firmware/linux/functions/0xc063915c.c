@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：向 netlink 消息填充 socket 内存统计：把 sk 的 rmem_alloc/wmem_alloc 等约 9 个内存计数字段打包为 36 字节属性交给 nla_put。
 // 名称：sock_diag_put_meminfo
 // 地址：0xc063915c
 // 组件：Linux

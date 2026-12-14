@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_netdevice_notifiers_info、add_device_randomness 的调用。
+// 功能：设置设备 MAC 地址：要求驱动提供 ndo_set_mac_address 回调，地址类型长度与设备 addr_len 匹配，调用回调生效后设置 addr_assign_type 并广播 NETDEV_CHANGEADDR(8)，同时通过 add_device_randomness 混入新地址。
 // 名称：dev_set_mac_address
 // 地址：0xc0626ec8
 // 组件：Linux

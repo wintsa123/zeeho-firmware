@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验 aws_string 对象长度字段与末尾 NUL 终止符是否一致
 // 名称：FUN_00454ca0
 // 地址：0x454ca0
 // 组件：libaws-cpp-sdk-core.so

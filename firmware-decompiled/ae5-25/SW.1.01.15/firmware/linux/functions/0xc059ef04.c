@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的退出路径（scsi_exit_procfs），调用 remove_proc_entry。
+// 功能：移除 SCSI procfs 入口（scsi/scsi 及其根目录）。
 // 名称：scsi_exit_procfs
 // 地址：0xc059ef04
 // 组件：Linux

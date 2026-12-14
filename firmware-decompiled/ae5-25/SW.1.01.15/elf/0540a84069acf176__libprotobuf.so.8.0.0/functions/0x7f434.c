@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、MaybeCopy 的调用。
+// 功能：实现 FindFileContainingExtension：查询、读取或获取所需数据；调用 google::protobuf::SimpleDescriptorDatabase::FindFileContainingExtension、std::__cxx11::string::_M_construct<char*>、memcmp、operator_delete、MaybeCopy，操作全局量 LAB_0007f502、LAB_0007f4a2，根据条件分支处理，包含循环遍历。
 // 名称：FindFileContainingExtension
 // 地址：0x7f434
 // 组件：libprotobuf.so.8.0.0

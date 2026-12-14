@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、vcs_size 的调用。
+// 功能：/dev/vcs 的 lseek：console_lock 下调用 vcs_size 获得屏幕字节数，再用 fixed_size_llseek 限制偏移并返回新位置。
 // 名称：vcs_lseek
 // 地址：0xc055bdf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_pathbyaddr、CRYPTO_malloc 的调用。
+// 功能：实现 DSO_dsobyaddr：处理相关业务逻辑；调用 DSO_pathbyaddr、CRYPTO_malloc、DSO_load、CRYPTO_free，使用字符串 "crypto/dso/dso_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：DSO_dsobyaddr
 // 地址：0xb13fc
 // 组件：libcrypto.so.1.1

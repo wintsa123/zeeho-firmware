@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysctl_print_dir、printk 的调用。
+// 功能：打印 sysctl 目录路径：若 ctl_dir 存在父目录（+0x20）则递归调用自身打印祖先，然后用 printk 格式串 DAT_c0757da4 输出当前目录对应的表项名（*(*param_1)），用于注册/注销失败告警中展示完整路径。
 // 名称：sysctl_print_dir
 // 地址：0xc04ca844
 // 组件：Linux

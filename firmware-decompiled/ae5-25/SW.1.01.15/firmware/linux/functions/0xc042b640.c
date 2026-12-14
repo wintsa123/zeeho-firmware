@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scnprintf 的调用。
+// 功能：显示工作队列的 NUMA 策略：持锁读取 wq->numa 属性并格式化为文本写入 sysfs 缓冲区。
 // 名称：wq_numa_show
 // 地址：0xc042b640
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pcpu_chunk_slot、memmove 的调用。
+// 功能：在 percpu chunk 中分配一块对齐区域：扫描空闲位图、更新 area 记录并调整已用页与空闲量。
 // 名称：pcpu_alloc_area
 // 地址：0xc0475940
 // 组件：Linux

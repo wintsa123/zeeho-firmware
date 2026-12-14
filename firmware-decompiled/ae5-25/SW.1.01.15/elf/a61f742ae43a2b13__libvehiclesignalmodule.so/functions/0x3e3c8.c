@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：在互斥锁下校验并更新传输状态 +0x140：拒绝非法终态迁移，新状态为终态时解锁并通知等待线程，COMPLETED 时清理下载流，非法迁移记录告警。
 // 名称：UpdateStatus
 // 地址：0x3e3c8
 // 组件：libvehiclesignalmodule.so

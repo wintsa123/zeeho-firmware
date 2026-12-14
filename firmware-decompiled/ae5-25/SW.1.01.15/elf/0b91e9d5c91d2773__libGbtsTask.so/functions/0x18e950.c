@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrBtSdFreeUpstreamMessageContents：输出日志或调试信息；调用 block、CsrPmemFree、__stack_chk_fail，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtSdFreeUpstreamMessageContents
 // 地址：0x18e950
 // 组件：libGbtsTask.so

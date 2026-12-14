@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换器：为 QList<QString> 生成 QSequentialIterableImpl，写入类型号 10（0xa）及 QList<QString> 对应的迭代器操作函数指针，返回 1。
 // 名称：convert
 // 地址：0xb9e58
 // 组件：libdashclustoractivity.so

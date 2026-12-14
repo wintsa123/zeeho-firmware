@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_get_rate、printk 的调用。
+// 功能：默认频率查询回调：调用 clk_get_rate 读取 policy->clk 的时钟频率并返回。
 // 名称：cpufreq_generic_get
 // 地址：0xc05f07c4
 // 组件：Linux

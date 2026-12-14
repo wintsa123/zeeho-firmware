@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00033476、FUN_0003cd9c、s、FUN_00033258、FUN_0003330c，使用字符串 "queryrecord_result_callback: Suppressed quest…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_000374c4
 // 地址：0x374c4
 // 组件：mdnsd

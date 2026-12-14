@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_sbc_header 的调用。
+// 功能：处理 RTL 共存 L2CAP 帧：识别 SBC 帧头和方向，创建/查找流节点、登记事务并排队等待发送/完成。
 // 名称：l2_process_frame
 // 地址：0x7b960
 // 组件：libbt-ipc.so

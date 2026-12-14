@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_set、updateOptionalinformation1View 的调用。
+// 功能：BaseWidget::button_click_up：可选信息 1 选择键；宿主 vtable+0xcc 返回 0 时把 this+0x3c 列表中当前项属性置 no，循环前移索引并把新项置 yes，刷新 updateOptionalinformation1View。
 // 名称：button_click_up
 // 地址：0x1003d0
 // 组件：libdashclustoractivity.so

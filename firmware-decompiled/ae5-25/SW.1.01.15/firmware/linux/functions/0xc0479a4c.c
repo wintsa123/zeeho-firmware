@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_pages 的调用。
+// 功能：get_user_pages 入口：以当前 mm 与 start/end 计算地址并调用 __get_user_pages，传入 gup_flags/required 限制，返回固定页数或负错误。
 // 名称：get_user_pages
 // 地址：0xc0479a4c
 // 组件：Linux

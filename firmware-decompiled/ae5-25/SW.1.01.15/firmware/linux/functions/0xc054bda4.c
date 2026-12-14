@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、simple_strtoul 的调用。
+// 功能：sysfs 属性 blank 的 store 回调：加 console_lock 并置位 fb_info 标志 0x10000（用户事件），用 simple_strtoul 解析消隐级别并调用 fb_blank 切换屏幕消隐状态，清除标志后 console_unlock；失败返回 fb_blank 的错误码，成功返回写入字节数 count。
 // 名称：store_blank
 // 地址：0xc054bda4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_key_create 的调用。
+// 功能：实现 tss_create：初始化、分配或创建对象并建立所需关联；调用 pthread_key_create，根据条件分支处理，返回处理结果。
 // 名称：tss_create
 // 地址：0x420ffba4
 // 组件：libpthread-2.30.so

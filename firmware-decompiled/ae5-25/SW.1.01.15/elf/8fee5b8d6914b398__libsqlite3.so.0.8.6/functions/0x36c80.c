@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020474、FUN_000355e4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020474、FUN_000355e4、large，使用字符串 "Expression tree is too large (maximum depth %…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00036c80
 // 地址：0x36c80
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_secure_allocated、CRYPTO_free 的调用。
+// 功能：实现 CRYPTO_secure_free：清理、释放相关资源或注销对象；调用 CRYPTO_secure_allocated、CRYPTO_free、CRYPTO_THREAD_write_lock、FUN_00116c60、OPENSSL_cleanse，操作全局量 DAT_001de17c、DAT_001de180，根据条件分支处理。
 // 名称：CRYPTO_secure_free
 // 地址：0x1177cc
 // 组件：libcrypto.so.1.1

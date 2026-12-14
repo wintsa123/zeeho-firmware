@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_bprint_init、av_bprintf 的调用。
+// 功能：实现 av_log_default_callback：输出日志或调试信息；调用 pthread_mutex_lock、av_bprint_init、av_bprintf、SBORROW4、av_vbprintf，使用字符串 "[%s @ %p]"，并访问全局量 DAT_0005a1b8，按多分支选择处理路径。
 // 名称：av_log_default_callback
 // 地址：0x229e4
 // 组件：libavutil.so.54.15.100

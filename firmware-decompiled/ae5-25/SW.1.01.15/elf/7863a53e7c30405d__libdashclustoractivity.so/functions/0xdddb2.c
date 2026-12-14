@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StateError::StateError、PasswordUL::WriteErrorTimes 的调用。
+// 功能：PasswordULFB70::VertifyFailed：校验失败处理；错误次数 this+0x1f8<2 进入 StateError；否则（==2 或更大）写错误次数 3、SetStop2Mcu 通知 MCU 并进入 StateStop；结果替换 this+0x1e0，旧状态对象非空时经 vtable+0x10 释放。
 // 名称：VertifyFailed
 // 地址：0xdddb2
 // 组件：libdashclustoractivity.so

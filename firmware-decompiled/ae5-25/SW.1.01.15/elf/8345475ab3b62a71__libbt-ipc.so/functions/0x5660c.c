@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_number_free_acl_slots_for_handle 的调用。
+// 功能：判断当前是否可发送已准备的 ACL 包：检查传输层就绪并计算该连接可用 ACL 槽位。
 // 名称：hci_can_send_prepared_acl_packet_now
 // 地址：0x5660c
 // 组件：libbt-ipc.so

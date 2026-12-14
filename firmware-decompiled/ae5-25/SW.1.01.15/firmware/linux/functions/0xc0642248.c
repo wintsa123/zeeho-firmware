@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_tree_reduce_backlog 的调用。
+// 功能：pfifo 尾丢弃入队：队列未满时把 skb 追加到链表尾部并更新 qlen 与 backlog 字节；队列已满时先从头部丢弃一个旧包（移出链表、放入 to_free 释放链、扣减 backlog 并计入 drops），再追加新包，最后调用 qdisc_tree_reduce_backlog 向上报告丢弃的字节数，返回 NET_XMIT_CN(2)。
 // 名称：pfifo_tail_enqueue
 // 地址：0xc0642248
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、fl6_renew 的调用。
+// 功能：创建并校验IPv6 flowlabel：kmem_cache_alloc分配fl，解析用户in6_flowlabel_req，校验label与权限、构造目的地址与选项，使用后加入哈希链表。
 // 名称：fl_create.constprop.0
 // 地址：0xc06b9bb8
 // 组件：Linux

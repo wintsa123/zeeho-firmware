@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：基于已有头集合创建 HTTP/1.1 请求消息：协议版本置为 2 并建立请求方法/路径字段区
 // 名称：aws_http_message_new_request_with_headers
 // 地址：0x44ebe4
 // 组件：libaws-cpp-sdk-core.so

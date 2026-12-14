@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str、aws_json_value_get_from_object 的调用。
+// 功能：内部辅助逻辑：调用 aws_byte_cursor_from_c_str、aws_json_value_get_from_object、aws_json_value_get_string、aws_logger_get，读取字段并返回状态；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_00555f40
 // 地址：0x555f40
 // 组件：libaws-cpp-sdk-core.so

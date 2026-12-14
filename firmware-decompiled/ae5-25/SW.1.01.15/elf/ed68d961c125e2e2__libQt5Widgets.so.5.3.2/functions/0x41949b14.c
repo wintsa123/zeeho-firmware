@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4194af5c、FUN_419498fe。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QListWidget::insertItem、FUN_4194af5c、FUN_419498fe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insertItem
 // 地址：0x41949b14
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：按索引写入日志模块数组元素并扩展长度：确保容量后 memcpy，必要时用检查加法更新长度
 // 名称：FUN_00577b84
 // 地址：0x577b84
 // 组件：libaws-cpp-sdk-core.so

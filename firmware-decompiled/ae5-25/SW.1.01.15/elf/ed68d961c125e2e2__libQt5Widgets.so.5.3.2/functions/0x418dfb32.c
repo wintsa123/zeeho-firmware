@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMovie::isValid、QWidget::style 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4186e0fe、QMovie::isValid、QWidget::style、QWidget::contentsRect、QMovie::currentPixmap，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418dfb32
 // 地址：0x418dfb32
 // 组件：libQt5Widgets.so.5.3.2

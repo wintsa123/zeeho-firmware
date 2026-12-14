@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::InitAPI、Aws::Client::ClientConfiguration::ClientConfiguration 的调用。
+// 功能：使用 AWS SDK 将 /media/flash/userdata/log_service.tar 上传到 this+0x14 指定的 S3 桶、以 param_1 为对象键：初始化硬编码凭证的 S3Client 与 TransferManager，UploadFile 后等待完成，成功上报进度 0x66，失败上报 0x65 并输出错误码。
 // 名称：awsUpload
 // 地址：0x32b44
 // 组件：libvehiclesignalmodule.so

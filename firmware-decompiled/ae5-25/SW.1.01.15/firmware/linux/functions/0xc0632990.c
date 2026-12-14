@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_unlock、__wait_rcu_gp 的调用。
+// 功能：反编译体呈现 netdev_run_todo 流程：等待 RCU 宽限期后重新获取 RTNL，逐个发送 NETDEV_UNREGISTER 通知、清理待注销设备并唤醒等待者；函数名 rtnl_unlock 与可见实现不符，疑为函数边界归属偏差。
 // 名称：rtnl_unlock
 // 地址：0xc0632990
 // 组件：Linux

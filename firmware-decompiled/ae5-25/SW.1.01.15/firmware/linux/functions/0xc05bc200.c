@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的新建路径（usb_new_device），调用 __pm_runtime_set_status、__pm_runtime_use_autosuspend、pm_runtime_enable。
+// 功能：注册新发现的 USB 设备：读取配置描述符、建立设备节点与 sysfs 链接、设置运行时 PM 并登记设备。
 // 名称：usb_new_device
 // 地址：0xc05bc200
 // 组件：Linux

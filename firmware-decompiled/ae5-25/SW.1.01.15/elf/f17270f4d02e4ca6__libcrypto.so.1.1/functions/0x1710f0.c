@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、CRYPTO_strdup 的调用。
+// 功能：实现 a2i_IPADDRESS_NC：处理相关业务逻辑；调用 strchr、CRYPTO_strdup、FUN_00170f58、CRYPTO_free、ASN1_OCTET_STRING_new，使用字符串 "crypto/x509v3/v3_utl.c"，根据条件分支处理，返回处理结果。
 // 名称：a2i_IPADDRESS_NC
 // 地址：0x1710f0
 // 组件：libcrypto.so.1.1

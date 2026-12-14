@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrBtCmLeScanReq_struct：解析输入并执行相应处理流程；调用 CsrPmemAlloc、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeScanReq_struct
 // 地址：0x1b04a0
 // 组件：libGbtsTask.so

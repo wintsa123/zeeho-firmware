@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把整秒整数时长乘以 1000 转换为毫秒级整数时长。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>,long_long,std::ratio<1ll,1ll>>
 // 地址：0x3ba1d6
 // 组件：libaws-cpp-sdk-core.so

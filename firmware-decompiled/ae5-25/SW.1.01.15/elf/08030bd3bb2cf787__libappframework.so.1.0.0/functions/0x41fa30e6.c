@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QSharedPointer 的调用。
+// 功能：深拷贝规则映射节点：复制 int 键与 ImplicitRule 共享指针值，递归复制左右子树并维护红黑树颜色位、父指针和子节点反向链接。
 // 名称：copy
 // 地址：0x41fa30e6
 // 组件：libappframework.so.1.0.0

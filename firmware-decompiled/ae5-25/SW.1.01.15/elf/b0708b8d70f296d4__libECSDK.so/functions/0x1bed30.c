@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl 的调用。
+// 功能：实现 CRYPTO_remove_all_info：清理、释放相关资源或注销对象；调用 CRYPTO_is_mem_check_on、CRYPTO_mem_ctrl、CRYPTO_THREADID_current、lh_delete、CRYPTO_free，操作全局量 DAT_0037274c、LAB_001bed98，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_remove_all_info
 // 地址：0x1bed30
 // 组件：libECSDK.so

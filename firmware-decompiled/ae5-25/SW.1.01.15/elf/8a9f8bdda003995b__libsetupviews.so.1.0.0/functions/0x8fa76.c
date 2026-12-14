@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::pos 的调用。
+// 功能：SetupFilterArea::getTouchPos：根据控件位置与所属区域宽高计算滤波曲线触摸点的 X/Y 坐标并写入两个出参。
 // 名称：getTouchPos
 // 地址：0x8fa76
 // 组件：libsetupviews.so.1.0.0

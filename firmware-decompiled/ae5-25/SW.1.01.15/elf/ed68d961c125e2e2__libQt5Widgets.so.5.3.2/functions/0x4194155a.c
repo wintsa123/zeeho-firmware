@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QHeaderView::count 的调用。
+// 功能：实现 moveCursor：复制、移动或整理数据；调用 QTreeView::moveCursor、FUN_419296cc、QAbstractItemView::currentIndex、FUN_418cd85a、FUN_419431e6，操作全局量 LAB_419415f2、LAB_419416f4，按多分支选择处理路径，包含循环遍历。
 // 名称：moveCursor
 // 地址：0x4194155a
 // 组件：libQt5Widgets.so.5.3.2

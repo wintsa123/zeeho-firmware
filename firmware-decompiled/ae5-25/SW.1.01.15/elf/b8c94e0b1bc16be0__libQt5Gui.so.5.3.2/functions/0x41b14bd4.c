@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b09c10、FUN_41b0b794、FUN_41b173fc、QMetaObject::activate。
 // 名称：FUN_41b14bd4
 // 地址：0x41b14bd4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_remove 的调用。
+// 功能：HTTP 服务端连接关闭回调：加锁从服务器连接哈希表移除对应 channel，若找到连接则记录关闭日志并调用其 shutdown 回调。
 // 名称：FUN_00422ff2
 // 地址：0x422ff2
 // 组件：libaws-cpp-sdk-core.so

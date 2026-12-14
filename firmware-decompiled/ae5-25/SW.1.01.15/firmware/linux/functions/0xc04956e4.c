@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 user_path_at_empty、vfs_getattr_nosec 的调用。
+// 功能：fstatat 系统调用：校验 flags，user_path_at_empty 解析路径，vfs_getattr_nosec 填充 kstat，-ENOENT 时重查，最后 path_put
 // 名称：vfs_fstatat
 // 地址：0xc04956e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __strtod_l 的调用。
+// 功能：实现 __convert_to_v<double>：转换、编码或序列化数据；调用 std::__convert_to_v<double>、__strtod_l，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__convert_to_v<double>
 // 地址：0x2384b0
 // 组件：libECSDK.so

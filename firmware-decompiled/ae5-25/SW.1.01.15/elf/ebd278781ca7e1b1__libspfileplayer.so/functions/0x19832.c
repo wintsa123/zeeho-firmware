@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::ProcessState::self、android::ProcessState::startThreadPool 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 spfileplayer::FPCallbackThread::threadLoop、android::ProcessState::self、android::ProcessState::startThreadPool、sp、android::IPCThreadState::self，根据条件分支处理，返回处理结果。
 // 名称：threadLoop
 // 地址：0x19832
 // 组件：libspfileplayer.so

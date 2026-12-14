@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、asn1_do_adb 的调用。
+// 功能：实现 ASN1_item_print：输出日志或调试信息；调用 FUN_001deff4、BIO_puts、asn1_do_adb、asn1_get_field_ptr、asn1_template_print_ctx，使用字符串 "{ "，并访问全局量 LAB_001dfd6e，按多分支选择处理路径。
 // 名称：ASN1_item_print
 // 地址：0x1dfd1c
 // 组件：libECSDK.so

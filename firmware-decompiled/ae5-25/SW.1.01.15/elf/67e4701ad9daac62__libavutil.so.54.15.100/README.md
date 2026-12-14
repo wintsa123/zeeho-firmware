@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 550 · 未确认 405 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 550 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libavutil.so.54.15.100`
 
@@ -16,13 +16,13 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x186f8](functions/0x186f8.c) 调用 memset 按字节填充内存。
-- [0x18e8c](functions/0x18e8c.c) 将调用转交给 av\_mallocz。
-- [0x198d0](functions/0x198d0.c) 读取并返回 param\_1 偏移 8 处的字段。
+- [0x17ba0](functions/0x17ba0.c) 实现 av\_blowfish\_init：初始化、分配或创建对象并建立所需关联；调用 memcpy、av\_blowfish\_crypt\_ecb，操作全局量 DAT\_0003ee64、DAT\_0003ee1c，根据条件分支处理，包含循环遍历。
+- [0x18568](functions/0x18568.c) 实现 av\_cast5\_init：初始化、分配或创建对象并建立所需关联；调用 memcpy、FUN\_00017c54，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x18600](functions/0x18600.c) 实现 avpriv\_float\_dsp\_init：初始化、分配或创建对象并建立所需关联；操作全局量 LAB\_0002048c\_1、LAB\_000204a8\_1，读写参数对象字段。
 
 ## 调用线索
 
-[0x18e8c](functions/0x18e8c.c) → [0x2490c](functions/0x2490c.c) · [0x17800](functions/0x17800.c) → [0x18c50](functions/0x18c50.c) · [0x17ba0](functions/0x17ba0.c) → [0x1a300](functions/0x1a300.c) · [0x18568](functions/0x18568.c) → [0x17c54](functions/0x17c54.c) · [0x18668](functions/0x18668.c) → [0x2490c](functions/0x2490c.c)
+[0x17ba0](functions/0x17ba0.c) → [0x1a300](functions/0x1a300.c) · [0x18568](functions/0x18568.c) → [0x17c54](functions/0x17c54.c) · [0x17800](functions/0x17800.c) → [0x18c50](functions/0x18c50.c) · [0x18668](functions/0x18668.c) → [0x2490c](functions/0x2490c.c) · [0x18668](functions/0x18668.c) → [0x18600](functions/0x18600.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tc_dump_tclass_qdisc 的调用。
+// 功能：转储设备根 qdisc 及其散列表中所有 qdisc 的类别：先处理根 qdisc，再遍历 16 个 qdisc 散列桶中的 qdisc 并逐个调用类别转储函数，出错返回 -1。
 // 名称：tc_dump_tclass_root
 // 地址：0xc063f308
 // 组件：Linux

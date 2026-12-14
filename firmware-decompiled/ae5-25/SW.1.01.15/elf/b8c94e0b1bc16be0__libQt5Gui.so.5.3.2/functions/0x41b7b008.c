@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QVectorPath 的调用。
+// 功能：实现 clip：处理相关业务逻辑；调用 QPaintEngineEx::clip、VectorSignedToFloat、QVectorPath::~QVectorPath，读写参数对象字段，返回处理结果。
 // 名称：clip
 // 地址：0x41b7b008
 // 组件：libQt5Gui.so.5.3.2

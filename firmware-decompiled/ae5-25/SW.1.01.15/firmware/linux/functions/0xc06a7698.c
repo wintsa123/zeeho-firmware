@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：刷新所有网络命名空间的 FIB6 树，运行清理回调以同步表变更。
 // 名称：fib6_flush_trees
 // 地址：0xc06a7698
 // 组件：Linux

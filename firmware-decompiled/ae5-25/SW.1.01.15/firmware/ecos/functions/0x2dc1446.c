@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1a41a、FUN_ram_02e6ed7c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1a41a、FUN_ram_02e6ed7c、FUN_ram_02d746e6、FUN_ram_02d74a96、FUN_ram_02d1a55c，使用字符串 "/dev/hde/0"，并访问全局量 LAB_ram_02dc14b6，根据条件分支处理。
 // 名称：FUN_ram_02dc1446
 // 地址：0x2dc1446
 // 组件：eCos

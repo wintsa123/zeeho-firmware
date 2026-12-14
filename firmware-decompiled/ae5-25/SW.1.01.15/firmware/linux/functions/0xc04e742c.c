@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、fuse_set_initialized 的调用。
+// 功能：处理 FUSE_INIT 应答：校验请求成功且输出长度正确，解析协议版本与能力位，按守护进程支持设置 max_background、congestion_threshold、max_write 等连接参数并置初始化完成标志。
 // 名称：process_init_reply
 // 地址：0xc04e742c
 // 组件：Linux

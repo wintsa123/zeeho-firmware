@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 FileGatherEnd：处理相关业务逻辑；调用 ECSDK_MARKUP::FilePos::FileGatherEnd、std::__cxx11::string::_M_assign，读写参数对象字段，返回处理结果。
 // 名称：FileGatherEnd
 // 地址：0x189b84
 // 组件：libECSDK.so

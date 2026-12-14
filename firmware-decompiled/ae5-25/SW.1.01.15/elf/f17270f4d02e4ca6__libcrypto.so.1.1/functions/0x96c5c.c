@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_secure_malloc、memcpy 的调用。
+// 功能：实现 BUF_MEM_grow：处理相关业务逻辑；调用 memset、CRYPTO_secure_malloc、memcpy、CRYPTO_secure_clear_free、CRYPTO_realloc，使用字符串 "crypto/buffer/buffer.c"，并访问全局量 LAB_00096cd4，根据条件分支处理。
 // 名称：BUF_MEM_grow
 // 地址：0x96c5c
 // 组件：libcrypto.so.1.1

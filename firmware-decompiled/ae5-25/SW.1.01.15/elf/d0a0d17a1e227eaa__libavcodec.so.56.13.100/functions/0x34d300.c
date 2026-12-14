@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnsignedSaturate、UnsignedDoesSaturate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 UnsignedSaturate、UnsignedDoesSaturate、av_log、software_udf、FUN_0034c624，使用字符串 "Illegal DC VLC "，并访问全局量 DAT_00ac7ac0，根据条件分支处理。
 // 名称：FUN_0034d300
 // 地址：0x34d300
 // 组件：libavcodec.so.56.13.100

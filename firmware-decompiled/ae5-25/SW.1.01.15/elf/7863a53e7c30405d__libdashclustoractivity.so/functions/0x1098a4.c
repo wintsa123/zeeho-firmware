@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_acc_function_status：ACC 功能状态槽；this[0x1d8] 与配置字 bit2 门控通过后经 vtable+0x4cc(host,param_1) 显示状态，读取灯光/弹窗信息并把高字节作为目标车速转调 slots_lamp_acc_dest_speed。
 // 名称：slots_lamp_acc_function_status
 // 地址：0x1098a4
 // 组件：libdashclustoractivity.so

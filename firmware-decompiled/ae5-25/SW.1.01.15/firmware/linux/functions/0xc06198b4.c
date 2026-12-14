@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、try_module_get 的调用。
+// 功能：分配 struct sock 内存：协议提供 slab 缓存时用 kmem_cache_alloc，否则 __kmalloc；按需要清零，try_module_get 取模块引用，初始化 sk_dst_cache，失败释放内存。
 // 名称：sk_prot_alloc.constprop.0
 // 地址：0xc06198b4
 // 组件：Linux

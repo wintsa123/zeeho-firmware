@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的入队路径（irq_work_queue），调用 llist_add_batch、tick_nohz_tick_stopped、arch_irq_work_raise。
+// 功能：把 irq_work 加入当前 CPU 待处理队列：原子置位并判断 lazy 属性，llist_add_batch 挂入对应队列，必要时调用 arch_irq_work_raise 触发自中断。
 // 名称：irq_work_queue
 // 地址：0xc045e890
 // 组件：Linux

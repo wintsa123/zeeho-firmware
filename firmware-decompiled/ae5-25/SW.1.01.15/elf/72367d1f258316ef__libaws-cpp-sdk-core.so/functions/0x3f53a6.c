@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_bucket_index 的调用。
+// 功能：把节点插到桶链表头部：若桶为空则初始化桶指针与 before_begin 链表，否则调整新节点 next。
 // 名称：_M_insert_bucket_begin
 // 地址：0x3f53a6
 // 组件：libaws-cpp-sdk-core.so

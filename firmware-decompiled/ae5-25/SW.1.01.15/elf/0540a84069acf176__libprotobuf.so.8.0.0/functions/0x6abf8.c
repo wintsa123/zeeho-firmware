@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 BuildFileCollectingErrors：处理相关业务逻辑；调用 google::protobuf::DescriptorPool::BuildFileCollectingErrors、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、DescriptorBuilder::DescriptorBuilder、DescriptorBuilder::BuildFile，使用字符串 "google/protobuf/…
 // 名称：BuildFileCollectingErrors
 // 地址：0x6abf8
 // 组件：libprotobuf.so.8.0.0

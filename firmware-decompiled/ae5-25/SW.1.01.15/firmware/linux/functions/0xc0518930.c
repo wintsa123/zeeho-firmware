@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_associate_blkcg、warn_slowpath_null 的调用。
+// 功能：让克隆 bio 继承源 bio 的块 cgroup 关联：源 bio 存在关联时调用 bio_associate_blkcg，目标已关联时触发告警。
 // 名称：bio_clone_blkcg_association
 // 地址：0xc0518930
 // 组件：Linux

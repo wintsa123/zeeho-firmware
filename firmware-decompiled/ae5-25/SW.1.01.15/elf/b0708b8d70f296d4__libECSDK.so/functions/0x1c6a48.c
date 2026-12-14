@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 BN_MONT_CTX_set：设置、写入或发送数据；调用 BN_CTX_start、BN_CTX_get、BN_copy、BN_init、BN_num_bits，操作全局量 LAB_001c6aee，根据条件分支处理，返回处理结果。
 // 名称：BN_MONT_CTX_set
 // 地址：0x1c6a48
 // 组件：libECSDK.so

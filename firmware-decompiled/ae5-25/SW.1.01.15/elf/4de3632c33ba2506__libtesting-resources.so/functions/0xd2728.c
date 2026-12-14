@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 vector<int> 源/目标底层指针后调用 __relocate_a_1，把 [first,last) 重定位到目标区间并返回尾指针。
 // 名称：__relocate_a<int*,int*,std::allocator<int>>
 // 地址：0xd2728
 // 组件：libtesting-resources.so

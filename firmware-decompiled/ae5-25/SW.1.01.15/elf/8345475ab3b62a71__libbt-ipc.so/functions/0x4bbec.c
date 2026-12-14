@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、memcpy 的调用。
+// 功能：构造 BLE 扫描响应数据：从数据库名称生成设备名字段并设置扫描响应载荷。
 // 名称：le_peripheral_set_scan_resp_data
 // 地址：0x4bbec
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：校验并设置 file->f_pos：检查负偏移/FMODE_UNSIGNED_OFFSET 与最大偏移限制，更新位置并在变化时重置预读状态，返回新偏移或错误
 // 名称：vfs_setpos
 // 地址：0xc04918d4
 // 组件：Linux

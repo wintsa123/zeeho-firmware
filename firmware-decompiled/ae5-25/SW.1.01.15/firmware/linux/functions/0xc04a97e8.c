@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_xattr_alloc、kstrdup 的调用。
+// 功能：新增、替换或删除 simple_xattr：参数值为空时执行删除，否则用 simple_xattr_alloc 分配节点并 kstrdup 名称；遇到同名键时 flags&1 返回 -EEXIST，否则替换链表节点并释放旧节点；键不存在且 flags&2 返回 -ENODATA，否则插入链表头。
 // 名称：simple_xattr_set
 // 地址：0xc04a97e8
 // 组件：Linux

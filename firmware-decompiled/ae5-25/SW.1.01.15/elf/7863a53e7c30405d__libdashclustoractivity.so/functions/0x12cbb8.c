@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo LeftOperator 中可见请求重绘，间接调用目标待核。
+// 功能：RideDataInfo::LeftOperator：打印 Key_Back 日志；清零 param_1+0x68 并 update；取 Menu 中 "ZeehoSet" 页面，设置该控件 [6]=1，调用其虚函数 +0x114 返回上一页，并把该页面控件存入 Menu+0x20 共享指针。
 // 名称：LeftOperator
 // 地址：0x12cbb8
 // 组件：libdashclustoractivity.so

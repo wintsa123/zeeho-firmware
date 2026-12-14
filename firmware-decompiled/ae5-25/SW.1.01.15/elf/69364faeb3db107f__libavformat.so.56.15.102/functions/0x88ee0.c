@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、FUN_000a40a0、av_free、FUN_0009f3a4、av_strcasecmp，使用字符串 "config"，并访问全局量 UNK_000e29f8，根据条件分支处理。
 // 名称：FUN_00088ee0
 // 地址：0x88ee0
 // 组件：libavformat.so.56.15.102

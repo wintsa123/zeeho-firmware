@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、libusb_lock_events 的调用。
+// 功能：实现 libusb_close：清理、释放相关资源或注销对象；调用 FUN_00013230、pthread_getspecific、pthread_mutex_lock、FUN_0001365c、pthread_mutex_unlock，使用字符串 "libusb_close"，根据条件分支处理，包含循环遍历。
 // 名称：libusb_close
 // 地址：0x13870
 // 组件：libusb-1.0.so.0.1.0

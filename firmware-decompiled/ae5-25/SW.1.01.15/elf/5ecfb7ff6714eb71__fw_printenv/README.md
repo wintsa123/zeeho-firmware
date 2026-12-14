@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 77 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 77 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/rootfs/sbin/fw_printenv`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10dc4](functions/0x10dc4.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10df4](functions/0x10df4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10e18](functions/0x10e18.c) 直接返回，伪代码中未见其他操作。
+- [0x10c38](functions/0x10c38.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、fprintf、flock、close、strrchr，使用字符串 "/var/lock/fw\_printenv.lock"，并访问全局量 DAT\_00013324，根据条件分支处理。
+- [0x10e84](functions/0x10e84.c) 内部函数：作为内部辅助例程执行数据处理；调用 strlen，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x10a40](functions/0x10a40.c) → [0x10df4](functions/0x10df4.c) · [0x10c38](functions/0x10c38.c) → [0x11e6c](functions/0x11e6c.c) · [0x10c38](functions/0x10c38.c) → [0x12038](functions/0x12038.c) · [0x10c38](functions/0x10c38.c) → [0x1213c](functions/0x1213c.c) · [0x10e68](functions/0x10e68.c) → [0x10e18](functions/0x10e18.c)
+[0x10c38](functions/0x10c38.c) → [0x11e6c](functions/0x11e6c.c) · [0x10c38](functions/0x10c38.c) → [0x12038](functions/0x12038.c) · [0x10c38](functions/0x10c38.c) → [0x1213c](functions/0x1213c.c) · [0x10a40](functions/0x10a40.c) → [0x10df4](functions/0x10df4.c) · [0x10e68](functions/0x10e68.c) → [0x10e18](functions/0x10e18.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

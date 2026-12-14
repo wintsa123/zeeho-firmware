@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_send_mgmt：设置、写入或发送数据；调用 __alloc_skb、genlmsg_put、kfree_skb、nla_put、software_udf，使用字符串 "include/net/netlink.h"，并访问全局量 LAB_000275a8，根据条件分支处理。
 // 名称：nl80211_send_mgmt
 // 地址：0x2749c
 // 组件：cfg80211.ko

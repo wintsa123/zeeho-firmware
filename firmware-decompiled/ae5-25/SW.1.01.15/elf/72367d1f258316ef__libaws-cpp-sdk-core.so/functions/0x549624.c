@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_005494e8、FUN_005495d0。
+// 功能：将当前 TLV 内容作为字符串游标返回并校验标签；入参 param_1、param_2，主要调用 FUN_005494e8、FUN_005495d0、FUN_00547e18，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_decoder_tlv_string
 // 地址：0x549624
 // 组件：libaws-cpp-sdk-core.so

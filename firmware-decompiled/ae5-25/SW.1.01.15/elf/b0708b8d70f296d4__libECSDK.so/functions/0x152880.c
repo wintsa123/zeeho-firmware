@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName、mDNSPlatformMemSame 的调用。
+// 功能：实现 SameRDataBody：处理相关业务逻辑；调用 SameDomainName、mDNSPlatformMemSame，操作全局量 LAB_000e4abc，按多分支选择处理路径，读写参数对象字段。
 // 名称：SameRDataBody
 // 地址：0x152880
 // 组件：libECSDK.so

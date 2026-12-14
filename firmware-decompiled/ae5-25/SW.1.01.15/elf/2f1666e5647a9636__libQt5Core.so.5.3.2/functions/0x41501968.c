@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 countriesForLanguage：处理相关业务逻辑；调用 QLocale::countriesForLanguage、FUN_415024dc，操作全局量 DAT_4160c89a、DAT_415e2fa6，根据条件分支处理，包含循环遍历。
 // 名称：countriesForLanguage
 // 地址：0x41501968
 // 组件：libQt5Core.so.5.3.2

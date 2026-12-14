@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::move 的调用。
+// 功能：SetupTouchArea::moveAdjustBtn：把触摸点换算为相对调节区原点的坐标，在边界范围内时移动调节按钮。
 // 名称：moveAdjustBtn
 // 地址：0x8f942
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、aws_fatal_assert 的调用。
+// 功能：DER 编码器写入带长度前缀的值：分配临时缓冲编码子内容后追加到父 TLV 列表；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054908c
 // 地址：0x54908c
 // 组件：libaws-cpp-sdk-core.so

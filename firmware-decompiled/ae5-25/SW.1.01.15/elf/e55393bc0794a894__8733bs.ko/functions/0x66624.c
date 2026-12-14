@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aes_encrypt_init、_rtw_memcpy 的调用。
+// 功能：实现 aes_ctr_encrypt：转换、编码或序列化数据；调用 aes_encrypt_init、_rtw_memcpy、aes_encrypt、aes_encrypt_deinit，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：aes_ctr_encrypt
 // 地址：0x66624
 // 组件：8733bs.ko

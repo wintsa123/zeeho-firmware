@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：basic_string::_M_construct_aux(char*,char*,false_type)：将迭代器构造请求转调 _M_construct<char*>。
 // 名称：_M_construct_aux<char*>
 // 地址：0x401052
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：实现 detach_helper_grow：清理、释放相关资源或注销对象；调用 QListData::detach_grow、FUN_00017f5a、QtPrivate::RefCount::deref、FUN_00017f76，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：detach_helper_grow
 // 地址：0x18008
 // 组件：libprettymediaplayer.so.1.0.0

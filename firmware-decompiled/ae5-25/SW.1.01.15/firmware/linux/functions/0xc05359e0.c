@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：位图列表转换：把位图输出为逗号分隔的区间/编号列表字符串
 // 名称：bitmap_list_string.constprop.0
 // 地址：0xc05359e0
 // 组件：Linux

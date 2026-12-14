@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QButtonGroup::buttonClicked、QButtonGroup::buttonPressed 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QButtonGroup::buttonClicked、QButtonGroup::buttonPressed、QButtonGroup::buttonReleased、QButtonGroup::buttonToggled，按多分支选择处理路径。
 // 名称：FUN_41992bf0
 // 地址：0x41992bf0
 // 组件：libQt5Widgets.so.5.3.2

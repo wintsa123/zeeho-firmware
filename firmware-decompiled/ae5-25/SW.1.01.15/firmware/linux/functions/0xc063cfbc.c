@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以太网 set_mac_address 回调：设备不允许运行时改地址且已 up 返回 -EBUSY，组播或全零地址返回 -EADDRNOTAVAIL，否则把新地址写入 dev_addr 并返回 0。
 // 名称：eth_mac_addr
 // 地址：0xc063cfbc
 // 组件：Linux

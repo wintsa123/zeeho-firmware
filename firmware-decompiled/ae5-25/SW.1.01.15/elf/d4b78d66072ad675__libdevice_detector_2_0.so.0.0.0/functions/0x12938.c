@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、putRef 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_…：处理相关业务逻辑；调用 splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier> > >、splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>、operator_ne…
 // 名称：_M_emplace_unique<std::pair<splus_detector::DeviceDetector::Notifier*,splus_shared_ptr::sp<splus_detector::DeviceDetector::Notifier>>>
 // 地址：0x12938
 // 组件：libdevice_detector_2_0.so.0.0.0

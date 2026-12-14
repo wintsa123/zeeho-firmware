@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __devinet_sysctl_register、register_net_sysctl 的调用。
+// 功能：为网络命名空间注册 IPv4 设备配置 sysctl：分别登记 all 与 default 两套地址配置参数并注册 net/ipv4/conf 表，失败时回滚。
 // 名称：devinet_init_net
 // 地址：0xc07ef9b0
 // 组件：Linux

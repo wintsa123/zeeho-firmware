@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database 的调用。
+// 功能：依据芯片类型配置判断非可冲刷包边界标志是否受支持，不支持时返回 0，否则返回 HCI 特性字节的 bit6。
 // 名称：hci_non_flushable_packet_boundary_flag_supported
 // 地址：0x56c28
 // 组件：libbt-ipc.so

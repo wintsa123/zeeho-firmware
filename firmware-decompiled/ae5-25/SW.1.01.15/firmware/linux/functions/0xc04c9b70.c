@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、ns_to_timespec 的调用。
+// 功能：读取 /proc/uptime：ktime_get_with_offset(1) 取当前时间并经 ns_to_timespec 转换为秒与纳秒，同时把空闲时间计数（DAT_c0809d50/54）换算为秒与百分秒，按 "%lu.%02lu %lu.%02lu\n" 输出系统运行秒数和空闲秒数。
 // 名称：uptime_proc_show
 // 地址：0xc04c9b70
 // 组件：Linux

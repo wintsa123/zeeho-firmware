@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRegisterResourceData 的调用。
+// 功能：Qt 静态图像资源初始化：以空数据调用 qRegisterResourceData 并返回成功。
 // 名称：qInitResources_images
 // 地址：0x800e4
 // 组件：libcfeasyconnect.so

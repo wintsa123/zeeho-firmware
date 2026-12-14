@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc_locked、ERR_put_error 的调用。
+// 功能：实现 RSA_memory_lock：执行同步、等待或加解锁操作；调用 CRYPTO_malloc_locked、ERR_put_error、memcpy、BN_clear_free，使用字符串 "rsa_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：RSA_memory_lock
 // 地址：0x1b5b8c
 // 组件：libECSDK.so

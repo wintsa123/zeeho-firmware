@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 ENGINE_add：设置、写入或发送数据；调用 ERR_put_error、CRYPTO_THREAD_write_lock、FUN_000fd9dc、DataMemoryBarrier、ExclusiveAccess，使用字符串 "crypto/engine/eng_list.c"，并访问全局量 DAT_001df5b4，根据条件分支处理。
 // 名称：ENGINE_add
 // 地址：0xfdd34
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __close_fd、expand_files 的调用。
+// 功能：用新 file 替换目标 fd：必要时 expand_files 扩容；若 newfd 已被占用则 __close_fd 关闭旧 file，再 do_dup2 安装新 file 并设置 close-on-exec。
 // 名称：replace_fd
 // 地址：0xc04a4ad4
 // 组件：Linux

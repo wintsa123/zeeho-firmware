@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asn1_ex_i2c、ASN1_put_object 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 asn1_ex_i2c、ASN1_put_object、ASN1_put_eoc、ASN1_object_size，操作全局量 LAB_001da308，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001da280
 // 地址：0x1da280
 // 组件：libECSDK.so

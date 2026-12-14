@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_check_gc 的调用。
+// 功能：后台垃圾回收入口：调试打印后调用 yaffs_check_gc(dev,1) 执行一次 GC，并返回空闲 chunk 是否低于一半阈值（空闲数/2 < chunksPerBlock*已用块）。
 // 名称：yaffs_bg_gc
 // 地址：0xc04f43a0
 // 组件：Linux

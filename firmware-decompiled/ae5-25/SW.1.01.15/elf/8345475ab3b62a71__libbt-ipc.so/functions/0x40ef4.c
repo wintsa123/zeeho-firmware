@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、reverse_bd_addr 的调用。
+// 功能：处理 LE 广播报告：解析传统/扩展广播包的地址、事件类型、RSSI 与厂商数据，按地址过滤缓存匹配，再调用 AT_INDICATE_LE_SCAN_RESULT 上报扫描结果。
 // 名称：le_advertise_report_handle
 // 地址：0x40ef4
 // 组件：libbt-ipc.so

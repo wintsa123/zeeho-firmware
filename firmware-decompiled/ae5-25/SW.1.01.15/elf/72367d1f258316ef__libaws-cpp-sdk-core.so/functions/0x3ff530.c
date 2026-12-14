@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003ff308。
+// 功能：InputStream C 回调 s_GetLength：转调 GetLengthImpl，异常时上报并返回错误码。
 // 名称：s_GetLength
 // 地址：0x3ff530
 // 组件：libaws-cpp-sdk-core.so

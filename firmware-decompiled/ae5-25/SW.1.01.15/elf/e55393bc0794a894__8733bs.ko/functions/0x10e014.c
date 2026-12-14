@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、s、LPS、printk、FUN_0010de58，使用字符串 "[BTCoex], %s(): Force LPS (byte1 = 0x%x) "，并访问全局量 LAB_0010e082，根据条件分支处理。
 // 名称：FUN_0010e014
 // 地址：0x10e014
 // 组件：8733bs.ko

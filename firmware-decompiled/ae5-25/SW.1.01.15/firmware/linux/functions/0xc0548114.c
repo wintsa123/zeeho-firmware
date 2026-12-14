@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、gpiod_get_value_cansleep 的调用。
+// 功能：GPIO line handle 的 ioctl：命令 0xC040B408 读取每条 GPIO 当前电平（gpiod_get_value_cansleep）存入 64 字节缓冲区并 arm_copy_to_user 返回位图；命令 0xC040B409 从用户拷入 64 字节，将每个非零值归一为 1 后调用 gpiod_set_array_value_complex 批量设置；拷贝失败返回 -EFAULT，其余命令返回 -EINVAL。
 // 名称：linehandle_ioctl
 // 地址：0xc0548114
 // 组件：Linux

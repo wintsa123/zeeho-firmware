@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__udivsi3 的调用。
+// 功能：raw 读主实现：校验范围与 read 回调，处理分页后调用 bus read 读取原始数据。
 // 名称：_regmap_raw_read
 // 地址：0xc058d7e4
 // 组件：Linux

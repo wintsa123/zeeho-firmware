@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_bin_file、kobject_put 的调用。
+// 功能：从 sysfs 移除 notes 的二进制属性，释放对应的 kobject，并最终 kfree 整个 notes_attrs 数组。
 // 名称：free_notes_attrs
 // 地址：0xc04526cc
 // 组件：Linux

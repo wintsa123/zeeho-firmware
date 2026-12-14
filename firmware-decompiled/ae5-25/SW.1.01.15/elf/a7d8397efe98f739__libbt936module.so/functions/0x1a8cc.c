@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：连接或断开指定地址的耳机设备。
 // 名称：connectHeadset
 // 地址：0x1a8cc
 // 组件：libbt936module.so

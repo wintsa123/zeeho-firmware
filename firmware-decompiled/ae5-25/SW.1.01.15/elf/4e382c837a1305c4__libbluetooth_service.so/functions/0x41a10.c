@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__android_log_print 的调用。
+// 功能：实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::BTServiceCbk、FUN_00041960、memcmp、__android_log_print、abort，使用字符串 "delDeviceAddress"，并访问全局量 DAT_0006ba70，根据条件分支处理。
 // 名称：BTServiceCbk
 // 地址：0x41a10
 // 组件：libbluetooth_service.so

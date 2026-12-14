@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012c56。
+// 功能：ShutdownState 状态对象的名称构造方法：把 std::string 成员初始化为 "ShutdownState" 并返回对象地址。
 // 名称：FUN_00012c9c
 // 地址：0x12c9c
 // 组件：ec_manager_service

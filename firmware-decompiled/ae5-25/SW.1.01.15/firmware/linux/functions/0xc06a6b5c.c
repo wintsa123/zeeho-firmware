@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、ip6_dst_alloc 的调用。
+// 功能：为 inet6_dev 上的地址分配 IPv6 本地目的项，初始化 rt6_info 并绑定设备与地址。
 // 名称：addrconf_dst_alloc
 // 地址：0xc06a6b5c
 // 组件：Linux

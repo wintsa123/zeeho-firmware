@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_shash、static_key_slow_inc 的调用。
+// 功能：初始化 T10 DIF CRC 校验模块：通过 crypto_alloc_shash 分配 crct10dif 哈希实现，失败时递增静态键标记并回退到软件 CRC 实现。
 // 名称：crc_t10dif_mod_init
 // 地址：0xc07e9a40
 // 组件：Linux

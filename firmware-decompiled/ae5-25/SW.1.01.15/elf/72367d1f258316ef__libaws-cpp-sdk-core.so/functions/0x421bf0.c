@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：加锁 HTTP 连接互斥量（连接 +0x20），加锁失败触发断言。
 // 名称：FUN_00421bf0
 // 地址：0x421bf0
 // 组件：libaws-cpp-sdk-core.so

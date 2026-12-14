@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_push_pending_frames、mmiocpy 的调用。
+// 功能：提交 UDPv6 cork 挂起帧：生成 IPv6 数据报并调用 udp_v6_send_skb 发送，失败时更新统计。
 // 名称：udp_v6_push_pending_frames
 // 地址：0xc06ad1f4
 // 组件：Linux

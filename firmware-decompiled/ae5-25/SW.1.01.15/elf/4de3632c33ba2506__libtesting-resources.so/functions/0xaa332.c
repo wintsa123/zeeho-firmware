@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FormatIntWidthN_abi_cxx11_ 的调用。
+// 功能：String::FormatIntWidth2：把整数格式化为宽度 2 的文本（左侧补零）。
 // 名称：FormatIntWidth2[abi:cxx11]
 // 地址：0xaa332
 // 组件：libtesting-resources.so

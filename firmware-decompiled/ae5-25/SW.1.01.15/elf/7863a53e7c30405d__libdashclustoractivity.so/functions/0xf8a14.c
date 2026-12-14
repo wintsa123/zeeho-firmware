@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString 的调用。
+// 功能：BaseWidget::appOutGoing(_BTAddr,QString,QString)：呼出通话事件通知；取 this+0x44 的界面对象，经其 vtable+0x11c 的接口转发两个 QString 参数。
 // 名称：appOutGoing
 // 地址：0xf8a14
 // 组件：libdashclustoractivity.so

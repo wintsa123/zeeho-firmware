@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_next、strcmp 的调用。
+// 功能：实现 av_opt_find2：查询、读取或获取所需数据；调用 av_opt_next、strcmp、av_opt_child_next、av_opt_child_class_next，操作全局量 LAB_00025e5a、LAB_00025dcc，根据条件分支处理，包含循环遍历。
 // 名称：av_opt_find2
 // 地址：0x25d68
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f7132。
+// 功能：拷贝 StlAllocator<HttpClientStream>：调用其拷贝构造函数并返回新对象。
 // 名称：FUN_003f7004
 // 地址：0x3f7004
 // 组件：libaws-cpp-sdk-core.so

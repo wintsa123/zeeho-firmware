@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cdrom_mode_sense 的调用。
+// 功能：以 MRW 写模式打开：读取 disc info 与 mode sense 页，配置写模式并向驱动器发送 mode select。
 // 名称：cdrom_mrw_open_write
 // 地址：0xc05b78a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 aacDecoder_Close：清理、释放相关资源或注销对象；调用 FUN_00096650、FUN_00099cac、FUN_00048780、FUN_000682b0、FUN_00084f20，根据条件分支处理，读写参数对象字段。
 // 名称：aacDecoder_Close
 // 地址：0x1dce4
 // 组件：libfdk-aac.so.2.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_for_each、idr_alloc 的调用。
+// 功能：获取或分配对端网络命名空间 ID：用 idr_for_each 在 net->netns_ids 中查找 peer，找不到且允许分配时用 idr_alloc 分配新 ID 并置 *new=1；返回 ID 或 -1。
 // 名称：__peernet2id_alloc
 // 地址：0xc0621f14
 // 组件：Linux

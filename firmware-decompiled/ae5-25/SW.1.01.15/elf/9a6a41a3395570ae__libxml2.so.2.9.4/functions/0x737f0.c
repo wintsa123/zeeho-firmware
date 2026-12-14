@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlRaiseError、xmlXPathNewParserContext 的调用。
+// 功能：实现 xmlXPathEval：处理相关业务逻辑；调用 __xmlRaiseError、FUN_00067b88、xmlXPathNewParserContext、FUN_0007362c、__xmlGenericError，使用字符串 "xpath.c"，并访问全局量 DAT_000f72a8，根据条件分支处理。
 // 名称：xmlXPathEval
 // 地址：0x737f0
 // 组件：libxml2.so.2.9.4

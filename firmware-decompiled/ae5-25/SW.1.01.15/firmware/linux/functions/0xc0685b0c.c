@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_get_table、fib_table_lookup 的调用。
+// 功能：执行fib4规则动作：根据规则取对应fib表并fib_table_lookup查找路由，填结果并返回动作码。
 // 名称：fib4_rule_action
 // 地址：0xc0685b0c
 // 组件：Linux

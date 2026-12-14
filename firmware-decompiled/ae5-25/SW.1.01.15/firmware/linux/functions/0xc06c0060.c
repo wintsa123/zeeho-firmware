@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、CARRY4 的调用。
+// 功能：校验IPv6组播报文的ICMPv6校验和：必要时__skb_checksum_complete并更新ip_summed。
 // 名称：ipv6_mc_validate_checksum
 // 地址：0xc06c0060
 // 组件：Linux

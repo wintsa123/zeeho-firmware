@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::AttemptExhaustively、IsSuccess 的调用。
+// 功能：MakeRequestWithEventStream 核心实现（带事件流响应处理器）：AttemptExhaustively 执行请求并用给定回调解析事件流。
 // 名称：MakeRequestWithEventStream
 // 地址：0x399020
 // 组件：libaws-cpp-sdk-core.so

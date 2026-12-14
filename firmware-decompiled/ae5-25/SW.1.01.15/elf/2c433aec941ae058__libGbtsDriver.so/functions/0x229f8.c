@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、localtime 的调用。
+// 功能：实现 driver_get_local_time：查询、读取或获取所需数据；调用 time、localtime、gmtime、sprintf，使用字符串 "[%d-%d-%d]"，返回处理结果。
 // 名称：driver_get_local_time
 // 地址：0x229f8
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_detach、__throw_system_error 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 std::thread::detach、pthread_detach、__throw_system_error，根据条件分支处理，返回处理结果。
 // 名称：detach
 // 地址：0x41cbb258
 // 组件：libstdc++.so.6.0.28

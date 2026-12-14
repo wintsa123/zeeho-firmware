@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：实现 _M_allocate_buckets：初始化、分配或创建对象并建立所需关联；调用 _M_node_allocator、std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>、allocate、__to_address<std::__detail::_Hash_node_base*>、memset，返回处理结果。
 // 名称：_M_allocate_buckets
 // 地址：0x2fbb7a
 // 组件：libaws-cpp-sdk-s3.so

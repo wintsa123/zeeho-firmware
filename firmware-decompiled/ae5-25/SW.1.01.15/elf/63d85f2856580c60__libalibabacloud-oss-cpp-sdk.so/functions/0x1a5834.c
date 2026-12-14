@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 move_backward<unsigned_char*,unsigned_char*>：复制、移动或整理数据；调用 std::move_backward<unsigned char*, unsigned char*>、std::move_backward<unsigned_char*,unsigned_char*>、__miter_base<unsigned_char*>、__copy_move_backward_a2<true,unsigned_char*,unsigned_char*>。
 // 名称：move_backward<unsigned_char*,unsigned_char*>
 // 地址：0x1a5834
 // 组件：libalibabacloud-oss-cpp-sdk.so

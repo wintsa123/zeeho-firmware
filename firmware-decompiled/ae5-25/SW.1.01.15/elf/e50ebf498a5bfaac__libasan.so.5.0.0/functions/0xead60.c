@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ed6e4、FUN_000e2bc8、FUN_000e2c34、FUN_000e6ef0、FUN_000ed68c，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 LAB_000eae18，根据条件分支处理。
 // 名称：FUN_000ead60
 // 地址：0xead60
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00097188、FUN_000974ac、FUN_00097610、FUN_000976be、FUN_00036e0c，使用字符串 "bad lzma header"，并访问全局量 LAB_00036e84，根据条件分支处理。
 // 名称：FUN_00036e58
 // 地址：0x36e58
 // 组件：busybox

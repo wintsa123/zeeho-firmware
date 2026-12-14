@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、HintPreloadData 的调用。
+// 功能：RT 类 put_prev_task：把当前 RT 实体放回队列，累计运行时间并调用 cpuacct_charge；若带宽已超限，打印 sched: RT throttling activated 并 dequeue_top_rt_rq 限流。
 // 名称：put_prev_task_rt
 // 地址：0xc04390a0
 // 组件：Linux

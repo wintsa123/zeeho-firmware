@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：实现 av_image_copy_plane：中止执行流程或报告断言失败；调用 av_log、abs、abort、memcpy，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，包含循环遍历。
 // 名称：av_image_copy_plane
 // 地址：0x220ec
 // 组件：libavutil.so.54.15.100

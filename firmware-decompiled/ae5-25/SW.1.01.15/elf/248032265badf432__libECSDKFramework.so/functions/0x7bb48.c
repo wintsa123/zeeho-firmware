@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、std::__throw_logic_error 的调用。
+// 功能：Json::StyledWriter::pushValue：当缓冲交换标志为 0 时把字符串追加到内部输出缓冲 this+0x10，否则放入 vector<string> 队列。
 // 名称：pushValue
 // 地址：0x7bb48
 // 组件：libECSDKFramework.so

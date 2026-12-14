@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Sqrt 的调用。
+// 功能：实现 WebRtcSpl_SqrtOfOneMinusXSquared：处理相关业务逻辑；调用 WebRtcSpl_Sqrt，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_SqrtOfOneMinusXSquared
 // 地址：0x2a128
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_compute_spec_dst、dst_release 的调用。
+// 功能：为收到的 IPv4 skb 准备 pktinfo：记录目的地址与源地址，若 socket 绑定了特定地址则调整 ipi_spec_dst 和 IP_PKTINFO 标志。
 // 名称：ipv4_pktinfo_prepare
 // 地址：0xc0659518
 // 组件：Linux

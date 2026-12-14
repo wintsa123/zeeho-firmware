@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPTIONobj_showInit、QAbstractAnimation::start 的调用。
+// 功能：platformtheme::Animation_OPTIONstart_init(int,ClipStatus)：选项切换动画入口；正在动画或目标索引等于当前索引时直接返回；记录目标/旧索引并调用 OPTIONobj_showInit 显示，按方向参数从选项动画表中选出两组动画并 QAbstractAnimation::start，置 this+0x2c8=1、this+0x2cc=0，最后打印日志。
 // 名称：Animation_OPTIONstart_init
 // 地址：0xd433c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：释放 unbound worker_pool：从 idr 删除池，停止管理者与所有 worker，等待引用和 RCU 宽限期后释放池内存，是池引用归零的销毁流程。
 // 名称：put_unbound_pool
 // 地址：0xc042b394
 // 组件：Linux

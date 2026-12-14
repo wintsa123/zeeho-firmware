@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrBtAvClearStream 的调用。
+// 功能：实现 CsrBtAvClearConnection：清理、释放相关资源或注销对象；调用 CsrSchedTimerCancel、CsrBtAvClearStream、CsrBtAvClearConnectionSignaling、CsrBtAvFreeFragments、CsrBtAvClearTxSignallingQ，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtAvClearConnection
 // 地址：0x169950
 // 组件：libGbtsTask.so

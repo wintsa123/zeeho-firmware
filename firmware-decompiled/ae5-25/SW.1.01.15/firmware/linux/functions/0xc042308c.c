@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_proc_dointvec 的调用。
+// 功能：带上下界限制的 int 向量 proc 处理：从 ctl_table 取 min/max 指针，调用 __do_proc_dointvec 与 minmax 转换回调。
 // 名称：proc_dointvec_minmax
 // 地址：0xc042308c
 // 组件：Linux

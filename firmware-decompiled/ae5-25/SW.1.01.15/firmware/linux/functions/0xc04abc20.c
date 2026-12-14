@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：把 inode 加入 super_block 的正在写回链表：若 inode->s_wb_list? (inode+0x98) 已入链则返回；否则关中断，把 inode+0x98 节点插入 inode->i_sb->s_inodes_wb(sb+0x2f0) 链表头，并更新首项的 prev 指针。
 // 名称：sb_mark_inode_writeback
 // 地址：0xc04abc20
 // 组件：Linux

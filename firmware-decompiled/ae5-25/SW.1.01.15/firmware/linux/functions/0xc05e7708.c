@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、erase_effect 的调用。
+// 功能：删除力反馈效果：持锁调用 erase_effect 释放指定效果并解锁。
 // 名称：input_ff_erase
 // 地址：0xc05e7708
 // 组件：Linux

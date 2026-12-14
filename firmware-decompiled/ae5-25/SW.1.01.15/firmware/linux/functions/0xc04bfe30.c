@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_remove_posix_part_0 的调用。
+// 功能：关闭文件时移除其 POSIX 锁：取文件 inode 的 file_lock_context（+0xc0），若存在且其 POSIX 锁链表（ctx+8）非空，则调用 locks_remove_posix.part.0(file, 当前进程相关属主) 删除锁；只按需处理
 // 名称：locks_remove_posix
 // 地址：0xc04bfe30
 // 组件：Linux

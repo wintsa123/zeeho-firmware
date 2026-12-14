@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：构造动作应答消息：预留 nlmsghdr（消息类型由 param_6 指定）并置 TCA_ACT_KIND 空属性，调用 tcf_action_dump 输出动作链表内容，成功后回填嵌套属性长度与消息总长，失败裁剪 skb 返回 -1。
 // 名称：tca_get_fill.constprop.0
 // 地址：0xc0641d0c
 // 组件：Linux

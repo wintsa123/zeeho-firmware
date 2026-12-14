@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_nla 的调用。
+// 功能：遍历 netlink 属性流并按策略校验每项：对每个属性调用 validate_nla，遇错误立即返回该错误码。
 // 名称：nla_validate
 // 地址：0xc05443f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timespec_trunc、set_nlink 的调用。
+// 功能：用 kernfs_node 的当前属性刷新 VFS inode：拷贝 mode；若存在 iattrs 则同步 uid/gid，并用 timespec_trunc 按超级块时间粒度截断 atime/mtime/ctime；目录节点则按 children 数更新 i_nlink(children+2)。
 // 名称：kernfs_refresh_inode
 // 地址：0xc04cc2a8
 // 组件：Linux

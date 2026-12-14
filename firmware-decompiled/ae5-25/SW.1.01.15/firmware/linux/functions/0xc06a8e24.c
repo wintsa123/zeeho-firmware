@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_getsockopt、do_ipv6_getsockopt_constprop_0 的调用。
+// 功能：IPv6 getsockopt 分发入口：先尝试通用协议参数，再调用 do_ipv6_getsockopt 和 netfilter 钩子。
 // 名称：ipv6_getsockopt
 // 地址：0xc06a8e24
 // 组件：Linux

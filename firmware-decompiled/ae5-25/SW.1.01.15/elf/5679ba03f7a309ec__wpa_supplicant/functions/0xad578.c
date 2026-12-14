@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncasecmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、strncasecmp，使用字符串 "TLS: Embedded null in a string - reject"，并访问全局量 LAB_000ad5be，根据条件分支处理。
 // 名称：FUN_000ad578
 // 地址：0xad578
 // 组件：wpa_supplicant

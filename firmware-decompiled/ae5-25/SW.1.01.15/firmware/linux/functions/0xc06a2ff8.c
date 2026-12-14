@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_notifier、unregister_pernet_subsys 的调用。
+// 功能：IPv6 地址配置子系统退出清理：注销设备通知器与 pernet 子系统、清理地址标签、取消工作队列并释放资源。
 // 名称：addrconf_cleanup
 // 地址：0xc06a2ff8
 // 组件：Linux

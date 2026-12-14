@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 Get_CurPrimaryPESTCNonBlock：查询、读取或获取所需数据；调用 BpFilePlayer::Get_CurPrimaryPESTCNonBlock、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参…
 // 名称：Get_CurPrimaryPESTCNonBlock
 // 地址：0x28b50
 // 组件：libfileplayer_service.so

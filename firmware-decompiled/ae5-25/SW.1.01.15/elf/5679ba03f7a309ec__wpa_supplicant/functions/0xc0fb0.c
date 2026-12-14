@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x9e8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c0892、FUN_000204c8、FUN_00020e90、FUN_000c0a84、FUN_00020f40，使用字符串 "SAE: Failed to build SAE commit"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000c0fb0
 // 地址：0xc0fb0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_element_factory_make、g_malloc0_n 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_element_factory_make、g_malloc0_n、g_strv_length、strchr、gst_parse_bin_from_description，使用字符串 "playbin"，根据条件分支处理。
 // 名称：FUN_0000a7cc
 // 地址：0xa7cc
 // 组件：gst-play-1.0

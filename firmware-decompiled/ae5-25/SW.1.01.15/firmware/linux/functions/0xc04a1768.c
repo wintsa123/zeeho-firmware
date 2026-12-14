@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hashlen_string、d_alloc 的调用。
+// 功能：按字符串名字分配 dentry：用 hashlen_string 把 name 转成 qstr，然后调用 d_alloc。
 // 名称：d_alloc_name
 // 地址：0xc04a1768
 // 组件：Linux

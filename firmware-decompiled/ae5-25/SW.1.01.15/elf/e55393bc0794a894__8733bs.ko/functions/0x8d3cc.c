@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、SetContinuousTx 的调用。
+// 功能：实现 rtw_mp_pretx_proc：处理相关业务逻辑；调用 strlen、SetContinuousTx、SetSingleCarrierTx、HwRateToMPTRate、SetCarrierSuppressionTx，使用字符串 " Start continuous DA=ffffffffffff len=1500 i…"，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_mp_pretx_proc
 // 地址：0x8d3cc
 // 组件：8733bs.ko

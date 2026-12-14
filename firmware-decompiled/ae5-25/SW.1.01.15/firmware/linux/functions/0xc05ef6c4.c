@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：系统重启处理回调：调用看门狗驱动的 restart 回调执行硬件复位，失败返回 NOTIFY_BAD。
 // 名称：watchdog_restart_notifier
 // 地址：0xc05ef6c4
 // 组件：Linux

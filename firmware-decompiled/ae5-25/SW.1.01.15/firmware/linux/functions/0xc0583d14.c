@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c08497a4 是否为空。
+// 功能：把设备注册到设备模型：补齐名称、建立 kobject/sysfs/class/bus 链接、加入父设备链表、发送 add uevent 并探测驱动。
 // 名称：device_add
 // 地址：0xc0583d14
 // 组件：Linux

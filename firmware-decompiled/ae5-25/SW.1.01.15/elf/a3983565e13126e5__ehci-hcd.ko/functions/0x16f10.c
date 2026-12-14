@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：实现 ehci_usb_logo_test：检查条件或比较数据并返回判断结果；调用 printk、DataSynchronizationBarrier、msleep、kthread_should_stop、Test_FEATURE_EHCI，使用字符串 ">>> usb_logo_test ... "，并访问全局量 LAB_000170e0，按多分支选择处理路径。
 // 名称：ehci_usb_logo_test
 // 地址：0x16f10
 // 组件：ehci-hcd.ko

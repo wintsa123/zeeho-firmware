@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、memcpy 的调用。
+// 功能：实现 bw_debug：输出日志或调试信息；调用 vsnprintf、memcpy、fprintf，使用字符串 "%s%s "，并访问全局量 DAT_0004053c，根据条件分支处理。
 // 名称：bw_debug
 // 地址：0x16bcc
 // 组件：librtkvnd.so

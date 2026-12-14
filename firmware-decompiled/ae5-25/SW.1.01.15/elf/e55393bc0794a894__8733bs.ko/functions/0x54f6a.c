@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_free、_rtw_free_sema 的调用。
+// 功能：实现 rtw_mfree_xmit_priv_lock：执行同步、等待或加解锁操作；调用 _rtw_spinlock_free、_rtw_free_sema，读写参数对象字段。
 // 名称：rtw_mfree_xmit_priv_lock
 // 地址：0x54f6a
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Request_Size 的调用。
+// 功能：实现 FT_Set_Pixel_Sizes：设置、写入或发送数据；调用 FT_Request_Size，根据条件分支处理。
 // 名称：FT_Set_Pixel_Sizes
 // 地址：0x190f8
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_md 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 mbedtls_md_info_from_type、mbedtls_md、mbedtls_md_get_size、mbedtls_pk_verify_ext，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002cb8a
 // 地址：0x2cb8a
 // 组件：libaiot.so

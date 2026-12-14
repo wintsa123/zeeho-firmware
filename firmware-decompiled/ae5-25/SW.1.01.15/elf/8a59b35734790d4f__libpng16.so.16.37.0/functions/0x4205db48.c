@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_alpha_mode_fixed 的调用。
+// 功能：实现 png_set_alpha_mode：设置、写入或发送数据；调用 FUN_4205d788、png_set_alpha_mode_fixed。
 // 名称：png_set_alpha_mode
 // 地址：0x4205db48
 // 组件：libpng16.so.16.37.0

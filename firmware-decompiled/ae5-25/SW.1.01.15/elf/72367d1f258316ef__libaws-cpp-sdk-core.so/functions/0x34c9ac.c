@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Utils::StringUtils::Split。
+// 功能：变换算法分发：为待转换字符构造谓词/函数对象后经 FUN_0034ca66 按迭代器类别执行转换循环。
 // 名称：FUN_0034c9ac
 // 地址：0x34c9ac
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::dropIndicatorPosition、QAbstractItemView::model 的调用。
+// 功能：实现 dropMimeData：处理相关业务逻辑；调用 QTableWidget::dropMimeData、QAbstractItemView::dropIndicatorPosition、QAbstractItemView::model、FUN_4194f64c、QAbstractTableModel::dropMimeData，根据条件分支处理，返回处理结果。
 // 名称：dropMimeData
 // 地址：0x4194f28e
 // 组件：libQt5Widgets.so.5.3.2

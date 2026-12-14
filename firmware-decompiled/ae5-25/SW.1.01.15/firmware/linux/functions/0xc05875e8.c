@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_get_free_pages），调用 __get_free_pages、devres_alloc_node、free_pages。
+// 功能：设备托管页分配：调用 __get_free_pages 取得页面，并用 devres_alloc_node 登记释放回调，失败时回滚释放页面。
 // 名称：devm_get_free_pages
 // 地址：0xc05875e8
 // 组件：Linux

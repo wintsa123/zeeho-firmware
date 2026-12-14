@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的注册路径（uart_register_driver），调用 software_udf、__kmalloc、__tty_alloc_driver。
+// 功能：注册 UART 驱动：分配 tty_driver 并为每个端口初始化 tty_port/状态，设置操作表并调用 tty_register_driver，失败回滚。
 // 名称：uart_register_driver
 // 地址：0xc0565af0
 // 组件：Linux

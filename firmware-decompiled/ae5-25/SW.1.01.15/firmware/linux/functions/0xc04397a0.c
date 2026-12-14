@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt_mutex_get_top_task、start_dl_timer 的调用。
+// 功能：DL 任务入队：处理 rt_mutex PI boost（rt_mutex_get_top_task）、按需启动 dl 定时器、调用 replenish_dl_entity，再按 deadline 插入 dl_rq 红黑树。
 // 名称：enqueue_task_dl
 // 地址：0xc04397a0
 // 组件：Linux

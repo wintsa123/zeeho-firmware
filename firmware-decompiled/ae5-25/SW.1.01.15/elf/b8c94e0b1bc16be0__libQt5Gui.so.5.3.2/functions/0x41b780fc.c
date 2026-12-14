@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
+// 功能：实现 name：处理相关业务逻辑；调用 QPageSize::name、QCoreApplication::translate、Executive、Folio、FUN_41b78084，使用字符串 "QPageSize"，按多分支选择处理路径，返回处理结果。
 // 名称：name
 // 地址：0x41b780fc
 // 组件：libQt5Gui.so.5.3.2

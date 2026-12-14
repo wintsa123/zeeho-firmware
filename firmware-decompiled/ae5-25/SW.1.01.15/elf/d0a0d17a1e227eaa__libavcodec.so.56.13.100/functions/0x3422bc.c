@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_codec_is_decoder 的调用。
+// 功能：实现 avcodec_find_decoder：查询、读取或获取所需数据；调用 FUN_0033f610、av_codec_is_decoder，操作全局量 DAT_00a29e10、LAB_003422f4，根据条件分支处理，包含循环遍历。
 // 名称：avcodec_find_decoder
 // 地址：0x3422bc
 // 组件：libavcodec.so.56.13.100

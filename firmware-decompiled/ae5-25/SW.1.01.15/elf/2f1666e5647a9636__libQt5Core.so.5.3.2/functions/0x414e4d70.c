@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::clear、QByteArray::resize 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QByteArray::clear、QByteArray::resize、QByteArray::data、QDataStream::readRawData，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：operator>>
 // 地址：0x414e4d70
 // 组件：libQt5Core.so.5.3.2

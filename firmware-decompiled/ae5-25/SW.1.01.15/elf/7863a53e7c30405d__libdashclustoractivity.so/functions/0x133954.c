@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：StatusDataInfo::slots_update_remain_meil：保存保养剩余里程参数到 this+0x68，打印日志后调用 checkStatusUpdate 重算界面状态。
 // 名称：slots_update_remain_meil
 // 地址：0x133954
 // 组件：libdashclustoractivity.so

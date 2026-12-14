@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、CARRY4 的调用。
+// 功能：校验收到的IGMP报文：检查长度是否满足IGMP头及类型要求、校验IGMP校验和（必要时线性化skb），通过后返回报文内偏移/成功，否则释放skb返回错误。
 // 名称：ip_mc_check_igmp
 // 地址：0xc067b99c
 // 组件：Linux

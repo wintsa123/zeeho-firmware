@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_keep_unknown_chunks 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_set_keep_unknown_chunks，操作全局量 DAT_00029463。
 // 名称：FUN_00019220
 // 地址：0x19220
 // 组件：libpng16.so.16.2.0

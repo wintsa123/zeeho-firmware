@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、std::__throw_invalid_argument 的调用。
+// 功能：__gnu_cxx::__stoa<long,int,char,int>：std::stoi 类整数解析核心；保存 errno 并清零后调用传入的转换函数，输入未消费字符时抛 invalid_argument，errno 为 ERANGE(0x22) 时抛 out_of_range，可选写回已消耗字符数，返回解析结果。
 // 名称：__stoa<long,int,char,int>
 // 地址：0xcdb68
 // 组件：libdashclustoractivity.so

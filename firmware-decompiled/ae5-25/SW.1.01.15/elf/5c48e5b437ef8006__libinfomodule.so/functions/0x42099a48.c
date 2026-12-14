@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug、QMapNodeBase::nextNode 的调用。
+// 功能：QDebug 格式化输出 QMap<QString,QVariant>：打印键值对列表。
 // 名称：operator<<
 // 地址：0x42099a48
 // 组件：libinfomodule.so

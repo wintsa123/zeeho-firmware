@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的获取路径（squashfs_get_id），调用 squashfs_read_metadata。
+// 功能：按 id 索引读取 uid/gid 值：调用 squashfs_read_metadata 从 id 表读取 32 位 ID 并返回。
 // 名称：squashfs_get_id
 // 地址：0xc04d38b4
 // 组件：Linux

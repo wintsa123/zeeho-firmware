@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、FUN_00011eac、close、FUN_00011e18、__tls_get_addr，操作全局量 PTR_000250c8、LAB_00011f56，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011f0c
 // 地址：0x11f0c
 // 组件：libuuid.so.1.3.0

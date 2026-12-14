@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d31168、FUN_ram_02d348ee。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d348ee，使用字符串 "assertion failed: fs>0"，并访问全局量 LAB_ram_02d40dda，根据条件分支处理。
 // 名称：FUN_ram_02d40d90
 // 地址：0x2d40d90
 // 组件：eCos

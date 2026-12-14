@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Music::RetranslateUI：仅当 this+0x3c 标志非零时输出调试日志并清零该标志，未重新设置任何文本。
 // 名称：RetranslateUI
 // 地址：0x11f8e4
 // 组件：libdashclustoractivity.so

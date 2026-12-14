@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmL2caRestoreRxQueue：处理相关业务逻辑；调用 CsrMessageQueuePop、FUN_001ab704、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtCmL2caRestoreRxQueue
 // 地址：0x1ab7cc
 // 组件：libGbtsTask.so

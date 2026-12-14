@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 SSO Bearer 令牌提供器共享对象，返回 shared_ptr。
 // 名称：allocate_shared<Aws::Auth::SSOBearerTokenProvider,std::allocator<Aws::Auth::SSOBearerTokenProvider>>
 // 地址：0x3ba168
 // 组件：libaws-cpp-sdk-core.so

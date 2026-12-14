@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_get_instantiation_authkey 的调用。
+// 功能：KEYCTL_GET_SECURITY 实现：查找密钥并处理 request_key_auth 授权，调用 LSM 的 key 安全标签接口获取标签字符串，用 arm_copy_to_user 拷贝给用户并释放引用。
 // 名称：keyctl_get_security
 // 地址：0xc0501ce0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、_M_get_insert_hint_unique_pos 的调用。
+// 功能：实现 AddJarManifest：设置、写入或发送数据；调用 google::protobuf::compiler::CommandLineInterface::GeneratorContextImpl::AddJarManifest、std::__cxx11::string::_M_construct<char_const*>、memcmp、operator_new、_M_get_insert_hint_unique_pos，使用字符串 "META-INF/MANIFEST.MF"，并访问全局量 LAB_…
 // 名称：AddJarManifest
 // 地址：0x37c18
 // 组件：libprotoc.so.8.0.0

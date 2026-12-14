@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_edcca_abort、phydm_set_l2h_th_ini 的调用。
+// 功能：实现 phydm_adaptivity：处理相关业务逻辑；调用 phydm_edcca_abort、phydm_set_l2h_th_ini、phydm_set_l2h_th_ini_carrier_sense、printk、phydm_edcca_thre_calc，使用字符串 "%s%sRTW: [PHYDM] %s ====> "，并访问全局量 LAB_000db7ba，根据条件分支处理。
 // 名称：phydm_adaptivity
 // 地址：0xdb618
 // 组件：8821cs.ko

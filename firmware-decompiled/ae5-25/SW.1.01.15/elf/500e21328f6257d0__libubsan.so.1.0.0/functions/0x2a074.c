@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sanitizer_symbolize_code 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __sanitizer_symbolize_code、FUN_00029294，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002a074
 // 地址：0x2a074
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QString> 区间复制辅助：把源区间的 QString 数据指针写入目标并对每项加引用计数。
 // 名称：FUN_420987ac
 // 地址：0x420987ac
 // 组件：libinfomodule.so

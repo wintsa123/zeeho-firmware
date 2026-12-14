@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_free、g_slice_free1 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_free、g_slice_free1。
 // 名称：FUN_0000a9a0
 // 地址：0xa9a0
 // 组件：glib-compile-schemas

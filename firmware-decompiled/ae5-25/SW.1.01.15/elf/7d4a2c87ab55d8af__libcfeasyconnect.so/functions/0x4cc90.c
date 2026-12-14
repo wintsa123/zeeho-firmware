@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::DoubleDownClick：输出调试日志；若蓝牙电话状态为 7 则调用 playNextSig 切下一曲。
 // 名称：DoubleDownClick
 // 地址：0x4cc90
 // 组件：libcfeasyconnect.so

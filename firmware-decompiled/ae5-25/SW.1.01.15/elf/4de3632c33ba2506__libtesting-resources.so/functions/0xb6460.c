@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::SkipPrefix 的调用。
+// 功能：判断字符串是否带有 GoogleTest 参数前缀（--、-、/、gtest_、gtest-、gtest_internal_）。
 // 名称：FUN_000b6460
 // 地址：0xb6460
 // 组件：libtesting-resources.so

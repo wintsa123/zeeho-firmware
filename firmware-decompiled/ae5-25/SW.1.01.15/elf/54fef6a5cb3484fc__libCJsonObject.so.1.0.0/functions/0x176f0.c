@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Replace、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 ReplaceAdd：设置、写入或发送数据；调用 neb::CJsonObject::ReplaceAdd、Replace、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4，根据条件分支处理，返回处理结果。
 // 名称：ReplaceAdd
 // 地址：0x176f0
 // 组件：libCJsonObject.so.1.0.0

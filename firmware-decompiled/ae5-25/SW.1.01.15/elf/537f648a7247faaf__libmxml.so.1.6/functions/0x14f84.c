@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_strdupf 的调用。
+// 功能：实现 mxmlSetTextf：设置、写入或发送数据；调用 free、_mxml_strdupf，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mxmlSetTextf
 // 地址：0x14f84
 // 组件：libmxml.so.1.6

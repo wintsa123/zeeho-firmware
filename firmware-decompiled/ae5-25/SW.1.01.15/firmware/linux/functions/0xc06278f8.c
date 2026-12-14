@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_gro_reset_offset、dev_gro_receive 的调用。
+// 功能：NAPI 的 GRO 接收入口：重置 skb GRO 元数据并调用 dev_gro_receive，依据结果将 skb 合并入 gro_list、重新上送或释放，必要时处理 stolen head 与 napi_reuse_skb。
 // 名称：napi_gro_receive
 // 地址：0xc06278f8
 // 组件：Linux

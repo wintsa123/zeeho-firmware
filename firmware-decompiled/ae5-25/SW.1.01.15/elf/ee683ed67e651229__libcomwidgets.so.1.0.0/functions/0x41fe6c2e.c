@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SpHomeIcon::iconSize() const：读取偏移 0x60/0x64 的宽高并以 QSize 值返回图标尺寸。
 // 名称：iconSize
 // 地址：0x41fe6c2e
 // 组件：libcomwidgets.so.1.0.0

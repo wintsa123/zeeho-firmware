@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 PrintMessage：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintMessage、google::protobuf::io::Printer::Print、$name$、google::protobuf::io::Printer::Indent、PrintNestedMessages，使用字符串 "class $name$(_message.Message): "，并访问全局量 LAB_00069ea0，根据条件分…
 // 名称：PrintMessage
 // 地址：0x69ca0
 // 组件：libprotoc.so.8.0.0

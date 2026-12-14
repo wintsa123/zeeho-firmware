@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::push_back 的调用。
+// 功能：StringUtils::URLDecode(const char*)：逐字符复制，'+' 转为空格，'%' 后跟两位十六进制时解码为对应字节，非法百分号序列按原样保留。
 // 名称：URLDecode[abi:cxx11]
 // 地址：0x34c4f0
 // 组件：libaws-cpp-sdk-core.so

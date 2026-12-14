@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、toReal 的调用。
+// 功能：实现 cmp：处理相关业务逻辑；调用 QVariant::cmp、QVariant、toReal、FUN_415b1958、toLongLong，操作全局量 LAB_415b4728，根据条件分支处理，读写参数对象字段。
 // 名称：cmp
 // 地址：0x415b463c
 // 组件：libQt5Core.so.5.3.2

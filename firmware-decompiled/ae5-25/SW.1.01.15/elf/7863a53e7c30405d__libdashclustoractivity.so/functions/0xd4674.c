@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::slot_optionAnimation_finish：选项出场动画结束槽，递增完成计数 this+0x2cc 并调用 changeOptionIndex 检查是否完成切换。
 // 名称：slot_optionAnimation_finish
 // 地址：0xd4674
 // 组件：libdashclustoractivity.so

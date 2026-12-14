@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：注册 L2CAP 服务：检查 PSM 是否重复，分配 0x14 字节记录保存 PSM、MTU、回调与上下文并加入服务链表。
 // 名称：l2cap_register_service
 // 地址：0x611dc
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的处理路径（uart_handle_cts_change），调用 software_udf、tty_port_tty_wakeup。
+// 功能：处理 CTS 变化：更新计数，硬件流控下按 CTS 状态调用 stop_tx/start_tx 或唤醒 tty 写者。
 // 名称：uart_handle_cts_change
 // 地址：0xc0566470
 // 组件：Linux

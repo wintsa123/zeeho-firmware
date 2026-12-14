@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。
+// 功能：ComDialog 设置按钮数量：按 0/1/2 显示或隐藏按钮并调整占位控件尺寸。
 // 名称：setbtnNum
 // 地址：0x41e9f08a
 // 组件：libcomviews.so.1.0.0

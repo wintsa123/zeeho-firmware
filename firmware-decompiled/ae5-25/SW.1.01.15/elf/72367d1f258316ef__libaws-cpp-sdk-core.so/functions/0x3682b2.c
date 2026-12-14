@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用给定 unsigned char* 指针重建 vector<unsigned char> 的 normal_iterator，封装迭代器偏移计算结果。
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_char*>
 // 地址：0x3682b2
 // 组件：libaws-cpp-sdk-core.so

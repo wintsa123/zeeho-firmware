@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：批量销毁 aws_cognito_identity_provider_token_pair 向量区间：逐个调用分配器 destroy 析构 token_pair。
 // 名称：_Destroy<aws_cognito_identity_provider_token_pair*,Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>>
 // 地址：0x3ef58c
 // 组件：libaws-cpp-sdk-core.so

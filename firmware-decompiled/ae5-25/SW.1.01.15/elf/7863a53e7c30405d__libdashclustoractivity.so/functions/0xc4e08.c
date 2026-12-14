@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::GetECActivieState：查询 EasyConnect 激活状态；若 this+0x708 的模块指针为空则把 this+0x71c 置为 -3(0xfffffffd) 并返回该值，否则通过其虚表 +0x30 的接口取状态值，打印日志后返回。
 // 名称：GetECActivieState
 // 地址：0xc4e08
 // 组件：libdashclustoractivity.so

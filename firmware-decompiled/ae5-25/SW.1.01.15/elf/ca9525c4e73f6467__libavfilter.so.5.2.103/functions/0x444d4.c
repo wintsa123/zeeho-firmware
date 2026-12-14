@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、VectorSignedToFloat、av_expr_parse_and_eval、av_parse_ratio、av_log，使用字符串 "Error when evaluating the expression \'%s\' "，并访问全局量 DAT_000a7e30，根据条件分支处理。
 // 名称：FUN_000444d4
 // 地址：0x444d4
 // 组件：libavfilter.so.5.2.103

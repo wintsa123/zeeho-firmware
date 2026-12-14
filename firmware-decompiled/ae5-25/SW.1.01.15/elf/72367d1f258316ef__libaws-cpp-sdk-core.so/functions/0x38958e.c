@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::SkipWhiteSpace、XMLUtil::ReadBOM 的调用。
+// 功能：重置行号与错误码，跳过空白并读取 BOM，随后经根节点虚函数 ParseDeep 解析文档，空输入记录解析错误。
 // 名称：Parse
 // 地址：0x38958e
 // 组件：libaws-cpp-sdk-core.so

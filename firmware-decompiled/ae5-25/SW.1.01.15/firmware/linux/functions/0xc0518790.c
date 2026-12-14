@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、bio_copy_kern_endio 的调用。
+// 功能：读方向内核 bio 的完成回调：把各临时页中的数据按剩余长度复制回原始内核缓冲，然后转入通用释放流程释放页和 bio。
 // 名称：bio_copy_kern_endio_read
 // 地址：0xc0518790
 // 组件：Linux

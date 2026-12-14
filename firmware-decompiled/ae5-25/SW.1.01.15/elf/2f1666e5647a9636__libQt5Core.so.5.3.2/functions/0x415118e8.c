@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 split、append 的调用。
+// 功能：实现 section：处理相关业务逻辑；调用 QString::section、split、FUN_414d5462、append、FUN_414d7bdc，操作全局量 LAB_41511922、LAB_4151196a，根据条件分支处理，包含循环遍历。
 // 名称：section
 // 地址：0x415118e8
 // 组件：libQt5Core.so.5.3.2

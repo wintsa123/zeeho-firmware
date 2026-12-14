@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0003a7c0、FUN_0003b190、pthread_mutex_lock、send、__errno_location，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_00039cf0
 // 地址：0x39cf0
 // 组件：as_server

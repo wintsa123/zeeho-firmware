@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02ddc4a2。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_ram_02ddc4a2、FUN_ram_02e6869e、FUN_ram_02d10b6c，使用字符串 "bt_in_where"，并访问全局量 LAB_ram_02e46d28，根据条件分支处理。
 // 名称：FUN_ram_02e46cd4
 // 地址：0x2e46cd4
 // 组件：eCos

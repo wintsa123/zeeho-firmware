@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_swap_info、iov_iter_bvec 的调用。
+// 功能：把页写回 swap 设备：对 SWP_FILE 走 swap_file 的 direct_IO 路径；否则用 get_swap_bio 构造写 BIO（bi_opf=REQ_OP_WRITE|REQ_SWAP、指定 end_io 回调、bi_private=page）并 submit_bio；分配或 IO 失败时置 PageError、重新置脏并解锁，返回错误码。
 // 名称：__swap_writepage
 // 地址：0xc048656c
 // 组件：Linux

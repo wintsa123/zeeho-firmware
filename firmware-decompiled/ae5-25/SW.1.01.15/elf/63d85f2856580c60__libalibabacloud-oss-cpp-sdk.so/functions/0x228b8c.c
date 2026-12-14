@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pointer_to：处理相关业务逻辑；调用 addressof<std::__detail::_Hash_node_base*>，返回处理结果。
 // 名称：pointer_to
 // 地址：0x228b8c
 // 组件：libalibabacloud-oss-cpp-sdk.so

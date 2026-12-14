@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar9 偏移 0x26 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d98016、FUN_ram_02ddb76c、FUN_ram_02ddb802，使用字符串 "[H264]ERROR: H.264 got NULL sps/pps "，并访问全局量 LAB_ram_02dd4c1e，根据条件分支处理。
 // 名称：FUN_ram_02dd48ac
 // 地址：0x2dd48ac
 // 组件：eCos

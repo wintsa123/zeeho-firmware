@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：清除 profile 集合中的互斥 profile 位：根据高位置位条件屏蔽 0x400/0x10/0x100 等位。
 // 名称：app_disable_mutual_exclusion_profiles
 // 地址：0x406f0
 // 组件：libbt-ipc.so

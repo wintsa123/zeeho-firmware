@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、input_register_handle 的调用。
+// 功能：为键盘输入设备注册 input handle（绑定 kbd_handler）并打开设备，失败时回滚注销与释放。
 // 名称：kbd_connect
 // 地址：0xc055c838
 // 组件：Linux

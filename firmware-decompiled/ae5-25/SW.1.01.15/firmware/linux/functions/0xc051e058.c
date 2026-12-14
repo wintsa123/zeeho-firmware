@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_chunk_sectors），调用 software_udf。
+// 功能：设置队列 chunk_sectors：要求参数为 0 或 2 的幂，否则触发断言；合法值写入 limits，用于按块边界拆分 bio。
 // 名称：blk_queue_chunk_sectors
 // 地址：0xc051e058
 // 组件：Linux

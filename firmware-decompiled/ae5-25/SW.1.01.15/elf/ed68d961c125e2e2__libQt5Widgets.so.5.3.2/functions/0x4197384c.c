@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4195fe68、FUN_419735be、memcpy、FUN_4196003a、FUN_4186e0b6，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4197384c
 // 地址：0x4197384c
 // 组件：libQt5Widgets.so.5.3.2

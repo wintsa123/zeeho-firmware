@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把纳秒时长通过 __duration_cast_impl 转换为微秒时长并返回结果对象。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0x3ac700
 // 组件：libaws-cpp-sdk-core.so

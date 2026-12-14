@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把查询到的蓝牙名称字符串回调给上层。
 // 名称：responseName
 // 地址：0x17898
 // 组件：libbt936module.so

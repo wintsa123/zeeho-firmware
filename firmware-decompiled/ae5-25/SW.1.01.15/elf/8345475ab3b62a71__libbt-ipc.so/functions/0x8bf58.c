@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_ComplexBitReverse、WebRtcSpl_ComplexFFT 的调用。
+// 功能：执行实数正向 FFT：把实数输入装成复数数组，位反转后调用复数 FFT 并输出 N+2 个 16 位谱值。
 // 名称：WebRtcSpl_RealForwardFFTC
 // 地址：0x8bf58
 // 组件：libbt-ipc.so

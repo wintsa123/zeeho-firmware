@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isUInt、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 asUInt：处理相关业务逻辑；调用 Json::Value::asUInt、isUInt、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError，使用字符串 "LargestInt out of UInt range"，并访问全局量 LAB_0017a340，按多分支选择处理路径。
 // 名称：asUInt
 // 地址：0x17a298
 // 组件：libECSDK.so

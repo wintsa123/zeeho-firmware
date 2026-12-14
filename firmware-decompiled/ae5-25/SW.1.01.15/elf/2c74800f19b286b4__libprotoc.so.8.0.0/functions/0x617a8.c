@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、GetJavaType 的调用。
+// 功能：实现 GenerateHashCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::PrimitiveFieldGenerator::GenerateHashCode、google::protobuf::io::Printer::Print、GetJavaType、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessa…
 // 名称：GenerateHashCode
 // 地址：0x617a8
 // 组件：libprotoc.so.8.0.0

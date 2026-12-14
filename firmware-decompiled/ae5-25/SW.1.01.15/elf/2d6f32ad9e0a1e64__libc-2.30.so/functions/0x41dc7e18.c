@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 malloc_usable_size：初始化、分配或创建对象并建立所需关联；调用 FUN_41dc3c40，操作全局量 DAT_41e62e9c、DAT_41e62e80，根据条件分支处理，包含循环遍历。
 // 名称：malloc_usable_size
 // 地址：0x41dc7e18
 // 组件：libc-2.30.so

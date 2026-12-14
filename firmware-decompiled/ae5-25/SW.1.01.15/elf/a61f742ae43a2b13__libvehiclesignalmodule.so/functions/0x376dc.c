@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、__shared_ptr 的调用。
+// 功能：目录上传闭包的管理函数：按操作码设置 vtable 0x5bb74、克隆 0x84 字节任务对象或销毁对象。
 // 名称：FUN_000376dc
 // 地址：0x376dc
 // 组件：libvehiclesignalmodule.so

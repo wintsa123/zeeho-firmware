@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的保存路径（usb_udc_softconn_store），调用 dev_err、sysfs_streq。
+// 功能：UDC 的 soft_connect sysfs 写处理：识别 connect/disconnect 命令，调用 gadget pullup 实现软连接或软断开，未绑定驱动时返回 -ENOTSUPP。
 // 名称：usb_udc_softconn_store
 // 地址：0xc05d2bd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compute_score_constprop_0、udp_ehashfn 的调用。
+// 功能：在 UDP 二级哈希桶中查找套接字：遍历候选链表调用 compute_score 选最高分，对 reuseport 组用 udp_ehashfn 选择成员，并在同分候选间做随机蓄水池采样。
 // 名称：udp4_lib_lookup2
 // 地址：0xc067397c
 // 组件：Linux

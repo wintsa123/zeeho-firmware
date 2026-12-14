@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 71 · 未确认 33 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 71 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libmtdev.so`、`filesystems/spsdk/lib/libmtdev.so.1`、`filesystems/spsdk/lib/libmtdev.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · mtdev\_new、mtdev\_delete。以下功能依据静态注释推断。
+共享库 · mtdev\_has\_mt\_event、mtdev\_get\_abs\_minimum、mtdev\_get\_abs\_maximum。以下功能依据静态注释推断。
 
-- [0x119b8](functions/0x119b8.c) 分配清零的内存（calloc）。
-- [0x11b40](functions/0x11b40.c) 释放堆内存（free）。
-- [0x10ba4](functions/0x10ba4.c) 直接返回，伪代码中未见其他操作。
+- [0x10c80](functions/0x10c80.c) 实现 mtdev\_has\_mt\_event：检查条件或比较数据并返回判断结果；操作全局量 DAT\_0001275c，根据条件分支处理，读写参数对象字段，使用常量 0x154。
+- [0x10d04](functions/0x10d04.c) 实现 mtdev\_get\_abs\_minimum：查询、读取或获取所需数据；操作全局量 DAT\_0001275c，根据条件分支处理，读写参数对象字段，使用常量 0x154。
+- [0x10d48](functions/0x10d48.c) 实现 mtdev\_get\_abs\_maximum：查询、读取或获取所需数据；操作全局量 DAT\_0001275c，根据条件分支处理，读写参数对象字段，使用常量 0x154。
 
 ## 调用线索
 

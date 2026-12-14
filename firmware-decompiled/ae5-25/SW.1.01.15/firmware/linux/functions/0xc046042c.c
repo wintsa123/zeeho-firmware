@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sort 的调用。
+// 功能：模块加载通知回调：模块加载时对 jump_entries 排序并匹配 static key 链表、必要时分配并更新跳转点；卸载时调用 jump_label_del_module 清理。
 // 名称：jump_label_module_notify
 // 地址：0xc046042c
 // 组件：Linux

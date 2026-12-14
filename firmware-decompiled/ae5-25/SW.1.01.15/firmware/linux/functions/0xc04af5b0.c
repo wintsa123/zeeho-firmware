@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、software_udf 的调用。
+// 功能：在页缓存中慢速查找指定块设备/块号的 buffer_head：按块大小换算页缓存索引并 pagecache_get_page 取页，遍历页上 buffer_head 环，匹配 b_blocknr/b_bdev/b_size 后递增 b_count、减少页引用并返回该缓冲头；未找到时在限速条件下 printk 输出 "__find_get_block_slow() failed. block=..." 诊断信息，返回 0。
 // 名称：__find_get_block_slow
 // 地址：0xc04af5b0
 // 组件：Linux

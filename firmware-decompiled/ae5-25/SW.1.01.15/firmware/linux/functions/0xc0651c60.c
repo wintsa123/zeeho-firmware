@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理 socket 关联路由的 PMTU 更新：必要时重建 socket 缓存的输出路由，将新 MTU 写入对应 FIB 异常后释放旧目的项。
 // 名称：ipv4_sk_update_pmtu
 // 地址：0xc0651c60
 // 组件：Linux

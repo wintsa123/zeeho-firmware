@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::vsprintf、qt_error_string 的调用。
+// 功能：实现 qErrnoWarning：输出日志或调试信息；调用 QString::vsprintf、FUN_414dabe4、qt_error_string、FUN_414dc86a、FUN_414d7bdc，根据条件分支处理，返回处理结果。
 // 名称：qErrnoWarning
 // 地址：0x414dbaa0
 // 组件：libQt5Core.so.5.3.2

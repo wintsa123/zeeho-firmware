@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 vector<testing::internal::edit_distance::EditType> 源/目标底层指针后调用 __relocate_a_1，把 [first,last) 重定位到目标区间并返回尾指针。
 // 名称：__relocate_a<testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType*,std::allocator<testing::internal::edit_distance::EditType>>
 // 地址：0xd0924
 // 组件：libtesting-resources.so

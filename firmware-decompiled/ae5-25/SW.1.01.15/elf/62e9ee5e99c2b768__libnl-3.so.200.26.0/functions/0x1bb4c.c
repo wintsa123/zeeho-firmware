@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__errno_location 的调用。
+// 功能：实现 nlmsg_put：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、__errno_location、nlmsg_reserve，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：nlmsg_put
 // 地址：0x1bb4c
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_fmt 的调用。
+// 功能：把全局 GPIO 编号转换为 gpio_desc：关中断遍历 DAT_c081d250 的 gpio_chip 链表，若 gpio 落在某芯片 [base, base+ngpio) 区间返回对应描述符指针（descs 数组 + (gpio-base)*16）；未找到且编号 >=0x200 时用 warn_slowpath_fmt 报告 "invalid GPIO %d"，返回 NULL。
 // 名称：gpio_to_desc
 // 地址：0xc0546f9c
 // 组件：Linux

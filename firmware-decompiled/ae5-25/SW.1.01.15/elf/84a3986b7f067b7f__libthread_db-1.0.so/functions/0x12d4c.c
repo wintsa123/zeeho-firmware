@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ps_pglobal_lookup 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、ps_pglobal_lookup，使用字符串 "idx >= 0 && idx < SYM_NUM_MESSAGES"，并访问全局量 PTR_s__thread_db_sizeof_pthread_00025074，根据条件分支处理。
 // 名称：FUN_00012d4c
 // 地址：0x12d4c
 // 组件：libthread_db-1.0.so

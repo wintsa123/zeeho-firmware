@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、lib_gatt_server_can_send_now 的调用。
+// 功能：通过 BLE 外设发送数据包：检查 GATT 可发送状态、按 MTU 分片从 FIFO 取数并调用 le_server_notify。
 // 名称：le_peripheral_send_packet
 // 地址：0x4bec4
 // 组件：libbt-ipc.so

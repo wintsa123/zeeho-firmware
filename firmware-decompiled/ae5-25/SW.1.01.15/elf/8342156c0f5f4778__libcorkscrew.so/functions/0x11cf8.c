@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_memory_ptrace、try_get_word 的调用。
+// 功能：实现 try_get_word_ptrace：查询、读取或获取所需数据；调用 init_memory_ptrace、try_get_word。
 // 名称：try_get_word_ptrace
 // 地址：0x11cf8
 // 组件：libcorkscrew.so

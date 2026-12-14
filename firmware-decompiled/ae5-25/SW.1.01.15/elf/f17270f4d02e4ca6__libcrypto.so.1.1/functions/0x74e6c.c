@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_tag2str、BIO_puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00074d98、ASN1_tag2str、BIO_puts、i2s_ASN1_INTEGER、CRYPTO_free，使用字符串 "BOOL ABSENT"，并访问全局量 LAB_00074ec4，按多分支选择处理路径。
 // 名称：FUN_00074e6c
 // 地址：0x74e6c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000252ba、FUN_000204c8、memset、FUN_000a76d0、wpa_init，使用字符串 "AUTH: Initializing group state machine"，并访问全局量 DAT_0010629c，根据条件分支处理。
 // 名称：FUN_0004854c
 // 地址：0x4854c
 // 组件：wpa_supplicant

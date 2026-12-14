@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys 的调用。
+// 功能：注册网络设备 proc 的 pernet 子系统，用于在命名空间创建时初始化 dev/softnet_stat 等文件。
 // 名称：dev_proc_init
 // 地址：0xc07ee404
 // 组件：Linux

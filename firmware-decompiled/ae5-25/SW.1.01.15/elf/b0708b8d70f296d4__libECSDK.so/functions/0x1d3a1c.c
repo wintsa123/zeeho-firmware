@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_add_lock、ENGINE_finish 的调用。
+// 功能：实现 EVP_PKEY_free：清理、释放相关资源或注销对象；调用 CRYPTO_add_lock、ENGINE_finish、sk_pop_free、CRYPTO_free，使用字符串 "p_lib.c"，根据条件分支处理。
 // 名称：EVP_PKEY_free
 // 地址：0x1d3a1c
 // 组件：libECSDK.so

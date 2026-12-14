@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：设置可发现超时的接口占位实现，仅记录参数日志并返回 0。
 // 名称：BTSrv_setDiscoverableTimeout
 // 地址：0x35120
 // 组件：libbt-ipc.so

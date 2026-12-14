@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewHideBSDLight：隐藏盲区监测（BSD）指示灯的基类虚函数；默认实现仅输出带时间戳的 [BaseTheme] ... ===|viewHideBSDLight 调试日志。
 // 名称：viewHideBSDLight
 // 地址：0xf2f64
 // 组件：libdashclustoractivity.so

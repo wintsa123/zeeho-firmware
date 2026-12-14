@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 时钟 adjtime 辅助：取得时钟描述符后调用 clock_adjtime 回调，返回调整结果并释放描述符和文件引用。
 // 名称：pc_clock_adjtime
 // 地址：0xc044d620
 // 组件：Linux

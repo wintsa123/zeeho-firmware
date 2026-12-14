@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lock_page 的调用。
+// 功能：批量归还未迁移的页：可移动页走 putback_movable_page，普通页按是否仍在 LRU 走 putback_lru_page，处理页锁与引用计数
 // 名称：putback_movable_pages
 // 地址：0xc048c5c8
 // 组件：Linux

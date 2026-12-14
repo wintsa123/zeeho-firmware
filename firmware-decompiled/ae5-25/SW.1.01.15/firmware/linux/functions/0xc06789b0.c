@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_netconf_fill_devconf_constprop_0 的调用。
+// 功能：RTM_GETNETCONF dump 回调：按设备索引遍历所有设备输出其 IPv4 devconf，最后补 default 与 all 两项，维护 netlink dump 游标和多部分标志。
 // 名称：inet_netconf_dump_devconf
 // 地址：0xc06789b0
 // 组件：Linux

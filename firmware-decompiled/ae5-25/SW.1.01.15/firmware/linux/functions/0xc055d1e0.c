@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 k_deadunicode_part_0 的调用。
+// 功能：重音死键处理：按 param_2 从 "`\'^~\"" 字符串取对应死键字符，按下时交给 k_deadunicode_part_0。
 // 名称：k_dead
 // 地址：0xc055d1e0
 // 组件：Linux

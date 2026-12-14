@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_cls_alloc、rtnl_tc_set_ifindex 的调用。
+// 功能：实现 rtnl_qdisc_foreach_cls：处理相关业务逻辑；调用 rtnl_cls_alloc、rtnl_tc_set_ifindex、rtnl_tc_set_parent、nl_cache_foreach_filter、rtnl_cls_put，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_qdisc_foreach_cls
 // 地址：0x43f6c
 // 组件：libnl-route-3.so.200.26.0

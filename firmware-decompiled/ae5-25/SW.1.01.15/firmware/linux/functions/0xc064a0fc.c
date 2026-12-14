@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：解除某日志记录器的全部协议族绑定：持锁扫描 net+0x464 起的 13 个槽，将等于该 logger 的槽清零，随后 synchronize_sched。
 // 名称：nf_log_unset
 // 地址：0xc064a0fc
 // 组件：Linux

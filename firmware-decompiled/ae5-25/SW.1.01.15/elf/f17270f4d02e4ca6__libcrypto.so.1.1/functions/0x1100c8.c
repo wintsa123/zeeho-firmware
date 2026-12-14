@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EVP_PKEY_encrypt_init：转换、编码或序列化数据；调用 ERR_put_error，使用字符串 "crypto/evp/pmeth_fn.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_encrypt_init
 // 地址：0x1100c8
 // 组件：libcrypto.so.1.1

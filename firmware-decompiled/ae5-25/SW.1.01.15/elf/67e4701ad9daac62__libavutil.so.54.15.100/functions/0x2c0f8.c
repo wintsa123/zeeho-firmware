@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、av_rescale_rnd 的调用。
+// 功能：实现 av_nearer_q：处理相关业务逻辑；调用 CARRY4、av_rescale_rnd、SBORROW4，根据条件分支处理，返回处理结果。
 // 名称：av_nearer_q
 // 地址：0x2c0f8
 // 组件：libavutil.so.54.15.100

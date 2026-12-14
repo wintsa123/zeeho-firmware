@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、debug_locks_off 的调用。
+// 功能：printk 核心实现：尝试获取 console 锁直接输出，否则将消息写入 ring；处理递归/坏锁检测、continuation 续行（cont_add/cont_flush）、NMI 丢失消息统计并唤醒 klogd。
 // 名称：vprintk_emit
 // 地址：0xc043d9dc
 // 组件：Linux

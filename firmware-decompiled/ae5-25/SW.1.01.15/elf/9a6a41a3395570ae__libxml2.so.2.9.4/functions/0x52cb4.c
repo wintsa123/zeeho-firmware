@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 xmlGcMemSetup：处理相关业务逻辑；根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：xmlGcMemSetup
 // 地址：0x52cb4
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ahash_def_finup_finish1 的调用。
+// 功能：默认 ahash finup 第一段完成回调：处理 -EINPROGRESS 等返回值，清除重试标志并进入收尾阶段。
 // 名称：ahash_def_finup_done1
 // 地址：0xc05089b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、get_wiphy_idx 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、call_rcu_sched、FUN_000149f4、FUN_0001414c、get_wiphy_idx，操作全局量 DAT_0003532c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00014b38
 // 地址：0x14b38
 // 组件：cfg80211.ko

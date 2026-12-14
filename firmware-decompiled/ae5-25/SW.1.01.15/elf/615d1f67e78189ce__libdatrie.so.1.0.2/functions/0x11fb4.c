@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alpha_map_new、alpha_map_add_range 的调用。
+// 功能：实现 alpha_map_clone：复制、移动或整理数据；调用 alpha_map_new、alpha_map_add_range、alpha_map_free，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：alpha_map_clone
 // 地址：0x11fb4
 // 组件：libdatrie.so.1.0.2

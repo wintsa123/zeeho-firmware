@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_enter），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
+// 功能：进入队列临界区：以 percpu_ref 获取队列引用，等待队列解冻；队列死亡时返回 -ENODEV，no_wait 模式下队列冻结时返回 -EBUSY。
 // 名称：blk_queue_enter
 // 地址：0xc051b208
 // 组件：Linux

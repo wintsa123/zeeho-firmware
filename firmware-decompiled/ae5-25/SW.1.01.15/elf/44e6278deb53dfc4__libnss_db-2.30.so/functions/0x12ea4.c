@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：实现 _nss_db_setnetgrent：处理相关业务逻辑；调用 FUN_0001393c、FUN_00013ab4、strlen、FUN_00013d44、FUN_000139ac，使用字符串 "/var/db/netgroup.db"，并访问全局量 LAB_00012f72，根据条件分支处理。
 // 名称：_nss_db_setnetgrent
 // 地址：0x12ea4
 // 组件：libnss_db-2.30.so

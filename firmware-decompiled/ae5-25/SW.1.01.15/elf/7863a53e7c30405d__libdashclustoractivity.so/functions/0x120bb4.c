@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：Music::SetSystemVolume：Api_BtPhone 实例存在时打印调试日志并调用 setSystemVolume 设置系统音量（反编译未显式列出 param_1 的传递）。
 // 名称：SetSystemVolume
 // 地址：0x120bb4
 // 组件：libdashclustoractivity.so

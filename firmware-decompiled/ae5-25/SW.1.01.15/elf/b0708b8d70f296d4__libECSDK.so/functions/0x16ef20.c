@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strlen 的调用。
+// 功能：实现 qrcodegen_makeAlphanumeric：中止执行流程或报告断言失败；调用 __assert_fail、strlen、FUN_0016ec0c、memset、strchr，使用字符串 "text != NULL"，并访问全局量 DAT_00361ff8，根据条件分支处理。
 // 名称：qrcodegen_makeAlphanumeric
 // 地址：0x16ef20
 // 组件：libECSDK.so

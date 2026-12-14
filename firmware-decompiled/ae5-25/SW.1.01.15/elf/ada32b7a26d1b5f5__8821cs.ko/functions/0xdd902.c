@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_dfs_is_meteorology_channel、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_dfs_dynamic_setting：处理相关业务逻辑；调用 phydm_dfs_is_meteorology_channel、odm_set_bb_reg，操作全局量 LAB_000dda30，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_dfs_dynamic_setting
 // 地址：0xdd902
 // 组件：8821cs.ko

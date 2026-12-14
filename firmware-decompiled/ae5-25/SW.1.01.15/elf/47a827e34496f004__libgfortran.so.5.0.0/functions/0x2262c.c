@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 _gfortran_pack。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023b80，使用字符串 "Funny sized logical array in count_0"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002262c
 // 地址：0x2262c
 // 组件：libgfortran.so.5.0.0

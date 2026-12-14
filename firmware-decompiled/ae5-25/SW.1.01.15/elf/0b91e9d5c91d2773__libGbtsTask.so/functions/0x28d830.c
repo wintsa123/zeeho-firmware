@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetLocalServerChannel 的调用。
+// 功能：实现 CsrBtUtilSdrCreateServiceHandleEntryFromTemplate：初始化、分配或创建对象并建立所需关联；调用 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetLocalServerChannel、CsrBtUtilSdrGetServiceUuidType、CsrBtUtilSdrGetServiceUuid32、CsrBtUtilSdrGetServiceUuid128，操作全局量 LAB_0028d868、LAB_0028d86a…
 // 名称：CsrBtUtilSdrCreateServiceHandleEntryFromTemplate
 // 地址：0x28d830
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __niter_base<AlibabaCloud::OSS::Tag_const*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<Alib…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::Tag> > >、std::allocator<AlibabaCloud::OSS::Tag>>>、base。
 // 名称：__niter_base<AlibabaCloud::OSS::Tag_const*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>
 // 地址：0x1e1486
 // 组件：libalibabacloud-oss-cpp-sdk.so

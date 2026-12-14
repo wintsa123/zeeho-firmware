@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：根据海外标记 this[8] 与区域编号 this+0x2c 选择 AWS S3 端点、区域与桶名，随后以 QThread::start(this, 7) 启动日志上传线程。
 // 名称：uploadLog
 // 地址：0x3262c
 // 组件：libvehiclesignalmodule.so

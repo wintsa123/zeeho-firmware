@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_connected 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dm_acl_is_connected、__stack_chk_fail，操作全局量 LAB_0025e774、LAB_0025e79e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0025e74c
 // 地址：0x25e74c
 // 组件：libGbtsTask.so

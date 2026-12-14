@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：蓝牙钥匙指示灯：param_1==0 调用虚表 +0x3f8，非0调用 +0x3f4。
 // 名称：slots_lamp_bluetooth_key
 // 地址：0x727c8
 // 组件：libcfeasyconnect.so

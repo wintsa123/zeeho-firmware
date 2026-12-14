@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_volatile、_regmap_read 的调用。
+// 功能：寄存器位更新实现：读当前值，计算 (val^cur)&mask 差异，按需写回并设置 changed。
 // 名称：_regmap_update_bits
 // 地址：0xc058d654
 // 组件：Linux

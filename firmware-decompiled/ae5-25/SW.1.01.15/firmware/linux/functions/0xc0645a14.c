@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 0x1b0 处的函数指针间接调用。
+// 功能：向订阅指定组播组的 netlink socket 投递错误：遍历协议表 socket 链表，跳过发送者与排除 pid，命中组位且错误类型匹配时设置 sk_err 并调用 data_ready 回调；EAGAIN 时统计处于睡眠的接收者。
 // 名称：netlink_set_err
 // 地址：0xc0645a14
 // 组件：Linux

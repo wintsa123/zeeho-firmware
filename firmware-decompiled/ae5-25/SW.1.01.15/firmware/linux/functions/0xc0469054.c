@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：把指定索引范围的页在 radix 树中标为 PAGECACHE_TAG_TOWRITE，供 write_cache_pages 写回使用。
 // 名称：tag_pages_for_writeback
 // 地址：0xc0469054
 // 组件：Linux

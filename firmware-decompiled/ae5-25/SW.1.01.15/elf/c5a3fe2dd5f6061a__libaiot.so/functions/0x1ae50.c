@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、VectorShiftRight 的调用。
+// 功能：实现 _core_sysdep_network_send：设置、写入或发送数据；调用 gettimeofday、VectorShiftRight、CARRY4、FUN_00038900、select，使用字符串 "_core_sysdep_network_send, nwk select timeout…"，根据条件分支处理，包含循环遍历。
 // 名称：_core_sysdep_network_send
 // 地址：0x1ae50
 // 组件：libaiot.so

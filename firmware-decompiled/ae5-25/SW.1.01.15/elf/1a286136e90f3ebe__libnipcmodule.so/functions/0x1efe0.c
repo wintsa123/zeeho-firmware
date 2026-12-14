@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_get_ride_eggs_info_by_setitem4：读取 setItem4 快照，把 ride_eggs_notice 字节替换为入参后回写 setItem4 并打印成功日志。
 // 名称：ipc_get_ride_eggs_info_by_setitem4
 // 地址：0x1efe0
 // 组件：libnipcmodule.so

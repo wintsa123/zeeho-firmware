@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_ptr 的调用。
+// 功能：LogSystemInterface 共享指针的 __shared_ptr 构造辅助，返回初始化后的指针对象。
 // 名称：FUN_003ad24e
 // 地址：0x3ad24e
 // 组件：libaws-cpp-sdk-core.so

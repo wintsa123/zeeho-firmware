@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_get_hash 的调用。
+// 功能：BPF 辅助函数 bpf_get_hash_recalc：若 skb 尚未计算哈希则调用 __skb_get_hash，返回 skb->hash 值。
 // 名称：bpf_get_hash_recalc
 // 地址：0xc0638ab8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_frame_get_metadatap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avpriv_frame_get_metadatap、FUN_00333048、FUN_00332ecc、FUN_00333670，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0032fd8c
 // 地址：0x32fd8c
 // 组件：libavcodec.so.56.13.100

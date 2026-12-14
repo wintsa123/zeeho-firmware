@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsEmpty、IsExpired 的调用。
+// 功能：组合 IsEmpty 与 IsExpired：任一为真即返回真。
 // 名称：IsExpiredOrEmpty
 // 地址：0x3a4102
 // 组件：libaws-cpp-sdk-core.so

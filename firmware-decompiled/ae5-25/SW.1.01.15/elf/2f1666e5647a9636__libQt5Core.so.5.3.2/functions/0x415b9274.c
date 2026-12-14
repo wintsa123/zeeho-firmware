@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimerInfoList::updateCurrentTime、memcpy 的调用。
+// 功能：实现 doSelect：查询、读取或获取所需数据；调用 QEventDispatcherUNIXPrivate::doSelect、QTimerInfoList::updateCurrentTime、memcpy、initThreadWakeUp、QEventDispatcherUNIX::select，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_415b944c，根据条件分支处理。
 // 名称：doSelect
 // 地址：0x415b9274
 // 组件：libQt5Core.so.5.3.2

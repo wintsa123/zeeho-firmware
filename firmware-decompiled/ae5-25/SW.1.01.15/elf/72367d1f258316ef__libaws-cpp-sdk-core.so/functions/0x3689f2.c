@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithString 的调用。
+// 功能：JsonValue::WithString：向 JSON 对象以指定键写入字符串值，返回当前 JsonValue 以支持链式调用。（参数：std::__cxx11::string const&, std::__cxx11::string const&）
 // 名称：WithString
 // 地址：0x3689f2
 // 组件：libaws-cpp-sdk-core.so

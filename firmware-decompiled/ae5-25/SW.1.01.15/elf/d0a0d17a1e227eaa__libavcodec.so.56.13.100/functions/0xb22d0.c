@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avpriv_report_missing_feature 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、avpriv_report_missing_feature、FUN_003409a8、av_frame_ref、av_frame_set_decode_error_flags，使用字符串 "Invalid header! "，并访问全局量 LAB_000b2538，根据条件分支处理。
 // 名称：FUN_000b22d0
 // 地址：0xb22d0
 // 组件：libavcodec.so.56.13.100

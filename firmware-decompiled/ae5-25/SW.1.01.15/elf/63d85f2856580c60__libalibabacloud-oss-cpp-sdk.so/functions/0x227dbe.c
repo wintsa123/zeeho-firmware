@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cmpexch_failure_order2 的调用。
+// 功能：实现 __cmpexch_failure_order：处理相关业务逻辑；调用 std::__cmpexch_failure_order、__cmpexch_failure_order2，返回处理结果。
 // 名称：__cmpexch_failure_order
 // 地址：0x227dbe
 // 组件：libalibabacloud-oss-cpp-sdk.so

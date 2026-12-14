@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、memcpy 的调用。
+// 功能：内部发起 HTTP 客户端连接：校验并复制连接选项，解析主机名，分配连接 bootstrap 上下文并保存回调、TLS/代理/ALPN/监控及 H2 设置，随后调用 socket channel 引导函数发起连接；失败销毁上下文并返回 -1。
 // 名称：aws_http_client_connect_internal
 // 地址：0x423d70
 // 组件：libaws-cpp-sdk-core.so

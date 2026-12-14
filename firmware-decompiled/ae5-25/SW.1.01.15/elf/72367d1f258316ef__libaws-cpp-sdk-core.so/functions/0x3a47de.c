@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECSCredentialsClient::SetToken：将传入 token 移动赋值到 +0x78 成员。
 // 名称：SetToken
 // 地址：0x3a47de
 // 组件：libaws-cpp-sdk-core.so

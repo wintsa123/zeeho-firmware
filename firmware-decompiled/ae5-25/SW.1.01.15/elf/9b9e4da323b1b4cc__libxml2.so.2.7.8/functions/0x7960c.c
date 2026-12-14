@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrcat、xmlStrdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000764dc、xmlStrcat、is、of、xmlStrdup，使用字符串 " "，并访问全局量 DAT_000b471c，根据条件分支处理。
 // 名称：FUN_0007960c
 // 地址：0x7960c
 // 组件：libxml2.so.2.7.8

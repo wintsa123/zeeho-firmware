@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_size、EVP_CIPHER_key_length 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_MD_size、FUN_00042048、FUN_000522fc、EVP_CIPHER_key_length、EVP_CIPHER_flags，使用字符串 "ssl/tls13_enc.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005250c
 // 地址：0x5250c
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、uuid_has_bluetooth_prefix 的调用。
+// 功能：反序列化 GATT 服务发现结果：解析起止句柄和 UUID，将 128 位 UUID 反序并在带蓝牙基 UUID 前缀时抽取为 16 位短 UUID。
 // 名称：gatt_client_deserialize_service
 // 地址：0x74f9c
 // 组件：libbt-ipc.so

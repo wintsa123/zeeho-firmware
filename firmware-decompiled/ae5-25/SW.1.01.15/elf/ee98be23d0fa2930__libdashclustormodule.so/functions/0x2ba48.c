@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromStdString、QMessageLogger::debug 的调用。
+// 功能：保存收到的 960 蓝牙版本（std::string 存 this+0x438，QString 存 this+0x480）并发出 m_signal_ateTestBtVersion960。
 // 名称：dashclutorModule_recBtDeviceVersion960
 // 地址：0x2ba48
 // 组件：libdashclustormodule.so

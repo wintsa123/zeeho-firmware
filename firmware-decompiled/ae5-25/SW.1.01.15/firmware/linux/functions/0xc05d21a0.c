@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：configfs 将函数链接到配置：持锁确认配置属于本 gadget 且函数尚未链接，检查名称冲突后调用 usb_get_function 实例化并加入配置函数链表。
 // 名称：config_usb_cfg_link
 // 地址：0xc05d21a0
 // 组件：Linux

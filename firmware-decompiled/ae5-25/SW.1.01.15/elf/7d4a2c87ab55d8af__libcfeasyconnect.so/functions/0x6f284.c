@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电池温度显示：0xffff 显示 "--"，否则减去40偏移并按单位转换，按正负格式化小数后送到 UI 槽 +0x1c4。
 // 名称：slots_battery_temp
 // 地址：0x6f284
 // 组件：libcfeasyconnect.so

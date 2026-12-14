@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PasswordUL::slot_shortClick 的调用。
+// 功能：PasswordULAE4::clickModeSub：AE4 变体的减少键处理；条件满足时调用 PasswordUL::slot_shortClick(this,3)，返回 1。
 // 名称：clickModeSub
 // 地址：0xdc52e
 // 组件：libdashclustoractivity.so

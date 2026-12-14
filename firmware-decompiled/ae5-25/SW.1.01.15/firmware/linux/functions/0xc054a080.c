@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的设置路径（fb_set_var），调用 fb_var_to_videomode、fb_mode_is_equal、fb_notifier_call_chain。
+// 功能：设置帧缓冲显示变量：var->activate 的 0x100 位（INV_MODE）置位时把用户 var 与当前 var 转成 videomode 比较，不同则发通知链事件 4，若未拦截则 fb_delete_videomode 并返回 0；bit7（FORCE）置位时跳过与当前 var 的 memcmp 早退；校验 xres_virtual≥2 等参数后，调用 fbops->fb_set_par（+0x14）应用模式（回调缺失则直接拷贝 var 返回 0）；成功后按需调用 fbops->fb_get_caps（+0x4c）校验请求的 blit 能力与显存容量（不满足返回 -EINVAL），拷贝新 var 到 fb_info、调用 fb_pan_display、fb_set_cmap、fb_var_to_videomode 并向 modelist 添加新模式，若原 fb_info 标志含 0x10000 则清除并发通知链事件 1 或 0xb；fb_set_par 失败时恢复旧 var 并 printk。
 // 名称：fb_set_var
 // 地址：0xc054a080
 // 组件：Linux

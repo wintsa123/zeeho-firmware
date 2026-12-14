@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScDbRead 的调用。
+// 功能：实现 CsrBtScLookupPairedType：查询、读取或获取所需数据；调用 CsrBtScDbRead、__stack_chk_fail，操作全局量 DAT_00314f5c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScLookupPairedType
 // 地址：0x18bb80
 // 组件：libGbtsTask.so

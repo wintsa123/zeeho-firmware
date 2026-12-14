@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：向请求套接字单播 flush 响应：分配32字节 skb 并 skb_put 16字节，拷贝请求 sadb_msg 前4个32位字，设置 msg_version=2、保留/错误字节清零，然后调用 pfkey_broadcast 以单播方式发回来源套接字。
 // 名称：unicast_flush_resp
 // 地址：0xc06c4db4
 // 组件：Linux

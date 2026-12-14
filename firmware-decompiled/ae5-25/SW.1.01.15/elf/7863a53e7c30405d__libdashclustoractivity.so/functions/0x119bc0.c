@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QTableView::hideRow 的调用。
+// 功能：FirstBaseWidget::HideListRow：行号在 QList<configListItem>（this+0x8c）范围内时隐藏 QTableView（this+0x74）对应行，越界直接返回。
 // 名称：HideListRow
 // 地址：0x119bc0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PutObjectRequest::PutObjectRequest、PutObject 的调用。
+// 功能：实现 PutObject：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssEncryptionClient::PutObject、PutObjectRequest::PutObjectRequest、PutObjectRequest::~PutObjectRequest，返回处理结果。
 // 名称：PutObject
 // 地址：0x1ad1d0
 // 组件：libalibabacloud-oss-cpp-sdk.so

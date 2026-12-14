@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：同步等待 irq_work 完成：反复检查 work 的 flags 最高位（pending 位）直到被清除，期间自旋。
 // 名称：irq_work_sync
 // 地址：0xc045e7b8
 // 组件：Linux

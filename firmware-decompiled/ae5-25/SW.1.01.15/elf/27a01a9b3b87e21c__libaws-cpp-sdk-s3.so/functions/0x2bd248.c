@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：实现 GetWithDefault<std::__cxx11::string,std::__cxx11::string>：查询、读取或获取所需数据；调用 Aws::GetWithDefault<std::__cxx11::string, std::__cxx11::string >、Aws::GetWithDefault<std::__cxx11::string,std::__cxx11::string>、find、end、std::__cxx11::string::string，根据条件分支处理。
 // 名称：GetWithDefault<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x2bd248
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在掩码清除后设置指定 ios_base 格式标志位并返回旧值。
 // 名称：setf
 // 地址：0xb98a6
 // 组件：libtesting-resources.so

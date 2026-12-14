@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Skipped、Failed 的调用。
+// 功能：判断 TestResult 是否通过（未被跳过且无失败结果）。
 // 名称：Passed
 // 地址：0xbad42
 // 组件：libtesting-resources.so

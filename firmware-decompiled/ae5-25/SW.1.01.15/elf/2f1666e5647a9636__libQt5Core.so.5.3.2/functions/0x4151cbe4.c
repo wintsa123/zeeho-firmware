@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qBadAlloc、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4151c9a8、qBadAlloc、FUN_414d5546、QArrayData::deallocate，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4151cbe4
 // 地址：0x4151cbe4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：QRspec_getMinimumVersion：按所需数据位数与纠错等级在版本容量表 DAT_001a9208 中查找可容纳的最小 QR 版本(1..40)，找不到返回 -1。
 // 名称：QRspec_getMinimumVersion
 // 地址：0x17b8d4
 // 组件：libdashclustoractivity.so

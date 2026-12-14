@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_stop_connector 的调用。
+// 功能：HID 断开接口：停止连接器，已连接时调用 lib_hid_device_disconnect。
 // 名称：btAPI_HID_Disconnect
 // 地址：0x52838
 // 组件：libbt-ipc.so

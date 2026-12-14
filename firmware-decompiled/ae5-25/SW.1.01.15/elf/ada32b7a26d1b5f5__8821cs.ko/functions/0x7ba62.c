@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_macaddr_acl_clear 的调用。
+// 功能：实现 cfg80211_rtw_set_mac_acl：设置、写入或发送数据；调用 printk、s、rtw_macaddr_acl_clear、rtw_set_macaddr_acl、rtw_acl_add_sta，使用字符串 "%s%sRTW: WARN %s(%s) params NULL "，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_rtw_set_mac_acl
 // 地址：0x7ba62
 // 组件：8821cs.ko

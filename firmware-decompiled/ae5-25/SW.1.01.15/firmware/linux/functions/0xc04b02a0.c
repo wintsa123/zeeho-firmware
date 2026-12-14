@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_buffer_head、set_bh_page 的调用。
+// 功能：为页分配一整套 buffer_head：按块大小从页尾向前切分(0x1000-block_size 起，逐块递减)，循环 alloc_buffer_head 分配并初始化 b_this_page 链、b_blocknr/b_bdev=-1、b_size、调用 set_bh_page(bh,page,offset)；分配中途失败则释放已分配的整条链，若 retry 标志非 0 则 free_more_memory 后重试，否则返回 0；全部成功返回链首。
 // 名称：alloc_page_buffers
 // 地址：0xc04b02a0
 // 组件：Linux

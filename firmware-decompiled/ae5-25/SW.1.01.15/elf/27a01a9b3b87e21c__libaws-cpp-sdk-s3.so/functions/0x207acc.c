@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetOptionalObjectAttributesForName：查询、读取或获取所需数据；调用 Aws::S3::Model::OptionalObjectAttributesMapper::GetOptionalObjectAttributesForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOver…
 // 名称：GetOptionalObjectAttributesForName
 // 地址：0x207acc
 // 组件：libaws-cpp-sdk-s3.so

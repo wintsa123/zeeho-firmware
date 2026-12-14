@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_frame_alloc、FUN_0004f590、av_log，使用字符串 "Failed to allocate frame buffer %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004f642
 // 地址：0x4f642
 // 组件：libavcodec.so.56.13.100

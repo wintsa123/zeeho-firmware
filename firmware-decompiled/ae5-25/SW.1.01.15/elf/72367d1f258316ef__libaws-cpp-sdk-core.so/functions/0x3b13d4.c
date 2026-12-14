@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造默认重试策略共享对象，返回 shared_ptr。
 // 名称：MakeShared<Aws::Client::DefaultRetryStrategy>
 // 地址：0x3b13d4
 // 组件：libaws-cpp-sdk-core.so

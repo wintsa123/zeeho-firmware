@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_write_u8 的调用。
+// 功能：安全写 headers：断言 headers 与目标 buffer 参数，调用 aws_event_stream_compute_headers_required_buffer_len 计算长度，分配/检查后写入各 header；失败返回错误。
 // 名称：aws_event_stream_write_headers_to_buffer_safe
 // 地址：0x402f38
 // 组件：libaws-cpp-sdk-core.so

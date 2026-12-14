@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置升级视图的操作控件：打印日志并把传入的 OperatorWidget* 保存到 this+0x25c。
 // 名称：SetOperatorWidget
 // 地址：0x15ec8c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：完成 bsg 请求：把 sg_io_v4 头结果回拷到用户空间，解除用户缓冲映射并 put 请求、释放命令结构。
 // 名称：blk_complete_sgv4_hdr_rq
 // 地址：0xc0528eb4
 // 组件：Linux

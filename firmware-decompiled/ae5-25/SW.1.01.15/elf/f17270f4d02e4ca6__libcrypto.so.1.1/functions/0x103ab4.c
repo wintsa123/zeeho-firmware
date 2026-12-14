@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_reset、CRYPTO_free 的调用。
+// 功能：实现 EVP_MD_CTX_free：清理、释放相关资源或注销对象；调用 EVP_MD_CTX_reset、CRYPTO_free。
 // 名称：EVP_MD_CTX_free
 // 地址：0x103ab4
 // 组件：libcrypto.so.1.1

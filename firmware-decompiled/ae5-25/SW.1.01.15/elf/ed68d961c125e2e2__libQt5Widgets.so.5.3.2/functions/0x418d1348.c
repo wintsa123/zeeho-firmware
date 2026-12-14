@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLineEdit::hasSelectedText、QLineEdit::selectionStart 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418c1466、FUN_418d0d2c、QLineEdit::hasSelectedText、FUN_418d101c、QLineEdit::selectionStart，操作全局量 LAB_418d14c2、LAB_418d1444，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418d1348
 // 地址：0x418d1348
 // 组件：libQt5Widgets.so.5.3.2

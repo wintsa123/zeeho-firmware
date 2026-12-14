@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_acquire_many 的调用。
+// 功能：创建 X.509 凭据提供者：校验 TLS 连接选项、IoT thing name 与 role alias，分配提供者并初始化基类，复制 TLS 选项、设置 server name，创建重试策略与 HTTP 连接管理器及查询回调，保存名称/角色等参数，失败清理返回空。
 // 名称：aws_credentials_provider_new_x509
 // 地址：0x41d36a
 // 组件：libaws-cpp-sdk-core.so

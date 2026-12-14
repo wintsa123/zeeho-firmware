@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 功能：合并套接字IPv6扩展选项到目标opt：逐项拷贝hopopt、dstop、rthdr等字段并累计长度。
 // 名称：fl6_merge_options
 // 地址：0xc06b9b44
 // 组件：Linux

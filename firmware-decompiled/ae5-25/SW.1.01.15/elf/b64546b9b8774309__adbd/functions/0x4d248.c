@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strcasecmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strchr、strcasecmp、strncmp，根据条件分支处理，返回处理结果。
 // 名称：FUN_0004d248
 // 地址：0x4d248
 // 组件：adbd

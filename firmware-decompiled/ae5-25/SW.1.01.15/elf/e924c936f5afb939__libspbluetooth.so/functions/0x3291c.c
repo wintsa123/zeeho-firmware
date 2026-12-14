@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_setDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::SPBlueToothImpl::BTSrv_setDiscoverableTimeout、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_setDiscoverableTimeout"，根据条件分支处理，返回处理结果。
 // 名称：BTSrv_setDiscoverableTimeout
 // 地址：0x3291c
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、ScSetHciStatusIfUnset 的调用。
+// 功能：实现 CsrBtScSmBondingCfmBondingS：处理相关业务逻辑；调用 block、CsrBtBdAddrEq、ScSetHciStatusIfUnset、CsrBtScBondReqCancelHandlerAllowReset、__stack_chk_fail，操作全局量 LAB_000de5d0、LAB_00184bf6，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScSmBondingCfmBondingS
 // 地址：0x184b2c
 // 组件：libGbtsTask.so

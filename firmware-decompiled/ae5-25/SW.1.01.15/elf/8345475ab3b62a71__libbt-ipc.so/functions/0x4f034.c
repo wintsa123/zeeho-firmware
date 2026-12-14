@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、MessageSendLater 的调用。
+// 功能：PBAP 拉取下一包：FIFO 余量不足时延时重试，否则请求 GOEP 发送窗口。
 // 名称：pbapc_pull_next_packet
 // 地址：0x4f034
 // 组件：libbt-ipc.so

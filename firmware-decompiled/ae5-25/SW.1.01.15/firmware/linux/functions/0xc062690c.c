@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：NET_TX_SOFTIRQ 软中断处理：先在关中断下取出每 CPU completion_queue 链表并逐个释放 skb（对延迟释放项调用 __kfree_skb_defer 后 flush），再取出 output_queue 链表，对每个 qdisc 清除运行标志并调用 __qdisc_run 刷新发送。
 // 名称：net_tx_action
 // 地址：0xc062690c
 // 组件：Linux

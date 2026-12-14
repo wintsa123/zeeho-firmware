@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：socket splice 读取入口：检查 sock->ops->splice_read 是否存在，缺失返回 -EINVAL，否则直接分派并返回其结果。
 // 名称：sock_splice_read
 // 地址：0xc06163c8
 // 组件：Linux

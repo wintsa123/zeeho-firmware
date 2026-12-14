@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_AddBinaryFarSpectrum 的调用。
+// 功能：向延迟估计器加入定点远频谱：校验长度与 q 域后量化为 32 位二元谱并写入历史。
 // 名称：WebRtc_AddFarSpectrumFix
 // 地址：0x8ad68
 // 组件：libbt-ipc.so

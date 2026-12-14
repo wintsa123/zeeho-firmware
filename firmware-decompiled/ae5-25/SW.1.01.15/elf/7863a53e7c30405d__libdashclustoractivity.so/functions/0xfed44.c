@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::button_long_click_up：上键长按动作；打日志后置 this[0x1ba]=1，调用 this+0x44 对象 vtable+0xe0 返回 iVar2，为 0 时取 QList<int> this+0x3c 中索引 this+0x1c8 的值：为 1（或 *(*(this+0x44)+0x28)!=0）调用 mcucom_set_trip1_clean(*(this+0x54))；为 2 时调用 mcucom_set_trip2_clean。
 // 名称：button_long_click_up
 // 地址：0xfed44
 // 组件：libdashclustoractivity.so

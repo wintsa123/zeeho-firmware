@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 func_0x00010df8、__kmalloc 的调用。
+// 功能：实现 cfg80211_stop_iface：清理、释放相关资源或注销对象；调用 func_0x00010df8、__kmalloc、kmem_cache_alloc、disableIRQinterrupts、queue_work_on，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_stop_iface
 // 地址：0x10e4c
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：动态数组：扩容动态数组缓冲区并更新容量；先检查 param_1 是否为空；主要调用 FUN_004fc4e0、FUN_004f7a94、FUN_004f206c、FUN_004fbab4；失败返回 -1。
 // 名称：FUN_004f2390
 // 地址：0x4f2390
 // 组件：libaws-cpp-sdk-core.so

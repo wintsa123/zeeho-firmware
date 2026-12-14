@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部重置 dumper 游标：把 dumper 的 cur_idx/cur_seq 移回最早日志位置（不加锁版本）。
 // 名称：kmsg_dump_rewind_nolock
 // 地址：0xc043e2c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、Aws::Utils::Logging::GetLogSystem 的调用。
+// 功能：处理 ListObjectsV2 响应：失败时记录错误并回调管理器的失败处理器；成功时继续列举下一页，并对每个对象键计算本地路径、校验不越界后建目录并发起文件下载。
 // 名称：HandleListObjectsResponse
 // 地址：0x3c7d4
 // 组件：libvehiclesignalmodule.so

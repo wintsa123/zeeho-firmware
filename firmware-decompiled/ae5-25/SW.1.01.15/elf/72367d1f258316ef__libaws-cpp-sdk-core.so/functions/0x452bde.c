@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：分配通道对象，初始化互斥锁、消息池、槽位链表并投递启动任务
 // 名称：aws_channel_new
 // 地址：0x452bde
 // 组件：libaws-cpp-sdk-core.so

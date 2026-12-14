@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avio_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00075944、FUN_000750a0、av_log、avio_size、FUN_00075290，使用字符串 "Header parsing failed for stream %d "，并访问全局量 LAB_00075f5a，根据条件分支处理。
 // 名称：FUN_00075ddc
 // 地址：0x75ddc
 // 组件：libavformat.so.56.15.102

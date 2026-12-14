@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_new 的调用。
+// 功能：实现 ECPKParameters_print：输出日志或调试信息；调用 ERR_put_error、BN_CTX_new、EC_GROUP_get_asn1_flag、BIO_indent、EC_GROUP_get_curve_name，使用字符串 "eck_prn.c"，并访问全局量 LAB_00203d46，根据条件分支处理。
 // 名称：ECPKParameters_print
 // 地址：0x203d0c
 // 组件：libECSDK.so

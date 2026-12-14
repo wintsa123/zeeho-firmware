@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ChannelHandler C 回调 s_IncrementReadWindow：把流控窗口增量转发给对象虚表的 increment_read_window（偏移 0x10）。
 // 名称：s_IncrementReadWindow
 // 地址：0x4016a0
 // 组件：libaws-cpp-sdk-core.so

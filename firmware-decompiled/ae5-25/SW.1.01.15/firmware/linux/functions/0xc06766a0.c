@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：把 IPv4 地址映射为 ARP 硬件组播地址：按设备类型支持 InfiniBand、以太网/令牌环 0x5e 映射、FireWire 等，普通设备复制广播/组播硬件地址，不支持时返回 -EINVAL。
 // 名称：arp_mc_map
 // 地址：0xc06766a0
 // 组件：Linux

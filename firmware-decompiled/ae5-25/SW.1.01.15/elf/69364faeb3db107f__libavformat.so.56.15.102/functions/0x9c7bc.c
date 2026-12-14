@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、avpriv_h264_has_num_reorder_frames 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、avpriv_h264_has_num_reorder_frames、SBORROW4、FUN_0009c378，操作全局量 LAB_0009c974、LAB_0009c8e6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0009c7bc
 // 地址：0x9c7bc
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_area_add_early 的调用。
+// 功能：早期登记 vmalloc 虚拟区域：按全局起始地址与请求对齐计算 vm 地址范围并推进 next 指针，再调用 vm_area_add_early 插入内核地址空间布局。
 // 名称：vm_area_register_early
 // 地址：0xc07e6076
 // 组件：Linux

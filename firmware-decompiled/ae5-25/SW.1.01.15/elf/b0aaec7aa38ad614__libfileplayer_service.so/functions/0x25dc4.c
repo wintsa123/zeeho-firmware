@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 FILE_SetSubTOSD_FontColor：设置、写入或发送数据；调用 BpFilePlayer::FILE_SetSubTOSD_FontColor、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读…
 // 名称：FILE_SetSubTOSD_FontColor
 // 地址：0x25dc4
 // 组件：libfileplayer_service.so

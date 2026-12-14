@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_valid_name、strlcpy 的调用。
+// 功能：查找或创建SIT隧道设备：校验名称，alloc_netdev_mqs分配net_device并由ipip6_tunnel_create注册。
 // 名称：ipip6_tunnel_locate
 // 地址：0xc06bd0dc
 // 组件：Linux

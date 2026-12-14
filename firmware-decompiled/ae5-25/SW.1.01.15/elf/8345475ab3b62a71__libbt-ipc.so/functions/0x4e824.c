@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、app_set_transport_mode 的调用。
+// 功能：AAP 状态机切换：登记串口服务、更新 profile 状态并停止连接器/链路，刷新配对列表。
 // 名称：aap_set_state
 // 地址：0x4e824
 // 组件：libbt-ipc.so

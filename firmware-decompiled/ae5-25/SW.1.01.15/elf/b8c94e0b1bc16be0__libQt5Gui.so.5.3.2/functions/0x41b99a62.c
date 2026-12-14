@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 1。
+// 功能：实现 containsPoint：处理相关业务逻辑；调用 QPolygonF::containsPoint、FUN_41b997f4，操作全局量 LAB_41b99b1c，根据条件分支处理，包含循环遍历。
 // 名称：containsPoint
 // 地址：0x41b99a62
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。
 // 名称：FUN_00023c14
 // 地址：0x23c14
 // 组件：libservice_framework_1_0.so.0.0.0

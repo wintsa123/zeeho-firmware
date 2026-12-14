@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_route_output_key_hash、xfrm_lookup_route 的调用。
+// 功能：IPv4 输出路由统一入口：先按 flowi4 取得路由目的项，若调用方传入 socket 再执行 xfrm_lookup_route 做 IPsec 策略查找并返回结果。
 // 名称：ip_route_output_flow
 // 地址：0xc0650f10
 // 组件：Linux

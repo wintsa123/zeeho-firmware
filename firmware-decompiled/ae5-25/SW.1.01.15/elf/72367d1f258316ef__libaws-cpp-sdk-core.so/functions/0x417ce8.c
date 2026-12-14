@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_profile_get_name 的调用。
+// 功能：为带 role_arn 的静态 profile 创建 STS 凭证提供者：生成 role_session_name（默认 aws-sdk-cpp-<pid> 或截断配置值），按 source_profile 或 credential_source（Environment/EC2InstanceMetadata 等）选择上游提供者，配置 STS 参数并调用 aws_credentials_provider_new_sts；无 TLS 上下文时新建默认客户端。
 // 名称：FUN_00417ce8
 // 地址：0x417ce8
 // 组件：libaws-cpp-sdk-core.so

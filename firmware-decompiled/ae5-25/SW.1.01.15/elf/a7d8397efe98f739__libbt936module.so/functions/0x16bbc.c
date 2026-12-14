@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016a52。
+// 功能：QSharedPointer<ModuleProperty> 的引用计数递减并在归零时触发释放。
 // 名称：deref
 // 地址：0x16bbc
 // 组件：libbt936module.so

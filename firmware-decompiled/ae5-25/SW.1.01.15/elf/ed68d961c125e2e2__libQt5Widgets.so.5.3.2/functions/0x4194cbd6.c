@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x78 处的函数指针间接调用。
+// 功能：实现 insertRow：设置、写入或发送数据；调用 QTableWidget::insertRow、FUN_4194f64c，返回处理结果，反编译提示：通过 *piVar1 + 0x78 处的函数指针间接调用。
 // 名称：insertRow
 // 地址：0x4194cbd6
 // 组件：libQt5Widgets.so.5.3.2

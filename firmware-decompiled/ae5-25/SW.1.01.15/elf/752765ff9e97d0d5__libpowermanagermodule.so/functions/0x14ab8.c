@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PowerManagerModule::PowerManagerModule、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：PowerManagerModulePlugin::initial：若模块实例尚未创建，new 0x50 字节的 PowerManagerModule 并构造，分配带强/弱引用计数和 deleter 的共享控制块，调用 setQObjectShared 后存入 this+0x10/+0x14，旧控制块存在时释放；返回 0。
 // 名称：initial
 // 地址：0x14ab8
 // 组件：libpowermanagermodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x1b0 处的操作。
+// 功能：实现 av_frame_set_best_effort_timestamp：设置、写入或发送数据；读写参数对象字段，使用常量 0x1b0、0x1b4。
 // 名称：av_frame_set_best_effort_timestamp
 // 地址：0x205b4
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、snprintf 的调用。
+// 功能：实现 fexecve：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41d88d10、snprintf、execve、__xstat，使用字符串 "/proc/self/fd/%d"，并访问全局量 DAT_41e45c00，根据条件分支处理。
 // 名称：fexecve
 // 地址：0x41de4e98
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 gap_stop_search：查询、读取或获取所需数据；调用 CsrPmemAlloc、CsrSchedMessagePut、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "gocgap"，并访问全局量 LAB_00134adc，根据条件分支处理。
 // 名称：gap_stop_search
 // 地址：0x134ab4
 // 组件：libGbtsTask.so

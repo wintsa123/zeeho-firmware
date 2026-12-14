@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取客户端 PSK 密钥交换模式列表并检查其中是否包含 psk_dhe_ke
 // 名称：FUN_00489994
 // 地址：0x489994
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 700 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033476、FUN_0003cd9c、s、FUN_000324dc、FUN_0003debc，使用字符串 "CacheRecordRmvEventsForQuestion: ERROR m->Cur…"，并访问全局量 LAB_0001e394，根据条件分支处理。
 // 名称：FUN_0001e1e0
 // 地址：0x1e1e0
 // 组件：mdnsd

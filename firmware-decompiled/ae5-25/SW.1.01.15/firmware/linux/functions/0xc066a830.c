@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_mem_reclaim、sk_reset_timer 的调用。
+// 功能：延迟 ACK 定时器主处理：内存超限先回收；待处理 ACK 未到期则重设定时器，到期后清标志、冲刷 prequeue、发送延迟 ACK，并调整延迟计数。
 // 名称：tcp_delack_timer_handler
 // 地址：0xc066a830
 // 组件：Linux

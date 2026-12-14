@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x200 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002eaec、FUN_000337a0、FUN_000337d8，使用字符串 "RSN: added PMKSA cache entry for %02x:%02x:%0…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002eb2c
 // 地址：0x2eb2c
 // 组件：hostapd

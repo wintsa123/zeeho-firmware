@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::VectorImpl::clear 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、__assert_fail、FileSystemObserver::~FileSystemObserver、android::VectorImpl::clear、FUN_00027aae，使用字符串 "observer"，并访问全局量 DAT_00042ddc，根据条件分支处理。
 // 名称：FUN_00027b8c
 // 地址：0x27b8c
 // 组件：device_server

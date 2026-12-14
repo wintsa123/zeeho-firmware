@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 vector<testing::internal::TraceInfo> 源/目标底层指针后调用 __relocate_a_1，把 [first,last) 重定位到目标区间并返回尾指针。
 // 名称：__relocate_a<testing::internal::TraceInfo*,testing::internal::TraceInfo*,std::allocator<testing::internal::TraceInfo>>
 // 地址：0xd133e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gost_key、gostcrypt 的调用。
+// 功能：实现 gost_enc_with_key：处理相关业务逻辑；调用 gost_key、gostcrypt。
 // 名称：gost_enc_with_key
 // 地址：0x17eb8
 // 组件：libgost.so

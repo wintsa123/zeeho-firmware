@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 XML_GetInputContext：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x120，返回处理结果。
 // 名称：XML_GetInputContext
 // 地址：0x17ea4
 // 组件：libexpat.so.1.6.0

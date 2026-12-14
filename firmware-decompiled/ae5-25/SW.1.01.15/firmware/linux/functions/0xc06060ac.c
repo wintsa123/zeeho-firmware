@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_dump_input、dev_err 的调用。
+// 功能：设置字段值到 HID 报告中：校验 report_count 与参数数量，按索引调用 implement 写入数据并通知 hid_dump_input，越界打印错误。
 // 名称：hid_set_field
 // 地址：0xc06060ac
 // 组件：Linux

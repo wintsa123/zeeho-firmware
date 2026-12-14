@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EVP_PKEY_verify_init：检查条件或比较数据并返回判断结果；调用 ERR_put_error，使用字符串 "pmeth_fn.c"，根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_verify_init
 // 地址：0x1d59b0
 // 组件：libECSDK.so

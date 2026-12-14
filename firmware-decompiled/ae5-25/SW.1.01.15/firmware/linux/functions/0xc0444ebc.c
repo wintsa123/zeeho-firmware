@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timerqueue_del、hrtimer_force_reprogram 的调用。
+// 功能：从 clock base 的 timerqueue 中移除指定 hrtimer，必要时触发下一个事件重编程
 // 名称：__remove_hrtimer
 // 地址：0xc0444ebc
 // 组件：Linux

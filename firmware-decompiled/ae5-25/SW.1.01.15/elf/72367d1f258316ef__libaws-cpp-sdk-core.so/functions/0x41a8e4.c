@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_xml_node_get_name、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：解析 STS Web Identity 错误 XML 子节点：读取节点 body，若为 IDPCommunicationError 或 InvalidIdentityToken 则设置标志为 1。
 // 名称：FUN_0041a8e4
 // 地址：0x41a8e4
 // 组件：libaws-cpp-sdk-core.so

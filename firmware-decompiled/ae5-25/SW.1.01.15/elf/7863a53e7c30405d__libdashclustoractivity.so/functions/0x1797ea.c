@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：二维码掩码函数 Mask_mask6：对非功能模块按 ((i*j)%2+(i*j)%3)%2==0 取反，返回暗模块计数。
 // 名称：FUN_001797ea
 // 地址：0x1797ea
 // 组件：libdashclustoractivity.so

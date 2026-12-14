@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、complete 的调用。
+// 功能：内核线程暂停等待体：关中断设置 PARKED 标志并 complete 通知 park 发起者，随后 schedule 睡眠直到被唤醒，返回后清除状态。
 // 名称：__kthread_parkme
 // 地址：0xc042f710
 // 组件：Linux

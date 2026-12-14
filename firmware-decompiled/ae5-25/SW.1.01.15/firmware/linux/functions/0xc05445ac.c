@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、__memzero 的调用。
+// 功能：在 skb 中为 64 位对齐的 netlink 属性预留空间：调用 skb_put 并清零，写入属性头后返回数据区指针。
 // 名称：__nla_reserve_64bit
 // 地址：0xc05445ac
 // 组件：Linux

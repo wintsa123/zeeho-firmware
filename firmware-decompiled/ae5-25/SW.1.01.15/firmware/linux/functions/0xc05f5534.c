@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、up 的调用。
+// 功能：HASH 完成 tasklet：遍历已完成 TRB 队列，对带回调的请求置完成标志并唤醒等待队列，归还 TRB 并推进 ring 读指针。
 // 名称：hash_tasklet_handler
 // 地址：0xc05f5534
 // 组件：Linux

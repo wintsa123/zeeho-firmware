@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：把 FIB6 遍历器挂入网络命名空间的 walker 链表，供路由导出与 GC 使用。
 // 名称：fib6_walker_link
 // 地址：0xc06a70c4
 // 组件：Linux

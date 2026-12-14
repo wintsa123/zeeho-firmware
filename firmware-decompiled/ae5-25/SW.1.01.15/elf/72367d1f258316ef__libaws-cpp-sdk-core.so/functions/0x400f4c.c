@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：allocator_traits<StlAllocator<char>>::_S_select_on_copy：调用 StlAllocator<char> 的 select_on_container_copy_construction 返回副本。
 // 名称：_S_select_on_copy
 // 地址：0x400f4c
 // 组件：libaws-cpp-sdk-core.so

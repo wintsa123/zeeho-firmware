@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、dbus_message_get_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettimeofday、puts、dbus_message_get_type、FUN_000113b4、printf，使用字符串 "un"，并访问全局量 DAT_00011f64，按多分支选择处理路径。
 // 名称：FUN_000114f0
 // 地址：0x114f0
 // 组件：dbus-monitor

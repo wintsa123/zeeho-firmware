@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 probe_kernel_read 的调用。
+// 功能：RCU 安全地获取任务指针：读取指针后 probe_kernel_read 验证 task->exit_state，重试直到一致，避免任务释放竞态。
 // 名称：task_rcu_dereference
 // 地址：0xc0420da4
 // 组件：Linux

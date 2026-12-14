@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 this 偏移 8 处的操作。
+// 功能：实现 requestExit：处理相关业务逻辑；调用 AudioThread::requestExit、pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：requestExit
 // 地址：0x2f1e4
 // 组件：libasclient.so.2.14.4

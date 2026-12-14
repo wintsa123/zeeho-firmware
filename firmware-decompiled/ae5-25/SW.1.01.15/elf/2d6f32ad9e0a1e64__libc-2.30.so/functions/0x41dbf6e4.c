@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar3 + 0x1c 处的函数指针间接调用。
+// 功能：实现 fwrite_unlocked：处理相关业务逻辑；调用 FUN_41dbf290、FUN_41e2ee08，根据条件分支处理，返回处理结果，反编译提示：通过 iVar3 + 0x1c 处的函数指针间接调用。
 // 名称：fwrite_unlocked
 // 地址：0x41dbf6e4
 // 组件：libc-2.30.so

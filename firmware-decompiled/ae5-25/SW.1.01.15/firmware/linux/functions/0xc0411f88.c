@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的清除路径（__dma_clear_buffer），调用 __memzero、v7_dma_flush_range。
+// 功能：DMA 缓冲清零与 cache 刷新：内存为普通页时清零，随后刷新 D-cache 范围
 // 名称：__dma_clear_buffer
 // 地址：0xc0411f88
 // 组件：Linux

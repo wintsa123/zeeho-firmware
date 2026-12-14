@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 atapiRequestSense：处理相关业务逻辑；调用 memcpy、memset，根据条件分支处理。
 // 名称：atapiRequestSense
 // 地址：0x115a4
 // 组件：libservo_atapi.so

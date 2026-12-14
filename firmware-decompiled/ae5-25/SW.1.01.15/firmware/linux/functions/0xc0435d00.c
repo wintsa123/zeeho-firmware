@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、CARRY4 的调用。
+// 功能：归一化任务 cputime：在关中断快照下按 utime:stime 比例把 sum_exec_runtime 分摊回用户/系统时间，并更新 prev cputime 快照，纠正 tick 采样与虚拟时间记账的偏差。
 // 名称：cputime_adjust
 // 地址：0xc0435d00
 // 组件：Linux

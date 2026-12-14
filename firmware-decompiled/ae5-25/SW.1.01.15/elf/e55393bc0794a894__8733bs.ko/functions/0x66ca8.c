@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_malloc、_rtw_memcpy 的调用。
+// 功能：实现 os_memdup：处理相关业务逻辑；调用 _rtw_malloc、_rtw_memcpy，根据条件分支处理，返回处理结果。
 // 名称：os_memdup
 // 地址：0x66ca8
 // 组件：8733bs.ko

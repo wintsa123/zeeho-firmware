@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_shmpool、dfb_core_world 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_core_shmpool、dfb_core_world、fusion_skirmish_init2，使用字符串 "Clipboard Core"，读写参数对象字段，返回处理结果。
 // 名称：FUN_00044ee8
 // 地址：0x44ee8
 // 组件：libdirectfb-1.6.so.0.3.0

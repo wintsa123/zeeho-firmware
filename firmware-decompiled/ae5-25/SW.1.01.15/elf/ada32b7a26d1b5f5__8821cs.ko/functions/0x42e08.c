@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_vht_mcsmap_to_nss、hal_is_bw_support 的调用。
+// 功能：实现 rtw_process_vht_op_mode_notify：解析输入并执行相应处理流程；调用 rtw_vht_mcsmap_to_nss、hal_is_bw_support、rtw_vht_nss_to_mcsmap、_rtw_memcpy、rtw_hal_update_sta_ra_info，操作全局量 LAB_00042e3c、LAB_00042e70，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_process_vht_op_mode_notify
 // 地址：0x42e08
 // 组件：8821cs.ko

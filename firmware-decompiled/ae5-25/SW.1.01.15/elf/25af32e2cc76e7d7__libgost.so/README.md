@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 317 · 未确认 105 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 317 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/engines/libgost.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · gost\_destroy、register\_ameth\_gost、d2i\_GOST\_KEY\_TRANSPORT。以下功能依据静态注释推断。
+共享库 · ERR\_load\_GOST\_strings、ERR\_unload\_GOST\_strings、ERR\_GOST\_error。以下功能依据静态注释推断。
 
-- [0x180a0](functions/0x180a0.c) 按字节填充内存（memset）。
-- [0x1afc8](functions/0x1afc8.c) 注册 ameth\_gost。
-- [0x1b250](functions/0x1b250.c) 将调用转交给 ASN1\_item\_d2i。
+- [0x14c5c](functions/0x14c5c.c) 实现 ERR\_load\_GOST\_strings：查询、读取或获取所需数据；调用 ERR\_get\_next\_error\_library、ERR\_load\_strings，操作全局量 DAT\_0002bf18、DAT\_0002b63c，根据条件分支处理。
+- [0x14cd8](functions/0x14cd8.c) 实现 ERR\_unload\_GOST\_strings：清理、释放相关资源或注销对象；调用 ERR\_unload\_strings，操作全局量 DAT\_0002b63c、DAT\_0002bf18，根据条件分支处理。
+- [0x14d30](functions/0x14d30.c) 实现 ERR\_GOST\_error：输出日志或调试信息；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，操作全局量 DAT\_0002bf18，根据条件分支处理。
 
 ## 调用线索
 

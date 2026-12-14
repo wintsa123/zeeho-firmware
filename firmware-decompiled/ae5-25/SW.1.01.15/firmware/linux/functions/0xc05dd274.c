@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ADB 字符设备读：全局 ADB 设备未打开返回 -ENODEV，请求长度超过 0x1000 返回 -EINVAL；关中断在完成计数 +0x80 上循环等待，从读请求缓冲拷贝数据给用户，必要时重新 usb_ep_queue 接收并唤醒等待队列，返回字节数。
 // 名称：adb_read
 // 地址：0xc05dd274
 // 组件：Linux

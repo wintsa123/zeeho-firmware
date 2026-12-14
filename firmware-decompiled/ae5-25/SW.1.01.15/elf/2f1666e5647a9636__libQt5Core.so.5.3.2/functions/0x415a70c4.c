@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::resize、QByteArray::reallocData 的调用。
+// 功能：实现 toRelocatableData：处理相关业务逻辑；调用 QMetaObjectBuilder::toRelocatableData、FUN_415a6986、QByteArray::resize、QByteArray::reallocData、memset，根据条件分支处理，返回处理结果。
 // 名称：toRelocatableData
 // 地址：0x415a70c4
 // 组件：libQt5Core.so.5.3.2

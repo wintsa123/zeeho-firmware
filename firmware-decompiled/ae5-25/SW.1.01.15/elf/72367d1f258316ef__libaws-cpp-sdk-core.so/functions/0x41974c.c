@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_new_request、aws_http_message_add_header 的调用。
+// 功能：构建并签名 STS AssumeRole HTTP 请求：新建 POST 请求、添加请求头、写 AssumeRole 表单体并加 Content-Length 头、设置 body stream 和方法路径，初始化签名参数（AWS SigV4、UTC 时间）后调用 aws_sign_request_aws(...,s_on_signing_complete)。
 // 名称：FUN_0041974c
 // 地址：0x41974c
 // 组件：libaws-cpp-sdk-core.so

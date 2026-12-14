@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlDeregisterNodeDefaultValue、xmlIsID 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __xmlDeregisterNodeDefaultValue、xmlIsID、xmlNodeListGetString、xmlHashLookup、FUN_000a7ee4，操作全局量 LAB_000a812c、LAB_000a8146，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a80f0
 // 地址：0xa80f0
 // 组件：libxml2.so.2.9.4

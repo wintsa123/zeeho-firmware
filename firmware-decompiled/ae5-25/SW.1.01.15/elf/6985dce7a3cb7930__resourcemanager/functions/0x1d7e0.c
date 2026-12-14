@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::VectorImpl::clear 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::Mutex::lock、android::VectorImpl::clear、FUN_000171b4、android::VectorImpl::VectorImpl、android::String8::String8，操作全局量 PTR_FUN_00016a88_1_0003dd34、PTR_FUN_00016ac4_1_0003dd5c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001d7e0
 // 地址：0x1d7e0
 // 组件：resourcemanager

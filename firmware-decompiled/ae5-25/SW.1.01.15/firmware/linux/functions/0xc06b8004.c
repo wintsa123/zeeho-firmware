@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、mmiocpy 的调用。
+// 功能：向IPv6报文插入一个扩展头：skb_push腾出头部空间并用memcpy写入下一首部类型与头内容。
 // 名称：ipv6_push_exthdr
 // 地址：0xc06b8004
 // 组件：Linux

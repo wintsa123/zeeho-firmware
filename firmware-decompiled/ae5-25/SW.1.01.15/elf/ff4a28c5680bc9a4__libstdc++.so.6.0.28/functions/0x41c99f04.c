@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、iostream_category 的调用。
+// 功能：实现 __throw_ios_failure：构造异常对象并抛出异常；调用 std::__throw_ios_failure、__cxa_allocate_exception、gettext、iostream_category、_V2::system_category，操作全局量 PTR____ios_failure_41d64918，根据条件分支处理，返回处理结果。
 // 名称：__throw_ios_failure
 // 地址：0x41c99f04
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：将 USB 接收数据推入 tty 层：遍历已完成的读请求，用 tty_insert_flip_string_fixed_flag 拷贝数据并 tty_flip_buffer_push 唤醒线路规程，随后重新提交接收并处理流控/错误。
 // 名称：gs_rx_push
 // 地址：0xc05dab38
 // 组件：Linux

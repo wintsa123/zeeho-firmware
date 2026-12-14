@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 sigtimedwait 类等待：在指定信号集上循环等待，用 dequeue_signal 取出可用信号并重建 pending，支持超时与冻结，最后恢复阻塞集。
 // 名称：do_sigtimedwait
 // 地址：0xc0427264
 // 组件：Linux

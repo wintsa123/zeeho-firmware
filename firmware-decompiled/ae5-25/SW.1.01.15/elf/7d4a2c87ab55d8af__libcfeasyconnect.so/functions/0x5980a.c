@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::setRenderHint、QColor::setRgb 的调用。
+// 功能：DrawSOCBackground::paint：开启抗锯齿，用 RGB(10,45,23) 深色画刷、无边框绘制圆角矩形（半径 15.0）。
 // 名称：paint
 // 地址：0x5980a
 // 组件：libcfeasyconnect.so

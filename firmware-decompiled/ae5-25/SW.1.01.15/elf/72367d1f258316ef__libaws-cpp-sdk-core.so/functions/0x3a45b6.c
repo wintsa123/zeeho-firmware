@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：写入数据发送事件回调 std::function（+0x74 槽位）。
 // 名称：SetDataSentEventHandler
 // 地址：0x3a45b6
 // 组件：libaws-cpp-sdk-core.so

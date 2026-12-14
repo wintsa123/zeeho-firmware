@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：IPv6 ECN match 的 checkentry：检查参数中非法位（0xce）为 0；若配置了 ECN 标志位则要求协议为 TCP 且 IPv6 头 EC N 位之外无冲突，不合法 printk 返回 -EINVAL。
 // 名称：ecn_mt_check6
 // 地址：0xc064ec24
 // 组件：Linux

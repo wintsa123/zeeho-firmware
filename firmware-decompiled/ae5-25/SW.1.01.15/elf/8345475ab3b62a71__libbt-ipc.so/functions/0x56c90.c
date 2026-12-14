@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：注册 SCO 数据包接收处理回调，把传入函数指针保存到 HCI 栈上下文的 +0x6b0 槽位。
 // 名称：hci_register_sco_packet_handler
 // 地址：0x56c90
 // 组件：libbt-ipc.so

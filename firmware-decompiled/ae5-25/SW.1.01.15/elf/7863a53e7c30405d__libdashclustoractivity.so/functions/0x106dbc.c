@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_wificontrol：转向灯 WLAN 控制槽；param_3 为假时经 vtable+0x418 关闭显示；为真时用 WifiControl::get_save_wifi_info 读取已存 WiFi 列表，按记录偏移 4 字段（1–50/51–60/61–70）评为 4/3/2/1 级信号写入 this+0x1ec，并经 vtable+0x41c 显示。
 // 名称：slots_lamp_wificontrol
 // 地址：0x106dbc
 // 组件：libdashclustoractivity.so

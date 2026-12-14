@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hex_compute_decoded_len、aws_byte_buf_init 的调用。
+// 功能：将十六进制公私钥坐标解码为字节后新建 ECC 公钥/密钥对；入参 param_1、param_2、param_3、param_4、param_5，主要调用 aws_hex_compute_decoded_len、aws_byte_buf_init、aws_hex_decode、aws_byte_cursor_from_buf，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_key_new_from_hex_coordinates
 // 地址：0x545764
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_next_split 的调用。
+// 功能：沿数组路径索引求值端点 AST，读取对应元素并处理越界；入参 param_1、param_2、param_3、param_4、param_5、param_6，主要调用 aws_byte_cursor_next_split、aws_byte_cursor_utf8_parse_u64、FUN_0054c7b4、FUN_0054c980，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_path_through_array
 // 地址：0x54d7f4
 // 组件：libaws-cpp-sdk-core.so

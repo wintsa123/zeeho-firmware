@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::redo 的调用。
+// 功能：实现 redo：处理相关业务逻辑；调用 QPlainTextEdit::redo、QWidgetTextControl::redo，返回处理结果。
 // 名称：redo
 // 地址：0x419147b6
 // 组件：libQt5Widgets.so.5.3.2

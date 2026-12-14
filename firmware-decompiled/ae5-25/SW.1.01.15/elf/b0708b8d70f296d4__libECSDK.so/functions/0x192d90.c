@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 inet_port：处理相关业务逻辑；调用 CarbitECSDK::SockUtil::inet_port，返回处理结果。
 // 名称：inet_port
 // 地址：0x192d90
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、unmap_mapping_range 的调用。
+// 功能：截断 inode 的单个页：若已映射先 unmap_mapping_range，取消脏标记后从页缓存删除。
 // 名称：truncate_inode_page
 // 地址：0xc046caec
 // 组件：Linux

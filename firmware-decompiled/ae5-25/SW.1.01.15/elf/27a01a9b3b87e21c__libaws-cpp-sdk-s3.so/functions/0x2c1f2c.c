@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 ShutdownSdkClient：清理、释放相关资源或注销对象；调用 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream、S3::S3Client::GetServiceName、std::__cxx11::ostringstream::~ostringstream、std::atomic::operator_cast_to_bool，使用字符串 "Unexpected nullptr: pClien…
 // 名称：ShutdownSdkClient
 // 地址：0x2c1f2c
 // 组件：libaws-cpp-sdk-s3.so

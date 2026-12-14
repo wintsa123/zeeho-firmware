@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_request_can_send_now 的调用。
+// 功能：发送 AVRCP Play 控制命令（操作码 0x44），设置事务状态与命令帧。
 // 名称：lib_avctp_controller_play
 // 地址：0x65174
 // 组件：libbt-ipc.so

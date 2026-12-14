@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::GetConfig 的调用。
+// 功能：Aws::Config::GetCachedConfigValue：断言全局 s_configManager 已初始化，随后委托 ConfigAndCredentialsCacheManager::GetConfig 从缓存配置读取指定配置项并返回字符串。（参数：std::__cxx11::string const&, std::__cxx11::string const&）
 // 名称：GetCachedConfigValue
 // 地址：0x382288
 // 组件：libaws-cpp-sdk-core.so

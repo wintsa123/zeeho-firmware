@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的准备路径（clk_core_prepare_enable），调用 clk_prepare_lock、clk_core_prepare、clk_prepare_unlock。
+// 功能：准备并启用时钟：在 prepare 锁内调用 clk_core_prepare，解锁后调用 clk_core_enable_lock 递增 enable 计数并打开硬件；若启用失败则在 prepare 锁内调用 clk_core_unprepare 回滚准备状态并返回启用错误码。
 // 名称：clk_core_prepare_enable
 // 地址：0xc054e244
 // 组件：Linux

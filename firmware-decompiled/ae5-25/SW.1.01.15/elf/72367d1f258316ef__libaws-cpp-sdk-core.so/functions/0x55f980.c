@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：缓存对象销毁入口：断言缓存非空，通过对象虚函数表首项调用 destroy 回调释放缓存。
 // 名称：aws_cache_destroy
 // 地址：0x55f980
 // 组件：libaws-cpp-sdk-core.so

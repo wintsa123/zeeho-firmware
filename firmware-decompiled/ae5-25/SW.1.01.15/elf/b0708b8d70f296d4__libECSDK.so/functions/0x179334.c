@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memberName 的调用。
+// 功能：实现 name[abi:cxx11]：处理相关业务逻辑；调用 Json::ValueIteratorBase::name_abi_cxx11_、memberName、FUN_00178ce4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：name[abi:cxx11]
 // 地址：0x179334
 // 组件：libECSDK.so

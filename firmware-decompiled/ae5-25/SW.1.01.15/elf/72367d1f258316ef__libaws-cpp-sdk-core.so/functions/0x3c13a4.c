@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将绑定在 ThreadTask* 上的成员函数调用（_Bind<void(ThreadTask::*(ThreadTask*))()>）包装成线程 _Invoker 元组，供 std::thread 执行该任务对象的线程函数。
 // 名称：__make_invoker<std::_Bind<void(Aws::Utils::Threading::ThreadTask::*(Aws::Utils::Threading::ThreadTask*))()>>
 // 地址：0x3c13a4
 // 组件：libaws-cpp-sdk-core.so

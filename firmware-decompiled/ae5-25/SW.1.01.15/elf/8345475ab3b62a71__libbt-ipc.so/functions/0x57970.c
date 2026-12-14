@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：读取指定连接的对端 eSCO 支持标志（连接结构 +0x60），无连接时返回 0。
 // 名称：hci_remote_esco_supported
 // 地址：0x57970
 // 组件：libbt-ipc.so

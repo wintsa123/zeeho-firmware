@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、sdev_format_header_constprop_0 的调用。
+// 功能：打印 SCSI 命令结果日志：拼出设备头后输出 disposition、hostbyte 与 driverbyte 字段。
 // 名称：scsi_print_result
 // 地址：0xc059f394
 // 组件：Linux

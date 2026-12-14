@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 svc_getreqset 的调用。
+// 功能：实现 svc_getreq：处理相关业务逻辑；调用 svc_getreqset，包含循环遍历。
 // 名称：svc_getreq
 // 地址：0x41e25f44
 // 组件：libc-2.30.so

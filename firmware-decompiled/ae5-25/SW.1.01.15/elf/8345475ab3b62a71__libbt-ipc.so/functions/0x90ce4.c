@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：释放 WebRTC VAD 实例。
 // 名称：WebRtcVad_Free
 // 地址：0x90ce4
 // 组件：libbt-ipc.so

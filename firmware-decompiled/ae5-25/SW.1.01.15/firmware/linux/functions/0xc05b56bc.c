@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 6 写入 param_1 偏移 0x17f 处的操作。
+// 功能：初始化回环 net_device：设置 MTU、硬件地址长度、flags、netdev_ops 等字段并返回 0。
 // 名称：loopback_setup
 // 地址：0xc05b56bc
 // 组件：Linux

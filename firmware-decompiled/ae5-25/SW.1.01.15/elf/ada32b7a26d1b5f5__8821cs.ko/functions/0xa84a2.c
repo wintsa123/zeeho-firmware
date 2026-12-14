@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chset_search_ch、printk 的调用。
+// 功能：实现 rtw_acs_get_rst：查询、读取或获取所需数据；调用 rtw_chset_search_ch、printk、chan_idx、phydm_env_mntr_result、_rtw_memcpy，使用字符串 "%s%sRTW: ERROR [ACS] %s can\'t get chan_idx(C…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_acs_get_rst
 // 地址：0xa84a2
 // 组件：8821cs.ko

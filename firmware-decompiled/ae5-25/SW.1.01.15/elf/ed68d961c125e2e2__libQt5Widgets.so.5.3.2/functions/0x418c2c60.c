@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::type、QVariant::typeName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::type、QVariant::typeName、QMessageLogger::warning、types、QVariant::toDouble，使用字符串 "QVariant operator-(const QVariant&, const QVa…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c2c60
 // 地址：0x418c2c60
 // 组件：libQt5Widgets.so.5.3.2

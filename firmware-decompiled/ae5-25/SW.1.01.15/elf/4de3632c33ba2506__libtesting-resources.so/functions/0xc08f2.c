@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch 的调用。
+// 功能：计算两个 steady_clock 纳秒 time_point 的时间差并返回 duration。
 // 名称：operator-
 // 地址：0xc08f2
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObjectMetaData::HttpMetaData_abi_cxx11_、allocator 的调用。
+// 功能：实现 SourceIfMatchEtag[abi:cxx11]：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::MultiCopyObjectRequest::SourceIfMatchEtag_abi_cxx11_、ObjectMetaData::HttpMetaData_abi_cxx11_、allocator、std::__cxx11::string::string、find，使用字符串 "x-oss-copy-source-if-match"，并访问全局量 DAT_002…
 // 名称：SourceIfMatchEtag[abi:cxx11]
 // 地址：0x213638
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_acquire_spin_lock、printk 的调用。
+// 功能：实现 rtw_phydm_is_iqk_in_progress：检查条件或比较数据并返回判断结果；调用 odm_acquire_spin_lock、printk、odm_release_spin_lock，使用字符串 "%s%sRTW: ERROR IQK InProgress "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_phydm_is_iqk_in_progress
 // 地址：0xa4c06
 // 组件：8733bs.ko

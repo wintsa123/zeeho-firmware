@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 8 处的函数指针间接调用。
+// 功能：类属性的 sysfs show 包装：取 class 对象的 show 回调并以 class 指针调用，缺回调返回 -EIO。
 // 名称：class_attr_show
 // 地址：0xc0585ee4
 // 组件：Linux

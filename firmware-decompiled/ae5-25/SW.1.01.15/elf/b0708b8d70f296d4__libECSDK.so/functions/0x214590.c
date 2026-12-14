@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_set 的调用。
+// 功能：实现 X509_REQ_set_subject_name：设置、写入或发送数据；调用 X509_NAME_set，根据条件分支处理，返回处理结果。
 // 名称：X509_REQ_set_subject_name
 // 地址：0x214590
 // 组件：libECSDK.so

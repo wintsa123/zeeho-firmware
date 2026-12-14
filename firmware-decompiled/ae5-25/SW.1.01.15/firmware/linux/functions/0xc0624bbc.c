@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __raise_softirq_irqoff 的调用。
+// 功能：在关中断上下文中调度 NAPI：将 napi 挂入当前 CPU 的 softnet poll_list 并调用 __raise_softirq_irqoff 挂起 NET_RX 软中断。
 // 名称：__napi_schedule_irqoff
 // 地址：0xc0624bbc
 // 组件：Linux

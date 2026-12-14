@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、class_destroy 的调用。
+// 功能：EAN 字符设备节点管理：EAN 未启用时 device_destroy 销毁 mfi_ean_unkown 设备并 class_destroy 释放 baidu 类；启用时用 __class_create 创建 baidu 类，device_create 创建 mfi_ean_unkown 字符设备节点，置 _DAT_c084a80c=1，并打印对应日志。
 // 名称：ean_dev_handle
 // 地址：0xc05e02c8
 // 组件：Linux

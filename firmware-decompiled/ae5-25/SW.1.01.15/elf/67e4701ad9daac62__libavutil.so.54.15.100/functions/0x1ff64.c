@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_fifo_size、av_fifo_alloc 的调用。
+// 功能：实现 av_fifo_realloc2：处理相关业务逻辑；调用 av_fifo_size、av_fifo_alloc、av_fifo_generic_read、av_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_fifo_realloc2
 // 地址：0x1ff64
 // 组件：libavutil.so.54.15.100

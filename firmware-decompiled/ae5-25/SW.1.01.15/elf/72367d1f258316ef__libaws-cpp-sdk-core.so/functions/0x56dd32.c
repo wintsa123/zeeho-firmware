@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 8 处的函数指针间接调用。
+// 功能：读取统计处理器上报间隔：调用处理器 vtable 偏移 8 的函数并返回其 64 位毫秒间隔值。
 // 名称：aws_crt_statistics_handler_get_report_interval_ms
 // 地址：0x56dd32
 // 组件：libaws-cpp-sdk-core.so

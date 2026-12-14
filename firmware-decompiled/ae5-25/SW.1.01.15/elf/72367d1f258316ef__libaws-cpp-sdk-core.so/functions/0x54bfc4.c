@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、aws_string_new_from_string 的调用。
+// 功能：读取 AWS_* 环境变量并转换为 aws_string，未设置时返回空；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054bfc4
 // 地址：0x54bfc4
 // 组件：libaws-cpp-sdk-core.so

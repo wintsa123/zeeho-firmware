@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：查找下一个 checkpoint 块：从 checkpoint 扫描游标开始遍历块，读取标签查找 sequenceNumber 标记(0x21) 的 checkpoint 头，记录其块号、chunk 序号并加入 checkpoint 块列表，未找到标记游标无效。
 // 名称：yaffs2_checkpt_find_block
 // 地址：0xc04f56f8
 // 组件：Linux

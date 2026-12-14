@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1000 写入 param_1 偏移 0x20 处的操作。
+// 功能：api_data_self：复制源车辆数据并写入 self 模式默认字段（第0x16字节为0x64，其余同 normal）。
 // 名称：api_data_self
 // 地址：0x1f968
 // 组件：libnipcmodule.so

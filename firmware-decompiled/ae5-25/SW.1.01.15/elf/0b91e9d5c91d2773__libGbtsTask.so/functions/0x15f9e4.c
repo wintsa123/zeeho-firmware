@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmUnRegisterReqSend、CsrBtUtilRfcConVerifyCmMsg 的调用。
+// 功能：实现 ObexUtilCmMsgHandler：处理相关业务逻辑；调用 FUN_0015d2c8、FUN_0015d790、FUN_0015c190、CsrBtCmUnRegisterReqSend、FUN_0015b8a0，操作全局量 LAB_0015fab8、DAT_004654e0，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilCmMsgHandler
 // 地址：0x15f9e4
 // 组件：libGbtsTask.so

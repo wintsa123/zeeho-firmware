@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、mtd_ooblayout_set_databytes 的调用。
+// 功能：把上层 OOB 数据按 ecc/ooblayout 布局填充到芯片 OOB 缓冲：拷贝数据字节并把未使用的空闲区清零。
 // 名称：nand_fill_oob
 // 地址：0xc05aefb4
 // 组件：Linux

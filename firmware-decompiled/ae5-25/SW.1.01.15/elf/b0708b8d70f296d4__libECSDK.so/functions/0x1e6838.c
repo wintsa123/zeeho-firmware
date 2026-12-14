@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、sk_new_null 的调用。
+// 功能：实现 X509v3_add_ext：设置、写入或发送数据；调用 ERR_put_error、sk_new_null、sk_num、X509_EXTENSION_dup、sk_insert，使用字符串 "x509_v3.c"，根据条件分支处理，返回处理结果。
 // 名称：X509v3_add_ext
 // 地址：0x1e6838
 // 组件：libECSDK.so

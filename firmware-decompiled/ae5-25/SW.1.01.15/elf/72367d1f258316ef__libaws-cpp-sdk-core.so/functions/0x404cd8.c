@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按类型添加通用 header：根据传入 aws_event_stream_header_value_type 调用 FUN_00403f94 把 name/value 编码为 header 结构并加入列表。
 // 名称：aws_event_stream_add_header
 // 地址：0x404cd8
 // 组件：libaws-cpp-sdk-core.so

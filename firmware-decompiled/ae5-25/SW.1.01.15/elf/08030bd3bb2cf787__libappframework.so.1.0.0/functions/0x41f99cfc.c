@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 moduleFinalBegin、at 的调用。
+// 功能：ModuleManagerImpl::finalAllModules4PowerOff：发出 moduleFinalBegin 后按初始化列表逆序获取模块并调用 final 虚方法，失败则记录警告并通知模块状态为 0。
 // 名称：finalAllModules4PowerOff
 // 地址：0x41f99cfc
 // 组件：libappframework.so.1.0.0

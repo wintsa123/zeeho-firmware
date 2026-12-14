@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_map_lookup、dfb_font_cache_create 的调用。
+// 功能：实现 dfb_font_manager_get_cache：查询、读取或获取所需数据；调用 direct_map_lookup、dfb_font_cache_create、direct_map_insert、dfb_font_cache_destroy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_font_manager_get_cache
 // 地址：0x476f4
 // 组件：libdirectfb-1.6.so.0.3.0

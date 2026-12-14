@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：get_btphone_historydown，处理通话历史分块下载回调：把模块历史缓冲区记录逐条经 sortHistoryBook 去重入库，完成时按待插入记录与重试计数继续下载电话簿或发送历史数据。
 // 名称：get_btphone_historydown
 // 地址：0x3711c
 // 组件：libdashclustormodule.so

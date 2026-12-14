@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 pointer：处理相关业务逻辑；调用 android::IMemory::pointer、sp，根据条件分支处理，返回处理结果。
 // 名称：pointer
 // 地址：0x30dd0
 // 组件：libbinder.so

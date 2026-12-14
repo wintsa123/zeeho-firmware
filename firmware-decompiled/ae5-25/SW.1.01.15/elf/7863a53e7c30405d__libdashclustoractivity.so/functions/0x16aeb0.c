@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyUp 的调用。
+// 功能：上键点击：转发 Menu::slot_keyUp；当配置字 +0x19 第 1 位置位且当前界面类名为 Music 时调用 BaseWidget::slots_addSound 增大音量，返回 1。
 // 名称：clickUp
 // 地址：0x16aeb0
 // 组件：libdashclustoractivity.so

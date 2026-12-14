@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：授权接口：若接口尚未授权则加接口锁并置位 authorized 标志。
 // 名称：usb_authorize_interface
 // 地址：0xc05c3684
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按索引从 aws_array_list 取出元素，越界时设置错误并返回失败
 // 名称：FUN_0046fde0
 // 地址：0x46fde0
 // 组件：libaws-cpp-sdk-core.so

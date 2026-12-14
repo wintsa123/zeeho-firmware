@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_downstream_read_window、aws_logger_get 的调用。
+// 功能：接收下游读窗口增量，按需计算并传播 s2n 读窗口
 // 名称：FUN_0046a078
 // 地址：0x46a078
 // 组件：libaws-cpp-sdk-core.so

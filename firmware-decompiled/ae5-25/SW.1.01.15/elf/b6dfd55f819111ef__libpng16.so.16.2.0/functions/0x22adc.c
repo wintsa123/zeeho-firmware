@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free_data、png_malloc 的调用。
+// 功能：实现 png_set_tRNS：设置、写入或发送数据；调用 png_free_data、png_malloc、memcpy、png_warning，使用字符串 "tRNS chunk has out-of-range samples for bit_d…"，并访问全局量 LAB_00022b2c，根据条件分支处理。
 // 名称：png_set_tRNS
 // 地址：0x22adc
 // 组件：libpng16.so.16.2.0

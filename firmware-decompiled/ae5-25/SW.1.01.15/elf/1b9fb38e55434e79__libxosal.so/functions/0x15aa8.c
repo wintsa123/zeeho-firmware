@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、SystemTime::getUs 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 XOSAL::Listener::notify、LogPrint、SystemTime::getUs、Mutex::lock、send，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：notify
 // 地址：0x15aa8
 // 组件：libxosal.so

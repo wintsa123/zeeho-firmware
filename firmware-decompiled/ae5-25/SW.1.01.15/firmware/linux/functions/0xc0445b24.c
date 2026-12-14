@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_pid_info 的调用。
+// 功能：ITIMER_REAL 的到期回调，向目标进程发送 SIGALRM
 // 名称：it_real_fn
 // 地址：0xc0445b24
 // 组件：Linux

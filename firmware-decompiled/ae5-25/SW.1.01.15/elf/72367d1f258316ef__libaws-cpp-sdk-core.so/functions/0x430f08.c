@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h1_chunk_complete_and_destroy 的调用。
+// 功能：当前块发送完成后收尾：断言 encoder 存在当前块且在待发块链表头部，将其摘下后调用 completed 回调销毁并清空 encoder+0x18
 // 名称：FUN_00430f08
 // 地址：0x430f08
 // 组件：libaws-cpp-sdk-core.so

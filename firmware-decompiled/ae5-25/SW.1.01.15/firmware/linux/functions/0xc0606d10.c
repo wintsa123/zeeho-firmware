@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_match_device 的调用。
+// 功能：HID 总线匹配回调：调用 hid_match_device 判断设备与驱动 ID 是否匹配。
 // 名称：hid_bus_match
 // 地址：0xc0606d10
 // 组件：Linux

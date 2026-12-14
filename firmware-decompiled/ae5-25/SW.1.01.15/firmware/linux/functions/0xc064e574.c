@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：xt MARK 目标：按配置的 value/mask 修改 skb->mark 为 (mark & ~mask) ^ value，返回 XT_CONTINUE(-1)。
 // 名称：mark_tg
 // 地址：0xc064e574
 // 组件：Linux

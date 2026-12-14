@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：Diffie-Hellman 密钥交换：设置 DH 参数对象中的 p、g、Ys 字段；主要调用 BN_bin2bn、DH_set0_pqg、DH_set0_key；返回计算结果或状态码。
 // 名称：FUN_00502dcc
 // 地址：0x502dcc
 // 组件：libaws-cpp-sdk-core.so

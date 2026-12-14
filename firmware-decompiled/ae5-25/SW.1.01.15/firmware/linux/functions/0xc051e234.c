@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：增加 io_context 引用计数，供后续请求绑定使用；计数发生下溢时触发内核 BUG 检查。
 // 名称：get_io_context
 // 地址：0xc051e234
 // 组件：Linux

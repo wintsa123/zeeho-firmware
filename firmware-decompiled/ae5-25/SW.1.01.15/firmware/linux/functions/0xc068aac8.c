@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_set_bit 的调用。
+// 功能：xfrm 垃圾回收：清理过期策略/bundle 并把 flow cache 刷新请求分发到各 CPU 后等待完成。
 // 名称：xfrm_garbage_collect
 // 地址：0xc068aac8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<__gnu_cxx::__normal_iterator<std::pair<std::__cxx11::string,std::__cxx11::stri…：处理相关业务逻辑；调用 std::pair<std::__cxx11::string, std::__cxx11::string >*>、std::pair<std::__cxx11::string,std::__cxx11::string>*>。
 // 名称：uninitialized_copy<__gnu_cxx::__normal_iterator<std::pair<std::__cxx11::string,std::__cxx11::string>const*,std::vector<std::pair<std::__cxx11::string,std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>>,std::pair<std::__cxx11::string,std::__cxx11::string>*>
 // 地址：0x246f3c
 // 组件：libalibabacloud-oss-cpp-sdk.so

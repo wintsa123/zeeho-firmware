@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：ECAudioPlayBuffer 的线程入口，解包成员函数指针并调用 run。
 // 名称：_M_run
 // 地址：0x4152c
 // 组件：libECSDKFramework.so

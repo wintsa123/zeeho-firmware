@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：创建 legacy GPIO linehandle：copy_from_user 读取 0x16c 字节请求，校验 lines 数与 flags 后逐线 gpiod_request 并应用 active-low/开漏/开源与方向电平，创建 anon inode 文件并 fd_install 回写 fd，失败逐项回滚。
 // 名称：linehandle_create
 // 地址：0xc05475ac
 // 组件：Linux

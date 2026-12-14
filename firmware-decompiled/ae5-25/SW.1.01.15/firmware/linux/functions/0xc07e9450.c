@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_register、kobj_map_init 的调用。
+// 功能：初始化通用磁盘层：注册 block 设备类与字符设备映射，初始化块层，调用 register_blkdev 注册扩展块设备号，并创建 sysfs 的 block kobject。
 // 名称：genhd_device_init
 // 地址：0xc07e9450
 // 组件：Linux

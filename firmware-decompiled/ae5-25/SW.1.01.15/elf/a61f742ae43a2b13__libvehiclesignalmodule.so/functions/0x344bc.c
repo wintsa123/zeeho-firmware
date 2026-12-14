@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::StringUtils::Replace、std::__cxx11::string::resize 的调用。
+// 功能：判断 param_2 路径是否位于 param_1 父目录之内：规范化路径分隔符、截去父目录末尾 '/'，按 '/' 解析 "." 与 ".." 段并阻止越出父目录。
 // 名称：IsWithinParentDirectory
 // 地址：0x344bc
 // 组件：libvehiclesignalmodule.so

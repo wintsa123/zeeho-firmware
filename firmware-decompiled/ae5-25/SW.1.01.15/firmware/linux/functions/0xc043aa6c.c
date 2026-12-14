@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__down_killable 的调用。
+// 功能：可被致命信号打断的信号量获取：快路径失败后调用 __down_killable 慢路径等待。
 // 名称：down_killable
 // 地址：0xc043aa6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clntudp_create 的调用。
+// 功能：实现 pmap_rmtcall：处理相关业务逻辑；调用 clntudp_create，根据条件分支处理，返回处理结果。
 // 名称：pmap_rmtcall
 // 地址：0x41e1f9b4
 // 组件：libc-2.30.so

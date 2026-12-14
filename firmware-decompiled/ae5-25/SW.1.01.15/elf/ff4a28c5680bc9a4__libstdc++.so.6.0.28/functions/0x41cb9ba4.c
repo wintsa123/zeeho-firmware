@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall、gettimeofday 的调用。
+// 功能：实现 _M_futex_wait_until：执行同步、等待或加解锁操作；调用 std::__atomic_futex_unsigned_base::_M_futex_wait_until、syscall、gettimeofday、__errno_location，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_futex_wait_until
 // 地址：0x41cb9ba4
 // 组件：libstdc++.so.6.0.28

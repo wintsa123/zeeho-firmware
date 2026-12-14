@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gen_pool_alloc_algo 的调用。
+// 功能：为 DMA 分配通用池内存：调用 gen_pool_alloc_algo 分配，成功后用 gen_pool_virt_to_phys 取得物理地址写入 dma 输出，返回虚拟地址。
 // 名称：gen_pool_dma_alloc
 // 地址：0xc054048c
 // 组件：Linux

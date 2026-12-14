@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：延迟释放 netlink socket 引用：递减 sk_refcnt，归零时若存在挂起工作则初始化 work 并 queue_work_on 调度释放，否则直接 sk_free。
 // 名称：deferred_put_nlk_sk
 // 地址：0xc0646478
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、ecLog 的调用。
+// 功能：实现 string2stat：处理相关业务逻辑；调用 CarbitECSDK::RVMirror::string2stat、sscanf、ecLog，使用字符串 "[%u][%u,%u][%u,%u]\r\r"，根据条件分支处理，读写参数对象字段。
 // 名称：string2stat
 // 地址：0xf7e00
 // 组件：libECSDK.so

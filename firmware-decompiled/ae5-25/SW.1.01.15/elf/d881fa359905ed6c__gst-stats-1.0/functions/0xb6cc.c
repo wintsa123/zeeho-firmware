@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_regex_new、gst_debug_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_regex_new、gst_debug_log、g_ptr_array_new_with_free_func、g_hash_table_new_full，使用字符串 "^([0-9:.]+) +([0-9]+) +(0x[0-9a-fA-F]+) +([A-…"，并访问全局量 DAT_00016414，根据条件分支处理。
 // 名称：FUN_0000b6cc
 // 地址：0xb6cc
 // 组件：gst-stats-1.0

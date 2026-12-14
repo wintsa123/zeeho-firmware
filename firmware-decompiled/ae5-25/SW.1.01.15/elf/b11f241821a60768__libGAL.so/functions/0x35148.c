@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugBreak 的调用。
+// 功能：实现 gcoOS_DebugFatal：处理异常、断言或终止执行流程；调用 FUN_00034ae4、FUN_00034b4c、gcoOS_DebugBreak。
 // 名称：gcoOS_DebugFatal
 // 地址：0x35148
 // 组件：libGAL.so

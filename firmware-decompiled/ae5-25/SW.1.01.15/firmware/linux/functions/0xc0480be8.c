@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma、capable 的调用。
+// 功能：mremap 定位与校验源 VMA：find_vma 确认区间归属，检查超 TASK_SIZE、RLIMIT_AS/RLIMIT_DATA 与不可移动 VMA，返回 VMA 或 ERR_PTR(-EFAULT/-ENOMEM 等)。
 // 名称：vma_to_resize
 // 地址：0xc0480be8
 // 组件：Linux

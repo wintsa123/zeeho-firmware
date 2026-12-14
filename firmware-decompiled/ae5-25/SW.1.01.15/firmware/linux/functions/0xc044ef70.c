@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_switch_state、clockevents_program_event 的调用。
+// 功能：配置单次 tick 设备：设置事件处理函数，切换到 ONESHOT 状态，并以下一次 tick 或 hrtimer 到期时间编程事件。
 // 名称：tick_setup_oneshot
 // 地址：0xc044ef70
 // 组件：Linux

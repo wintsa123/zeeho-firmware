@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::wstring::empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::DownloadObjectRequest::FilePath_abi_cxx11_、std::__cxx11::string::string、AlibabaCloud::OSS::DownloadObjectRequest::FilePathW_abi_cxx11_、std::__cxx11::wstring::empty、FUN_00213f62，使用字符串 "ResumableDownload"，根据条件分支处理，读写参…
 // 名称：FUN_0021cb2c
 // 地址：0x21cb2c
 // 组件：libalibabacloud-oss-cpp-sdk.so

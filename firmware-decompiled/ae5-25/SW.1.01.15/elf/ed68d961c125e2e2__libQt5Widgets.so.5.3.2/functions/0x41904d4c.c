@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：实现 actionEvent：处理相关业务逻辑；调用 QToolButton::actionEvent、QObject::connect、QMetaObject::Connection::~Connection、FUN_4186e0fe、FUN_4186e10c，使用字符串 "2triggered()"，根据条件分支处理，读写参数对象字段。
 // 名称：actionEvent
 // 地址：0x41904d4c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_gen_entropy、jent_fips_test 的调用。
+// 功能：Jitterentropy 熵读取：循环调用 jent_gen_entropy 与 jent_fips_test 生成随机字节，按 8 字节或剩余长度拷贝到输出缓冲直到凑满请求长度。
 // 名称：jent_read_entropy
 // 地址：0xc051200e
 // 组件：Linux

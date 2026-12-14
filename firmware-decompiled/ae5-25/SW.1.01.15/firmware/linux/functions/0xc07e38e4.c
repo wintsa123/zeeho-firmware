@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool 的调用。
+// 功能：解析 high-res-timers= 启动参数：用 kstrtobool 解析布尔值并保存到高精度定时器全局开关。
 // 名称：setup_hrtimer_hres
 // 地址：0xc07e38e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QString::number 的调用。
+// 功能：按键释放事件：窗口可见时把按键码拼成 "keypress:<code>" 查按键映射表，命中 0x1100226 调 slot_OK、0x110022e 调 slot_Cancle，并置位事件标志 0x4。
 // 名称：keyReleaseEvent
 // 地址：0x1654dc
 // 组件：libdashclustoractivity.so

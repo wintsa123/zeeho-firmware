@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Looper::pollOnce 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 service_utils::EventLooper::threadLoop、android::Looper::pollOnce，返回处理结果。
 // 名称：threadLoop
 // 地址：0x1384a
 // 组件：libuevent_observer.so.2.0.1

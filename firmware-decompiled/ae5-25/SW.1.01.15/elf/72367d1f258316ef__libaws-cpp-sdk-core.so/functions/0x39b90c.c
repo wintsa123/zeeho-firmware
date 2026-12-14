@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：JSON 结果转换函数：将传入的 Outcome<shared_ptr<HttpResponse>,AWSError<CoreErrors>> 移动成 Outcome<AmazonWebServiceResult<JsonValue>,AWSError<CoreErrors>> 返回。
 // 名称：FUN_0039b90c
 // 地址：0x39b90c
 // 组件：libaws-cpp-sdk-core.so

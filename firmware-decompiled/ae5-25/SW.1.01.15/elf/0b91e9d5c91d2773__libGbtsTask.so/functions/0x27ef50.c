@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPanic、rfc_send_init_cfm 的调用。
+// 功能：实现 rfc_l2cap_handler：处理相关业务逻辑；调用 CsrPanic、rfc_send_init_cfm、rfc_find_mux_by_bd_addr、ap_is_log_enable、get_log_level，使用字符串 "BLUESTACK_PANIC"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：rfc_l2cap_handler
 // 地址：0x27ef50
 // 组件：libGbtsTask.so

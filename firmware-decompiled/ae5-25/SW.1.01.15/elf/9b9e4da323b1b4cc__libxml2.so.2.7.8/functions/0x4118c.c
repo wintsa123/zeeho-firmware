@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlBufferAllocScheme 的调用。
+// 功能：实现 xmlGetBufferAllocationScheme：查询、读取或获取所需数据；调用 __xmlBufferAllocScheme，返回处理结果。
 // 名称：xmlGetBufferAllocationScheme
 // 地址：0x4118c
 // 组件：libxml2.so.2.7.8

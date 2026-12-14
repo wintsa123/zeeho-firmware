@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。
+// 功能：BaseWidget::slots_muteSound：静音切换槽；当前音量非 0（含 -1）时把显示音量置 0 并将原值存入 DAT_021366d0；当前音量为 0 时恢复 DAT_021366d0（负值钳到 0），随后经 vtable+0x484 与 vtable+0x48c 更新显示。
 // 名称：slots_muteSound
 // 地址：0x107834
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isReadOnly、QFileInfo::isDir 的调用。
+// 功能：实现 rmdir：处理相关业务逻辑；调用 QDirModel::rmdir、FUN_41947fe2、isReadOnly、QFileInfo::isDir、QMessageLogger::warning，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。
 // 名称：rmdir
 // 地址：0x419476f6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回ThreadTask 成员函数绑定元组第 0 个元素（std::_Bind<void(Aws::Utils::Threading::ThreadTask::*(Aws::Utils::Threading::ThreadTask*))()>）的引用，供 std::get<0> 从存储元组中取值。
 // 名称：__get_helper<0u,std::_Bind<void(Aws::Utils::Threading::ThreadTask::*(Aws::Utils::Threading::ThreadTask*))()>>
 // 地址：0x3e741e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：向 H4 接收 FIFO 写入单字节，FIFO 满时记录 "h4 rx fifo overflow" 并复位接收队列。
 // 名称：FUN_00075580
 // 地址：0x75580
 // 组件：libbt-ipc.so

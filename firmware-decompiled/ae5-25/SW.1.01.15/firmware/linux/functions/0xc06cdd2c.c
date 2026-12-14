@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：旧式信号量不可中断获取慢路径(__down)：把栈上等待项加入信号量等待队列，循环设置 TASK_UNINTERRUPTIBLE(2)、enableIRQinterrupts 后以 MAX_SCHEDULE_TIMEOUT 调用 schedule_timeout 睡眠，醒来 disableIRQinterrupts；若等待项被 __up 标记唤醒则返回，否则超时后把等待项从队列摘除返回。
 // 名称：__down
 // 地址：0xc06cdd2c
 // 组件：Linux

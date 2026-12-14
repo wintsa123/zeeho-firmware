@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：模块 ELF 重定位：按 Ela 表遍历重定位项，支持 ARM_ABS32/REL32、Thumb/ARM 跳转、MOVW/MOVT、TLS 等重定位类型并做范围检查
 // 名称：apply_relocate
 // 地址：0xc04109d0
 // 组件：Linux

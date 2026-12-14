@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chbw_to_freq_range、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_chset_get_ch_non_ocp_ms：查询、读取或获取所需数据；调用 rtw_chbw_to_freq_range、_rtw_get_current_time、rtw_ch2freq、warn_slowpath_null、_rtw_time_after，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_mlme_e…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_chset_get_ch_non_ocp_ms
 // 地址：0x2ca7c
 // 组件：8821cs.ko

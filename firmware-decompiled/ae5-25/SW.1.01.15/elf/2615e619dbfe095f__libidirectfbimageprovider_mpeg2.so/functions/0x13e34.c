@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 MPEG2_Fast_IDCT：处理相关业务逻辑；操作全局量 LAB_00013fa0、DAT_00028174，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：MPEG2_Fast_IDCT
 // 地址：0x13e34
 // 组件：libidirectfbimageprovider_mpeg2.so

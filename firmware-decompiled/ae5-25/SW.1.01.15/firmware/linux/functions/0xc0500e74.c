@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_iterate、down_write 的调用。
+// 功能：keyring 垃圾回收：写锁下调用 assoc_array_iterate/assoc_array_gc，按 GC 判断删除无引用密钥并提交 assoc_array 编辑。
 // 名称：keyring_gc
 // 地址：0xc0500e74
 // 组件：Linux

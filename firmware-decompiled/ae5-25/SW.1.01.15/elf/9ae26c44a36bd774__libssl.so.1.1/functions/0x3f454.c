@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_memdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_memdup、FUN_0003f3e8，使用字符串 "ssl/statem/extensions_cust.c"，并访问全局量 LAB_0003f0bc_1，根据条件分支处理。
 // 名称：FUN_0003f454
 // 地址：0x3f454
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hex_to_addr、gap_set_local_address 的调用。
+// 功能：实现 profile_addrUpdateCallback：设置、写入或发送数据；调用 hex_to_addr、gap_set_local_address、__stack_chk_fail、ap_is_log_enable、get_log_level，操作全局量 DAT_0047a7a4、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：profile_addrUpdateCallback
 // 地址：0x2b7e58
 // 组件：libGbtsTask.so

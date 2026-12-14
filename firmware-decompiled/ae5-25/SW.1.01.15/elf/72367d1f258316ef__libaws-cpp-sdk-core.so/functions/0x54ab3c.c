@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_iter_begin 的调用。
+// 功能：合并两个 profile 集合：遍历源集合的段并逐段合并到目标哈希表；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054ab3c
 // 地址：0x54ab3c
 // 组件：libaws-cpp-sdk-core.so

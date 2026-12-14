@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、printk 的调用。
+// 功能：实现 rtw_resume_common：处理相关业务逻辑；调用 _rtw_get_current_time、printk、s、rtw_mi_check_status、rtw_resume_process_normal，使用字符串 "%s%sRTW: resume start "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_resume_common
 // 地址：0x6b2bc
 // 组件：8733bs.ko

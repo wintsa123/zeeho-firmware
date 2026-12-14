@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrFileOpen、CsrFileSeek 的调用。
+// 功能：实现 CsrBtScDbRemove：清理、释放相关资源或注销对象；调用 FUN_00292740、FUN_00292830、pthread_mutex_lock、CsrFileOpen、memset，使用字符串 "sc_db.db"，并访问全局量 DAT_004833e8，根据条件分支处理。
 // 名称：CsrBtScDbRemove
 // 地址：0x292ecc
 // 组件：libGbtsTask.so

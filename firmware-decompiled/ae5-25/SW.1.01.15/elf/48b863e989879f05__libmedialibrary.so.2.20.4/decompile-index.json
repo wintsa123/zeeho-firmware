@@ -9,7 +9,7 @@
     "external": 60,
     "entries": 330,
     "functions": 270,
-    "unconfirmed": 61,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1060,9 +1060,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16d2c.c",
-      "sha256": "5df0973f0c0456fbc6b5de7ee78ac2e497a265154695229e147194eb043bc3e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e7eb3088a48f85a1969b7b89ef962c30dbad079178d6e576787062b3bf7ebf7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ios_base::Init::Init、__aeabi_atexit；操作全局量 DAT_0002f245、DAT_0002f240"
     },
     {
       "address": "0x16d64",
@@ -1117,9 +1118,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e2c.c",
-      "sha256": "602e8fe8ebb63e27010873623fe714ee0c3e51e32df154f930f14d64fd66d647",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1ce4a39ed0ccb40b78705704575b58ca7a93f88f8712f8c6e5e13391bcc6d69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atoi；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16e3c",
@@ -1127,9 +1129,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e3c.c",
-      "sha256": "75f2f4b7e8b9100a5487554088c8df059c6bea10f17eac71eda6dedd40b597c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73a698c185902c1e055a4fab017f7c078c37272076987f1d4e0f45784e69393a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、db_get_Version_Callback、strcpy；使用字符串 \"para\"；根据条件分支处理"
     },
     {
       "address": "0x16e6c",
@@ -1137,9 +1140,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e6c.c",
-      "sha256": "4aa4fefe6ba4377416080062577c1f26a3d70a2e69ec96cc9fc1936b92d7092b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04ab049b3fd942a07959f04d8c2241486b05ed1172f4afa393bfb9c3c6feec2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、sqlite3_close；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x16e98",
@@ -1147,9 +1151,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e98.c",
-      "sha256": "b4a58b78c0fa4a8f644b3c50f1f47cb65b0d1dc6df4d5c94dc98a5b229a561e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4c56359e7693f825060d1b10ff399f8072115af9280cbd7cec0a814a4acbf87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、strcat；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x16f60",
@@ -1157,9 +1162,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16f60.c",
-      "sha256": "6f09885d0b0298a0991a0cc45de39e53aa092abd8ddfa0e3504a6936644efaf1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd4296b576376939ee87a236d6c06ec773f571311833ae78faeadc00a2c2754b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；并访问全局量 LAB_00016f76"
     },
     {
       "address": "0x17048",
@@ -1167,9 +1173,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17048.c",
-      "sha256": "19c3194e5d37899f3022e09def831941b6c86f40a2ad6b5b043fe815da560cce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e501ef76718badb15ab25719881034733d8310a321d80e0c81254f940511d4eb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sqlite3_open、__android_log_print、sqlite3_extended_result_codes、malloc、memset；使用字符串 \"database\"；并访问全局量 DAT_0002eb50"
     },
     {
       "address": "0x172d4",
@@ -1177,9 +1184,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x172d4.c",
-      "sha256": "b2a568dbbca72d34b5d5377a2862742d9dc92bb2fb5a16198e6ecd5d99873f88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1bcc426dbc53b7665de447b5ab5521608b39393bfa6ddcfe36cdd54206a2cb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、__android_log_print、malloc、memset、strcat；使用字符串 \"db\"；并访问全局量 LAB_000172f4"
     },
     {
       "address": "0x174cc",
@@ -1187,9 +1195,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x174cc.c",
-      "sha256": "602f22ee433fdcf5028de2551203c25b8f1833ae1d0caae18fe8eaa95b1093af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb31322cdd6cc4f0ceed14c83b73539f2b601a314eb527eb44bee23cd0b25c6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x175a4",
@@ -1197,9 +1206,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x175a4.c",
-      "sha256": "3aded3f2b3ea6f0842f29c2233ed7b4cc3722bf2849162ed31d32a610ebc0c8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2a335b39021982b88e596085ac2bf6dbc9fa9d5dd836012b0a1065e785dacd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__android_log_print、memset、snprintf、strcat；使用字符串 \"db\"；并访问全局量 DAT_0002ebc0"
     },
     {
       "address": "0x17778",
@@ -1207,9 +1217,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17778.c",
-      "sha256": "f74572f608f0f4a726170590977f1bd256793aae3c221ad5dbd149892196d805",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf844dbf73ba2002dc161ac63841733ca7bdbbb99cfb2e809138d00b757855cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；并访问全局量 LAB_0001779a"
     },
     {
       "address": "0x179d0",
@@ -1217,9 +1228,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x179d0.c",
-      "sha256": "de04a3d70f4b96e0a152200da31854b01eb04d7c8f114f355eaa999e659ceb9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e3d1374015e5f1990d1f9b6e6824258766886d6a525b6a2ab4c806398987457",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__android_log_print、memset、snprintf、__assert_fail；使用字符串 \"db\"；并访问全局量 LAB_000179f8"
     },
     {
       "address": "0x17e88",
@@ -1227,9 +1239,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e88.c",
-      "sha256": "100fca73f220431d0323a35340c798ce55f0063d5651580bd42227d8268f014c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "351d7027b856e1c2b2d751a2a5442d0e54483d367f4e27162ce2de38552f5d70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x17f5c",
@@ -1237,9 +1250,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17f5c.c",
-      "sha256": "25802a08c44bc12af5f10860bc048521294734b1275288951b6fa13d824b8a91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8f9e22741dbb30645b2c7d6275f30d4ccfc118b710e75202121bbc775e50773",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；并访问全局量 LAB_00017f9e"
     },
     {
       "address": "0x18048",
@@ -1247,9 +1261,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18048.c",
-      "sha256": "6b61747a3932bc8768857c78bd2c624d29a4d08da0a20eafa283cdc446f7ef88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33db29b1065337cb8f6318353615d671da493da4d576afbfd69f6d10389f4ee8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；并访问全局量 LAB_0001806c"
     },
     {
       "address": "0x181f4",
@@ -1257,9 +1272,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181f4.c",
-      "sha256": "7a60f18ce53270eae2b12e916cdc90007b45aec09c48e7ef9fda32b19495a448",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c6ffc2a8d5d120f8aa2627a6615b5adfbe6a2c83854fed74439a0d113b332ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、snprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x182d0",
@@ -1267,9 +1283,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x182d0.c",
-      "sha256": "4e833213fdfa0f3e53b1676efe099b90be067663baa9111ab9932125fbf5a9af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "302e5304fc272631d883e3b857408caa63c6f6955a3ae0ff2f1e5ff2086b423c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 opendir、__android_log_print、readdir64、strstr、closedir；使用字符串 \"databaseAttrbute\"；根据条件分支处理"
     },
     {
       "address": "0x18344",
@@ -1277,9 +1294,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18344.c",
-      "sha256": "90d3a0273c755eb129ecef6500b1d98f3df405f2e8e18e4635b7af59a97666aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4209cf039ca21c934ec897b73612e9ddbc9e52892e1a2723892cae83d77616bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001b3ec、__android_log_print；使用字符串 \"databaseAttrbute\"；根据条件分支处理"
     },
     {
       "address": "0x18384",
@@ -1287,9 +1305,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18384.c",
-      "sha256": "59481e72b1196a44961051cd2caf206606a92fb44966d80333c2e183560935af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70f708c15b0f4929d95965316eb54b8345dc2538924e629d6c6ce3c6b37dfdf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atoi；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x18394",
@@ -1297,9 +1316,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18394.c",
-      "sha256": "4cc873e14b7c85c27e800908e3f3a392c0a7c05882eeaf650b75017614006303",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0107d91285d16b0681fafedb2216bee80f90d9fa30aed8696d78da6a4298f61a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、sprintf；使用字符串 \"db\"；并访问全局量 DAT_0002ec54"
     },
     {
       "address": "0x18480",
@@ -1307,9 +1327,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18480.c",
-      "sha256": "62a9e0a06132a7ca74737835a316faeb994e57910c55a8041276553563c13c00",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2581c18365609a56877a8180c3fb2635bf9068b55e184b847073c6a7f33dd89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、sprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x18550",
@@ -1317,9 +1338,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18550.c",
-      "sha256": "d4284c05a5bd153c49d32c5797e468f1333d8fd7edae1a151ff457ad26a4a9dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ded9efcf8788634e52d990fae96cbd36317f1720bd80a64e2bb62a38c39670e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、malloc、sprintf、memset、strcat；使用字符串 \"db\"；并访问全局量 DAT_0002ec30"
     },
     {
       "address": "0x1881c",
@@ -1327,9 +1349,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1881c.c",
-      "sha256": "c8232a70147c07e5ba9c6dc015b3cce1cc1f495869365f478bd89b7d82cbada3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f509adb13e1eeac2a8e655919b14b49fc70475332dc7c2ec7affa35c04473ee8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、__android_log_print、free、strcat；使用字符串 \"db\"；并访问全局量 LAB_0001883c"
     },
     {
       "address": "0x18ae8",
@@ -1337,9 +1360,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18ae8.c",
-      "sha256": "e76b3842e1619ff64c37618ab2b1b38eaa494981dcbf156c14e2a0d17ce2a914",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33d3f46e282c5ac55512e485c236a853cc0627dbc43411d77338fa4b02b496d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、sprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x18bb4",
@@ -1347,9 +1371,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18bb4.c",
-      "sha256": "b0ad4e272c1eae0109db5c60b00cc61ee6ac083550854a911f3502e570e7a3f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "812f79714549620960c36133c471dc7e7b679c1c75fca279d277a9a8b2aaac9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、sprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x18c9c",
@@ -1357,9 +1382,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18c9c.c",
-      "sha256": "bc8161aa3b8eed2afb201de5c5187a995e865be9b4c27c7ae34989b6ee0062ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89afd4a7776ff8cb4076ddd1ea94a5b969c4e7d0057b84799c44c2f4c6c25231",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、malloc、__android_log_print、memset、sprintf；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x18d74",
@@ -1787,9 +1813,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18e5e.c",
-      "sha256": "9af7e2bb045d101014ed9deb47a6ef7ee52e31489803d7728af485ece0cce7d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96d0a85739a1bda126ebb014fed819e96978a91780fa2dd3ff34b7ad823031b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18e86",
@@ -1797,9 +1824,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18e86.c",
-      "sha256": "04a854b042eeb83304b6ccfb04d9f34cf96e003c86957ca3e050f58cd32822fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50f9d283f6f555e5b83827ec86a03bbc6a38445065fb3d8876d4d6b103016387",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18eae",
@@ -1878,9 +1906,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::open",
       "relative_path": "functions/0x190cc.c",
-      "sha256": "98d96430b27ca7ae8f021f48aa913aaf3854287d1cc1d8419c1bfbfcb08c7266",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d8132724c10701de53b4adda802e4d27b270b2c7eefa910710c5f957af6e244",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::open、db_open、db_playlist_create_table、db_get_item_count、db_playlist_get_count；使用字符串 \"mediaLibraryDB\"；读写参数对象字段"
     },
     {
       "address": "0x19128",
@@ -1889,9 +1918,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::close",
       "relative_path": "functions/0x19128.c",
-      "sha256": "9103e045b7b22409de9df1b3a80aaf07b16abf7e396e036675898d21cd31402f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c81bf262ea31e62d2b02a976d22720eed118914c13ae8bd5dc769eb7fcb82aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::close；操作全局量 LAB_00016a04；返回处理结果"
     },
     {
       "address": "0x19130",
@@ -2000,13 +2030,14 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::destoryMediaItemGroup",
       "relative_path": "functions/0x193f8.c",
-      "sha256": "2e49319c4f94b17bcb9fbe36a4e24412eb87dbf7ffd6ba59470a4a88b604b8db",
-      "unconfirmed": true,
+      "sha256": "d316e656673686ff2b8cf65fb025d929d0009298fc55ff7ee687287db7254ffa",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00019438）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x40]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x40]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::destoryMediaItemGroup、__dynamic_cast、__assert_fail；使用字符串 \"itrmGroupImpl\"；根据条件分支处理"
     },
     {
       "address": "0x19454",
@@ -2015,13 +2046,14 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup",
       "relative_path": "functions/0x19454.c",
-      "sha256": "8202f04aac26084caca4615d9adf5e0375830d3ddcb6b361f4f3caca1fdfba27",
-      "unconfirmed": true,
+      "sha256": "92c7a3874f0810e3c1de1f9c1718638f0aaedee3a813b4de08e439bce891e723",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00019494）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x40]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x40]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::destoryMediaItemCollectionGroup、__dynamic_cast、__assert_fail；使用字符串 \"GroupImpl\"；根据条件分支处理"
     },
     {
       "address": "0x194b0",
@@ -2030,13 +2062,14 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::destoryPlaylistGroup",
       "relative_path": "functions/0x194b0.c",
-      "sha256": "aec186df628186a35caa0f998160ae456b30f39a1cc6df9c1534cd9778faafb1",
-      "unconfirmed": true,
+      "sha256": "40391a683da926b588f907b86df231f511a35f916e64b3e7ceab4d5dfa0da8da",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000194f0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x44]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x44]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::destoryPlaylistGroup、__assert_fail、__dynamic_cast；使用字符串 \"group\"；根据条件分支处理"
     },
     {
       "address": "0x19510",
@@ -2054,9 +2087,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19540.c",
-      "sha256": "05ba1b2d5d4e7272b18637cd138d2c715e63e135b0d7791dbf6d57c752af6d75",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0aafa0add3458a48a7cc0806e93dbbad2357bd1782a0f4d030845ee25a1081a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars、std::__throw_logic_error；使用字符串 \"basic_string::_M_construct null not valid\"；根据条件分支处理"
     },
     {
       "address": "0x19594",
@@ -2108,9 +2142,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1961c.c",
-      "sha256": "304be154f4ad61637e78f36fdf99b87fab0307fa27069c91abed5fdce1d61a5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e553d42d1a04ab1d1b2a586d56f956b665cd23fd712f3d7a09c459241f99479a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __assert_fail、media_library::formateString、sqlite3_mprintf、sqlite3_free；使用字符串 \"dest\"；并访问全局量 DAT_0001ccc3"
     },
     {
       "address": "0x196ec",
@@ -2119,9 +2154,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::playlistValueToStringCallback",
       "relative_path": "functions/0x196ec.c",
-      "sha256": "05279ad189893d6fee96c2ddb977ff0a526c5c15d9a55f9cf06f19a5284f4496",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65e6049b3f6c8b33ea052f399fddfaf3c95e8cf3f2cbf8dff43d977a49f29241",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::playlistValueToStringCallback、__assert_fail、FUN_0001961c、sprintf、strcat；使用字符串 \"playlist\"；并访问全局量 LAB_00019710"
     },
     {
       "address": "0x198b0",
@@ -2130,9 +2166,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::valueToString",
       "relative_path": "functions/0x198b0.c",
-      "sha256": "5f713f82c1991e0ac99d8775d678178bcc60c4a11c75f8cd5f4bf44a7bc9702d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b3dd255f95723d713e64bc890d5d3bc3d9f458678e3567bc399c7e38e09f600",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::valueToString、__assert_fail、FUN_0001961c、sprintf；使用字符串 \"mediaItem\"；并访问全局量 LAB_000198c8"
     },
     {
       "address": "0x19b0c",
@@ -2171,9 +2208,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByCollectionType",
       "relative_path": "functions/0x19c14.c",
-      "sha256": "f4cb7681c2cf5f40c9f74b3ea5be321780d5c225d8d6f8ffe40b0bcb46b97f0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3d737742b88467146cbaebca13d2151eabf7ec7de0d8abb6d32d8c0657a69c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectMediaItemByCollectionType、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select、__android_log_print；使用字符串 \"mediaLibraryDB\"；根据条件分支处理"
     },
     {
       "address": "0x19c94",
@@ -2182,9 +2220,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByCollectionType",
       "relative_path": "functions/0x19c94.c",
-      "sha256": "f7f78cf08afa5baed79faa4ae0b0016020d5df7c05d18a9837c595cd509b11f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c3fb1980e91d336866d038829d305b95c7069819e0a5d8fdd3b79f8bb51726f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectMediaItemByCollectionType、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select_by_collection_type、__android_log_print；使用字符串 \"mediaLibraryDB\"；根据条件分支处理"
     },
     {
       "address": "0x19d0c",
@@ -2193,9 +2232,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByMediaType",
       "relative_path": "functions/0x19d0c.c",
-      "sha256": "bed2bef57f703a90ec4c1dbd7c29832bc5ea4fd6687b743cb54ae294a586efcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f658644f1a872d30c502e97bfdc1df7d2e25985d5af87c24bb13a133d1d4046f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectMediaItemByMediaType、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select、__android_log_print；使用字符串 \"mediaLibraryDB\"；根据条件分支处理"
     },
     {
       "address": "0x19d80",
@@ -2204,9 +2244,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemByMediaItemId",
       "relative_path": "functions/0x19d80.c",
-      "sha256": "809e90062a5459a21e4d4ffbf8675b1996c4fca24822094bb87ee84afea7d2b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c6f7f78347c3f83d0019f14cdcf8a81b1dd47d6b9087ec71ade5b94d4c4317b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectMediaItemByMediaItemId、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、db_select_by_Id、__android_log_print；使用字符串 \"mediaLibraryDB\"；根据条件分支处理"
     },
     {
       "address": "0x19df8",
@@ -2265,9 +2306,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectPlaylist",
       "relative_path": "functions/0x1a07c.c",
-      "sha256": "94173f02d661040044662ec7d2b616aa30eaf8446f23dfd46d46e0e2f115054f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d21f5dc1179300c87d07c539e0ef4b82630d9732c0b64eafadae98067e44586",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectPlaylist、operator_new、iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db_playlist_select；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a0d4",
@@ -2276,9 +2318,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::scanPlaylist",
       "relative_path": "functions/0x1a0d4.c",
-      "sha256": "fb8d6544dcfe78a1121b2220b561331ff51457484b27301bb9eca3f62f508929",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "278a66aef788134dd5fcd60246ec6b37893960f6b49fc9576893a6419369b5e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::scanPlaylist、operator_new、iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db_playlist_scan；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1a120",
@@ -2337,9 +2380,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>",
       "relative_path": "functions/0x1a32e.c",
-      "sha256": "58d5fb0a6a8c2f8680225f9a4237b0593b78e34bf19f307f018de17982a8247a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1db002e86c887397a164fcb5740b78cee8715663b43fb359d5a6a88ff5de643d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int const, media_library::MediaItemImpl*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_0001a37c、LAB_0001a390；根据条件分支处理"
     },
     {
       "address": "0x1a3c4",
@@ -2358,9 +2402,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::selectCallback",
       "relative_path": "functions/0x1a434.c",
-      "sha256": "84312cc4d7eb2aa58b6846b23d67cfb15fbbae46cb4599a6a682cf8665dd4482",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1de5efe2d186814ef0d966f2d43eb36fe5269c8f5c7500ba00fdb55b61ee5dba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::selectCallback、__assert_fail、operator_new、MediaItemImpl::MediaItemImpl、iAP2MediaItemGroupImpl::addMediaItem；使用字符串 \"para\"；根据条件分支处理"
     },
     {
       "address": "0x1a488",
@@ -2369,9 +2414,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::scanTable",
       "relative_path": "functions/0x1a488.c",
-      "sha256": "c0b476c395e61f5f5b2b32094dd1d699b7ae63f0cba29753a6e171581d565dfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46b38cf042f0edf64ad7775093fd1eb1b0d7a8bdad33754405f53ca34351f935",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::scanTable、__assert_fail、operator_new、MediaItemImpl::MediaItemImpl、iAP2MediaItemGroupImpl::addMediaItem；使用字符串 \"m < INT_MAX\"；根据条件分支处理"
     },
     {
       "address": "0x1a4f0",
@@ -2380,9 +2426,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::MediaItemImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::MediaItemImpl*>>>::_M_erase",
       "relative_path": "functions/0x1a4f0.c",
-      "sha256": "311f8e3a6440a6be67a15e980b922d535d31c6cf797d458fffbe6a81c2382695",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5204efdd580ec3edd32b295691b23bde401f9faed2198b8e87ac41a0bf0d2051",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a510",
@@ -2411,9 +2458,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_erase",
       "relative_path": "functions/0x1a582.c",
-      "sha256": "9075447123b06654e15a13aa8a2a89d9a08968f2f59d76f36332ca1713516e17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "216f2f4471004df24f9d3f6d383532fc9048b00e5ac1aa0fe45f46a84a2376ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_M_dispose、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a5a8",
@@ -2422,9 +2470,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_erase",
       "relative_path": "functions/0x1a5a8.c",
-      "sha256": "22e890a8982484be5c7a6d518b53c386e6dced0f7d3330cbc4ba8946178066de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b79730a73885260ba738079059ae3c63df43dc13a21e5428eb5f8ce5449169ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a5c8",
@@ -2453,9 +2502,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,std::__cxx11::string>,std::_Select1st<std::pair<unsigned_int_const,std::__cxx11::string>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,std::__cxx11::string>>>::_M_insert_unique<std::pair<unsigned_int_const,std::__cxx11::string>>",
       "relative_path": "functions/0x1a60a.c",
-      "sha256": "6f32c1760c4e8476ad97b558d6d6f02f25b7885c64c8ec3dde95254acc51a9e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0238b0ca20f888930fe378ce8637406289de35fe646cf28878a15cca77ffa79d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_insert_unique<std::pair<unsigned int const, std::__cxx11::string > >、std::_Rb_tree_decrement、operator_new、std::__cxx11::string::string、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_0001a644、LAB_0001a650；根据条件分支处理"
     },
     {
       "address": "0x1a6a6",
@@ -2464,9 +2514,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,unsigned_long_long>,std::_Select1st<std::pair<unsigned_int_const,unsigned_long_long>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,unsigned_long_long>>>::_M_insert_unique<std::pair<unsigned_int_const,unsigned_long_long>>",
       "relative_path": "functions/0x1a6a6.c",
-      "sha256": "aaf9fdaad3e9cf882d86d1431305f1f18997efd1827d56eab0715c44bba444b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f18746685d2d88494e687c9cf46204820c2dd3bfd2889ebb6bcc29cda09c50a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_insert_unique<std::pair<unsigned int const, unsigned long long> >、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_0001a6e0、LAB_0001a6ec；根据条件分支处理"
     },
     {
       "address": "0x1a740",
@@ -2485,9 +2536,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBImpl::selectMediaItemCollection",
       "relative_path": "functions/0x1a7f0.c",
-      "sha256": "31676d838a09b4c0c1f03da811703d0d261855c95e5a846117189a3356c827b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a05ef5eb4ba27fe1b50f65aaa443573db0a9226faf2b1ea4c1ad2b502b7089a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBImpl::selectMediaItemCollection、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、MediaCollectionGroupImpl::MediaCollectionGroupImpl、db_scan；使用字符串 \"mediaLibraryDB\"；并访问全局量 LAB_0001a8a0"
     },
     {
       "address": "0x1ab60",
@@ -2496,9 +2548,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,media_library::PlaylistImpl*>,std::_Select1st<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,media_library::PlaylistImpl*>>>::_M_erase",
       "relative_path": "functions/0x1ab60.c",
-      "sha256": "4ae7ca04ce7c4398b11b8ad2a0d43e375af9ad36285e15a212256d5043a54767",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6b22d3ee620b1296cd15ca86c6154b2b55502e155418445fa933c2664b15216",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1ab80",
@@ -2567,9 +2620,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_erase",
       "relative_path": "functions/0x1ac7e.c",
-      "sha256": "ed4be4f2a184a0f5ec4c406e099572e0789f553359ca9f6ccfcbf09658a81fcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef489ed7ecd0e534f1594a2d582f6129002d34f9598af9bd2b096dc32cf68467",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_M_dispose、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1aca4",
@@ -2618,9 +2672,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBManager::ReleaseInstance",
       "relative_path": "functions/0x1add0.c",
-      "sha256": "ac4ee262c52213818442602f47ae78aa8bbf59bfaaf379c4cbd05ab29af70f7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf51fa371852988294e9073da7eb50ae9d7068ab29779f682c2ab465bca3bf03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBManager::ReleaseInstance、__dynamic_cast、MediaLibDBManagerImpl::~MediaLibDBManagerImpl、operator_delete、__assert_fail；使用字符串 \"instance\"；根据条件分支处理"
     },
     {
       "address": "0x1ae4c",
@@ -2639,9 +2694,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::equal_range",
       "relative_path": "functions/0x1ae56.c",
-      "sha256": "f0fdc8ff83a9fe609a631328b24baae7f6cfd65be0ee82861de32335fb18f2d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2e17f603e43d22a647b12574b2d5525112abfaada551a43b2b6695af8aa7659",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001aec4；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1aed4",
@@ -2650,9 +2706,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>,std::_Select1st<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>>::_M_insert_unique<std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>",
       "relative_path": "functions/0x1aed4.c",
-      "sha256": "895b276cc844b9683eec99b50e58ae071f2b74722b2455f661c28f7df415fad7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94ac66a0a6d42fbd5692f70a4353c22ac00d3f2434d530107c7a262fba9b1807",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::pair<std::__cxx11::string const, media_library::MediaLibDB*> >、std::pair<std::__cxx11::string_const,media_library::MediaLibDB*>>、std::_Rb_tree_decrement、operator_new、std::__cxx11::string::string；操作全局量 LAB_0001af8c；根据条件分支处理"
     },
     {
       "address": "0x1af96",
@@ -2671,9 +2728,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::MediaLibDBManagerImpl::releaseDBInstance",
       "relative_path": "functions/0x1afd0.c",
-      "sha256": "2f6cb52ab74a18431b285db7375d702e434b9fdc2f36b35cc2c9dda2d6537c0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bac4c739ccf53567796b5f33925dd1878910ef6dddb66e1767e2dfabdb871c86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::MediaLibDBManagerImpl::releaseDBInstance、__dynamic_cast、MediaLibDBImpl::getPath、FUN_00019540、find；使用字符串 \"db\"；根据条件分支处理"
     },
     {
       "address": "0x1b0bc",
@@ -2702,9 +2760,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::playlistSelectCallback",
       "relative_path": "functions/0x1b2b4.c",
-      "sha256": "05a9e4bc06cf84a075a0dfb46f60db66d10bad76afd664d07d56a39ff9589402",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28a48b37c4a5999157fab36fce51c64d7b183c9e7889c9a4bc38563d53d431ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::playlistSelectCallback、__assert_fail、std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>、atoi、operator_new；使用字符串 \"para\"；根据条件分支处理"
     },
     {
       "address": "0x1b344",
@@ -2713,9 +2772,10 @@
       "mode": "Thumb",
       "qualified_name": "media_library::scanPlaylistTable",
       "relative_path": "functions/0x1b344.c",
-      "sha256": "0d2051224c45b6e90c735d45ed429024e3260f1c7d0b357e1e7d00a49e35e099",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "883a2035ef7bcc37aae8e5d3d8f7e877f4df711dc7eb00d5755662af3333df54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 media_library::scanPlaylistTable、__assert_fail、std::allocator<media_library::iAP2MediaPlaylistImpl>,char**&>、atoi、operator_new；使用字符串 \"m < INT_MAX\"；根据条件分支处理"
     },
     {
       "address": "0x1b3ec",
@@ -2723,9 +2783,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b3ec.c",
-      "sha256": "3fc5304798b6f39216bb06616cc7b47f9a551c7ba58f228cd2f5c967b1f23dde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9664ccb0017424f7c1251f1df8aae5d4ade0e05208d7e2032731d397551b92d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00016b28"
     },
     {
       "address": "0x1b3f8",

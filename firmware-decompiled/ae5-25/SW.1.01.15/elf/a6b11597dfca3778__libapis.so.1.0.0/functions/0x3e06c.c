@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、QMessageLogger::debug 的调用。
+// 功能：CfcpControl::read()：从 socket fd 读取数据到接收缓冲区，校验读取长度不少于 2 且等于缓冲区首部 ushort 长度，不符时打印错误并返回空 vector，成功则返回缓冲区拷贝。
 // 名称：read
 // 地址：0x3e06c
 // 组件：libapis.so.1.0.0

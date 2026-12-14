@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 buffer_io_error、disableIRQinterrupts 的调用。
+// 功能：同步写缓冲完成回调：若发生 I/O 错误(param_2==0)，调用 buffer_io_error(bh,", lost sync page write")、置 BH_Write_EIO(0x800)并清除 BH_Uptodate；成功则置 BH_Uptodate；随后 unlock_buffer 唤醒等待者并原子递减 buffer_head 引用计数(b_count，偏移 0x38)。
 // 名称：end_buffer_write_sync
 // 地址：0xc04afb74
 // 组件：Linux

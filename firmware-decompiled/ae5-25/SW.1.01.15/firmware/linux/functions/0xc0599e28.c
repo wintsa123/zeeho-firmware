@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdev_evt_alloc、sdev_prefix_printk 的调用。
+// 功能：构造并发送简单 SCSI 设备事件；分配失败时打印 OOM 并丢弃事件。
 // 名称：sdev_evt_send_simple
 // 地址：0xc0599e28
 // 组件：Linux

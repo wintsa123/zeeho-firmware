@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
+// 功能：实现 use_facet<std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>：处理相关业务逻辑；调用 std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >、std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>、locale::id::_M_id、_…
 // 名称：use_facet<std::money_put<wchar_t,std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>
 // 地址：0x41d0ea78
 // 组件：libstdc++.so.6.0.28

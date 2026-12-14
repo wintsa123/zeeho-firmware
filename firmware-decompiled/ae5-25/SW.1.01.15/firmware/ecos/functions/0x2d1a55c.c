@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1bf1a、FUN_ram_02d1bf28、FUN_ram_02e6869e、syscall、FUN_ram_02e687de，使用字符串 "Illegal: ISR/DSR code at 0x%08X calls a GSL f…"，并访问全局量 LAB_ram_02d1a5a6，根据条件分支处理。
 // 名称：FUN_ram_02d1a55c
 // 地址：0x2d1a55c
 // 组件：eCos

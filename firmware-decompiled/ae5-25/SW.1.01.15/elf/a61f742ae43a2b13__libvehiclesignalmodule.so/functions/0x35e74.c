@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、DataMemoryBarrier 的调用。
+// 功能：ExclusiveOwnershipResourceManager<unsigned char*>::Acquire：加锁等待缓冲池出现可用块，弹出并返回一个缓冲区指针。
 // 名称：Acquire
 // 地址：0x35e74
 // 组件：libvehiclesignalmodule.so

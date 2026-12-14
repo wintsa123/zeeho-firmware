@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_ffwd、crypto_authenc_genicv 的调用。
+// 功能：authenc 加密入口：计算关联数据长度，设置 skcipher 请求的源/目标 scatterwalk 并调用底层加密；同步完成时调用 crypto_authenc_genicv 生成认证标签，返回 -EINPROGRESS 时等待异步完成。
 // 名称：crypto_authenc_encrypt
 // 地址：0xc050fe18
 // 组件：Linux

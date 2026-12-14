@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::WideStringToUtf8_abi_cxx11_、string 的调用。
+// 功能：打印宽字符序列（Message 追加）：连续非零宽字符段调用 WideStringToUtf8 转码，遇到 0 写入 NUL 字符。
 // 名称：FUN_000a8096
 // 地址：0xa8096
 // 组件：libtesting-resources.so

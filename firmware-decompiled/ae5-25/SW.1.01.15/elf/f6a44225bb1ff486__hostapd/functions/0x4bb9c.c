@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000337a0、FUN_00047bcc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、beacon、FUN_00047bcc、FUN_0004b368、FUN_0004971e，使用字符串 "nl80211: Remove beacon (ifindex=%d)"。
 // 名称：FUN_0004bb9c
 // 地址：0x4bb9c
 // 组件：hostapd

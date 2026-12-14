@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_filter_trim_cap、HintPreloadData 的调用。
+// 功能：把 skb 投递给 socket：先过滤，设置 backlog 时间戳；若 backlog 非空或 socket 被占用则加入 backbone 链表并唤醒，否则直接调用 backlog_rcv 处理。
 // 名称：__sk_receive_skb
 // 地址：0xc061a090
 // 组件：Linux

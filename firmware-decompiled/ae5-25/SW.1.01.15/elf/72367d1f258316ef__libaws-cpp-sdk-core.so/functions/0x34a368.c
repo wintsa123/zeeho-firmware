@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、__assert_fail 的调用。
+// 功能：HashingUtils::HexDecode(const string&)：断言字符串长度为偶数且不小于 2，校验每对字符为十六进制数字后按半长构造并填充字节数组。
 // 名称：HexDecode
 // 地址：0x34a368
 // 组件：libaws-cpp-sdk-core.so

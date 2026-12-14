@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sget、deactivate_locked_super 的调用。
+// 功能：挂载无设备文件系统：sget 获取/创建超级块，调用 fill_super 回调，成功设置 SB_BORN 并增加根 dentry 引用，失败反激活超级块
 // 名称：mount_nodev
 // 地址：0xc0494778
 // 组件：Linux

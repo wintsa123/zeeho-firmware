@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、__assert_fail 的调用。
+// 功能：断言全局 HTTP 工厂已初始化，调用其 CreateHttpClient 创建客户端；失败时记录日志并断言终止
 // 名称：CreateHttpClient
 // 地址：0x31eb68
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_profile_get_property 的调用。
+// 功能：从 profile 提取指定属性值并复制到输出字节缓冲：前置条件参数非空且输出缓冲为空，属性存在时用属性字符串初始化缓冲。
 // 名称：FUN_00417538
 // 地址：0x417538
 // 组件：libaws-cpp-sdk-core.so

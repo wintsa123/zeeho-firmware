@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::ref 的调用。
+// 功能：QList<QByteArray> 写时复制扩容：detach 旧数据块，逐元素增加引用计数搬移前后两段，旧块引用归零时析构元素并释放，返回新插入位置首地址。
 // 名称：detach_helper_grow
 // 地址：0x84f02
 // 组件：libsetupviews.so.1.0.0

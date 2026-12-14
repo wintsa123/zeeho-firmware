@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
+// 功能：深拷贝 ECCarCmd 向量载荷，逐项复制字符串与整型/字节字段。
 // 名称：clone
 // 地址：0x512e4
 // 组件：libECSDKFramework.so

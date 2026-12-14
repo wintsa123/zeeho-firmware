@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、std::__cxx11::string::c_str 的调用。
+// 功能：AWSConfigFileProfileConfigLoader 的 LoadInternal 实现：内部加载配置：读取/解析文件流为 profile 映射并替换当前 profiles，记录解析错误状态。
 // 名称：LoadInternal
 // 地址：0x380dd8
 // 组件：libaws-cpp-sdk-core.so

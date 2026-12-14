@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：sysfs 读取模块参数：取参数描述并加锁，调用 get 回调输出值，追加换行后解锁并返回文本长度。
 // 名称：param_attr_show
 // 地址：0xc042efb4
 // 组件：Linux

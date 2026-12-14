@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、memcpy、SBORROW4，使用字符串 "bits_per_coded_sample > 8 not supported "，并访问全局量 LAB_002133b6，根据条件分支处理。
 // 名称：FUN_00213334
 // 地址：0x213334
 // 组件：libavcodec.so.56.13.100

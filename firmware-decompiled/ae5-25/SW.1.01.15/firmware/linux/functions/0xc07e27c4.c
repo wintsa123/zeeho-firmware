@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_stack 的调用。
+// 功能：在资源树中预留指定区域：先尝试把该区间插入，遇冲突时递归拆分既有资源节点后重试，分配失败等告警路径打印信息并 dump_stack。
 // 名称：reserve_region_with_split
 // 地址：0xc07e27c4
 // 组件：Linux

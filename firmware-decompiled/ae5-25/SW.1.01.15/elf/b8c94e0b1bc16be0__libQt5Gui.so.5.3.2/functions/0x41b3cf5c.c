@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormatCollection::indexForFormat 的调用。
+// 功能：实现 insertBlock：设置、写入或发送数据；调用 QTextCursorPrivate::insertBlock、QTextFormatCollection::indexForFormat、FUN_41b2f5d4，读写参数对象字段，返回处理结果。
 // 名称：insertBlock
 // 地址：0x41b3cf5c
 // 组件：libQt5Gui.so.5.3.2

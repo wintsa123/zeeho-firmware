@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：从事件循环本地对象哈希表按键查找对象
 // 名称：aws_event_loop_fetch_local_object
 // 地址：0x458d28
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、nla_get_u32 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、nla_get_u32、snprintf、FUN_000337a0、x，使用字符串 "master=%u"，并访问全局量 LAB_00050f42，按多分支选择处理路径。
 // 名称：FUN_00050df4
 // 地址：0x50df4
 // 组件：hostapd

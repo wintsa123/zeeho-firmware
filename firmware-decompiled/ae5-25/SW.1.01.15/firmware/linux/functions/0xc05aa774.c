@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、del_mtd_device 的调用。
+// 功能：删除 MTD 的所有分区：持锁遍历分区列表，逐个 del_mtd_device 并 kfree，然后清空链表。
 // 名称：del_mtd_partitions
 // 地址：0xc05aa774
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按路径字符串在 kernfs 树中逐级查找并取得引用：持 kernfs_mutex 且关中断，把路径 strlcpy 到全局缓冲，超过 4096 字节返回 NULL；用 strsep 按 '/' 分割，对每个非空分量调用 kernfs_find_ns 逐级下降，路径耗尽后 kernfs_get 返回节点（失败为 NULL）。
 // 名称：kernfs_walk_and_get_ns
 // 地址：0xc04cd2f0
 // 组件：Linux

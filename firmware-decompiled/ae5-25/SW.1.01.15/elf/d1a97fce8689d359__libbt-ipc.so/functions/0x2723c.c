@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、usleep 的调用。
+// 功能：实现 spp_socket_write：设置、写入或发送数据；调用 write、usleep、__stack_chk_fail，操作全局量 LAB_000272e0、LAB_000272c2，根据条件分支处理，包含循环遍历。
 // 名称：spp_socket_write
 // 地址：0x2723c
 // 组件：libbt-ipc.so

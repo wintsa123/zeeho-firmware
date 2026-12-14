@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、dm_hci_ulp_set_advertise_enable_req 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、dm_hci_ulp_set_advertise_enable_req、FUN_001b763c，使用字符串 "BtCmLeAdvertiseProcedure whitelistAddrCount:%…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_001b7b70
 // 地址：0x1b7b70
 // 组件：libGbtsTask.so

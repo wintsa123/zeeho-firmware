@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002f4dc、FUN_0003059c、FUN_00031dec、FUN_0002cfcc、FUN_0002f9f0，使用字符串 "dbus_connection_add_filter"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_00022a68
 // 地址：0x22a68
 // 组件：dbus-daemon

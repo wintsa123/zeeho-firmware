@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_in_init 的调用。
+// 功能：实现 SSL_do_handshake：处理相关业务逻辑；调用 ERR_put_error、FUN_0004291c、SSL_in_init、SSL_in_before、ASYNC_get_current_job，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00032d30_1，根据条件分支处理。
 // 名称：SSL_do_handshake
 // 地址：0x354ac
 // 组件：libssl.so.1.1

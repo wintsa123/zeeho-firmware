@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down、DataSynchronizationBarrier 的调用。
+// 功能：处理 USB 速度/模式 sysfs 写入：解析用户输入字符（s=超级、h=高速等），加锁设置 PHY/控制器寄存器并触发 usb_switch，失败时生成 USB_STATE=CONNECT_FAIL uevent。
 // 名称：store_usb_spd
 // 地址：0xc05d5c5c
 // 组件：Linux

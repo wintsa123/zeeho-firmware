@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 14 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libbt_util.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x10b38](functions/0x10b38.c) 复制字符串并分配存储空间。
-- [0x10830](functions/0x10830.c) 直接返回，伪代码中未见其他操作。
-- [0x1085c](functions/0x1085c.c) 直接返回，伪代码中未见其他操作。
+- [0x108d4](functions/0x108d4.c) 实现 dupbd\_t：处理相关业务逻辑；调用 logsystem\_get\_level、puts、BT\_GL\_Malloc、printf，使用字符串 "\[Bt\_Stack\]\[BT\_UTIL\_BTADDR\]addr NULL"，根据条件分支处理，读写参数对象字段。
+- [0x10928](functions/0x10928.c) 实现 cmpbd\_t：处理相关业务逻辑；调用 memcmp、logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_UTIL\_BTADDR\]src or tgt NULL"，根据条件分支处理，返回处理结果。
+- [0x10954](functions/0x10954.c) 实现 cpybd\_t：处理相关业务逻辑；调用 logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_UTIL\_BTADDR\]src or tgt NULL"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

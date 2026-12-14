@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __getnstimeofday64、warn_slowpath_null 的调用。
+// 功能：以旧式 timeval 结构返回当前墙上时间：调用 __getnstimeofday64 取得 timespec64，再把纳秒换算成微秒。
 // 名称：do_gettimeofday
 // 地址：0xc0449e0c
 // 组件：Linux

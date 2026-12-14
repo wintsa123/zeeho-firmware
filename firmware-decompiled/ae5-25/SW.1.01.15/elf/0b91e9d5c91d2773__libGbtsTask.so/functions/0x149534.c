@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：实现 CsrBtHidhDataReqHandler：处理相关业务逻辑；调用 FUN_00148e78、CsrPmemAlloc、memcpy、__stack_chk_fail、CsrPmemFree，操作全局量 LAB_001496aa，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHidhDataReqHandler
 // 地址：0x149534
 // 组件：libGbtsTask.so

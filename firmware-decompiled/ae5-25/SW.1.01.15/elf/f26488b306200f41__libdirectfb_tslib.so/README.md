@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 56 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 56 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/inputdrivers/libdirectfb_tslib.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · directfb\_tslib\_dtor、directfb\_tslib\_ctor。以下功能依据静态注释推断。
 
-- [0x110f8](functions/0x110f8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x1111c](functions/0x1111c.c) 直接返回，伪代码中未见其他操作。
-- [0x11148](functions/0x11148.c) 直接返回，伪代码中未见其他操作。
+- [0x110b0](functions/0x110b0.c) 实现 directfb\_tslib\_dtor：处理相关业务逻辑；操作全局量 LAB\_00011010、DAT\_00012b68。
+- [0x110cc](functions/0x110cc.c) 实现 directfb\_tslib\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010f70、DAT\_00012b68。
+- [0x111f4](functions/0x111f4.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct\_thread\_cancel、direct\_thread\_join、direct\_thread\_destroy、ts\_close、direct\_free，读写参数对象字段。
 
 ## 调用线索
 

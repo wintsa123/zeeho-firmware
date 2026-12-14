@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：处理 A2DP 音频数据包：按 RTP 序号/时间戳判断乱序与溢出，抽取 SBC 帧送入 FIFO 并统计欠载/过载。
 // 名称：a2dp_codec_handle_audio_data
 // 地址：0x46838
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc04f66fd 写入 param_1 偏移 0x9c 处的操作。
+// 功能：安装 YAFFS1 tags 兼容驱动回调：在 dev 的 +0x9c/+0xa0/+0xa4/+0xa8 未设置时分别填入写、读、查询块状态与标记坏块函数。
 // 名称：yaffs_tags_compat_install
 // 地址：0xc04f6a64
 // 组件：Linux

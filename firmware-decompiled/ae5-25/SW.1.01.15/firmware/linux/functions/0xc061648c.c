@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、fasync_helper 的调用。
+// 功能：设置/清除 socket 的异步通知：持锁调用 fasync_helper 管理 fasync_list，并按队列是否非空设置 SOCK_FASYNC 标志。
 // 名称：sock_fasync
 // 地址：0xc061648c
 // 组件：Linux

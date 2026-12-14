@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_column_count、sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_column_decltype16：处理相关业务逻辑；调用 sqlite3_column_count、sqlite3_mutex_enter、sqlite3_value_text16、sqlite3_mutex_leave，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_column_decltype16
 // 地址：0x265e0
 // 组件：libsqlite3.so.0.8.6

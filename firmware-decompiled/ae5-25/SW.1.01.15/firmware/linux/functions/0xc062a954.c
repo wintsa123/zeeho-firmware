@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user 的调用。
+// 功能：通用 ethtool 单值读取：调用 get 回调填充 u32 值并连同命令号拷贝给用户（如 get_msglevel）。
 // 名称：ethtool_get_value
 // 地址：0xc062a954
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_aws_allocator、aws_event_stream_streaming_decoder_init 的调用。
+// 功能：重置事件流解码器绑定的消息处理器与解析状态。
 // 名称：ResetEventStreamHandler
 // 地址：0x365dde
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回公私钥对象的签名/密文输出长度
 // 名称：FUN_0047af74
 // 地址：0x47af74
 // 组件：libaws-cpp-sdk-core.so

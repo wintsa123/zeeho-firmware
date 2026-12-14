@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：nfulnl 实例引用计数递减：原子减 inst+8，归零时 call_rcu_bh 延迟调用实例 RCU 释放回调。
 // 名称：instance_put
 // 地址：0xc064c570
 // 组件：Linux

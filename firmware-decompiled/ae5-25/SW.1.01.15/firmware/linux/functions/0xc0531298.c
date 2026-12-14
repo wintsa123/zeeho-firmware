@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kmem_cache_free 的调用。
+// 功能：为 radix 树预分配节点到 per-cpu 预加载池，失败解除预加载
 // 名称：__radix_tree_preload
 // 地址：0xc0531298
 // 组件：Linux

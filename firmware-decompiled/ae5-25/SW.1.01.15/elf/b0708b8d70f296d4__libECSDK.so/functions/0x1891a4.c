@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_StrNCmp 的调用。
+// 功能：实现 IConvName：处理相关业务逻辑；调用 ECSDK_MARKUP::TextEncoding::IConvName、x_StrNCmp，使用字符串 "UTF-16"，根据条件分支处理，包含循环遍历。
 // 名称：IConvName
 // 地址：0x1891a4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_001db9c8 的操作。
+// 功能：实现 EC_KEY_set_default_method：设置、写入或发送数据；操作全局量 DAT_001d7ee0、DAT_001db9c8，根据条件分支处理。
 // 名称：EC_KEY_set_default_method
 // 地址：0xc91d4
 // 组件：libcrypto.so.1.1

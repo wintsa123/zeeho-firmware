@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CurrentDataInfo slot_setItem1_updata 中可见请求重绘。
+// 功能：CurrentDataInfo::slot_setItem1_updata：取参数最高字节作为单位制（unit_metric），与本对象 this+0xac 不同时保存新值、打印日志并调用 QWidget::update 刷新。
 // 名称：slot_setItem1_updata
 // 地址：0x1278c8
 // 组件：libdashclustoractivity.so

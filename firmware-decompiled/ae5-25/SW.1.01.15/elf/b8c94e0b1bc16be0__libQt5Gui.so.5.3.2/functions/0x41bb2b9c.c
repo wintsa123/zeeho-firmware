@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 1。
+// 功能：实现 itemAt：处理相关业务逻辑；调用 QGridLayoutEngine::itemAt，根据条件分支处理，返回处理结果。
 // 名称：itemAt
 // 地址：0x41bb2b9c
 // 组件：libQt5Gui.so.5.3.2

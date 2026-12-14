@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、idr_alloc 的调用。
+// 功能：动态创建 loop 设备：分配 lo 结构、分配 idr 编号、建立 tag set/请求队列/磁盘并注册 loopN 设备。
 // 名称：loop_add
 // 地址：0xc05922e4
 // 组件：Linux

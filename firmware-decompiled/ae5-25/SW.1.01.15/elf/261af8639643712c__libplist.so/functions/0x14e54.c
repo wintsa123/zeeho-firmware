@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_parent、plist_get_node_type 的调用。
+// 功能：实现 plist_array_get_item_index：查询、读取或获取所需数据；调用 plist_get_parent、plist_get_node_type、node_first_child、node_next_sibling，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：plist_array_get_item_index
 // 地址：0x14e54
 // 组件：libplist.so

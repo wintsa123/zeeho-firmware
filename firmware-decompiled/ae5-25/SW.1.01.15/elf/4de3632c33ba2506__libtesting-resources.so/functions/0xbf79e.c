@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::prev 对 string::iterator 的实现：复制迭代器后调用 advance 前进 -param_2 步并返回。
 // 名称：prev<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // 地址：0xbf79e
 // 组件：libtesting-resources.so

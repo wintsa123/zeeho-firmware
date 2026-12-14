@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：发送 RFCOMM 端口配置查询帧（PN 请求），请求对端当前端口参数。
 // 名称：rfcomm_query_port_configuration
 // 地址：0x6cd2c
 // 组件：libbt-ipc.so

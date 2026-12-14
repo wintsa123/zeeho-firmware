@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 configAppleIapNodeName：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleIapNodeName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。
 // 名称：configAppleIapNodeName
 // 地址：0x29eac
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：检查 ECDHE 密钥份额是否与选定椭圆曲线匹配，缺失或不匹配时拒绝发送
 // 名称：FUN_0048bd4c
 // 地址：0x48bd4c
 // 组件：libaws-cpp-sdk-core.so

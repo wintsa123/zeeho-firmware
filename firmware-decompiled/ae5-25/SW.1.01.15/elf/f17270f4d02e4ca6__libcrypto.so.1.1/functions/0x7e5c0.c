@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_clear_flags、BIO_set_flags 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_clear_flags、BIO_set_flags、ERR_put_error，使用字符串 "crypto/bio/bss_bio.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007e5c0
 // 地址：0x7e5c0
 // 组件：libcrypto.so.1.1

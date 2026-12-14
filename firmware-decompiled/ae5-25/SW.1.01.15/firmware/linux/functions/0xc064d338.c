@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_register_match、xt_unregister_match 的调用。
+// 功能：批量注册 xt matches 数组：顺序调用 xt_register_match，失败时逆序回滚并返回错误码。
 // 名称：xt_register_matches
 // 地址：0xc064d338
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __strcasecmp、__assert_fail 的调用。
+// 功能：实现 _nss_files_gethostbyname4_r：中止执行流程或报告断言失败；调用 FUN_00012830、FUN_000124bc、__strcasecmp、__assert_fail、memcpy，使用字符串 "buflen >= bufferend - buffer"，并访问全局量 LAB_000130bc，根据条件分支处理。
 // 名称：_nss_files_gethostbyname4_r
 // 地址：0x12ff8
 // 组件：libnss_files-2.30.so

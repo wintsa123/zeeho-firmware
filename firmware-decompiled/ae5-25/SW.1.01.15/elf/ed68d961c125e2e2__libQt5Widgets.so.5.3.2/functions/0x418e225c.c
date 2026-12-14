@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::internalRedo、QWidgetLineControl::finishChange 的调用。
+// 功能：实现 redo：处理相关业务逻辑；调用 QLineEdit::redo、FUN_418e0a02、QWidgetLineControl::internalRedo、QWidgetLineControl::finishChange，返回处理结果。
 // 名称：redo
 // 地址：0x418e225c
 // 组件：libQt5Widgets.so.5.3.2

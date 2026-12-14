@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_is_ipv4、aws_is_ipv6 的调用。
+// 功能：判断字符串是否可作为 S3 虚拟主机桶名：同时检查 IPv4/IPv6 排除规则；入参 param_1、param_2、param_3，返回单字节标志/状态。
 // 名称：FUN_00552a88
 // 地址：0x552a88
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、s2n_async_pkey_op_set_output 的调用。
+// 功能：TLS 密钥操作完成：校验单次完成、设置输出并交付结果
 // 名称：FUN_004696e4
 // 地址：0x4696e4
 // 组件：libaws-cpp-sdk-core.so

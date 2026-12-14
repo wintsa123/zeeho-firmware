@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：在进程上下文中执行回调：若当前上下文允许睡眠则直接调用，否则用 queue_work_on 匿名工作项异步执行，并把执行结果记录到 work 结构。
 // 名称：execute_in_process_context
 // 地址：0xc042bad4
 // 组件：Linux

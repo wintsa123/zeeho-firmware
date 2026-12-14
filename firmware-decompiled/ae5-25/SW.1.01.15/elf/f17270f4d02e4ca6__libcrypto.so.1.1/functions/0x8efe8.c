@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_GF2m_mod_sqr_arr、BN_CTX_start 的调用。
+// 功能：实现 BN_GF2m_mod_mul_arr：处理相关业务逻辑；调用 BN_GF2m_mod_sqr_arr、BN_CTX_start、BN_CTX_get、FUN_00090cb4、memset，操作全局量 LAB_0008f0fc，根据条件分支处理，包含循环遍历。
 // 名称：BN_GF2m_mod_mul_arr
 // 地址：0x8efe8
 // 组件：libcrypto.so.1.1

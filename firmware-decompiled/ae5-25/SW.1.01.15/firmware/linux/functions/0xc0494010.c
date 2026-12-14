@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_super 的调用。
+// 功能：超级块引用归零后的销毁路径：从全局链表摘除并 destroy_super 释放结构
 // 名称：__put_super.part.0
 // 地址：0xc0494010
 // 组件：Linux

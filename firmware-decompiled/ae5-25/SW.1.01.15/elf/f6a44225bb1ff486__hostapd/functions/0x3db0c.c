@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x88 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033bd0、FUN_00033fae、FUN_0003247e、FUN_0003d608、FUN_0003c574，使用字符串 "starting accounting session %016llX"，并访问全局量 LAB_0003d948_1，根据条件分支处理。
 // 名称：FUN_0003db0c
 // 地址：0x3db0c
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_ip_setsockopt_constprop_0、nf_setsockopt 的调用。
+// 功能：IP setsockopt 入口：本地选项交给 do_ip_setsockopt，失败或未处理的选项再转交 nf_setsockopt。
 // 名称：ip_setsockopt
 // 地址：0xc06591e0
 // 组件：Linux

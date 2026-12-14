@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、irq_get_irq_data 的调用。
+// 功能：在无设备树场景初始化 ARM 架构定时器：申请并设置每 CPU 定时器中断，注册 CPU hotplug 状态，并注册 clocksource、timecounter 和 sched_clock 回调。
 // 名称：arch_timer_init_no_dt
 // 地址：0xc07ed4e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置连接目标服务器名称（SNI）并复制主机名
 // 名称：s2n_set_server_name
 // 地址：0x4a2b24
 // 组件：libaws-cpp-sdk-core.so

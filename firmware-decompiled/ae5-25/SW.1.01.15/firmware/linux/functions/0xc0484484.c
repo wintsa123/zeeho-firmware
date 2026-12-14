@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pmd_error、coprocessor_moveto 的调用。
+// 功能：处理坏 PMD：打印坏 pmd 的警告（printk 包含 pmd 值及进程名等诊断信息），随后清零该 pmd 项（pmd_clear）并刷新，用于检测到 pmd_bad 的路径。
 // 名称：pmd_clear_bad
 // 地址：0xc0484484
 // 组件：Linux

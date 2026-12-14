@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::al…：清理、释放相关资源或注销对象；调用 std::allocator<unsigned char> > >, unsigned char*>、std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_char*>。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>,unsigned_char*>
 // 地址：0x1a3436
 // 组件：libalibabacloud-oss-cpp-sdk.so

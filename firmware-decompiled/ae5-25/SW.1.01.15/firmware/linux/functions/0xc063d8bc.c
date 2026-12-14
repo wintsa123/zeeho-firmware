@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar5 偏移 4 处的操作。
+// 功能：pfifo_fast 入队：若 qdisc 队列长度达到设备 tx_queue_len 则把 skb 挂入丢弃链表、递增丢弃计数并返回 NET_XMIT_DROP；否则按 skb->priority 低 4 位查 priomap 映射到 band，将 skb 追加到该 band 队列、更新活跃位图、qlen 与 backlog 统计，返回 0。
 // 名称：pfifo_fast_enqueue
 // 地址：0xc063d8bc
 // 组件：Linux

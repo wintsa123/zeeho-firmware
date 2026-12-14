@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::capacity 的调用。
+// 功能：std::string 右值拼接重载：按容量选择 insert 或 append 第二参数并移动构造返回。
 // 名称：operator+
 // 地址：0xbe206
 // 组件：libtesting-resources.so

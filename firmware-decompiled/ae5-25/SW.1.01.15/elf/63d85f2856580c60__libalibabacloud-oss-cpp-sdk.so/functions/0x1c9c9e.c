@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __destroy<AlibabaCloud::OSS::Json::PathArgument_const**>。
 // 名称：FUN_001c9c9e
 // 地址：0x1c9c9e
 // 组件：libalibabacloud-oss-cpp-sdk.so

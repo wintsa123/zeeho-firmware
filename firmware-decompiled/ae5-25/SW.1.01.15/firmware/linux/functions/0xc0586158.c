@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node 的调用。
+// 功能：初始化类设备迭代器：绑定 class_private+0x4c 设备链表，可从指定设备的 class 节点开始并保存过滤值。
 // 名称：class_dev_iter_init
 // 地址：0xc0586158
 // 组件：Linux

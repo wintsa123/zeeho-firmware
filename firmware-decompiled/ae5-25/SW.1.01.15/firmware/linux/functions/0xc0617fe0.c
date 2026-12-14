@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_slow_inc 的调用。
+// 功能：为 socket 打开内存分配保留标志：置 SOCK_MEMALLOC 相关位并递增内存分配 reserve 的 static key。
 // 名称：sk_set_memalloc
 // 地址：0xc0617fe0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 AttachComments：处理相关业务逻辑；调用 google::protobuf::compiler::Parser::LocationRecorder::AttachComments、internal::LogMessage::LogMessage、has_leading_comments、internal::LogMessage::~LogMessage、has_trailing_comments，使用字符串 "google/protobuf/compiler/parser.cc"，根据条件分…
 // 名称：AttachComments
 // 地址：0x9992c
 // 组件：libprotobuf.so.8.0.0

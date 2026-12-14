@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读取串口 modem 状态线：加锁取端口并调用驱动 tiocmget 回调返回 TIOCM_* 位。
 // 名称：uart_tiocmget
 // 地址：0xc056437c
 // 组件：Linux

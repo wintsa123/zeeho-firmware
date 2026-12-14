@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshBleTirePressure、refreshBleTireTemperature 的调用。
+// 功能：前轮蓝牙胎压数据更新：刷新前轮胎压/温度与学习状态，配置允许且数据变化时发送前轮信息信号。
 // 名称：FW_getBleTireFront
 // 地址：0x6beb0
 // 组件：libcfeasyconnect.so

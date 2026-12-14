@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_00191074。
+// 功能：实现 EnableRequest：初始化、分配或创建对象并建立所需关联；调用 AlibabaCloud::OSS::OssClient::EnableRequest、FUN_0017cf3a、FUN_00191074，返回处理结果。
 // 名称：EnableRequest
 // 地址：0x172922
 // 组件：libalibabacloud-oss-cpp-sdk.so

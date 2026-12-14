@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调整 HTTP/2 连接级流控窗口：断言后调用 vtable 槽 +0x48。
 // 名称：aws_http2_connection_update_window
 // 地址：0x4228f0
 // 组件：libaws-cpp-sdk-core.so

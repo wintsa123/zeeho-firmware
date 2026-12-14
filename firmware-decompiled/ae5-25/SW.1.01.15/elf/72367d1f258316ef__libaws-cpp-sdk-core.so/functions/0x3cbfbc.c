@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把源迭代器区间（元素 std::string）逐元素拷贝构造到 std::string* 指向的未初始化目标存储（uninitialized_copy），返回目标末指针。
 // 名称：uninitialized_copy<std::__cxx11::string_const*,std::__cxx11::string*>
 // 地址：0x3cbfbc
 // 组件：libaws-cpp-sdk-core.so

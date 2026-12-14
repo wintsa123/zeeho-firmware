@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tg_set_cfs_bandwidth 的调用。
+// 功能：设置 cgroup CFS 带宽配额：将 quota 参数换算为微秒后调用 tg_set_cfs_bandwidth，同时应用该任务组的 quota 与 period 配置。
 // 名称：tg_set_cfs_quota
 // 地址：0xc0435804
 // 组件：Linux

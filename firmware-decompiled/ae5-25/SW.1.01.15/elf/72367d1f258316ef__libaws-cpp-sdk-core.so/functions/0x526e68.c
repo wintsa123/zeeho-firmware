@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 是否密码套件 valid 用于 auth；入参 param_1、param_2，主要调用 FUN_00526d60，并写入 p2+0x10 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00526e68
 // 地址：0x526e68
 // 组件：libaws-cpp-sdk-core.so

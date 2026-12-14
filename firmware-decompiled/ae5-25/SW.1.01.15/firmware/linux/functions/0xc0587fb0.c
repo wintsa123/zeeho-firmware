@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_print_to_pagebuf 的调用。
+// 功能：导出 CPU core_siblings 位图（十六进制），反映同核/封装内 CPU 掩码。
 // 名称：core_siblings_show
 // 地址：0xc0587fb0
 // 组件：Linux

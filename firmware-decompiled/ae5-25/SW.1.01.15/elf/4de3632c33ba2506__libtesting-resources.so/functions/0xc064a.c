@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：unordered_set<string>::count：委托 _Hashtable::count 返回集合中该字符串的个数。
 // 名称：count
 // 地址：0xc064a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_dev_info_add_list），调用 kmem_cache_alloc。
+// 功能：为指定键新建 devinfo 列表并挂到全局链表，键已存在则返回 -EEXIST，分配失败返回 -ENOMEM。
 // 名称：scsi_dev_info_add_list
 // 地址：0xc059e5ec
 // 组件：Linux

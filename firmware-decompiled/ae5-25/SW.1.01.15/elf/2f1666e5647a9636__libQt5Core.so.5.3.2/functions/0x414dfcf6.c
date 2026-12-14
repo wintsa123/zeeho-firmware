@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEventLoop::QEventLoop、QEventLoop::exec 的调用。
+// 功能：实现 exec：处理相关业务逻辑；调用 QThread::exec、FUN_414de02c、FUN_414df644、QEventLoop::QEventLoop、QEventLoop::exec，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：exec
 // 地址：0x414dfcf6
 // 组件：libQt5Core.so.5.3.2

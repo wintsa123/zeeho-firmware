@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d10d20、FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10d20、FUN_ram_02e6869e、PE_ES_Ctrl_Seek、FUN_ram_02dcc430、FUN_ram_02dcc3be，使用字符串 "PE_ES_Ctrl_Seek (target_time:%lld -> %lld) "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dcd638
 // 地址：0x2dcd638
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：构造网络命名空间级 IPv6 devconf 的 RTM_NEWNETCONF 消息，将各配置项逐一用 nla_put 填入 skb。
 // 名称：inet6_netconf_fill_devconf.constprop.0
 // 地址：0xc069e954
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：ERTM 监视定时器回调：检查当前帧重传次数是否达到上限，未超限时重设发送状态与定时器，超限时标记信道异常并触发状态机。
 // 名称：FUN_0005f6e8
 // 地址：0x5f6e8
 // 组件：libbt-ipc.so

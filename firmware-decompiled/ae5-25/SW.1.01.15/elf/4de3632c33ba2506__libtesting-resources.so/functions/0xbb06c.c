@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 failed_test_count、ad_hoc_test_result 的调用。
+// 功能：判断测试套件是否失败（存在失败测试或 ad-hoc 测试失败）。
 // 名称：Failed
 // 地址：0xbb06c
 // 组件：libtesting-resources.so

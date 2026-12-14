@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的归还路径（scsi_disk_put），调用 mutex_lock、put_device、scsi_device_put。
+// 功能：释放 scsi_disk 引用：持全局锁减少磁盘设备引用并释放其 sdev 引用。
 // 名称：scsi_disk_put
 // 地址：0xc05a07d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：QStringList 的 QSharedPointer 删除器：析构 QList<QString> 并释放其 4 字节对象。
 // 名称：deleter
 // 地址：0x656c6
 // 组件：libsetupviews.so.1.0.0

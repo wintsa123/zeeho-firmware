@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir 的调用。
+// 功能：初始化 HID debugfs 根目录，作为后续 HID 设备调试文件的父目录。
 // 名称：hid_debug_init
 // 地址：0xc060c4e4
 // 组件：Linux

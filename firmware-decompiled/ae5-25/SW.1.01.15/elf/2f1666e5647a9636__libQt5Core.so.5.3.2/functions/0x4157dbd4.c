@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode 的调用。
+// 功能：实现 itemsAboutToBeMoved：处理相关业务逻辑；调用 QAbstractItemModelPrivate::itemsAboutToBeMoved、QHashData::firstNode、FUN_4157fc28、FUN_41580724、FUN_41580324，操作全局量 LAB_4157dcec、LAB_4157dc64，根据条件分支处理，包含循环遍历。
 // 名称：itemsAboutToBeMoved
 // 地址：0x4157dbd4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、cJSON_AS4CPP_CreateNumber 的调用。
+// 功能：JsonValue::AsDouble：把 JsonValue 重建为双精度 cJSON 数值节点。
 // 名称：AsDouble
 // 地址：0x368c74
 // 组件：libaws-cpp-sdk-core.so

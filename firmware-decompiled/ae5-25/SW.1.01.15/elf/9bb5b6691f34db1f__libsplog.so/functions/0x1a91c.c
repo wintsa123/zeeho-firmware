@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：实现 formatFromString：转换、编码或序列化数据；调用 splog::LogService::formatFromString、strncmp，使用字符串 "brief"，根据条件分支处理，返回处理结果。
 // 名称：formatFromString
 // 地址：0x1a91c
 // 组件：libsplog.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpio_in 的调用。
+// 功能：读取 GPIO 输入值的外层接口：调用 gpio_in 读取引脚电平并返回其输出参数，gpio_in 出错时返回 -EINVAL。
 // 名称：gpio_in_val
 // 地址：0xc05486dc
 // 组件：Linux

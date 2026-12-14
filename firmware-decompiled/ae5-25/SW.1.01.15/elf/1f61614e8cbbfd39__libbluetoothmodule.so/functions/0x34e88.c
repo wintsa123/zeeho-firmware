@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、getPairedDevice 的调用。
+// 功能：蓝牙连接状态变化槽：当 profile 类型与连接状态均为 0/2 组合时，调用 getPairedDevice(this) 刷新配对设备列表。
 // 名称：btConnectStatesChangeSlot
 // 地址：0x34e88
 // 组件：libbluetoothmodule.so

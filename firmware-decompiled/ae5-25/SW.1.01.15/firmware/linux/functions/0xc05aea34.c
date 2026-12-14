@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read_page_hwecc），调用 mtd_ooblayout_get_eccbytes、nand_check_erased_ecc_chunk。
+// 功能：硬件 ECC 整页读：读取主区与 OOB，逐段取出 ECC 调用芯片纠正回调，并识别擦除页。
 // 名称：nand_read_page_hwecc
 // 地址：0xc05aea34
 // 组件：Linux

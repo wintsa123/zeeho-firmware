@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x80800021 写入 iVar10 偏移 0x70 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3c916、FUN_ram_02e3ec8c、FUN_ram_02e6869e、FUN_ram_02e40c8e、FUN_ram_02e3bf52，使用字符串 "[Disp][%s:%d] Invalid vpp module id: %d "，并访问全局量 LAB_ram_02e3f150，根据条件分支处理。
 // 名称：FUN_ram_02e3f010
 // 地址：0x2e3f010
 // 组件：eCos

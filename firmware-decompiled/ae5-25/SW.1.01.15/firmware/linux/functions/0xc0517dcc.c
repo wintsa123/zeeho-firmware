@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_disassociate_task、kfree 的调用。
+// 功能：释放 bio 结构：无 bioset 时直接 kfree；有 bioset 时先按池索引释放 bvec 数组，再把 bio 头部归还对应 mempool。
 // 名称：bio_free
 // 地址：0xc0517dcc
 // 组件：Linux

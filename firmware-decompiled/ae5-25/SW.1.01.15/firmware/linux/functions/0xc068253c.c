@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_common_sendmsg、mmiocpy 的调用。
+// 功能：IPv4 ping sendmsg：解析目的地址与IP控制消息，构造ICMP echo头并计算校验和，查路由后经ip_append_data/ip_push_pending_frames发送，维护ICMP统计。
 // 名称：ping_v4_sendmsg
 // 地址：0xc068253c
 // 组件：Linux

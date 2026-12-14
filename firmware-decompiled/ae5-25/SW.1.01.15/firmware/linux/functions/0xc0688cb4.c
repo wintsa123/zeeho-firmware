@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：填充xfrm4路由dst：设置rtable的rt_gateway、源地址、rt_type与路径MTU等字段，标记xfrm dst类型。
 // 名称：xfrm4_fill_dst
 // 地址：0xc0688cb4
 // 组件：Linux

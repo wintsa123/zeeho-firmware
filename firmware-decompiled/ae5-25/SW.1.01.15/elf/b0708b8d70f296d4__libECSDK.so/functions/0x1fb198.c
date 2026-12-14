@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_start 的调用。
+// 功能：实现 BN_exp：处理相关业务逻辑；调用 ERR_put_error、BN_CTX_start、BN_CTX_get、BN_copy、BN_num_bits，使用字符串 "bn_exp.c"，并访问全局量 LAB_001fb1f4，根据条件分支处理。
 // 名称：BN_exp
 // 地址：0x1fb198
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_sync_bhs、fat_mirror_bhs 的调用。
+// 功能：写入 FAT 表项并同步：fat_ent_put 标记脏，fat_sync_bhs 写回，fat_mirror_bhs 复制到其他 FAT 副本。
 // 名称：fat_ent_write
 // 地址：0xc04d8a0c
 // 组件：Linux

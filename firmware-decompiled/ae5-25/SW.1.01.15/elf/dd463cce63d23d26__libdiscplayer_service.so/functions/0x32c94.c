@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 DVD_Initialize：初始化、分配或创建对象并建立所需关联；调用 BpDiscPlayer::DVD_Initialize、android::Parcel::Parcel、__android_log_print、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "DiscPlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：DVD_Initialize
 // 地址：0x32c94
 // 组件：libdiscplayer_service.so

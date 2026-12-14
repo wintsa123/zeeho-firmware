@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QRegExp::QRegExp、FUN_415540a0、QRegExp::~QRegExp，操作全局量 LAB_4155426a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41554248
 // 地址：0x41554248
 // 组件：libQt5Core.so.5.3.2

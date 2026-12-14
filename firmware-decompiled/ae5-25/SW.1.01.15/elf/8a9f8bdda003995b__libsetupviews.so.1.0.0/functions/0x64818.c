@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit、QString::QString 的调用。
+// 功能：全局静态初始化：零初始化 gbSetupMenu(QSharedPointer<SetupMenu>) 与 gbDisableList(QSharedPointer<QStringList>)，构造 "system.disableList" 的 QString，并为三者注册 atexit 析构。
 // 名称：entry
 // 地址：0x64818
 // 组件：libsetupviews.so.1.0.0

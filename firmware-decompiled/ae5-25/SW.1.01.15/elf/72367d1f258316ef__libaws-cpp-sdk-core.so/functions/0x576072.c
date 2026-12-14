@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemFromArray、cJSON_Delete 的调用。
+// 功能：从 cJSON 数组按索引删除节点：先摘除，再调用 cJSON_Delete 释放
 // 名称：cJSON_DeleteItemFromArray
 // 地址：0x576072
 // 组件：libaws-cpp-sdk-core.so

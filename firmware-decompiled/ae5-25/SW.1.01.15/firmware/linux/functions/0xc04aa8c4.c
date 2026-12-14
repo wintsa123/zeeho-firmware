@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __generic_file_fsync、blkdev_issue_flush 的调用。
+// 功能：通用文件 fsync 包装：调用 __generic_file_fsync 完成页/元数据写回，成功后再对其底层块设备调用 blkdev_issue_flush 刷写设备缓存。
 // 名称：generic_file_fsync
 // 地址：0xc04aa8c4
 // 组件：Linux

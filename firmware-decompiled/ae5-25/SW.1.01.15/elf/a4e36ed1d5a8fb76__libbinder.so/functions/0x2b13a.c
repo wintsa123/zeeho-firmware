@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 continueWrite 的调用。
+// 功能：实现 growData：处理相关业务逻辑；调用 android::Parcel::growData、continueWrite，根据条件分支处理，返回处理结果。
 // 名称：growData
 // 地址：0x2b13a
 // 组件：libbinder.so

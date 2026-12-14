@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、std::__cxx11::string::c_str 的调用。
+// 功能：AssertionResult::message 访问器：返回内部错误消息字符串的 C 指针，没有消息时返回空串。
 // 名称：message
 // 地址：0x9e3fc
 // 组件：libtesting-resources.so

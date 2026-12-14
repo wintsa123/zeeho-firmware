@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：实现 _M_construct_node<std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3E…：处理相关业务逻辑；调用 Aws::Utils::Cache<std::__cxx11::string, Aws::S3::S3ExpressIdentity>::Value>、Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>:…
 // 名称：_M_construct_node<std::__cxx11::string_const&,Aws::Utils::Cache<std::__cxx11::string,Aws::S3::S3ExpressIdentity>::Value>
 // 地址：0x2fe6c0
 // 组件：libaws-cpp-sdk-s3.so

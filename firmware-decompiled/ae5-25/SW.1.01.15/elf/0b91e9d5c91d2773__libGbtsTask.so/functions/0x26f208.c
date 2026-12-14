@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 MCB_GetPhandleFromFixedCid：查询、读取或获取所需数据；调用 block，包含循环遍历。
 // 名称：MCB_GetPhandleFromFixedCid
 // 地址：0x26f208
 // 组件：libGbtsTask.so

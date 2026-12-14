@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：filesystems_proc_show：/proc/filesystems 的显示回调：遍历全局 file_systems 链表，未置 FS_REQUIRES_DEV 的类型前加“nodev”，用 seq_printf 输出“%s\t%s\n”。
 // 名称：filesystems_proc_show
 // 地址：0xc04a4d60
 // 组件：Linux

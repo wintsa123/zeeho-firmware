@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilFreeConfigReq、CsrBtAvrcpSdpGenerateServiceRecord 的调用。
+// 功能：实现 CsrBtAvrcpSdpRegisterSR：初始化、分配或创建对象并建立所需关联；调用 CsrBtAvrcpUtilFreeConfigReq、CsrBtAvrcpSdpGenerateServiceRecord、CsrBtCmSdsRegisterReqExtSend、CsrBtAvrcpUtilFreeRoleDetails、__stack_chk_fail，操作全局量 LAB_0016cd22，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpSdpRegisterSR
 // 地址：0x16cccc
 // 组件：libGbtsTask.so

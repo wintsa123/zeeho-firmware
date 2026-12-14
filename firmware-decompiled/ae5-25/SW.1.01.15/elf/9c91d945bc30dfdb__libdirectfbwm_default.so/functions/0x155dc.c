@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_window_post_event 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_window_post_event、FUN_000140b0、FUN_000154f0，读写参数对象字段。
 // 名称：FUN_000155dc
 // 地址：0x155dc
 // 组件：libdirectfbwm_default.so

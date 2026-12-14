@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_00054886、FUN_000548e4，使用字符串 "Device Discoverability Request TX callback: s…"，根据条件分支处理。
 // 名称：FUN_00060950
 // 地址：0x60950
 // 组件：wpa_supplicant

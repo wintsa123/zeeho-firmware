@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlError::nativeErrorCode、QSqlError::driverText 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_000209cc、QSqlError、QSqlError::nativeErrorCode、FUN_00020926，使用字符串 "QSqlError("，并访问全局量 DAT_0002b673，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x23032
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、dfb_palette_search 的调用。
+// 功能：实现 dfb_state_set_color_or_index：设置、写入或发送数据；调用 __aeabi_uidivmod、dfb_palette_search，操作全局量 LAB_0005711a、LAB_00057124，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_state_set_color_or_index
 // 地址：0x570ac
 // 组件：libdirectfb-1.6.so.0.3.0

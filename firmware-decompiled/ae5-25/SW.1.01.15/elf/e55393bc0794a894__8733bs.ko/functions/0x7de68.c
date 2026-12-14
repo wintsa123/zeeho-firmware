@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_is_bw_support、rtw_ht_use_default_setting 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 hal_is_bw_support、rtw_ht_use_default_setting、printk、warn_slowpath_null、rtw_ht_mcs_rate，使用字符串 "%s%sRTW: [warning] rf_type %d is not expected…"，并访问全局量 LAB_0007ded8，按多分支选择处理路径。
 // 名称：FUN_0007de68
 // 地址：0x7de68
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bvec_free_part_0、mempool_free 的调用。
+// 功能：释放 bio 的 bvec 数组：向量数无效时触发陷阱，向量数达到最大值 6 的使用 bioset 的 mempool，其余按编号索引导向对应 kmem_cache_free。
 // 名称：bvec_free
 // 地址：0xc0517ac8
 // 组件：Linux

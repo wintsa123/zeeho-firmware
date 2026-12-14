@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 attlib_execute_write_req：解析输入并执行相应处理流程；调用 CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：attlib_execute_write_req
 // 地址：0x2867dc
 // 组件：libGbtsTask.so

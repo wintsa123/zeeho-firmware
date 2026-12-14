@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x4c8 处的操作。
+// 功能：撤销一次拥塞窗口缩减：恢复之前保存的 snd_cwnd/ssthresh 并按当前状态修正快速重传计数。
 // 名称：tcp_undo_cwnd_reduction
 // 地址：0xc065f6dc
 // 组件：Linux

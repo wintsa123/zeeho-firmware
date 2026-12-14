@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_setPairMode：设置、写入或发送数据；调用 spbt::SPBlueToothImpl::BTSrv_setPairMode、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_setPairMode"，并访问全局量 LAB_00032e30，根据条件分支处理。
 // 名称：BTSrv_setPairMode
 // 地址：0x32db0
 // 组件：libspbluetooth.so

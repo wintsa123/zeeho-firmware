@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：直接重新下载电话本并固定条数上限 500：发送 AT+PBDOWN=<0/1>,500 并返回失败标志。
 // 名称：BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly
 // 地址：0x36f7c
 // 组件：libbt-ipc.so

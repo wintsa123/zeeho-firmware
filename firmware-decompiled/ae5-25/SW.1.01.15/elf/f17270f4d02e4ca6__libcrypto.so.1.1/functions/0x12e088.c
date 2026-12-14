@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 PKCS7_add_signer：设置、写入或发送数据；调用 OBJ_obj2nid、ERR_put_error、OPENSSL_sk_num、X509_ALGOR_new、ASN1_TYPE_new，使用字符串 "crypto/pkcs7/pk7_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：PKCS7_add_signer
 // 地址：0x12e088
 // 组件：libcrypto.so.1.1

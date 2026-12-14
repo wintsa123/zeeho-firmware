@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_prog_alloc、CARRY4 的调用。
+// 功能：从用户态读取并准备过滤器（__get_filter）：校验 sock_fprog 长度，分配 bpf_prog，拷贝 sock_filter 指令、保存原始副本并调用 bpf_prepare_filter，失败回滚。
 // 名称：__get_filter
 // 地址：0xc0638344
 // 组件：Linux

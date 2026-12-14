@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drop_nlink、simple_unlink 的调用。
+// 功能：删除目录：内联扫描子项链表判断目录是否为空，发现有效子项返回 -ENOTEMPTY(0xffffffd9)；否则先 drop_nlink 被删目录 inode，再 simple_unlink 解除父目录项，最后 drop_nlink 父目录 inode 并返回 0。
 // 名称：simple_rmdir
 // 地址：0xc04aaa58
 // 组件：Linux

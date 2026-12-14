@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_serial_port、strcpy 的调用。
+// 功能：实现 CsrBtAppTransportSetDefault：设置、写入或发送数据；调用 ap_get_serial_port、__stack_chk_fail、strcpy，按多分支选择处理路径。
 // 名称：CsrBtAppTransportSetDefault
 // 地址：0x14012c
 // 组件：libGbtsTask.so

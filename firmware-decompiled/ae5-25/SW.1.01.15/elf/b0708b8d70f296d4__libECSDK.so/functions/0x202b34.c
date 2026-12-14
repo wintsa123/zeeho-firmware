@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EC_KEY_get0_group 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_new、EC_KEY_get0_group、EC_GROUP_get_order、BN_num_bits、BN_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00202b34
 // 地址：0x202b34
 // 组件：libECSDK.so

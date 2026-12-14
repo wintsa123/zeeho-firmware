@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_write、regmap_write 的调用。
+// 功能：批量写寄存器：按宽度拆分输入值，逐寄存器写或打包成 raw 写，含分配失败报错。
 // 名称：regmap_bulk_write
 // 地址：0xc058e174
 // 组件：Linux

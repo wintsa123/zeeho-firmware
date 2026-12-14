@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：返回键长按处理：置长按标志；无故障弹窗时走虚表 +0xf4，否则关闭故障点击状态并清 persist.sys.customdialog。
 // 名称：button_long_click_re
 // 地址：0x6b0e8
 // 组件：libcfeasyconnect.so

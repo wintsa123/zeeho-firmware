@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：静态初始化 Profile/SsoSession 属性访问器表：注册 region、sso_start_url、sso_region、sso_account_id、sso_role_name 等键的 getter/setter std::function。
 // 名称：FUN_003a30d8
 // 地址：0x3a30d8
 // 组件：libaws-cpp-sdk-core.so

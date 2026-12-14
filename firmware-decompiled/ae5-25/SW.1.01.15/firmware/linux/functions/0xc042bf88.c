@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：工作队列执行单个 work：从 pwq 取工作并清除 pending，切换 worker 状态后调用 work->func 执行，记录耗时、处理 flush 完成量并回收 pwq 引用。
 // 名称：process_one_work
 // 地址：0xc042bf88
 // 组件：Linux

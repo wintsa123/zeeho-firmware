@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetInventoryFormatForName：转换、编码或序列化数据；调用 Aws::S3::Model::InventoryFormatMapper::GetInventoryFormatForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflow…
 // 名称：GetInventoryFormatForName
 // 地址：0x1f50c4
 // 组件：libaws-cpp-sdk-s3.so

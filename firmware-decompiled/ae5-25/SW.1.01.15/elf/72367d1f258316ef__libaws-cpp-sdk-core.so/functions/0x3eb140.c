@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_check_length、size 的调用。
+// 功能：替换 JSON 键字符串中指定区间：basic_string::_M_replace，先将原串尾部 memmove 到新偏移，再拷贝插入字符并更新长度，必要时扩容。
 // 名称：_M_replace
 // 地址：0x3eb140
 // 组件：libaws-cpp-sdk-core.so

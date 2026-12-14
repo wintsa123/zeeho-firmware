@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 BIO_vfree：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、CRYPTO_free_ex_data、CRYPTO_THREAD_lock_free，操作全局量 LAB_0007cdd8、LAB_0007ce0c，根据条件分支处理，包含循环遍历。
 // 名称：BIO_vfree
 // 地址：0x7ce3c
 // 组件：libcrypto.so.1.1

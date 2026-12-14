@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMemDup、DM_SendMessage 的调用。
+// 功能：实现 dm_sm_handle_register_outgoing_req：初始化、分配或创建对象并建立所需关联；调用 FUN_002686cc、CsrMemDup、__stack_chk_fail、DM_SendMessage，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_register_outgoing_req
 // 地址：0x2687fc
 // 组件：libGbtsTask.so

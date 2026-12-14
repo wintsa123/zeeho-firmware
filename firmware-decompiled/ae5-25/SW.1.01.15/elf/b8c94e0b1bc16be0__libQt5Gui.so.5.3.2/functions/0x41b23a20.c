@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QVariant::userType 的调用。
+// 功能：实现 colorProperty：处理相关业务逻辑；调用 QTextFormat::colorProperty、QColor::invalidate、FUN_41b24c70、QVariant::userType、FUN_41b257e2，根据条件分支处理，返回处理结果。
 // 名称：colorProperty
 // 地址：0x41b23a20
 // 组件：libQt5Gui.so.5.3.2

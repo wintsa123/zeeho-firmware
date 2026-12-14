@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 galStretchBlitDstNoAlpha、gco2D_SetSource 的调用。
+// 功能：实现 _FillRectangles：处理相关业务逻辑；调用 galStretchBlitDstNoAlpha、gco2D_SetSource、gco2D_SetStretchFactors、gco2D_StretchBlit、gco2D_Clear，根据条件分支处理，读写参数对象字段。
 // 名称：_FillRectangles
 // 地址：0x12a9c
 // 组件：libdirectfb_gal.so

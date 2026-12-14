@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、nla_put 的调用。
+// 功能：构造 RTM_NEWRULE 类型的 netlink 规则消息：校验 skb 空间，填充 nlmsg 头与 FRA 属性（优先级、表、src/dst、iifname/oifname、mark/mask、goto 等），调用操作集 fill 回调并回填消息长度，空间不足返回 -EMSGSIZE。
 // 名称：fib_nl_fill_rule
 // 地址：0xc063c140
 // 组件：Linux

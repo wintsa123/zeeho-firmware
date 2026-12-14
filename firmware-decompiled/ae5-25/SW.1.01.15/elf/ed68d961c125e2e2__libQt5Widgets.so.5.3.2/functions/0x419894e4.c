@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::start 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_419894b0、QElapsedTimer::start。
 // 名称：FUN_419894e4
 // 地址：0x419894e4
 // 组件：libQt5Widgets.so.5.3.2

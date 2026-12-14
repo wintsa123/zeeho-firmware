@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00038dd6、FUN_000337a0、d、pair，使用字符串 "Channel %d is not allowed as primary"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00038de6
 // 地址：0x38de6
 // 组件：hostapd

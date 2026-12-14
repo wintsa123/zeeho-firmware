@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00045b44、FUN_00020a34、FUN_0003feae、FUN_00083afc、FUN_00083b24，使用字符串 "WPA: Key negotiation completed with %02x:%02x…"，并访问全局量 DAT_0003feab，根据条件分支处理。
 // 名称：FUN_000407b8
 // 地址：0x407b8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、比较两个字符串的操作。
+// 功能：实现 sqlite3_uri_parameter：处理相关业务逻辑；调用 strlen、strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sqlite3_uri_parameter
 // 地址：0x1b794
 // 组件：libsqlite3.so.0.8.6

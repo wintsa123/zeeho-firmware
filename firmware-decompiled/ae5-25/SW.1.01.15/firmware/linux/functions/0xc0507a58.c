@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、scatterwalk_copychunks 的调用。
+// 功能：结束 blkcipher walk 当前段：把处理结果回写到 scatterlist，更新偏移与剩余字节，释放临时页并启动下一段。
 // 名称：blkcipher_walk_done
 // 地址：0xc0507a58
 // 组件：Linux

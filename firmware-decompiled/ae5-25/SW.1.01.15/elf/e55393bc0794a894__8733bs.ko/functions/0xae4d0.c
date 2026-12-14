@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _halrf_tssi_set_powerlevel_8733b、phy_check_under_survey_ch 的调用。
+// 功能：实现 rtl8733b_set_tx_power_level：设置、写入或发送数据；调用 _halrf_tssi_set_powerlevel_8733b、phy_check_under_survey_ch、phy_set_tx_power_index_by_rate_section，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtl8733b_set_tx_power_level
 // 地址：0xae4d0
 // 组件：8733bs.ko

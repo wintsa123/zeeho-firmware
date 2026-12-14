@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_do_del_adapter 的调用。
+// 功能：适配器移除回调：对设备容器执行 i2c_do_del_adapter 清理该适配器上所有客户端。
 // 名称：__process_removed_adapter
 // 地址：0xc05eb9a0
 // 组件：Linux

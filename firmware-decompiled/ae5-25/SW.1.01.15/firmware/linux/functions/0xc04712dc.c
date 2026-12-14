@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_get_inode、simple_acl_create 的调用。
+// 功能：创建 shmem 临时文件：调用 shmem_get_inode 获取 inode，创建 ACL 后 d_tmpfile 实例化。
 // 名称：shmem_tmpfile
 // 地址：0xc04712dc
 // 组件：Linux

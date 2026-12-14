@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 number 的调用。
+// 功能：位图字符串转换：按十六进制/位模式输出 bitmap 内容
 // 名称：bitmap_string.constprop.0
 // 地址：0xc0535aa4
 // 组件：Linux

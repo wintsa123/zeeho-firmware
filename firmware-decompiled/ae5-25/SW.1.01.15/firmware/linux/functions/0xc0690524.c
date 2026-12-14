@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、synchronize_sched 的调用。
+// 功能：注销 xfrm 输入操作表：清空槽位并用 synchronize_sched 等待读者。
 // 名称：xfrm_input_unregister_afinfo
 // 地址：0xc0690524
 // 组件：Linux

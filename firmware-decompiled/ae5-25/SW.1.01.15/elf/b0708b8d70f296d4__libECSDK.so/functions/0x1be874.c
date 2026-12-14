@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 localtime_r、BIO_snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 memset、localtime_r、BIO_snprintf、strlen、CRYPTO_THREADID_hash，使用字符串 "[%02d:%02d:%02d]"，并访问全局量 DAT_00372738，根据条件分支处理。
 // 名称：FUN_001be874
 // 地址：0x1be874
 // 组件：libECSDK.so

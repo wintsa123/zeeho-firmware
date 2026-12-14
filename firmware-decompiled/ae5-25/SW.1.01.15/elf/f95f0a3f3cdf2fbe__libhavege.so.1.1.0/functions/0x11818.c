@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 havege_ndread 的调用。
+// 功能：实现 havege_rng：处理相关业务逻辑；调用 havege_ndread，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：havege_rng
 // 地址：0x11818
 // 组件：libhavege.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：断开指定地址设备的 HFP 连接。
 // 名称：disconnectHFP
 // 地址：0x1ab48
 // 组件：libbt936module.so

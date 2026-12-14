@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_ascii_tolower、g_main_loop_quit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_ascii_tolower、g_main_loop_quit、FUN_0000c9b4、strcmp、FUN_0000c274，使用字符串 "\x1b[C"，并访问全局量 DAT_000193f0，按多分支选择处理路径。
 // 名称：FUN_0000cdd0
 // 地址：0xcdd0
 // 组件：gst-play-1.0

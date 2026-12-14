@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：文件预分配系统调用实现 vfs_fallocate：校验 mode/offset/len 合法性与组合约束，加 sb 写锁，检查权限与 immutable/append，调用 f_op->fallocate 或通过其他路径扩展，之后 fsnotify 通知并解锁
 // 名称：vfs_fallocate
 // 地址：0xc0490678
 // 组件：Linux

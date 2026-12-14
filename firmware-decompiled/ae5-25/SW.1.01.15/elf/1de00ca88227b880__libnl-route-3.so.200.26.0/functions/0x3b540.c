@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 == 1。
+// 功能：实现 rtnl_link_vf_set_rate：设置、写入或发送数据；根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_vf_set_rate
 // 地址：0x3b540
 // 组件：libnl-route-3.so.200.26.0

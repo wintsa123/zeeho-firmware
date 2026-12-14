@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 CDDA_RemoveTrackFromChkBxList：清理、释放相关资源或注销对象；调用 BpDiscPlayer::CDDA_RemoveTrackFromChkBxList、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer…
 // 名称：CDDA_RemoveTrackFromChkBxList
 // 地址：0x30d44
 // 组件：libdiscplayer_service.so

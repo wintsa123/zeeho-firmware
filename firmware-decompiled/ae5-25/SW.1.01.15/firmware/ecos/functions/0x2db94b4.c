@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar4 与掩码 0xfffffffb 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02e1ca3c、FUN_ram_02e1cb06、FUN_ram_02dc920a、FUN_ram_02dc7a50、FUN_ram_02dc91da，使用字符串 "PE_FILE_ChangeSubStream_"，并访问全局量 LAB_ram_02db957e，根据条件分支处理。
 // 名称：FUN_ram_02db94b4
 // 地址：0x2db94b4
 // 组件：eCos

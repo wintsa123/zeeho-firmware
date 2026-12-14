@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_free、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00040d5c、av_frame_free、av_log、abort、av_rescale_q，使用字符串 "Assertion %s failed at %s:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003e034
 // 地址：0x3e034
 // 组件：libavfilter.so.5.2.103

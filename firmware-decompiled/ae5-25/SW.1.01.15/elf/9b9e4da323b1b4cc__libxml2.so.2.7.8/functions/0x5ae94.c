@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fputs、fputc、fprintf、xmlXPathDebugDumpObject、s，使用字符串 "Step is NULL "，并访问全局量 LAB_0005af28，按多分支选择处理路径。
 // 名称：FUN_0005ae94
 // 地址：0x5ae94
 // 组件：libxml2.so.2.7.8

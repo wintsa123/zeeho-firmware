@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathNumberFunction 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathErr、xmlXPathNumberFunction、NAN、ABS、FUN_00066954，操作全局量 LAB_0006d836、DAT_000f72a4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006d7c8
 // 地址：0x6d7c8
 // 组件：libxml2.so.2.9.4

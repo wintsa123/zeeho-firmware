@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：DrivingAssistanceSet::slot_setItem4_updata：把 _tStrInfo_SetIt4 的 param_4>>24 写入 DAT_0019f09e 行状态并 UpdateSelectRow。
 // 名称：slot_setItem4_updata
 // 地址：0x13cfb8
 // 组件：libdashclustoractivity.so

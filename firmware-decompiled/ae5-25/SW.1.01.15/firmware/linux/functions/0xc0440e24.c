@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的启用路径（irq_percpu_enable），调用 _set_bit。
+// 功能：在 IRQ 描述符的 per-CPU 使能位图中置位目标 CPU，使能该 CPU 的 per-CPU 中断
 // 名称：irq_percpu_enable
 // 地址：0xc0440e24
 // 组件：Linux

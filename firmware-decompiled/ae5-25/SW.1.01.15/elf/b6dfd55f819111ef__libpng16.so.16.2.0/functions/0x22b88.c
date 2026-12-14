@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free、strlen 的调用。
+// 功能：实现 png_set_sPLT：设置、写入或发送数据；调用 FUN_000182d0、FUN_000175de、png_free、strlen、FUN_0001828c，使用字符串 "too many sPLT chunks"，并访问全局量 LAB_00022bb4，根据条件分支处理。
 // 名称：png_set_sPLT
 // 地址：0x22b88
 // 组件：libpng16.so.16.2.0

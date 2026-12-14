@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QComboBox::showPopup。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418cddc4，操作全局量 LAB_418cdf08，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418cdee4
 // 地址：0x418cdee4
 // 组件：libQt5Widgets.so.5.3.2

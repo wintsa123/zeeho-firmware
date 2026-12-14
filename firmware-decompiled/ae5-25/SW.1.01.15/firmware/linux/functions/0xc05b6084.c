@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：处理 CDROMPLAYMSF：从用户态拷贝分/秒/帧起始地址，向驱动器发送播放音频 MSF 命令并返回结果。
 // 名称：mmc_ioctl_cdrom_play_msf
 // 地址：0xc05b6084
 // 组件：Linux

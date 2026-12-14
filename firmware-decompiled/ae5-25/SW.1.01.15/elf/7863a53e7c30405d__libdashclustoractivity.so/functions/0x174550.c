@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem3、PROwrite_FCWvaildSta 的调用。
+// 功能：FCW 配置超时回调：读取 setItem3 的 FCW 字节，调用 PROwrite_FCWvaildSta 将其持久化到 property，并打印该值。
 // 名称：slot_FCWtimeout
 // 地址：0x174550
 // 组件：libdashclustoractivity.so

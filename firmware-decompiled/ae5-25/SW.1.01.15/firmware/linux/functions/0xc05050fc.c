@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：撤销 larval 算法：在写锁下从全局算法链表摘除、把链表项标记为 poison，complete_all 唤醒等待者，原子递减引用计数并在归零时调用其 destroy 回调。
 // 名称：crypto_larval_kill
 // 地址：0xc05050fc
 // 组件：Linux

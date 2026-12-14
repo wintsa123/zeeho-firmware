@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 afc_remove_path_and_contents：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、strlen、FUN_0001a358、pthread_mutex_unlock、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_remove_path_and_contents
 // 地址：0x1b3c4
 // 组件：libimobiledevice-1.0.so.6.0.0

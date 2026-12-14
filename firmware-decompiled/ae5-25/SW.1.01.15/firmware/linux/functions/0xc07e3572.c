@@ -1,4 +1,4 @@
-// 功能：功能未能确认；控制台的配置路径（console_setup），调用 simple_strtoul、__add_preferred_console_constprop_0。
+// 功能：解析 console= 启动参数：拆分设备名和选项/波特率，若以数字开头自动加 ttyS 前缀，解析索引后调用 __add_preferred_console 登记启动控制台。
 // 名称：console_setup
 // 地址：0xc07e3572
 // 组件：Linux

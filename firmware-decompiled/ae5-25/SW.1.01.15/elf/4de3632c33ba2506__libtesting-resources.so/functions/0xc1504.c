@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、AppendMessage 的调用。
+// 功能：把 double 数值格式化后附加到 AssertionResult 的失败消息中。
 // 名称：operator<<
 // 地址：0xc1504
 // 组件：libtesting-resources.so

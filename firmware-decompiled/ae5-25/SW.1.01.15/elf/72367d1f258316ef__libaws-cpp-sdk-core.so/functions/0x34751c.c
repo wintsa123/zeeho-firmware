@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsArray 的调用。
+// 功能：DocumentView::IsListType() const：调用 cJSON_IsArray 判断当前节点是否为数组/列表类型。
 // 名称：IsListType
 // 地址：0x34751c
 // 组件：libaws-cpp-sdk-core.so

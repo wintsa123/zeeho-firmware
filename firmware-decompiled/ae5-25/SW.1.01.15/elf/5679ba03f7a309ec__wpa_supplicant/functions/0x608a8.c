@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020e90、FUN_0005a710。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020e90、FUN_0005a710、FUN_0005a760、FUN_0005ab78、FUN_0005a79c，使用字符串 "Sending Device Discoverability Response to %0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000608a8
 // 地址：0x608a8
 // 组件：wpa_supplicant

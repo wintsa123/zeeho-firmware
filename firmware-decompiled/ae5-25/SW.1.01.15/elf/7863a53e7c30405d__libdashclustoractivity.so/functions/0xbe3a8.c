@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast<OTAModulePlugin, spappframework::Module>：对 Module 共享指针做动态类型转换得到 OTAModulePlugin，并复制 QObject 共享引用，转换失败返回空。
 // 名称：qSharedPointerDynamicCast<OTAModulePlugin,spappframework::Module>
 // 地址：0xbe3a8
 // 组件：libdashclustoractivity.so

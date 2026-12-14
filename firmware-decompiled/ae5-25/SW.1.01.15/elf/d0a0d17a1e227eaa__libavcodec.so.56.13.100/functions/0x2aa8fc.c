@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_is_open、av_log 的调用。
+// 功能：实现 avcodec_copy_context：中止执行流程或报告断言失败；调用 avcodec_is_open、av_log、av_opt_free、memcpy、av_opt_copy，使用字符串 "Tried to copy AVCodecContext %p into already-…"，并访问全局量 LAB_002aa966，根据条件分支处理。
 // 名称：avcodec_copy_context
 // 地址：0x2aa8fc
 // 组件：libavcodec.so.56.13.100

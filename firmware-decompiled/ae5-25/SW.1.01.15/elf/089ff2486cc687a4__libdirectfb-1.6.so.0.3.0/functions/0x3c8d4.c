@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、dfb_gfxcard_batchblit 的调用。
+// 功能：实现 CoreGraphicsStateClient_Blit：处理相关业务逻辑；调用 dfb_core_is_master、dfb_gfxcard_batchblit、CoreGraphicsStateClient_Update、CoreGraphicsState_Blit，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CoreGraphicsStateClient_Blit
 // 地址：0x3c8d4
 // 组件：libdirectfb-1.6.so.0.3.0

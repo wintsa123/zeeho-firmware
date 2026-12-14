@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_state_set_index_translation 的调用。
+// 功能：实现 SetIndexTranslation：设置、写入或发送数据；调用 DirectFB::IGraphicsState_Real::SetIndexTranslation、dfb_state_set_index_translation，返回处理结果。
 // 名称：SetIndexTranslation
 // 地址：0x3b37c
 // 组件：libdirectfb-1.6.so.0.3.0

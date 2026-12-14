@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_issuer_name_hash_old：处理相关业务逻辑；操作全局量 LAB_000e9138，返回处理结果。
 // 名称：X509_issuer_name_hash_old
 // 地址：0x1e3900
 // 组件：libECSDK.so

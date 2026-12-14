@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestResult::total_part_count、TestResult::GetTestPartResult 的调用。
+// 功能：输出测试结果的 XML failure/error/skipped 子节点及结果汇总计数属性。
 // 名称：OutputXmlTestResult
 // 地址：0xaf754
 // 组件：libtesting-resources.so

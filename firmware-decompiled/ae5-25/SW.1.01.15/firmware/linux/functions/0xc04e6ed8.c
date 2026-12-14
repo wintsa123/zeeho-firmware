@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的分配路径（fuse_dev_alloc），调用 kmem_cache_alloc、__memzero。
+// 功能：分配 FUSE 设备对象：从 slab 取 fuse_dev，获取连接引用，初始化处理队列与 IO 队列链表头并插入连接的设备链表。
 // 名称：fuse_dev_alloc
 // 地址：0xc04e6ed8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_erase_header 的调用。
+// 功能：删除第 index 个 HTTP 头：调用 aws_http_message_erase_header 并返回其结果。
 // 名称：EraseHeader
 // 地址：0x3f9e9c
 // 组件：libaws-cpp-sdk-core.so

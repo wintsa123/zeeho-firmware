@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrMblkDestroy 的调用。
+// 功能：实现 CsrHciFreeDownstreamMessageContents：输出日志或调试信息；调用 CsrPmemFree、CsrMblkDestroy，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrHciFreeDownstreamMessageContents
 // 地址：0x295e24
 // 组件：libGbtsTask.so

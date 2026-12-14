@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、CRYPTO_malloc 的调用。
+// 功能：实现 c2i_ASN1_INTEGER：处理相关业务逻辑；调用 ASN1_STRING_type_new、CRYPTO_malloc、ERR_put_error、ASN1_STRING_free、memcpy，使用字符串 "a_int.c"，并访问全局量 LAB_001d6ff0，根据条件分支处理。
 // 名称：c2i_ASN1_INTEGER
 // 地址：0x1d6f14
 // 组件：libECSDK.so

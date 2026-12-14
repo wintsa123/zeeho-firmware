@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_ZerosArrayW16、WebRtcSpl_MemSetW16 的调用。
+// 功能：实现 InitializeHandle：初始化、分配或创建对象并建立所需关联；调用 webrtc::NoiseSuppressionImpl::InitializeHandle、WebRtcSpl_ZerosArrayW16、WebRtcSpl_MemSetW16、WebRtcNsx_set_policy_core，使用字符串 "tcAgc_ProcessAnalog"，并访问全局量 DAT_0004666e，根据条件分支处理。
 // 名称：InitializeHandle
 // 地址：0x3a7e4
 // 组件：libwapm.so

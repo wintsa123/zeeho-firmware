@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__print_symbol 的调用。
+// 功能：sysfs 文本属性 seq_file show：从 of->kn 取 kobject 与 sysfs_attr，在 seq_file 的 4KB 缓冲区中调用 attr->show(kobj,attr,buf)；校验 show 返回长度不超过 4096，超长时 __print_symbol 打印 fill_read_buffer 错误并钳为 4095；处理 seq 的游标位置与已填充长度，更新 count 后返回 0，非法位置触发 software_udf。
 // 名称：sysfs_kf_seq_show
 // 地址：0xc04ce694
 // 组件：Linux

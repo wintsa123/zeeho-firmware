@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_entry、I_BDEV 的调用。
+// 功能：获取页缓存页：先 find_get_entry 查页，未命中时按 FGP 标志分配新页并加入 page cache/lru，成功则按需加锁并 mark_page_accessed，返回页或 NULL。
 // 名称：pagecache_get_page
 // 地址：0xc046225c
 // 组件：Linux

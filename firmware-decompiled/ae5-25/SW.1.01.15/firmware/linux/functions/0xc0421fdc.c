@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的释放路径（__devm_release_region），调用 __release_region、devres_destroy、warn_slowpath_null。
+// 功能：带 devres 的资源区域释放：调用 __release_region 并销毁对应 devres 记录。
 // 名称：__devm_release_region
 // 地址：0xc0421fdc
 // 组件：Linux

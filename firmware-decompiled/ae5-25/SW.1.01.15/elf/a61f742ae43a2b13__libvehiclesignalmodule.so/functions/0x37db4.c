@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::_M_assign 的调用。
+// 功能：TransferHandle::SetError：在互斥锁下把 AWSError 的响应码、四条字符串、元数据、XML/JSON 负载等字段复制到句柄。
 // 名称：SetError
 // 地址：0x37db4
 // 组件：libvehiclesignalmodule.so

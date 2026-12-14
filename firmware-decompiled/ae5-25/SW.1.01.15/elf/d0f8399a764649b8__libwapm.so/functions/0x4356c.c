@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、gmtime_r 的调用。
+// 功能：实现 AddTime：设置、写入或发送数据；调用 webrtc::TracePosix::AddTime、time、gmtime_r、sprintf，使用字符串 "zTo16khz"，根据条件分支处理，读写参数对象字段。
 // 名称：AddTime
 // 地址：0x4356c
 // 组件：libwapm.so

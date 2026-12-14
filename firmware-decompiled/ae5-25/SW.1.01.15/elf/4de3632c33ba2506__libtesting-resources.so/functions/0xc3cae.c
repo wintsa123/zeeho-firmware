@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsShared、SharedPayloadBase::Unref 的调用。
+// 功能：MatcherBase<string>::Destroy：非共享负载直接跳过，共享负载 Unref 计数归零时经虚表偏移 0xc 销毁负载。
 // 名称：Destroy
 // 地址：0xc3cae
 // 组件：libtesting-resources.so

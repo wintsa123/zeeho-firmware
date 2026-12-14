@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_003e7a88、av_malloc、CARRY4、FUN_003e8544、av_log，使用字符串 "guess_dc() is out of memory "，并访问全局量 LAB_000d966c，根据条件分支处理。
 // 名称：FUN_000d9630
 // 地址：0xd9630
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_xml、debug_info_real 的调用。
+// 功能：实现 property_list_service_send_xml_plist：设置、写入或发送数据；调用 block、plist_to_xml、debug_info_real、service_send、debug_plist_real，使用字符串 "internal_plist_send"，并访问全局量 LAB_000230f4，根据条件分支处理。
 // 名称：property_list_service_send_xml_plist
 // 地址：0x2346c
 // 组件：libimobiledevice.so

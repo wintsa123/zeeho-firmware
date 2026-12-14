@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen 的调用。
+// 功能：实现 _M_extract_name：查询、读取或获取所需数据；调用 use_facet<std::ctype<wchar_t>>、wcslen、FUN_41d0b7b0，操作全局量 LAB_41d0d806、LAB_41d0d97c，根据条件分支处理，包含循环遍历。
 // 名称：_M_extract_name
 // 地址：0x41d0d708
 // 组件：libstdc++.so.6.0.28

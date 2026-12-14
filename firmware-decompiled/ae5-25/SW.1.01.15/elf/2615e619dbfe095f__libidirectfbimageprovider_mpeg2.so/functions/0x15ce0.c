@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 raise、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK_00015d28，根据条件分支处理，返回处理结果。
 // 名称：FUN_00015ce0
 // 地址：0x15ce0
 // 组件：libidirectfbimageprovider_mpeg2.so

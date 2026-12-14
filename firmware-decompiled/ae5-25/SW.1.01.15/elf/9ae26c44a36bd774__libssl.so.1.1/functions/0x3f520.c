@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：实现 SSL_CTX_has_client_custom_ext：检查条件或比较数据并返回判断结果；调用 FUN_0003f114，读写参数对象字段。
 // 名称：SSL_CTX_has_client_custom_ext
 // 地址：0x3f520
 // 组件：libssl.so.1.1

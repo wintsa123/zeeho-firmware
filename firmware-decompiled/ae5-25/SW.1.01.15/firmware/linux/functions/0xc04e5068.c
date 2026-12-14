@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_release_common），调用 fuse_prepare_release、fuse_lock_owner_id、fuse_file_put。
+// 功能：FUSE 文件释放公共逻辑：准备 RELEASE 请求，按需附加 flock 标志与锁拥有者，igrab inode 后调用 fuse_file_put 提交同步或后台释放。
 // 名称：fuse_release_common
 // 地址：0xc04e5068
 // 组件：Linux

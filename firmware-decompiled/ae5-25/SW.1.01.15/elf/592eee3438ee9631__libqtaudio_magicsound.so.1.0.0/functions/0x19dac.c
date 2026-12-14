@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat::isValid、QAudioFormat::channelCount 的调用。
+// 功能：实现 open：初始化、分配或创建对象并建立所需关联；调用 QMagicsoundAudioInput::open、QAudioFormat::isValid、QAudioFormat::channelCount、QAudioFormat::sampleSize、QAudioFormat::sampleRate，使用字符串 "default"，并访问全局量 LAB_00019e5e，根据条件分支处理。
 // 名称：open
 // 地址：0x19dac
 // 组件：libqtaudio_magicsound.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、capable 的调用。
+// 功能：cap_inode_removexattr 回调：删除 xattr 时的权限检查：与 setxattr 相同，“security.capability” 需要 CAP_SETFCAP，“security.” 前缀需要 CAP_SYS_ADMIN，否则返回 0。
 // 名称：cap_inode_removexattr
 // 地址：0xc050416c
 // 组件：Linux

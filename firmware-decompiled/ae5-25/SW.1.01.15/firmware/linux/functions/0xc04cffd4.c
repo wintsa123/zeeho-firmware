@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、configfs_new_dirent 的调用。
+// 功能：打开 configfs 目录：写锁下检查目录不是未就绪（0x400），调用 configfs_new_dirent 分配迭代用 dirent 并保存到 file->private_data。
 // 名称：configfs_dir_open
 // 地址：0xc04cffd4
 // 组件：Linux

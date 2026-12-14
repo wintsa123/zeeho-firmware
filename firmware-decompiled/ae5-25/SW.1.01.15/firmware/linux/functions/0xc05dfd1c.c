@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、adb_request_free_part_0 的调用。
+// 功能：ADB 功能解绑：把设备打开计数置 0 并置错误标志，唤醒读/写等待队列；若存在待发送请求则用 adb_request_free_part_0 释放，关中断遍历请求链表逐个摘链清理并复位计数。
 // 名称：adb_function_unbind
 // 地址：0xc05dfd1c
 // 组件：Linux

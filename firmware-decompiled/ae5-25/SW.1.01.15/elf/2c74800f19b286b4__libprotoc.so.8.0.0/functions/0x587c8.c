@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::FileDescriptor::CopyTo、google::protobuf::MessageLite::SerializeToString 的调用。
+// 功能：实现 GenerateEmbeddedDescriptor：处理相关业务逻辑；调用 google::protobuf::compiler::java::FileGenerator::GenerateEmbeddedDescriptor、google::protobuf::FileDescriptorProto::FileDescriptorProto、google::protobuf::FileDescriptor::CopyTo、google::protobuf::MessageLite::Serializ…
 // 名称：GenerateEmbeddedDescriptor
 // 地址：0x587c8
 // 组件：libprotoc.so.8.0.0

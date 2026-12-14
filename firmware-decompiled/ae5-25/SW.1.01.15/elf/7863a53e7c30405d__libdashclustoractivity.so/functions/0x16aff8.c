@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、Menu::slot_keyLongDo 的调用。
+// 功能：长按下键：取 Menu 单例并调用 slot_keyLongDo，返回 1。
 // 名称：clickLongDown
 // 地址：0x16aff8
 // 组件：libdashclustoractivity.so

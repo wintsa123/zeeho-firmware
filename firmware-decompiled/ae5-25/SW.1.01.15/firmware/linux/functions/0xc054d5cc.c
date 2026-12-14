@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的准备路径（clk_core_prepare），调用 clk_core_unprepare。
+// 功能：递归准备时钟：prepare_count 非 0 时直接递增返回 0；为 0 时先递归调用 clk_core_prepare(parent)，再调用 clk_hw_ops->prepare（ops+0）打开硬件，失败时回滚调用 clk_core_unprepare(parent) 并返回错误码，成功后递增 prepare_count。
 // 名称：clk_core_prepare
 // 地址：0xc054d5cc
 // 组件：Linux

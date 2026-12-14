@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printk、seq_printf，使用字符串 "%s%sRTW: %shead:0x%02x, tail:0x%02x, pkt_num:…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b1df8
 // 地址：0xb1df8
 // 组件：8821cs.ko

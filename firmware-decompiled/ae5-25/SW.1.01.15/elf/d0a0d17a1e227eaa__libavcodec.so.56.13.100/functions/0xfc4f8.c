@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：实现 avpriv_flac_is_extradata_valid：检查条件或比较数据并返回判断结果；调用 av_log，使用字符串 "extradata NULL or too small. "，根据条件分支处理，读写参数对象字段。
 // 名称：avpriv_flac_is_extradata_valid
 // 地址：0xfc4f8
 // 组件：libavcodec.so.56.13.100

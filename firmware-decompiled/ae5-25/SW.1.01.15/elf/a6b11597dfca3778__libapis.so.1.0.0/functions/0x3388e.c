@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：OTAControl::CFCP_Frame_Checksum()：对给定长度字节求累加和的按位取反，作为 CFCP 帧校验字节；空指针返回 0xFF。
 // 名称：CFCP_Frame_Checksum
 // 地址：0x3388e
 // 组件：libapis.so.1.0.0

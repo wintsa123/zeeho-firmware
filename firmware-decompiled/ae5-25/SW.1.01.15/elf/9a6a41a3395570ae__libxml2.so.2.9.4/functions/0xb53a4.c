@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocDump、fwrite 的调用。
+// 功能：实现 xmlRelaxNGDumpTree：输出日志或调试信息；调用 xmlDocDump、fwrite，使用字符串 "RelaxNG empty or failed to compile "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlRelaxNGDumpTree
 // 地址：0xb53a4
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kvfree 的调用。
+// 功能：释放哈希桶表：若桶指针数组存在则 kvfree，随后 kvfree 表结构自身。
 // 名称：bucket_table_free
 // 地址：0xc053cba0
 // 组件：Linux

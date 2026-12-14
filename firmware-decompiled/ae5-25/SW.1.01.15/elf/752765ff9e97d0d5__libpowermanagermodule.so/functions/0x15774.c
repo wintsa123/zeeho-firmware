@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::doneChargingTask 槽：打印任务运行日志，若当前电源状态 this+0x4c==2(关机流程)则调用 shutDown(this)。
 // 名称：doneChargingTask
 // 地址：0x15774
 // 组件：libpowermanagermodule.so

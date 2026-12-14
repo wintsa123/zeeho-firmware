@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、AEvent::findInt32 的调用。
+// 功能：ECSDKFrameworkImpl::unBindTransportDevice，从事件参数解析传输类型并解绑。
 // 名称：unBindTransportDevice
 // 地址：0x5e4f0
 // 组件：libECSDKFramework.so

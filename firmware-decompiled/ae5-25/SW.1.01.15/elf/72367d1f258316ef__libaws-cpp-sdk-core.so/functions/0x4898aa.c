@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：向扩展输出写入 PSK 密钥交换模式列表的长度及 psk_ke 模式字节
 // 名称：FUN_004898aa
 // 地址：0x4898aa
 // 组件：libaws-cpp-sdk-core.so

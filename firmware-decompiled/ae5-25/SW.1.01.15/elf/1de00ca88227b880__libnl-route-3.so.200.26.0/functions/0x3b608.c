@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x78 处的操作。
+// 功能：实现 rtnl_link_vf_set_trust：设置、写入或发送数据；读写参数对象字段，使用常量 0x400。
 // 名称：rtnl_link_vf_set_trust
 // 地址：0x3b608
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_alloc、nl_cb_set 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_cb_alloc、nl_cb_set、FUN_000483f8、FUN_00047b44、FUN_000337a0，使用字符串 "connect"，并访问全局量 LAB_00046dde_1，根据条件分支处理。
 // 名称：FUN_0004846c
 // 地址：0x4846c
 // 组件：hostapd

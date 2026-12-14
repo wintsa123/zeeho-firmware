@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 tjBufSizeYUV：检查条件或比较数据并返回判断结果；操作全局量 LAB_000114b4。
 // 名称：tjBufSizeYUV
 // 地址：0x3f7b8
 // 组件：libturbojpeg.so.0.1.0

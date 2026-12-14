@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetBucket 的调用。
+// 功能：实现 WithBucket：处理相关业务逻辑；调用 Aws::S3::Model::CreateSessionRequest::WithBucket、SetBucket，返回处理结果。
 // 名称：WithBucket
 // 地址：0x2b1d28
 // 组件：libaws-cpp-sdk-s3.so

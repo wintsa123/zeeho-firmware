@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip6_make_skb、ip6_send_skb 的调用。
+// 功能：推送 IPv6 挂起帧：取 cork 生成 skb 并发送，失败时清空待发队列。
 // 名称：ip6_push_pending_frames
 // 地址：0xc069bf10
 // 组件：Linux

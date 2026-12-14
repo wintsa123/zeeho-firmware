@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_slow_dec、__sk_mem_reclaim 的调用。
+// 功能：关闭 socket 内存保留：清 SOCK_MEMALLOC 位、递减 static key，并在有内存记账时调用 __sk_mem_reclaim。
 // 名称：sk_clear_memalloc
 // 地址：0xc0618354
 // 组件：Linux

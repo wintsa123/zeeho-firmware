@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::AttemptExhaustively、IsSuccess 的调用。
+// 功能：MakeRequestWithEventStream 另一重载：以预构造 HttpRequest/解析回调执行事件流请求。
 // 名称：MakeRequestWithEventStream
 // 地址：0x399108
 // 组件：libaws-cpp-sdk-core.so

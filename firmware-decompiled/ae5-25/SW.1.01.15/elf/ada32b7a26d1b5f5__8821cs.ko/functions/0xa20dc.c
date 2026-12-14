@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、strlen 的调用。
+// 功能：实现 phy_DecryptBBPgParaFile：处理相关业务逻辑；调用 memset、strsep、strlen，使用字符串 "\r "，根据条件分支处理，包含循环遍历。
 // 名称：phy_DecryptBBPgParaFile
 // 地址：0xa20dc
 // 组件：8821cs.ko

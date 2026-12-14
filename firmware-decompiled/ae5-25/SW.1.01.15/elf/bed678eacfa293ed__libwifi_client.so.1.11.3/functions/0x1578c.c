@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::_S_copy_chars，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001578c
 // 地址：0x1578c
 // 组件：libwifi_client.so.1.11.3

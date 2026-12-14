@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_size、ERR_put_error 的调用。
+// 功能：实现 RSA_verify_ASN1_OCTET_STRING：检查条件或比较数据并返回判断结果；调用 RSA_size、ERR_put_error、CRYPTO_malloc、RSA_public_decrypt、d2i_ASN1_OCTET_STRING，使用字符串 "crypto/rsa/rsa_saos.c"，并访问全局量 LAB_0013d5a6，根据条件分支处理。
 // 名称：RSA_verify_ASN1_OCTET_STRING
 // 地址：0x13d510
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcmp、FUN_000204c8、FUN_0004c164、snprintf、FUN_00074788，使用字符串 "P2P: Starting pending join-existing-group ope…"，并访问全局量 LAB_0004c730，根据条件分支处理。
 // 名称：FUN_0004c678
 // 地址：0x4c678
 // 组件：wpa_supplicant

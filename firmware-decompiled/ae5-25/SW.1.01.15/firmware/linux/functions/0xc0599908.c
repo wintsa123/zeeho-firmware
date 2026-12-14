@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、snprintf 的调用。
+// 功能：解析 VPD 页 0x83 的设备标识描述符，按 NAA/EUI/T10 格式生成 lun id 字符串。
 // 名称：scsi_vpd_lun_id
 // 地址：0xc0599908
 // 组件：Linux

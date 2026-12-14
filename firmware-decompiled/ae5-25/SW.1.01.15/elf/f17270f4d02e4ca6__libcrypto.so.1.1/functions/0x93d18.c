@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_word、BN_is_odd 的调用。
+// 功能：实现 BN_is_prime_fasttest_ex：检查条件或比较数据并返回判断结果；调用 BN_is_word、BN_is_odd、BN_value_one、BN_cmp、BN_mod_word，操作全局量 LAB_00093d72、LAB_00093ed2，根据条件分支处理，包含循环遍历。
 // 名称：BN_is_prime_fasttest_ex
 // 地址：0x93d18
 // 组件：libcrypto.so.1.1

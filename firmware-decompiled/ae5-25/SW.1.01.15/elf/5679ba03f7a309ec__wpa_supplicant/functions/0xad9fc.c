@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_subject_name、X509_NAME_oneline 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_get_subject_name、X509_NAME_oneline、X509_get_serialNumber、ASN1_STRING_get0_data、ASN1_STRING_length，使用字符串 "NULL"，根据条件分支处理。
 // 名称：FUN_000ad9fc
 // 地址：0xad9fc
 // 组件：wpa_supplicant

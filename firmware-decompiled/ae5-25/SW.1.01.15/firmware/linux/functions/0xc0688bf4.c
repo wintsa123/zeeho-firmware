@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、CARRY4 的调用。
+// 功能：CUBIC状态切换处理：Open/Disorder/CWR/Loss切换时重置epoch与last_max_cwnd，并记录状态。
 // 名称：bictcp_state
 // 地址：0xc0688bf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：用给定 testing::TestInfo** 构造 move_iterator 并返回，供 vector<testing::TestInfo*> 搬迁元素时使用。
 // 名称：__make_move_if_noexcept_iterator<testing::TestInfo*,std::move_iterator<testing::TestInfo**>>
 // 地址：0xcf24a
 // 组件：libtesting-resources.so

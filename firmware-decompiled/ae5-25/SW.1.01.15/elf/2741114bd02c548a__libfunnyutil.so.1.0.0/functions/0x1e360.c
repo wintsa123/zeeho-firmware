@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：实现 fromUtf8：处理相关业务逻辑；调用 QString::fromUtf8、strlen、QString::fromUtf8_helper，根据条件分支处理，返回处理结果。
 // 名称：fromUtf8
 // 地址：0x1e360
 // 组件：libfunnyutil.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::charFormat 的调用。
+// 功能：实现 fontUnderline：处理相关业务逻辑；调用 QTextEdit::fontUnderline、QWidgetTextControl::textCursor、QTextCursor::charFormat、QTextCharFormat::fontUnderline、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：fontUnderline
 // 地址：0x418fcafc
 // 组件：libQt5Widgets.so.5.3.2

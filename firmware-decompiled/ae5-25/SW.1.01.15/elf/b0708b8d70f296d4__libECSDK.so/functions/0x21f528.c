@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、CRYPTO_malloc 的调用。
+// 功能：实现 EC_POINT_bn2point：处理相关业务逻辑；调用 BN_num_bits、CRYPTO_malloc、BN_bn2bin、EC_POINT_new、EC_POINT_oct2point，使用字符串 "ec_print.c"，并访问全局量 LAB_0021f578，根据条件分支处理。
 // 名称：EC_POINT_bn2point
 // 地址：0x21f528
 // 组件：libECSDK.so

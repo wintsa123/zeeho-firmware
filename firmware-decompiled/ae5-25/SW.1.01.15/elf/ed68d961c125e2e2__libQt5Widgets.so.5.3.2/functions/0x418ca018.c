@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::isValid、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 currentText：处理相关业务逻辑；调用 QComboBox::currentText、QPersistentModelIndex::isValid、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418c9ea8、QLineEdit::text，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：currentText
 // 地址：0x418ca018
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：QVector<float>::reallocData：底层 QArrayData 扩容/缩容实现——param_3==0 时改用 shared_null；否则若目标容量与现有分配容量相同且数据不可共享（引用计数<2）则仅调整 size 并对新增区清零；否则 QArrayData::allocate(4) 分配新块、复制 min(旧size,新size) 个 float、对新增区清零并保留旧数据 flag 的高位，随后替换数据指针并对旧块 RefCount::deref（引用归零则 QTypedArrayData<float>::deallocate）。
 // 名称：reallocData
 // 地址：0x130aa0
 // 组件：libdashclustoractivity.so

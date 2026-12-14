@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 FT_Get_CID_From_Glyph_Index：查询、读取或获取所需数据；操作全局量 DAT_000508f8、LAB_0001e42c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Get_CID_From_Glyph_Index
 // 地址：0x1e400
 // 组件：libfreetype.so.6.11.1

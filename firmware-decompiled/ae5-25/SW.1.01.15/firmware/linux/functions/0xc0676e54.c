@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_and_csum_bits、CARRY4 的调用。
+// 功能：ICMP 数据拷贝回调：用 skb_copy_and_csum_bits 从源 skb 复制数据并累加校验和，按字节序调整后累加到目标 skb 校验和字段，供 ip_append_data 组装应答。
 // 名称：icmp_glue_bits
 // 地址：0xc0676e54
 // 组件：Linux

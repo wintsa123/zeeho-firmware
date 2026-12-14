@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：设置 proc_dir_entry 的属主字段：把 param_2 写入 pde+0xc、param_3 写入 pde+0x10，对应 uid/gid。
 // 名称：proc_set_user
 // 地址：0xc04c6b64
 // 组件：Linux

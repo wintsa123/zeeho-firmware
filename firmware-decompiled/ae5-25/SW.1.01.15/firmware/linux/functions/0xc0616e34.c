@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_cmsg 的调用。
+// 功能：上报 WiFi 接收状态辅助消息：在启用对应 SO_TIMESTAMPING 位且 skb 带 wifi_status 时，取状态位并 put_cmsg(SCM_WIFI_STATUS=0x29)。
 // 名称：__sock_recv_wifi_status
 // 地址：0xc0616e34
 // 组件：Linux

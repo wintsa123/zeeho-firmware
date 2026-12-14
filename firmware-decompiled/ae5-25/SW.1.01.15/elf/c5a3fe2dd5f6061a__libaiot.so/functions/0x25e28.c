@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_oid_get_sig_alg_desc、snprintf 的调用。
+// 功能：实现 mbedtls_x509_sig_alg_gets：处理相关业务逻辑；调用 mbedtls_oid_get_sig_alg_desc、snprintf，使用字符串 "%s"，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_x509_sig_alg_gets
 // 地址：0x25e28
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、dcgettext 的调用。
+// 功能：实现 svcunix_create：初始化、分配或创建对象并建立所需关联；调用 socket、dcgettext、perror、memset、strlen，使用字符串 "svc_unix.c - AF_UNIX socket creation problem"，并访问全局量 PTR_LAB_41e231d0_1_41e610a0，根据条件分支处理。
 // 名称：svcunix_create
 // 地址：0x41e2344c
 // 组件：libc-2.30.so

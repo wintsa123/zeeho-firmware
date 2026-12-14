@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WMSItemCommon::WMSItemCommon、sp 的调用。
+// 功能：实现 p2pDisconnect：中止执行流程或报告断言失败；调用 network::WifiManager::p2pDisconnect、FUN_000167a4、operator_new、WMSItemCommon::WMSItemCommon、sp，使用字符串 "WifiManager"，根据条件分支处理，读写参数对象字段。
 // 名称：p2pDisconnect
 // 地址：0x193a8
 // 组件：libwifi_client.so.1.12.4

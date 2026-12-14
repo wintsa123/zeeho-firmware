@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_item_put 的调用。
+// 功能：遍历 config_group 的默认子组链表，逐个摘除并调用 config_item_put 释放。
 // 名称：configfs_remove_default_groups
 // 地址：0xc04cfe68
 // 组件：Linux

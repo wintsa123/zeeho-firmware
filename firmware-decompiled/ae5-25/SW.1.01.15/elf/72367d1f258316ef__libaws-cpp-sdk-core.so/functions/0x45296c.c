@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_fetch_local_object 的调用。
+// 功能：通道设置完成回调：复用或创建事件循环本地消息池，保存到通道并通知调用方
 // 名称：FUN_0045296c
 // 地址：0x45296c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_checkpt_required_part_0、__udivsi3 的调用。
+// 功能：计算 checkpoint 所需块数：YAFFS2 下若缓存值 dev+0x138 为 0 且需要 checkpoint，则按块数、对象数、tnode 大小和每块可用容量估算块数加 3 写入缓存，最后返回所需块数减去已用 checkpoint 块数(不小于 0)。
 // 名称：yaffs_calc_checkpt_blocks_required
 // 地址：0xc04f85b8
 // 组件：Linux

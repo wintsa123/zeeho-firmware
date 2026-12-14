@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 cfg80211_change_iface：处理相关业务逻辑；调用 rtnl_is_locked、printk、dump_stack、mutex_lock、mutex_unlock，使用字符串 "net/wireless/util.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_change_iface
 // 地址：0x1357c
 // 组件：cfg80211.ko

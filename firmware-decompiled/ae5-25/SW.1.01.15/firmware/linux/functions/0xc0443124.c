@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、raise_softirq 的调用。
+// 功能：报告 RCU-bh 静默态并触发相应软中断
 // 名称：rcu_bh_qs
 // 地址：0xc0443124
 // 组件：Linux

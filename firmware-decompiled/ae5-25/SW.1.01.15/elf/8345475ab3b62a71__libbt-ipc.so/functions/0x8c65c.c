@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FloatVectorNeg、VectorMultiply 的调用。
+// 功能：计算两个 16 位向量的定点缩放和：对每元素分别乘积移位后相加。
 // 名称：WebRtcSpl_ScaleAndAddVectors
 // 地址：0x8c65c
 // 组件：libbt-ipc.so

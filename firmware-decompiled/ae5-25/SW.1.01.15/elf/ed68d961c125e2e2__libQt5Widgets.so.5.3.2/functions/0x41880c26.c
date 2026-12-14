@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 backgroundRole 的调用。
+// 功能：实现 foregroundRole：处理相关业务逻辑；调用 QWidget::foregroundRole、backgroundRole，操作全局量 DAT_4199a98b，根据条件分支处理，返回处理结果。
 // 名称：foregroundRole
 // 地址：0x41880c26
 // 组件：libQt5Widgets.so.5.3.2

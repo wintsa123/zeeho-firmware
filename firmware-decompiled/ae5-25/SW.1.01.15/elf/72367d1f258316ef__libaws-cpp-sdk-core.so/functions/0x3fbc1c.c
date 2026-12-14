@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、operator_cast_to_function_pointer 的调用。
+// 功能：call_once 可调用对象转函数指针：把 lambda 适配为 C++11 call_once 所需的可调用类型并执行 once_flag 路径。
 // 名称：operator.cast.to.function.pointer
 // 地址：0x3fbc1c
 // 组件：libaws-cpp-sdk-core.so

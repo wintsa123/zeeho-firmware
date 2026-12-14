@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_update、software_udf 的调用。
+// 功能：计算 CRC-32C：若 crypto shash 已注册则调用 crypto_shash_update 更新，否则走 __crc32c_le 表实现，失败返回错误码。
 // 名称：crc32c
 // 地址：0xc0540080
 // 组件：Linux

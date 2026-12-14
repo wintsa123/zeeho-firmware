@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：实现 Clear：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::CommandLineInterface::Clear、operator_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Clear
 // 地址：0x36bdc
 // 组件：libprotoc.so.8.0.0

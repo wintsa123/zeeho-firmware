@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：RideSet::RightOperator：取当前行，若行号在列表内且（配置字节 0x19 bit1 为 0 或 this+0x60!=0），按需新建 MenuPicInfo 单例，用 GetNextState(标题, item+0x1c, this+0x60) 计算下一状态，再按需新建 SetMessageBox 单例并以 LinkageSet(标题, 下一状态, this) 校验，返回非 0 时调用 VHAL_Rideset(标题, 下一状态) 下发，最后打印标题/状态日志。
 // 名称：RightOperator
 // 地址：0x13ca30
 // 组件：libdashclustoractivity.so

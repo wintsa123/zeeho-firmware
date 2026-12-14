@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_variant_classify、g_variant_get_string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_variant_classify、g_variant_get_string、FUN_0000bb34、g_assertion_message_expr、g_variant_iter_init，使用字符串 "GLib-GIO"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000c6bc
 // 地址：0xc6bc
 // 组件：glib-compile-schemas

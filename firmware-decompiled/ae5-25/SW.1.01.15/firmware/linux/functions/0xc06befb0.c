@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销IPv6协议处理器：清空inet6_protos[protocol]并synchronize_net。
 // 名称：inet6_del_protocol
 // 地址：0xc06befb0
 // 组件：Linux

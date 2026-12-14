@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rollback_registered_many 的调用。
+// 功能：批量注销设备的后半段：先调用 rollback_registered_many 拆除设备并广播注销通知，再把每个 net_device 挂入 net_unregister 延迟释放链表并递增未释放计数，最后重置本地链表头，等待后续批量释放。
 // 名称：unregister_netdevice_many.part.0
 // 地址：0xc0628060
 // 组件：Linux

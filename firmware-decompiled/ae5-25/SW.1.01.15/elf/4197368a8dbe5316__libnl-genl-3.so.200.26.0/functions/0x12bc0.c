@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_ctrl_alloc_cache、nl_cache_free 的调用。
+// 功能：实现 genl_ops_resolve：解析输入并执行相应处理流程；调用 genl_ctrl_alloc_cache、FUN_00012938、nl_cache_free，根据条件分支处理，返回处理结果。
 // 名称：genl_ops_resolve
 // 地址：0x12bc0
 // 组件：libnl-genl-3.so.200.26.0

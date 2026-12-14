@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、seq_printf 的调用。
+// 功能：在 /proc/net/ipv6_route 的汇总行输出各 FIB 路由计数器统计值。
 // 名称：rt6_stats_seq_show
 // 地址：0xc06a4ab0
 // 组件：Linux

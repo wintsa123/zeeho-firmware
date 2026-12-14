@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit_robust_list、exit_pi_state_list 的调用。
+// 功能：任务退出时清理 robust futex 列表、pi_state 链表，写入 clear_child_tid 并触发 futex 唤醒，完成 vfork 等待者。
 // 名称：mm_release
 // 地址：0xc041d860
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_GF2m_mod_sqr_arr、BN_CTX_start 的调用。
+// 功能：实现 BN_GF2m_mod_mul_arr：处理相关业务逻辑；调用 BN_GF2m_mod_sqr_arr、BN_CTX_start、BN_CTX_get、bn_expand2、memset，操作全局量 LAB_0021e254、LAB_0021dc74，根据条件分支处理，包含循环遍历。
 // 名称：BN_GF2m_mod_mul_arr
 // 地址：0x21dc10
 // 组件：libECSDK.so

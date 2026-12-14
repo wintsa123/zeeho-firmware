@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_extend_vma、get_gate_vma 的调用。
+// 功能：GUP 核心循环：在 mmap_sem 下对 [start,end) 调 follow_page_mask，缺页时 faultin_page，加页引用并收集进 pages 数组，累计 nr_pages，失败返回错误码。
 // 名称：__get_user_pages
 // 地址：0xc04794a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、nmea_atoi 的调用。
+// 功能：实现 nmea_scanf：处理相关业务逻辑；调用 __ctype_b_loc、nmea_atoi、memchr、nmea_atof、memcpy，操作全局量 LAB_00014aea、LAB_00014cc8，按多分支选择处理路径，包含循环遍历。
 // 名称：nmea_scanf
 // 地址：0x14abc
 // 组件：libnmea.so.0.5.3

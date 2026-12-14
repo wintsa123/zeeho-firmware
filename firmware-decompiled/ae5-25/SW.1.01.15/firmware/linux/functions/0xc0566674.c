@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uart_startup_part_0、disableIRQinterrupts 的调用。
+// 功能：tty_port 激活回调：加锁根据端口标记调用 uart_startup_part_0 启动端口。
 // 名称：uart_port_activate
 // 地址：0xc0566674
 // 组件：Linux

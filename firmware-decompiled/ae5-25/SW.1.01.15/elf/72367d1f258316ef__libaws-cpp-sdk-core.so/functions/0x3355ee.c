@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Monitoring::GetHttpClientMetricNameByType_abi_cxx11_、find 的调用。
+// 功能：将 HttpClientMetricsType 映射为指标名后在指标 map 中查找并写入 JSON 的 Int64 字段
 // 名称：FUN_003355ee
 // 地址：0x3355ee
 // 组件：libaws-cpp-sdk-core.so

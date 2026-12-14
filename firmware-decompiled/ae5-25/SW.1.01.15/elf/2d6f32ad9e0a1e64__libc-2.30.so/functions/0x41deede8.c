@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memcpy 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、memcpy、free，使用字符串 "num >= 0"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41deede8
 // 地址：0x41deede8
 // 组件：libc-2.30.so

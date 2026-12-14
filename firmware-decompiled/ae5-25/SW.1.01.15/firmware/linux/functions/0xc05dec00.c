@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_uevent_env 的调用。
+// 功能：发送配件启动通知：构造环境变量数组 ACCESSORY=START 并调用 kobject_uevent_env 发送 KOBJ_CHANGE 事件给用户空间。
 // 名称：acc_start_work
 // 地址：0xc05dec00
 // 组件：Linux

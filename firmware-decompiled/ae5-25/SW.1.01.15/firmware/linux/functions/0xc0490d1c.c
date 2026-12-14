@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、do_dentry_open_constprop_0 的调用。
+// 功能：完成 open 流程：设置 file 的 dentry 并调用 do_dentry_open，成功后置 FMODE_OPENED(2) 标志
 // 名称：finish_open
 // 地址：0xc0490d1c
 // 组件：Linux

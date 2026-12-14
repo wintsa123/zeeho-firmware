@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_setup_cork、__ip_append_data 的调用。
+// 功能：ip_append_data 的主体：建立 cork 后调用 __ip_append_data 把用户数据追加到发送队列，返回追加长度或错误码。
 // 名称：ip_append_data.part.0
 // 地址：0xc0656394
 // 组件：Linux

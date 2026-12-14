@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、ndisc_parse_options 的调用。
+// 功能：应用 ICMPv6 重定向：解析重定向选项、查找或创建邻居项、建立新的路由缓存并删除旧路由，同时发送网络事件通知。
 // 名称：rt6_do_redirect
 // 地址：0xc06a613c
 // 组件：Linux

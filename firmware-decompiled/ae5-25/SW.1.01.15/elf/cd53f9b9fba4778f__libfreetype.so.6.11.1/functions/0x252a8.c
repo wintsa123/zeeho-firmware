@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_service_list_lookup、FT_Get_Module 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ft_service_list_lookup、FT_Get_Module，操作全局量 PTR_s_xf86_driver_name_000732e0、DAT_000509c0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000252a8
 // 地址：0x252a8
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__cpufreq_driver_target 的调用。
+// 功能：调速器限制变化回调：加锁检查 policy 的新上下限，必要时将频率压到 new max 或抬升到 new min，并清零采样状态。
 // 名称：cpufreq_dbs_governor_limits
 // 地址：0xc05f3ad4
 // 组件：Linux

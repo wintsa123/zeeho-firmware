@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 mSBC 帧的 CRC：按查找表 DAT_000be0a0 对头部扩展字段及帧内指定字节做逐字节 CRC 更新。
 // 名称：OI_SBC_CalculateChecksum_mSBC
 // 地址：0x7e02c
 // 组件：libbt-ipc.so

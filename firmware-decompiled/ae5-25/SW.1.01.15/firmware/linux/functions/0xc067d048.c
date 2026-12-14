@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_sync_down_dev、fib_flush_constprop_0 的调用。
+// 功能：禁用IPv4接口时清理FIB：调用fib_sync_down_dev把走该设备的路由标死，fib_flush清表，rt_cache_flush并arp_ifdown。
 // 名称：fib_disable_ip
 // 地址：0xc067d048
 // 组件：Linux

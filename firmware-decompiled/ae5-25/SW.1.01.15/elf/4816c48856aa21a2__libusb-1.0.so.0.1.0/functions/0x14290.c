@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_has_capability、libusb_handle_events_timeout 的调用。
+// 功能：实现 libusb_exit：处理相关业务逻辑；调用 FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock、libusb_has_capability、FUN_00015c90，使用字符串 "libusb_exit"，并访问全局量 DAT_000301f8，根据条件分支处理。
 // 名称：libusb_exit
 // 地址：0x14290
 // 组件：libusb-1.0.so.0.1.0

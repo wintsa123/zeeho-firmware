@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vma_link_list、__vma_link_rb 的调用。
+// 功能：建立 VMA 的全部链接：插入 mm->mmap 顺序链表与 mm->mm_rb，调用 __vma_link_file 加入文件 i_mmap 树并处理 anon_vma 链接，更新 mm->map_count 等统计。
 // 名称：vma_link
 // 地址：0xc047e2a4
 // 组件：Linux

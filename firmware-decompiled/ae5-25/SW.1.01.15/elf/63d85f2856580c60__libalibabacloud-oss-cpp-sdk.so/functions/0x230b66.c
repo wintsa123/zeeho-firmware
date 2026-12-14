@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_get_nfa：查询、读取或获取所需数据；调用 std::shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>>&>、shared_ptr<std::__detail::_NFA<std::__cxx11::regex_traits<char>>,void>，返回处理结果。
 // 名称：_M_get_nfa
 // 地址：0x230b66
 // 组件：libalibabacloud-oss-cpp-sdk.so

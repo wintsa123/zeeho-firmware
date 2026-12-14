@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_read_alarm、rtc_tm_to_time64 的调用。
+// 功能：sysfs wakealarm 显示回调：读取 RTC 闹钟，若已启用则把闹钟时间转成 Unix 时间戳并输出，否则输出 0。
 // 名称：wakealarm_show
 // 地址：0xc05eb310
 // 组件：Linux

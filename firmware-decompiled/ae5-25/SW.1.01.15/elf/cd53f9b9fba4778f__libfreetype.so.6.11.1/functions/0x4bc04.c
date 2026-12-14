@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004a8e4、FUN_0004a9c0。
+// 功能：实现 FTC_ImageCache_Lookup：查询、读取或获取所需数据；调用 FUN_0004a8e4、FUN_0004a9c0、FUN_0004aaac、FUN_0004aeec，操作全局量 LAB_0004bc82、LAB_0004bd7a，根据条件分支处理，包含循环遍历。
 // 名称：FTC_ImageCache_Lookup
 // 地址：0x4bc04
 // 组件：libfreetype.so.6.11.1

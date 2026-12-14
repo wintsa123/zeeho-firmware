@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的打开路径（rtc_proc_open），调用 try_module_get、single_open、module_put。
+// 功能：打开 /proc/driver/rtc：从 PDE_DATA 取得 rtc_device，try_module_get 增加引用后调用 single_open 绑定 rtc_proc_show，失败时释放引用。
 // 名称：rtc_proc_open
 // 地址：0xc05eae84
 // 组件：Linux

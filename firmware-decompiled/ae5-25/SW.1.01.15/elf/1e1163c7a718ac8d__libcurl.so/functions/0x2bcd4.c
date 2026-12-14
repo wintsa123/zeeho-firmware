@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、close 的调用。
+// 功能：实现 thunk_FUN_00019170：处理相关业务逻辑；调用 FUN_0002c0f0、FUN_00049440、__errno_location、memset、close，使用字符串 "getaddrinfo() thread failed to start"，并访问全局量 LAB_00019198，根据条件分支处理。
 // 名称：thunk_FUN_00019170
 // 地址：0x2bcd4
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memblock_free_early、free_all_bootmem 的调用。
+// 功能：完成内存管理初始化(mem_init)：计算 max_mapnr；遍历 memblock 区域，删除页对齐以外的多余页面(__memblock_free_early)；free_all_bootmem() 把启动期占用的空闲页释放给伙伴系统；mem_init_print_info 与 printk 输出内核镜像、text/data、模块区、vmalloc 区及内存总量等布局统计，返回。
 // 名称：mem_init
 // 地址：0xc07e05de
 // 组件：Linux

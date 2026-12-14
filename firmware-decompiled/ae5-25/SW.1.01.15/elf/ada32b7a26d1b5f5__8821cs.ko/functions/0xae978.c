@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HwRateToMPTRate 的调用。
+// 功能：实现 hal_mpt_SetContinuousTx：设置、写入或发送数据；调用 printk、HwRateToMPTRate、FUN_000ac5b4、FUN_000ac702、FUN_000aca42，使用字符串 "%s%sRTW: SetContinuousTx: rate:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：hal_mpt_SetContinuousTx
 // 地址：0xae978
 // 组件：8821cs.ko

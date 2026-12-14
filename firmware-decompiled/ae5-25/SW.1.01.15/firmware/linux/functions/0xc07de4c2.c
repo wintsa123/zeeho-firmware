@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 repair_env_string、strlen 的调用。
+// 功能：处理未识别的启动参数(unknown_bootoption)：先调用 repair_env_string 还原被引号/等号拆分的参数；遍历内核参数表匹配前缀：无 early 标记且有 setup 回调则调用之，命中返回0，带值参数置位环境标记；随后把不以 '.' 开头的参数作为 init 参数存入 argv_init 数组(DAT_c0803a90)，把 "key=value" 形式的参数作为环境变量存入 envp_init 数组(DAT_c0803b18，已存在则覆盖)，数组满时把多余的初始化命令/环境标记为 "init"/"env" 并在保存溢出后用该名字覆盖；返回0。
 // 名称：unknown_bootoption
 // 地址：0xc07de4c2
 // 组件：Linux

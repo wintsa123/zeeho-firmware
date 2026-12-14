@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_windowstack_unlock 的调用。
+// 功能：实现 dfb_window_set_bounds：设置、写入或发送数据；调用 dfb_windowstack_lock、dfb_windowstack_unlock、dfb_wm_set_window_config、FUN_0005cb50，操作全局量 LAB_0005d9be、LAB_0005d992，根据条件分支处理，包含循环遍历。
 // 名称：dfb_window_set_bounds
 // 地址：0x5d938
 // 组件：libdirectfb-1.6.so.0.3.0

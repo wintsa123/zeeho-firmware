@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_retune_enable、printk 的调用。
+// 功能：实现 mmc_execute_tuning：解析输入并执行相应处理流程；调用 mmc_retune_enable、printk，根据条件分支处理，返回处理结果。
 // 名称：mmc_execute_tuning
 // 地址：0x11760
 // 组件：mmc_core.ko

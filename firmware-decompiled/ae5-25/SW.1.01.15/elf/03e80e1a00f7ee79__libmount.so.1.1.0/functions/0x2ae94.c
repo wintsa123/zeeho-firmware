@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、mnt_fs_get_srcpath 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、mnt_fs_get_srcpath、close、FUN_0003c058、getpid，使用字符串 "cxt"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_0002ae94
 // 地址：0x2ae94
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_fw_trace_handler_code：输出日志或调试信息；调用 printk、length，使用字符串 "%s%sRTW: [PHYDM] [FW Msg] Invalid cmd length …"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fw_trace_handler_code
 // 地址：0xcd60c
 // 组件：8733bs.ko

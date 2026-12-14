@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、klist_iter_init 的调用。
+// 功能：设备移除时清理其容器 class device：遍历匹配容器，从 klist 删除并移除属性、device_unregister 或调用回调。
 // 名称：attribute_container_remove_device
 // 地址：0xc0587da4
 // 组件：Linux

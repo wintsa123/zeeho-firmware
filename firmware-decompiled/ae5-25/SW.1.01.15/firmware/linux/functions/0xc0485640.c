@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_mem_range_rev 的调用。
+// 功能：在指定 node 查找对齐的空闲内存：在 [start,end) 范围内遍历 memory 区域并扣除 reserved 子区间，按 size/align 搜索（支持 bottom-up/top-down），返回物理起始地址或 0。
 // 名称：memblock_find_in_range_node
 // 地址：0xc0485640
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha256::Sha256、Crypto::Sha256::Calculate 的调用。
+// 功能：HashingUtils::CalculateSHA256(std::iostream&)：构造 Sha256 对象，从输入流读取数据计算 SHA-256 摘要并返回结果数组。
 // 名称：CalculateSHA256
 // 地址：0x349d3e
 // 组件：libaws-cpp-sdk-core.so

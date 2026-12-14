@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：创建 cJSON null 类型节点并初始化链表指针。
 // 名称：cJSON_CreateNull
 // 地址：0x43b10
 // 组件：libbt-ipc.so

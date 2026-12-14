@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_lzwstate_reset 的调用。
+// 功能：实现 ft_lzwstate_init：初始化、分配或创建对象并建立所需关联；调用 memset、ft_lzwstate_reset，读写参数对象字段。
 // 名称：ft_lzwstate_init
 // 地址：0x4cb0c
 // 组件：libfreetype.so.6.11.1

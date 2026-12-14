@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Write：设置、写入或发送数据；调用 google::protobuf::io::FileOutputStream::CopyingFileOutputStream::Write、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage、write、__errno_location，使用字符串 "google/protobuf/io/zero_copy_stream_impl.cc"，根据条件分支处理，包含循环遍历。
 // 名称：Write
 // 地址：0x97774
 // 组件：libprotobuf.so.8.0.0

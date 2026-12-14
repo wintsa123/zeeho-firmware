@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、ehci_poll_ASS 的调用。
+// 功能：实现 end_unlink_async：处理相关业务逻辑；调用 FUN_00010bd4、FUN_00014b58、FUN_0001462c、FUN_00013710、warn_slowpath_null，使用字符串 "drivers/usb/host/ehci-q.c"，根据条件分支处理，包含循环遍历。
 // 名称：end_unlink_async
 // 地址：0x14988
 // 组件：ehci-hcd.ko

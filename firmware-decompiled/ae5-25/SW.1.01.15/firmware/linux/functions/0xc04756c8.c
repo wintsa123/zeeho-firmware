@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user、printk 的调用。
+// 功能：pdflush 旧 sysctl 的写处理：向用户 buffer 写入废弃提示并返回长度。
 // 名称：pdflush_proc_obsolete
 // 地址：0xc04756c8
 // 组件：Linux

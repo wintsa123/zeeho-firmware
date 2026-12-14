@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_get_bits_per_pixel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_get_bits_per_pixel、FUN_0003ce48、FUN_0003fd64，操作全局量 DAT_00089328，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004e378
 // 地址：0x4e378
 // 组件：libavfilter.so.5.2.103

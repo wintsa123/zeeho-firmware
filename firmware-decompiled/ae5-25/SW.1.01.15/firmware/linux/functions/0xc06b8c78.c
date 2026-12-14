@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：本地构造IPv6错误上报：__alloc_skb分配错误skb，填写sock_extended_err与原始报文信息并sock_queue_err_skb入队。
 // 名称：ipv6_local_error
 // 地址：0xc06b8c78
 // 组件：Linux

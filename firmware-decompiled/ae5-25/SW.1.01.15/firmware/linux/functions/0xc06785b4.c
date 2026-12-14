@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_reserve 的调用。
+// 功能：填充接口 IPv4 link 属性：预留嵌套属性空间并把 in_dev 的 31 项 IPv4 配置数组复制到 netlink 属性中，设备无 in_dev 返回 -ENODEV、空间不足返回 -EMSGSIZE。
 // 名称：inet_fill_link_af
 // 地址：0xc06785b4
 // 组件：Linux

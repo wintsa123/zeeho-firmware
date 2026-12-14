@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_simple_request 的调用。
+// 功能：FUSE SEEK_DATA/SEEK_HOLE 实现：发送 FUSE_LSEEK 请求（offset、whence）给守护进程，成功后用 vfs_setpos 更新文件位置并返回新偏移，失败回退 generic_file_llseek。
 // 名称：fuse_lseek
 // 地址：0xc04e32d4
 // 组件：Linux

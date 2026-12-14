@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x11d] == 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_0009cf78、FUN_00020d64、FUN_000914d8、FUN_000914ee，使用字符串 "Completing interface initialization"，并访问全局量 LAB_00088244，根据条件分支处理。
 // 名称：FUN_00088180
 // 地址：0x88180
 // 组件：wpa_supplicant

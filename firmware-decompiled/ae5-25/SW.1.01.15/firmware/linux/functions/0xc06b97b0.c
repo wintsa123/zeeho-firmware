@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：在套接字flowlabel链表中按label查找：增加flowlabel引用计数并返回对应fl6。
 // 名称：fl6_sock_lookup
 // 地址：0xc06b97b0
 // 组件：Linux

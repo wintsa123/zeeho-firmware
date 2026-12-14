@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断收到的组播包源地址是否被socket的源过滤允许：在socket的ips_mc_list中查找组，按INCLUDE_EXCLUDE模式判定源是否匹配。
 // 名称：ip_mc_sf_allow
 // 地址：0xc067c968
 // 组件：Linux

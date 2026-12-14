@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 bleGattMgr_SetEventMask：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr_SetEventMask、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：bleGattMgr_SetEventMask
 // 地址：0x47e60
 // 组件：libbluetooth_service.so

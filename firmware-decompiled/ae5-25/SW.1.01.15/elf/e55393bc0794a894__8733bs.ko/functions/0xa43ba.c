@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ps_deny、LeaveAllPowerSaveModeDirect 的调用。
+// 功能：实现 rtw_hal_phydm_cal_trigger：处理相关业务逻辑；调用 rtw_ps_deny、LeaveAllPowerSaveModeDirect、rtw_phydm_iqk_trigger_all、rtw_ps_deny_cancel。
 // 名称：rtw_hal_phydm_cal_trigger
 // 地址：0xa43ba
 // 组件：8733bs.ko

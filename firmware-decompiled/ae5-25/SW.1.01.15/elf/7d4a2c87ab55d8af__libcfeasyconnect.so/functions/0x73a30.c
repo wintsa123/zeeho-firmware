@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slots_wifi_timeout 中可见建立信号连接。
+// 功能：WiFi 超时槽：获取 WifiControl 单例并把其 STA 连接完成信号连接到 slots_lamp_wificontrol。
 // 名称：slots_wifi_timeout
 // 地址：0x73a30
 // 组件：libcfeasyconnect.so

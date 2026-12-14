@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chset_is_chbw_valid、dbg_rtw_zmalloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_chset_is_chbw_valid、dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "rtw_createbss_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00010424
 // 地址：0x10424
 // 组件：8821cs.ko

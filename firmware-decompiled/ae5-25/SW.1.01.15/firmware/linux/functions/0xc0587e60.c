@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：transport class 的 setup 钩子：调用 tc->setup 回调完成 class device 初始化（若已定义）。
 // 名称：transport_setup_classdev
 // 地址：0xc0587e60
 // 组件：Linux

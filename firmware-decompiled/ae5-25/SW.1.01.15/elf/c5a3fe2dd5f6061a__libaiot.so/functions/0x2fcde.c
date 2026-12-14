@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 mbedtls_mpi_cmp_mpi：处理相关业务逻辑；操作全局量 LAB_0002fcee、LAB_0002fd5c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_mpi_cmp_mpi
 // 地址：0x2fcde
 // 组件：libaiot.so

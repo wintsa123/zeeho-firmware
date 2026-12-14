@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 时钟 settime 辅助：取得时钟描述符，校验 timespec 后调用 clock_settime 回调，结束后释放引用。
 // 名称：pc_clock_settime
 // 地址：0xc044d6a0
 // 组件：Linux

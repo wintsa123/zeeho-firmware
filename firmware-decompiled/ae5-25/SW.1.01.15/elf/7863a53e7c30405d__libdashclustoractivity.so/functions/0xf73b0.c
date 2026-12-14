@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QtPrivate::ConverterFunctor<std::vector<int>,QSequentialIterableImpl,...>::convert：Qt 元类型转换器；把源 std::vector<int> 地址写入目标 QSequentialIterableImpl 并填充 type/flags 字段，设置 sizeImpl/atImpl/moveToBeginImpl/moveToEndImpl/advance/getImpl/destroy/equal/assign 函数指针表，恒返回 1。
 // 名称：convert
 // 地址：0xf73b0
 // 组件：libdashclustoractivity.so

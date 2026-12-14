@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 putFrame：设置、写入或发送数据；调用 video::ClientRender::putFrame、LogPrint、exit、XOSAL::Mutex::lock、XOSAL::Mutex::unlock，使用字符串 "<4>[video][%s %s %s %d] BUG:"，根据条件分支处理，返回处理结果。
 // 名称：putFrame
 // 地址：0x133ec
 // 组件：libvideo.so

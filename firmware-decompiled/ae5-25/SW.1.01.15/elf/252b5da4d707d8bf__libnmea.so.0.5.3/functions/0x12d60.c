@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_zero_INFO 的调用。
+// 功能：实现 nmea_gen_init：初始化、分配或创建对象并建立所需关联；调用 nmea_zero_INFO，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：nmea_gen_init
 // 地址：0x12d60
 // 组件：libnmea.so.0.5.3

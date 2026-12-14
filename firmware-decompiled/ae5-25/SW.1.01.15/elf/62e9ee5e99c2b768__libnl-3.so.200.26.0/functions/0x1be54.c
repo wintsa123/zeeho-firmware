@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncat 的调用。
+// 功能：实现 nl_nlmsg_flags2str：处理相关业务逻辑；调用 memset、strlen、strncat、snprintf，使用字符串 "REQUEST"，并访问全局量 LAB_0001be6e，根据条件分支处理。
 // 名称：nl_nlmsg_flags2str
 // 地址：0x1be54
 // 组件：libnl-3.so.200.26.0

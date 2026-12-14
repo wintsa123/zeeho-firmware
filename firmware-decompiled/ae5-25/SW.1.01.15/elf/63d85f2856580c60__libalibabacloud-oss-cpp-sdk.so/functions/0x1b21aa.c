@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001af7f0、FUN_001b253c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001af7f0、std::forward<std::allocator<int>const&>、FUN_001b253c。
 // 名称：FUN_001b21aa
 // 地址：0x1b21aa
 // 组件：libalibabacloud-oss-cpp-sdk.so

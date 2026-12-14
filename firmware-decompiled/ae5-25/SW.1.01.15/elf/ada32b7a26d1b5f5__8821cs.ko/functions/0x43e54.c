@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、printk 的调用。
+// 功能：实现 rtw_exec_lps：处理相关业务逻辑；调用 rtw_hal_set_hwreg、printk、s，使用字符串 "%s%sRTW: %s(%s): It can\'t execute LPS withou…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_exec_lps
 // 地址：0x43e54
 // 组件：8821cs.ko

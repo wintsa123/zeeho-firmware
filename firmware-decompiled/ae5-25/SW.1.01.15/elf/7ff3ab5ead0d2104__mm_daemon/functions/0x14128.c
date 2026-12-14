@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 VectorSignedToFloat、printf，使用字符串 "[MMT][%s:%d] timestamp:%.0lf "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014128
 // 地址：0x14128
 // 组件：mm_daemon

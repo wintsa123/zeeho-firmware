@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：销毁多点触控槽位信息：kfree 释放分配的 slot 数组，清空指针。
 // 名称：input_mt_destroy_slots
 // 地址：0xc05e7100
 // 组件：Linux

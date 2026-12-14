@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：SetupWifiPage::offWifi：保存 Wifi 开关设置块（SetupWifiSwitch）为 false，即关闭 WiFi。
 // 名称：offWifi
 // 地址：0x761c4
 // 组件：libsetupviews.so.1.0.0

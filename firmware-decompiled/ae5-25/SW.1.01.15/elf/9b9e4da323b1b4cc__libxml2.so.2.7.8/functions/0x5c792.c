@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetSort、xmlXPathNodeLeadingSorted 的调用。
+// 功能：实现 xmlXPathNodeLeading：处理相关业务逻辑；调用 xmlXPathNodeSetSort、xmlXPathNodeLeadingSorted。
 // 名称：xmlXPathNodeLeading
 // 地址：0x5c792
 // 组件：libxml2.so.2.7.8

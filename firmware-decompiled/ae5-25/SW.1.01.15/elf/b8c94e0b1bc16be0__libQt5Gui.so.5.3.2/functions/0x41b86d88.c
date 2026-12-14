@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QTransform::rotate 的调用。
+// 功能：实现 rotate：处理相关业务逻辑；调用 QPainter::rotate、QMessageLogger::warning、QTransform::rotate、FUN_41b8644c，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：rotate
 // 地址：0x41b86d88
 // 组件：libQt5Gui.so.5.3.2

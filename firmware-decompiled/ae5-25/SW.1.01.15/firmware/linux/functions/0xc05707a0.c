@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_PrintN、gckOS_Print 的调用。
+// 功能：打印 GPU 驱动配置横幅及 Galcore 版本号，并输出内核模块参数。
 // 名称：_DumpDriverConfigure
 // 地址：0xc05707a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 splitItem：复制、移动或整理数据；调用 QTextEngine::splitItem、FUN_41b1dfc0、FUN_41b1df90、FUN_41b1de28、memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：splitItem
 // 地址：0x41b1a9c8
 // 组件：libQt5Gui.so.5.3.2

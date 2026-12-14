@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get_override 的调用。
+// 功能：实现 __res_nsend：处理相关业务逻辑；调用 __resolv_context_get_override、FUN_00015e80。
 // 名称：__res_nsend
 // 地址：0x15edc
 // 组件：libresolv-2.30.so

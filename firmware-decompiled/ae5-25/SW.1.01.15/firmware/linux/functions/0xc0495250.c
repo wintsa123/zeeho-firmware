@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __unregister_chrdev_region、cdev_del 的调用。
+// 功能：注销字符设备区域并释放关联 cdev：调用 __unregister_chrdev_region，若区域挂有 cdev 则 cdev_del，最后 kfree 区域节点
 // 名称：__unregister_chrdev
 // 地址：0xc0495250
 // 组件：Linux

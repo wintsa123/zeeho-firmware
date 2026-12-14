@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::cpp::RepeatedEnumFieldGenerator::GenerateByteSize、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、google::protobuf::io::Printer::Outdent，根据条件分支处理，返回处理结果。
 // 名称：GenerateByteSize
 // 地址：0x42458
 // 组件：libprotoc.so.8.0.0

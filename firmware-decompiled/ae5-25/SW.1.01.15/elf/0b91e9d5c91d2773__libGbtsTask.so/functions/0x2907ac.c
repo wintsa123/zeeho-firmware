@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x5f9b34fb 写入 param_2 偏移 1 处的操作。
+// 功能：实现 CsrBtUuidExpand：处理相关业务逻辑；调用 __stack_chk_fail，操作全局量 LAB_002907d8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtUuidExpand
 // 地址：0x2907ac
 // 组件：libGbtsTask.so

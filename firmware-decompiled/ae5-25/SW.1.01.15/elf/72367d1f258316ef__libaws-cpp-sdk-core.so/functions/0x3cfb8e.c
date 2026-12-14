@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size 的调用。
+// 功能：将 deque<function<void()>*> 迭代器重新绑定到指定节点缓冲区，设置其 current/first/last 指针。
 // 名称：_M_set_node
 // 地址：0x3cfb8e
 // 组件：libaws-cpp-sdk-core.so

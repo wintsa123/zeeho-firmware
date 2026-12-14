@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbEmptyQueue、pthread_mutex_destroy 的调用。
+// 功能：实现 RtbQueueFree：清理、释放相关资源或注销对象；调用 RtbEmptyQueue、pthread_mutex_destroy、free，根据条件分支处理，读写参数对象字段。
 // 名称：RtbQueueFree
 // 地址：0x1c330
 // 组件：librtkvnd.so

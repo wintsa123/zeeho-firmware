@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase、binder_dec_node_part_0 的调用。
+// 功能：删除一个 binder_ref：从目标 node 的引用表和 proc 的描述符红黑树移除，释放对应节点引用并归还结构。
 // 名称：binder_delete_ref
 // 地址：0xc060fed8
 // 组件：Linux

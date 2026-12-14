@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：比较内存数组与 C 字符串：逐字节比较，字符串须在数组长度位置结束且不能提前遇到结束符。
 // 名称：aws_array_eq_c_str
 // 地址：0x55c87c
 // 组件：libaws-cpp-sdk-core.so

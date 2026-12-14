@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、QMetaObject::cast 的调用。
+// 功能：实现 insertItem：设置、写入或发送数据；调用 QComboBox::insertItem、count、QMetaObject::cast、QPersistentModelIndex::operator_cast_to_QModelIndex_、QIcon::isNull，操作全局量 LAB_418cb8ae，根据条件分支处理，读写参数对象字段。
 // 名称：insertItem
 // 地址：0x418cb7f0
 // 组件：libQt5Widgets.so.5.3.2

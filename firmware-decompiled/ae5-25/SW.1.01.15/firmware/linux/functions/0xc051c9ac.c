@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_start_tag），调用 software_udf、_find_next_zero_bit_le、_find_first_zero_bit_le。
+// 功能：为请求分配标签并启动：在空闲标签位图中查找合适 tag（优先读写方向匹配的范围），写入请求 tag、挂入活动链表，并调用 blk_start_request 后返回失败或成功。
 // 名称：blk_queue_start_tag
 // 地址：0xc051c9ac
 // 组件：Linux

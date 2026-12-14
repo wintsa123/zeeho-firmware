@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、std::_Rb_tree_decrement 的调用。
+// 功能：实现 Previous：处理相关业务逻辑；调用 webrtc::MapWrapper::Previous、find、std::_Rb_tree_decrement，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Previous
 // 地址：0x3b1a8
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、init_timer_key 的调用。
+// 功能：初始化 wb_domain：清零结构、初始化定时器和 fprop 全局比例计数器。
 // 名称：wb_domain_init
 // 地址：0xc046a3d0
 // 组件：Linux

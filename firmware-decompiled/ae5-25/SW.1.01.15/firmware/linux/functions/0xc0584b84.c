@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放驱动对象底层内存：地址达到 0x11 时关闭中断，按页描述符修正计数并释放缓存块。
 // 名称：driver_release
 // 地址：0xc0584b84
 // 组件：Linux

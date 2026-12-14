@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、call_rcu_sched 的调用。
+// 功能：释放 overlayfs dentry 的层信息：dput 上层 dentry，循环 dput 各下层 dentry，然后通过 call_rcu_sched 延迟释放 ovl_entry 内存。
 // 名称：ovl_dentry_release
 // 地址：0xc04e8b48
 // 组件：Linux

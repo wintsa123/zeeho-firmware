@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：检查 DHE 参数是否满足安全策略要求；先检查 param_1、param_2、param_3 是否为空；返回计算结果或状态码。
 // 名称：FUN_004b4d38
 // 地址：0x4b4d38
 // 组件：libaws-cpp-sdk-core.so

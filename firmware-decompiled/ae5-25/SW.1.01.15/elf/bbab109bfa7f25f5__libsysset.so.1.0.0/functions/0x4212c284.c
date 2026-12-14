@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::allocateNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QHash<QString,QVariant> 插入节点辅助：从哈希数据分配节点，写入哈希槽与 next 链，复制 key 的 QString 数据指针并 ref，QVariant 拷贝构造值，把节点挂到桶头并递增元素计数。
 // 名称：FUN_4212c284
 // 地址：0x4212c284
 // 组件：libsysset.so.1.0.0

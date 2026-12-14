@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASYNC_WAIT_CTX_new、ASYNC_start_job 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASYNC_WAIT_CTX_new、ASYNC_start_job、ERR_put_error，使用字符串 "ssl/ssl_lib.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_00032d80
 // 地址：0x32d80
 // 组件：libssl.so.1.1

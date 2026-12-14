@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、_M_v 的调用。
+// 功能：哈希表就地插入节点：计算键哈希并查找，按需扩容，分配包含 string_view 键与 vector<string_view> 值的节点，返回插入结果。
 // 名称：_M_emplace<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>>
 // 地址：0x3f4618
 // 组件：libaws-cpp-sdk-core.so

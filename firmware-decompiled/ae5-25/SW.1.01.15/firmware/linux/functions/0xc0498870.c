@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、mntput 的调用。
+// 功能：结束一次路径遍历并清理 nameidata：ref 模式下 path_put 当前路径、释放 symlink 栈中各级 link path、释放 root path；RCU 模式下退出 RCU 临界区并清 root；最后把栈深度归零。
 // 名称：terminate_walk
 // 地址：0xc0498870
 // 组件：Linux

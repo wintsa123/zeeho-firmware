@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：实现 driver_bt_vendor_mct_stop：清理、释放相关资源或注销对象；调用 driver_get_log_level、fprintf、memset，使用字符串 "[GOC-D] bt mct stop start%s"，并访问全局量 DAT_0013cd28，根据条件分支处理。
 // 名称：driver_bt_vendor_mct_stop
 // 地址：0x29be8
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：向指定设备回复 PIN 码，发送 AT+PIN 命令并返回失败标志。
 // 名称：BTSrv_setPinReply
 // 地址：0x35220
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_walker_unlink_constprop_0、kfree 的调用。
+// 功能：结束 FIB6 dump：摘除遍历器并释放分配的 walker 对象。
 // 名称：fib6_dump_end
 // 地址：0xc06a7540
 // 组件：Linux

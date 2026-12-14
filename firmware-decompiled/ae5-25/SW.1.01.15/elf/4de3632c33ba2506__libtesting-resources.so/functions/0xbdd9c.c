@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsNormalizableWhitespace 的调用。
+// 功能：校验字节能否作为 XML 字符：调用 IsNormalizableWhitespace，非空白且小于 0x20 的控制字符判为非法。
 // 名称：IsValidXmlCharacter
 // 地址：0xbdd9c
 // 组件：libtesting-resources.so

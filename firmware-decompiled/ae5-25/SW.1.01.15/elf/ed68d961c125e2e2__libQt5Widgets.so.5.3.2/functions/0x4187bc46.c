@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 horizontalSpacing、verticalSpacing 的调用。
+// 功能：实现 minimumHeightForWidth：处理相关业务逻辑；调用 QGridLayout::minimumHeightForWidth、horizontalSpacing、verticalSpacing、FUN_4187bbbc，根据条件分支处理，返回处理结果。
 // 名称：minimumHeightForWidth
 // 地址：0x4187bc46
 // 组件：libQt5Widgets.so.5.3.2

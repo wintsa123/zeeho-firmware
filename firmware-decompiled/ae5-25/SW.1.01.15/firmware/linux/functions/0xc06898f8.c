@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm4_ipcomp_rcv_part_0 的调用。
+// 功能：AH协议接收入口：转调xfrm4协议接收核心。
 // 名称：xfrm4_ah_rcv
 // 地址：0xc06898f8
 // 组件：Linux

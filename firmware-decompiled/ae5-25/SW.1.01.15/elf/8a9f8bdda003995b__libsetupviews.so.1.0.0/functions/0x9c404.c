@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::isChecked、setStereoState 的调用。
+// 功能：SetupBongiovi::stereoChange：立体声复选框状态变化时更新界面状态并执行立体声开关设置。
 // 名称：stereoChange
 // 地址：0x9c404
 // 组件：libsetupviews.so.1.0.0

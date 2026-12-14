@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、EC_POINT_copy 的调用。
+// 功能：实现 ec_GF2m_simple_add：设置、写入或发送数据；调用 EC_POINT_is_at_infinity、EC_POINT_copy、BN_CTX_new、BN_CTX_start、BN_CTX_get，操作全局量 LAB_0020169e、LAB_0020168e，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GF2m_simple_add
 // 地址：0x2015ec
 // 组件：libECSDK.so

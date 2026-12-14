@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::flush 的调用。
+// 功能：实现 flush：复制、移动或整理数据；调用 QTextStream::flush，返回处理结果。
 // 名称：flush
 // 地址：0x4155f098
 // 组件：libQt5Core.so.5.3.2

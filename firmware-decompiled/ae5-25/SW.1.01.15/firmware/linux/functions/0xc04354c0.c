@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sched_change_group 的调用。
+// 功能：把任务迁移到新的 task_group：关中断并更新 rq 时钟，调用 sched_change_group 切换 cgroup 归属，同步 fair/rt 调度实体在新组上的队列归属。
 // 名称：sched_move_task
 // 地址：0xc04354c0
 // 组件：Linux

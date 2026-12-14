@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_RaiseException、std::terminate 的调用。
+// 功能：实现 __cxa_throw：构造异常对象并抛出异常；调用 __cxa_get_globals、__cxa_init_primary_exception、_Unwind_RaiseException、__cxa_begin_catch、std::terminate，读写参数对象字段。
 // 名称：__cxa_throw
 // 地址：0x41c9c654
 // 组件：libstdc++.so.6.0.28

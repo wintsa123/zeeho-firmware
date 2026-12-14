@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 this + 0xbc 处的函数指针间接调用。
+// 功能：实现 beforeLoop：处理相关业务逻辑；调用 CarbitECSDK::ECHandler::beforeLoop，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：beforeLoop
 // 地址：0x181d2c
 // 组件：libECSDK.so

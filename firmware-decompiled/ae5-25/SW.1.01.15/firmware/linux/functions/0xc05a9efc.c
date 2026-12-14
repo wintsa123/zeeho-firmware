@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kstrdup 的调用。
+// 功能：分配并初始化 MTD 分区：根据分区描述计算并校验偏移/大小（处理负偏移、自动放置、对齐、重叠与坏块标记），用 slab 分配分区结构、kstrdup 复制名称并设置标志后加入分区链表。
 // 名称：allocate_partition
 // 地址：0xc05a9efc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找字符串中的字符、计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、strlen、malloc、memcpy、FUN_000204c8，使用字符串 "DPP: URI(information): %s"，并访问全局量 LAB_0002c18c，根据条件分支处理。
 // 名称：FUN_0002c184
 // 地址：0x2c184
 // 组件：wpa_supplicant

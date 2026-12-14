@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_getres、direct_messages_warn 的调用。
+// 功能：实现 direct_clock_resolution：处理相关业务逻辑；调用 clock_getres、direct_messages_warn、direct_messages_bug、__errno_location、direct_messages_perror，使用字符串 "direct_clock_resolution"，并访问全局量 LAB_0001f5ac，按多分支选择处理路径。
 // 名称：direct_clock_resolution
 // 地址：0x1f52c
 // 组件：libdirect-1.6.so.0.3.0

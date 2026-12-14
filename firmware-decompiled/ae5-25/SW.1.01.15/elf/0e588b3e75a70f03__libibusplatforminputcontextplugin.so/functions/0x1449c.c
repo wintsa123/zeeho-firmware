@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformInputContext::QPlatformInputContext、QObject::connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformInputContext::QPlatformInputContext、operator_new、FUN_0001422c、QObject::connect、QMetaObject::Connection::~Connection，使用字符串 "2CommitText(QDBusVariant)"，并访问全局量 PTR_LAB_00015b88_1_00028db8，根据条件分支处理。
 // 名称：FUN_0001449c
 // 地址：0x1449c
 // 组件：libibusplatforminputcontextplugin.so

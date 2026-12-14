@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::CZString::CZString、Value::CZString::data 的调用。
+// 功能：实现 key：处理相关业务逻辑；调用 Json::ValueIteratorBase::key、Value::CZString::CZString、Value::CZString::data、Value::CZString::index、Value::Value，根据条件分支处理，返回处理结果。
 // 名称：key
 // 地址：0x179e14
 // 组件：libECSDK.so

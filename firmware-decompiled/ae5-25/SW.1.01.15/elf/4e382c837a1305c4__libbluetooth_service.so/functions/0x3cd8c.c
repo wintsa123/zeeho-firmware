@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、PreTreatmentEvent::getInstance 的调用。
+// 功能：实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTRfcommCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、PreTreatmentEvent::getInstance、DataMemoryBarrier、__cxa_guard_acquire，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT_0006ba34，根据条件分支处理。
 // 名称：BTRfcommCbk
 // 地址：0x3cd8c
 // 组件：libbluetooth_service.so

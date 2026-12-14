@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 PutObjectRetention：设置、写入或发送数据；调用 Aws::S3::S3Client::PutObjectRetention、Aws::Utils::Outcome<Aws::S3::Model::PutObjectRetentionResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICo…
 // 名称：PutObjectRetention
 // 地址：0x2820f8
 // 组件：libaws-cpp-sdk-s3.so

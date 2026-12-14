@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_clear_error、BIO_s_file 的调用。
+// 功能：实现 SSL_use_certificate_chain_file：处理相关业务逻辑；调用 block、ERR_clear_error、BIO_s_file、BIO_new、ERR_put_error，使用字符串 "ssl/ssl_rsa.c"，并访问全局量 LAB_00038c7e，根据条件分支处理。
 // 名称：SSL_use_certificate_chain_file
 // 地址：0x39270
 // 组件：libssl.so.1.1

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 157 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 157 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libusbmuxd-2.0.so.6.0.0`
 
@@ -16,13 +16,13 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x13fa0](functions/0x13fa0.c) 调用 close 并返回其结果。
-- [0x14090](functions/0x14090.c) 将调用转交给 usbmuxd\_recv\_timeout，不传入参数。
-- [0x147dc](functions/0x147dc.c) 将 param\_1 写入 DAT\_0002719c。
+- [0x13200](functions/0x13200.c) 实现 usbmuxd\_events\_subscribe：处理相关业务逻辑；调用 pthread\_once、pthread\_mutex\_lock、malloc、pthread\_mutex\_unlock、fprintf，使用字符串 "\[libusbmuxd\] ERROR: %s: malloc failed "，并访问全局量 DAT\_000271d0，根据条件分支处理。
+- [0x1337c](functions/0x1337c.c) 实现 usbmuxd\_events\_unsubscribe：处理相关业务逻辑；调用 pthread\_mutex\_lock、FUN\_0001564c、memcpy、free、FUN\_000156ac，操作全局量 DAT\_000271e0、DAT\_000271bc，根据条件分支处理，包含循环遍历。
+- [0x1346c](functions/0x1346c.c) 实现 usbmuxd\_subscribe：处理相关业务逻辑；调用 block、usbmuxd\_events\_unsubscribe、pthread\_once、pthread\_mutex\_lock、malloc，使用字符串 "\[libusbmuxd\] ERROR: %s: malloc failed "，并访问全局量 DAT\_000271d8，根据条件分支处理。
 
 ## 调用线索
 
-[0x11724](functions/0x11724.c) → [0x11bc4](functions/0x11bc4.c) · [0x11c48](functions/0x11c48.c) → [0x11be8](functions/0x11be8.c) · [0x11c8c](functions/0x11c8c.c) → [0x1564c](functions/0x1564c.c) · [0x11c8c](functions/0x11c8c.c) → [0x155c0](functions/0x155c0.c) · [0x11ce0](functions/0x11ce0.c) → [0x1492c](functions/0x1492c.c)
+[0x13200](functions/0x13200.c) → [0x155d4](functions/0x155d4.c) · [0x13200](functions/0x13200.c) → [0x15550](functions/0x15550.c) · [0x13200](functions/0x13200.c) → [0x15534](functions/0x15534.c) · [0x1337c](functions/0x1337c.c) → [0x1564c](functions/0x1564c.c) · [0x1337c](functions/0x1337c.c) → [0x156ac](functions/0x156ac.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

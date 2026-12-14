@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68、FUN_000dab9c，操作全局量 LAB_0009b6fc、LAB_0009b5d2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009b57c
 // 地址：0x9b57c
 // 组件：libasan.so.5.0.0

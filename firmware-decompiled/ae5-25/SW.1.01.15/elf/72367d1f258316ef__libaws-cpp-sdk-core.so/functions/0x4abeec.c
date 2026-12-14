@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置握手消息边界后调用 s2n_negotiate，结束后恢复消息类型游标
 // 名称：FUN_004abeec
 // 地址：0x4abeec
 // 组件：libaws-cpp-sdk-core.so

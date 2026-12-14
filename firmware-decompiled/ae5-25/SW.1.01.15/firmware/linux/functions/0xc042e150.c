@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取任务的 active pid 命名空间：从任务主 pid 结构的最深层 upid 取出对应 pid_namespace 指针。
 // 名称：task_active_pid_ns
 // 地址：0xc042e150
 // 组件：Linux

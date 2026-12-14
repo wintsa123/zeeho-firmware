@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_pop 的调用。
+// 功能：实现 CONF_modules_finish：处理相关业务逻辑；调用 sk_num、sk_pop、CRYPTO_free、sk_free，操作全局量 DAT_00372c50，根据条件分支处理，包含循环遍历。
 // 名称：CONF_modules_finish
 // 地址：0x1f1da4
 // 组件：libECSDK.so

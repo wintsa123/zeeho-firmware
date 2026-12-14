@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSAX2InitDefaultSAXHandler、xmlCreatePushParserCtxt 的调用。
+// 功能：实现 xmlNewTextWriterDoc：初始化、分配或创建对象并建立所需关联；调用 memset、xmlSAX2InitDefaultSAXHandler、xmlCreatePushParserCtxt、FUN_000b951c、xmlNewDoc，使用字符串 "xmlNewTextWriterDoc : error at xmlCreatePushP…"，并访问全局量 LAB_000b93d0_1，根据条件分支处理。
 // 名称：xmlNewTextWriterDoc
 // 地址：0xb98b4
 // 组件：libxml2.so.2.9.4

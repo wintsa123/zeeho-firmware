@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__memzero 的调用。
+// 功能：分配 sg 请求对象：关中断从内核缓存/列表取请求结构，清零关键字段并记录当前时间（毫秒）。
 // 名称：sg_add_request
 // 地址：0xc05a5260
 // 组件：Linux

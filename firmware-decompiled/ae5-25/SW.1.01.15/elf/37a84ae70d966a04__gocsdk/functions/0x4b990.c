@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00073d24、webrtc::Config::identifier<webrtc::ExtendedFilter>、FUN_00044c5c、webrtc::Config::default_value<webrtc::ExtendedFilter>、__cxa_guard_acquire，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b990
 // 地址：0x4b990
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_pageblock_migratetype 的调用。
+// 功能：初始化内存 zone 的页帧元数据：更新 zone 最大 PFN，逐页设置 zone/node 标志、引用计数与 LRU 链表，并按块设置页迁移类型。
 // 名称：memmap_init_zone
 // 地址：0xc07f34ec
 // 组件：Linux

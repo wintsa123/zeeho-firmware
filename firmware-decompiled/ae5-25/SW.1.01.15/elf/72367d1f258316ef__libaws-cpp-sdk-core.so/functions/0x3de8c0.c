@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回哈希节点 _Hash_node_value_base<std::pair<void* const, Aws::Utils::ComponentRegistry::ComponentDescriptor>> 中 _M_storage._M_value 的const 地址（即 pair<哈希表> 的存储位置）。
 // 名称：_M_valptr
 // 地址：0x3de8c0
 // 组件：libaws-cpp-sdk-core.so

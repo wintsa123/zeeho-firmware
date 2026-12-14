@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 GetEnum：查询、读取或获取所需数据；调用 google::protobuf::internal::ExtensionSet::GetEnum，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GetEnum
 // 地址：0x566b4
 // 组件：libprotobuf.so.8.0.0

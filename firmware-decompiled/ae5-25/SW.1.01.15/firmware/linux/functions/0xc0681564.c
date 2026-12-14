@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、inet_frag_create 的调用。
+// 功能：查找分片队列：以frag_key在rhashtable中查找，命中则返回，未命中则调用inet_frag_create创建。
 // 名称：inet_frag_find
 // 地址：0xc0681564
 // 组件：Linux

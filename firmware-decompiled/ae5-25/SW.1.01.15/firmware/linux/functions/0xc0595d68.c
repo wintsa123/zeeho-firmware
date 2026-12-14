@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_add_host_with_dma），调用 dev_printk、scsi_mq_setup_tags、blk_init_tags。
+// 功能：注册 SCSI host：校验参数、建立命令池与 tag set、sysfs/procfs 节点、创建 EH 线程和工作队列、启用运行时 PM。
 // 名称：scsi_add_host_with_dma
 // 地址：0xc0595d68
 // 组件：Linux

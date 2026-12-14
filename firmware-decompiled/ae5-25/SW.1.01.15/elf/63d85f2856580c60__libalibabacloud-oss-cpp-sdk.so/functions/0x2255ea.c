@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、remove 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::c_str、remove，返回处理结果。
 // 名称：FUN_002255ea
 // 地址：0x2255ea
 // 组件：libalibabacloud-oss-cpp-sdk.so

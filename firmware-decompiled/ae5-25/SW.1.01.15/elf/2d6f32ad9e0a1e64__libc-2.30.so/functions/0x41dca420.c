@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnsignedSaturate、LZCOUNT 的调用。
+// 功能：实现 rindex：处理相关业务逻辑；调用 UnsignedSaturate、LZCOUNT，操作全局量 LAB_41dca49a，根据条件分支处理，包含循环遍历。
 // 名称：rindex
 // 地址：0x41dca420
 // 组件：libc-2.30.so

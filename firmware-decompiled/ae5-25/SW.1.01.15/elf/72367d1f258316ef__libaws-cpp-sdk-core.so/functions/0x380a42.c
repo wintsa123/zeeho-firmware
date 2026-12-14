@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ShouldRetry 的调用。
+// 功能：StandardRetryStrategy 的 ShouldRetry 实现：判断请求错误与已有重试次数是否满足可重试条件，并执行对应策略的配额/退避检查。
 // 名称：ShouldRetry
 // 地址：0x380a42
 // 组件：libaws-cpp-sdk-core.so

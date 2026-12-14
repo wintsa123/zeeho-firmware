@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：NET_RX_SOFTIRQ 主处理：按剩余预算与时间片遍历每 CPU poll_list，逐个调用 NAPI 的 poll 回调，根据返回值重新挂入链表或调用 napi_complete_done 完成，超时或达到配额时 raise_softirq_irqoff 重新触发自身。
 // 名称：net_rx_action
 // 地址：0xc0627488
 // 组件：Linux

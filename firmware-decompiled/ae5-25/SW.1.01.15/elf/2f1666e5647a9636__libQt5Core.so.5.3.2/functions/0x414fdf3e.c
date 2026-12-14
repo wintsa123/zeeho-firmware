@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QString::QString 的调用。
+// 功能：实现 languageToCode：处理相关业务逻辑；调用 QLocalePrivate::languageToCode、FUN_414dabe4、QString::fromLatin1_helper、QString::QString、FUN_41501c3e，操作全局量 DAT_415e274a、DAT_415e2748，根据条件分支处理，读写参数对象字段。
 // 名称：languageToCode
 // 地址：0x414fdf3e
 // 组件：libQt5Core.so.5.3.2

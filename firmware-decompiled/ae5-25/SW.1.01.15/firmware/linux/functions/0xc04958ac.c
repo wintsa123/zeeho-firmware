@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_to_user 的调用。
+// 功能：向用户态复制 stat64 结构：组装 64 位字段与时间戳并 arm_copy_to_user，必要时清零兼容位
 // 名称：cp_new_stat64
 // 地址：0xc04958ac
 // 组件：Linux

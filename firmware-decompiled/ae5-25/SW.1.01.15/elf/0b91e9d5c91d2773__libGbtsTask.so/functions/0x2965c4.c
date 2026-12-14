@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、localtime 的调用。
+// 功能：实现 btsnoop_capture：处理相关业务逻辑；调用 memset、time、localtime、ap_is_log_file_overwrite、sprintf，使用字符串 "%s/bt_snoop_%04d%02d%02d%02d%02d%02d.cfa"，并访问全局量 DAT_00485c1c，按多分支选择处理路径。
 // 名称：btsnoop_capture
 // 地址：0x2965c4
 // 组件：libGbtsTask.so

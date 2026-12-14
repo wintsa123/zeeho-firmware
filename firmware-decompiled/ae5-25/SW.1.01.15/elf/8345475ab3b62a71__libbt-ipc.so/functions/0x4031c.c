@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：AAP 数据到达指示：与 iAP 相同的处理，经 mBTRfcommCbk 事件 4 上报 EVENT_RFCOMM_DATA_IND。
 // 名称：AT_INDICATE_AAP_INCOMING_DATA
 // 地址：0x4031c
 // 组件：libbt-ipc.so

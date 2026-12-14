@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00029aca、FUN_00021d28。
+// 功能：实现 qName：处理相关业务逻辑；调用 QXmlAttributes::qName、FUN_00029aca、FUN_00021d28，返回处理结果。
 // 名称：qName
 // 地址：0x238cc
 // 组件：libQt5Xml.so.5.3.2

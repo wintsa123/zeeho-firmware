@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 DAT_41e6464c ^ __pointer_chk_guard 处的函数指针间接调用。
+// 功能：实现 freelocale：处理相关业务逻辑；调用 FUN_41d91384、free，操作全局量 DAT_41e612d4、DAT_41e6467c，根据条件分支处理，包含循环遍历。
 // 名称：freelocale
 // 地址：0x41d924d0
 // 组件：libc-2.30.so

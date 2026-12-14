@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_LeaveLowPower、halbtcoutsrc_setbttestmode 的调用。
+// 功能：实现 hal_btcoex_btset_testode：处理相关业务逻辑；调用 halbtcoutsrc_LeaveLowPower、halbtcoutsrc_setbttestmode、halbtcoutsrc_NormalLowPower，返回处理结果。
 // 名称：hal_btcoex_btset_testode
 // 地址：0xa9d84
 // 组件：8733bs.ko

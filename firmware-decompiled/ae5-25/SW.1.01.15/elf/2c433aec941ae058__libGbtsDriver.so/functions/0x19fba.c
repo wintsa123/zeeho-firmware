@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、open 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、SBORROW4、open、driver_get_log_level、fprintf，使用字符串 "/proc/chipid"，并访问全局量 LAB_0001a10c，根据条件分支处理。
 // 名称：FUN_00019fba
 // 地址：0x19fba
 // 组件：libGbtsDriver.so

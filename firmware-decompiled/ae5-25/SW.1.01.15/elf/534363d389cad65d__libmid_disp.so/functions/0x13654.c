@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 MID_DISP_Set_DisplayModeBgc：设置、写入或发送数据；调用 IPC_FunctionCall、__android_log_print，使用字符串 "DispMiddleware"，根据条件分支处理。
 // 名称：MID_DISP_Set_DisplayModeBgc
 // 地址：0x13654
 // 组件：libmid_disp.so

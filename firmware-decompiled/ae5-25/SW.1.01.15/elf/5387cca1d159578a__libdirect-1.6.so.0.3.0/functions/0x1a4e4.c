@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 direct_processor_recycle：处理相关业务逻辑；操作全局量 LAB_00015b7c，读写参数对象字段。
 // 名称：direct_processor_recycle
 // 地址：0x1a4e4
 // 组件：libdirect-1.6.so.0.3.0

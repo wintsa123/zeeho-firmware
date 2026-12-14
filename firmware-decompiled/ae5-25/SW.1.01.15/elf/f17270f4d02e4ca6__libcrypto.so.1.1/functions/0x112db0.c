@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 IDEA_set_encrypt_key：转换、编码或序列化数据；读写参数对象字段，使用常量 0xffff。
 // 名称：IDEA_set_encrypt_key
 // 地址：0x112db0
 // 组件：libcrypto.so.1.1

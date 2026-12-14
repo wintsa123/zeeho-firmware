@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlSkipBlankChars 的调用。
+// 功能：实现 xmlParseEnumerationType：解析输入并执行相应处理流程；调用 FUN_0003446a、xmlNextChar、xmlSkipBlankChars、xmlParseNmtoken、xmlStrEqual，使用字符串 "standalone: attribute enumeration value token…"，并访问全局量 LAB_00036af8，根据条件分支处理。
 // 名称：xmlParseEnumerationType
 // 地址：0x36a88
 // 组件：libxml2.so.2.7.8

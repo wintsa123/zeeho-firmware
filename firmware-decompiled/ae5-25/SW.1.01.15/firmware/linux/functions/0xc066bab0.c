@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、CARRY4 的调用。
+// 功能：构造并发送 TCP RST：解析入包并设置带 ACK 的复位序号，处理时间戳与 IP 选项，经 ip_send_unicast_reply 发出，释放临时 skb。
 // 名称：tcp_v4_send_reset
 // 地址：0xc066bab0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::begin、std::__cxx11::string::end 的调用。
+// 功能：过滤模式分组谓词：对字符串区间调用 FUN_000b7b20 判断其是否为正/负过滤项。
 // 名称：FUN_000a70ee
 // 地址：0xa70ee
 // 组件：libtesting-resources.so

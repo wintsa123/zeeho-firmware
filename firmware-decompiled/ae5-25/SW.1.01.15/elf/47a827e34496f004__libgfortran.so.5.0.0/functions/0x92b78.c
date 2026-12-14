@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000948bc、FUN_000929b8、_gfortran_generate_error、FUN_000950b8，使用字符串 "Bad value on logical read"，并访问全局量 LAB_00092bb6，根据条件分支处理。
 // 名称：FUN_00092b78
 // 地址：0x92b78
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、__close_nocancel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 munmap、__close_nocancel，读写参数对象字段。
 // 名称：FUN_41dbfa88
 // 地址：0x41dbfa88
 // 组件：libc-2.30.so

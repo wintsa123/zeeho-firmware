@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::VectorImpl::clear 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __android_log_print、android::VectorImpl::clear、android::String8::clear、PropertyClose、PropertyOpen，使用字符串 "<<NULL>>"，并访问全局量 DAT_00043610，根据条件分支处理。
 // 名称：FUN_00024838
 // 地址：0x24838
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 measurementSystem：处理相关业务逻辑；调用 QLocalePrivate::measurementSystem，操作全局量 DAT_415e4fc4、DAT_415e4fc8，根据条件分支处理，包含循环遍历。
 // 名称：measurementSystem
 // 地址：0x414fd684
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QHash<QString,int> 节点复制：复制 key 时递增 QString 引用并拷贝整型值。
 // 名称：duplicateNode
 // 地址：0x41e9f4cc
 // 组件：libcomviews.so.1.0.0

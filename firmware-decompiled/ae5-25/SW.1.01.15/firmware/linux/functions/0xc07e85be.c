@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/softirqs 表项，输出各软中断的触发计数。
 // 名称：proc_softirqs_init
 // 地址：0xc07e85be
 // 组件：Linux

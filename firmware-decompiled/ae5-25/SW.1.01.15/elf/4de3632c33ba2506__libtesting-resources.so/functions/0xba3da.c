@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlwaysTrue 的调用。
+// 功能：恒返回 false（借助 AlwaysTrue 防止编译器优化掉条件分支）。
 // 名称：AlwaysFalse
 // 地址：0xba3da
 // 组件：libtesting-resources.so

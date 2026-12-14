@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 background：处理相关业务逻辑；调用 QPainter::background、QMessageLogger::warning、FUN_41b86268，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：background
 // 地址：0x41b86a68
 // 组件：libQt5Gui.so.5.3.2

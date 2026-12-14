@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、kstrdup 的调用。
+// 功能：解析 framebuffer 启动选项：在 DAT_c0800b58 的 fb 名称表中按前缀匹配 "名称:" 取出选项串（特殊前缀 offb 另处理），选项以 "off" 开头时返回 1（关闭显示），否则返回 0；无匹配时使用默认选项 _DAT_c0848168 并 kstrdup 后经 *param_2 输出指针。
 // 名称：fb_get_options
 // 地址：0xc0549cb8
 // 组件：Linux

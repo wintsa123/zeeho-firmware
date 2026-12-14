@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrameFormat::QTextFrameFormat、QTextTableFormat::QTextTableFormat 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b34418、FUN_41b1dc50、FUN_41b4266a、FUN_41b420e8、FUN_41b1dd10，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b408d0
 // 地址：0x41b408d0
 // 组件：libQt5Gui.so.5.3.2

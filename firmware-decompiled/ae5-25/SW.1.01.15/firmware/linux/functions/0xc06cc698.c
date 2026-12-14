@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_proc_exit、netlink_kernel_release 的调用。
+// 功能：退出 IPv4 FIB net 命名空间：fib_proc_exit 删除 fib proc 条目，netlink_kernel_release 释放 net+0x154 的 fib netlink 套接字并清零，ip_fib_net_exit 释放 FIB 表与哈希结构。
 // 名称：fib_net_exit
 // 地址：0xc06cc698
 // 组件：Linux

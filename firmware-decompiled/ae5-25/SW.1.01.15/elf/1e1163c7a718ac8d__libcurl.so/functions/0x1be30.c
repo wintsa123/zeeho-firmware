@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、setsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00049440、FUN_0001b450、FUN_0001e650、__errno_location、FUN_00046d4c，使用字符串 "sa_addr inet_ntop() failed with errno %d: %s"，并访问全局量 LAB_0001be60，根据条件分支处理。
 // 名称：FUN_0001be30
 // 地址：0x1be30
 // 组件：libcurl.so

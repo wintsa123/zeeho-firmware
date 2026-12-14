@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wctype_l 的调用。
+// 功能：实现 _M_convert_to_wmask：转换、编码或序列化数据；调用 __wctype_l，使用字符串 "alpha"，根据条件分支处理，返回处理结果。
 // 名称：_M_convert_to_wmask
 // 地址：0x251860
 // 组件：libECSDK.so

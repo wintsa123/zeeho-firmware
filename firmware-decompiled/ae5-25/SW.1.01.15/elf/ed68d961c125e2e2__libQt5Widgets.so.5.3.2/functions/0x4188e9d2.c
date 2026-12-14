@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QObject::setParent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::cast、FUN_418900f2、FUN_418746d2、FUN_4188cc0c、FUN_41873dbe，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4188e9d2
 // 地址：0x4188e9d2
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：创建或连接本地 UNIX 域流式套接字：mode=1 创建服务端（fchmod 0666、O_NONBLOCK、unlink/bind/listen 5），mode=0 创建非阻塞客户端并 connect。
 // 名称：bt_create_socket
 // 地址：0x39aa0
 // 组件：libbt-ipc.so

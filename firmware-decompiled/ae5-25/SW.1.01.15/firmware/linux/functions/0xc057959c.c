@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_FreeContiguous、gckOS_Free 的调用。
+// 功能：销毁 GCK MMU 对象：释放各页表节点、连续内存、命令缓冲、互斥锁及对象本身。
 // 名称：_Destroy
 // 地址：0xc057959c
 // 组件：Linux

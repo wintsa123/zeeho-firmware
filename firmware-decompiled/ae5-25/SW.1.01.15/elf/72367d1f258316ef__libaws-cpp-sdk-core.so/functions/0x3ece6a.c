@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：allocator_traits<StlAllocator<unsigned char>> 的 max_size：返回该字节分配器允许分配的最大元素数。
 // 名称：_S_max_size<Aws::Crt::StlAllocator<unsigned_char>const>
 // 地址：0x3ece6a
 // 组件：libaws-cpp-sdk-core.so

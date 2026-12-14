@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。
+// 功能：实现 audioTrackNum：处理相关业务逻辑；调用 playback::ClientMetaData::audioTrackNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "<4>[-lplayback][%s %s %s %d] BUG:"，根据条件分支处理，读写参数对象字段。
 // 名称：audioTrackNum
 // 地址：0x13548
 // 组件：libplayback.so

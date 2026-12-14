@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_get_fw_version、printk 的调用。
+// 功能：实现 halrf_iqk_dbg：处理相关业务逻辑；调用 halrf_get_fw_version、printk、odm_read_4byte，使用字符串 "%s%sRTW: [RF] %-20s: 0x%x "，并访问全局量 LAB_000eb0da，根据条件分支处理。
 // 名称：halrf_iqk_dbg
 // 地址：0xeaa12
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QRinput_new2 的调用。
+// 功能：内部字节编码入口：创建 QRinput，以 8 位模式追加数据后编码。
 // 名称：FUN_41ea88c8
 // 地址：0x41ea88c8
 // 组件：libcomviews.so.1.0.0

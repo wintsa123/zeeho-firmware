@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_bind_zeroblob 的调用。
+// 功能：实现 sqlite3_bind_zeroblob64：初始化、分配或创建对象并建立所需关联；调用 sqlite3_mutex_enter、sqlite3_bind_zeroblob、FUN_00027830、sqlite3_mutex_leave，操作全局量 LAB_00034e10，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_bind_zeroblob64
 // 地址：0x34db4
 // 组件：libsqlite3.so.0.8.6

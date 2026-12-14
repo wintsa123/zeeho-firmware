@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、HintPreloadData 的调用。
+// 功能：keyring GC 选择迭代器：检查 key 标志（0x21）与过期时间，符合清除条件的 key 增加引用计数并返回真，将其加入待释放列表。
 // 名称：keyring_gc_select_iterator
 // 地址：0xc0500968
 // 组件：Linux

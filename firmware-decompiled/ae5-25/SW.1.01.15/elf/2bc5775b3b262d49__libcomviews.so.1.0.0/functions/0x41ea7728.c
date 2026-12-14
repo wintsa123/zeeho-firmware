@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：释放位流：释放数据缓冲及 BitStream 结构体本身。
 // 名称：BitStream_free
 // 地址：0x41ea7728
 // 组件：libcomviews.so.1.0.0

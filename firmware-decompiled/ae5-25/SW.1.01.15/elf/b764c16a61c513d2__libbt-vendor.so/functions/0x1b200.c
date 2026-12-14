@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001b100。
+// 功能：实现 print_sbc_header：输出日志或调试信息；调用 FUN_0001b100，使用字符串 "syncword: %02x"，并访问全局量 UNK_00023880。
 // 名称：print_sbc_header
 // 地址：0x1b200
 // 组件：libbt-vendor.so

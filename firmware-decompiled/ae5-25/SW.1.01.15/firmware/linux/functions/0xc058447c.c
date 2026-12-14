@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kobject_uevent 的调用。
+// 功能：上线设备：设备处于离线状态时调用总线 online 回调，成功后清除离线标志并广播事件。
 // 名称：device_online
 // 地址：0xc058447c
 // 组件：Linux

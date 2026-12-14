@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：QSharedPointer 删除器：析构并释放 spappframework::ModuleProperty 对象。
 // 名称：deleter
 // 地址：0x28498
 // 组件：libdashclustormodule.so

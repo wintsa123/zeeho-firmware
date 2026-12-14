@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<ComDeviceInfo> 节点复制：逐元素新建节点、拷贝 QString 指针并递增引用计数。
 // 名称：node_copy
 // 地址：0x41ea022a
 // 组件：libcomviews.so.1.0.0

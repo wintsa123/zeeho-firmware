@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUartDrvStop 的调用。
+// 功能：实现 delay_close_bt_handle：解析输入并执行相应处理流程；调用 FUN_000341d0、FUN_00027d18、FUN_00021644、CsrUartDrvStop、FUN_0001ff20，使用字符串 "OK"，根据条件分支处理。
 // 名称：delay_close_bt_handle
 // 地址：0x34210
 // 组件：gocsdk

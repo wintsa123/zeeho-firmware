@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::document、QTextDocument::documentLayout 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidgetTextControl::document、QTextDocument::documentLayout、FUN_41917778、QPlainTextDocumentLayout::priv、QTextDocument::documentMargin，操作全局量 LAB_41916038、LAB_41916076，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41915e42
 // 地址：0x41915e42
 // 组件：libQt5Widgets.so.5.3.2

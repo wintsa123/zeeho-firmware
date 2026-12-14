@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SOBJ_Reset_ReadFailInfo 的调用。
+// 功能：实现 IPC_SobjCallBk_Reset_ReadFailInfo_Handler：清理、释放相关资源或注销对象；调用 SOBJ_Reset_ReadFailInfo，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：IPC_SobjCallBk_Reset_ReadFailInfo_Handler
 // 地址：0x1edcc
 // 组件：libpregine.so

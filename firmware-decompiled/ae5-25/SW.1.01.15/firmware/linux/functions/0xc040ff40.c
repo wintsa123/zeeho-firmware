@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_notify_die、ptrace_break 的调用。
+// 功能：ARM 私有系统调用分发：处理 0x0fxxxx 号段的分支经过零页、断点、cacheflush、get/set TLS，其他号段返回 -ENOSYS 或转 bad_syscall
 // 名称：arm_syscall
 // 地址：0xc040ff40
 // 组件：Linux

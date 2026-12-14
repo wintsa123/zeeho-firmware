@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：为提供器指针向量分配并拷贝一段元素：按迭代器区间计算数量、申请空间，未初始化拷贝后返回首地址，异常时释放已分配内存。
 // 名称：_M_allocate_and_copy<std::move_iterator<aws_credentials_provider**>>
 // 地址：0x3ef2a0
 // 组件：libaws-cpp-sdk-core.so

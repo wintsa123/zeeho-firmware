@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的取消路径（__kthread_cancel_work_sync），调用 warn_slowpath_null、__kthread_cancel_work、kthread_flush_work。
+// 功能：同步取消 kthread 工作：先 try cancel，若 work 正在执行则用 kthread_flush_work 等它完成，保证取消后不再运行。
 // 名称：__kthread_cancel_work_sync
 // 地址：0xc042fd7c
 // 组件：Linux

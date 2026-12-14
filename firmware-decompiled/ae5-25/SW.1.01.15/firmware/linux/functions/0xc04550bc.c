@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 search_extable 的调用。
+// 功能：遍历模块的异常表区间（extable），调用 search_extable 查找与给定地址匹配的异常处理项，找到即返回。
 // 名称：search_module_extables
 // 地址：0xc04550bc
 // 组件：Linux

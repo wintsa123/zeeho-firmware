@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_prepare_lock、clk_core_get_boundaries 的调用。
+// 功能：clk_round_rate 速率取整接口：句柄有效时持 prepare 锁，调用 clk_core_get_boundaries 获取频率上下限，再用 clk_core_round_rate_nolock 计算最接近目标速率的可配置值；解锁后成功返回取整结果（由栈上目标值更新），失败返回错误码；空句柄返回 0。
 // 名称：clk_round_rate
 // 地址：0xc054e534
 // 组件：Linux

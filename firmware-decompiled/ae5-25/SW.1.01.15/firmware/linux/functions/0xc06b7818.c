@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：处理IPv6 CALIPSO逐跳选项：解析CALIPSO安全标签并记录到skb，格式错误时kfree_skb并返回错误。
 // 名称：ipv6_hop_calipso
 // 地址：0xc06b7818
 // 组件：Linux

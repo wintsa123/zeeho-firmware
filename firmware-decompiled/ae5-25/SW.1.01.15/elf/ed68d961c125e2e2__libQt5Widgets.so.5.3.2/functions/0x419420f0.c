@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::start、QAbstractItemView::dragDropMode 的调用。
+// 功能：实现 dragMoveEvent：复制、移动或整理数据；调用 QTreeView::dragMoveEvent、QBasicTimer::start、QAbstractItemView::dragDropMode、QDropEvent::source、FUN_4187399e，操作全局量 LAB_41925010、LAB_41924f46，按多分支选择处理路径，读写参数对象字段。
 // 名称：dragMoveEvent
 // 地址：0x419420f0
 // 组件：libQt5Widgets.so.5.3.2

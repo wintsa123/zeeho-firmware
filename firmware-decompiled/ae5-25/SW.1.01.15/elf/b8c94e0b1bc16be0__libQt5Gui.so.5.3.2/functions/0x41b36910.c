@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrame::firstPosition、QTextTable::cellAt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextFrame::firstPosition、FUN_41b367b0、FUN_41b3c3fc、FUN_41b3c33e、FUN_41b3c594，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_41b36910
 // 地址：0x41b36910
 // 组件：libQt5Gui.so.5.3.2

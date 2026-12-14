@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_realloc、FT_Stream_GetChar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ft_mem_realloc、FT_Stream_GetChar、FT_Stream_GetUShort、ft_mem_free，操作全局量 LAB_00021c08，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00021b94
 // 地址：0x21b94
 // 组件：libfreetype.so.6.11.1

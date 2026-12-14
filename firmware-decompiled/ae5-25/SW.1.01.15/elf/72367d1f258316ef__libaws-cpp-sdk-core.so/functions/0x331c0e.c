@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 SecretAccessKey 保存到 AWSCredentials 成员 this+0x18
 // 名称：SetAWSSecretKey
 // 地址：0x331c0e
 // 组件：libaws-cpp-sdk-core.so

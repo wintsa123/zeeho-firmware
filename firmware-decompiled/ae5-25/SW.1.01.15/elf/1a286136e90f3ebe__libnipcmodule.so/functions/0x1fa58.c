@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：api_data_fate：仅将目标结构第10字节置1，随后返回源指针（fate 模式占位实现）。
 // 名称：api_data_fate
 // 地址：0x1fa58
 // 组件：libnipcmodule.so

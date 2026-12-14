@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_hw_efuse_88xx 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_000c1a3a、write_hw_efuse_88xx、efuse，使用字符串 "[ERR]write efuse "，并访问全局量 LAB_000c1f60，根据条件分支处理。
 // 名称：FUN_000c1edc
 // 地址：0xc1edc
 // 组件：8821cs.ko

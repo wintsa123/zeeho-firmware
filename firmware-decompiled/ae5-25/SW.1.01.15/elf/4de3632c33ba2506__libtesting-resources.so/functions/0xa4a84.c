@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Message::Message、testing::Message::GetString_abi_cxx11_ 的调用。
+// 功能：构造 gtest 环境变量名：以 "gtest_" 拼接参数名并将全部字符转大写，得到 GTEST_ 形式变量名。
 // 名称：FUN_000a4a84
 // 地址：0xa4a84
 // 组件：libtesting-resources.so

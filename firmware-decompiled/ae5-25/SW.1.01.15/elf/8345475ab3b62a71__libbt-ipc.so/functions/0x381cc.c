@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：添加 BLE GATT Characteristic Service：记录 gattId/UUID 长度/属性，十六进制打印 UUID 与值字节后返回 0（仅日志占位）。
 // 名称：BleGattMgr_addCharacService
 // 地址：0x381cc
 // 组件：libbt-ipc.so

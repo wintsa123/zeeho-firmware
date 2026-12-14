@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 4 处的操作。
+// 功能：/proc/net/ip6_flowlabel序列迭代器start：按序号在flowlabel哈希表定位节点并返回。
 // 名称：ip6fl_seq_start
 // 地址：0xc06b9698
 // 组件：Linux

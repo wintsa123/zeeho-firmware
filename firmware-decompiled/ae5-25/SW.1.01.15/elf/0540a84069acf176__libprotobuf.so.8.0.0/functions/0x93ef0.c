@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback 的调用。
+// 功能：实现 ParseAndMergeMessageSetItem：输出日志或调试信息；调用 google::protobuf::internal::WireFormat::ParseAndMergeMessageSetItem、io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback、io::ArrayInputStream::ArrayInputStream、io::CodedInputStream::Ref…
 // 名称：ParseAndMergeMessageSetItem
 // 地址：0x93ef0
 // 组件：libprotobuf.so.8.0.0

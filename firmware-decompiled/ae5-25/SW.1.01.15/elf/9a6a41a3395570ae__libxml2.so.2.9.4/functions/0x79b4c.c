@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParseURIRaw、strcmp 的调用。
+// 功能：实现 xmlNanoFTPUpdateURL：设置、写入或发送数据；调用 xmlParseURIRaw、strcmp、xmlFreeURI，操作全局量 LAB_00079bc8、DAT_000d0ec4，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNanoFTPUpdateURL
 // 地址：0x79b4c
 // 组件：libxml2.so.2.9.4

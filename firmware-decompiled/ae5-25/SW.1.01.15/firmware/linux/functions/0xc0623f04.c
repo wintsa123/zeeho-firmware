@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：注销协议包处理回调：在对应协议哈希链表中查找并删除 packet_type 项，未找到时 printk 警告。
 // 名称：__dev_remove_pack
 // 地址：0xc0623f04
 // 组件：Linux

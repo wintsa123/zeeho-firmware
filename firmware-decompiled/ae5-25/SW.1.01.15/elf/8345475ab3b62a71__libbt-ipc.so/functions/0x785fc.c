@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_can_send_command_packet_now、hci_send_bccmd_packet 的调用。
+// 功能：CSR 芯片测试模式控制：在 HCI 命令可发送时按模式号发送对应 BCCMD 测试/复位命令，0x40 启动、0x41 停止 DSP 管理器。
 // 名称：csr_btchipset_test_mode
 // 地址：0x785fc
 // 组件：libbt-ipc.so

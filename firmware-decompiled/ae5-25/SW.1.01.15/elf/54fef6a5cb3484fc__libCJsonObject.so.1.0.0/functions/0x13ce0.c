@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strncmp、FUN_00013a84、FUN_000139e8、VectorSignedToFloat、pow，使用字符串 "null"，并访问全局量 DAT_0002a104，根据条件分支处理。
 // 名称：FUN_00013ce0
 // 地址：0x13ce0
 // 组件：libCJsonObject.so.1.0.0

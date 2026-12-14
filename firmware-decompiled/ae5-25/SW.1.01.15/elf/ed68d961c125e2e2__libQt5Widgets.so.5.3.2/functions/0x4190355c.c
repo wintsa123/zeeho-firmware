@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::QIcon、QAbstractButton::icon 的调用。
+// 功能：实现 itemIcon：处理相关业务逻辑；调用 QToolBox::itemIcon、FUN_419032fa、QIcon::QIcon、QAbstractButton::icon，根据条件分支处理，返回处理结果。
 // 名称：itemIcon
 // 地址：0x4190355c
 // 组件：libQt5Widgets.so.5.3.2

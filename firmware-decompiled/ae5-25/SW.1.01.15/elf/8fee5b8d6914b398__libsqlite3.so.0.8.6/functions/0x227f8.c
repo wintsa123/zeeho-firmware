@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sqlite3_strnicmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000175d8、strlen、sqlite3_strnicmp，使用字符串 "onoffalseyestruextrafull"，并访问全局量 DAT_000841c0，根据条件分支处理。
 // 名称：FUN_000227f8
 // 地址：0x227f8
 // 组件：libsqlite3.so.0.8.6

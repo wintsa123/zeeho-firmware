@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：vector<string>::_M_allocate_and_copy：分配 n 个元素内存并用移动迭代器未初始化拷贝到新内存。
 // 名称：_M_allocate_and_copy<std::move_iterator<std::__cxx11::string*>>
 // 地址：0xc51a6
 // 组件：libtesting-resources.so

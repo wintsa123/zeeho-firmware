@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log，使用字符串 "top block unavailable for requested intra4x4 …"，并访问全局量 DAT_00441b5c，根据条件分支处理。
 // 名称：FUN_0011078c
 // 地址：0x11078c
 // 组件：libavcodec.so.56.13.100

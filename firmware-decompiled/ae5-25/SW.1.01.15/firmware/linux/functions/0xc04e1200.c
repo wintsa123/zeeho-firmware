@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_jiffies_64、timespec64_to_jiffies 的调用。
+// 功能：将 timespec64 超时转换为绝对 jiffies：纳秒裁剪到 999999999，timespec64_to_jiffies 换算后加上当前 jiffies_64。
 // 名称：time_to_jiffies.part.0
 // 地址：0xc04e1200
 // 组件：Linux

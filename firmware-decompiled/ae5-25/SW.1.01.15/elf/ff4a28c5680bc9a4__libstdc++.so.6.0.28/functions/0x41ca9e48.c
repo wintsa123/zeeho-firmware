@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Init::Init、locale 的调用。
+// 功能：实现 sync_with_stdio：执行同步、等待或加解锁操作；调用 std::ios_base::sync_with_stdio、Init::Init、locale::~locale、stdio_filebuf、ios::rdbuf，操作全局量 DAT_41d693bc、PTR__streambuf_41d669ac，根据条件分支处理，返回处理结果。
 // 名称：sync_with_stdio
 // 地址：0x41ca9e48
 // 组件：libstdc++.so.6.0.28

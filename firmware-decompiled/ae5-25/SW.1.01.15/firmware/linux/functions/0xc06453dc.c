@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get 的调用。
+// 功能：按 kind 查找已注册 ematch 匹配器：遍历全局链表比较 ops->kind，命中后 try_module_get 增加模块引用，模块正在卸载则返回 NULL。
 // 名称：tcf_em_lookup
 // 地址：0xc06453dc
 // 组件：Linux

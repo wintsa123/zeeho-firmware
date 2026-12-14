@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0xf0 按位与的结果是否为零。
+// 功能：tcp match 的 checkentry：检查参数 invflags 的保留位（高 4 位）是否为 0，非 0 返回 -EINVAL，合法返回 0。
 // 名称：tcp_mt_check
 // 地址：0xc064e38c
 // 组件：Linux

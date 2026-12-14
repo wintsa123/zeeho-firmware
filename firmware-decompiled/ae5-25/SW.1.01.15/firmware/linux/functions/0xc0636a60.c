@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc2863_policy 的调用。
+// 功能：初始化设备的 linkwatch 状态：清空事件标志并调用 rfc2863_policy 设置初始 operstate。
 // 名称：linkwatch_init_dev
 // 地址：0xc0636a60
 // 组件：Linux

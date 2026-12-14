@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000da9e0、FUN_000e39e4。
+// 功能：实现 __asan_describe_address：处理相关业务逻辑；调用 FUN_000da9e0、FUN_000e39e4、FUN_00039980、FUN_000e3a54，操作全局量 DAT_00115a58。
 // 名称：__asan_describe_address
 // 地址：0xd7d70
 // 组件：libasan.so.5.0.0

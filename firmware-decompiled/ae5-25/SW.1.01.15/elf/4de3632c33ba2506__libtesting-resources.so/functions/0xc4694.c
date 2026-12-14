@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_on_container_copy_construction 的调用。
+// 功能：allocator_traits<allocator<string>>::_S_select_on_copy：调用 select_on_container_copy_construction 并返回分配器指针。
 // 名称：_S_select_on_copy
 // 地址：0xc4694
 // 组件：libtesting-resources.so

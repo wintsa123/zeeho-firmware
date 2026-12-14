@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、truncate_pagecache 的调用。
+// 功能：写失败处理：truncate_pagecache 截断超出新大小的页并释放对应块（fat_truncate_blocks）。
 // 名称：fat_write_failed
 // 地址：0xc04d993c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find、aws_linked_hash_table_move_node_to_end_of_list 的调用。
+// 功能：查找链式哈希表键命中后把对应节点移动到链表末尾，用于维护最近使用顺序；命中时输出节点值并调用移动辅助，未命中输出 0 并返回查找状态。
 // 名称：aws_linked_hash_table_find_and_move_to_back
 // 地址：0x56916c
 // 组件：libaws-cpp-sdk-core.so

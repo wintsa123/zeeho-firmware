@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase 的调用。
+// 功能：实现 Clear：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::SourceLocationTable::Clear、_M_erase，读写参数对象字段，返回处理结果。
 // 名称：Clear
 // 地址：0x9a8d8
 // 组件：libprotobuf.so.8.0.0

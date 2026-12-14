@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：向 XML 输出字符动态数组追加一个字符：按需扩容，写入末尾并递增长度。
 // 名称：Push
 // 地址：0x3b3ae6
 // 组件：libaws-cpp-sdk-core.so

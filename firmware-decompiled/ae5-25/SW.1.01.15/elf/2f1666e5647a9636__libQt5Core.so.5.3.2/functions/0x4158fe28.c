@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonValue::QJsonValue 的调用。
+// 功能：实现 value：处理相关业务逻辑；调用 QJsonObject::value、FUN_4158ef62、FUN_4158f640、QJsonValue::QJsonValue，根据条件分支处理，返回处理结果。
 // 名称：value
 // 地址：0x4158fe28
 // 组件：libQt5Core.so.5.3.2

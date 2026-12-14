@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_http_connection_release 的调用。
+// 功能：释放 HTTP 流引用：计数归零时记录最终释放日志，调用流虚表销毁函数、执行保存的关闭回调并传入用户数据，再释放连接引用；中途释放记录剩余计数
 // 名称：aws_http_stream_release
 // 地址：0x45044c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、ConfigWord::isUnableFestival 的调用。
+// 功能：platformtheme::slots_PrivateEggs(int)：私密彩蛋索引接收槽；功能被禁用时打印 return 并返回；首次运行由 DAT_02135d0e 标志触发，从属性 persist.sys.nprivateindex 读取索引值（QString::toInt），非 0 时存入 this+0x5b4 后清标志；参数大于 0 时写入 this+0x5b4、打印日志并把 QString::number 出来的索引写入属性 persist.sys.nprivateindex；最后 slot_checkEggsTimeout。
 // 名称：slots_PrivateEggs
 // 地址：0xd8f78
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_set_request_method 的调用。
+// 功能：设置请求方法：把 aws_byte_cursor 传给 aws_http_message_set_request_method，返回错误码。
 // 名称：SetMethod
 // 地址：0x3f9fa2
 // 组件：libaws-cpp-sdk-core.so

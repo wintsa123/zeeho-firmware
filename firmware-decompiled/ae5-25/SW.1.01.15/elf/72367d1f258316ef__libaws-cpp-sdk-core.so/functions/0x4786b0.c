@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：计算证书扩展数据转换为 UTF-8 文本后的长度
 // 名称：s2n_cert_get_utf8_string_from_extension_data_length
 // 地址：0x4786b0
 // 组件：libaws-cpp-sdk-core.so

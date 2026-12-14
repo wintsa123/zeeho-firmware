@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 copy：复制、移动或整理数据；调用 Json::ValueIteratorBase::copy，返回处理结果。
 // 名称：copy
 // 地址：0x178df0
 // 组件：libECSDK.so

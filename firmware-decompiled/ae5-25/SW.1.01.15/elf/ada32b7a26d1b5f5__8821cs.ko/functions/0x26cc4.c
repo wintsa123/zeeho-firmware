@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_passing_time_ms、rtw_list_insert_tail 的调用。
+// 功能：实现 _rtw_free_network：清理、释放相关资源或注销对象；调用 _rtw_get_passing_time_ms、rtw_list_insert_tail、__local_bh_enable_ip，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_free_network
 // 地址：0x26cc4
 // 组件：8821cs.ko

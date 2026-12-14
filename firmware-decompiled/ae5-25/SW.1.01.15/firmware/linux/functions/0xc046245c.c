@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、wait_for_stable_page 的调用。
+// 功能：write_begin 时获取并锁定页缓存页：根据 AOP_FLAG 决定 GFP 掩码（0xe 或 0x1e），调用 pagecache_get_page 取页，并 wait_for_stable_page 等待稳定。
 // 名称：grab_cache_page_write_begin
 // 地址：0xc046245c
 // 组件：Linux

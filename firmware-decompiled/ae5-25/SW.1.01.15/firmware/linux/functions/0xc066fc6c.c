@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、crypto_alloc_base 的调用。
+// 功能：重设 Fast Open 密钥：分配并初始化新加密上下文，调用 crypto_alloc_base 创建变换并导入密钥，成功后 RCU 替换全局指针并释放旧上下文，失败打印错误。
 // 名称：tcp_fastopen_reset_cipher
 // 地址：0xc066fc6c
 // 组件：Linux

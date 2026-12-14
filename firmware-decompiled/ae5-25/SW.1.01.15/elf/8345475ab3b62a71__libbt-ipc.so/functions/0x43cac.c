@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、VectorSignedToFloat 的调用。
+// 功能：创建 cJSON 整数数组：创建数组节点并把输入整型数组逐项转换为 number 节点挂链。
 // 名称：cJSON_CreateIntArray
 // 地址：0x43cac
 // 组件：libbt-ipc.so

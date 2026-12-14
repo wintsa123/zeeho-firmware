@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IDataBuffer_Requestor::PeekData 的调用。
+// 功能：实现 DataBuffer_PeekData：查询、读取或获取所需数据；调用 DirectFB::IDataBuffer_Requestor::PeekData，操作全局量 PTR_Flush_000bddf4。
 // 名称：DataBuffer_PeekData
 // 地址：0x6bd4c
 // 组件：libdirectfb-1.6.so.0.3.0

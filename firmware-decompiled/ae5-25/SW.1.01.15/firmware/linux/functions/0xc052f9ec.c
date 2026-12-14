@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、kobject_get_unless_zero 的调用。
+// 功能：在 kset 列表中按名称查找 kobject 并返回持有引用的对象
 // 名称：kset_find_obj
 // 地址：0xc052f9ec
 // 组件：Linux

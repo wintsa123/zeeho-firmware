@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Endpoint::ClientContextParameters::SetParameter。
+// 功能：EndpointParameter 可变查找外壳：构造临时参数，经 39fdee/39fe4c 以谓词 3a2ab6 查找后清理。
 // 名称：FUN_0039ee7c
 // 地址：0x39ee7c
 // 组件：libaws-cpp-sdk-core.so

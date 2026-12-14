@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a23d8、FUN_000a2130。
+// 功能：实现 _gfortran_unpack0_char4：处理相关业务逻辑；调用 FUN_000a23d8、FUN_000a2130，操作全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：_gfortran_unpack0_char4
 // 地址：0xa27e8
 // 组件：libgfortran.so.5.0.0

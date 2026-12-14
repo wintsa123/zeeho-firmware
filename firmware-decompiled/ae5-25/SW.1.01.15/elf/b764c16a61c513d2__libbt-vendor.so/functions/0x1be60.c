@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_profile_state 的调用。
+// 功能：实现 rtk_add_le_data_count：检查条件或比较数据并返回判断结果；调用 FUN_0001b100、update_profile_state，使用字符串 "rtk_add_le_data_count, data_type is %x"，并访问全局量 LAB_000158e0，根据条件分支处理。
 // 名称：rtk_add_le_data_count
 // 地址：0x1be60
 // 组件：libbt-vendor.so

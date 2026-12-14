@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::free_helper、QObject 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41afcc68、free、FUN_41ad6ab4、QHashData::free_helper、FUN_41afcfac，操作全局量 PTR_LAB_41afc4ee_1_41bf1850，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41afccc0
 // 地址：0x41afccc0
 // 组件：libQt5Gui.so.5.3.2

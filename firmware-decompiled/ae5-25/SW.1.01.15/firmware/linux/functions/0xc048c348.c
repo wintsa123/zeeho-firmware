@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 migrate_page、software_udf 的调用。
+// 功能：迁移带 buffer_head 的页：保存并转移缓冲区关联，锁定全部 buffer，调整 buffer 页指针后复制页内容并解除旧关联
 // 名称：buffer_migrate_page
 // 地址：0xc048c348
 // 组件：Linux

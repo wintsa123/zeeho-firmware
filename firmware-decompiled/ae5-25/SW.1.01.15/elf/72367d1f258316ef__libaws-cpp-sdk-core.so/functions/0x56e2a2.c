@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_eq 的调用。
+// 功能：判断两个 aws_string 是否逐字节相等：校验非空字符串有效性，同一指针返回真，任一为空返回假，否则以各自长度和数据区（偏移+8）调用 aws_array_eq 比较。
 // 名称：aws_string_eq
 // 地址：0x56e2a2
 // 组件：libaws-cpp-sdk-core.so

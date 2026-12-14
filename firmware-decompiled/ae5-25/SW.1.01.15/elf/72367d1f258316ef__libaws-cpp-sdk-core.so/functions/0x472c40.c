@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_clean_up、aws_default_allocator 的调用。
+// 功能：清理并释放 PKCS#11 互斥锁对象
 // 名称：FUN_00472c40
 // 地址：0x472c40
 // 组件：libaws-cpp-sdk-core.so

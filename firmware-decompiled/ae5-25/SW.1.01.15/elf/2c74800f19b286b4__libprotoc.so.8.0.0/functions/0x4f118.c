@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::cpp::PrimitiveFieldGenerator::GenerateByteSize、FUN_0004ef4c、google::protobuf::io::Printer::Print，返回处理结果。
 // 名称：GenerateByteSize
 // 地址：0x4f118
 // 组件：libprotoc.so.8.0.0

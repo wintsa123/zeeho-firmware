@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusAbstractInterface::asyncCallWithArgumentList、QDBusPendingReplyData::QDBusPendingReplyData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00015f30、FUN_00016264、FUN_00016280、FUN_00016290、FUN_000162a0，使用字符串 "Destroy"，并访问全局量 LAB_00016872，按多分支选择处理路径。
 // 名称：FUN_00016468
 // 地址：0x16468
 // 组件：libibusplatforminputcontextplugin.so

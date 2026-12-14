@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034be6a。
+// 功能：normal_iterator 谓词调用：解引用得到当前字符并转调 FUN_0034be6a 评估谓词，返回真值结果。
 // 名称：FUN_0034cff6
 // 地址：0x34cff6
 // 组件：libaws-cpp-sdk-core.so

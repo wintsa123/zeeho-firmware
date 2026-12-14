@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_architecture_part_0 的调用。
+// 功能：读取 CPU 架构版本：架构探测值未就绪时触发异常路径，否则返回全局架构编号
 // 名称：cpu_architecture
 // 地址：0xc040f334
 // 组件：Linux

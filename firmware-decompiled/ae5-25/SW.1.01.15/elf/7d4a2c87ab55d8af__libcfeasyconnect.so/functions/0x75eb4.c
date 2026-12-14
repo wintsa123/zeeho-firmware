@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ACC 功能状态槽：ACC 启用时更新功能显示并读取巡航/跟车数据，刷新目标速度。
 // 名称：slots_lamp_acc_function_status
 // 地址：0x75eb4
 // 组件：libcfeasyconnect.so

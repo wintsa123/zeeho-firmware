@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CAST_decrypt、vrev 的调用。
+// 功能：实现 CAST_cbc_encrypt：转换、编码或序列化数据；调用 CAST_decrypt、vrev、CAST_encrypt、CONCAT17、CONCAT16，操作全局量 LAB_00099114、LAB_00099100，按多分支选择处理路径，包含循环遍历。
 // 名称：CAST_cbc_encrypt
 // 地址：0x98ee8
 // 组件：libcrypto.so.1.1

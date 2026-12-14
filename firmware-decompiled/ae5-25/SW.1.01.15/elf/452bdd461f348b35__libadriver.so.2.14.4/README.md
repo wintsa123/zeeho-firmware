@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 514 · 未确认 169 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 514 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libadriver.so.2.14.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getOutTotalSize、getInTotalSize、\~SpAdc。以下功能依据静态注释推断。
+共享库 · init、unInit、write。以下功能依据静态注释推断。
 
-- [0x18ab8](functions/0x18ab8.c) SpAdc：读取 OutTotalSize。
-- [0x18abc](functions/0x18abc.c) SpAdc：读取 InTotalSize。
-- [0x18ac0](functions/0x18ac0.c) 析构 SpAdc 对象。
+- [0x18b2c](functions/0x18b2c.c) 实现 init：初始化、分配或创建对象并建立所需关联；调用 SpAdc::init、AUDIF\_Get\_Bsbuf\_Base、AUDIF\_Get\_Bsbuf\_Size，读写参数对象字段，返回处理结果。
+- [0x18b48](functions/0x18b48.c) 实现 unInit：清理、释放相关资源或注销对象；调用 SpAdc::unInit、AUDIF\_Free\_Bsbuf\_Virt，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x18b68](functions/0x18b68.c) 实现 write：设置、写入或发送数据；调用 SpAdc::write、audioPrint，使用字符串 "&lt;3&gt;\[%s %s %s %d\] ERR:"，返回处理结果。
 
 ## 调用线索
 

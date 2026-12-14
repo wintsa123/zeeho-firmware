@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_cancel 的调用。
+// 功能：实现 FLOW_Choke：处理相关业务逻辑；调用 timer_cancel、__stack_chk_fail、FUN_00276888，根据条件分支处理，读写参数对象字段。
 // 名称：FLOW_Choke
 // 地址：0x278344
 // 组件：libGbtsTask.so

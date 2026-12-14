@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_any_retrans_done_part_0 的调用。
+// 功能：收到 ACK 后决定连接是否可继续保持打开状态，更新超时/探测相关状态。
 // 名称：tcp_try_keep_open
 // 地址：0xc0660fa0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt6_ifdown、del_timer 的调用。
+// 功能：网络命名空间退出时释放 FIB6 路由表资源：清理各表节点、失效 inetpeer、移除路由并停止 GC 定时器。
 // 名称：fib6_net_exit
 // 地址：0xc06a71c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QTouchEvent::TouchPoint::TouchPoint 的调用。
+// 功能：QList<QTouchEvent::TouchPoint>::detach_helper：调用 QListData::detach 分离共享数据并逐个拷贝构造 TouchPoint 元素，递减旧数据引用计数，归零时析构旧元素并 QListData::dispose 释放。
 // 名称：detach_helper
 // 地址：0x2b820
 // 组件：libeasyconnectmodule.so

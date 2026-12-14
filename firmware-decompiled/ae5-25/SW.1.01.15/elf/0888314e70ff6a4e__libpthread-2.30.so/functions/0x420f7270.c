@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_getattr_np：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420fdabc、fopen，使用字符串 "__rlimit_resource"，并访问全局量 LAB_420f72a0，根据条件分支处理。
 // 名称：pthread_getattr_np
 // 地址：0x420f7270
 // 组件：libpthread-2.30.so

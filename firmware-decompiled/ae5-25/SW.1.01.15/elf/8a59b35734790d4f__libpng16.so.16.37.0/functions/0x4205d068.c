@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_image_free 的调用。
+// 功能：实现 png_image_finish_read：查询、读取或获取所需数据；调用 FUN_42057878、FUN_4206abc8、FUN_42057f50、png_image_free，使用字符串 "png_image_finish_read: damaged PNG_IMAGE_VERS…"，并访问全局量 LAB_4205d15e，根据条件分支处理。
 // 名称：png_image_finish_read
 // 地址：0x4205d068
 // 组件：libpng16.so.16.37.0

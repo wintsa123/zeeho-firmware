@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_former_request、attempt_merge 的调用。
+// 功能：尝试与调度器队列中前一个请求头合并：取得 former 请求并调用 attempt_merge，成功时把当前请求作为被合并对象处理。
 // 名称：attempt_front_merge
 // 地址：0xc051fd8c
 // 组件：Linux

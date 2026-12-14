@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 mbedtls_pk_decrypt：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffc180、0x0001f110、0xffffc100，返回处理结果。
 // 名称：mbedtls_pk_decrypt
 // 地址：0x1f0fc
 // 组件：libaiot.so

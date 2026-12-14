@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_get_down_load、OPENSSL_LH_set_down_load 的调用。
+// 功能：实现 OBJ_NAME_cleanup：清理、释放相关资源或注销对象；调用 OPENSSL_LH_get_down_load、OPENSSL_LH_set_down_load、OPENSSL_LH_doall、OPENSSL_LH_free、OPENSSL_sk_pop_free，操作全局量 DAT_001de190、DAT_001de1a0，根据条件分支处理。
 // 名称：OBJ_NAME_cleanup
 // 地址：0x120e60
 // 组件：libcrypto.so.1.1

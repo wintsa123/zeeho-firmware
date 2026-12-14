@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003b16e、FUN_0007481a、FUN_00034316、FUN_000337a0，使用字符串 "No matching Access-Request message found"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003b278
 // 地址：0x3b278
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_trim_rcsum_slow 的调用。
+// 功能：UDPv6 报文接收入口：校验长度与校验和、查找 socket、处理组播分发，无匹配时回复 ICMPv6 端口不可达。
 // 名称：__udp6_lib_rcv
 // 地址：0xc06ae16c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__assert_fail、NAN、ABS、FUN_41da36f0，使用字符串 "*decimal != \'\\0\' && decimalwc != L\'\\0\'"，并访问全局量 UNK_41e498f8，根据条件分支处理。
 // 名称：FUN_41da56b8
 // 地址：0x41da56b8
 // 组件：libc-2.30.so

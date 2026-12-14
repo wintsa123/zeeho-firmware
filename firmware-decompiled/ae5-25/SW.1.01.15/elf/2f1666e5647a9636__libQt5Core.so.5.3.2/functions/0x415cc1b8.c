@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：实现 thunk_FUN_415cc3cc：处理相关业务逻辑；调用 FUN_415cc254、FUN_415cc1de、QListData::append、FUN_415cc2ae、FUN_415cc1f4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：thunk_FUN_415cc3cc
 // 地址：0x415cc1b8
 // 组件：libQt5Core.so.5.3.2

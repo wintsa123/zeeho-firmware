@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、put_queue 的调用。
+// 功能：键盘事件主处理：把 input keycode 经 keycode 表映射为键值，维护按下位图与修饰状态，分发普通字符、功能键、小键盘、死键、控制台切换及 ratelimit 日志输出。
 // 名称：kbd_event
 // 地址：0xc055d2b8
 // 组件：Linux

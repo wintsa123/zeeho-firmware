@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__bread_gfp 的调用。
+// 功能：读取 FAT 项所在块（通用 FAT16/FAT32）：计算块号并 __bread_gfp，失败打印错误。
 // 名称：fat_ent_bread
 // 地址：0xc04d8588
 // 组件：Linux

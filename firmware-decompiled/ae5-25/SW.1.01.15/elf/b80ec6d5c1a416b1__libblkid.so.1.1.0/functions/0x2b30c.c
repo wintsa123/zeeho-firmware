@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__ctype_get_mb_cur_max 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 strlen、__ctype_get_mb_cur_max、mbstowcs、malloc、iswprint，操作全局量 LAB_0002b328、LAB_0002b330，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002b30c
 // 地址：0x2b30c
 // 组件：libblkid.so.1.1.0

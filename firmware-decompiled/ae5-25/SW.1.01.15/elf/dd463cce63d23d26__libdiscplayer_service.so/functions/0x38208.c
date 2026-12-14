@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetDiStructure、__android_log_print 的调用。
+// 功能：实现 CDDA_PowerOffResume：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::CDDA_PowerOffResume、GetDiStructure、__android_log_print、CDDA_IF_PowerOffResume，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：CDDA_PowerOffResume
 // 地址：0x38208
 // 组件：libdiscplayer_service.so

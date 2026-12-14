@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、open64 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getpid、fprintf、FUN_00038f9c、open64、__errno_location，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058af4，根据条件分支处理。
 // 名称：FUN_0003b05c
 // 地址：0x3b05c
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PasswordUL::mcuStart：上电密码流程启动；MCU 实例非空时调用 mcucom_get_power_on_passwd 取回状态写入 this+0x1ec 与 this+0x1f0，置 check_passwd 成功位 0x10，打印各状态位调试日志后经 mcucom_tx_power_on_passwd 发送。
 // 名称：mcuStart
 // 地址：0xdcf6c
 // 组件：libdashclustoractivity.so

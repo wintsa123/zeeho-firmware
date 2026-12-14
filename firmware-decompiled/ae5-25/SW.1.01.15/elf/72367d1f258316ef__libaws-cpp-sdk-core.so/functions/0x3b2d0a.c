@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_iterator 的调用。
+// 功能：用逆向迭代器比较两个字符串区间的字符是否逐一相等，返回比较结果。
 // 名称：equal<std::reverse_iterator<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>,std::reverse_iterator<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>
 // 地址：0x3b2d0a
 // 组件：libaws-cpp-sdk-core.so

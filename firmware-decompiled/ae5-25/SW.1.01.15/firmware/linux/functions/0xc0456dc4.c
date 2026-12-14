@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock、kernfs_unbreak_active_protection 的调用。
+// 功能：解锁 cgroup kernfs 节点：释放 cgroup_mutex、撤销 kernfs 主动保护，并递减关联 css 引用，必要时触发释放。
 // 名称：cgroup_kn_unlock
 // 地址：0xc0456dc4
 // 组件：Linux

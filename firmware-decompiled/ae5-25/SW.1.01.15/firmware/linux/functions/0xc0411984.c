@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_hvc 的调用。
+// 功能：通过 HVC 调用 Hypervisor 读取异常向量基址，未实现的 stub 返回 -1
 // 名称：__hyp_get_vectors
 // 地址：0xc0411984
 // 组件：Linux

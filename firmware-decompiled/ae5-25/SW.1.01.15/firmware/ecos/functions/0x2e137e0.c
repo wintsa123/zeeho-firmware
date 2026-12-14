@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x37f4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1b5be、FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d10ba6，使用字符串 "[MKV][ERROR] pAudioPrivate Buffer is NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e137e0
 // 地址：0x2e137e0
 // 组件：eCos

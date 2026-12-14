@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、bind 的调用。
+// 功能：SimpleUDP::Bind：取出底层套接字并对给定 sockaddr 调用 bind。
 // 名称：Bind
 // 地址：0x33d374
 // 组件：libaws-cpp-sdk-core.so

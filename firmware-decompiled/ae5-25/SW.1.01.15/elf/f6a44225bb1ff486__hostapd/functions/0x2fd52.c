@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_2 + 3。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00080aa8、FUN_000337a0，使用字符串 "Failed to check if DFS is required; ret=%d"，并访问全局量 LAB_0002fd9a，根据条件分支处理。
 // 名称：FUN_0002fd52
 // 地址：0x2fd52
 // 组件：hostapd

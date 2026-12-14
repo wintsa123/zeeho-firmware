@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理收到的本机蓝牙地址 QByteArray：按反序取 6 字节存入 std::vector<unsigned char>，逐字节记日志后发出 m_signal_sendBtAddr。
 // 名称：dashclustorModule_recLocalBtAddr
 // 地址：0x2b6d0
 // 组件：libdashclustormodule.so

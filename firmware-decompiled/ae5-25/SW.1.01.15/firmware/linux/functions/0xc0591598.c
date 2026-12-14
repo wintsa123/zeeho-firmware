@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_getattr、__memzero 的调用。
+// 功能：读取 loop 设备当前状态并填充 loop_config：backing 文件属性、offset/sizelimit、flags、块大小、加密类型；仅特权用户返回密钥。
 // 名称：loop_get_status
 // 地址：0xc0591598
 // 组件：Linux

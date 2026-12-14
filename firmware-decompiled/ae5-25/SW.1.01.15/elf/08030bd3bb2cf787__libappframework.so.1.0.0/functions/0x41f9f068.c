@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPluginLoader::isLoaded、QPluginLoader::unload 的调用。
+// 功能：卸载 QPluginLoader 对应的插件：已加载则 unload 并记录结果，随后通过虚表 +0x10 销毁 loader 对象。
 // 名称：unloadPlugin
 // 地址：0x41f9f068
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_authenc_esn_decrypt_tail 的调用。
+// 功能：ESN 认证摘要完成回调：摘要成功后调用 crypto_authenc_esn_decrypt_tail 执行标签比较与解密，返回 -EINPROGRESS 时保持等待，否则调用请求完成回调。
 // 名称：authenc_esn_verify_ahash_done
 // 地址：0xc0510b50
 // 组件：Linux

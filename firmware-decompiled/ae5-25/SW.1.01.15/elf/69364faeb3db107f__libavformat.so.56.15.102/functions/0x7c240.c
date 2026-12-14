@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avformat_new_stream、av_malloc、avio_rb32、FUN_0009f3a4、avpriv_set_pts_info，使用字符串 "Invalid sample rate: %d "，并访问全局量 LAB_0007c320，根据条件分支处理。
 // 名称：FUN_0007c240
 // 地址：0x7c240
 // 组件：libavformat.so.56.15.102

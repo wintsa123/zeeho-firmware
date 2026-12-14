@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask 的调用。
+// 功能：向 pipe 缓冲区批量写入数据并推进 pipe 环形队列：按迭代器当前偏移分配新页（__alloc_pages_nodemask，标志 0x24200c0），逐页填写 page/offset/len 并返回实际填充字节数。
 // 名称：push_pipe
 // 地址：0xc0538f1c
 // 组件：Linux

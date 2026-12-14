@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：把 move_iterator<aws_host_address*> 区间逐个 move 构造到未初始化目标。
 // 名称：__uninitialized_copy_a<std::move_iterator<aws_host_address*>,aws_host_address*,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3fef00
 // 组件：libaws-cpp-sdk-core.so

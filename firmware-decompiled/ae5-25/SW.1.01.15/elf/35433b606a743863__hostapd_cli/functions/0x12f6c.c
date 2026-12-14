@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001348e、select、__errno_location、FUN_00013204、memcmp，使用字符串 "hostapd did not reply to PING command - exiti…"，并访问全局量 DAT_0002a198，根据条件分支处理。
 // 名称：FUN_00012f6c
 // 地址：0x12f6c
 // 组件：hostapd_cli

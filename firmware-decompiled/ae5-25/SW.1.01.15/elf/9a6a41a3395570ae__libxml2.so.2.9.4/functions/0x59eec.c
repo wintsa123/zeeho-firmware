@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBuildQName、xmlStrEqual 的调用。
+// 功能：实现 xmlValidateOneElement：检查条件或比较数据并返回判断结果；调用 FUN_00058580、FUN_000554e8、xmlBuildQName、xmlStrEqual、FUN_0005544c，使用字符串 "No declaration for element %s "，并访问全局量 LAB_0005a19e，按多分支选择处理路径。
 // 名称：xmlValidateOneElement
 // 地址：0x59eec
 // 组件：libxml2.so.2.9.4

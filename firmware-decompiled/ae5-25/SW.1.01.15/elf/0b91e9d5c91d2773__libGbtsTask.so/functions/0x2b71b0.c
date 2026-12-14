@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 CsrUtf8StringSerLen：处理相关业务逻辑；调用 strlen、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrUtf8StringSerLen
 // 地址：0x2b71b0
 // 组件：libGbtsTask.so

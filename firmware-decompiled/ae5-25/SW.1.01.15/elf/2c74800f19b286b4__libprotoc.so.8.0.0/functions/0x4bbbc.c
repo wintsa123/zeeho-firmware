@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、SetCommonFieldVariables 的调用。
+// 功能：实现 GenerateFieldAccessorDefinitions：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateFieldAccessorDefinitions、google::protobuf::io::Printer::Print、FUN_0004a680、SetCommonFieldVariables、std::__cxx11::string::_M_construct<char_const*>，使用字…
 // 名称：GenerateFieldAccessorDefinitions
 // 地址：0x4bbbc
 // 组件：libprotoc.so.8.0.0

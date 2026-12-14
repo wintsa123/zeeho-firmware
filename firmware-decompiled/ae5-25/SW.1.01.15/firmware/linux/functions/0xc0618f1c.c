@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、seq_list_start_head 的调用。
+// 功能：协议列表 seq_file 起始：获取 proto_list_mutex 并返回 /proc/net/protocols 的链表头位置。
 // 名称：proto_seq_start
 // 地址：0xc0618f1c
 // 组件：Linux

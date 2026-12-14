@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new、EVP_PKEY_decrypt_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_CTX_new、EVP_PKEY_decrypt_init、EVP_PKEY_CTX_ctrl、ERR_put_error、EVP_PKEY_decrypt，使用字符串 "pk7_doit.c"，并访问全局量 LAB_001bc020，根据条件分支处理。
 // 名称：FUN_001bbff8
 // 地址：0x1bbff8
 // 组件：libECSDK.so

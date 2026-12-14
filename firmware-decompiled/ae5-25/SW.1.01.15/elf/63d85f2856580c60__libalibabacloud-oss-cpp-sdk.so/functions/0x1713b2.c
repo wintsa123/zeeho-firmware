@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018eff4。
+// 功能：实现 AbortMultipartUpload：处理异常、断言或终止执行流程；调用 AlibabaCloud::OSS::OssClient::AbortMultipartUpload、FUN_0017cf3a、FUN_0018eff4，返回处理结果。
 // 名称：AbortMultipartUpload
 // 地址：0x1713b2
 // 组件：libalibabacloud-oss-cpp-sdk.so

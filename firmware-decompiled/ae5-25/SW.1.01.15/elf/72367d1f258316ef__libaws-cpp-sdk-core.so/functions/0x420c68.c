@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_array、aws_string_destroy 的调用。
+// 功能：向签名结果追加属性列表项：获取或创建命名列表，为名称与值游标分别创建字符串组成 8 字节元素并 push_back，失败销毁两字符串返回 -1。
 // 名称：aws_signing_result_append_property_list
 // 地址：0x420c68
 // 组件：libaws-cpp-sdk-core.so

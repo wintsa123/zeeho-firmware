@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::GetTheLights::EnterRoom、function 的调用。
+// 功能：DefaultSHA256HmacFactory：初始化该算法工厂的静态互斥/单例状态，供惰性构造实现对象时线程安全使用。
 // 名称：InitStaticState
 // 地址：0x355c98
 // 组件：libaws-cpp-sdk-core.so

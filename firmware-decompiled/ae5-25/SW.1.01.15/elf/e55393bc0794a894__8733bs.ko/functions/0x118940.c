@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpt_InitHWConfig、_rtw_write32 的调用。
+// 功能：实现 MPT_InitializeAdapter：初始化、分配或创建对象并建立所需关联；调用 mpt_InitHWConfig、_rtw_write32、_rtw_read32、halrf_lck_trigger、halrf_iqk_trigger，读写参数对象字段，返回处理结果。
 // 名称：MPT_InitializeAdapter
 // 地址：0x118940
 // 组件：8733bs.ko

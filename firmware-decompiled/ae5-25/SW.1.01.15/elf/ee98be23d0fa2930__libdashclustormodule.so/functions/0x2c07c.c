@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：记录 960 设备2电量（写 this[0x434]）并发出 m_signal_mbtDevice2Battery。
 // 名称：dashclustorModule_recBtDevice2Battery
 // 地址：0x2c07c
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 overlay dentry 的真实路径及类型：有 upper 时取 upper 路径并按目录/合并标记返回 6/2/3；无 upper 时取第一 lower 路径并按层数返回 4 或 0。
 // 名称：ovl_path_real
 // 地址：0xc04e995c
 // 组件：Linux

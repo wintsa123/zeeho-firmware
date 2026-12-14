@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的解绑路径（usb_unbind_and_rebind_marked_interfaces），调用 unbind_marked_interfaces、rebind_marked_interfaces。
+// 功能：先解绑被标记的接口，再重新绑定这些接口。
 // 名称：usb_unbind_and_rebind_marked_interfaces
 // 地址：0xc05c44e8
 // 组件：Linux

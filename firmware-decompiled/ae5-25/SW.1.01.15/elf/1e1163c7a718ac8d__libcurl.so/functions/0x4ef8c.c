@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcspn 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023ba0、strlen、strcspn、strchr、FUN_00023bac，使用字符串 "\x01\x02\x03\x04\x05\x06\a\b\t \v\f\r\x0e\x0f…"，并访问全局量 LAB_0004f26c，根据条件分支处理。
 // 名称：FUN_0004ef8c
 // 地址：0x4ef8c
 // 组件：libcurl.so

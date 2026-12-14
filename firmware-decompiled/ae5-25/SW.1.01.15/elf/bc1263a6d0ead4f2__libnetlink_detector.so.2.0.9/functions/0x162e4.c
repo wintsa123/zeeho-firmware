@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、NetlinkDetectorStop 的调用。
+// 功能：实现 NetlinkDetectorRelease：清理、释放相关资源或注销对象；调用 __android_log_print、NetlinkDetectorStop、free，使用字符串 "NetlinkDetector"，根据条件分支处理，包含循环遍历。
 // 名称：NetlinkDetectorRelease
 // 地址：0x162e4
 // 组件：libnetlink_detector.so.2.0.9

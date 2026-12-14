@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、crypto_remove_spawns 的调用。
+// 功能：写锁下先移除实例相关的 spawn，再移除实例自身，解锁后处理 crypto_remove_final 待释放链表，返回 0。
 // 名称：crypto_unregister_instance
 // 地址：0xc050639c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_setup_cork、ip6_cork_release 的调用。
+// 功能：由用户数据构造 IPv6 skb 的对外接口：建立临时 cork、追加数据、生成 skb 后清理。
 // 名称：ip6_make_skb
 // 地址：0xc069bf3c
 // 组件：Linux

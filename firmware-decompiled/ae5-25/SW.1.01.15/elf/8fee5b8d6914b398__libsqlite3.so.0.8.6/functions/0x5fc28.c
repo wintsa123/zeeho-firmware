@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_blob_reopen：处理相关业务逻辑；调用 FUN_00031f9c、sqlite3_mutex_enter、FUN_0005fb08、FUN_00034e6c、FUN_0001cfe0，使用字符串 "%s"，并访问全局量 LAB_0005fc9a，根据条件分支处理。
 // 名称：sqlite3_blob_reopen
 // 地址：0x5fc28
 // 组件：libsqlite3.so.0.8.6

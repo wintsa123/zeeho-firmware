@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：音量设置右操作：选中行循环下移，末尾回到第 0 行。
 // 名称：RightOperator
 // 地址：0x140ac8
 // 组件：libdashclustoractivity.so

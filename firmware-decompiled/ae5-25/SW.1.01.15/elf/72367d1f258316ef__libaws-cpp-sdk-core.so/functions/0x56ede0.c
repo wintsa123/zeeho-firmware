@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_task_scheduler_is_valid。
+// 功能：校验链表结构完整性：链表、头 next 非空，头 prev 为空，尾 prev 非空且尾 next 为空时返回1，否则返回0。
 // 名称：FUN_0056ede0
 // 地址：0x56ede0
 // 组件：libaws-cpp-sdk-core.so

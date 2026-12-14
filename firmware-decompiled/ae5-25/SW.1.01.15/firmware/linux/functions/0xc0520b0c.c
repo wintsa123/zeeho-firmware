@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的标记路径（blk_mq_hctx_mark_pending），调用 _set_bit。
+// 功能：在 hctx 的 ctx_map 位图中标记软件队列有待插入请求（pending），供后续派发时扫描。
 // 名称：blk_mq_hctx_mark_pending
 // 地址：0xc0520b0c
 // 组件：Linux

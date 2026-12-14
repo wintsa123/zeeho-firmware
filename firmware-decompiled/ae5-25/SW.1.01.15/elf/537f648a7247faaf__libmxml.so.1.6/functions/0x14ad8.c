@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_vstrdupf 的调用。
+// 功能：实现 mxmlNewOpaquef：初始化、分配或创建对象并建立所需关联；调用 FUN_00014a24、_mxml_vstrdupf，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mxmlNewOpaquef
 // 地址：0x14ad8
 // 组件：libmxml.so.1.6

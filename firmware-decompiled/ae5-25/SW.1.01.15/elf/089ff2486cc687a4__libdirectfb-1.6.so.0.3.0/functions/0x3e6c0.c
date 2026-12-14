@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ILayerContext_Real::SetFieldParity、DirectFB::ILayerContext_Requestor::SetFieldParity 的调用。
+// 功能：实现 CoreLayerContext_SetFieldParity：设置、写入或发送数据；调用 DirectFB::ILayerContext_Real::SetFieldParity、DirectFB::ILayerContext_Requestor::SetFieldParity，操作全局量 PTR_GetPrimaryRegion_000bd958、PTR_GetPrimaryRegion_000bd8fc，根据条件分支处理，读写参数对象字段。
 // 名称：CoreLayerContext_SetFieldParity
 // 地址：0x3e6c0
 // 组件：libdirectfb-1.6.so.0.3.0

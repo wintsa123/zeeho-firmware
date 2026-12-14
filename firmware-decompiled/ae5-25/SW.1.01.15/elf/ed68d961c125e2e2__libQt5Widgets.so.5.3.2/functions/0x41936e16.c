@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 sortByColumn：复制、移动或整理数据；调用 QTableView::sortByColumn、QHeaderView::sortIndicatorOrder，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：sortByColumn
 // 地址：0x41936e16
 // 组件：libQt5Widgets.so.5.3.2

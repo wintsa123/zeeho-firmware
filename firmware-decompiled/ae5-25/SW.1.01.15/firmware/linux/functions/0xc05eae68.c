@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的释放路径（rtc_proc_release），调用 single_release、module_put。
+// 功能：释放 /proc/driver/rtc 文件：调用 single_release，取 PDE_DATA 对应 rtc_device 并 module_put 释放模块引用。
 // 名称：rtc_proc_release
 // 地址：0xc05eae68
 // 组件：Linux

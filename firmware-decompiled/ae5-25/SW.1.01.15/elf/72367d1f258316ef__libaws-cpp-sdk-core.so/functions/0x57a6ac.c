@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_init。
+// 功能：尾端跳转桩：以 param_1、0 与 PTR_LOOP_00671540 为参数跳转到 0x30ae24 处例程继续处理
 // 名称：FUN_0057a6ac
 // 地址：0x57a6ac
 // 组件：libaws-cpp-sdk-core.so

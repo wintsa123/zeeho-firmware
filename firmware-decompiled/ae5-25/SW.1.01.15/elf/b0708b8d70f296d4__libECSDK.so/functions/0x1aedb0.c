@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、FUN_001a9198、FUN_00197ec8、FUN_001adba0，使用字符串 "REFUSED_STREAM, retrying a fresh connect "，并访问全局量 DAT_003624e8，根据条件分支处理。
 // 名称：FUN_001aedb0
 // 地址：0x1aedb0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：输出 cpuacct 的全部 CPU 使用量到 seq_file：遍历 percpu cpuusage 并逐项 seq_printf/seq_puts 输出。
 // 名称：cpuacct_all_seq_show
 // 地址：0xc043a728
 // 组件：Linux

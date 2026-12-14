@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __elv_add_request 的调用。
+// 功能：把已取出的请求重新放回队列：从当前派发上下文调整后调用 __elv_add_request，以 requeue 类型重新加入调度器并恢复队列计数。
 // 名称：elv_requeue_request
 // 地址：0xc05197a0
 // 组件：Linux

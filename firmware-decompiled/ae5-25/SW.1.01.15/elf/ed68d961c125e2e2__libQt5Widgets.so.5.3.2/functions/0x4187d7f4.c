@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::postEvent 的调用。
+// 功能：实现 update：设置、写入或发送数据；调用 QLayout::update、operator_new、QEvent::QEvent、QCoreApplication::postEvent，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：update
 // 地址：0x4187d7f4
 // 组件：libQt5Widgets.so.5.3.2

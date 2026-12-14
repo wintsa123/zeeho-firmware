@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindowSystemInterface::handleNativeEvent 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001c81c、FUN_0001c0f8、QWindowSystemInterface::handleNativeEvent，操作全局量 DAT_00022644，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001c312
 // 地址：0x1c312
 // 组件：libqdirectfb.so

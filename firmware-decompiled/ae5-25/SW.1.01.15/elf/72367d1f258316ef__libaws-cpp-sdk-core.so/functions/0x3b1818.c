@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：错误码映射的 emplace 模板实例：把长度 19 的错误名 C 字符串键与 AWSError 值转发构造节点并插入 map。
 // 名称：emplace<char_const(&)[19],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3b1818
 // 组件：libaws-cpp-sdk-core.so

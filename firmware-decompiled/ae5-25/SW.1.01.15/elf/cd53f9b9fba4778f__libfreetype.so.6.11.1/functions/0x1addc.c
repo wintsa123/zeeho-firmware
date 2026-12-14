@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_glyphslot_free_bitmap 的调用。
+// 功能：实现 ft_glyphslot_set_bitmap：设置、写入或发送数据；调用 ft_glyphslot_free_bitmap，读写参数对象字段。
 // 名称：ft_glyphslot_set_bitmap
 // 地址：0x1addc
 // 组件：libfreetype.so.6.11.1

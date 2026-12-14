@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x28 写入 param_1 偏移 0x38 处的操作。
+// 功能：实现 havege_ndsetup：处理相关业务逻辑；调用 memset、FUN_00012750，使用字符串 "Address %u=%p "，根据条件分支处理，包含循环遍历。
 // 名称：havege_ndsetup
 // 地址：0x2276c
 // 组件：libhavege.so.1.1.0

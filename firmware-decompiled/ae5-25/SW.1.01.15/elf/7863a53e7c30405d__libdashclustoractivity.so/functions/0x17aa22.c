@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：QRinput_setErrorCorrectionLevel：非 Micro 输入且等级<4 时设置纠错等级字段(+4)，否则 errno=22 返回 -1。
 // 名称：QRinput_setErrorCorrectionLevel
 // 地址：0x17aa22
 // 组件：libdashclustoractivity.so

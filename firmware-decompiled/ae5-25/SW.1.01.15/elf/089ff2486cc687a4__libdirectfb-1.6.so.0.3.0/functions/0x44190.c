@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_wm_begin_updates 的调用。
+// 功能：实现 BeginUpdates：处理相关业务逻辑；调用 DirectFB::IWindow_Real::BeginUpdates、dfb_windowstack_lock、dfb_wm_begin_updates、dfb_windowstack_unlock，返回处理结果。
 // 名称：BeginUpdates
 // 地址：0x44190
 // 组件：libdirectfb-1.6.so.0.3.0

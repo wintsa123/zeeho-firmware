@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、coprocessor_movefromRt、FUN_41e29a20、FUN_41e29968、recvmsg，操作全局量 LAB_41e29df6、LAB_41e29e78，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e29d50
 // 地址：0x41e29d50
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Document::AsObject(Document const&)：用拷贝赋值把参数 Document 的 JSON 树赋给当前文档并返回 this。
 // 名称：AsObject
 // 地址：0x346bd2
 // 组件：libaws-cpp-sdk-core.so

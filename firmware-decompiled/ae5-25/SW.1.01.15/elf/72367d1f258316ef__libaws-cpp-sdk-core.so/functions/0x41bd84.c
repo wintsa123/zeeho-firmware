@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_profile_get_property 的调用。
+// 功能：用 profile 属性补全 STS Web Identity 配置串：当目标字符串缺失或为空时，从 profile 按属性名取值并复制成 aws_string 存入目标。
 // 名称：FUN_0041bd84
 // 地址：0x41bd84
 // 组件：libaws-cpp-sdk-core.so

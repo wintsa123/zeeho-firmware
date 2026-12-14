@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x2f 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e1e0、FUN_0001da08、FUN_0003cd9c、FUN_00033476、s，使用字符串 "SuppressStatusChanged: Question deleted while…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001e3d0
 // 地址：0x1e3d0
 // 组件：mdnsd

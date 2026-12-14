@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_folder、bw_debug 的调用。
+// 功能：加载并初始化蓝牙厂商私有库：根据模块类型选择芯片/配置，读取固件配置和串口信息，dlopen 厂商库、解析 bt_chipset_vnd_init 并创建初始化线程。
 // 名称：FUN_0007c3f8
 // 地址：0x7c3f8
 // 组件：libbt-ipc.so

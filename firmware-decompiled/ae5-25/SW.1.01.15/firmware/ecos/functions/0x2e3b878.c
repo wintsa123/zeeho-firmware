@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x21 写入 iVar2 偏移 0x924 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、ID、FUN_ram_02e3afc4、FUN_ram_02e3b234、FUN_ram_02d10b6c，使用字符串 "[Disp][%s:%d] Invalid module ID(%d)! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e3b878
 // 地址：0x2e3b878
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、u32_clear_hnode 的调用。
+// 功能：销毁 u32 hnode：校验句柄与使用计数后调用 u32_clear_hnode 清空全部 knode，摘除 hnode 链表并通过 call_rcu_sched 延迟释放，同时删除硬件节点。
 // 名称：u32_destroy_hnode
 // 地址：0xc0644704
 // 组件：Linux

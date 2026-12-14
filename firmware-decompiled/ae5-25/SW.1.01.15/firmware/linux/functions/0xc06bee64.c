@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_select_ident 的调用。
+// 功能：用skb中的源目的地址调用__ipv6_select_ident生成IPv6分片ID。
 // 名称：ipv6_select_ident
 // 地址：0xc06bee64
 // 组件：Linux

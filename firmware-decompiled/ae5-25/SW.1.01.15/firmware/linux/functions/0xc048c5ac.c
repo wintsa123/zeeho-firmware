@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping 的调用。
+// 功能：把隔离的可移动页放回管理层：调用 page_mapping 对应 a_ops 的 putback_page 回调，并清除 PG_isolated 标志
 // 名称：putback_movable_page
 // 地址：0xc048c5ac
 // 组件：Linux

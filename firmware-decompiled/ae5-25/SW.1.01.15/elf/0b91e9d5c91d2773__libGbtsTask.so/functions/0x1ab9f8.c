@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、L2CA_DataReadRsp 的调用。
+// 功能：实现 CsrBtCmL2caDataResHandler：处理相关业务逻辑；调用 CsrCmnListSearch、L2CA_DataReadRsp、L2CA_BusyReq、CsrGeneralExceptionWithInfo、CsrBtCmL2caRestoreRxQueue，使用字符串 "Rx RSP flow control violated"，并访问全局量 LAB_001abad2，根据条件分支处理。
 // 名称：CsrBtCmL2caDataResHandler
 // 地址：0x1ab9f8
 // 组件：libGbtsTask.so

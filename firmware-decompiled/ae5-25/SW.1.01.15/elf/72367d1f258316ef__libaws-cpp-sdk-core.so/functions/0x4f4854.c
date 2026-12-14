@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、getenv 的调用。
+// 功能：库初始化：初始化 s2n 库的随机数、内存和密码后端；主要调用 pthread_self、s2n_stack_traces_enabled_set；返回计算结果或状态码。
 // 名称：s2n_init
 // 地址：0x4f4854
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fclose、aws_mem_release 的调用。
+// 功能：清理文件日志写入器：若结构标记拥有 FILE 则 fclose，随后释放写入器内部结构
 // 名称：FUN_00578736
 // 地址：0x578736
 // 组件：libaws-cpp-sdk-core.so

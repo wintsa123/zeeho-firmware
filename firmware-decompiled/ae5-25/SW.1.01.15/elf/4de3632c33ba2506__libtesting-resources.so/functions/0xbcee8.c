@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetInjectableArgvs_abi_cxx11_ 的调用。
+// 功能：返回注入给死亡测试子进程的参数列表（GetInjectableArgvs）。
 // 名称：GetArgvsForDeathTestChildProcess[abi:cxx11]
 // 地址：0xbcee8
 // 组件：libtesting-resources.so

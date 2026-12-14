@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard 的调用。
+// 功能：RetryTokenBucket 的 Enable 实现：启用重试令牌桶速率控制，重置时间与启用标志。
 // 名称：Enable
 // 地址：0x37adec
 // 组件：libaws-cpp-sdk-core.so

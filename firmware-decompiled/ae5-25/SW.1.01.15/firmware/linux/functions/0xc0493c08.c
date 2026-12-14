@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：同步释放 file 引用：原子递减 f_count，归零时要求当前处于可睡眠上下文（否则 BUG）并直接调用 __fput
 // 名称：__fput_sync
 // 地址：0xc0493c08
 // 组件：Linux

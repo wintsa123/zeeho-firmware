@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::sender、mapped 的调用。
+// 功能：实现 map：处理相关业务逻辑；调用 QSignalMapper::map、QObject::sender、FUN_415afb48、mapped、FUN_415afbdc，操作全局量 LAB_415af7b0、LAB_415af7d2，根据条件分支处理，返回处理结果。
 // 名称：map
 // 地址：0x415af8a8
 // 组件：libQt5Core.so.5.3.2

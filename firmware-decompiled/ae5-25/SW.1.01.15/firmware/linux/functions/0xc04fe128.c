@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：共享内存文件 fsync 回调：取 shmem inode 的 address_space，若 a_ops->fsync 存在则调用并返回其结果，否则返回 0。
 // 名称：shm_fsync
 // 地址：0xc04fe128
 // 组件：Linux

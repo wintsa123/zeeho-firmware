@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_connection_options_clean_up、aws_tls_ctx_acquire 的调用。
+// 功能：复制 TLS 连接选项，深拷贝服务器名、ALPN 并持有上下文引用
 // 名称：aws_tls_connection_options_copy
 // 地址：0x46ed08
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BtUart_read 的调用。
+// 功能：实现 BtTransport_read：查询、读取或获取所需数据；调用 FUN_00010d68、logsystem_get_level、printf、BtUart_read、puts，使用字符串 "[Bt_Stack][bt_transport]%s Fail,handle is not…"，根据条件分支处理，包含循环遍历。
 // 名称：BtTransport_read
 // 地址：0x10ee8
 // 组件：libbt_transport.so

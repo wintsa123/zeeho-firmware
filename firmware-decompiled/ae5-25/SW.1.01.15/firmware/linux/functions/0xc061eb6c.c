@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__alloc_pages_nodemask 的调用。
+// 功能：分配带页分片的 skb：先按头部需求分配线性 skb，剩余数据按页阶用 __alloc_pages 分配页并逐页填充到 skb 分片，返回实际分配长度；失败时设置 *err 并释放已分配资源。
 // 名称：alloc_skb_with_frags
 // 地址：0xc061eb6c
 // 组件：Linux

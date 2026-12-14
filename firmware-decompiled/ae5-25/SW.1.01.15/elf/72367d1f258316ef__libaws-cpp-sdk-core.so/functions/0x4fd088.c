@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004fc9a0、FUN_004fbab4。
+// 功能：更新字节块内容：校验 param_1 后调用 FUN_004f2fa0(*param_1, param_2)，成功返回 0，失败返回 -1。
 // 名称：FUN_004fd088
 // 地址：0x4fd088
 // 组件：libaws-cpp-sdk-core.so

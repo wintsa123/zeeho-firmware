@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt 的调用。
+// 功能：实现 thunk_FUN_000138d4：处理相关业务逻辑；调用 software_interrupt、FUN_00009138，根据条件分支处理，返回处理结果。
 // 名称：thunk_FUN_000138d4
 // 地址：0x31a58
 // 组件：rtwpriv

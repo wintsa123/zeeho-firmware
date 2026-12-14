@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：检查指定连接句柄是否正在进行认证（认证标志位0x6000）。
 // 名称：hci_authentication_active_for_handle
 // 地址：0x564a4
 // 组件：libbt-ipc.so

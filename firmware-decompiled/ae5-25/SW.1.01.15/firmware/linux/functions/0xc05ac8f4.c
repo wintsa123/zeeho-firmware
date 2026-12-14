@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、mutex_unlock 的调用。
+// 功能：删除 MTD 块转换设备：持锁删除 sysfs 属性组、del_gendisk、销毁工作队列并停止队列，归还 MTD 与设备引用，释放设备结构。
 // 名称：del_mtd_blktrans_dev
 // 地址：0xc05ac8f4
 // 组件：Linux

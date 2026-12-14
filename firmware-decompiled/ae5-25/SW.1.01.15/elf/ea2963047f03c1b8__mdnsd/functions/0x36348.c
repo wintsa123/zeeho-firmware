@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recv、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003cd9c、recv、__errno_location、strerror、d，使用字符串 "%3d: ERROR: read_msg called with transfer sta…"，并访问全局量 LAB_0003635c，根据条件分支处理。
 // 名称：FUN_00036348
 // 地址：0x36348
 // 组件：mdnsd

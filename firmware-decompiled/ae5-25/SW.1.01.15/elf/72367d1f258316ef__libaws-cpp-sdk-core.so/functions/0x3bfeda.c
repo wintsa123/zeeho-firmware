@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归删除 std::map<int,pair<string,string>> 红黑树全部节点，先右后左遍历并以 _M_drop_node 释放。
 // 名称：_M_erase
 // 地址：0x3bfeda
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00014714。
+// 功能：实现 getVersion：查询、读取或获取所需数据；调用 speasyconnect::SPEasyConnectManager::getVersion、FUN_00014714，返回处理结果。
 // 名称：getVersion
 // 地址：0x13f14
 // 组件：libspeasyconnect.so.2.3.16

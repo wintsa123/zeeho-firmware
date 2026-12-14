@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的载入路径（yaffs_load_current_time），调用 current_kernel_time64。
+// 功能：加载当前时间到对象：调用 current_kernel_time64 取当前时间，写入对象 mtime(+0x54)，并按参数同时更新 ctime(+0x50) 与 atime(+0x58)。
 // 名称：yaffs_load_current_time
 // 地址：0xc04f781c
 // 组件：Linux

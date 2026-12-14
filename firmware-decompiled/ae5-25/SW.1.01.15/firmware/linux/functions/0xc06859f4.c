@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：规则抑制判断：比较规则优先级/表相关字段决定是否抑制当前fib结果；抑制时递减fib_info引用并在归零时free_fib_info。
 // 名称：fib4_rule_suppress
 // 地址：0xc06859f4
 // 组件：Linux

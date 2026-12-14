@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_0009d848、FUN_0009dfc8、FUN_000884d8，使用字符串 "DFS-CAC-COMPLETED success=%d freq=%d ht_enabl…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009dff2
 // 地址：0x9dff2
 // 组件：wpa_supplicant

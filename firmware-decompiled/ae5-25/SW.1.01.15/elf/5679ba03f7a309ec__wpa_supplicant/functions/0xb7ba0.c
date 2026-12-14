@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0001f814、strncmp、FUN_0001f8f2、FUN_000531ae、FUN_000532c0，使用字符串 "upnp"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b7ba0
 // 地址：0xb7ba0
 // 组件：wpa_supplicant

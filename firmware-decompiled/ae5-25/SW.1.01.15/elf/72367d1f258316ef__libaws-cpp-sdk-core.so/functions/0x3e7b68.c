@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 BYO TLS 上下文创建/释放/可用性三个回调；当前构建下只按 logger 级别≥3 记录错误码 0x404 及 SetBYOCryptoClientTlsCallback 无效的提示。
 // 名称：SetBYOCryptoTlsContextCallbacks
 // 地址：0x3e7b68
 // 组件：libaws-cpp-sdk-core.so

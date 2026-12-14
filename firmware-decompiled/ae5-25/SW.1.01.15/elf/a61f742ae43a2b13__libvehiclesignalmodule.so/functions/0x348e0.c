@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::find 的调用。
+// 功能：计算下载文件保存路径：从对象键 param_3 中去掉与 param_2 相同的前缀、规范化 '/'，与目标目录 param_1 拼接（目录末尾无多余 '/'），生成输出字符串。
 // 名称：DetermineFilePath
 // 地址：0x348e0
 // 组件：libvehiclesignalmodule.so

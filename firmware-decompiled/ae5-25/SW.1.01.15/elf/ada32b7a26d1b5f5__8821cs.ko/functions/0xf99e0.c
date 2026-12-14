@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、config_phydm_read_rf_reg_8821c 的调用。
+// 功能：实现 config_phydm_switch_band_8821c：处理相关业务逻辑；调用 printk、config_phydm_read_rf_reg_8821c、odm_set_bb_reg、config_phydm_switch_rf_set_8821c、odm_set_rf_reg，使用字符串 "%s%sRTW: [PHYDM] [%s]======================> "，并访问全局量 LAB_000f9c18，根据条件分支处理。
 // 名称：config_phydm_switch_band_8821c
 // 地址：0xf99e0
 // 组件：8821cs.ko

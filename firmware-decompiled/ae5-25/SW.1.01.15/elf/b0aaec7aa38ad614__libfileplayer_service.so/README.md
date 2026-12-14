@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 520 · 未确认 266 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 520 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libfileplayer_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · UTFunctionNameCbk、FPSubtitleCbk、FPProgQueueCbk。以下功能依据静态注释推断。
 
-- [0x239b4](functions/0x239b4.c) IFilePlayerCallback：读取 InterfaceDescriptor。
-- [0x239d0](functions/0x239d0.c) BpInterface：处理 AsBinder 事件。
-- [0x239d4](functions/0x239d4.c) BnInterface：处理 AsBinder 事件。
+- [0x239e4](functions/0x239e4.c) 实现 UTFunctionNameCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::UTFunctionNameCbk、android::Parcel::Parcel、\_\_android\_log\_print、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
+- [0x23acc](functions/0x23acc.c) 实现 FPSubtitleCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::FPSubtitleCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] Invalid input str to be NULL \|…
+- [0x23bb0](functions/0x23bb0.c) 实现 FPProgQueueCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::FPProgQueueCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] Invalid input message to be …
 
 ## 调用线索
 

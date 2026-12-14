@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_clone_lock、jiffies_to_usecs 的调用。
+// 功能：由 open_request 创建子 TCP 套接字：inet_csk_clone_lock 克隆监听 sock，复制地址、序号、窗口与时间戳，初始化定时器、指标和快速打开相关字段，返回新 sock。
 // 名称：tcp_create_openreq_child
 // 地址：0xc066d828
 // 组件：Linux

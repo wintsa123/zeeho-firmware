@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 UnmanagedConnection 的 inplace 控制块分配存储：通过 StlAllocator<_Sp_counted_ptr_inplace> 申请 1 个控制块并返回 __allocated_ptr 守卫。
 // 名称：__allocate_guarded<Aws::Crt::StlAllocator<std::_Sp_counted_ptr_inplace<Aws::Crt::Http::UnmanagedConnection,Aws::Crt::StlAllocator<Aws::Crt::Http::UnmanagedConnection>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x3f9368
 // 组件：libaws-cpp-sdk-core.so

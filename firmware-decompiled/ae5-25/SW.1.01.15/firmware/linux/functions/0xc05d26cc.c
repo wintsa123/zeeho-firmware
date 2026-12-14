@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：向端点发送 wedge（stall 直至清除）请求：优先调用端点驱动的 set_wedge 回调，回调缺失时回退调用 set_halt(ep,1)。
 // 名称：usb_ep_set_wedge
 // 地址：0xc05d26cc
 // 组件：Linux

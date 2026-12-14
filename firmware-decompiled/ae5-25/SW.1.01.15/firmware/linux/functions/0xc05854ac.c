@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_device 的调用。
+// 功能：延迟探测工作函数：逐个从待处理链表摘下设备，解锁后调用 bus_probe_device，再放回设备引用。
 // 名称：deferred_probe_work_func
 // 地址：0xc05854ac
 // 组件：Linux

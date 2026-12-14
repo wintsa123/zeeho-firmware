@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OpenSSLDie 的调用。
+// 功能：实现 EVP_EncryptUpdate：转换、编码或序列化数据；调用 ERR_put_error、OpenSSLDie、memcpy，使用字符串 "evp_enc.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_EncryptUpdate
 // 地址：0x1d25d4
 // 组件：libECSDK.so

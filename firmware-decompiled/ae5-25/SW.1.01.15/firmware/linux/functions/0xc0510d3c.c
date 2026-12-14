@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：在 /proc/crypto 中输出 rng 算法信息：类型为 rng，并打印 seedsize 字段。
 // 名称：crypto_rng_show
 // 地址：0xc0510d3c
 // 组件：Linux

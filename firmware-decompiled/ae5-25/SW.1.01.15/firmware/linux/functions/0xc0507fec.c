@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：skcipher 到 blkcipher 的解密适配：把请求参数转换成 blkcipher_request 并调用底层 decrypt 回调。
 // 名称：skcipher_decrypt_blkcipher
 // 地址：0xc0507fec
 // 组件：Linux

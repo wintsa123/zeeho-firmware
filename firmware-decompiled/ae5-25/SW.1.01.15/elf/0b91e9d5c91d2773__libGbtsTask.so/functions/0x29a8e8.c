@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。
+// 功能：实现 CsrSchedBgintUnreg：清理、释放相关资源或注销对象；调用 block、CsrMutexLock、CsrMutexUnlock、__stack_chk_fail、CsrPanic，使用字符串 "Invalid CsrSchedBgint"，并访问全局量 DAT_00485c24，根据条件分支处理。
 // 名称：CsrSchedBgintUnreg
 // 地址：0x29a8e8
 // 组件：libGbtsTask.so

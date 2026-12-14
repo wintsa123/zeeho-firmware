@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、AlibabaCloud::OSS::HttpResponse::statusCode 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__shared_ptr::operator_cast_to_bool、AlibabaCloud::OSS::HttpResponse::statusCode，根据条件分支处理，返回处理结果。
 // 名称：FUN_001a0468
 // 地址：0x1a0468
 // 组件：libalibabacloud-oss-cpp-sdk.so

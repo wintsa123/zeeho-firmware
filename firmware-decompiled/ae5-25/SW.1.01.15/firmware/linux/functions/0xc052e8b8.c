@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_reflect_period_percpu 的调用。
+// 功能：记录一次 percpu 版 fprop 事件
 // 名称：__fprop_inc_percpu
 // 地址：0xc052e8b8
 // 组件：Linux

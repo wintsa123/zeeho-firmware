@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销 SRCU 通知链回调：mutex 下摘除节点，解锁后 synchronize_srcu 等待回调退出，返回注销结果。
 // 名称：srcu_notifier_chain_unregister
 // 地址：0xc043095c
 // 组件：Linux

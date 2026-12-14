@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、DataMemoryBarrier 的调用。
+// 功能：实现 applicationFilePath：处理相关业务逻辑；调用 QCoreApplication::applicationFilePath、QMessageLogger::warning、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4178d880，根据条件分支处理。
 // 名称：applicationFilePath
 // 地址：0x4159a854
 // 组件：libQt5Core.so.5.3.2

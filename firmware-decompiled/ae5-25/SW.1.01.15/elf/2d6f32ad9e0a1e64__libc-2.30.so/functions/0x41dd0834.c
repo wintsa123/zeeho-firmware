@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、CARRY4 的调用。
+// 功能：实现 mbrtowc：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_41dd7ad8、CARRY4、_dl_mcount_wrapper_check、__assert_fail，使用字符串 "status == __GCONV_OK || status == __GCONV_EMP…"，并访问全局量 DAT_41e62fa8，根据条件分支处理。
 // 名称：mbrtowc
 // 地址：0x41dd0834
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::compiler::java::GetBitFieldNameForBit_abi_cxx11_、std::__cxx11::string::_M_replace、operator_delete、strlen、std::__cxx11::string::_M_construct<char_const*>，使用字符串 "basic_string::append"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005a2d4
 // 地址：0x5a2d4
 // 组件：libprotoc.so.8.0.0

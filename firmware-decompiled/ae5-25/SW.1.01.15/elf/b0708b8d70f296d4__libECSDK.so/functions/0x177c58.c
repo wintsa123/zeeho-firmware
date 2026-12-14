@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CharReaderBuilder::CharReaderBuilder、parseFromStream 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 Json::TEMPNAMEPLACEHOLDERVALUE、CharReaderBuilder::CharReaderBuilder、parseFromStream、fprintf、throwRuntimeError，使用字符串 "Error from reader: %s"，根据条件分支处理，返回处理结果。
 // 名称：operator>>
 // 地址：0x177c58
 // 组件：libECSDK.so

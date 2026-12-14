@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/vmallocinfo 表项，导出 vmalloc 区域分配信息。
 // 名称：proc_vmalloc_init
 // 地址：0xc07e5f7c
 // 组件：Linux

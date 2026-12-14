@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_calloc 的调用。
+// 功能：实现 av_samples_alloc_array_and_samples：初始化、分配或创建对象并建立所需关联；调用 av_sample_fmt_is_planar、av_calloc、av_samples_alloc、av_freep，根据条件分支处理，读写参数对象字段。
 // 名称：av_samples_alloc_array_and_samples
 // 地址：0x2ea00
 // 组件：libavutil.so.54.15.100

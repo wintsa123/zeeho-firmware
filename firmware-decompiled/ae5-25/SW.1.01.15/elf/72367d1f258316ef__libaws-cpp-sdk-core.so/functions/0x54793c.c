@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、EVP_sha256 的调用。
+// 功能：新建 OpenSSL 默认 SHA256 哈希实现，分配上下文并绑定 EVP_MD 虚表；入参 param_1，主要调用 aws_mem_acquire、FUN_0054784a、FUN_00547830、EVP_sha256，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_sha256_default_new
 // 地址：0x54793c
 // 组件：libaws-cpp-sdk-core.so

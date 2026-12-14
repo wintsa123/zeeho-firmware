@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：延迟创建并缓存 CfEasyConnectActivity 单例（用 QWeakPointer 保存），返回实例指针或空。
 // 名称：qt_plugin_instance
 // 地址：0x802d0
 // 组件：libcfeasyconnect.so

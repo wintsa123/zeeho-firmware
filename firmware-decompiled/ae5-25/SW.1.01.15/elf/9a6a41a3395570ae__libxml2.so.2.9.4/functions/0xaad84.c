@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRelaxNGFreeValidCtxt、xmlRelaxNGFree 的调用。
+// 功能：实现 xmlTextReaderRelaxNGValidate：检查条件或比较数据并返回判断结果；调用 xmlRelaxNGFreeValidCtxt、xmlRelaxNGFree、xmlRelaxNGSetValidErrors、xmlRelaxNGSetValidStructuredErrors、xmlRelaxNGNewParserCtxt，操作全局量 LAB_000a8bd0、LAB_000a87d0_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderRelaxNGValidate
 // 地址：0xaad84
 // 组件：libxml2.so.2.9.4

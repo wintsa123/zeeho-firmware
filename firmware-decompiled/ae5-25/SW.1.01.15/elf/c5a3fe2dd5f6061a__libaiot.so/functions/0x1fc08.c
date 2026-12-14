@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_sha1_starts_ret：处理相关业务逻辑；读写参数对象字段，使用常量 0x67452301、0xefcdab89、0x98badcfe。
 // 名称：mbedtls_sha1_starts_ret
 // 地址：0x1fc08
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字符是否为 ASCII 字母或数字（A-Z、a-z、0-9）
 // 名称：IsAlnum
 // 地址：0x324cc2
 // 组件：libaws-cpp-sdk-core.so

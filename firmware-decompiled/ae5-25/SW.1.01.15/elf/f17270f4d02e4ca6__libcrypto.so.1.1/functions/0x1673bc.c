@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、X509v3_addr_inherits 的调用。
+// 功能：实现 X509v3_addr_validate_resource_set：检查条件或比较数据并返回判断结果；调用 block、OPENSSL_sk_num、X509v3_addr_inherits、OPENSSL_sk_value、X509v3_addr_is_canonical，使用字符串 "crypto/x509v3/v3_addr.c"，并访问全局量 LAB_00166776，根据条件分支处理。
 // 名称：X509v3_addr_validate_resource_set
 // 地址：0x1673bc
 // 组件：libcrypto.so.1.1

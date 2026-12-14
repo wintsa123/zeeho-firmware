@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：更新信息槽：保存新版本字符串并调用 slot_otaTimerFunc 处理 OTA 定时刷新。
 // 名称：slot_updateInfo
 // 地址：0x15c028
 // 组件：libdashclustoractivity.so

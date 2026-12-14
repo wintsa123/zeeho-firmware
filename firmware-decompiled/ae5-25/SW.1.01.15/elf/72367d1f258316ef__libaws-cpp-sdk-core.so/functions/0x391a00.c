@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::fpos::operator_cast_to_long_long、__assert_fail 的调用。
+// 功能：PreallocatedStreamBuf seekpos：按绝对位置调整固定缓冲中的读写指针，越界时置 failbit。
 // 名称：seekpos
 // 地址：0x391a00
 // 组件：libaws-cpp-sdk-core.so

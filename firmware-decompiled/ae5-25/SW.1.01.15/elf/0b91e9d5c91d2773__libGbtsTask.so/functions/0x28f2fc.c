@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtCmSdcCancelRfcSearchReq_struct 的调用。
+// 功能：实现 CsrBtUtilSdcSearchCancel：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtCmSdcCancelRfcSearchReq_struct、CsrBtCmPutMessageDownstream，使用字符串 "GocBtUtilSdcSearchCancel state:%x"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtUtilSdcSearchCancel
 // 地址：0x28f2fc
 // 组件：libGbtsTask.so

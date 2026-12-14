@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、memcpy 的调用。
+// 功能：实现 rtnl_qdisc_mqprio_set_min_rate：设置、写入或发送数据；调用 rtnl_tc_data、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtnl_qdisc_mqprio_set_min_rate
 // 地址：0x45df0
 // 组件：libnl-route-3.so.200.26.0

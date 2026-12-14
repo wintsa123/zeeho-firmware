@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_SetPos 的调用。
+// 功能：实现 OutOfElem：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::OutOfElem、x_SetPos，根据条件分支处理，返回处理结果。
 // 名称：OutOfElem
 // 地址：0x18b674
 // 组件：libECSDK.so

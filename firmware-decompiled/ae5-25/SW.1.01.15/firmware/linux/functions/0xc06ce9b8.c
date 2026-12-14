@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hrtimer_init、do_nanosleep 的调用。
+// 功能：nanosleep 信号重启入口(hrtimer_nanosleep_restart)：取保存的 clockid 与到期时间，在栈上 __hrtimer_init 重新初始化 hrtimer，设置绝对到期时间并调用 do_nanosleep；若已完成返回0；若未到期且需要更新剩余时间则 update_rmtp，最终返回 -ERESTART_RESTARTBLOCK(-516) 让系统调用在信号处理后重启。
 // 名称：hrtimer_nanosleep_restart
 // 地址：0xc06ce9b8
 // 组件：Linux

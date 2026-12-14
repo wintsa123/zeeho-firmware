@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：销毁 ECC 密钥对：调用 vtable->destroy 释放底层密钥，并清零/回收对象；入参 param_1，返回无返回值。
 // 名称：FUN_00545364
 // 地址：0x545364
 // 组件：libaws-cpp-sdk-core.so

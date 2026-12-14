@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_host_free_command），调用 kmem_cache_free。
+// 功能：将 scsi_cmnd 归还 host 的命令 slab 缓存并释放其附属缓冲。
 // 名称：scsi_host_free_command
 // 地址：0xc0595230
 // 组件：Linux

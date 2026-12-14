@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：按 ethtool GFEATURES 特性块编号返回对应的 netdev_features 掩码（GSO、GRO、TSO 等能力块）。
 // 名称：ethtool_get_feature_mask
 // 地址：0xc062ba80
 // 组件：Linux

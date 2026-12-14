@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、io::Tokenizer::Next 的调用。
+// 功能：实现 ConsumeIdentifier：处理相关业务逻辑；调用 google::protobuf::compiler::Parser::ConsumeIdentifier、std::__cxx11::string::_M_assign、io::Tokenizer::Next、std::__throw_logic_error、strlen，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_00099356，根据条件分支处理。
 // 名称：ConsumeIdentifier
 // 地址：0x9931c
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateNumber 的调用。
+// 功能：从 float 数组创建 cJSON 数组：校验参数，将每个 float 转为 double 创建数字节点并串联，失败清理
 // 名称：cJSON_CreateFloatArray
 // 地址：0x576728
 // 组件：libaws-cpp-sdk-core.so

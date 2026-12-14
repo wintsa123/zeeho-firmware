@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back、_State 的调用。
+// 功能：实现 _M_insert_subexpr_begin：设置、写入或发送数据；调用 push_back、_State、move<std::__detail::_State<char>&>、_M_insert_state，读写参数对象字段，返回处理结果。
 // 名称：_M_insert_subexpr_begin
 // 地址：0x231262
 // 组件：libalibabacloud-oss-cpp-sdk.so

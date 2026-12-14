@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__cfg80211_leave_ibss 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 kmem_cache_alloc、__cfg80211_leave_ibss、__memzero、cfg80211_validate_key_settings、memcpy，操作全局量 LAB_0002be3a、LAB_0002be8c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002bd58
 // 地址：0x2bd58
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::AttemptExhaustively、IsSuccess 的调用。
+// 功能：AWSXMLClient::MakeRequest 核心重载：序列化请求体，经 AttemptExhaustively 发送并由 XML lambda 将响应解析为 XmlDocument 结果。
 // 名称：MakeRequest
 // 地址：0x39d960
 // 组件：libaws-cpp-sdk-core.so

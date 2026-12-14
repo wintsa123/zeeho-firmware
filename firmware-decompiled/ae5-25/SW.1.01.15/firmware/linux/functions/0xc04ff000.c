@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、proc_dointvec_minmax 的调用。
+// 功能：处理 /proc/sys/kernel/auto_msgmni 写入：值变化时重新计算消息队列上限并同步到 IPC 命名空间，随后调用 proc_dointvec_minmax 完成读写。
 // 名称：proc_ipc_auto_msgmni
 // 地址：0xc04ff000
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_set_rf_reg 的调用。
+// 功能：实现 _dpk_get_dpk_tx_agc_8821c：查询、读取或获取所需数据；调用 odm_write_4byte、odm_set_rf_reg、odm_set_bb_reg、_dpk_set_bbtxagc_8821c、_dpk_get_txagcindpk_8821c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_dpk_get_dpk_tx_agc_8821c
 // 地址：0xfffe0
 // 组件：8821cs.ko

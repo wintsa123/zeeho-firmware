@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：时间刻度频率换算（第二份内联实现）：把旧频率 ticks 折算到新频率，保持整除余数精度并做溢出保护，可输出余数。
 // 名称：FUN_00415e1c
 // 地址：0x415e1c
 // 组件：libaws-cpp-sdk-core.so

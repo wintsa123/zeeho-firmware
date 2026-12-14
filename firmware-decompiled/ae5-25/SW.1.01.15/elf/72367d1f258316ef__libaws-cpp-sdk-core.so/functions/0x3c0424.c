@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate、_M_get_Tp_allocator 的调用。
+// 功能：为 vector<string> 分配新缓冲区并以移动迭代器逐个移动构造源字符串，返回新数组首指针，用于移动构造/移动赋值。
 // 名称：_M_allocate_and_copy<std::move_iterator<std::__cxx11::string*>>
 // 地址：0x3c0424
 // 组件：libaws-cpp-sdk-core.so

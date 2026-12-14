@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、scnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 DataSynchronizationBarrier、scnprintf、FUN_000117c0、FUN_00010e7c，使用字符串 "OHCI %d.%d, %s legacy support registers, rh s…"，并访问全局量 PTR_s_halted_00015498，根据条件分支处理。
 // 名称：FUN_000118b0
 // 地址：0x118b0
 // 组件：ohci-hcd.ko

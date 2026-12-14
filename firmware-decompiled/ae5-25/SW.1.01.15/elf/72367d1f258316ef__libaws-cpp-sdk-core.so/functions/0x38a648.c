@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::StringUtils::ToLower_abi_cxx11_、erase 的调用。
+// 功能：将头名转小写并在头 map 中删除该键，不存在的键不做处理。
 // 名称：DeleteHeader
 // 地址：0x38a648
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
+// 功能：实现 operator!=：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE。
 // 名称：operator!=
 // 地址：0x41ade5c0
 // 组件：libQt5Gui.so.5.3.2

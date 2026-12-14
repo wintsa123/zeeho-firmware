@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000251ec、FUN_000252ba、open、close、getopt，使用字符串 "/dev/null"，并访问全局量 DAT_00171974，按多分支选择处理路径。
 // 名称：FUN_00019f60
 // 地址：0x19f60
 // 组件：wpa_supplicant

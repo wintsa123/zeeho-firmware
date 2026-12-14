@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：EVP 签名封装：校验 EVP 签名哈希算法是否可用；主要调用 FUN_0050e548；返回计算结果或状态码。
 // 名称：FUN_0050ca10
 // 地址：0x50ca10
 // 组件：libaws-cpp-sdk-core.so

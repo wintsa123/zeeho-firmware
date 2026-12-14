@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：创建 mempool：按 node 分配 pool 结构与元素数组，初始化 waitqueue，并按 min_nr 预先填充对象；任一分配失败则销毁已建部分返回 NULL。
 // 名称：mempool_create_node
 // 地址：0xc04642e0
 // 组件：Linux

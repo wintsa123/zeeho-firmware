@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_from_u32array、__bitmap_weight 的调用。
+// 功能：按队列设置中断合并参数：统计位图中队列数、分配内核数组，逐队列拷贝参数并调用驱动 per-queue set_coalesce，失败时回滚已设置队列。
 // 名称：ethtool_set_per_queue_coalesce
 // 地址：0xc062b47c
 // 组件：Linux

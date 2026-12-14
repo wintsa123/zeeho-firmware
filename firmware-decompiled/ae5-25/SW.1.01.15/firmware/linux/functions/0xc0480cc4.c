@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_cache_range、_cond_resched 的调用。
+// 功能：mremap 搬移页表：在新旧地址范围间逐 pmd 调用 move_normal_pmd/move_ptes 移动 PTE，必要时分配新页表、处理 THP/空洞，维护 mmu_gather 并刷新 TLB，返回搬移字节数。
 // 名称：move_page_tables
 // 地址：0xc0480cc4
 // 组件：Linux

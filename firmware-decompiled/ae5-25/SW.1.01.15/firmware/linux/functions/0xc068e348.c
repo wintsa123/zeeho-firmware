@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_delete、HintPreloadData 的调用。
+// 功能：删除 SA 的内层隧道状态：若存在关联 tunnel SA 则删除并释放其引用，最后清空指针。
 // 名称：xfrm_state_delete_tunnel
 // 地址：0xc068e348
 // 组件：Linux

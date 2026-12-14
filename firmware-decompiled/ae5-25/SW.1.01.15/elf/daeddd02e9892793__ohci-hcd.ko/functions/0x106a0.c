@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、msleep 的调用。
+// 功能：实现 ohci_hub_control：处理相关业务逻辑；调用 DataSynchronizationBarrier、msleep，操作全局量 LAB_00010798，按多分支选择处理路径，包含循环遍历。
 // 名称：ohci_hub_control
 // 地址：0x106a0
 // 组件：ohci-hcd.ko

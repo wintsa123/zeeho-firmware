@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：取消正在进行的电话本下载：发送 AT+PBDISC 并返回失败标志。
 // 名称：BTPhoneMgr_BTPhonebook_cancelReloadPhonebook
 // 地址：0x36fbc
 // 组件：libbt-ipc.so

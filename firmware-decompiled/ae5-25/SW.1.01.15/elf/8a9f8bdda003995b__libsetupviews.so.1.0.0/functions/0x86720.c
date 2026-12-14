@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupTime::exitTimeSlot：打印退出时间设置的调试日志并关闭当前对话框。
 // 名称：exitTimeSlot
 // 地址：0x86720
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::append 的调用。
+// 功能：QString 追加辅助：复制入参 QString 并增加引用计数，再追加内容后返回拼接结果。
 // 名称：FUN_00088c50
 // 地址：0x88c50
 // 组件：libsetupviews.so.1.0.0

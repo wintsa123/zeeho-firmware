@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、dev_err 的调用。
+// 功能：写入传感器 enable 状态：解析 0/1，校验并调用 enable 回调，成功后保存到 class+0x40 并返回写入长度。
 // 名称：sensors_enable_store
 // 地址：0xc0613548
 // 组件：Linux

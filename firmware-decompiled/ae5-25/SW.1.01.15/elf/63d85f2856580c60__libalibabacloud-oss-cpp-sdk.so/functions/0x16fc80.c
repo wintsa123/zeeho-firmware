@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a2ee。
+// 功能：实现 DeleteBucketQosInfo：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteBucketQosInfo、FUN_0017cf3a、FUN_0018a2ee，返回处理结果。
 // 名称：DeleteBucketQosInfo
 // 地址：0x16fc80
 // 组件：libalibabacloud-oss-cpp-sdk.so

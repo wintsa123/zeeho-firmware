@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar1 偏移 0xa31c 处的操作。
+// 功能：实现 intf_chip_configure：处理相关业务逻辑；读写参数对象字段，使用常量 0x44f0、0xa31c、0xa320。
 // 名称：intf_chip_configure
 // 地址：0xb3e20
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 7。
+// 功能：实现 av_chroma_location_name：处理相关业务逻辑；操作全局量 DAT_000583c8，根据条件分支处理，返回处理结果。
 // 名称：av_chroma_location_name
 // 地址：0x2b58c
 // 组件：libavutil.so.54.15.100

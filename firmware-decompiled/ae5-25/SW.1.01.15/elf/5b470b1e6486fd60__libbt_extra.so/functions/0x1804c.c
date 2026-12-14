@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、VectorSignedToFloat 的调用。
+// 功能：实现 MSBC_PLC_Good_frame：处理相关业务逻辑；调用 logsystem_get_level、puts、VectorSignedToFloat，使用字符串 "[Bt_Stack][btaud_mplc]call MSBC_PLC_Init firs…"，并访问全局量 DAT_0002c320，根据条件分支处理。
 // 名称：MSBC_PLC_Good_frame
 // 地址：0x1804c
 // 组件：libbt_extra.so

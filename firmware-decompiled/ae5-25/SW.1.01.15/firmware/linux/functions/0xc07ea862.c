@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、printk 的调用。
+// 功能：初始化 SysRq 接口：创建 /proc/sysrq-trigger 文件（失败打印），并在 SysRq 启用时向输入子系统注册键盘 SysRq 按键处理结构，失败打印错误码。
 // 名称：sysrq_init
 // 地址：0xc07ea862
 // 组件：Linux

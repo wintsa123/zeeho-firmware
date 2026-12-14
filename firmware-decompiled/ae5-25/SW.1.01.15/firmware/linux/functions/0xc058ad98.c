@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：将设备标记为 IRQ-safe runtime PM：设备存在时先以 RPM_ASYNC 方式 resume，关中断置位 irq_safe 标志。
 // 名称：pm_runtime_irq_safe
 // 地址：0xc058ad98
 // 组件：Linux

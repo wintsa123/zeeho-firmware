@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_condition_variable_notify_one 的调用。
+// 功能：前台日志通道写入：加锁后把日志行压入内部队列，调用条件变量通知并解锁，返回 0
 // 名称：FUN_00577dfc
 // 地址：0x577dfc
 // 组件：libaws-cpp-sdk-core.so

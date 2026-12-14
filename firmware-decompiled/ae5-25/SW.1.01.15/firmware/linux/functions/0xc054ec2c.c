@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的查找路径（__clk_lookup），调用 clk_core_lookup。
+// 功能：按名称查找 clk_core 并返回对应 clk 句柄：调用 clk_core_lookup，找到则返回 core 对应 hw 中的 clk 指针
 // 名称：__clk_lookup
 // 地址：0xc054ec2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：configfs 未实现属性的占位回调：打印慢路径警告并返回 -EINVAL。
 // 名称：configfs_do_nothing
 // 地址：0xc05d1ed0
 // 组件：Linux

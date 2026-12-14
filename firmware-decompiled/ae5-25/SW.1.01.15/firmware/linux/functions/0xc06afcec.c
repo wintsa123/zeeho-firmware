@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_and_csum_bits、CARRY4 的调用。
+// 功能：ICMPv6 发送取数回调：从 skb 分片复制数据并累计校验和到目标缓冲。
 // 名称：icmpv6_getfrag
 // 地址：0xc06afcec
 // 组件：Linux

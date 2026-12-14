@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、towlower 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、towlower、FUN_41de9170、FUN_41de8fc4、wmemchr，使用字符串 "POSIXLY_CORRECT"，并访问全局量 LAB_41de9810，按多分支选择处理路径。
 // 名称：FUN_41de96c0
 // 地址：0x41de96c0
 // 组件：libc-2.30.so

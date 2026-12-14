@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 command_stop：清理、释放相关资源或注销对象；调用 is_log_enable、get_log_level、__android_log_print、pthread_join、close，使用字符串 "goc-ipc"，并访问全局量 DAT_00048ffc，根据条件分支处理。
 // 名称：command_stop
 // 地址：0x1bd1c
 // 组件：libbt-ipc.so

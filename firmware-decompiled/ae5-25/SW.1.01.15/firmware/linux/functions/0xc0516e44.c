@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：bioset 救援工作回调：扫描当前任务的 plug 请求链表，把属于该队列的 bio 拆出并挂到救援队列，随后通过 queue_work_on 调度救援工作继续提交，避免内存回收路径递归阻塞。
 // 名称：punt_bios_to_rescuer
 // 地址：0xc0516e44
 // 组件：Linux

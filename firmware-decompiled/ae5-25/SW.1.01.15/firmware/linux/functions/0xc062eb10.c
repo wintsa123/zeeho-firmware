@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__memzero 的调用。
+// 功能：分配并初始化 metadata_dst：kmalloc(size+0xa0)，设置 refcount=1、默认丢弃的 input/output、flags=0x230，清零 metadata 扩展区。
 // 名称：metadata_dst_alloc
 // 地址：0xc062eb10
 // 组件：Linux

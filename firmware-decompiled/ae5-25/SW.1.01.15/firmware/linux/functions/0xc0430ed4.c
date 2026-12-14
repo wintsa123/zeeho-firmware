@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：恢复覆盖前的凭据：把 current->cred 切回 override_creds 保存的旧 cred，并调用 __put_cred 释放临时凭据引用。
 // 名称：revert_creds
 // 地址：0xc0430ed4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 omp_in_final_：处理相关业务逻辑；调用 coprocessor_movefromRt，根据条件分支处理，返回处理结果。
 // 名称：omp_in_final_
 // 地址：0x269a8
 // 组件：libgomp.so.1.0.0

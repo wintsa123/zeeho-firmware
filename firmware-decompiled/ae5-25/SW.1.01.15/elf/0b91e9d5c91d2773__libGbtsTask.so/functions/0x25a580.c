@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、DM_SendMessage 的调用。
+// 功能：实现 dm_sync_handler：执行同步、等待或加解锁操作；调用 CsrPmemAlloc、DM_SendMessage、CsrPmemFree、ap_is_log_enable、get_log_level，使用字符串 "handle_dm_sync_connect_req"，并访问全局量 DAT_0047f340，按多分支选择处理路径。
 // 名称：dm_sync_handler
 // 地址：0x25a580
 // 组件：libGbtsTask.so

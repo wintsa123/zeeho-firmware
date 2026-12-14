@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、bpf_prog_free 的调用。
+// 功能：释放 BPF 程序：调用 bpf_prog_free 释放 JIT 映像/程序内存，再释放外层结构。
 // 名称：__bpf_prog_release.part.0
 // 地址：0xc0637d94
 // 组件：Linux

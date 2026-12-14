@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPacResetRemoteAppHeaderPar、CsrBtPacPullPbCfmSend 的调用。
+// 功能：实现 CsrBtPacPullPbReqHandler：处理相关业务逻辑；调用 CsrBtPacResetRemoteAppHeaderPar、CsrBtPacPullPbCfmSend、CsrBtPbGetFolderId、FUN_00151c28、CsrBtPbGetFolderStr，使用字符串 "x-bt/phonebook"，并访问全局量 DAT_00151df5，根据条件分支处理。
 // 名称：CsrBtPacPullPbReqHandler
 // 地址：0x152060
 // 组件：libGbtsTask.so

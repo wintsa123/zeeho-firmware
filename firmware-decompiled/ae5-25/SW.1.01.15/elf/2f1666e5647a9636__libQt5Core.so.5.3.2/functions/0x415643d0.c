@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::startsWith、QString::mid 的调用。
+// 功能：实现 host：处理相关业务逻辑；调用 QUrl::host、FUN_41566a64、QString::startsWith、QString::mid、FUN_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：host
 // 地址：0x415643d0
 // 组件：libQt5Core.so.5.3.2

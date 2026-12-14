@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 directfb_devmem：处理相关业务逻辑；使用字符串 "devmem"，并访问全局量 LAB_00010d84。
 // 名称：directfb_devmem
 // 地址：0x10e98
 // 组件：libdirectfb_devmem.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LocationRecorder::LocationRecorder、LocationRecorder::RecordLegacyLocation 的调用。
+// 功能：实现 ParseEnumConstant：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseEnumConstant、LocationRecorder::LocationRecorder、LocationRecorder::RecordLegacyLocation、operator_new、ConsumeIdentifier，使用字符串 "Expected enum constant name."，并访问全局量 LAB_0009bdd8，根据条…
 // 名称：ParseEnumConstant
 // 地址：0x9bd14
 // 组件：libprotobuf.so.8.0.0

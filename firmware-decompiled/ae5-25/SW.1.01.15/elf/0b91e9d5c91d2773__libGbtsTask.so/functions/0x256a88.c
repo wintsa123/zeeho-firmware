@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 attrib_capture：处理相关业务逻辑；调用 CsrPmemAlloc、memset、__stack_chk_fail，操作全局量 LAB_00256acc，根据条件分支处理，读写参数对象字段。
 // 名称：attrib_capture
 // 地址：0x256a88
 // 组件：libGbtsTask.so

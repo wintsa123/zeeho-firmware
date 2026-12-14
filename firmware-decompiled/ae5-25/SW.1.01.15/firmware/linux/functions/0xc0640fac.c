@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：在动作哈希表中按索引查找：关闭软中断/RCU 读保护后以 index & hmask 取桶，遍历桶链并比较节点 index 字段（节点+8），命中返回对应动作对象指针，否则返回 NULL，退出时恢复 BH。
 // 名称：tcf_hash_lookup
 // 地址：0xc0640fac
 // 组件：Linux

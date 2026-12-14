@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sprintf 的调用。
+// 功能：显示运行时 PM 自动挂起策略（auto 或 on）。
 // 名称：level_show
 // 地址：0xc05c6e08
 // 组件：Linux

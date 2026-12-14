@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isDocument、QTextStream::codec 的调用。
+// 功能：实现 save：设置、写入或发送数据；调用 QDomNode::save、isDocument、QTextStream::codec、FUN_00021e38、FUN_00021c9c，使用字符串 "<?xml version="1.0" encoding=""，并访问全局量 LAB_0001ed06，根据条件分支处理。
 // 名称：save
 // 地址：0x1ed48
 // 组件：libQt5Xml.so.5.3.2

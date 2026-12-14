@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表服务 dashclustor_init_device 中可见建立信号连接，间接调用目标待核。
+// 功能：创建设备层：取 Api_BtPhone/Api_BtDevice 单例写入 +0x4cc/+0x4d4，连接蓝牙电话、960 蓝牙设备、WiFi 与 BLE 胎压信号到本模块槽并启动监听。
 // 名称：dashclustor_init_device
 // 地址：0x28d5c
 // 组件：libdashclustormodule.so

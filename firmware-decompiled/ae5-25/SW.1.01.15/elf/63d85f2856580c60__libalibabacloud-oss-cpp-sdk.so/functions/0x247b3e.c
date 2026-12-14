@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __distance<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>>：处理相关业务逻辑；调用 __gnu_cxx::__normal_iterator<char const*, std::vector<char, std::allocator<char> > > >、__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std:…
 // 名称：__distance<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>>
 // 地址：0x247b3e
 // 组件：libalibabacloud-oss-cpp-sdk.so

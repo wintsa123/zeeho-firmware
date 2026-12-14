@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_signable_get_property_list 的调用。
+// 功能：收集参与签名的请求头：过滤忽略头、加入临时列表，并补入 x-amz-date、安全令牌、区域集、内容哈希等必需头，最后统计总长度。
 // 名称：FUN_0040e370
 // 地址：0x40e370
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_opt_find 的调用。
+// 功能：实现 av_opt_query_ranges_default：查询、读取或获取所需数据；调用 av_mallocz、av_opt_find、av_free，操作全局量 LAB_00026f2c，根据条件分支处理，读写参数对象字段。
 // 名称：av_opt_query_ranges_default
 // 地址：0x26e90
 // 组件：libavutil.so.54.15.100

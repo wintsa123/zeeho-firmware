@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer 的调用。
+// 功能：实现 xmlParserInputBufferCreateFile：初始化、分配或创建对象并建立所需关联；调用 xmlRegisterDefaultInputCallbacks、xmlAllocParserInputBuffer，操作全局量 DAT_000d6e1c、LAB_00047dec_1，根据条件分支处理，返回处理结果。
 // 名称：xmlParserInputBufferCreateFile
 // 地址：0x48726
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 cgroup 的 css_set 链接链表：逐项从双向链摘除、清零并 poison 后 kfree，直到回到链表头。
 // 名称：free_cgrp_cset_links
 // 地址：0xc0456308
 // 组件：Linux

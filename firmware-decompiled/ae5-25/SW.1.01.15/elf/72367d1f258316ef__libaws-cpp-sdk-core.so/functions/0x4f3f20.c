@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：字节块工具：按偏移和长度从原字节块切出子字节块；先检查 param_1 是否为空；把结果写入输出参数 *param_1、*param_2；主要调用 FUN_004f3664、FUN_004fbab4、FUN_004fc688；返回计算结果或状态码。
 // 名称：FUN_004f3f20
 // 地址：0x4f3f20
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：为 socket 订阅可读事件并登记回调
 // 名称：aws_socket_subscribe_to_readable_events
 // 地址：0x46681a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sk_ehashfn 的调用。
+// 功能：将套接字插入 ehash：按五元组计算哈希并加锁，检查重复后加入桶链表并返回，同时处理已死亡套接字和告警。
 // 名称：inet_ehash_insert
 // 地址：0xc0659cc0
 // 组件：Linux

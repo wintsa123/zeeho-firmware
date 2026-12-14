@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、std::__cxx11::string::size 的调用。
+// 功能：转义 XML 文本中的 &、<、>、引号、控制字符及换行，生成可安全嵌入 XML 的文本。
 // 名称：EscapeXml
 // 地址：0xadf5c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_chunk_error、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_chunk_error、FUN_0001f9ce、FUN_0001f890、FUN_0001f47c、FUN_0001f8ae，使用字符串 "missing IHDR"，并访问全局量 LAB_000200ba，根据条件分支处理。
 // 名称：FUN_00020084
 // 地址：0x20084
 // 组件：libpng16.so.16.2.0

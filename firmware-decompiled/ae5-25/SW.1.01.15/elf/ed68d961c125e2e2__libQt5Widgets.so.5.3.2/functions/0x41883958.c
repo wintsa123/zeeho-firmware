@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::fileName 的调用。
+// 功能：实现 windowTitle：处理相关业务逻辑；调用 QWidget::windowTitle、FUN_4186dff2、QFileInfo::QFileInfo、QFileInfo::fileName、FUN_4188b036，操作全局量 DAT_4199a4b5，根据条件分支处理，返回处理结果。
 // 名称：windowTitle
 // 地址：0x41883958
 // 组件：libQt5Widgets.so.5.3.2

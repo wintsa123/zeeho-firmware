@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_rf_reg 的调用。
+// 功能：实现 phydm_set_kfree_to_rf_8198f：设置、写入或发送数据；调用 printk、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [kfree] %s:Set kfree to rf 0x33…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_set_kfree_to_rf_8198f
 // 地址：0xf1bcc
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __niter_base<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>：处理相关业务逻辑；调用 std::vector<unsigned char, std::allocator<unsigned char> > >、std::vector<unsigned_char,std::allocator<unsigned_char>>>、base。
 // 名称：__niter_base<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x1a3c06
 // 组件：libalibabacloud-oss-cpp-sdk.so

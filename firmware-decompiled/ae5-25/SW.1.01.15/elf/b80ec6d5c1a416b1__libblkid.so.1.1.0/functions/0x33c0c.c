@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、__ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __errno_location、__ctype_b_loc、strtoul，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00033c0c
 // 地址：0x33c0c
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：实现 _M_node_allocator：处理相关业务逻辑；调用 _S_get，返回处理结果。
 // 名称：_M_node_allocator
 // 地址：0x228b2e
 // 组件：libalibabacloud-oss-cpp-sdk.so

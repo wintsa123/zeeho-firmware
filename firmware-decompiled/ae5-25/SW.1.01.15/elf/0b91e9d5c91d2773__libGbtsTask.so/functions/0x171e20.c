@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrBtAvrcpCtPendingMsgUpdateResult：设置、写入或发送数据；调用 __stack_chk_fail，使用字符串 "hf not init,cancle auto answer"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtPendingMsgUpdateResult
 // 地址：0x171e20
 // 组件：libGbtsTask.so

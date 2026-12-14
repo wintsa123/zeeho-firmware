@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_new_elements_at_back 的调用。
+// 功能：向错误队列 deque<Json::Reader::ErrorInfo> 尾部默认构造指定数量的 ErrorInfo（必要时调用 _M_new_elements_at_back 扩容），并更新 deque 的 start/cur/finish 指针，供 recoverFromError 调整错误数量。
 // 名称：FUN_0006f854
 // 地址：0x6f854
 // 组件：libECSDKFramework.so

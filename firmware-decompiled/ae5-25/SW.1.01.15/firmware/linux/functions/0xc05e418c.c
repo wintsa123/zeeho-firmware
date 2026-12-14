@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、serio_interrupt 的调用。
+// 功能：serport 行规程接收回调：关中断保护下把 tty 收到的字节送入 serio_interrupt 交由 serio 核心处理。
 // 名称：serport_ldisc_receive
 // 地址：0xc05e418c
 // 组件：Linux

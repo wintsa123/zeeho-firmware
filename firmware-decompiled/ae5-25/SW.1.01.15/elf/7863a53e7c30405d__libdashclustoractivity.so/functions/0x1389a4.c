@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem2 的调用。
+// 功能：MotoSet::ReInit：IpcModule 单例存在时依次读取 setItem2/3/4 当前报文，分别调用 slot_setItem2_updata、slot_setItem3_updata、slot_setItem4_updata 刷新界面显示（SetItem4 时把 SetItem3 的高字节合并进最后一个参数）。
 // 名称：ReInit
 // 地址：0x1389a4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_task_by_vpid、HintPreloadData 的调用。
+// 功能：创建 CPU timer：解析 clockid 对应的 pid，查找目标任务并初始化定时器字段
 // 名称：posix_cpu_timer_create
 // 地址：0xc044724c
 // 组件：Linux

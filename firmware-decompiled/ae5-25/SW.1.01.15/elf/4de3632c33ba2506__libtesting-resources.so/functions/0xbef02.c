@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对 unsigned int 的左值输出重载，将整数值写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xbef02
 // 组件：libtesting-resources.so

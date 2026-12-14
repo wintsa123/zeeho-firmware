@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_action_destroy、kfree 的调用。
+// 功能：销毁 tcf_exts 动作集合：把 actions 数组中每个动作通过链表节点（动作+0xc/+0x10）串联成临时链表，调用 tcf_action_destroy 逐个释放引用，随后 kfree 数组并清零动作数量。
 // 名称：tcf_exts_destroy
 // 地址：0xc06404bc
 // 组件：Linux

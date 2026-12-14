@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GenerateEnumDefinitions、EnumGenerator::GenerateDefinition 的调用。
+// 功能：实现 GenerateEnumDefinitions：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateEnumDefinitions、EnumGenerator::GenerateDefinition，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：GenerateEnumDefinitions
 // 地址：0x49adc
 // 组件：libprotoc.so.8.0.0

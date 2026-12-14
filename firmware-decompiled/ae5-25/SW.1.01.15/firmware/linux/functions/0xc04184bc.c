@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、rpc_fifo_get 的调用。
+// 功能：RPC 响应处理线程：循环等待 FIFO 消息并写入硬件，直到线程被要求停止
 // 名称：rpc_res_thread
 // 地址：0xc04184bc
 // 组件：Linux

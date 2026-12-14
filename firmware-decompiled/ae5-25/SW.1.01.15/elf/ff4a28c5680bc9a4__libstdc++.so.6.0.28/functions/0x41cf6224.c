@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_insert_int<long_long>：设置、写入或发送数据；调用 std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert_int<long long>、std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert_int<long_long>、locale::id::_M_id、operator_new、_M_cache，操作全局量 PTR_…
 // 名称：_M_insert_int<long_long>
 // 地址：0x41cf6224
 // 组件：libstdc++.so.6.0.28

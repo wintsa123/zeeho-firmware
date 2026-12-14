@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_create_dflt、fifo_set_limit 的调用。
+// 功能：创建默认 fifo 叶子 qdisc：以父 qdisc 句柄高位|1 为句柄调用 qdisc_create_dflt 创建指定 ops 的子队列，再用 fifo_set_limit 设置上限；子队列创建失败返回 -ENOMEM，设置上限失败则销毁子队列并返回其错误码。
 // 名称：fifo_create_dflt
 // 地址：0xc0642380
 // 组件：Linux

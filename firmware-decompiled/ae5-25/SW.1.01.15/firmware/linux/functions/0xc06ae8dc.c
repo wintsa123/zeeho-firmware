@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_recv_error、ipv6_recv_rxpmtu 的调用。
+// 功能：RAWv6 接收消息：从接收队列取 skb、处理错误与路径 MTU 队列、校验和并拷贝数据到用户空间，填写地址与控制信息。
 // 名称：rawv6_recvmsg
 // 地址：0xc06ae8dc
 // 组件：Linux

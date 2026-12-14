@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、ios::clear 的调用。
+// 功能：实现 put：设置、写入或发送数据；调用 std::ostream::put、sentry::sentry、ios::clear、sentry::~sentry，根据条件分支处理，返回处理结果。
 // 名称：put
 // 地址：0x285154
 // 组件：libECSDK.so

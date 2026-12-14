@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append、std::__throw_length_error 的调用。
+// 功能：实现 GenerateSiblings：处理相关业务逻辑；调用 google::protobuf::compiler::java::FileGenerator::GenerateSiblings、std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::_M_append、std::__throw_length_error、operator_delete，使用字符串 ".java"，并访问全局量 LAB_000586fc，根据条…
 // 名称：GenerateSiblings
 // 地址：0x58240
 // 组件：libprotoc.so.8.0.0

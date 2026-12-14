@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1[1] & 0xff 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d4ecb4、FUN_ram_02d5132e、s、FUN_ram_02d55644，使用字符串 "[PGC]: DVD_CP_Exit Command. "，并访问全局量 LAB_ram_02d515dc，按多分支选择处理路径。
 // 名称：FUN_ram_02d514e4
 // 地址：0x2d514e4
 // 组件：eCos

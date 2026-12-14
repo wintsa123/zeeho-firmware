@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toList 的调用。
+// 功能：实现 execBatch：处理相关业务逻辑；调用 QSqlResult::execBatch、FUN_0001f3f2、QVariant::toList、FUN_00024068、FUN_000240f0，操作全局量 LAB_000235e6，根据条件分支处理，包含循环遍历。
 // 名称：execBatch
 // 地址：0x23562
 // 组件：libQt5Sql.so.5.3.2

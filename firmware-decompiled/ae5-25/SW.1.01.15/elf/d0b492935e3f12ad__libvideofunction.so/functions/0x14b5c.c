@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_ES_Close 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 video::VideoDecoder::close、LogPrint、PE_ES_Close、hwmem_free，使用字符串 "<1>[video][%s %s %s %d] INF:"，根据条件分支处理，读写参数对象字段。
 // 名称：close
 // 地址：0x14b5c
 // 组件：libvideofunction.so

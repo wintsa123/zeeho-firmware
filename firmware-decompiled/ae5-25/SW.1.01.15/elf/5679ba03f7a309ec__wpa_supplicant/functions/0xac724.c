@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_4 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ac3a0、FUN_000aeebc、FUN_000ac38c、FUN_000204c8，使用字符串 "SSL: Failed to decrypt Phase 2 data"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ac724
 // 地址：0xac724
 // 组件：wpa_supplicant

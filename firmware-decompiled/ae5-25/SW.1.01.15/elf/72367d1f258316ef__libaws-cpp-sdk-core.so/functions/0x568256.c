@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsBool 的调用。
+// 功能：读取 JSON 节点的布尔值：确认节点为布尔类型否则上报错误0x22，根据节点类型/值字段是否等于2写出 true/false（以 uchar），返回0。
 // 名称：aws_json_value_get_boolean
 // 地址：0x568256
 // 组件：libaws-cpp-sdk-core.so

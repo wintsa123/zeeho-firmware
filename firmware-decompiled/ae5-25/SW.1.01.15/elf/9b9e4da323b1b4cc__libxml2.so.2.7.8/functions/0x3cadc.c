@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewParserCtxt、xmlFreeParserInputBuffer 的调用。
+// 功能：实现 xmlIOParseDTD：解析输入并执行相应处理流程；调用 xmlNewParserCtxt、xmlFreeParserInputBuffer、FUN_000334c4、xmlNewIOInputStream、xmlFreeParserCtxt，使用字符串 "1.0"，并访问全局量 LAB_0003cb34，根据条件分支处理。
 // 名称：xmlIOParseDTD
 // 地址：0x3cadc
 // 组件：libxml2.so.2.7.8

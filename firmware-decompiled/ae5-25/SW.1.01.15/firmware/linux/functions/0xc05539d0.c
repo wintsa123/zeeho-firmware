@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __start_tty_part_0 的调用。
+// 功能：恢复 tty 输出：若 tty 处于停止状态则调用 __start_tty_part_0 执行启动流程
 // 名称：__start_tty
 // 地址：0xc05539d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、idr_remove 的调用。
+// 功能：销毁 sg_device：关中断从全局 idr 移除设备编号，释放磁盘对象并 kfree 设备结构。
 // 名称：sg_device_destroy
 // 地址：0xc05a4f1c
 // 组件：Linux

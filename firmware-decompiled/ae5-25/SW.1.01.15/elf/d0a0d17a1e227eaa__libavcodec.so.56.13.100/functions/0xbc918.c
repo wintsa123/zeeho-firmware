@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_memcpy_backptr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 SBORROW4、av_memcpy_backptr，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000bc918
 // 地址：0xbc918
 // 组件：libavcodec.so.56.13.100

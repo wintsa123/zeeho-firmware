@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new、CRYPTO_malloc 的调用。
+// 功能：实现 EVP_PBE_alg_add_type：设置、写入或发送数据；调用 sk_new、CRYPTO_malloc、ERR_put_error、sk_push，使用字符串 "evp_pbe.c"，并访问全局量 DAT_00372c14，根据条件分支处理。
 // 名称：EVP_PBE_alg_add_type
 // 地址：0x1d475c
 // 组件：libECSDK.so

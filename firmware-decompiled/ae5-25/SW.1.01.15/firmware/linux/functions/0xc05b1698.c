@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_block_isbad、__memzero 的调用。
+// 功能：标记坏块：校验块号并获取设备，判断是否已坏块，调用默认擦除/标记流程并将块写入 BBT。
 // 名称：nand_block_markbad
 // 地址：0xc05b1698
 // 组件：Linux

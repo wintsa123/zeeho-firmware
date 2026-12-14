@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、av_bprint_chars 的调用。
+// 功能：实现 av_bprint_escape：处理相关业务逻辑；调用 strchr、av_bprint_chars、av_bprintf，使用字符串 "\'\\"，并访问全局量 LAB_0001b55e，根据条件分支处理。
 // 名称：av_bprint_escape
 // 地址：0x1b320
 // 组件：libavutil.so.54.15.100

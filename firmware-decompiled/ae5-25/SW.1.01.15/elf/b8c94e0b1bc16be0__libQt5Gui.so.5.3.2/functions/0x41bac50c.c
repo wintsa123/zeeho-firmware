@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 3 写入 param_2 偏移 10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41babf24、FUN_41bade4c、FUN_41babfe2、FUN_41bade7c、FUN_41bab91a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41bac50c
 // 地址：0x41bac50c
 // 组件：libQt5Gui.so.5.3.2

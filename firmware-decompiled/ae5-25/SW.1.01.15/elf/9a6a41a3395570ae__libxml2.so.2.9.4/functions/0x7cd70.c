@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashFree 的调用。
+// 功能：实现 xmlFreeCatalog：清理、释放相关资源或注销对象；调用 FUN_0007bcac、xmlHashFree，操作全局量 LAB_0007cd90、LAB_0007bd40_1，根据条件分支处理，包含循环遍历。
 // 名称：xmlFreeCatalog
 // 地址：0x7cd70
 // 组件：libxml2.so.2.9.4

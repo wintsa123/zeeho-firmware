@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __purge_vmap_area_lazy 的调用。
+// 功能：刷新 per-cpu vmap_block 的延迟失效：drain 各 cpu 的 vmap_block_queue，检查块内 dirty 范围并汇总刷新区间，调用 flush_tlb_kernel_range，清理已空块。
 // 名称：vm_unmap_aliases
 // 地址：0xc0482f7c
 // 组件：Linux

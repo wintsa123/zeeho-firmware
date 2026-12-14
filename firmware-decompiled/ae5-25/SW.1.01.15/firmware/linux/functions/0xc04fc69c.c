@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 perform_atomic_semop 的调用。
+// 功能：遍历指定 sem 或整个信号量集合的等待队列，对每个 sem_queue 调用 perform_atomic_semop 判断能否完成，能完成则摘链唤醒其进程并累计错误码。
 // 名称：wake_const_ops
 // 地址：0xc04fc69c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pneigh_delete、disableIRQinterrupts 的调用。
+// 功能：删除 ARP 代理或邻居项：区分代理项/固定项处理，查找并删除 pneigh 或取出 neigh 后以 NUD 失效状态更新，递减引用并在归零时销毁邻居项。
 // 名称：arp_req_delete
 // 地址：0xc0675a04
 // 组件：Linux

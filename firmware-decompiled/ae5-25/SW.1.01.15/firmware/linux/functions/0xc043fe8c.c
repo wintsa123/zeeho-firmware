@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_null 的调用。
+// 功能：启动阶段安装 IRQ handler 的封装：获取芯片运行时电源后调用 __setup_irq，失败时回滚电源引用
 // 名称：setup_irq
 // 地址：0xc043fe8c
 // 组件：Linux

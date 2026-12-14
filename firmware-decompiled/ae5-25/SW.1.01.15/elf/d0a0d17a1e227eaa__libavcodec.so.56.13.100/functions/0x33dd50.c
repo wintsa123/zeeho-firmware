@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、av_log，使用字符串 "Invalid window type, broken sample? "，并访问全局量 DAT_0053781c，根据条件分支处理。
 // 名称：FUN_0033dd50
 // 地址：0x33dd50
 // 组件：libavcodec.so.56.13.100

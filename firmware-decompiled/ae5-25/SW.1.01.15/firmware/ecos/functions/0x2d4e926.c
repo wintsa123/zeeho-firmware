@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d4d91e、FUN_ram_02d4de86。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d4d91e、FUN_ram_02d4de86、FUN_ram_02d4cdec、FUN_ram_02d4ce9c、FUN_ram_02d4db66，使用字符串 "\t ### unsupport audio "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d4e926
 // 地址：0x2d4e926
 // 组件：eCos

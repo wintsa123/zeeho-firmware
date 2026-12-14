@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 string→string 哈希表中就地构造并插入字符串键值对，内部转发右值参数并返回节点迭代器及插入结果。
 // 名称：emplace<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3bf182
 // 组件：libaws-cpp-sdk-core.so

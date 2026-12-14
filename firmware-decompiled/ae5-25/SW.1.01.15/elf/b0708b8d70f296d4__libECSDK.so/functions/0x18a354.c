@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DecodeCharUTF8 的调用。
+// 功能：实现 DetectUTF8：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::DetectUTF8、DecodeCharUTF8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DetectUTF8
 // 地址：0x18a354
 // 组件：libECSDK.so

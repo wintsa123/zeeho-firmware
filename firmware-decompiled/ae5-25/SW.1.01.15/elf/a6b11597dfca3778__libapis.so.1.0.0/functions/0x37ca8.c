@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::unZIPPackage()：fork 子进程并 execl /usr/bin/unzip 把全局 filePath 解压到 /media/flash/userdata/，父进程 waitpid 等待并打印日志。
 // 名称：unZIPPackage
 // 地址：0x37ca8
 // 组件：libapis.so.1.0.0

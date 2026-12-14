@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、is_hfp_other_call_by_connection 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ap_is_log_enable、get_log_level、__android_log_print、is_hfp_other_call_by_connection、hfp_answer，使用字符串 "auto answer start connection:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_00127794
 // 地址：0x127794
 // 组件：libGbtsTask.so

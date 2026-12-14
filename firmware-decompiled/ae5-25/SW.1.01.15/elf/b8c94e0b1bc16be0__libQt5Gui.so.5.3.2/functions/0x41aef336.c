@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0x400000。
+// 功能：实现 buttonRole：处理相关业务逻辑；调用 QPlatformDialogHelper::buttonRole，操作全局量 LAB_41aef360，根据条件分支处理，返回处理结果。
 // 名称：buttonRole
 // 地址：0x41aef336
 // 组件：libQt5Gui.so.5.3.2

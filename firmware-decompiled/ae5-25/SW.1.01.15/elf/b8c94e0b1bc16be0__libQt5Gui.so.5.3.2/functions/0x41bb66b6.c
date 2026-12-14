@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1f 写入 param_1 偏移 0x40 处的操作。
+// 功能：实现 operator/：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE，读写参数对象字段。
 // 名称：operator/
 // 地址：0x41bb66b6
 // 组件：libQt5Gui.so.5.3.2

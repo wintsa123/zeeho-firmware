@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefreshIfExpired、Utils::Threading::ReaderLockGuard::ReaderLockGuard 的调用。
+// 功能：在共享锁保护下检查进程凭据缓存并按需刷新，返回由 external_process 命令输出生成的 AWSCredentials。
 // 名称：GetAWSCredentials
 // 地址：0x36c738
 // 组件：libaws-cpp-sdk-core.so

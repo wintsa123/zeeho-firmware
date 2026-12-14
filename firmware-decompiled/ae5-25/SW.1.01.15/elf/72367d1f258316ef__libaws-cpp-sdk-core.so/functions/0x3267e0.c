@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把元素从旧存储迁移构造到新存储并销毁原元素，实现 vector 扩容搬迁
 // 名称：__relocate_object_a<std::__cxx11::string,std::__cxx11::string,std::allocator<std::__cxx11::string>>
 // 地址：0x3267e0
 // 组件：libaws-cpp-sdk-core.so

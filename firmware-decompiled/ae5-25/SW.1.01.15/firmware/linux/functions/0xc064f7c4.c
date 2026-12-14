@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：xt tcpmss match：解析 skb 的 TCP 头并按协议头长度定位 TCP options，查找 MSS 选项，判断其值是否落在配置的 [min,max] 区间并结合 invert 返回匹配结果；非 TCP/无 MSS 时按默认规则处理。
 // 名称：tcpmss_mt
 // 地址：0xc064f7c4
 // 组件：Linux

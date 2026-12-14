@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resetInputContext、QString::left 的调用。
+// 功能：实现 internalSetText：设置、写入或发送数据；调用 QWidgetLineControl::internalSetText、FUN_41910da4、FUN_41910d7e、resetInputContext、FUN_4186dff2，操作全局量 PTR_FUN_4190e338_1_41a2c154、PTR_FUN_4190e300_1_41a2c168，根据条件分支处理，读写参数对象字段。
 // 名称：internalSetText
 // 地址：0x41910544
 // 组件：libQt5Widgets.so.5.3.2

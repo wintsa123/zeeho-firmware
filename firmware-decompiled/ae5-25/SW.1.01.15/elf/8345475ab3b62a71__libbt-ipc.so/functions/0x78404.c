@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_parse_descriptor_item 的调用。
+// 功能：检查给定 Report ID 是否有效：在描述符中查找匹配的 Report ID 全局项；找到返回 1，未声明任何 ID 时返回 0/2 区分。
 // 名称：btstack_hid_id_valid
 // 地址：0x78404
 // 组件：libbt-ipc.so

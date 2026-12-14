@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_unused_fd 的调用。
+// 功能：put_unused_fd：加 files->file_lock 后调用 __put_unused_fd 归还 fd 号，再解锁；是 fd 安装失败路径的清理接口。
 // 名称：put_unused_fd
 // 地址：0xc04a3ff8
 // 组件：Linux

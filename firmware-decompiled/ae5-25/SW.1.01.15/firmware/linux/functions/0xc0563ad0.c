@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_con_write_part_0、console_lock 的调用。
+// 功能：控制台 tty 写入口：console_lock 下调用 do_con_write_part_0 输出用户数据，随后 set_cursor 并解锁。
 // 名称：con_write
 // 地址：0xc0563ad0
 // 组件：Linux

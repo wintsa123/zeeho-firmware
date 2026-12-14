@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以右值 aws_host_address 为参数在原始存储上 move 构造元素，用于向量搬移。
 // 名称：_S_construct<aws_host_address,aws_host_address>
 // 地址：0x3ff1cc
 // 组件：libaws-cpp-sdk-core.so

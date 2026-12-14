@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ntp_update_frequency 的调用。
+// 功能：初始化 NTP 校正状态：设置基准 tick 为 16 毫秒并重置偏移/漂移累计量，调用 ntp_update_frequency 计算时钟频率修正。
 // 名称：ntp_init
 // 地址：0xc07e3d82
 // 组件：Linux

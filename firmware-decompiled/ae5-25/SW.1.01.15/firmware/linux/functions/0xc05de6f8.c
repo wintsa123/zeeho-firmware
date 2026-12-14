@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_gadget_disconnect、kasprintf 的调用。
+// 功能：Android gadget 绑定：先断开 gadget，遍历函数链表按函数名 kasprintf 创建字符设备文件并调用函数 bind 回调，按 UDC 驱动名（amd5536udc/at91_udc/ci13xxx_msm/dummy_udc/dwc3 等）规避旧控制器限制，设置字符串 ID、self-powered 并保存配置指针。
 // 名称：android_bind
 // 地址：0xc05de6f8
 // 组件：Linux

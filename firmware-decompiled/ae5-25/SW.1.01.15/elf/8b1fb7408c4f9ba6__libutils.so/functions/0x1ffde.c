@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessCallStack::ThreadInfo::ThreadInfo 的调用。
+// 功能：实现 do_construct：处理相关业务逻辑；调用 ProcessCallStack::ThreadInfo::ThreadInfo，包含循环遍历，读写参数对象字段。
 // 名称：do_construct
 // 地址：0x1ffde
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、tbdaddr_copy_from_public_bd_addr 的调用。
+// 功能：实现 dm_acl_hci_connect_request：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、tbdaddr_copy_from_public_bd_addr、dm_acl_find_by_tbdaddr_acl_type，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：dm_acl_hci_connect_request
 // 地址：0x262cb0
 // 组件：libGbtsTask.so

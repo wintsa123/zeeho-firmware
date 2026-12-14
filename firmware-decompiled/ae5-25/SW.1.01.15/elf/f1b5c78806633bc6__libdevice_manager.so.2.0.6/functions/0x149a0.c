@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、String8 的调用。
+// 功能：实现 query：查询、读取或获取所需数据；调用 sp_device::SPDeviceManagerImpl::query、android::String8::String8、android::String8::~String8、operator_new、SPDeviceImpl::SPDeviceImpl，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：query
 // 地址：0x149a0
 // 组件：libdevice_manager.so.2.0.6

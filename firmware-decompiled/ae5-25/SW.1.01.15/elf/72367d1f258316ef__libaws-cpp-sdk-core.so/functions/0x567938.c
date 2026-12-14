@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、strlen 的调用。
+// 功能：计算 C 字符串的哈希：校验 C 字符串有效，初始化两个64位哈希状态常量（0x885a308d/0x3243f6a8 处），以 strlen 长度调用混合核心并返回64位结果。
 // 名称：aws_hash_c_string
 // 地址：0x567938
 // 组件：libaws-cpp-sdk-core.so

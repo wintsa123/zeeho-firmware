@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 重协商：校验连接是否满足安全重协商条件；先检查 param_1 是否为空；返回计算结果或状态码。
 // 名称：FUN_004cc0f4
 // 地址：0x4cc0f4
 // 组件：libaws-cpp-sdk-core.so

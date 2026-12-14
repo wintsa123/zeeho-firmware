@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_scalarproduct_float_c、exp2f 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avpriv_scalarproduct_float_c、exp2f、memmove、log10f、SQRT，读写参数对象字段，返回处理结果。
 // 名称：FUN_00077cc0
 // 地址：0x77cc0
 // 组件：libavcodec.so.56.13.100

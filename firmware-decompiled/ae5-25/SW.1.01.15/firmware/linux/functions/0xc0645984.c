@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_3 + 0x254 处的函数指针间接调用。
+// 功能：回滚 netlink bind 过程中已成功的绑定回调：按 groups 位图逐个对置位组调用 net->netlink_bind 回调（存在时）进行解绑。
 // 名称：netlink_undo_bind
 // 地址：0xc0645984
 // 组件：Linux

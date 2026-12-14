@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 xmlGetCharEncodingName：查询、读取或获取所需数据；使用字符串 "UTF-8"，按多分支选择处理路径，返回处理结果。
 // 名称：xmlGetCharEncodingName
 // 地址：0x2f3a4
 // 组件：libxml2.so.2.7.8

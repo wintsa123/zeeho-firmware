@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aead_geniv_alloc、aead_register_instance 的调用。
+// 功能：创建 echainiv AEAD 模板实例：解析并校验属性（ivsize 等），分配 geniv 结构、注册 AEAD 实例，参数非法时释放。
 // 名称：echainiv_aead_create
 // 地址：0xc05086c8
 // 组件：Linux

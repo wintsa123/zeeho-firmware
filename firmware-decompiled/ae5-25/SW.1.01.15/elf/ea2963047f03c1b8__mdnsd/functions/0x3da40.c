@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00011e5e、memcmp、FUN_0003cd9c、FUN_00031798、FUN_00030e62，使用字符串 "AnonInfoAnswersQuestion: Answering qname %##s…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0003da40
 // 地址：0x3da40
 // 组件：mdnsd

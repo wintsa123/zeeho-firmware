@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000149a0、puts、FUN_00014a38、FUN_000149da、FUN_000149f4，使用字符串 "*** Dump average AnonPage/peak AnonPage/peak …"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00014738
 // 地址：0x14738
 // 组件：mm_daemon

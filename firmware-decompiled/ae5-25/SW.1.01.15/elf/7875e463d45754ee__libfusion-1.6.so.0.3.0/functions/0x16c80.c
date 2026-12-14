@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 fusion_shm_pool_create：初始化、分配或创建对象并建立所需关联；调用 direct_calloc、direct_messages_warn，使用字符串 "fusion_shm_pool_create"，根据条件分支处理，读写参数对象字段。
 // 名称：fusion_shm_pool_create
 // 地址：0x16c80
 // 组件：libfusion-1.6.so.0.3.0

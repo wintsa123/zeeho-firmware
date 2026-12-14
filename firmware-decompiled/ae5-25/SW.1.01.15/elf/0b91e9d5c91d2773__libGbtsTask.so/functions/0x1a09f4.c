@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrUtf8StrDup 的调用。
+// 功能：实现 CsrBtCmDmHciRemoteNameCompleteHandler：处理相关业务逻辑；调用 FUN_001a060c、CsrPmemAlloc、CsrUtf8StrDup、CsrSchedMessagePut、csrBtCmReadRemoteNameStopTimer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtCmDmHciRemoteNameCompleteHandler
 // 地址：0x1a09f4
 // 组件：libGbtsTask.so

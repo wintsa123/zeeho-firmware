@@ -1,4 +1,4 @@
-// 功能：功能未能确认；指令边界重叠，控制流不可靠。
+// 功能：实现 _gfortran_random_init：初始化、分配或创建对象并建立所需关联；调用 at、_gfortran_random_seed_i4、_gfortran_runtime_error、_gfortran_runtime_error_at、coprocessor_loadlong，使用字符串 "Integer overflow when calculating the amount …"，并访问全局量 DAT_000c47ec，根据条件分支处理。
 // 名称：_gfortran_random_init
 // 地址：0xa5b04
 // 组件：libgfortran.so.5.0.0

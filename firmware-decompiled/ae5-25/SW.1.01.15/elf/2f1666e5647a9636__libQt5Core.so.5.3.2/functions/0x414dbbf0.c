@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__、QString::append 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 operator_delete__、FUN_414dc9cc、FUN_414d7bdc、QString::append、FUN_414dc83c，使用字符串 "%{type}"，并访问全局量 LAB_414dbc5e，根据条件分支处理。
 // 名称：FUN_414dbbf0
 // 地址：0x414dbbf0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_chacha20_poly1305、EVP_EncryptInit_ex 的调用。
+// 功能：s2nAEADChaCha20Poly1305 设置加密密钥；入参 param_1、param_2，主要调用 EVP_chacha20_poly1305、EVP_EncryptInit_ex、EVP_CIPHER_CTX_ctrl，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053f708
 // 地址：0x53f708
 // 组件：libaws-cpp-sdk-core.so

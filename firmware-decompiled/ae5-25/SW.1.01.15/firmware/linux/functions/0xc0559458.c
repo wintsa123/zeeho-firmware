@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：pty 收到启动请求：若对端存在且未挂起，设置 pty 状态位（清 bit2、置 bit3）并唤醒对端读等待队列
 // 名称：pty_start
 // 地址：0xc0559458
 // 组件：Linux

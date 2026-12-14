@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、BIO_indent 的调用。
+// 功能：实现 ASN1_buf_print：输出日志或调试信息；调用 BIO_puts、BIO_indent、BIO_printf、BIO_write，使用字符串 " "，根据条件分支处理，包含循环遍历。
 // 名称：ASN1_buf_print
 // 地址：0x719d0
 // 组件：libcrypto.so.1.1

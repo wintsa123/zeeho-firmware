@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：把 move_iterator<ThreadTask**> 拆回其底层 ThreadTask** 迭代器基地址（__miter_base 的特化）。
 // 名称：__miter_base<Aws::Utils::Threading::ThreadTask**>
 // 地址：0x3e21c4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_autopm_get_device），调用 __pm_runtime_resume、__pm_runtime_idle。
+// 功能：SCSI 设备自动电源管理引用：调用 __pm_runtime_resume 恢复设备，恢复失败且错误不是 -EACCES 时再尝试 idle 并返回该错误。
 // 名称：scsi_autopm_get_device
 // 地址：0xc059f7e8
 // 组件：Linux

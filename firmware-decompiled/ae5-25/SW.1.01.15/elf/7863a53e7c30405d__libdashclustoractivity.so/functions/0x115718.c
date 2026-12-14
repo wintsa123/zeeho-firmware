@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Menu::slot_keyPressUp：操作标志开启时把上方向键按下事件转发给 this+0x20 对象的虚表槽函数（偏移 0xf0）。
 // 名称：slot_keyPressUp
 // 地址：0x115718
 // 组件：libdashclustoractivity.so

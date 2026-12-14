@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rep::_S_create、memcpy 的调用。
+// 功能：实现 _S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>：处理相关业务逻辑；调用 std::string::_S_construct<__gnu_cxx::__normal_iterator<char*, std::string > >、std::string::_S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>、_Rep::_S_create、memcpy，根据条件…
 // 名称：_S_construct<__gnu_cxx::__normal_iterator<char*,std::string>>
 // 地址：0x289350
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41af89a4。
+// 功能：实现 loopCount：检查条件或比较数据并返回判断结果；调用 QImageReader::loopCount、FUN_41af89a4，根据条件分支处理，返回处理结果。
 // 名称：loopCount
 // 地址：0x41af903a
 // 组件：libQt5Gui.so.5.3.2

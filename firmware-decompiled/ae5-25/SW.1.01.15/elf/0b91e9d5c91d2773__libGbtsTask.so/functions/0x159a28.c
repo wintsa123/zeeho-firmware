@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00159890。
+// 功能：实现 CsrBtObexDescriptionHeaderIndex：处理相关业务逻辑；调用 FUN_00159890、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtObexDescriptionHeaderIndex
 // 地址：0x159a28
 // 组件：libGbtsTask.so

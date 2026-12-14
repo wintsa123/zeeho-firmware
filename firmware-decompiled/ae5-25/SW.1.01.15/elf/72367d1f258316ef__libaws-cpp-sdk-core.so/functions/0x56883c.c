@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_IsNull 的调用。
+// 功能：判断 JSON 值是否为 null：无效节点返回 false，否则调用 cJSON_IsNull 返回判断结果。
 // 名称：aws_json_value_is_null
 // 地址：0x56883c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec64 的调用。
+// 功能：计算系统启动时刻的 timespec64：用墙上时钟秒/纳秒减去 monotonic 基准偏移，再经 ns_to_timespec64 转换输出。
 // 名称：getboottime64
 // 地址：0xc04494d0
 // 组件：Linux

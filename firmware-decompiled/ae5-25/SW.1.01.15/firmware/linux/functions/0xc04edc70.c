@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、__srcu_read_unlock 的调用。
+// 功能：读取 bool 型 debugfs 文件：在 SRCU 保护下读取 bool 值，向用户缓冲输出 "Y\n" 或 "N\n" 两字节文本。
 // 名称：debugfs_read_file_bool
 // 地址：0xc04edc70
 // 组件：Linux

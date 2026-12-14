@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 rhashtable 遍历器：记录哈希表指针和 salt，把 walker 节点头插到哈希表的 walkers 链表上，供后续 start/next 遍历使用。
 // 名称：rhashtable_walk_enter
 // 地址：0xc053c8cc
 // 组件：Linux

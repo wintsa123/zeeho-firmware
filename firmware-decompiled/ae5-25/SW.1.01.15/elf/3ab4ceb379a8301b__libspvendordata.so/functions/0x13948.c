@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、fcntl64 的调用。
+// 功能：实现 vendor_data_lock：执行同步、等待或加解锁操作；调用 getpid、fcntl64、__errno_location、strerror、__android_log_print，使用字符串 "VENDORDATA"，根据条件分支处理，返回处理结果。
 // 名称：vendor_data_lock
 // 地址：0x13948
 // 组件：libspvendordata.so

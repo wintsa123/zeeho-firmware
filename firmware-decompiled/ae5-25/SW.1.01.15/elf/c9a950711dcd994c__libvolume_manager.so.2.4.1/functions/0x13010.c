@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 startup：处理相关业务逻辑；调用 sp_volume::SPVolumeManagerImpl::startup，返回处理结果。
 // 名称：startup
 // 地址：0x13010
 // 组件：libvolume_manager.so.2.4.1

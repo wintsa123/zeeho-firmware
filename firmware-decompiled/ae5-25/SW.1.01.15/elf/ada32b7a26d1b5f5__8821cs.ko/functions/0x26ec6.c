@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_find_network、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_find_network：查询、读取或获取所需数据；调用 _rtw_find_network、__local_bh_enable_ip，返回处理结果。
 // 名称：rtw_find_network
 // 地址：0x26ec6
 // 组件：8821cs.ko

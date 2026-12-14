@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、wake_up_process 的调用。
+// 功能：kcompactd 内核线程主循环：等待 kcompactd_wait，判断 kcompactd_should_run 后调用 kcompactd_do_work 执行节点压缩并清零唤醒标志，直到 kthread_should_stop。
 // 名称：kcompactd_run
 // 地址：0xc04784a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 Get：查询、读取或获取所需数据；调用 neb::CJsonObject::Get、FUN_000149b4、strlen、std::__cxx11::string::_M_replace，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Get
 // 地址：0x1585c
 // 组件：libCJsonObject.so.1.0.0

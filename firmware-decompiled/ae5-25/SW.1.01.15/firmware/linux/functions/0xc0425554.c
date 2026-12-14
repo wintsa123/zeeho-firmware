@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recalc_sigpending_tsk、signal_wake_up_state 的调用。
+// 功能：重新计算任务挂起信号状态，若有信号则调用 signal_wake_up_state 唤醒任务。
 // 名称：recalc_sigpending_and_wake
 // 地址：0xc0425554
 // 组件：Linux

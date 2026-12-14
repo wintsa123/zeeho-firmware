@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStringCurrentChar 的调用。
+// 功能：实现 xmlValidateNamesValue：检查条件或比较数据并返回判断结果；调用 xmlStringCurrentChar、FUN_0004c48c、FUN_0004c5a0，操作全局量 LAB_0004c7e8，根据条件分支处理，包含循环遍历。
 // 名称：xmlValidateNamesValue
 // 地址：0x4eb48
 // 组件：libxml2.so.2.7.8

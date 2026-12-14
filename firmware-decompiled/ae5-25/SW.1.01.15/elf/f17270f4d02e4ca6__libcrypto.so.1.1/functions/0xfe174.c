@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ExclusiveAccess 的调用。
+// 功能：实现 ENGINE_up_ref：处理相关业务逻辑；调用 ERR_put_error、ExclusiveAccess、hasExclusiveAccess，使用字符串 "crypto/engine/eng_list.c"，根据条件分支处理，包含循环遍历。
 // 名称：ENGINE_up_ref
 // 地址：0xfe174
 // 组件：libcrypto.so.1.1

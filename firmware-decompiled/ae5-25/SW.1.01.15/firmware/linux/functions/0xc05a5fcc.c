@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nonseekable_open、disableIRQinterrupts 的调用。
+// 功能：打开 sg 字符设备：取 sg_device 引用，检查设备打开计数与独占标志，自动 PM 获取 SCSI 设备，分配 sg_fd 私有结构并初始化请求链表与等待队列，失败回滚。
 // 名称：sg_open
 // 地址：0xc05a5fcc
 // 组件：Linux

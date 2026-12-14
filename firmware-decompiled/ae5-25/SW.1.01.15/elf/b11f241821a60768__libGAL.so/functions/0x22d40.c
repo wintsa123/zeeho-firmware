@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x20 处的操作。
+// 功能：实现 gcoSURF_ResetSurWH：清理、释放相关资源或注销对象；调用 FUN_0002e84c、FUN_00020638，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：gcoSURF_ResetSurWH
 // 地址：0x22d40
 // 组件：libGAL.so

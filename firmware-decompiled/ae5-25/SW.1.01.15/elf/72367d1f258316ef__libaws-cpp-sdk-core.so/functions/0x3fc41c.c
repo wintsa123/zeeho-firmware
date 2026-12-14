@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：std::__invoke 入口：解包 call_once lambda 并调用状态对象的 _M_do_set/_M_set_result。
 // 名称：__invoke<void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>
 // 地址：0x3fc41c
 // 组件：libaws-cpp-sdk-core.so

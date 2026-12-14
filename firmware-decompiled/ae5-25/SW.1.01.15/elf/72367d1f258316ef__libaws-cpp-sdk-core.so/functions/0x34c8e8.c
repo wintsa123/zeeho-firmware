@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtod、SUB84 的调用。
+// 功能：StringUtils::ConvertToDouble(const char*)：空指针返回 0.0，否则调用 strtod 解析并返回 double。
 // 名称：ConvertToDouble
 // 地址：0x34c8e8
 // 组件：libaws-cpp-sdk-core.so

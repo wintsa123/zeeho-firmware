@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、posix_memalign 的调用。
+// 功能：实现 av_malloc：初始化、分配或创建对象并建立所需关联；调用 posix_memalign，操作全局量 DAT_0005a1c4，根据条件分支处理，返回处理结果。
 // 名称：av_malloc
 // 地址：0x247c8
 // 组件：libavutil.so.54.15.100

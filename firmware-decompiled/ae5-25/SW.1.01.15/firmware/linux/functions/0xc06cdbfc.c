@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：互斥锁不可中断慢路径(__mutex_lock_slowpath)：若锁计数为1则原子置0成功返回；否则把当前任务加入锁等待队列，设置 TASK_UNINTERRUPTIBLE(2) 并循环检查锁计数、用 schedule_preempt_disabled 睡眠；取得锁后若等待队列仅剩自己则把锁计数恢复为0(无竞争状态)并返回。
 // 名称：__mutex_lock_slowpath
 // 地址：0xc06cdbfc
 // 组件：Linux

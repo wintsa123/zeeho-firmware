@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattConnFsmAttConnectInitiating 的调用。
+// 功能：实现 CsrBtGattConnFsmPrivatePeripheralAttConnectInitiating：初始化、分配或创建对象并建立所需关联；调用 CsrBtGattConnFsmAttConnectInitiating、FUN_002d54d0、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattConnFsmPrivatePeripheralAttConnectInitiating
 // 地址：0x2d95c0
 // 组件：libGbtsTask.so

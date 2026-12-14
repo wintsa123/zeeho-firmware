@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、sk_alloc 的调用。
+// 功能：创建 PF_KEY 套接字：要求 CAP_NET_ADMIN 权限，协议族必须 PF_KEY(15)、类型 SOCK_RAW、协议 PF_KEY(2)；sk_alloc 与 sock_init_data 初始化后设置析构函数和 dump_lock，递增引用，并在全局互斥锁下把套接字按网络命名空间挂入链表。
 // 名称：pfkey_create
 // 地址：0xc06c509c
 // 组件：Linux

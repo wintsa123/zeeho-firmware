@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取客户端证书选用的签名算法
 // 名称：s2n_connection_get_selected_client_cert_signature_algorithm
 // 地址：0x4a5d1c
 // 组件：libaws-cpp-sdk-core.so

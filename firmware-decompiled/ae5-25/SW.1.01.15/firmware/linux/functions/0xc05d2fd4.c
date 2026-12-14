@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_gadget_remove_driver），调用 kobject_uevent。
+// 功能：从 UDC 解绑当前 Gadget 驱动：发送 uevent，执行 pullup 断开，再依次调用驱动 disconnect/unbind 与 UDC stop 回调并清空绑定字段。
 // 名称：usb_gadget_remove_driver
 // 地址：0xc05d2fd4
 // 组件：Linux

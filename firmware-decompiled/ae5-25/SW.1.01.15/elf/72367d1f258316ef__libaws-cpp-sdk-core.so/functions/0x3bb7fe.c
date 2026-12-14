@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
+// 功能：把 string 指针区间 [first,last) 逐项唯一插入字符串集合红黑树，重复键跳过。
 // 名称：_M_insert_range_unique<std::__cxx11::string_const*>
 // 地址：0x3bb7fe
 // 组件：libaws-cpp-sdk-core.so

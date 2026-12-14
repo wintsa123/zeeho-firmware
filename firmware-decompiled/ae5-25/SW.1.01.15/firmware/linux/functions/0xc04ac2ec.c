@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 propagate_one、next_group 的调用。
+// 功能：挂载传播总入口：把源挂载点、目标挂载、全局传播链表和当前进程的传播类型存入全局缓存(DAT_c08448c4…dc)；遍历源挂载点的子挂载(first mountpoint 0x58 链)与所有 peer 组，对每个挂载调用 propagate_one 生成传播副本，出错时跳到清理；最后遍历新副本链表，清除挂载点不同的副本上的 MNT_UMOUNT 位(0x4000000)，返回错误码(成功为 0)。
 // 名称：propagate_mnt
 // 地址：0xc04ac2ec
 // 组件：Linux

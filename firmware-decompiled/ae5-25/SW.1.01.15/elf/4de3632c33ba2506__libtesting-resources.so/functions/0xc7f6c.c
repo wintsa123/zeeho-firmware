@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归销毁以给定节点为根的 map<string,TypeParameterizedTestSuiteInfo> 红黑树：先右子树、再释放当前节点、再处理左子树。
 // 名称：_M_erase
 // 地址：0xc7f6c
 // 组件：libtesting-resources.so

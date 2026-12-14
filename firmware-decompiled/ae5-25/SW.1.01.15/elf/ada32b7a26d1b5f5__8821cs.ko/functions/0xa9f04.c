@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：实现 halbtcoutsrc_GetBtDeviceInfo：查询、读取或获取所需数据；调用 FUN_000a8ff0、mutex_lock_interruptible、FUN_000a9208、mutex_unlock，根据条件分支处理，返回处理结果。
 // 名称：halbtcoutsrc_GetBtDeviceInfo
 // 地址：0xa9f04
 // 组件：8821cs.ko

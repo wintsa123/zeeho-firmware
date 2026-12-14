@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QtPrivate::RefCount::deref：非永共享对象的引用计数经原子自旋后自减，计数 0 返回 false、-1 返回 true，否则返回递减后是否非 0。
 // 名称：deref
 // 地址：0x41fe8afc
 // 组件：libcomwidgets.so.1.0.0

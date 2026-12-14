@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread 的调用。
+// 功能：在所属线程上触发通道处理程序的读取流程
 // 名称：aws_channel_trigger_read
 // 地址：0x454868
 // 组件：libaws-cpp-sdk-core.so

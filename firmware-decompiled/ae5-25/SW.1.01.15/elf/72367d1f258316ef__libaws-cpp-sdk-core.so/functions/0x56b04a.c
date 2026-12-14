@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、aws_string_new_from_c_str 的调用。
+// 功能：读取环境变量：取名称字符串的 C 串调用 getenv，变量不存在时输出空指针并返回 0；存在则用给定分配器创建 aws_string，失败上报错误 0x27。
 // 名称：aws_get_environment_value
 // 地址：0x56b04a
 // 组件：libaws-cpp-sdk-core.so

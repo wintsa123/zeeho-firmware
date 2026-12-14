@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、dbg_rtw_mfree 的调用。
+// 功能：实现 session_tracker_cmd：处理相关业务逻辑；调用 dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_memcpy、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "session_tracker_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：session_tracker_cmd
 // 地址：0x13f5a
 // 组件：8821cs.ko

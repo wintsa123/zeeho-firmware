@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_ASN1_BIT_STRING、ASN1_object_size 的调用。
+// 功能：实现 i2d_ASN1_bytes：处理相关业务逻辑；调用 i2d_ASN1_BIT_STRING、ASN1_object_size、ASN1_put_object、memcpy，根据条件分支处理，返回处理结果。
 // 名称：i2d_ASN1_bytes
 // 地址：0x2137b0
 // 组件：libECSDK.so

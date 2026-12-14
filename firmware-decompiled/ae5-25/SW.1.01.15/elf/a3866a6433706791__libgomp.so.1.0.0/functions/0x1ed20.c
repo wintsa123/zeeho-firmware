@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 GOMP_single_copy_end：复制、移动或整理数据；调用 coprocessor_movefromRt、FUN_000262d0、FUN_000256ac，根据条件分支处理。
 // 名称：GOMP_single_copy_end
 // 地址：0x1ed20
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、blkid_put_cache 的调用。
+// 功能：实现 mnt_free_cache：清理、释放相关资源或注销对象；调用 getpid、fprintf、FUN_000194b0、free、blkid_put_cache，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_free_cache
 // 地址：0x199dc
 // 组件：libmount.so.1.1.0

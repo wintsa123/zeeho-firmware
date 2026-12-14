@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_get0_pubkey 的调用。
+// 功能：实现 SSL_CTX_use_PrivateKey：处理相关业务逻辑；调用 ERR_put_error、FUN_0002f074、X509_get0_pubkey、EVP_PKEY_copy_parameters、ERR_clear_error，使用字符串 "ssl/ssl_rsa.c"，并访问全局量 LAB_00039080，根据条件分支处理。
 // 名称：SSL_CTX_use_PrivateKey
 // 地址：0x39024
 // 组件：libssl.so.1.1

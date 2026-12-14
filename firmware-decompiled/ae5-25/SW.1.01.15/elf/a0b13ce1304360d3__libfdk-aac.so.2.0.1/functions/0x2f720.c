@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0009a390、FUN_000615f4。
+// 功能：实现 aacEncGetLibInfo：查询、读取或获取所需数据；调用 FUN_0009a390、FUN_000615f4、FUN_00093438、FUN_00040f8c、FUN_000a8a8c，使用字符串 "AAC Encoder"，根据条件分支处理，包含循环遍历。
 // 名称：aacEncGetLibInfo
 // 地址：0x2f720
 // 组件：libfdk-aac.so.2.0.1

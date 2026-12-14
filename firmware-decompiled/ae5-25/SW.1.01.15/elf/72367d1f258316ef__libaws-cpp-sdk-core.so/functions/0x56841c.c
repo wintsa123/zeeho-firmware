@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_IsObject 的调用。
+// 功能：从 JSON 对象删除指定键成员：把键游标转为临时字符串，确认目标为对象且键存在则调用 cJSON_DeleteItemFromObject 删除，销毁临时字符串并返回0/-1。
 // 名称：aws_json_value_remove_from_object
 // 地址：0x56841c
 // 组件：libaws-cpp-sdk-core.so

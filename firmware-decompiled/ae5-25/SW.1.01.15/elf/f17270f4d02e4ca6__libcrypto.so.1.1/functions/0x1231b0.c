@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、BIO_write 的调用。
+// 功能：实现 OCSP_REQ_CTX_add1_header：设置、写入或发送数据；调用 BIO_puts、BIO_write，操作全局量 DAT_00174630，根据条件分支处理，返回处理结果。
 // 名称：OCSP_REQ_CTX_add1_header
 // 地址：0x1231b0
 // 组件：libcrypto.so.1.1

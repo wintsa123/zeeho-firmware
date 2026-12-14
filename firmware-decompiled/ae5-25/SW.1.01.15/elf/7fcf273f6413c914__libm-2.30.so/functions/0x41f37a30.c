@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 log2f32：输出日志或调试信息；调用 FUN_41f4025c、FUN_41f40280、VectorSignedToFloat，操作全局量 DAT_41f63b98、DAT_41f63ba0，根据条件分支处理，返回处理结果。
 // 名称：log2f32
 // 地址：0x41f37a30
 // 组件：libm-2.30.so

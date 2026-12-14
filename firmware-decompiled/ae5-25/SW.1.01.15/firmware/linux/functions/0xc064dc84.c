@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen、xt_find_target 的调用。
+// 功能：查找并用模块自动加载请求 xt target：限制名称长度，xt_find_target 失败后 request_module('%st_%s') 再查，返回指针或错误码。
 // 名称：xt_request_find_target
 // 地址：0xc064dc84
 // 组件：Linux

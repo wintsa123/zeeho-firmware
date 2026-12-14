@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、prepare_to_wait 的调用。
+// 功能：logger 读操作：等待新日志写入，按读者 uid 找到下一条可读记录，调用 do_read_log_to_user 拷贝并推进读位置。
 // 名称：logger_read
 // 地址：0xc060dc38
 // 组件：Linux

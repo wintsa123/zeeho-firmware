@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul 的调用。
+// 功能：sysfs 设置最大 discard 扇区数：解析字节数并检查与 discard_granularity 对齐，转换为扇区后限幅到 max_discard_sectors，写回 max_discard_sectors，非法值返回 -EINVAL。
 // 名称：queue_discard_max_store
 // 地址：0xc051ce6c
 // 组件：Linux

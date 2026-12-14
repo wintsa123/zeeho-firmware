@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、warn_slowpath_fmt 的调用。
+// 功能：为 backing file 构造 bvec 迭代器并提交异步/同步读写，设置完成回调供 loop worker 使用。
 // 名称：lo_rw_aio
 // 地址：0xc0591964
 // 组件：Linux

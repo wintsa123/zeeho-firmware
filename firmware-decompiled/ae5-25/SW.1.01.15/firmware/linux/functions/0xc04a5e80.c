@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、pin_remove 的调用。
+// 功能：释放 mountpoint：dput 其 dentry 并经 pin_remove 解除 pin；若所属 mount 已无挂载引用则调用 mntput_no_expire 归还其引用并回收
 // 名称：drop_mountpoint
 // 地址：0xc04a5e80
 // 组件：Linux

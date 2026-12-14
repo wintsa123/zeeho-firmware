@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 account_kernel_stack、arch_release_thread_stack 的调用。
+// 功能：释放任务结构：若 usage 已归零则归还内核栈页并修正统计，调用 arch 钩子后释放 task_struct 缓存。
 // 名称：free_task
 // 地址：0xc041d458
 // 组件：Linux

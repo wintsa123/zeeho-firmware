@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<QSharedPointer<SetupItem>>::node_copy：逐个分配 8 字节节点复制共享指针并递增引用计数。
 // 名称：node_copy
 // 地址：0x64f88
 // 组件：libsetupviews.so.1.0.0

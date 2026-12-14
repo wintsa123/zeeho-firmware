@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QGesture::gestureType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaObject::cast、FUN_4188fcb4、QGesture::gestureType、FUN_41890f3a、FUN_4188f0d4，操作全局量 PTR_staticMetaObject_41a304a4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4188f824
 // 地址：0x4188f824
 // 组件：libQt5Widgets.so.5.3.2

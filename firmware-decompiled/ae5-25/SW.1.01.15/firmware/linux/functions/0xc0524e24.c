@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（blk_alloc_devt），调用 idr_preload、idr_alloc、__local_bh_enable_ip。
+// 功能：为 gendisk 分配 dev_t：动态扩展设备号通过 idr_preload/idr_alloc 在 ext_devt_idr 中申请，返回 dev_t 或错误码。
 // 名称：blk_alloc_devt
 // 地址：0xc0524e24
 // 组件：Linux

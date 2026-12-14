@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：生成平台设备的 uevent 环境变量：写入 MODALIAS=platform:<设备名>。
 // 名称：platform_uevent
 // 地址：0xc0586940
 // 组件：Linux

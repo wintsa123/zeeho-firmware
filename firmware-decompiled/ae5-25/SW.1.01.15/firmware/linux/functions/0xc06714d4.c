@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open_net 的调用。
+// 功能：打开通用 raw 序列文件：seq_open_net 建立 seq_file，并把传入的操作表/协议参数写入私有区。
 // 名称：raw_seq_open
 // 地址：0xc06714d4
 // 组件：Linux

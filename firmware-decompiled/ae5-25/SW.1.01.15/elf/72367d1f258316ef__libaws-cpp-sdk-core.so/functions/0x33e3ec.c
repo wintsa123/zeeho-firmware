@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：DeleteArray<CryptoBuffer>：非空时先析构数组各 CryptoBuffer（含元素清理），再按分配头定位并 Aws::Free 整块内存。
 // 名称：DeleteArray<Aws::Utils::CryptoBuffer>
 // 地址：0x33e3ec
 // 组件：libaws-cpp-sdk-core.so

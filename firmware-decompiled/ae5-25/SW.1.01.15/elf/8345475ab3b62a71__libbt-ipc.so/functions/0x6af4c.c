@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：RFCOMM 数据发送与流控状态机：根据信道类型/信用/分段条件生成头帧与负载、申请 L2CAP 发送机会并推进分段/关闭流程。
 // 名称：FUN_0006af4c
 // 地址：0x6af4c
 // 组件：libbt-ipc.so

@@ -9,7 +9,7 @@
     "external": 101,
     "entries": 435,
     "functions": 334,
-    "unconfirmed": 61,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1814,8 +1814,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016768）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x16768，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1676a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x16768，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1676a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x16768，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1676a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00016768. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x1676c",
@@ -1824,9 +1832,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x1676c.c",
-      "sha256": "393fabf3ccf95010d01f6ef847ed2aea6849a5c04e4f2bdfc7b3e526e229f89b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b340b4e17e4c2fa9f5d06fc00d4abcb39e24f036cd7210a70b0c8edee751333d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QString::fromUtf8_helper，分支判断指针非空与长度参数。"
     },
     {
       "address": "0x1678c",
@@ -1855,9 +1864,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x167c2.c",
-      "sha256": "f1a561df2c7d96dc1fc09b5288c4c536585ee12a9c42dc81f366b6932993a94c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14ad6b4755cffee10149d70dc10cdd0c17dcbe46521dccb4fb324822f3451acf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(int) 后调用 maybeSpace。"
     },
     {
       "address": "0x167d6",
@@ -1866,9 +1876,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x167d6.c",
-      "sha256": "a35f7eacab8682837448ab6ef86c7740f9ae0e0c89cf47a829cbaecccdfa1b14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "665d968f4f25e055529d5b27abde11edfe3c25de563f8c7caec6f6a254f843cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(unsigned int) 后调用 maybeSpace。"
     },
     {
       "address": "0x167ea",
@@ -1877,9 +1888,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x167ea.c",
-      "sha256": "f9644b92c84fb31a2afaa8f948ed53a2218be992482e7aa58049fd555f52229d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "917047eed523bb42237c27a81665003572abbb8bc4f860a3a1b61bcd191c4726",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依次调用 QTextStream::operator<<('\"')、QTextStream::operator<<(QString)、QTextStream::operator<<('\"') 与 maybeSpace。"
     },
     {
       "address": "0x16810",
@@ -1938,9 +1950,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__cxx11::stoi",
       "relative_path": "functions/0x16874.c",
-      "sha256": "42a3d00f3adedff88255cc76035dd433804349ceeeed783493f38568d25cfd06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4749b3b44ed0dc376fa814393594c6d85e766151fbda1db5f427ddf9af083a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 strtol、__errno_location，分别抛出 __throw_invalid_argument 与 __throw_out_of_range（信息 \"stoi\"），写回 endptr 消耗长度。"
     },
     {
       "address": "0x168e0",
@@ -1999,9 +2012,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Plugin::getBT936Module",
       "relative_path": "functions/0x16978.c",
-      "sha256": "3f0deaf4113f4a0f614df6d4f21ef05307d9cacd41fbb4e8a192609af83aef0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "69ba5e9ecf68baccf68ca070b34d5e6b3149c4d71cb92d85ebb954dd7a3f1074",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 +0x10/+0x14 两个字段并调用 QBasicAtomicOps<4>::ref 增加控制块强、弱计数。"
     },
     {
       "address": "0x16996",
@@ -2040,9 +2054,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x169de.c",
-      "sha256": "e0b01c232871e679c0bcd80e1eb03a4f29920ae18ce3d35d1b519e8e439b41d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af75b3a681af4f971b4590995ce68a9391652641f49f9e7948cf77b646de25f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调用 QString::fromUtf8_helper，再调用 QTextStream::operator<< 与 maybeSpace，最后 QString::~QString。"
     },
     {
       "address": "0x16a12",
@@ -2051,9 +2066,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x16a12.c",
-      "sha256": "05b83b1c2ba2b4c4d25564b50befe58f57603e1d72c72243b3fe5adafdf351e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "284eac3d972ca7b251a254a58384bc22dbeaa2074b89df121e666ce87570bc97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<QStringList>::deleter 中取 +0xc 对象、调用 QList<QString>::~QList 与 operator_delete，并做 RefCount::deref 归零判断。"
     },
     {
       "address": "0x16a52",
@@ -2061,9 +2077,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16a52.c",
-      "sha256": "d573c2f6bfab613921ba414c62a93a672e1599afe89e43fbb2527b4ddb2f9558",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "045ddfb2459c119a9ce59c4da165626eca3587ad0d9800fa445b1380bbf5703d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 +4 与偏移 0 的计数调用 QBasicAtomicOps<4>::deref，并在 +8 处取函数指针调用自定义 deleter 后 operator_delete。"
     },
     {
       "address": "0x16a78",
@@ -2131,9 +2148,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x16ae2.c",
-      "sha256": "3715f980f7de872449dc23f45650766a10184dd37911c15068e5bae2c89c1467",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a5fa0df2ca606e3caaf91ef57a4f06518f053d32725ed9f94621db6a5abef91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<ModuleProperty>::deleter 中对 +4/+0xc 调用 QSharedPointer<QStringList>::~QSharedPointer，对偏移 0 调用 QString::~QString，再 operator_delete。"
     },
     {
       "address": "0x16b08",
@@ -2152,9 +2170,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ModuleProperty>::deref",
       "relative_path": "functions/0x16bbc.c",
-      "sha256": "e1099ddbab245682cc50ba51840eb014728eeb703c059bdbbdc94ab4a8fcdb6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9af2df4009923ac13dcf13eb8f8d04f6a41985349f71d17090a5168b67e4bf3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "非空判断后调用 FUN_00016a52 进行控制块释放。"
     },
     {
       "address": "0x16bc4",
@@ -2213,9 +2232,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::initial",
       "relative_path": "functions/0x16ce4.c",
-      "sha256": "ef805747e29a0d840d0956c2c94f32bf0ff7606617caecba70c2133ad4e0e934",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9e456f3224efbe294aaa389d3b0a552e08c979091240efcd177109a60615829",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "BT936Control::getInstance 结果存入 this+0x1c；空指针时记录 \"---get bt936ctl error---\"；否则连接 6 个信号槽：2ATResponseERR→responseError、2ATResponseEnableStatus→responseEnableStatus、2ATResponseScan→responseScan、2ATResponseName→responseName、2ATResponseVersion→responseVersion、2ATResponseAddr→responseAddr，随后调用 BT936Control::startATResponse，最后把 this[0x24] 清 0。"
     },
     {
       "address": "0x1716c",
@@ -2224,9 +2244,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Plugin::initial",
       "relative_path": "functions/0x1716c.c",
-      "sha256": "b62566f819d160565b9811efb50017e0f0edc64e6dec1dac5c72822b71221acb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a39a2b2cfeb8937f103f6016e012a81863d037ec327666bc8c89325cd08855c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+0x10 为空时 operator_new(0x28) 并构造 BT936Module，写入 ExternalRefCountWithCustomDeleter<BT936Module>::deleter 控制块，再调用 BT936Module::initial。"
     },
     {
       "address": "0x171d8",
@@ -2235,9 +2256,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::final",
       "relative_path": "functions/0x171d8.c",
-      "sha256": "c2b3d616c6af107a84f8f8de9028064b71288ae588210cb38ee176bca7eb48f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87f872a36b013c58cfd6989338c16eeaf98abb60e581e446bda612cf21d5bb47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 this+0x1c 非空并调用 BT936Control::getThreadRun，非零时调用 stopATResponse。"
     },
     {
       "address": "0x17370",
@@ -2246,9 +2268,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Plugin::final",
       "relative_path": "functions/0x17370.c",
-      "sha256": "0050679fb5964bf8154abc88a93cbff00f859d94524afe17ba3d0015a92ac69f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efd2ecf20d214c0af70a2b4c6e58bf3026f77480a73abf3109215b141994a5f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取模块指针并对非空对象调用 BT936Module::final。"
     },
     {
       "address": "0x17380",
@@ -2257,9 +2280,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseError",
       "relative_path": "functions/0x17380.c",
-      "sha256": "08fbe33913dfcc2e8301e67fe05165e3543f3b57223b1ee974512876cbdfb0c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4923959d480764d51da27af410bf5b4b85484089bb87cdce375aefcc11aa7f41",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "记录日志后直接调用 bt936CallBackError。"
     },
     {
       "address": "0x17414",
@@ -2268,9 +2292,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseScan",
       "relative_path": "functions/0x17414.c",
-      "sha256": "dc0e7efb6bb3d1f55939d4649fe9ff9f6527e287878a42e332f81bb03c4a505e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c6eb6656e215c374cf6ac8452cbfc1c2de4e935286c334eaa1adb51b7dbf7b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::string::find 检测哨兵串（0x1da89）返回 0 时以清零的 0x114 字节结果结构调用 bt936CallBackScan；否则长度>3 时以 substr 切分 index（stoi 十进制，空则 0）、rssi（stoi 十六进制）、mac、name、device_type，strcpy 填字段后调用 bt936CallBackScan。"
     },
     {
       "address": "0x17898",
@@ -2279,9 +2304,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseName",
       "relative_path": "functions/0x17898.c",
-      "sha256": "e4c6952a566fcc8387fdf3ca30008dd6a761484967228861958d494b3fe1d029",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1acfed97bb524943dd16a61060b04883df5e00f3f022162fb4032ae7e262897",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "拷贝 std::string 参数后调用 bt936CallBackName。"
     },
     {
       "address": "0x17950",
@@ -2290,9 +2316,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseVersion",
       "relative_path": "functions/0x17950.c",
-      "sha256": "10a1cf155071601ca7fa8c3fb13966db0826b38a63cefc522af1db3f4dc36c06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ccf4a9ff597194cc58562d4798bf0aad10187fd5b509d33bd5f0c382508f78b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::fromUtf8 转换后写 this+0x20（替换旧值并析构），再调用 bt936CallBackVersion。"
     },
     {
       "address": "0x17a20",
@@ -2301,9 +2328,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseAddr",
       "relative_path": "functions/0x17a20.c",
-      "sha256": "92166582341e81c411580d15659112417c402c91cad628b4138528c8516a209e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90be4e0ba71159064552380f0377ed177b0f9562e5f1df598d9777f714d87c45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackAddr(字符串参数)。"
     },
     {
       "address": "0x17ad8",
@@ -2312,9 +2340,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responsePairList",
       "relative_path": "functions/0x17ad8.c",
-      "sha256": "4992c325b7c21df671d687b47410449d7b7f9ecae15e258991fcc21c24e030c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90dbc6c7ecece9fe3c4940e3171b5324b705d48b9783dde5dd9c6dde1f02a5a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检测哨兵串（0x1dc42）后遍历 this+0x10..0x14 的 vector（元素 0x118 字节，含 index/mac/name/connect_state@0x114）并调用 bt936CallBackPairList；否则按 substr 解析 index（stoi 十进制）、mac、name、connect_state 并 push_back。"
     },
     {
       "address": "0x180b8",
@@ -2323,9 +2352,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responsePIN",
       "relative_path": "functions/0x180b8.c",
-      "sha256": "a5681593c15f50d7c2f10a13b9acc7aa63b9a2b27f748a4a038f0be1b3a21de4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87e7d50f5d19b8355fafcb1a64a9fb17f75dedb3c1078a7c15e0cf8a6443f579",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackPIN(字符串参数)。"
     },
     {
       "address": "0x18170",
@@ -2334,9 +2364,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseDiscoverMode",
       "relative_path": "functions/0x18170.c",
-      "sha256": "18c67562c9c969941fa2c75a7387b1ee2860de33cea7ed557b4c879b0dda8245",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2dcb02ada2a68438153c14b38013f52a3e783d8c5fdcdc21c849ccbcc0201c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackDiscoverMode(int)。"
     },
     {
       "address": "0x18210",
@@ -2345,9 +2376,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseConnMode",
       "relative_path": "functions/0x18210.c",
-      "sha256": "ce026fc13a07819acff0d2f84d0c8fc85cf4ea787817795c3ed9f4876085e1fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77664b2cef7f39cca1ae9c475461b260e9c86379c3a93c9638cc43d46786b13b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackConnMode(int)。"
     },
     {
       "address": "0x182b0",
@@ -2356,9 +2388,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseHFPStatus",
       "relative_path": "functions/0x182b0.c",
-      "sha256": "694a70ee562f1ecaef278e0a4197a6f4e69c8b2f242dd9dcf4cc017b0d2183ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cf6e5a92b8fd1580ddaecd0715a0f7e8d796dd9876df1d9a5671d4aa5955517",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackHFPStatus(字符串参数)。"
     },
     {
       "address": "0x18368",
@@ -2367,9 +2400,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseA2DPStatus",
       "relative_path": "functions/0x18368.c",
-      "sha256": "0dab9da1386234d5a59aa00a5f4cd7df7e993493485f69ec398f5ebd32210346",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b99557469a428f7edbf73167819ae9c5058387dab10735976cc703cd6522d97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackA2DPStatus(字符串参数)。"
     },
     {
       "address": "0x18420",
@@ -2378,9 +2412,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseDeviceAddrName",
       "relative_path": "functions/0x18420.c",
-      "sha256": "a935f53f8d18eb2cd9d4e4adcab9e21fbd73b0956cb4f4e4b35190ec830f4be6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c89c05d62b9301bc7ff920f18af236c9711400808b5aff17df168b819fc7882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "长度>3 时以 substr 切分 index（十进制 stoi）、mac、name，然后调用 bt936CallBackDeviceAddrName(index,mac,name)。"
     },
     {
       "address": "0x1879c",
@@ -2389,9 +2424,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseMusicStatus",
       "relative_path": "functions/0x1879c.c",
-      "sha256": "bb7eb5baf3041970fad67ba90ef026e90114fe09a819b3f600aca6aceb4f9478",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d366bb9b5e45e8e52238bedd972d93a5d89c113f0763501768791c39bb3df5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackMusicStatus(int)。"
     },
     {
       "address": "0x18840",
@@ -2400,9 +2436,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseConnectionStatus",
       "relative_path": "functions/0x18840.c",
-      "sha256": "760c0fd4940a68e729f4c39910bf703eff98dd8455e726f49e7a64d71a505caf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2b522e3dd8dd628add7fe68982c62b0b9bfb7b721a8aafa8fbcd6c137f03deb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "拷贝字符串参数后调用 bt936CallBackConnectionStatus(int, 字符串)。"
     },
     {
       "address": "0x18914",
@@ -2411,9 +2448,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseEnableStatus",
       "relative_path": "functions/0x18914.c",
-      "sha256": "06c776c652add1d326bc717cfc604226dc9bcc4f78337c093a40d5e6aa08f5f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "288d372ec427690e454bc5e8bc8fa01a13dc0e1667caf29805d1fcfb84768204",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackEnableStatus(int)。"
     },
     {
       "address": "0x189b8",
@@ -2422,9 +2460,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseAutoConnectStatus",
       "relative_path": "functions/0x189b8.c",
-      "sha256": "c7447721e57867cdecc43c5c19d328e3b4ed69ba790f68d738b7eaf63b8833b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9fd9a9fc08fb34061fa05b1fccb5fe6cce44652704cf9d49c68bb97fb646ffc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "substr 取状态字段，空串按 0 处理，否则调用 std::stoi（十进制），再调用 bt936CallBackAutoConnectStatus。"
     },
     {
       "address": "0x18a84",
@@ -2433,9 +2472,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseDFUProgress",
       "relative_path": "functions/0x18a84.c",
-      "sha256": "7076504ef86121ab2c2078b938f65dc3b964671c84b2faf4ed55f30a869cc8c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6a59b73b2ef95b0f45348f1126960b6ed415422c0891b5edfbca6213543c966",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "记录日志后直接调用 bt936CallBackDFUProgress(int)。"
     },
     {
       "address": "0x18b28",
@@ -2444,9 +2484,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseCallingStatus",
       "relative_path": "functions/0x18b28.c",
-      "sha256": "d5962d10b96e4a4154da05626fbc76c0eaccc43245c6b788188ce060bca58eda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5871d2a0a2a4287912ac733ed44b44458d9a259c1da507f4fc53b99e0f21a89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackCallingStatus(int)。"
     },
     {
       "address": "0x18bcc",
@@ -2455,9 +2496,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseBatteryStatus",
       "relative_path": "functions/0x18bcc.c",
-      "sha256": "1a4838827ca3ef276e4333f5641c70850162bb4b34d97e21dd7303f8b0ec1da0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c2082e66068667552bdfb953d813d1950fb4cab4e47321edaf9386a2a1bc91a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "两次 substr 切分，电量字段空时取 -1 否则 stoi 十进制，再调用 bt936CallBackBatteryStatus(level, addr)。"
     },
     {
       "address": "0x18cd0",
@@ -2466,9 +2508,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responsePairListCount",
       "relative_path": "functions/0x18cd0.c",
-      "sha256": "a66695ffcb089dc32c26a9df6b2f25a201773f488e71df17a2b86d693e83bd4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a40fa00761f7b8eaac2f3315dd27b63ce439dd71e8ee799371fa290a3670222",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackPairListCount(int)。"
     },
     {
       "address": "0x18d54",
@@ -2477,9 +2520,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseA2dpStreamStatus",
       "relative_path": "functions/0x18d54.c",
-      "sha256": "c681c1b400823015d7a229246246c670c6f056775ac5b2de131e85a09248e2b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0711bd2f924f94f13faa797fc8b734cfc18540b3d1e2c4258d1c74cc1061fdb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackA2dpStreamStatus(int)。"
     },
     {
       "address": "0x18dd8",
@@ -2488,9 +2532,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseOTAMode",
       "relative_path": "functions/0x18dd8.c",
-      "sha256": "3d79985affb2845286201b23b2620f2cf4abd605f9214a81759569535247f588",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3253bd6a3a7e6c39169a601002da39ca0a938bf34aa64720742ac6ee65eafaad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackOTAMode(int)。"
     },
     {
       "address": "0x18e5c",
@@ -2499,9 +2544,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responsePrimaryDevice",
       "relative_path": "functions/0x18e5c.c",
-      "sha256": "05085aba29e7078ee3a529702018df9c8d7defd4b85596e9133c4a8b3e2d6b4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed637df82ef452799aeb5c08ad934f9f1f91200ef7d74d91a5ac5833733d9bff",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackPrimaryDevice(字符串,int)。"
     },
     {
       "address": "0x18f10",
@@ -2510,9 +2556,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseATEMode",
       "relative_path": "functions/0x18f10.c",
-      "sha256": "cda3b22c4e93aab2b15eee0dbcafd4b5b7d420a6bb318d4ade4b655b2ff9dac9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acff2b8f401f5b02a488987790dede13eac02ce12948c8ccb621a5108302aa5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackATEMode(int)。"
     },
     {
       "address": "0x18f94",
@@ -2521,9 +2568,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::responseSetVolume",
       "relative_path": "functions/0x18f94.c",
-      "sha256": "92989f96b8378426fab4111df52b966bcdafb080f68fc76ecf2afa8b851ea478",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bc637dbca5f074f63fca017fad306f1d3c364f822ee5f960c5487e7e9a27860",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 bt936CallBackSetVolume(int)。"
     },
     {
       "address": "0x19018",
@@ -2532,9 +2580,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::version_parse",
       "relative_path": "functions/0x19018.c",
-      "sha256": "963b2bc494c4a8f01401754fdd46fa9fdf7ecacee722232e404071ee8a995eed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e881244b73fbe76b746eb456f329aff8c50673830e22980087240c7d2e62ba5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 QString 的 shared_null 或长度为 0 时返回 0xffffffff；QString::indexOf(\"-\")!=4 时走另一分支仍返回 0xffffffff；位置 4 时取 left(4) 与 \"CFMT\" 用 QString::compare(...,1) 忽略大小写比较，相等返回 1 否则 0。"
     },
     {
       "address": "0x19280",
@@ -2543,9 +2592,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::sent_command",
       "relative_path": "functions/0x19280.c",
-      "sha256": "2de74c3a105f36678a349d267d00f1bc907fcbefdb1ca2938ac40beb4a23c3f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "588fc53d48e4b926ecd8441874c4807a9c2986ab8f8bf4964e294f1f52f0e677",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vsnprintf 写入 512 字节缓冲，检查 this+0x1c 非空后调用 BT936Control::sendATCommand(ctl, 缓冲)。"
     },
     {
       "address": "0x1934c",
@@ -2564,9 +2614,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::ScanDevice",
       "relative_path": "functions/0x19488.c",
-      "sha256": "4561bb71887e104e94618535b321b319d4cb48f45f86facac03a0e7222abea83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e341ce8ae4cf9d0bcaa1e4b0c3261bfc676223013509e89f7f39429fd63329e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 this[0x24]!=0 返回 -1 并记录 \"QA960 dfu upgradeing...\"；this+0x1c 为空记录 \"---get bt936ctl error---\"；否则调用 BT936Control::sendATCommand 发送扫描命令并返回 0。"
     },
     {
       "address": "0x195d0",
@@ -2635,9 +2686,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::disconnectAll",
       "relative_path": "functions/0x19df0.c",
-      "sha256": "2be4ad4c8b1b52c6a802401320c882e0089a5974b79b7c36059510597fd5890a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f3851fbae73901d0184b433f6286e7e30dccf596db1daa1b7d2689133d210e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 this[0x24] 标志与 this+0x1c 控制指针，调用 BT936Control::sendATCommand。"
     },
     {
       "address": "0x19f20",
@@ -2676,9 +2728,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::pairedRequest",
       "relative_path": "functions/0x1a2d0.c",
-      "sha256": "604c6a336756b873745e9f2d3048e0886a5ac3c8ca892f43cd20c564fd871cb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fae53a0f8d334c9f0d29344d7d6d408c82768978cef744dc3045a25637d57ea1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志检查后调用 sent_command(\"AT#AP%s%d\\r\\n\", 地址, 模式)。"
     },
     {
       "address": "0x1a404",
@@ -2727,9 +2780,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::connectHeadset",
       "relative_path": "functions/0x1a8cc.c",
-      "sha256": "f7d8fcbd0331d3f52c875328fa51b15afeb2d3267cceb81aa82838083048ff4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c776efc499083fb943f9dca5ba93dbe02e00deea0b80658e1112d7439a72aa04",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 或地址为空返回 -1；第二参数为 0 时发送 \"AT#DC%s\\r\\n\"，否则发送 \"AT#CC%s\\r\\n\"，成功返回 0。"
     },
     {
       "address": "0x1aa18",
@@ -2748,9 +2802,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::disconnectHFP",
       "relative_path": "functions/0x1ab48.c",
-      "sha256": "f160eb73a100cfc5f13b6477bd52985cd31e84254cdbcbe258b9334d3ba7bf82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cdbb350900810a9c3c1495c3ce3569184397d2de1a490ab48cdeade1ddfaa5c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 检查后调用 sent_command(\"AT#CD%s\\r\\n\", 地址)。"
     },
     {
       "address": "0x1ac7c",
@@ -2759,9 +2814,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::AudioMode",
       "relative_path": "functions/0x1ac7c.c",
-      "sha256": "be04ac0bce6abe7f16aeaeed09de23482f72fe25b9d8d00a14a629acdd13e63c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb2b5fddabb8784cc9c22a858e8b550605f4d01425317c672726fd2cd49363dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 检查后调用 sent_command(\"AT#AU%d\\r\\n\", 模式参数)。"
     },
     {
       "address": "0x1adb0",
@@ -2780,9 +2836,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::play",
       "relative_path": "functions/0x1aee0.c",
-      "sha256": "5e4b79ac29b592c91878f7f4029fbc08f9a63d938b6edbfe46e013ede0149840",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86845c0d4e0f411c62c8462962cddd16d93bb4df8053c7c2132af698f8479fe2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 this[0x24] 与 this+0x1c，调用 BT936Control::sendATCommand。"
     },
     {
       "address": "0x1b010",
@@ -2791,9 +2848,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::pause",
       "relative_path": "functions/0x1b010.c",
-      "sha256": "cd86f5612344078a9584be4441ec2b851a998f767438f1badde9700395464c26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc8ab76350a969530790a7a7a39a17d71e4b19281f94169c08aece54719a17dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 this[0x24] 与 this+0x1c，调用 BT936Control::sendATCommand。"
     },
     {
       "address": "0x1b140",
@@ -2802,9 +2860,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::OTAUpdate",
       "relative_path": "functions/0x1b140.c",
-      "sha256": "4d3b9f9b3f20d7117c1317917a97133b5c1233171bdb2a135c2fb8e89eab58e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cfe2b2603928479eb2e1d41e04c18e6f5aa88de85656cc47675731a9b50902e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 version_parse 检查 this+0x20 版本；结果为 1（CFMT）时调用 sent_command(\"AT#OT%d\\r\\n\", 模式)；结果为 0 且模式为 1 时走 BT936Control::sendATCommand 旧路径，其余返回 0。"
     },
     {
       "address": "0x1b358",
@@ -2823,9 +2882,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::BluetoothReset",
       "relative_path": "functions/0x1b488.c",
-      "sha256": "ff4fa657bed690661059441cc778399b94a4d87f16dadfe63443550cb9f6e5cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0302013eab97ed86791ceea8166b7d28dc8a9b18fbadeea0cefa3259d7d42619",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 this[0x24] 标志后调用 BT936Control::sendATCommand，返回 0。"
     },
     {
       "address": "0x1b5b8",
@@ -2834,9 +2894,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::SCOChange",
       "relative_path": "functions/0x1b5b8.c",
-      "sha256": "8f6f21c79739f6a79b2d8d556248e974cf7db59aa8fe55297932d6bc1e7c9b41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6943de94763f3d0f2ccf91243daa655f8be10041ab63404eb029a41bed7c6404",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志判 -1、this+0x1c 判空记录 \"---get bt936ctl error---\"；参数为 1 或 0 分别调用 BT936Control::sendATCommand，其他参数记录 \"param invalid\"。"
     },
     {
       "address": "0x1b780",
@@ -2855,9 +2916,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::Incoming",
       "relative_path": "functions/0x1b948.c",
-      "sha256": "2222c96827a8f01d04fdeed5b0a3c8c3090f2df89d85e11b218ccfe23c2af856",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25f593eb7137fe531f22e8b90b35a4ea7e97617ff9ce8ff1b13d1395e018d872",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志检查、控制对象判空后调用 BT936Control::sendATCommand，返回 0。"
     },
     {
       "address": "0x1b9ec",
@@ -2866,9 +2928,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::Calling",
       "relative_path": "functions/0x1b9ec.c",
-      "sha256": "5427e2c0b3d14e27e89b1ec00b9ca179ce9e68dd57db4f74b9c26e9e52e744c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2574fcf36fab3df4ea0c3fc95ea04c8eb9f63e2fe2b3e5ec2939d14006d4d420",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志检查、控制对象判空后调用 BT936Control::sendATCommand，返回 0。"
     },
     {
       "address": "0x1ba90",
@@ -2877,9 +2940,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::Talking",
       "relative_path": "functions/0x1ba90.c",
-      "sha256": "384e3166bc1ea06cb653dd6391d5965a3866c82a7d34d52b0c91fb64d69ec477",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b2a8e63cc0b2893d8ca1358c5954d6920e7b87060409dad29b1123c7ac48019",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志检查、控制对象判空后调用 BT936Control::sendATCommand，返回 0。"
     },
     {
       "address": "0x1bb34",
@@ -2888,9 +2952,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::Hangup",
       "relative_path": "functions/0x1bb34.c",
-      "sha256": "56d96ccf2c159a6876f57dc8ca092d079224bb88bd5664b35692eaa02e233e5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ebd56c9549b0ec646802a1a8482b0084931dcd545cf7f1fdf99fc086044470a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DFU 标志检查、控制对象判空后调用 BT936Control::sendATCommand，返回 0。"
     },
     {
       "address": "0x1bbd8",
@@ -2929,9 +2994,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Module::DFU",
       "relative_path": "functions/0x1bfec.c",
-      "sha256": "a2f78b1511fda00f15c9e88badd7bde0a21d0a92d8f8b1ca838bed7660053754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "487a84eaa76989e7b4b9ec928218575be21872f1df95c2941aa6d77464eca721",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "version_parse 非零才继续；置 this[0x24]=1；发送两次 AT 命令并 sleep(4)/sleep(3)，BT936Control::bt_serial_close；创建 DFUProgressThread 并 QThread::start(thread,7)；调用 BtDFU(\"/dev/ttyS4\", *param_2, 0, &DAT_0001c200(115200), 0)；失败时 responseDFUProgress(-1) 并 quit；QThread::wait、bt_serial_open，清标志返回 0。"
     },
     {
       "address": "0x1c24c",
@@ -2940,9 +3006,10 @@
       "mode": "Thumb",
       "qualified_name": "DFUProgressThread::run",
       "relative_path": "functions/0x1c24c.c",
-      "sha256": "c5b40c4ebf3f84f338a199f7227c9e33bde3bbf32a0c445d956457cbb2fb8258",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3a22b9db9890f5243c375b3c119e02363b96213211ed46c8d79c3bbf3ee312a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环调用 GetProgress 与 BT936Module::responseDFUProgress；进度到 100 清运行标志；静态计数 DAT_00032390 达 0x1a4（420）时报告 -1 并停止；每轮 QThread::sleep(1)。"
     },
     {
       "address": "0x1c338",
@@ -3320,9 +3387,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x1cb62.c",
-      "sha256": "482cb220c1edb60999b037539a912591bb1f2cfd29d20ab1aa2debfa6f46a306",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "848fa24cd4cefb9c325709be7e5555b5db31873e93006d7b6344445fa8dcc604",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QWeakPointer<QObject>::assign 中调用 ExternalRefCountData::getAndRef、QBasicAtomicOps<4>::ref/deref 与 operator_delete，写入 (data,obj)。"
     },
     {
       "address": "0x1cbb8",
@@ -3330,9 +3398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cbb8.c",
-      "sha256": "4319c362433cbdfc5a58737cd2dd0ec0b236043f72982f1c267b939c874f514a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc8d21d59c18ac7ce34cc5ff9286da1f737766d2f226bc05ca714fad58f45969",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__cxa_guard_acquire/release 保护静态 QPointer，__aeabi_atexit 注册 QPointer<QObject>::~QPointer，空时 operator_new(0x18) 构造 BT936Plugin 并 QWeakPointer<QObject>::assign。"
     },
     {
       "address": "0x1cc58",

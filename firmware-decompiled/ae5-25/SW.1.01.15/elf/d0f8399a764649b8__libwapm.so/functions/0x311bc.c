@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x147c。
+// 功能：实现 WebRtcAgc_ExpCurve：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x147c、0xa3e、0x51f。
 // 名称：WebRtcAgc_ExpCurve
 // 地址：0x311bc
 // 组件：libwapm.so

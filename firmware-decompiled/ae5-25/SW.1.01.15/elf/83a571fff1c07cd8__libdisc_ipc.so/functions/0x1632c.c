@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__android_log_print 的调用。
+// 功能：实现 DVDVR_IF_ResetRootDirectory：清理、释放相关资源或注销对象；调用 strlen、malloc、__android_log_print、strcpy、IPC_FunctionCall，使用字符串 "DiscPlayerIPC"，根据条件分支处理，返回处理结果。
 // 名称：DVDVR_IF_ResetRootDirectory
 // 地址：0x1632c
 // 组件：libdisc_ipc.so

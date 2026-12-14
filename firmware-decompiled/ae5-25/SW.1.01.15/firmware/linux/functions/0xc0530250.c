@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 1。
+// 功能：返回初始 kobject namespace 标记
 // 名称：kobj_ns_initial
 // 地址：0xc0530250
 // 组件：Linux

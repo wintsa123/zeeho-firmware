@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar6 + 0x40 处的函数指针间接调用。
+// 功能：实现 _q_reregisterTimers：处理相关业务逻辑；调用 QObjectPrivate::_q_reregisterTimers、FUN_415ae6b4、operator_delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_q_reregisterTimers
 // 地址：0x415aac78
 // 组件：libQt5Core.so.5.3.2

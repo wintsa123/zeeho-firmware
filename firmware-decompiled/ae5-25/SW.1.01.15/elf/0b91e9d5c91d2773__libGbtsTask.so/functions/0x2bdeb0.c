@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar2 偏移 0xc 处的操作。
+// 功能：实现 cJSON_CreateNull：初始化、分配或创建对象并建立所需关联；调用 FUN_002bc0b0、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：cJSON_CreateNull
 // 地址：0x2bdeb0
 // 组件：libGbtsTask.so

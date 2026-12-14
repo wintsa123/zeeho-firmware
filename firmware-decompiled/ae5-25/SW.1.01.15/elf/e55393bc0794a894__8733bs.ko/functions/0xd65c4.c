@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 功能：实现 phydm_show_sta_info：处理相关业务逻辑；调用 memset、sscanf、strcmp、snprintf，使用字符串 "%d"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_show_sta_info
 // 地址：0xd65c4
 // 组件：8733bs.ko

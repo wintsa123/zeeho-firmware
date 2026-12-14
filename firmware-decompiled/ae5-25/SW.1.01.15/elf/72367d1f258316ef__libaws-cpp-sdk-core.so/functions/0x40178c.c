@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：ChannelHandler C 回调 s_Destroy：把对象内部持有的 shared_ptr<ChannelHandler> 重置为空，释放自引用。
 // 名称：s_Destroy
 // 地址：0x40178c
 // 组件：libaws-cpp-sdk-core.so

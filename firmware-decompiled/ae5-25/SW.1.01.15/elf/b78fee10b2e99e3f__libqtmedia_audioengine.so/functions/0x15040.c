@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAudioEncoderSettingsControl::QAudioEncoderSettingsControl、QMetaObject::cast、FUN_00014ef4，操作全局量 PTR_LAB_00016c6e_1_00028b90、PTR_staticMetaObject_00028e18，读写参数对象字段，返回处理结果。
 // 名称：FUN_00015040
 // 地址：0x15040
 // 组件：libqtmedia_audioengine.so

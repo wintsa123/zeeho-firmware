@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<JsonView> 扩容后的合法长度：取 max(size,n) 与旧容量比较，并对最大尺寸做溢出检查，超限抛 length_error，返回新容量基准。
 // 名称：_M_check_len
 // 地址：0x3eb404
 // 组件：libaws-cpp-sdk-core.so

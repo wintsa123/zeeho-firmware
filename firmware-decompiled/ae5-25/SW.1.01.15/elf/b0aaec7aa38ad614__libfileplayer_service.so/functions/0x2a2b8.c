@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Parcel::Parcel 的调用。
+// 功能：实现 GetID3PicDone：查询、读取或获取所需数据；调用 BpFilePlayer::GetID3PicDone、__android_log_print、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，根据条件分支处理，返回处理结果。
 // 名称：GetID3PicDone
 // 地址：0x2a2b8
 // 组件：libfileplayer_service.so

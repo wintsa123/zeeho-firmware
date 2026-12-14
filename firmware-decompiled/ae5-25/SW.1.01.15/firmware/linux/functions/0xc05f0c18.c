@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：cpufreq 属性读取包装：校验属性 show 回调存在，在 policy 读锁下调用回调并把 policy 传入。
 // 名称：show
 // 地址：0xc05f0c18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_lookup_table_to_lower_get、aws_byte_cursor_compare_lookup 的调用。
+// 功能：规范化单个请求头：确定名称比较方式、追加名称与 ":"，压缩连续空白并裁剪值后写入签名规范头缓冲。
 // 名称：FUN_0040e15c
 // 地址：0x40e15c
 // 组件：libaws-cpp-sdk-core.so

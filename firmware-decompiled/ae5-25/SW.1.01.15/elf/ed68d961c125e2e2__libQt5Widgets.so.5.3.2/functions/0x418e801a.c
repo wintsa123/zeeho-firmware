@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418e7fb4。
+// 功能：实现 actionAt：处理相关业务逻辑；调用 block、QMenu::actionAt、FUN_418e7fb4，读写参数对象字段，返回处理结果。
 // 名称：actionAt
 // 地址：0x418e801a
 // 组件：libQt5Widgets.so.5.3.2

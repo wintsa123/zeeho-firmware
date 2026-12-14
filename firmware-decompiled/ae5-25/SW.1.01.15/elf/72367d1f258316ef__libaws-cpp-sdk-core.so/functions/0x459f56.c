@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_device_random_u64 的调用。
+// 功能：生成并返回一个 64 位随机数
 // 名称：FUN_00459f56
 // 地址：0x459f56
 // 组件：libaws-cpp-sdk-core.so

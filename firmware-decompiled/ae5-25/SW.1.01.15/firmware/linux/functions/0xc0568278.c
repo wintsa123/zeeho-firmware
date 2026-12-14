@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_get_unmapped_area 的调用。
+// 功能：/dev/zero 的地址空间分配回调：调用 shmem_get_unmapped_area 获取未映射区域。
 // 名称：get_unmapped_area_zero
 // 地址：0xc0568278
 // 组件：Linux

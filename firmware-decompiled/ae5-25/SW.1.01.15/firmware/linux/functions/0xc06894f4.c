@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_inner_extract_output 的调用。
+// 功能：xfrm4输出准备：调用xfrm_inner_extract_output取得内层信息并准备外层封装。
 // 名称：xfrm4_prepare_output
 // 地址：0xc06894f4
 // 组件：Linux

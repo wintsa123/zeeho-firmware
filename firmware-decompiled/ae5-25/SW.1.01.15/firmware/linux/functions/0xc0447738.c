@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sample_to_timespec 的调用。
+// 功能：读取 CPU timer 当前值：按进程或线程选择采样方式，计算剩余时间并转换为 timespec
 // 名称：posix_cpu_timer_get
 // 地址：0xc0447738
 // 组件：Linux

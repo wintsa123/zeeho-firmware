@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：分区查询块是否保留：把块号换算为偏移并调用主设备 mtd_block_isreserved。
 // 名称：part_block_isreserved
 // 地址：0xc05a9c1c
 // 组件：Linux

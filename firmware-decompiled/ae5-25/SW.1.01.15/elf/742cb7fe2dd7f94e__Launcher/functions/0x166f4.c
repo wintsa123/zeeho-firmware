@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit、QByteArray::data 的调用。
+// 功能：将 QString 转为本地编码并按参数 0..3 映射到 Android 日志级别（3/5/6/7，默认 2）输出日志。
 // 名称：FUN_000166f4
 // 地址：0x166f4
 // 组件：Launcher

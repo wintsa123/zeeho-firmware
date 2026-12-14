@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QCoreApplicationPrivate::notify_helper 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 QCoreApplication::notify、QMessageLogger::warning、QCoreApplicationPrivate::notify_helper，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，读写参数对象字段。
 // 名称：notify
 // 地址：0x41599bec
 // 组件：libQt5Core.so.5.3.2

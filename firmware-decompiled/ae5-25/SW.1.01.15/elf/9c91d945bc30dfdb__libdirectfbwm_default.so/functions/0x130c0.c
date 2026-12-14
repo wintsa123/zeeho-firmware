@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shfree、direct_messages_bug 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00012f00、fusion_shfree、direct_messages_bug，使用字符串 "wm_ungrab"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000130c0
 // 地址：0x130c0
 // 组件：libdirectfbwm_default.so

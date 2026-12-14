@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax 的调用。
+// 功能：处理ping_group_range sysctl：读写允许创建ping socket的GID范围（proc_dointvec_minmax）。
 // 名称：ipv4_ping_group_range
 // 地址：0xc0684f78
 // 组件：Linux

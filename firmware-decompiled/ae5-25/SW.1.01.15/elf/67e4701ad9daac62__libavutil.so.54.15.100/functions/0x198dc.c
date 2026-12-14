@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_audio_fifo_space、av_audio_fifo_size 的调用。
+// 功能：实现 av_audio_fifo_write：设置、写入或发送数据；调用 av_audio_fifo_space、av_audio_fifo_size、av_audio_fifo_realloc、av_fifo_generic_write，操作全局量 LAB_000198ee，根据条件分支处理，包含循环遍历。
 // 名称：av_audio_fifo_write
 // 地址：0x198dc
 // 组件：libavutil.so.54.15.100

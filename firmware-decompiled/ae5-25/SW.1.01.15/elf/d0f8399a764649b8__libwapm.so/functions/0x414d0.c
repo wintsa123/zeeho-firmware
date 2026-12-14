@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once 的调用。
+// 功能：实现 WebRtc_GetCPUFeaturesARM：查询、读取或获取所需数据；调用 pthread_once，返回处理结果。
 // 名称：WebRtc_GetCPUFeaturesARM
 // 地址：0x414d0
 // 组件：libwapm.so

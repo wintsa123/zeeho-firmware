@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的归还路径（scsi_target_reap_ref_put），调用 scsi_target_destroy、transport_remove_device、device_del。
+// 功能：递减 target 引用计数，归零时根据状态执行直接销毁或 transport 删除/device_del。
 // 名称：scsi_target_reap_ref_put
 // 地址：0xc059b7d0
 // 组件：Linux

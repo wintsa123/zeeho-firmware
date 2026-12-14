@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、__aeabi_ldivmod 的调用。
+// 功能：把毫秒时长格式化为带冒号分隔的两字符时/分/秒字符串写入输出 QString。
 // 名称：transFormTime
 // 地址：0x2faa0
 // 组件：libdashclustormodule.so

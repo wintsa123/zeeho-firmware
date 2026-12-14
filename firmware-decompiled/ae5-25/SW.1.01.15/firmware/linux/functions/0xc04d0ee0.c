@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 new_fragment、configfs_pin_fs 的调用。
+// 功能：注册 configfs 子系统：创建默认 fragment、configfs_pin_fs 固定文件系统，d_alloc_name 创建根 dentry，attach_group 并置就绪，失败删除 dentry 并清理。
 // 名称：configfs_register_subsystem
 // 地址：0xc04d0ee0
 // 组件：Linux

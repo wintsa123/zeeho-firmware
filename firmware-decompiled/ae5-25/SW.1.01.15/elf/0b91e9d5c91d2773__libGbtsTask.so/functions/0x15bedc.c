@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtObexCopyAuthResponse、CsrBtDigestValidate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtObexCopyAuthResponse、CsrBtDigestValidate、strlen、memcmp、__stack_chk_fail，根据条件分支处理。
 // 名称：FUN_0015bedc
 // 地址：0x15bedc
 // 组件：libGbtsTask.so

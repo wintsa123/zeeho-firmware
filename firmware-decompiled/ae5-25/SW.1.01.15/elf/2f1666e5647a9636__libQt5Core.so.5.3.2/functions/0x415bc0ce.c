@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QCoreApplicationPrivate::initLocale 的调用。
+// 功能：实现 codecForLocale：处理相关业务逻辑；调用 QTextCodec::codecForLocale、FUN_415b78b8、DataMemoryBarrier、FUN_415bb868、FUN_414de02c，使用字符串 "@euro"，并访问全局量 LAB_415bc146，根据条件分支处理。
 // 名称：codecForLocale
 // 地址：0x415bc0ce
 // 组件：libQt5Core.so.5.3.2

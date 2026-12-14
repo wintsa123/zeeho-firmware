@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_nl_fill_rule、module_put 的调用。
+// 功能：导出 fib 规则转储：按 netlink dump 上下文计数跳过已输出条目，遍历操作集规则链表逐条调用 fib_nl_fill_rule 构造消息，结束后释放模块引用并返回错误码或 0。
 // 名称：dump_rules
 // 地址：0xc063c46c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkDialogvaild、QList 的调用。
+// 功能：MessageCenter 消息更新槽：校验有效后复制当前列表，用新 DIALOG_INFO 与传入的第三段字符串取图标路径、构造 configListItem(类型9) 并 prepend 到拷贝，最后赋回 this+0x8c、重置视图模型、调用观察者刷新并选中第 0 行，同时打印日志。
 // 名称：slot_rxMessageCenterUpdate
 // 地址：0x1756f0
 // 组件：libdashclustoractivity.so

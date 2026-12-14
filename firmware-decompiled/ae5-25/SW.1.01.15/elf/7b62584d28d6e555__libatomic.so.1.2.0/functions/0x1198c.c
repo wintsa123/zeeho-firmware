@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __atomic_compare_exchange_1、__atomic_compare_exchange_2 的调用。
+// 功能：实现 __atomic_compare_exchange：检查条件或比较数据并返回判断结果；调用 __atomic_compare_exchange_1、__atomic_compare_exchange_2、DataMemoryBarrier、memcmp、memcpy，操作全局量 DAT_00026084、LAB_00011a72，按多分支选择处理路径，包含循环遍历。
 // 名称：__atomic_compare_exchange
 // 地址：0x1198c
 // 组件：libatomic.so.1.2.0

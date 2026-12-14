@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、sock_i_uid 的调用。
+// 功能：/proc/net/ping行输出：打印socket类型、本地/远端地址端口、状态、uid、inode等字段。
 // 名称：ping_v4_seq_show
 // 地址：0xc0681bb4
 // 组件：Linux

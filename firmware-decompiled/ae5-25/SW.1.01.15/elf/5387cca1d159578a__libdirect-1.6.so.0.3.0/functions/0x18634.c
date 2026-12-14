@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、strcmp 的调用。
+// 功能：实现 DirectGetInterface：查询、读取或获取所需数据；调用 direct_mutex_lock、strcmp、direct_messages_info、direct_mutex_unlock、strlen，使用字符串 "Direct/Interface: Using \'%s\' implementation…"，并访问全局量 DAT_00035668，根据条件分支处理。
 // 名称：DirectGetInterface
 // 地址：0x18634
 // 组件：libdirect-1.6.so.0.3.0

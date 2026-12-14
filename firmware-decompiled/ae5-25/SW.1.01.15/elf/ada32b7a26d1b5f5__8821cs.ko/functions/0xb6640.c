@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 EFUSE_GetMaskArray_MP_8821C_MSDIO：查询、读取或获取所需数据；包含循环遍历，读写参数对象字段，使用常量 0x1b4983、0x1b49a3。
 // 名称：EFUSE_GetMaskArray_MP_8821C_MSDIO
 // 地址：0xb6640
 // 组件：8821cs.ko

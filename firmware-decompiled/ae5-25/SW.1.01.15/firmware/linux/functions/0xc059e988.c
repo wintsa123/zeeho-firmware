@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、single_open_size 的调用。
+// 功能：打开主机 scsi proc 文件：取 PDE 数据作为主机指针，用 single_open_size 挂接 seq 显示函数并分配 16KB 缓冲。
 // 名称：proc_scsi_host_open
 // 地址：0xc059e988
 // 组件：Linux

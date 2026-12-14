@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、ip6_parse_tlv 的调用。
+// 功能：解析接收报文的逐跳选项头：__pskb_pull_tail拉起首部后调用ip6_parse_tlv，失败kfree_skb并返回错误。
 // 名称：ipv6_parse_hopopts
 // 地址：0xc06b81bc
 // 组件：Linux

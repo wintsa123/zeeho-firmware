@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_tls_key_operation_get_type 的调用。
+// 功能：分派 PKCS#11 TLS 操作：按签名或解密类型调用对应密钥处理器
 // 名称：s_aws_pkcs11_tls_op_handler_do_operation
 // 地址：0x470d64
 // 组件：libaws-cpp-sdk-core.so

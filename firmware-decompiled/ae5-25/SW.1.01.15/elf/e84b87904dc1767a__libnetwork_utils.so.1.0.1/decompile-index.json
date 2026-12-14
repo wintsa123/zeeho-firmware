@@ -9,7 +9,7 @@
     "external": 23,
     "entries": 55,
     "functions": 32,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -277,9 +277,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108b4.c",
-      "sha256": "be871c2cd8f78ab3664f0bb60d35b16d97a65ccfeb1b41406392cad616b8cce6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9ce109b84e8e5413d8c53d1e178bae3af70c75e685472eecf61c895c1ed8c92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String8::String8、__android_log_print、gettimeofday、__assert_fail、AutoTrace::AutoTrace；使用字符串 \"tag\"；根据条件分支处理"
     },
     {
       "address": "0x109b0",
@@ -287,9 +288,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109b0.c",
-      "sha256": "ebdff0bd7261aa6a4fe11ab9769ad001dafadc9f4b7471d44846bbf53050eaf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee82bc43f8cb9c15756bdfa0e56593f426f8d6e8b818309ceee3e843a82700d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、gettimeofday、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] \"；根据条件分支处理"
     },
     {
       "address": "0x10a24",
@@ -297,9 +299,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a24.c",
-      "sha256": "ba82b9cf1ee2141d9cb00534e3a7d243c277ae912acdfc3fd501de7540a160c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87d1e4306e57a85653805fcdcbb08b8d656fe1f7951f27ae23a3a7ada44e1687",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000108b4、__android_log_print、socket、__errno_location、strerror；使用字符串 \"local_address\"；并访问全局量 LAB_00010a5e"
     },
     {
       "address": "0x10b14",
@@ -307,9 +310,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b14.c",
-      "sha256": "8830a667830290c9a316b66e6e2b11e29f5d5ae281ec4d852a6bf47a6a85679d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa70a84581faafd8c0ee835c8fdc80eb81121c97ffa3c4eb4565bbae160ca776",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000108b4、__android_log_print、getifaddrs、X、strcmp；使用字符串 \"local_address\"；并访问全局量 LAB_00010c3a"
     },
     {
       "address": "0x10c88",
@@ -317,9 +321,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c88.c",
-      "sha256": "d79b94a7b4337e42fbbbb6286ddaa4553aa4133d0d530dbf02e54ca13238ac01",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c784bb75b3f670b6a53d273cc3adf0dcaef5e0e2699c4d6ba53615535758398",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000108b4、__android_log_print、getifaddrs、X、strcmp；使用字符串 \"local_address\"；并访问全局量 LAB_00010dc8"
     },
     {
       "address": "0x10e18",

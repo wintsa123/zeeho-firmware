@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv、rtw_init_default_value 的调用。
+// 功能：实现 rtw_init_drv_sw：初始化、分配或创建对象并建立所需关联；调用 __aeabi_uidiv、rtw_init_default_value、rtw_init_cmd_priv、rtw_init_evt_priv、rtw_hal_rfpath_init，使用字符串 "%s%sRTW: ERROR Can\'t init init_wifi_display_…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_init_drv_sw
 // 地址：0x6b5dc
 // 组件：8821cs.ko

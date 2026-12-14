@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AwsSigningConfig::GetCredentialsProvider、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：发起 HTTP 请求 SigV4 签名：构造 aws_signable 封装与签名完成回调参数，按配置选择静态凭证或凭证提供器，调用 aws_signable_new_http_request/aws_sign_request，并处理失败。
 // 名称：SignRequest
 // 地址：0x3f1e12
 // 组件：libaws-cpp-sdk-core.so

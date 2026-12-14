@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：查询 kmalloc 指针所属 slab 的对象大小（ksize）：通过 virt_to_head_page/PageSlab 定位缓存后返回 s->size，空指针触发 BUG
 // 名称：ksize
 // 地址：0xc048a820
 // 组件：Linux

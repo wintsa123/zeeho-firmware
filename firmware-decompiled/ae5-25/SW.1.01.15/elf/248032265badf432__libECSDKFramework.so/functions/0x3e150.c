@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Json::Value::Value。
+// 功能：释放由 3 个 std::string 组成的数组：逐个释放非 SSO 堆缓冲后释放整个数组。
 // 名称：FUN_0003e150
 // 地址：0x3e150
 // 组件：libECSDKFramework.so

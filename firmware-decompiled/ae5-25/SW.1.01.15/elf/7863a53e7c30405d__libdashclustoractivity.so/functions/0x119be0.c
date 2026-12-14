@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QTableView::showRow 的调用。
+// 功能：FirstBaseWidget::ShowListRow：行号在配置列表范围内时显示 QTableView 对应行，越界直接返回。
 // 名称：ShowListRow
 // 地址：0x119be0
 // 组件：libdashclustoractivity.so

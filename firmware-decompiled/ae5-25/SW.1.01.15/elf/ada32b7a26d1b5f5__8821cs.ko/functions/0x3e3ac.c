@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、_rtw_sec_camid_is_used 的调用。
+// 功能：实现 cam_cache_chk：处理相关业务逻辑；调用 _rtw_memcmp、_rtw_sec_camid_is_used、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_wlan_u…"，根据条件分支处理，读写参数对象字段。
 // 名称：cam_cache_chk
 // 地址：0x3e3ac
 // 组件：8821cs.ko

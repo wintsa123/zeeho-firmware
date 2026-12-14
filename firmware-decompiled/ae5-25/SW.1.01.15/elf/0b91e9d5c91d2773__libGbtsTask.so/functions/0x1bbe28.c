@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrMblkMallocCreateMeta 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_001bb820、FUN_001bb9a4、CsrMblkDestroy、CsrMblkMallocCreateMeta、CsrBtWriteUint8Val，操作全局量 LAB_001bbe9c、DAT_0047f2ac，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001bbe28
 // 地址：0x1bbe28
 // 组件：libGbtsTask.so

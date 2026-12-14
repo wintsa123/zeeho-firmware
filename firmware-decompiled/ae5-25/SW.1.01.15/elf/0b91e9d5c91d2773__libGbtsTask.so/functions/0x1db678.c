@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmL2caDataReqSerFree：清理、释放相关资源或注销对象；调用 CsrMblkDestroy、__stack_chk_fail、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caDataReqSerFree
 // 地址：0x1db678
 // 组件：libGbtsTask.so

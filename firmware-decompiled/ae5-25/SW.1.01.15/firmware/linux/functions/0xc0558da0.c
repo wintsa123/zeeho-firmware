@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的加锁路径（tty_lock_interruptible），调用 warn_slowpath_fmt、warn_slowpath_null、mutex_lock_interruptible。
+// 功能：可中断获取 tty 锁：校验 magic、递增 kref，mutex_lock_interruptible 失败则释放引用并返回错误码
 // 名称：tty_lock_interruptible
 // 地址：0xc0558da0
 // 组件：Linux

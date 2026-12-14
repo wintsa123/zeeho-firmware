@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::unexpected、__cxxabiv1::__unexpected 的调用。
+// 功能：实现 __cxa_call_unexpected：处理相关业务逻辑；调用 __cxa_begin_catch、std::unexpected、__cxxabiv1::__unexpected，根据条件分支处理，读写参数对象字段。
 // 名称：__cxa_call_unexpected
 // 地址：0x41c997ec
 // 组件：libstdc++.so.6.0.28

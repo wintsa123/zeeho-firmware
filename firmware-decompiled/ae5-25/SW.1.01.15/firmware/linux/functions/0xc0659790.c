@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reuseport_detach_sock、sock_prot_inuse_add 的调用。
+// 功能：把已连接的套接字从 ehash 链表中移除并更新协议在用计数，若属于 reuseport 组则先摘除。
 // 名称：inet_unhash
 // 地址：0xc0659790
 // 组件：Linux

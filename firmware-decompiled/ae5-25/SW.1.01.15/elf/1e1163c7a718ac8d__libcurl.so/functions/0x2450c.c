@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaction 的调用。
+// 功能：实现 curl_easy_cleanup：清理、释放相关资源或注销对象；调用 FUN_000240dc、FUN_0004bd54、sigaction，根据条件分支处理，读写参数对象字段。
 // 名称：curl_easy_cleanup
 // 地址：0x2450c
 // 组件：libcurl.so

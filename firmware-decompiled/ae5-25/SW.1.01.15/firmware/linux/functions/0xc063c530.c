@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：网络设备事件监听：在 RTNL 锁下响应设备注销/改名/注册事件，注销或改名时清除规则中指向该设备 ifindex 的 iif/oif 绑定，注册或改名时按设备名重新 attach_rules 绑定规则。
 // 名称：fib_rules_event
 // 地址：0xc063c530
 // 组件：Linux

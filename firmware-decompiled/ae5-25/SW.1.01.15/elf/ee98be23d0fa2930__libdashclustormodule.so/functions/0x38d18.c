@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、getChannelVolume 的调用。
+// 功能：minusTypeChannelVolume，仅当 param_1 为 "media" 或 "phone" 时读取该通道音量并调用 setSystemVolume 减 1，其他类型返回 -1。
 // 名称：minusTypeChannelVolume
 // 地址：0x38d18
 // 组件：libdashclustormodule.so

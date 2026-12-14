@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415aa0bc、FUN_415ab5d4。
+// 功能：实现 disconnect：清理、释放相关资源或注销对象；调用 QMetaObject::disconnect、FUN_415aa0bc、FUN_415ab5d4，返回处理结果。
 // 名称：disconnect
 // 地址：0x415abd08
 // 组件：libQt5Core.so.5.3.2

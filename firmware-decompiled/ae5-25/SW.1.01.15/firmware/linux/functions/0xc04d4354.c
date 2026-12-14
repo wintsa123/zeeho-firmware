@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的分配路径（squashfs_alloc_inode），调用 kmem_cache_alloc。
+// 功能：从 SquashFS inode 缓存分配 inode 对象（kmem_cache_alloc）。
 // 名称：squashfs_alloc_inode
 // 地址：0xc04d4354
 // 组件：Linux

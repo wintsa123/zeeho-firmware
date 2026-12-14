@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_32、big_endian_read_16 的调用。
+// 功能：向 OBEX 消息追加 4 字节整型头字段（type + 大端 32 位值）并更新消息长度。
 // 名称：obex_message_builder_header_add_word
 // 地址：0x6f5c0
 // 组件：libbt-ipc.so

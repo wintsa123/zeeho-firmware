@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：实现 USB_transfer：处理相关业务逻辑；调用 printk、DataSynchronizationBarrier，使用字符串 ">>> USB_transfer... "，根据条件分支处理，包含循环遍历。
 // 名称：USB_transfer
 // 地址：0x16d44
 // 组件：ehci-hcd.ko

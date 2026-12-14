@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControl::getInstance、QtPrivate::RefCount::ref 的调用。
+// 功能：SetupAudioPage::getVolumeByStreamType：复制并裁剪传入的流类型 key，转 std::string 后调用 AudioControl::getVolumeByStreamType 读取音量并写入 QVariant 输出。
 // 名称：getVolumeByStreamType
 // 地址：0x712d8
 // 组件：libsetupviews.so.1.0.0

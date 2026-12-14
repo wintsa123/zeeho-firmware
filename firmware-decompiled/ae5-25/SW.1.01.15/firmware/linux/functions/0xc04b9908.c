@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_notify_queue_is_empty 的调用。
+// 功能：轮询 inotify 文件：若提供 poll_table 回调则先注册等待队列，然后检查 group 的通知队列是否为空，非空返回 0x41（可读），空返回 0
 // 名称：inotify_poll
 // 地址：0xc04b9908
 // 组件：Linux

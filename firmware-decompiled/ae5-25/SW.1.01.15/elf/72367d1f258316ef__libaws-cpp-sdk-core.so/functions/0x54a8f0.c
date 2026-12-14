@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up、aws_mem_release 的调用。
+// 功能：释放 profile 对象的属性哈希表并回收结构；入参 param_1，返回无返回值。
 // 名称：FUN_0054a8f0
 // 地址：0x54a8f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteVFormatPI 的调用。
+// 功能：实现 xmlTextWriterWriteFormatPI：转换、编码或序列化数据；调用 xmlTextWriterWriteVFormatPI。
 // 名称：xmlTextWriterWriteFormatPI
 // 地址：0x9e924
 // 组件：libxml2.so.2.7.8

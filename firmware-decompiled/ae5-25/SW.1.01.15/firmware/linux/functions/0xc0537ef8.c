@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、flush_kernel_dcache_page 的调用。
+// 功能：停止 scatterlist 映射迭代器，刷新页缓存并在需要时解除映射
 // 名称：sg_miter_stop
 // 地址：0xc0537ef8
 // 组件：Linux

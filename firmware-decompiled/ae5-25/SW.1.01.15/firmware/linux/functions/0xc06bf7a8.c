@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__csum_ipv6_magic 的调用。
+// 功能：TCPv6 GSO分段：校验校验和设置后调用tcp_gso_segment切分TCP流。
 // 名称：tcp6_gso_segment
 // 地址：0xc06bf7a8
 // 组件：Linux

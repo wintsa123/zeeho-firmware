@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hide_cursor、lf 的调用。
+// 功能：控制台 printk 输出：console_lock 下把文本逐字符送入当前 VC，处理回车/换行/制表和响铃，底部滚屏，隐藏与恢复光标并通知更新。
 // 名称：vt_console_print
 // 地址：0xc0560068
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight8、software_udf 的调用。
+// 功能：统计内存区间内置位（bit=1）的总数：开头不足一字的字节用 __sw_hweight8 统计，主体对齐部分用 __bitmap_weight。
 // 名称：memweight
 // 地址：0xc053b81c
 // 组件：Linux

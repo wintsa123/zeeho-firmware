@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_rename_common 的调用。
+// 功能：FUSE rename2 入口：flags 为 0 时直接调用通用重命名；携带 RENAME_NOREPLACE 或 RENAME_EXCHANGE 时要求协议次版本高于 0x16，否则返回 -EINVAL，遇到 -ENOSYS 会记录能力缺失并转 -EINVAL。
 // 名称：fuse_rename2
 // 地址：0xc04e1540
 // 组件：Linux

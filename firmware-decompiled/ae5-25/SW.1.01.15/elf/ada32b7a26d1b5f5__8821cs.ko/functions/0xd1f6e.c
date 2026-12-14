@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_phy_sts_type1、phydm_get_phy_sts_type2 的调用。
+// 功能：实现 phydm_rx_physts_2nd_type：处理相关业务逻辑；调用 phydm_get_phy_sts_type1、phydm_get_phy_sts_type2、phydm_get_phy_sts_type0、phydm_print_phy_sts_jgr2，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_rx_physts_2nd_type
 // 地址：0xd1f6e
 // 组件：8821cs.ko

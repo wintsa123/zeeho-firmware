@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、strncmp、memchr、FUN_0003da38、FT_Stream_ExtractFrame，操作全局量 LAB_0003da9e、LAB_0003dc50，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003da74
 // 地址：0x3da74
 // 组件：libfreetype.so.6.11.1

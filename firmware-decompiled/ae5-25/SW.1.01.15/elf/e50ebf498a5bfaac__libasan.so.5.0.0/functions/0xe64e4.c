@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_setstacksize 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000e64c0、FUN_000e4f84、FUN_000e6ef0、pthread_attr_setstacksize，使用字符串 "Sanitizer: increasing stacksize %zu->%zu "，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：FUN_000e64e4
 // 地址：0xe64e4
 // 组件：libasan.so.5.0.0

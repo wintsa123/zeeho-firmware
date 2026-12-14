@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_frame_ref 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、FUN_003409a8、FUN_0029a0a4、FUN_00299de8、FUN_0029b020，使用字符串 "Frame should have at least %d bytes, got %d i…"，并访问全局量 LAB_0029af54，按多分支选择处理路径。
 // 名称：FUN_0029a2ec
 // 地址：0x29a2ec
 // 组件：libavcodec.so.56.13.100

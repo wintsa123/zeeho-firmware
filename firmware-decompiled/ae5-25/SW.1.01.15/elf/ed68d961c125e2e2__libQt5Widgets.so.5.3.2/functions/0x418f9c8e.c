@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append、QListData::insert 的调用。
+// 功能：实现 insertTab：设置、写入或发送数据；调用 QTabBar::insertTab、FUN_418fa900、FUN_418fa8f6、FUN_418fa72e、QListData::append，使用字符串 "2clicked()"，并访问全局量 LAB_418f9ce0，根据条件分支处理。
 // 名称：insertTab
 // 地址：0x418f9c8e
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __acct_update_integrals 的调用。
+// 功能：进程记账的 CPU 时间更新入口：读取 task 的 utime/stime 相关字段并调用 __acct_update_integrals 累加记账积分。
 // 名称：acct_account_cputime
 // 地址：0xc045e778
 // 组件：Linux

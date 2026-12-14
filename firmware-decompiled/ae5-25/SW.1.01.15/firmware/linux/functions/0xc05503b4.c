@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar2 + 0x30 处的函数指针间接调用。
+// 功能：composite 时钟的 get_parent 回调：用内部 mux hw 与 mux ops 组装临时 clk_hw，间接调用 mux_ops->get_parent
 // 名称：clk_composite_get_parent
 // 地址：0xc05503b4
 // 组件：Linux

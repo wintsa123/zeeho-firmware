@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000237ac、FUN_00023000、exit，使用字符串 " Error termination. Backtrace: "，并访问全局量 DAT_000c49fc，根据条件分支处理。
 // 名称：FUN_000238a0
 // 地址：0x238a0
 // 组件：libgfortran.so.5.0.0

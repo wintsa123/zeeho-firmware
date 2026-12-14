@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_chandef_create、kmemdup 的调用。
+// 功能：实现 cfg80211_ibss_wext_join：处理相关业务逻辑；调用 cfg80211_chandef_create、kmemdup、FUN_00028798、kfree，操作全局量 LAB_00028b70、LAB_00028bb2，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_ibss_wext_join
 // 地址：0x28b58
 // 组件：cfg80211.ko

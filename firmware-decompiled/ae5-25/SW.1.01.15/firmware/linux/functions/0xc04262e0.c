@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 group_send_sig_info 的调用。
+// 功能：向进程组内每个任务发送信号：遍历进程组 pid 的 tasks 链表，对每个任务调用 group_send_sig_info 并汇总返回码，是 kill(-pgrp) 的公共实现。
 // 名称：__kill_pgrp_info
 // 地址：0xc04262e0
 // 组件：Linux

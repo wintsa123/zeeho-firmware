@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x150 处的操作。
+// 功能：校验并设置SIT隧道MTU：限制在最小与最大值区间内并写回dev的mtu字段。
 // 名称：ipip6_tunnel_change_mtu
 // 地址：0xc06bcccc
 // 组件：Linux

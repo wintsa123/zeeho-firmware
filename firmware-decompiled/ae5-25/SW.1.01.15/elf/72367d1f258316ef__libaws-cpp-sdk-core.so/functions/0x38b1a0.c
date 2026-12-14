@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：递归/逐级检查目录路径：从路径头或回退位置开始，按斜杠切分并逐段调用 mkdir，记录返回码与 errno，全部完成返回 1。
 // 名称：CreateDirectoryIfNotExists
 // 地址：0x38b1a0
 // 组件：libaws-cpp-sdk-core.so

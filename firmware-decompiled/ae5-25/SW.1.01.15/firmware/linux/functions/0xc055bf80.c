@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create 的调用。
+// 功能：为指定虚拟控制台创建设备节点，调用 device_create 生成 vcs%u 与 vcsa%u 两个设备。
 // 名称：vcs_make_sysfs
 // 地址：0xc055bf80
 // 组件：Linux

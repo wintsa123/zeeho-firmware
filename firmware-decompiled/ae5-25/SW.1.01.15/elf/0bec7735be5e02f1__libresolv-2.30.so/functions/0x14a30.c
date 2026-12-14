@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get、coprocessor_movefromRt 的调用。
+// 功能：实现 __res_search：查询、读取或获取所需数据；调用 __resolv_context_get、coprocessor_movefromRt、__res_context_search、__resolv_context_put，根据条件分支处理，读写参数对象字段。
 // 名称：__res_search
 // 地址：0x14a30
 // 组件：libresolv-2.30.so

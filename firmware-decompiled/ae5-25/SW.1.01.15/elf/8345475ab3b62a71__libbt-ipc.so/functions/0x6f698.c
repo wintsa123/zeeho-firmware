@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、big_endian_read_16 的调用。
+// 功能：初始化 OBEX CONNECT 请求消息：写 opcode 0x80、版本/标志/最大包长固定头，返回构造结果。
 // 名称：obex_message_builder_request_create_connect
 // 地址：0x6f698
 // 组件：libbt-ipc.so

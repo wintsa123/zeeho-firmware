@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x40d 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e260fa、FUN_ram_02d88072、FUN_ram_02e26042、FUN_ram_02e6869e、Audio，使用字符串 "Audio(0x%llx) under sync STC(0x%llx), resume …"，并访问全局量 LAB_ram_02da3642，根据条件分支处理。
 // 名称：FUN_ram_02da35a0
 // 地址：0x2da35a0
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：按索引获取 HFP CLCC 通话信息条目（共 DAT_00126ff5 条，每条0x25字节）。
 // 名称：hfp_sink_get_clcc_info
 // 地址：0x49b74
 // 组件：libbt-ipc.so

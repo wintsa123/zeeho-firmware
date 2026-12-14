@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addPathInArg、strchr 的调用。
+// 功能：Json::Path::makePath：解析路径表达式（点号、[数字]、% 参数占位等），生成 PathArgument 序列存入 vector，非法语法调用 invalidPath 报错。
 // 名称：makePath
 // 地址：0x76658
 // 组件：libECSDKFramework.so

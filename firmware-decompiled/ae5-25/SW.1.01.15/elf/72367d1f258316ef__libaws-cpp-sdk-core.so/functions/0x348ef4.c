@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Threading::ReaderLockGuard::ReaderLockGuard、find 的调用。
+// 功能：EnumParseOverflowContainer::RetrieveOverflow(int)：获取 ReaderLockGuard 后在溢出 map 中按整数键查找并返回保存的枚举字符串；未找到时记录“Could not find a previously stored overflow value...”日志。
 // 名称：RetrieveOverflow[abi:cxx11]
 // 地址：0x348ef4
 // 组件：libaws-cpp-sdk-core.so

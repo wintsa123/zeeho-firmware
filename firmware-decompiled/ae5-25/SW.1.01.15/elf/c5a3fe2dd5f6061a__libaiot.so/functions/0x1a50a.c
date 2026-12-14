@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、rand 的调用。
+// 功能：实现 core_sysdep_rand：处理相关业务逻辑；调用 gettimeofday、rand、srand，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：core_sysdep_rand
 // 地址：0x1a50a
 // 组件：libaiot.so

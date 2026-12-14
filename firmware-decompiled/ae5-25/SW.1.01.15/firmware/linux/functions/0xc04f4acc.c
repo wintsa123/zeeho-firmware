@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_unlink_worker 的调用。
+// 功能：对象解链入口：对象非空且带删除标志（*param_1 位 0x40）时调用 yaffs_unlink_worker 处理解链，否则返回 0。
 // 名称：yaffs_unlink_obj
 // 地址：0xc04f4acc
 // 组件：Linux

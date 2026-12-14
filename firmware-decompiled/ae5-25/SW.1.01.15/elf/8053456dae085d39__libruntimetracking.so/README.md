@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 25 · 未确认 13 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 25 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libruntimetracking.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · rttrack\_dump\_header、rttrack\_dump\_module、rttrack\_dump\_allparam。以下功能依据静态注释推断。
 
-- [0x106bc](functions/0x106bc.c) 直接返回，伪代码中未见其他操作。
-- [0x106e8](functions/0x106e8.c) 直接返回，伪代码中未见其他操作。
-- [0x1075c](functions/0x1075c.c) 直接返回，伪代码中未见其他操作。
+- [0x10760](functions/0x10760.c) 实现 rttrack\_dump\_header：输出日志或调试信息；调用 open64、\_\_android\_log\_print、ioctl、close、Error，使用字符串 "/dev/sp\_rt\_track"，根据条件分支处理，返回处理结果。
+- [0x107d0](functions/0x107d0.c) 实现 rttrack\_dump\_module：输出日志或调试信息；调用 open64、\_\_android\_log\_print、ioctl、close、Error，使用字符串 "/dev/sp\_rt\_track"，根据条件分支处理。
+- [0x10844](functions/0x10844.c) 实现 rttrack\_dump\_allparam：输出日志或调试信息；调用 open64、\_\_android\_log\_print、ioctl、close、Error，使用字符串 "/dev/sp\_rt\_track"，根据条件分支处理。
 
 ## 调用线索
 

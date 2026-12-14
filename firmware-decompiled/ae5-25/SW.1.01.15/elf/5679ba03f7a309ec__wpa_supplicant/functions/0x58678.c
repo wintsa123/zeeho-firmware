@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846，使用字符串 "Set discoverable interval: min=%d max=%d max_…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00058678
 // 地址：0x58678
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：由页取得对应 swap_info_struct：读取 page->private 的 swap entry，用 swp_type 索引全局 swap_info 数组并返回。
 // 名称：page_swap_info
 // 地址：0xc0489824
 // 组件：Linux

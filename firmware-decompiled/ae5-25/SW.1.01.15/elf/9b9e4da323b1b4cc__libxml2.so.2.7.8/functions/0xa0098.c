@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlDecodeEntities：解析输入并执行相应处理流程；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlDecodeEntities() deprecated function reach…"，并访问全局量 DAT_000d7be8，根据条件分支处理。
 // 名称：xmlDecodeEntities
 // 地址：0xa0098
 // 组件：libxml2.so.2.7.8

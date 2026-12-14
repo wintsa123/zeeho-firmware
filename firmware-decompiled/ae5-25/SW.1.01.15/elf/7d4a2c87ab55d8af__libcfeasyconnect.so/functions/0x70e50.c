@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：READY 指示灯：param_1==1 调用虚表 +0x32c，否则调用 +0x330。
 // 名称：slots_lamp_ready
 // 地址：0x70e50
 // 组件：libcfeasyconnect.so

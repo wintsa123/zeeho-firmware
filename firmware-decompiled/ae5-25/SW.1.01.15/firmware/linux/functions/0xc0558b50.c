@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_standard_install 的调用。
+// 功能：安装 tty 到 tty_port：把 tty->port 指向该 port 并调用 tty_standard_install 完成标准安装
 // 名称：tty_port_install
 // 地址：0xc0558b50
 // 组件：Linux

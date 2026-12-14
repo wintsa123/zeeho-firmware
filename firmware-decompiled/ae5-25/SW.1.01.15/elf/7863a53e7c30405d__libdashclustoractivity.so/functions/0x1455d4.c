@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：自定义按键设置右操作：轮换选中项状态并调用 VHAL_CustomButtons 写回。
 // 名称：RightOperator
 // 地址：0x1455d4
 // 组件：libdashclustoractivity.so

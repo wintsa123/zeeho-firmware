@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sync_acl_closed、dm_acl_set_active_mode 的调用。
+// 功能：实现 dm_sync_acl_opened：执行同步、等待或加解锁操作；调用 block、dm_sync_acl_closed、dm_acl_set_active_mode，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sync_acl_opened
 // 地址：0x25aefc
 // 组件：libGbtsTask.so

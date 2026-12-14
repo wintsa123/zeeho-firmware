@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord 的调用。
+// 功能：ConfigWord::GetInstance：全局单例懒初始化，configWord 为空时 operator_new(0x20) 构造 ConfigWord(QObject*) 并保存到静态全局指针。
 // 名称：GetInstance
 // 地址：0xbd314
 // 组件：libdashclustoractivity.so

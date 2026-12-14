@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的初始化路径（vfs_caches_init），调用 kmem_cache_create、inode_init、files_init。
+// 功能：初始化 VFS 缓存体系：创建 names_cache 与 dentry 缓存，依次初始化 inode、filp 与最大文件数、挂载、块设备缓存和字符设备映射表。
 // 名称：vfs_caches_init
 // 地址：0xc07e7bec
 // 组件：Linux

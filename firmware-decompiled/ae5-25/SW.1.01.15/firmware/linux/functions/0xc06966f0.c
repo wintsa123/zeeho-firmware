@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __unix_find_socket_byname_constprop_0、HintPreloadData 的调用。
+// 功能：根据类型/地址查找目标 unix 套接字：抽象名走哈希表，路径名用 kern_path 查 inode 再找 socket。
 // 名称：unix_find_other.constprop.0
 // 地址：0xc06966f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_page、warn_slowpath_null 的调用。
+// 功能：复制待迁移页的内容与元数据：copy_page 拷贝数据，迁移 address_space、索引、页标志、mapcount/refcount 及私有/swap 信息，并清理旧页状态
 // 名称：migrate_page_copy
 // 地址：0xc048bbc4
 // 组件：Linux

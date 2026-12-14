@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe2、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 pipe2、__errno_location、FUN_00013230、pipe、fcntl，使用字符串 "usbi_pipe"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00017654
 // 地址：0x17654
 // 组件：libusb-1.0.so.0.1.0

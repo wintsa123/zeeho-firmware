@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x4000040 写入 iVar5 偏移 0x2a74 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1aff2、FUN_ram_02d7e1f8、FUN_ram_02da3130、FUN_ram_02e6869e，使用字符串 "It cant make last picture, because vbv entry …"，并访问全局量 LAB_ram_02d96e38，根据条件分支处理。
 // 名称：FUN_ram_02d96dd8
 // 地址：0x2d96dd8
 // 组件：eCos

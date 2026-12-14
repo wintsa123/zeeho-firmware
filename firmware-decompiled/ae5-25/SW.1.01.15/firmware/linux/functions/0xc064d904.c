@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、strlcat 的调用。
+// 功能：初始化协议族 xtables 的 procfs 接口：在 net->proc_net 下创建 <pf>_tables_names、_tables_matches、_tables_targets 三个 proc 文件并设置属主，失败时回滚删除已建项，全部成功返回 0。
 // 名称：xt_proto_init
 // 地址：0xc064d904
 // 组件：Linux

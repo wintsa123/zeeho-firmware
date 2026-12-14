@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回端点参数的内置标识；入参 param_1、param_2，并更新 p2+0x14、p2+0x10 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_parameter_get_built_in
 // 地址：0x54f828
 // 组件：libaws-cpp-sdk-core.so

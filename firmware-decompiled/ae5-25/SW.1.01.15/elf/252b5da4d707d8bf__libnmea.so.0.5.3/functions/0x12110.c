@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nmea_property 的调用。
+// 功能：实现 nmea_trace_buff：输出日志或调试信息；调用 nmea_property，根据条件分支处理。
 // 名称：nmea_trace_buff
 // 地址：0x12110
 // 组件：libnmea.so.0.5.3

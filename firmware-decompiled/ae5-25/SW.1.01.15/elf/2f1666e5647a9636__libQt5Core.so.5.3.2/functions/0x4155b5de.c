@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_4155ce50。
+// 功能：实现 contains：处理相关业务逻辑；调用 QProcessEnvironment::contains、FUN_414de02c、FUN_4155ce50、FUN_4155cf08、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：contains
 // 地址：0x4155b5de
 // 组件：libQt5Core.so.5.3.2

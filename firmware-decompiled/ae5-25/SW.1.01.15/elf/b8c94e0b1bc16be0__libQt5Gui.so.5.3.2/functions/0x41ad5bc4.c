@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 installRootObjectHandler：处理相关业务逻辑；调用 QAccessible::installRootObjectHandler，返回处理结果。
 // 名称：installRootObjectHandler
 // 地址：0x41ad5bc4
 // 组件：libQt5Gui.so.5.3.2

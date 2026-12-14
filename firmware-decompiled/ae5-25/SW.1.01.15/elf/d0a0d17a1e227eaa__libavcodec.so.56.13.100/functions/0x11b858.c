@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_get_picture_type_char 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、FUN_00119860、FUN_001199d0、FUN_0011f44c、av_get_picture_type_char，使用字符串 "mb_type %d in %c slice too large at %d %d "，并访问全局量 DAT_0002afb8，根据条件分支处理。
 // 名称：FUN_0011b858
 // 地址：0x11b858
 // 组件：libavcodec.so.56.13.100

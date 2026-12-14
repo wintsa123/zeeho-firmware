@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：MenuSet::Init：设置标题（this+0x68）、把 this+0x90 置 4，构造配置项列表：MotoSet（图标 ic_vehicle_sel1/nor1、文字 DAT_0018dba6、分组 MenuSet）、RideSet（ic_smart_sel/nor、DAT_0019ec98，除配置字节 10==0x1b 且字节 0x12 的 bit2=1、bit5/6/7=0 之外都添加）、LockSet（ic_lock_sel/nor、DAT_0018db2a）、Connection（ic_ble_sel/nor、DAT_00189c32）、SystemSet（ic_system_sel/nor、DAT_0019ed71）五项，赋给 this+0x8c、调用 InitListView 并连接 Menu::signal_clearSelect→slot_ClearSelect。
 // 名称：Init
 // 地址：0x137870
 // 组件：libdashclustoractivity.so

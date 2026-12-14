@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_1 与掩码 0x10000 按位与的结果是否为零。
+// 功能：标记 dentry 为挂载点：持 rename_lock 检查其父链无 unhashed 节点，d_flags 无 DCACHE_MOUNTED 则置位返回 0；已挂载返回 -EBUSY，父链断开返回 -ENOENT。
 // 名称：d_set_mounted
 // 地址：0xc04a1580
 // 组件：Linux

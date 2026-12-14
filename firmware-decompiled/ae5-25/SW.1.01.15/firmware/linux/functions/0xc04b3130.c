@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：建立块设备与底层磁盘/分区的 sysfs holder 链接：mutex 下按 disk 查找已有记录并递增计数，否则分配节点并在双方 sysfs 目录各建一条链接，成功后 kobject_get 并插入 bdev 的 holder 链表，失败删除已建链接并释放节点
 // 名称：bd_link_disk_holder
 // 地址：0xc04b3130
 // 组件：Linux

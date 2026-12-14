@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：QRcode_encodeString8bitMQR：按 8 位字节模式编码 C 字符串生成 Micro QR，strlen 后调用 FUN_0017a6ac 并置 Micro 标志。
 // 名称：QRcode_encodeString8bitMQR
 // 地址：0x17a77e
 // 组件：libdashclustoractivity.so

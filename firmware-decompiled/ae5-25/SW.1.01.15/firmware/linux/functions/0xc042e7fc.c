@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：向任务添加 task_work 回调：关中断将节点插入 task->task_works 链表，设置 TIF_NOTIFY_RESUME 并返回操作结果。
 // 名称：task_work_add
 // 地址：0xc042e7fc
 // 组件：Linux

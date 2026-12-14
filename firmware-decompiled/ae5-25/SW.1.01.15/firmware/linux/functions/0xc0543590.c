@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__get_free_pages 的调用。
+// 功能：为设备分配一致 DMA 内存：用 __get_free_pages 按阶数申请低地址内存并清零，经 map_single 建立 DMA 地址（必要时走 SWIOTLB 反弹），失败则 free_pages 并打印掩码调试信息返回 0，成功写出 dma_handle 并返回虚拟地址。
 // 名称：swiotlb_alloc_coherent
 // 地址：0xc0543590
 // 组件：Linux

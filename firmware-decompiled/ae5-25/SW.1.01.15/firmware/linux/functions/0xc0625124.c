@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_warn_bad_offload、__pskb_pull_tail 的调用。
+// 功能：软件补算 skb 校验和：当 skb 不属于已校验完成状态时，检查 GSO 与协议头，必要时线性化尾部或 pskb_expand_head 扩容，用 skb_checksum 计算校验和并写入 16 位字段，最后清除 CHECKSUM_PARTIAL 状态位。
 // 名称：skb_checksum_help
 // 地址：0xc0625124
 // 组件：Linux

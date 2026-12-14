@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：AmbientLightSetting::LeftOperator：返回上一级页面，从 Menu 取 "AmbientLight" 控件并 SetCurrentWidget 切换。
 // 名称：LeftOperator
 // 地址：0x13afc4
 // 组件：libdashclustoractivity.so

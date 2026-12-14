@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 8 写入 param_2 偏移 6 处的操作。
+// 功能：实现 png_read_update_info：设置、写入或发送数据；调用 FUN_00017596、FUN_00021c70，使用字符串 "png_read_update_info/png_start_read_image: du…"，并访问全局量 LAB_0001d172，根据条件分支处理。
 // 名称：png_read_update_info
 // 地址：0x1a4f6
 // 组件：libpng16.so.16.2.0

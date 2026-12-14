@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_WaitLIndirectReg_Ready、halbtcoutsrc_Write4Byte 的调用。
+// 功能：实现 halbtcoutsrc_ReadLIndirectReg：查询、读取或获取所需数据；调用 halbtcoutsrc_WaitLIndirectReg_Ready、halbtcoutsrc_Write4Byte、halbtcoutsrc_Read4Byte，根据条件分支处理，读写参数对象字段。
 // 名称：halbtcoutsrc_ReadLIndirectReg
 // 地址：0xaae42
 // 组件：8821cs.ko

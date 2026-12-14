@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、__aeabi_uldivmod 的调用。
+// 功能：按新旧时钟频率换算时间戳，并计算余数输出
 // 名称：FUN_00458230
 // 地址：0x458230
 // 组件：libaws-cpp-sdk-core.so

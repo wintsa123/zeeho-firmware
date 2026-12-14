@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MCUCOMModule::mcucom_get_power_on_passwd、QMessageLogger::debug 的调用。
+// 功能：PasswordUL::shutDown：关机通知；若 this+0x200（MCUCOMModule 实例）非空，记录 passwordul.cpp:0x147 日志 mcucom_tx_power_on_passwd shutdown，先 mcucom_get_power_on_passwd 取状态字段再经 mcucom_tx_power_on_passwd 下发（状态字节或 0x20）。
 // 名称：shutDown
 // 地址：0xdceac
 // 组件：libdashclustoractivity.so

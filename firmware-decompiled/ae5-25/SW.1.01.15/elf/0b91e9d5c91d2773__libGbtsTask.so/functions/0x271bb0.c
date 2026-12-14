@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CAUTO_FindInstance、MCB_FindProtocol 的调用。
+// 功能：实现 L2CAUTO_HandleL2ca：解析输入并执行相应处理流程；调用 L2CAUTO_FindInstance、MCB_FindProtocol、CsrPmemAlloc、memset、read_uint32，操作全局量 LAB_00271bd0、LAB_00271c76，按多分支选择处理路径，包含循环遍历。
 // 名称：L2CAUTO_HandleL2ca
 // 地址：0x271bb0
 // 组件：libGbtsTask.so

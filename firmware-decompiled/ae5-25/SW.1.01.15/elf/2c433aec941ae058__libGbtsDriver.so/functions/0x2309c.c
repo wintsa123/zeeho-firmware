@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：实现 __soUnLoad：查询、读取或获取所需数据；调用 driver_get_log_level、fprintf，使用字符串 "[GOC-D] ----------------goodocom driver soUnL…"，根据条件分支处理。
 // 名称：__soUnLoad
 // 地址：0x2309c
 // 组件：libGbtsDriver.so

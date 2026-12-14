@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取地址族 xfrm_state_afinfo 指针（family 范围校验后读全局数组）。
 // 名称：xfrm_state_get_afinfo
 // 地址：0xc06902cc
 // 组件：Linux

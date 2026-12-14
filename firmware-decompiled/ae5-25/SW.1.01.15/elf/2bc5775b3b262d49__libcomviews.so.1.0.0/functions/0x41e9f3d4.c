@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：std::__to_xstring：用 vsnprintf 类函数格式化到栈缓冲，超长时堆分配构造 std::string。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x41e9f3d4
 // 组件：libcomviews.so.1.0.0

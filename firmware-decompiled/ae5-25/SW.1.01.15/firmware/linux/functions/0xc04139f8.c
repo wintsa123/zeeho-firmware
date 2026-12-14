@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、apply_to_page_range 的调用。
+// 功能：修改内核内存页属性：校验范围位于模块可改区，调用 apply_to_page_range 更新 PTE 并刷新 TLB
 // 名称：change_memory_common
 // 地址：0xc04139f8
 // 组件：Linux

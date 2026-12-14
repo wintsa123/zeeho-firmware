@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：运行所有到期任务：断言调度器非空，调用 FUN_0056fd18 以传入时间界限和状态0执行调度器中满足时间条件的任务。
 // 名称：aws_task_scheduler_run_all
 // 地址：0x56fcd4
 // 组件：libaws-cpp-sdk-core.so

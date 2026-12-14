@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error、aws_h2err_from_aws_code 的调用。
+// 功能：读取线程最后错误码，转换成以 INTERNAL_ERROR 为协议码的 h2 错误结构
 // 名称：aws_h2err_from_last_error
 // 地址：0x43e460
 // 组件：libaws-cpp-sdk-core.so

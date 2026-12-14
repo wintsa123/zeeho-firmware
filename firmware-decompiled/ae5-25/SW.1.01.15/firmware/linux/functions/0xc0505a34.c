@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：crypto_drop_spawn：若 spawn 已关联算法，在写锁下从 alg->cra_users 链表摘除该 spawn 并重置其链表项，释放派生关系。
 // 名称：crypto_drop_spawn
 // 地址：0xc0505a34
 // 组件：Linux

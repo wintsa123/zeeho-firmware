@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按下标从 array_list 取出元素并由 memcpy 复制到输出参数，越界报错误码 10。
 // 名称：FUN_0040c44c
 // 地址：0x40c44c
 // 组件：libaws-cpp-sdk-core.so

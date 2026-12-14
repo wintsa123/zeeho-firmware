@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 drawPath：处理相关业务逻辑；调用 QPaintEngineEx::drawPath、QPainterPath::isEmpty、qtVectorPathForPath，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：drawPath
 // 地址：0x41b7bcf4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_zalloc 的调用。
+// 功能：实现 BIO_lookup_ex：查询、读取或获取所需数据；调用 strlen、CRYPTO_zalloc、ERR_put_error、BIO_ADDR_new、BIO_ADDR_rawmake，使用字符串 "crypto/bio/b_addr.c"，并访问全局量 LAB_00078c0c，根据条件分支处理。
 // 名称：BIO_lookup_ex
 // 地址：0x78bd4
 // 组件：libcrypto.so.1.1

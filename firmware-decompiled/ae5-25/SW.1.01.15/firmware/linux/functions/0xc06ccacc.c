@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry 的调用。
+// 功能：删除 IPv6 协议 proc 条目：在 /proc/net 下删除 "sockstat6"、名称指针 DAT_c078b248 对应的条目(if_inet6)以及 "snmp6"。
 // 名称：ipv6_proc_exit_net
 // 地址：0xc06ccacc
 // 组件：Linux

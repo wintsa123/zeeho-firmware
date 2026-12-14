@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_hal_set_hwreg 的调用。
+// 功能：实现 HTOnAssocRsp：处理相关业务逻辑；调用 printk、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：HTOnAssocRsp
 // 地址：0x3f410
 // 组件：8821cs.ko

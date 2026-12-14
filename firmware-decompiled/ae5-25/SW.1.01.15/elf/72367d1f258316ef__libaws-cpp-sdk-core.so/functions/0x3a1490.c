@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2a0e。
+// 功能：从 CRT HttpRequest 回调捕获区（经 3a2a0e）取出请求上下文指针。
 // 名称：FUN_003a1490
 // 地址：0x3a1490
 // 组件：libaws-cpp-sdk-core.so

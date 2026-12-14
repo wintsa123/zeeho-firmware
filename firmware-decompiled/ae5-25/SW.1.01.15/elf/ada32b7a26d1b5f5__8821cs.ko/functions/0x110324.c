@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 ex_halbtc8821c2ant_power_on_setting：处理相关业务逻辑；调用 snprintf、printk、FUN_0010ca70、halbtc8821c2ant_table、FUN_0010b5b0，使用字符串 "[BTCoex], Execute %s !! "，按多分支选择处理路径，包含循环遍历。
 // 名称：ex_halbtc8821c2ant_power_on_setting
 // 地址：0x110324
 // 组件：8821cs.ko

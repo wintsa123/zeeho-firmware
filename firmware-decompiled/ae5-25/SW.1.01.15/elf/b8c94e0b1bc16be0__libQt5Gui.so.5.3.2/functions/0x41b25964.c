@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::QTextFormat、QTextFormat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41b22e20、QTextFormat::QTextFormat、QTextFormat::~QTextFormat、FUN_41b258dc、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b25964
 // 地址：0x41b25964
 // 组件：libQt5Gui.so.5.3.2

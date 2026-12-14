@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 GOACC_parallel_keyed：处理相关业务逻辑；调用 FUN_00019f2c、FUN_0002cf8c、coprocessor_movefromRt、FUN_0002cf24、FUN_0002cf70，使用字符串 "%s: mapnum=%llu, hostaddrs=%p, size=%p, kinds…"，并访问全局量 DAT_00042428，根据条件分支处理。
 // 名称：GOACC_parallel_keyed
 // 地址：0x2b8ec
 // 组件：libgomp.so.1.0.0

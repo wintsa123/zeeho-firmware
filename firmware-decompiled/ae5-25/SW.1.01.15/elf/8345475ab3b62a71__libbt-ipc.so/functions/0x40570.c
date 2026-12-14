@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、HAL_Console_SendBytes 的调用。
+// 功能：用户/AT 控制台打印函数：按 printf 格式格式化文本，既发送到 HAL 控制台又记录到调试日志。
 // 名称：UPRINT
 // 地址：0x40570
 // 组件：libbt-ipc.so

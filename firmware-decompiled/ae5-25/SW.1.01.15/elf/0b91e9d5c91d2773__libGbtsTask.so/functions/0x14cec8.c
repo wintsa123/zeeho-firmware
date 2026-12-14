@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrBtHiddStatusIndSend 的调用。
+// 功能：实现 CsrBtHiddCmUnregisterSdpUnregisteringHandler：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、CsrBtCmSdsUnRegisterExtReqSend、CsrBtHiddStatusIndSend、__android_log_print，使用字符串 "--->deactivating:0x%x,cleanUp:0x%x,prevError:…"，并访问全局量 LAB_0014cf50，根据条件分支处理。
 // 名称：CsrBtHiddCmUnregisterSdpUnregisteringHandler
 // 地址：0x14cec8
 // 组件：libGbtsTask.so

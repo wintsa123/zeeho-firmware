@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 OSSL_STORE_SEARCH_get0_bytes：查询、读取或获取所需数据；读写参数对象字段，返回处理结果。
 // 名称：OSSL_STORE_SEARCH_get0_bytes
 // 地址：0x15075c
 // 组件：libcrypto.so.1.1

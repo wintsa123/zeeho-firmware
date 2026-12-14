@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、_rtw_memcpy 的调用。
+// 功能：实现 rtw_get_wapi_ie：查询、读取或获取所需数据；调用 _rtw_memcmp、_rtw_memcpy，操作全局量 LAB_00024112，根据条件分支处理，包含循环遍历。
 // 名称：rtw_get_wapi_ie
 // 地址：0x240c2
 // 组件：8821cs.ko

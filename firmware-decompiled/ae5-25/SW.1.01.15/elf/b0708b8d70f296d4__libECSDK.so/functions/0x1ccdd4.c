@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ENGINE_get_destroy_function：清理、释放相关资源或注销对象；返回处理结果。
 // 名称：ENGINE_get_destroy_function
 // 地址：0x1ccdd4
 // 组件：libECSDK.so

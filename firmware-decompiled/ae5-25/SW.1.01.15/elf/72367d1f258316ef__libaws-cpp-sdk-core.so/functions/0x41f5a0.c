@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_eq、aws_http_message_get_request_method 的调用。
+// 功能：读取 HTTP 请求 signable 的属性：uri 属性返回请求路径，method 属性返回请求方法，其他属性名报错 0x22。
 // 名称：FUN_0041f5a0
 // 地址：0x41f5a0
 // 组件：libaws-cpp-sdk-core.so

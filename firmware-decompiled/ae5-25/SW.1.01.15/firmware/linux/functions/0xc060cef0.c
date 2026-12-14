@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ashmem 映射的 vm_ops->get_unmapped_area 包装，将调用直接转发到后备 shmem 文件对应的回调。
 // 名称：ashmem_vmfile_get_unmapped_area
 // 地址：0xc060cef0
 // 组件：Linux

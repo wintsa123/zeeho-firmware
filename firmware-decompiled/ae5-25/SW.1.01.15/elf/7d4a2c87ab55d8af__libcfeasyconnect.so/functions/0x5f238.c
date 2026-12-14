@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowRCWLight：输出带时间戳的 "===|viewShowRCWLight" 调试日志（基类默认空实现，用于显示 RCW 后碰撞预警灯）。
 // 名称：viewShowRCWLight
 // 地址：0x5f238
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xc 处的操作。
+// 功能：实现 tpbdaddr_copy_from_bd_addr：复制、移动或整理数据；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：tpbdaddr_copy_from_bd_addr
 // 地址：0x2598b8
 // 组件：libGbtsTask.so

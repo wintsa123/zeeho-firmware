@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_get_rf_reg 的调用。
+// 功能：实现 _iqk_rfsetting_8821c：处理相关业务逻辑；调用 odm_write_4byte、odm_get_rf_reg、odm_set_rf_reg，根据条件分支处理，读写参数对象字段。
 // 名称：_iqk_rfsetting_8821c
 // 地址：0xfc450
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free 的调用。
+// 功能：实现 PROFESSION_INFO_set0_professionOIDs：设置、写入或发送数据；调用 OPENSSL_sk_pop_free，读写参数对象字段。
 // 名称：PROFESSION_INFO_set0_professionOIDs
 // 地址：0x167ad0
 // 组件：libcrypto.so.1.1

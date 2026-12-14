@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读取进程 CPU interval timer 的当前值与间隔，按 virtual/prof 类型汇总线程组 CPU 时间与定时器状态
 // 名称：get_cpu_itimer
 // 地址：0xc0445718
 // 组件：Linux

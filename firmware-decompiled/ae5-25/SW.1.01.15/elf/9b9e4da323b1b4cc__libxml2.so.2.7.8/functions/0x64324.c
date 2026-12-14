@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 xmlXPtrLocationSetDel：设置、写入或发送数据；根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlXPtrLocationSetDel
 // 地址：0x64324
 // 组件：libxml2.so.2.7.8

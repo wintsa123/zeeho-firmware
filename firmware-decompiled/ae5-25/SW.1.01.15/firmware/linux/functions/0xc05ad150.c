@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、kfree 的调用。
+// 功能：销毁 MTD 映射对象：module_put 释放底层映射驱动模块引用后 kfree 映射结构。
 // 名称：map_destroy
 // 地址：0xc05ad150
 // 组件：Linux

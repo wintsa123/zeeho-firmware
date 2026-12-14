@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：释放 QSharedPointer<SetupDeviceInfo> 包装数组：递减控制块引用并释放 8 字节包装。
 // 名称：FUN_41e9fcc8
 // 地址：0x41e9fcc8
 // 组件：libcomviews.so.1.0.0

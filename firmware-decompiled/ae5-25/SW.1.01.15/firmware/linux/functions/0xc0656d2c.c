@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_local_error、sock_wmalloc 的调用。
+// 功能：把页数据以 zerocopy 方式追加到 IP 发送队列：按 MTU 拆分页面片段，构造/填充 skb，设置线性区与页面 frags，超限返回错误。
 // 名称：ip_append_page
 // 地址：0xc0656d2c
 // 组件：Linux

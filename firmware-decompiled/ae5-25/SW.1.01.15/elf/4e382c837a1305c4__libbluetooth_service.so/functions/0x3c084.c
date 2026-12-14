@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。
+// 功能：实现 BTAudioCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTAudioCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BTUTF8CharCheck::getInstance、DataMemoryBarrier，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT_0006ba34，根据条件分支处理。
 // 名称：BTAudioCbk
 // 地址：0x3c084
 // 组件：libbluetooth_service.so

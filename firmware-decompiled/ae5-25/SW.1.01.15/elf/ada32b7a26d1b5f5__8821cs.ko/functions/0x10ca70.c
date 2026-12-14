@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、printk、FUN_0010bde0、calibrating、rtw_mdelay_os，使用字符串 "[BTCoex], (Before Ant Setup) 0xcb4 = 0x%x, 0x…"，并访问全局量 LAB_0010cb5c，按多分支选择处理路径。
 // 名称：FUN_0010ca70
 // 地址：0x10ca70
 // 组件：8821cs.ko

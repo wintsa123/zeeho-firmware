@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_is_valid 的调用。
+// 功能：移动哈希表内部状态：断言源、目标非空且不同、源状态有效、目标当前为空，然后把源的状态指针转移到目标并将源清零，最后校验目标有效。
 // 名称：aws_hash_table_move
 // 地址：0x566608
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4159f700、FUN_4159fa20。
+// 功能：实现 metaObjectForType：处理相关业务逻辑；调用 QMetaType::metaObjectForType、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae、FUN_4159f6cc，根据条件分支处理，返回处理结果。
 // 名称：metaObjectForType
 // 地址：0x415a0950
 // 组件：libQt5Core.so.5.3.2

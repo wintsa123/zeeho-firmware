@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_is_ulp_link_authenticated、dm_sm_is_ulp_keys_secure_connection 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dm_sm_is_ulp_link_authenticated、dm_sm_is_ulp_keys_secure_connection、__stack_chk_fail，根据条件分支处理。
 // 名称：FUN_00268a74
 // 地址：0x268a74
 // 组件：libGbtsTask.so

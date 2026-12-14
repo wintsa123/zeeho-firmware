@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、fwrite 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 VideoSessionStopWorkItem::run、Autolock::Autolock、fwrite、fputc、operator_new，使用字符串 "open wif service success"，根据条件分支处理，返回处理结果。
 // 名称：run
 // 地址：0x54e08
 // 组件：libECSink.so

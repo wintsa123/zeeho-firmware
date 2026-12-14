@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：释放 shmem 的 swap 项：从 radix 树删除指定索引的 swap entry，若匹配则 free_swap_and_cache。
 // 名称：shmem_free_swap
 // 地址：0xc047076c
 // 组件：Linux

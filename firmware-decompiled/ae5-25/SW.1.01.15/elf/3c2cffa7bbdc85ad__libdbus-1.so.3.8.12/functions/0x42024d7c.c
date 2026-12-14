@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_realloc 的调用。
+// 功能：实现 dbus_message_allocate_data_slot：初始化、分配或创建对象并建立所需关联；调用 FUN_42029ca0、FUN_42029b98、dbus_realloc，操作全局量 LAB_4202b7f6、LAB_4202b7dc，根据条件分支处理，包含循环遍历。
 // 名称：dbus_message_allocate_data_slot
 // 地址：0x42024d7c
 // 组件：libdbus-1.so.3.8.12

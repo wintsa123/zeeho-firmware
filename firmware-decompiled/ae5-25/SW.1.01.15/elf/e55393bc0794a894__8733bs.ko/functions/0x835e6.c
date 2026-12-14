@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、rtw_set_country 的调用。
+// 功能：实现 rtw_android_set_country：设置、写入或发送数据；调用 strlen、rtw_set_country，操作全局量 PTR_s_COUNTRY_00178ea4，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_android_set_country
 // 地址：0x835e6
 // 组件：8733bs.ko

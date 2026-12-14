@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在握手输出 stuffer 写入 4 字节消息头占位并记录头起始位置
 // 名称：FUN_004ab078
 // 地址：0x4ab078
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString 的调用。
+// 功能：KeyDelegate::keyReleaseEvent(QKeyEvent*)：按键释放事件；取 QKeyEvent 的 key 字段(param_1+0x18)，拼日志 keyprelease:<key>，调用 pre_button_click(this,key) 取预处理结果，若 this[0xbc]==0 则调用 do_button_click(this,key,iVar2) 处理点击。
 // 名称：keyReleaseEvent
 // 地址：0xdffa0
 // 组件：libdashclustoractivity.so

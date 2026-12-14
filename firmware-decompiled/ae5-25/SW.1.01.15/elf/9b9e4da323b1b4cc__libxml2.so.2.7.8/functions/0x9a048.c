@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegFreeExecCtxt 的调用。
+// 功能：实现 xmlRelaxNGFreeValidCtxt：清理、释放相关资源或注销对象；调用 FUN_00092330、FUN_000936b4、FUN_0009200a、xmlRegFreeExecCtxt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlRelaxNGFreeValidCtxt
 // 地址：0x9a048
 // 组件：libxml2.so.2.7.8

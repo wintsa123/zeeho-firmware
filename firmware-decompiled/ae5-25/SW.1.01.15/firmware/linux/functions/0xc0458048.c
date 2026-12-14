@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：在指定 cgroup_root 下取 css_set 对应的 cgroup：若是 init_css_set 直接取 root->cgrp，否则遍历 cset->cgrp_links 匹配 c->root，找不到即触发 BUG 桩。
 // 名称：cset_cgroup_from_root
 // 地址：0xc0458048
 // 组件：Linux

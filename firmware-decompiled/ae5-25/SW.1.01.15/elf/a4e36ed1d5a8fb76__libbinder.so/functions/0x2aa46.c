@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 android::Parcel::Blob::clear，读写参数对象字段，返回处理结果。
 // 名称：clear
 // 地址：0x2aa46
 // 组件：libbinder.so

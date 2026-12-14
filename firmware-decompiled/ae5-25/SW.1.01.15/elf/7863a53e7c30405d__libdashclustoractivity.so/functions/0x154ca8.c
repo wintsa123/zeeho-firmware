@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor、QString::QString 的调用。
+// 功能：Wi-Fi 设备页删除设备状态样式：设置红/白前景色和字体并调用 MakeFont。
 // 名称：SetTitleStateDeleteDeviceStyle
 // 地址：0x154ca8
 // 组件：libdashclustoractivity.so

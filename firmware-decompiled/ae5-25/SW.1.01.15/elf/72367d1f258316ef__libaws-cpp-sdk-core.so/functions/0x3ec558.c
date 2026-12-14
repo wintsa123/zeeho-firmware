@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_array 的调用。
+// 功能：从字节数组构造可写 ByteBuf 视图：调用 aws_byte_buf_from_array，以指针和长度初始化 buffer 结构。
 // 名称：ByteBufFromArray
 // 地址：0x3ec558
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 will_become_orphaned_pgrp、__kill_pgrp_info 的调用。
+// 功能：检测进程组是否将孤立，若是且组内有进程处于停止状态或特定标志，向整个进程组发送 SIGHUP 与 SIGCONT。
 // 名称：kill_orphaned_pgrp
 // 地址：0xc041f6b0
 // 组件：Linux

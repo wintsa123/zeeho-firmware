@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的添加路径（tty_cdev_add），调用 cdev_alloc、cdev_add、kobject_put。
+// 功能：为 tty 驱动创建并添加字符设备：cdev_alloc 分配，填 owner/file_operations/driver，cdev_add 绑定 dev 和 count，失败 kobject_put
 // 名称：tty_cdev_add
 // 地址：0xc0551760
 // 组件：Linux

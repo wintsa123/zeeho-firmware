@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::toHtmlEscaped 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41ae827e、FUN_41b2c654、QString::indexOf、QString::toHtmlEscaped、QString::append，使用字符串 "font-family:"，并访问全局量 DAT_41bccce6，根据条件分支处理。
 // 名称：FUN_41b28fe8
 // 地址：0x41b28fe8
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou16 的调用。
+// 功能：设置 USB2 LPM L1 超时值（u16）并写入设备结构。
 // 名称：usb2_lpm_l1_timeout_store
 // 地址：0xc05c6b48
 // 组件：Linux

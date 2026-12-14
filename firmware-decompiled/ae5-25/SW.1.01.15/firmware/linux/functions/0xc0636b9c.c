@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_find 的调用。
+// 功能：在 skb 线性区定位嵌套 netlink 属性：先校验外层 nlattr 长度，再在外层负载内调用 nla_find 查找指定类型，返回相对 skb->data 的偏移，失败返回 0。
 // 名称：__skb_get_nlattr_nest
 // 地址：0xc0636b9c
 // 组件：Linux

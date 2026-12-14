@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、FilePlayer::onClientDied 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 spfileplayer::FileplayerNotifierDeathRecipient::binderDied、__android_log_print、FilePlayer::onClientDied，使用字符串 "FilePlayerServer"，读写参数对象字段，返回处理结果。
 // 名称：binderDied
 // 地址：0x2e46c
 // 组件：libfileplayer_service.so

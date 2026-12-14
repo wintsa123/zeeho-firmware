@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 0x14 处的操作。
+// 功能：标记响应发生客户端错误并记录错误类型到 this+0x14
 // 名称：SetClientErrorType
 // 地址：0x32be00
 // 组件：libaws-cpp-sdk-core.so

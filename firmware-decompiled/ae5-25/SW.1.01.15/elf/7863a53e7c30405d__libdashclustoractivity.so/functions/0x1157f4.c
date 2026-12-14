@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QHash<QByteArray, QWidget*(*)(QWidget*)>::duplicateNode：复制哈希节点，键字与函数指针字段直接拷贝，值数据指针增加引用计数。
 // 名称：duplicateNode
 // 地址：0x1157f4
 // 组件：libdashclustoractivity.so

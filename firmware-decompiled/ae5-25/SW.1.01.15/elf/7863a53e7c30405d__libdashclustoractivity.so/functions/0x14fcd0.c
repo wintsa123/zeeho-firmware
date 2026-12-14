@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：删除连接页部件：遍历部件列表记录类名，调用 QObject::deleteLater 并清空列表，同时输出日志。
 // 名称：DeleteWidget
 // 地址：0x14fcd0
 // 组件：libdashclustoractivity.so

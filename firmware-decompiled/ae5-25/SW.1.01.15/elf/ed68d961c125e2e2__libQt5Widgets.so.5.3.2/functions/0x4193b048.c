@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::doItemsLayout、QAbstractScrollArea::verticalScrollBar 的调用。
+// 功能：实现 doItemsLayout：处理相关业务逻辑；调用 QTableView::doItemsLayout、QAbstractItemView::doItemsLayout、QAbstractScrollArea::verticalScrollBar、QAbstractItemView::verticalScrollMode、FUN_4192bfd4，根据条件分支处理，返回处理结果。
 // 名称：doItemsLayout
 // 地址：0x4193b048
 // 组件：libQt5Widgets.so.5.3.2

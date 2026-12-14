@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_do_write、_IO_wdo_write 的调用。
+// 功能：实现 _IO_file_sync：执行同步、等待或加解锁操作；调用 _IO_do_write、_IO_wdo_write、FUN_41dbf290、coprocessor_movefromRt，操作全局量 LAB_41dbf84c、LAB_41dbf8b4，根据条件分支处理，读写参数对象字段。
 // 名称：_IO_file_sync
 // 地址：0x41dbf820
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、strlen 的调用。
+// 功能：填充邻居表信息消息：写入 ndtmsg（family、名称、阈值/GC/队列参数等）并追加 NDTA_NAME、NDTA_PARMS 等嵌套属性。
 // 名称：neightbl_fill_info.constprop.0
 // 地址：0xc0631a94
 // 组件：Linux

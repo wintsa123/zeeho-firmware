@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASN1_get_object 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、FUN_001dafe4、ASN1_get_object、FUN_001db120、BUF_MEM_grow_clean，使用字符串 "tasn_dec.c"，并访问全局量 LAB_001db646，根据条件分支处理。
 // 名称：FUN_001db4dc
 // 地址：0x1db4dc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::changeSlope：更新当前滤波器斜率，刷新斜率标签并重新应用滤波。
 // 名称：changeSlope
 // 地址：0x91cdc
 // 组件：libsetupviews.so.1.0.0

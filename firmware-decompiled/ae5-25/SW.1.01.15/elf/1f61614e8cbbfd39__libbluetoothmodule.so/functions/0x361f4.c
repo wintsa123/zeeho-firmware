@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：部分保持状态处理：先获取保持号码并以状态 0x106 更新，再获取进行中号码并以状态 0x104 更新；任一查询失败则打印对应错误。
 // 名称：handle
 // 地址：0x361f4
 // 组件：libbluetoothmodule.so

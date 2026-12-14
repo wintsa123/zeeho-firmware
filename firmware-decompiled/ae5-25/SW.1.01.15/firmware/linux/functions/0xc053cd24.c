@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：把新桶表挂到哈希表以启动重哈希：替换 tbl 指针并保存旧表，在 RCU/软中断临界区中完成切换与释放。
 // 名称：rhashtable_rehash_attach.constprop.0
 // 地址：0xc053cd24
 // 组件：Linux

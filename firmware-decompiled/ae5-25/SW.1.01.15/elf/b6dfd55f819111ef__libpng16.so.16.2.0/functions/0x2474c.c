@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_benign_errors、png_set_IHDR 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_set_benign_errors、png_set_IHDR、FUN_000236c4、png_set_gAMA_fixed、png_set_cHRM_fixed，使用字符串 "no color-map for color-mapped image"，并访问全局量 LAB_000248c0，根据条件分支处理。
 // 名称：FUN_0002474c
 // 地址：0x2474c
 // 组件：libpng16.so.16.2.0

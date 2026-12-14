@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetDispSpanMode 的调用。
+// 功能：实现 GetDispSpanMode：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDispSpanMode、MID_DISP_GetDispSpanMode，返回处理结果。
 // 名称：GetDispSpanMode
 // 地址：0x20690
 // 组件：libdisp_service.so

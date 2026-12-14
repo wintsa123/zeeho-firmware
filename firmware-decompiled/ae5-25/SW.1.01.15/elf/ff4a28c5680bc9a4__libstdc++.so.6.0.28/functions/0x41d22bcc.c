@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::path::_List::_List、status 的调用。
+// 功能：实现 weakly_canonical：处理相关业务逻辑；调用 std::filesystem::weakly_canonical、__cxx11::path::_List::_List、status、__cxx11::path::_List::begin、__cxx11::path::_List::end，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_41d22c44，根据条件分支处理。
 // 名称：weakly_canonical
 // 地址：0x41d22bcc
 // 组件：libstdc++.so.6.0.28

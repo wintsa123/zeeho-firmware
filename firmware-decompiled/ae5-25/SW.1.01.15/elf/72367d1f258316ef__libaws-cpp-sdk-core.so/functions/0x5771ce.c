@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：cJSON 分配包装：以 param_1 字节调用当前全局 malloc 钩子并返回结果
 // 名称：cJSON_malloc
 // 地址：0x5771ce
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_map_iterate、direct_map_destroy 的调用。
+// 功能：实现 dfb_font_manager_deinit：清理、释放相关资源或注销对象；调用 direct_map_iterate、direct_map_destroy、pthread_mutex_destroy，操作全局量 LAB_000476e8_1，读写参数对象字段，返回处理结果。
 // 名称：dfb_font_manager_deinit
 // 地址：0x47194
 // 组件：libdirectfb-1.6.so.0.3.0

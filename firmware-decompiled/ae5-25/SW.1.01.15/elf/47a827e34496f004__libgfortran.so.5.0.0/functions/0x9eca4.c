@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 expf、truncf 的调用。
+// 功能：实现 _gfortran_erfc_scaled_r4：处理相关业务逻辑；调用 expf、truncf，操作全局量 DAT_000b1a98、DAT_000b1b04，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_erfc_scaled_r4
 // 地址：0x9eca4
 // 组件：libgfortran.so.5.0.0

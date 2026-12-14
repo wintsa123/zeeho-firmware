@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_killable、ptrace_may_access 的调用。
+// 功能：proc_pid_personality：输出 /proc/pid/personality；加 task->sighand->siglock 后 ptrace_may_access(task,10) 检查，通过则 seq_printf("%08x\n", task->personality) 打印 personality 值，否则返回 -1。
 // 名称：proc_pid_personality
 // 地址：0xc04c5b40
 // 组件：Linux

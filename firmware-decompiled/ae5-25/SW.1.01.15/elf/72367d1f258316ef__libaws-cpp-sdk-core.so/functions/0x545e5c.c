@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：释放 OpenSSL HMAC_CTX：检查 vtable 非空后清理上下文并归还分配器；入参 param_1，返回无返回值。
 // 名称：FUN_00545e5c
 // 地址：0x545e5c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：std::unique_lock<std::mutex>::unlock：校验持锁后解锁互斥量并清除 owns 标志。
 // 名称：unlock
 // 地址：0x35d14
 // 组件：libvehiclesignalmodule.so

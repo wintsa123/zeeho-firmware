@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：递归设置设备及其子设备的 memalloc_noio 标志，防止内存回收路径触发 I/O。
 // 名称：pm_runtime_set_memalloc_noio
 // 地址：0xc058a134
 // 组件：Linux

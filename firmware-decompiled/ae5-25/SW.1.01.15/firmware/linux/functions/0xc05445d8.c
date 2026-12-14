@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve、mmiocpy 的调用。
+// 功能：把数据写入 64 位对齐的 netlink 属性：调用 __nla_reserve 预留空间后用 mmiocpy 复制负载。
 // 名称：__nla_put_64bit
 // 地址：0xc05445d8
 // 组件：Linux

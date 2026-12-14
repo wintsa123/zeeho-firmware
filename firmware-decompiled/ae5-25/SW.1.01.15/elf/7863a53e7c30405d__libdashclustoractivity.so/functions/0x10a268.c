@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::CustomKeyFunctionSet：自定义按键功能分派；功能码 7 经 vtable+0x4f0(host,param_2) 处理，10 调用 slots_muteSound，15 经 this 虚表+0xcc 调用，20 按 param_2 调用 slots_cutSound 或 slots_addSound，其余发 sig_CustomSetting 与 sig_CustomKey 信号。
 // 名称：CustomKeyFunctionSet
 // 地址：0x10a268
 // 组件：libdashclustoractivity.so

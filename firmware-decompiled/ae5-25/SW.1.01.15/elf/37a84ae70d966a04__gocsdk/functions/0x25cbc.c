@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_to_str、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、addr_to_str、FUN_0001e62c、get_log_level、__android_log_print，使用字符串 "goc_app"，并访问全局量 LAB_00025ddc，根据条件分支处理。
 // 名称：FUN_00025cbc
 // 地址：0x25cbc
 // 组件：gocsdk

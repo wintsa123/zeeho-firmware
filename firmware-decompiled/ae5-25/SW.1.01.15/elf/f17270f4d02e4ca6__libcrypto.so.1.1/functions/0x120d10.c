@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_init、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 OBJ_NAME_remove：清理、释放相关资源或注销对象；调用 OBJ_NAME_init、CRYPTO_THREAD_write_lock、OPENSSL_LH_delete、OPENSSL_sk_num、OPENSSL_sk_value，操作全局量 DAT_001de194、DAT_001de190，根据条件分支处理，返回处理结果。
 // 名称：OBJ_NAME_remove
 // 地址：0x120d10
 // 组件：libcrypto.so.1.1

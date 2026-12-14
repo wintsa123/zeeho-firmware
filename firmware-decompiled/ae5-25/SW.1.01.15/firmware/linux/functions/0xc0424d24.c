@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__sigqueue_free_part_0 的调用。
+// 功能：从 sigqueue 链取出指定信号：找到首个匹配节点并摘除、复制 siginfo 到输出、清除 pending 位图，并释放非保留节点。
 // 名称：collect_signal
 // 地址：0xc0424d24
 // 组件：Linux

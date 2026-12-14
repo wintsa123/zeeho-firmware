@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_clone 的调用。
+// 功能：把源 std::function 的 _Any_data 中 NoopTelemetryProvider::CreateProvider 的 lambda#2 拷贝到目标 _Any_data：分别访问源槽（_M_access<lambda>）与目标槽，在目标槽以 placement new（operator new(1,槽地址)）拷贝构造闭包，供 std::function 拷贝构造使用。
 // 名称：_M_clone
 // 地址：0x3d09bc
 // 组件：libaws-cpp-sdk-core.so

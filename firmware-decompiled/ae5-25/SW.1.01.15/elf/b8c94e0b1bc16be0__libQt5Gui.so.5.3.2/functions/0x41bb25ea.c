@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 firstRow、rowSpan 的调用。
+// 功能：实现 lastRow：处理相关业务逻辑；调用 QGridLayoutItem::lastRow、firstRow、rowSpan，返回处理结果。
 // 名称：lastRow
 // 地址：0x41bb25ea
 // 组件：libQt5Gui.so.5.3.2

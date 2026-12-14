@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrcasecmp、xmlListFront 的调用。
+// 功能：实现 xmlTextWriterStartPI：初始化、分配或创建对象并建立所需关联；调用 xmlStrcasecmp、xmlListFront、xmlLinkGetData、xmlTextWriterEndAttribute、FUN_0009dac0，使用字符串 "xmlTextWriterStartPI : target name [Xx][Mm][L…"，并访问全局量 DAT_000a97db，按多分支选择处理路径。
 // 名称：xmlTextWriterStartPI
 // 地址：0x9e704
 // 组件：libxml2.so.2.7.8

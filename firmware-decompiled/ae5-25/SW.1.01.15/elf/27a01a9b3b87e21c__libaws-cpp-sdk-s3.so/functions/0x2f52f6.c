@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：实现 _M_construct_node<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>：处理相关业务逻辑；调用 std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>、operator_new、_M_get_Node_allocator、_M_valptr。
 // 名称：_M_construct_node<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x2f52f6
 // 组件：libaws-cpp-sdk-s3.so

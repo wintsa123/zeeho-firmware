@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageBox、QWidget::setAttribute 的调用。
+// 功能：实现 about：处理相关业务逻辑；调用 QMessageBox::about、operator_new、QMessageBox、QWidget::setAttribute、QWidget::windowIcon，返回处理结果。
 // 名称：about
 // 地址：0x4191a458
 // 组件：libQt5Widgets.so.5.3.2

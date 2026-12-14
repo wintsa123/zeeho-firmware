@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 4 处的函数指针间接调用。
+// 功能：实现 positionChanged：处理相关业务逻辑；调用 playback::ClientPlayer::positionChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：positionChanged
 // 地址：0x15188
 // 组件：libplayback.so

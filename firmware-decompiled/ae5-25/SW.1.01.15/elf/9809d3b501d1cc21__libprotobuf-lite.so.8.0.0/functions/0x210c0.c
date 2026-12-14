@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit 的调用。
+// 功能：实现 ParsePartialFromBoundedZeroCopyStream：解析输入并执行相应处理流程；调用 google::protobuf::MessageLite::ParsePartialFromBoundedZeroCopyStream、io::CodedInputStream::Refresh、io::CodedInputStream::PushLimit、ParsePartialFromCodedStream、io::CodedInputStream::~CodedInputStream，…
 // 名称：ParsePartialFromBoundedZeroCopyStream
 // 地址：0x210c0
 // 组件：libprotobuf-lite.so.8.0.0

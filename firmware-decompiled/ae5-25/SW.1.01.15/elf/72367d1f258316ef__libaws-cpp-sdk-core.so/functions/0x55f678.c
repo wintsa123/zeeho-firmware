@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：向字节缓冲区追加游标内容并同步更新游标：追加成功后根据已写入量前移游标指针，失败返回错误。
 // 名称：aws_byte_buf_append_and_update
 // 地址：0x55f678
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_length_error、_M_mutate 的调用。
+// 功能：实现 _M_replace：处理相关业务逻辑；调用 std::__cxx11::string::_M_replace、__throw_length_error、_M_mutate、memmove、memcpy，使用字符串 "basic_string::_M_replace"，并访问全局量 LAB_0023b95e，根据条件分支处理。
 // 名称：_M_replace
 // 地址：0x23b8e0
 // 组件：libECSDK.so

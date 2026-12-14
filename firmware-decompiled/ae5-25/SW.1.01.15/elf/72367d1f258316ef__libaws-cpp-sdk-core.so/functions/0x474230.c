@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_prefix_to_rsa_sig、aws_byte_buf_init 的调用。
+// 功能：为 RSA 签名拼装 DigestInfo 前缀并调用 0x474064 完成 PKCS#11 签名
 // 名称：FUN_00474230
 // 地址：0x474230
 // 组件：libaws-cpp-sdk-core.so

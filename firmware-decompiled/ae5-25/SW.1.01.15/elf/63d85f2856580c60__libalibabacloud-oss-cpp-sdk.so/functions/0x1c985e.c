@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c954a、FUN_001c9838、FUN_001c98d8、FUN_001c713e、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_001c98a8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001c985e
 // 地址：0x1c985e
 // 组件：libalibabacloud-oss-cpp-sdk.so

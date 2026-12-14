@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_sendreq_new、OCSP_sendreq_nbio 的调用。
+// 功能：实现 OCSP_sendreq_bio：处理相关业务逻辑；调用 OCSP_sendreq_new、OCSP_sendreq_nbio、OCSP_REQ_CTX_free、BIO_test_flags，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：OCSP_sendreq_bio
 // 地址：0x12365c
 // 组件：libcrypto.so.1.1

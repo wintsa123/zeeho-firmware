@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：注册 watchdog 设备节点：分配 watchdog_core_data，初始化锁与定时器，优先注册 misc 设备或回退 cdev，创建 /dev/watchdog%d 并启动首次延迟喂狗。
 // 名称：watchdog_dev_register
 // 地址：0xc05f0300
 // 组件：Linux

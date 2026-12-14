@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reqsk_queue_drop、HintPreloadData 的调用。
+// 功能：半连接请求错误处理：按限速与 SYN 重传状态决定通知监听方或放弃请求；必要时从 request 队列摘除并释放 reqsk 及其内存。
 // 名称：tcp_req_err
 // 地址：0xc066b9c8
 // 组件：Linux

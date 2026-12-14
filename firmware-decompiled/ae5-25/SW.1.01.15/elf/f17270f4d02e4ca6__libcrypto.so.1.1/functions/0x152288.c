@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TS_X509_ALGOR_print_bio、BIO_printf 的调用。
+// 功能：实现 TS_MSG_IMPRINT_print_bio：输出日志或调试信息；调用 TS_X509_ALGOR_print_bio、BIO_printf、ASN1_STRING_get0_data、ASN1_STRING_length、BIO_dump_indent，使用字符串 "Message data: "，返回处理结果。
 // 名称：TS_MSG_IMPRINT_print_bio
 // 地址：0x152288
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、cmd_write 的调用。
+// 功能：实现 BTSrv_setScanMode：解析输入并执行相应处理流程；调用 snprintf、cmd_write、pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，使用字符串 "%d"，并访问全局量 DAT_00048fc4，根据条件分支处理。
 // 名称：BTSrv_setScanMode
 // 地址：0x1dc60
 // 组件：libbt-ipc.so

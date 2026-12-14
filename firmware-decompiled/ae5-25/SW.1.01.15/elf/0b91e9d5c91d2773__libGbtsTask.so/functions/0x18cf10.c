@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdGetServiceRecordHandleIndex、CsrBtSdSendUnregisterServiceRecordCfm 的调用。
+// 功能：实现 CsrBtSdUnregisterServiceRecordReqIdleState：清理、释放相关资源或注销对象；调用 CsrBtSdGetServiceRecordHandleIndex、CsrBtSdSendUnregisterServiceRecordCfm、CsrBtSdUtilGo2Idle、CsrBtCmSdsUnRegisterExtReqSend、ap_is_log_enable，使用字符串 "Changing mainInst->appState state from %d to ……
 // 名称：CsrBtSdUnregisterServiceRecordReqIdleState
 // 地址：0x18cf10
 // 组件：libGbtsTask.so

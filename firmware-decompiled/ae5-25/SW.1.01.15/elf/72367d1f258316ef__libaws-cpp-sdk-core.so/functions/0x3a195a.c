@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1944、FUN_00384574。
+// 功能：EndpointParameter 拷贝/赋值辅助：由 38452c 侧取源对象并构造到目标。
 // 名称：FUN_003a195a
 // 地址：0x3a195a
 // 组件：libaws-cpp-sdk-core.so

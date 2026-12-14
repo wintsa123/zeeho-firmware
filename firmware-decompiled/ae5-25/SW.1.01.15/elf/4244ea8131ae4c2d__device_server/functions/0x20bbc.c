@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_utils::MessageQueue::start、pthread_create 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 service_utils::MessageQueue::start、pthread_create、__assert_fail、usb::UsbDetector::start，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00020bbc
 // 地址：0x20bbc
 // 组件：device_server

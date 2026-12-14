@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std:…：清理、释放相关资源或注销对象；调用 std::allocator<std::__cxx11::string > > >, std::__cxx11::string >、std::allocator<std::__cxx11::string>>>,std::__cxx11::string>、std::vecto…
 // 名称：_Destroy<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string>
 // 地址：0x1f3bda
 // 组件：libalibabacloud-oss-cpp-sdk.so

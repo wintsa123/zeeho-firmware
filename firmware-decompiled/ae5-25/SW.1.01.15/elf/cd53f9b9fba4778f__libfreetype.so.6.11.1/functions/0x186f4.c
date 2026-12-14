@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 FT_MulDiv_No_Round：处理相关业务逻辑；调用 FUN_00050500、CARRY4、FUN_000183b8，根据条件分支处理，返回处理结果。
 // 名称：FT_MulDiv_No_Round
 // 地址：0x186f4
 // 组件：libfreetype.so.6.11.1

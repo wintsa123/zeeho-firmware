@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtCml2caConnectAcceptReq_struct 的调用。
+// 功能：实现 CsrBtAvOpenResHandler：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、CsrBtCml2caConnectAcceptReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail、FUN_001668ac，操作全局量 DAT_00000004，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvOpenResHandler
 // 地址：0x168adc
 // 组件：libGbtsTask.so

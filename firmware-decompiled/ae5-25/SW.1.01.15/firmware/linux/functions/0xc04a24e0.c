@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：尝试获取 inode 引用：读 i_state，若未处于 I_FREEING/I_WILL_FREE 则原子加一，成功返回 inode，否则返回 NULL。
 // 名称：igrab
 // 地址：0xc04a24e0
 // 组件：Linux

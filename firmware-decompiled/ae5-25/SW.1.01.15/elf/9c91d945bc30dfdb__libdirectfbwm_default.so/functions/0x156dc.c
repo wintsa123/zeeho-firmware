@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_reconfig、direct_messages_derror 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_surface_reconfig、direct_messages_derror、surface、SBORROW4、FUN_000140b0，使用字符串 "WM/Default: Could not resize surface (%dx%d -…"，并访问全局量 LAB_00015928，根据条件分支处理。
 // 名称：FUN_000156dc
 // 地址：0x156dc
 // 组件：libdirectfbwm_default.so

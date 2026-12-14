@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（__rtc_set_alarm），调用 rtc_valid_tm、rtc_tm_to_time64、__rtc_read_time。
+// 功能：RTC 底层设闹钟：校验闹钟时间合法并读取当前 RTC 时间，确保闹钟时间晚于当前时间（否则返回 -ETIME），再调用驱动 set_alarm 回调写入硬件。
 // 名称：__rtc_set_alarm
 // 地址：0xc05e9d88
 // 组件：Linux

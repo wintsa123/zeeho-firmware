@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::VectorImpl、Parcel::Parcel 的调用。
+// 功能：实现 listServices：处理相关业务逻辑；调用 android::BpServiceManager::listServices、android::VectorImpl::VectorImpl、Parcel::Parcel、IServiceManager::getInterfaceDescriptor、Parcel::writeInterfaceToken，操作全局量 PTR__Vector_00044b98，根据条件分支处理，包含循环遍历。
 // 名称：listServices
 // 地址：0x2dd00
 // 组件：libbinder.so

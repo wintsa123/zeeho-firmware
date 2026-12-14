@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x1ad。
+// 功能：计算凭据提供者重试错误类型：默认按 HTTP 状态码区间给类型（400–499 返回 3，其余返回 2），错误码属于可重试集合时置 0，状态码 0x1ad（429）特判为 1。
 // 名称：aws_credentials_provider_compute_retry_error_type
 // 地址：0x41e3f6
 // 组件：libaws-cpp-sdk-core.so

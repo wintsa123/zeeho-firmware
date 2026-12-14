@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cfg80211_mlme_assoc 的调用。
+// 功能：实现 nl80211_associate：处理相关业务逻辑；调用 memset、FUN_0001e018、FUN_00020a28、mutex_lock、cfg80211_mlme_assoc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：nl80211_associate
 // 地址：0x21010
 // 组件：cfg80211.ko

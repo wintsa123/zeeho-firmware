@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 png_warning：输出日志或调试信息；调用 fprintf、fputc，使用字符串 "libpng warning: %s"，并访问全局量 LAB_42057aa2，根据条件分支处理。
 // 名称：png_warning
 // 地址：0x42057a94
 // 组件：libpng16.so.16.37.0

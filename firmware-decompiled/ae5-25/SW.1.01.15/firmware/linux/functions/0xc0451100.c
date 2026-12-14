@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__task_pid_nr_ns 的调用。
+// 功能：处理线程退出时的 robust futex：若 futex 值 owner 为当前 tid，则 CAS 将 owner 清为零并置 OWNER_DIED/WAITERS 位，按需唤醒一个等待者。
 // 名称：handle_futex_death.part.0
 // 地址：0xc0451100
 // 组件：Linux

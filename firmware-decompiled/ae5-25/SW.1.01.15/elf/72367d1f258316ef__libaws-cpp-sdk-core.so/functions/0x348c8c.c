@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple 索引 0 const 访问器（DocumentView*）：经 _M_head 返回只读 DocumentView* 成员地址。
 // 名称：__get_helper<0u,Aws::Utils::DocumentView*,Aws::ArrayDeleter<Aws::Utils::DocumentView>>
 // 地址：0x348c8c
 // 组件：libaws-cpp-sdk-core.so

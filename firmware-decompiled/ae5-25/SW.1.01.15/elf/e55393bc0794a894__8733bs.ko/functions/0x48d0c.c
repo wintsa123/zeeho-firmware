@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、printk 的调用。
+// 功能：实现 dump_country_chplan：输出日志或调试信息；调用 sprintf、printk、seq_printf，使用字符串 "0x%02X"，并访问全局量 LAB_00048e24，根据条件分支处理。
 // 名称：dump_country_chplan
 // 地址：0x48d0c
 // 组件：8733bs.ko

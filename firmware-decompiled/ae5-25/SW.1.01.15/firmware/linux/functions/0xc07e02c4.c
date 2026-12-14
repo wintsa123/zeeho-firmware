@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：记录一段需要后期重映射的连续 DMA 内存：把 param_1(base) 与 param_2(size) 追加到全局记录表 &DAT_c07f8004，索引由全局计数 DAT_c07f8000 递增，供 dma_contiguous_remap 建立早期页表映射。
 // 名称：dma_contiguous_early_fixup
 // 地址：0xc07e02c4
 // 组件：Linux

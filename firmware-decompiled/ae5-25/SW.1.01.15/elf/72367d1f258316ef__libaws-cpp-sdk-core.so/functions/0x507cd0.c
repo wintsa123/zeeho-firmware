@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECC 椭圆曲线运算：用 ECC 私钥和对端公钥派生共享密钥；先检查 param_2、param_1 是否为空；主要调用 EVP_PKEY_get1_EC_KEY、EVP_PKEY_CTX_new、EVP_PKEY_derive_init、EVP_PKEY_derive_set_peer；返回计算结果或状态码。
 // 名称：FUN_00507cd0
 // 地址：0x507cd0
 // 组件：libaws-cpp-sdk-core.so

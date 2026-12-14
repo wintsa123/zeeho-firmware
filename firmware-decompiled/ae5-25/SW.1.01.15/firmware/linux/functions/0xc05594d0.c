@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_buffer_space_avail 的调用。
+// 功能：查询 pty 可写空间：若 pty 已停止返回 0，否则返回对端 tty_buffer_space_avail 的剩余空间
 // 名称：pty_write_room
 // 地址：0xc05594d0
 // 组件：Linux

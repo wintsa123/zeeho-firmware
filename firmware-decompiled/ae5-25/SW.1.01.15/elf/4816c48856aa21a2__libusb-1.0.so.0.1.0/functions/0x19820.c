@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 pthread_mutex_lock、__assert_fail、FUN_0001b354、pthread_mutex_unlock，使用字符串 "init_count != 0"，并访问全局量 DAT_0003024c，根据条件分支处理。
 // 名称：FUN_00019820
 // 地址：0x19820
 // 组件：libusb-1.0.so.0.1.0

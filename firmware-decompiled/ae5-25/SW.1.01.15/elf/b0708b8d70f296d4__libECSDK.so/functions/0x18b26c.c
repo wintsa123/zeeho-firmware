@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TokenPos::FindAttrib、UnescapeText_abi_cxx11_ 的调用。
+// 功能：实现 GetNthAttrib：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::GetNthAttrib、TokenPos::FindAttrib、UnescapeText_abi_cxx11_、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GetNthAttrib
 // 地址：0x18b26c
 // 组件：libECSDK.so

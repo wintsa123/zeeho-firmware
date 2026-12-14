@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 syslog 的 SYSLOG_ACTION_READ_ALL：分配临时缓冲，关中断遍历环形缓冲用 msg_print_text 格式化，再 arm_copy_to_user 拷贝给用户并释放缓冲。
 // 名称：syslog_print_all
 // 地址：0xc043c9f4
 // 组件：Linux

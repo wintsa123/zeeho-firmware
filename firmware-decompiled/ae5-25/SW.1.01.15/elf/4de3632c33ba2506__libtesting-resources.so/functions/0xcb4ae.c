@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 list<pair<char,const char*>> 结点中存储的 pair 值指针。
 // 名称：_M_valptr
 // 地址：0xcb4ae
 // 组件：libtesting-resources.so

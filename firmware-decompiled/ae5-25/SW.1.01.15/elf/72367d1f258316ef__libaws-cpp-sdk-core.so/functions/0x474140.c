@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_array 的调用。
+// 功能：按摘要算法名返回 RSA DigestInfo 前缀字节序列
 // 名称：aws_get_prefix_to_rsa_sig
 // 地址：0x474140
 // 组件：libaws-cpp-sdk-core.so

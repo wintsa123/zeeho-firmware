@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：获取当前调用栈的文本表示（OsStackTraceGetter 实现）。
 // 名称：CurrentStackTrace[abi:cxx11]
 // 地址：0xb3b54
 // 组件：libtesting-resources.so

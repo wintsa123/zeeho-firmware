@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、msdos_format_name 的调用。
+// 功能：MSDOS 重命名入口：加锁、msdos_format_name 格式化新旧名称，调用 do_msdos_rename，解锁并 fat_flush_inodes。
 // 名称：msdos_rename
 // 地址：0xc04ddd30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、software_udf 的调用。
+// 功能：为文件页写入准备缓冲区：创建/映射页的 buffer_head，按 inode 块大小计算块号，对需要读取的块发起读并等待，必要时回退 __block_write_begin_int，失败时清零新缓冲区并返回错误
 // 名称：__block_write_begin_int
 // 地址：0xc04b10cc
 // 组件：Linux

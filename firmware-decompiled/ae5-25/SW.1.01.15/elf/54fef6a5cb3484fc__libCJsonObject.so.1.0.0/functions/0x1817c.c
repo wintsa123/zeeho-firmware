@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_replace、std::_Rb_tree_increment 的调用。
+// 功能：实现 Delete：清理、释放相关资源或注销对象；调用 neb::CJsonObject::Delete、std::__cxx11::string::_M_replace、FUN_00014ac8、std::_Rb_tree_increment、_M_erase_aux，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Delete
 // 地址：0x1817c
 // 组件：libCJsonObject.so.1.0.0

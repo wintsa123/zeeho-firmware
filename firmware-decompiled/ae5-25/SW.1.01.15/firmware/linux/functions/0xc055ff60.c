@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：注销 console 驱动：从 con_driver 列表中移除并排队 console_callback 完成解绑。
 // 名称：do_unregister_con_driver
 // 地址：0xc055ff60
 // 组件：Linux

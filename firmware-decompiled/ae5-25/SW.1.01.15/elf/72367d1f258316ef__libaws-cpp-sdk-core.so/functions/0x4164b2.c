@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_message_new_request 的调用。
+// 功能：构造并发送 ECS 凭证请求：创建 HTTP 请求、添加 host/token/Content-Type 等头、设置 URI 路径与 GET 方法，创建并激活 HTTP stream，失败时清理。
 // 名称：FUN_004164b2
 // 地址：0x4164b2
 // 组件：libaws-cpp-sdk-core.so

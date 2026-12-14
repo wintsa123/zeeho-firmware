@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、__assert_fail 的调用。
+// 功能：实现 rtnl_sfq_set_quantum：中止执行流程或报告断言失败；调用 rtnl_tc_data、fprintf、__assert_fail，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理。
 // 名称：rtnl_sfq_set_quantum
 // 地址：0x4778c
 // 组件：libnl-route-3.so.200.26.0

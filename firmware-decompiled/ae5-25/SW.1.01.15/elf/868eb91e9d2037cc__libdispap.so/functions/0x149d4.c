@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 DispSrv_GetCodecSize：检查条件或比较数据并返回判断结果；调用 dispctrl::SPDispControlImpl::DispSrv_GetCodecSize、__android_log_print，使用字符串 "SPDispControl"，根据条件分支处理，读写参数对象字段。
 // 名称：DispSrv_GetCodecSize
 // 地址：0x149d4
 // 组件：libdispap.so

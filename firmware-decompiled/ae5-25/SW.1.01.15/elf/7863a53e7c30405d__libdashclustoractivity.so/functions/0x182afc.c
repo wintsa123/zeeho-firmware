@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CaculateElectConsume、QMessageLogger::debug 的调用。
+// 功能：InstanceElecConsume::slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME：处理 MCU 瞬时电耗信号(非 0xffff 时)：换算后追加到 QList<QPoint>(this+8) 并写文件，超过 1000 点删除最旧，计数到 1000 时重建文件并重写全部缓存点。
 // 名称：slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME
 // 地址：0x182afc
 // 组件：libdashclustoractivity.so

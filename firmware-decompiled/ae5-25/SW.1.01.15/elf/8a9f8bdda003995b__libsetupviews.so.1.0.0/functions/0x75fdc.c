@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、WifiControl::getInstance 的调用。
+// 功能：SetupWifiName::getItemStr：拼接 "wlan0" 与 WifiControl::getWifiname 得到的名称，经 QMetaObject::tr 翻译后返回作为显示文本。
 // 名称：getItemStr
 // 地址：0x75fdc
 // 组件：libsetupviews.so.1.0.0

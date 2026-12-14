@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScoDisconnectReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtSppConnectedStateSppAudioReleaseReqHandler：清理、释放相关资源或注销对象；调用 CsrBtCmScoDisconnectReq_struct、CsrBtCmPutMessageDownstream、CsrAmAudioPathReleaseReq_struct、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppConnectedStateSppAudioReleaseReqHandler
 // 地址：0x181414
 // 组件：libGbtsTask.so

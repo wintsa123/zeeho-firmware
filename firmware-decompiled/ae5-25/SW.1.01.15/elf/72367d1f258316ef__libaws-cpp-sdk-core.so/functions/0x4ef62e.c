@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：关闭证书链验证中的时间检查回调；先检查 param_1、param_2 是否为空；主要调用 X509_STORE_CTX_set_verify_cb；失败返回 -1。
 // 名称：FUN_004ef62e
 // 地址：0x4ef62e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_to_jiffies_part_0 的调用。
+// 功能：由 fuse_attr_out 的 attr_valid 计算 inode 属性有效期的绝对 jiffies；全零超时返回 0。
 // 名称：attr_timeout
 // 地址：0xc04e1290
 // 组件：Linux

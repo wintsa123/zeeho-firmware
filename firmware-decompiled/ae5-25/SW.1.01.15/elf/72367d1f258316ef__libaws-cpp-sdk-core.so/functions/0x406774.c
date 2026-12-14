@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up、aws_mutex_clean_up 的调用。
+// 功能：销毁 S3 平台信息加载器：清理哈希表与互斥量、销毁实例类型字符串、释放系统环境并释放对象内存。
 // 名称：FUN_00406774
 // 地址：0x406774
 // 组件：libaws-cpp-sdk-core.so

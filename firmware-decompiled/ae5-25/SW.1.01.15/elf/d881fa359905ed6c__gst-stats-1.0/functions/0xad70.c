@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_slist_find_custom、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_slist_find_custom、printf、FUN_0000cbec、VectorUnsignedToFloat、puts，使用字符串 "Thread %p Statistics: "，并访问全局量 LAB_0000a9bc，根据条件分支处理。
 // 名称：FUN_0000ad70
 // 地址：0xad70
 // 组件：gst-stats-1.0

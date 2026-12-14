@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SysEvent::getPriData、NotifyManagerPrivate::notifyProcess 的调用。
+// 功能：处理通知系统事件：事件类型为 NotifyType 时取出事件优先数据中的 NotifyEventInfo 共享指针交 NotifyManagerPrivate::notifyProcess 处理，随后释放该参数。
 // 名称：customEvent
 // 地址：0x41fa57f4
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：用默认参数构造 Aws::Crt::Http::HttpRequest 并返回共享指针
 // 名称：MakeShared<Aws::Crt::Http::HttpRequest>
 // 地址：0x3216ba
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、cfcp_transmission_exit 的调用。
+// 功能：实现 cleanup_module：清理、释放相关资源或注销对象；调用 printk、cfcp_transmission_exit、unregister_cfcp_device、cfcp_uio_exit，使用字符串 "cfcp_module_exit"。
 // 名称：cleanup_module
 // 地址：0x12ddc
 // 组件：rcar-taurus-cfcp.ko

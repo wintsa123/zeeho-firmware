@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_create_dflt、rtnl_is_locked 的调用。
+// 功能：HTB 叶子类挂接子 qdisc：层级非零返回 -EINVAL；未指定时用 qdisc_create_dflt 建默认 pfifo，替换旧叶子、qdisc_reset 后 qdisc_tree_reduce_backlog 归还积压统计，并通过参数返回旧 qdisc。
 // 名称：htb_graft
 // 地址：0xc0642eb0
 // 组件：Linux

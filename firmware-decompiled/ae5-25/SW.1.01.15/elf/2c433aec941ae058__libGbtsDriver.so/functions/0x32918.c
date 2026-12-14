@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspTxMsgInitRead、CsrAbcspTxMsgLength 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspTxMsgInitRead、CsrAbcspTxMsgLength、FUN_000327a0、FUN_00032884、driver_get_module，操作全局量 LAB_00032a3e、LAB_00032a5e，根据条件分支处理，返回处理结果。
 // 名称：FUN_00032918
 // 地址：0x32918
 // 组件：libGbtsDriver.so

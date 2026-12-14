@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 diagnostics_relay_restart：处理相关业务逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_bool、FUN_0001fd60，使用字符串 "Restart"，根据条件分支处理，返回处理结果。
 // 名称：diagnostics_relay_restart
 // 地址：0x20050
 // 组件：libimobiledevice-1.0.so.6.0.1

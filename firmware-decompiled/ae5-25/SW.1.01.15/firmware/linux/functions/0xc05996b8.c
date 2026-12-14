@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_complete_request 的调用。
+// 功能：多队列 SCSI 请求完成回调，通知块层请求已完成。
 // 名称：scsi_mq_done
 // 地址：0xc05996b8
 // 组件：Linux

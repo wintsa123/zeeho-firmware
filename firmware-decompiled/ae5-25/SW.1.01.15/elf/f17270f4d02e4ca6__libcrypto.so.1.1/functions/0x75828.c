@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ASN1_PCTX_get_oid_flags：查询、读取或获取所需数据；返回处理结果。
 // 名称：ASN1_PCTX_get_oid_flags
 // 地址：0x75828
 // 组件：libcrypto.so.1.1

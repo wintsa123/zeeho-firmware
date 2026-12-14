@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_iter_recurse、dbus_message_iter_next 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 dbus_message_iter_recurse、dbus_message_iter_next、dbus_message_iter_get_fixed_array、QByteArray::QByteArray，读写参数对象字段，返回处理结果。
 // 名称：FUN_0003828e
 // 地址：0x3828e
 // 组件：libQt5DBus.so.5.3.2

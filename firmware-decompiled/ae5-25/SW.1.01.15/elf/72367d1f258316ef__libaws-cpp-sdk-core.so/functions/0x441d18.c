@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：调整流窗口大小：按方向更新 32 位接收窗口或 64 位出站窗口，累加后超过 2^31-1 时返回 FLOW_CONTROL_ERROR（3），否则写回新值
 // 名称：aws_h2_stream_window_size_change
 // 地址：0x441d18
 // 组件：libaws-cpp-sdk-core.so

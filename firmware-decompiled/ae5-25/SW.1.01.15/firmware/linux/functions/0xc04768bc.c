@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ksize、__kmalloc_track_caller 的调用。
+// 功能：重新分配 kmalloc 内存但不释放旧块（__krealloc）：分配新块并复制原内容。
 // 名称：__krealloc
 // 地址：0xc04768bc
 // 组件：Linux

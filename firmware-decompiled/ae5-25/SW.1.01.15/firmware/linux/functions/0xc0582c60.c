@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析并写入 unsigned long 设备属性：simple_strtoul 转换字符串，非法输入返回 -EINVAL。
 // 名称：device_store_ulong
 // 地址：0xc0582c60
 // 组件：Linux

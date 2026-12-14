@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_mq_update_nr_requests），调用 blk_mq_tag_update_depth。
+// 功能：调整队列最大请求数：遍历所有 hctx 调用 blk_mq_tag_update_depth 调整标签深度，失败时回滚已修改项并返回错误码。
 // 名称：blk_mq_update_nr_requests
 // 地址：0xc0522808
 // 组件：Linux

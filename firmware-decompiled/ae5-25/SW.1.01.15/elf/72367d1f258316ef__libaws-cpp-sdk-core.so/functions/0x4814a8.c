@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、s2n_free_stacktrace 的调用。
+// 功能：记录当前调用栈作为 TLS 错误来源的堆栈跟踪
 // 名称：s2n_calculate_stacktrace
 // 地址：0x4814a8
 // 组件：libaws-cpp-sdk-core.so

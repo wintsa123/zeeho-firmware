@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint8、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtAvrcpImagingClientUpstreamHandler：处理相关业务逻辑；调用 block、CsrCmnListSearchOffsetUint8、CsrPmemAlloc、CsrSchedMessagePut、ap_is_log_enable，操作全局量 UNK_00330000、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvrcpImagingClientUpstreamHandler
 // 地址：0x172974
 // 组件：libGbtsTask.so

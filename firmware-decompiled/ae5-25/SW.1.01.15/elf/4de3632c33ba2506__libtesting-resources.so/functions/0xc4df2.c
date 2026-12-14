@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：map<string,TypeParameterizedTestSuiteInfo>::_M_emplace_unique：先建节点再查唯一插入位置，重复则丢弃节点，成功则 _M_insert_node。
 // 名称：_M_emplace_unique<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>
 // 地址：0xc4df2
 // 组件：libtesting-resources.so

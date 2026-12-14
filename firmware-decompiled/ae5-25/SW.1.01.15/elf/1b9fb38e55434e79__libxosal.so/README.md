@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 209 · 未确认 50 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libxosal.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · Condition、\~Condition、wait。以下功能依据静态注释推断。
+共享库 · wait、signal。以下功能依据静态注释推断。
 
-- [0x13984](functions/0x13984.c) 构造 Condition 对象。
-- [0x139dc](functions/0x139dc.c) 析构 Condition 对象。
-- [0x139f0](functions/0x139f0.c) 调用 pthread\_cond\_wait 等待条件变量。
+- [0x13a10](functions/0x13a10.c) 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Condition::wait、clock\_gettime、\_\_errno\_location、LogPrint、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
+- [0x13ae8](functions/0x13ae8.c) 实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Condition::wait、clock\_gettime、\_\_errno\_location、LogPrint、failed，使用字符串 "&lt;3&gt;\[ xosal \]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。
+- [0x13bbc](functions/0x13bbc.c) 实现 signal：执行同步、等待或加解锁操作；调用 XOSAL::Condition::signal，操作全局量 LAB\_000135dc，返回处理结果。
 
 ## 调用线索
 

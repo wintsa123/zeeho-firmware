@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_key_request_rsp、sm_find_by_tbdaddr 的调用。
+// 功能：实现 dm_sm_handle_key_request_neg_rsp：解析输入并执行相应处理流程；调用 block、FUN_00264a68、sm_key_request_rsp、sm_find_by_tbdaddr、sm_acl_from_pairing，操作全局量 LAB_0026af76，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_key_request_neg_rsp
 // 地址：0x2651cc
 // 组件：libGbtsTask.so

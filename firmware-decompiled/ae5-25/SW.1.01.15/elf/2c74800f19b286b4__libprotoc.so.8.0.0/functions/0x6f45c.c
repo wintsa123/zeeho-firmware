@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、std::__throw_length_error 的调用。
+// 功能：实现 ModuleLevelDescriptorName<google::protobuf::Descriptor>：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::ModuleLevelDescriptorName<google::protobuf::Descriptor>、std::__cxx11::string::_M_construct<char_const*>、FUN_00068b90、operator_delete、memcpy…
 // 名称：ModuleLevelDescriptorName<google::protobuf::Descriptor>
 // 地址：0x6f45c
 // 组件：libprotoc.so.8.0.0

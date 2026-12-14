@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在 /proc/sysvipc/shm 中输出一个共享内存段记录：关中断读取字段后 seq_printf 打印 shmid、key、perms、size、cpid/lpid、nattch、uid/gid、atime/dtime/ctime。
 // 名称：sysvipc_shm_proc_show
 // 地址：0xc04fe17c
 // 组件：Linux

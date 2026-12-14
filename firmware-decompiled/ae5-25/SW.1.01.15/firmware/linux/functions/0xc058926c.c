@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出设备 PM QoS no_power_off 标志值。
 // 名称：pm_qos_no_power_off_show
 // 地址：0xc058926c
 // 组件：Linux

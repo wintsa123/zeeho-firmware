@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：实现 cfg80211_wireless_stats：处理相关业务逻辑；调用 software_udf、mutex_lock、mutex_unlock、__memzero，操作全局量 DAT_00038d60、DAT_00038d45，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_wireless_stats
 // 地址：0x2bbac
 // 组件：cfg80211.ko

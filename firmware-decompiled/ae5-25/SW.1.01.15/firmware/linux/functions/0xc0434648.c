@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock_part_0、calc_global_load_tick 的调用。
+// 功能：每时钟 tick 的调度入口：按 tick 状态调用 update_rq_clock 更新当前 rq 时钟，再调用当前任务调度类的 task_tick 回调，最后 calc_global_load_tick 累计全局负载统计。
 // 名称：scheduler_tick
 // 地址：0xc0434648
 // 组件：Linux

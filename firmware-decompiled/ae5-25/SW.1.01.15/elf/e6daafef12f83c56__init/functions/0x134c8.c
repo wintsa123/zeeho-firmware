@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 opendir、__errno_location、FUN_00017cdc、dirfd、readdir64，使用字符串 "/media/flash/nvm"，并访问全局量 LAB_00013558，根据条件分支处理。
 // 名称：FUN_000134c8
 // 地址：0x134c8
 // 组件：init

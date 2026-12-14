@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip6_dst_lookup 的调用。
+// 功能：回复 ICMPv6 Echo Request：构造 Echo Reply 报文、查路由并发送，处理校验和与统计。
 // 名称：icmpv6_echo_reply
 // 地址：0xc06b0564
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorFloatToSignedFixed 的调用。
+// 功能：实现 subPixelPositionForX：处理相关业务逻辑；调用 QFontEngine::subPixelPositionForX、VectorSignedToFloat、VectorFloatToSignedFixed、FUN_41b0cb1e，操作全局量 LAB_41b0cc8a，根据条件分支处理，读写参数对象字段。
 // 名称：subPixelPositionForX
 // 地址：0x41b0cc7c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、snprintf 的调用。
+// 功能：实现 rtl8733b_fillh2ccmd：处理相关业务逻辑；调用 memset、ATOMIC_READ、snprintf、printk、s，使用字符串 "0x%02x"，根据条件分支处理，包含循环遍历。
 // 名称：rtl8733b_fillh2ccmd
 // 地址：0xad6e0
 // 组件：8733bs.ko

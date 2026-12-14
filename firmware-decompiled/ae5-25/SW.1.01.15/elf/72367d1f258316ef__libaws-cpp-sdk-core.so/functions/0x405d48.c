@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_default_allocator、aws_auth_library_init 的调用。
+// 功能：初始化 S3 库：获取默认 allocator，初始化 auth/http 库，注册 S3 错误与日志主题，创建 s3_platform_info_loader 并断言唯一实例。
 // 名称：aws_s3_library_init
 // 地址：0x405d48
 // 组件：libaws-cpp-sdk-core.so

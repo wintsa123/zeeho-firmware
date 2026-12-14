@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：UnitTestOptions::MatchesFilter：构造过滤器对象并判断名称是否匹配给定过滤表达式。
 // 名称：MatchesFilter
 // 地址：0xa75b4
 // 组件：libtesting-resources.so

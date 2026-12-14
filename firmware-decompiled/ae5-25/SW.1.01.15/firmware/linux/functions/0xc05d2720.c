@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：清除 Gadget 自供电标志：调用 gadget->ops 的 set_selfpowered(gadget,0)，未实现返回 -ENOTSUPP。
 // 名称：usb_gadget_clear_selfpowered
 // 地址：0xc05d2720
 // 组件：Linux

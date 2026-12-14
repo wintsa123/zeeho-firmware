@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：执行 IPv4 GSO 分段：解析 IP 头长度/协议/TTL/校验和，调整头偏移后按协议查 inet_protos 的 gso_segment 回调分段，逐段重建 IP 头（总长、ID、标志、校验和），返回分段 skb 链或错误码。
 // 名称：inet_gso_segment
 // 地址：0xc067a870
 // 组件：Linux

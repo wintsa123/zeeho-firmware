@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、CARRY4 的调用。
+// 功能：计算 swap 页在块设备上的位置：由 page_swap_info 与 swap entry offset 结合 si->bdev/连续块偏移得出扇区，输出 bdev 并返回 sector_t（同步 IO 特殊处理）。
 // 名称：map_swap_page
 // 地址：0xc0488968
 // 组件：Linux

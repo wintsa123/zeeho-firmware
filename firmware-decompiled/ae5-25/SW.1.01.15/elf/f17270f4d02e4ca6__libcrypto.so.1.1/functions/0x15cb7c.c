@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_001dc2e8 的操作。
+// 功能：实现 X509_TRUST_set_default：设置、写入或发送数据；操作全局量 DAT_001dc2e8，返回处理结果。
 // 名称：X509_TRUST_set_default
 // 地址：0x15cb7c
 // 组件：libcrypto.so.1.1

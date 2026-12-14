@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::edit_distance::CreateUnifiedDiff。
+// 功能：判断当前 diff 块是否有变更（old 或 new 计数非零）。
 // 名称：FUN_000a8b84
 // 地址：0xa8b84
 // 组件：libtesting-resources.so

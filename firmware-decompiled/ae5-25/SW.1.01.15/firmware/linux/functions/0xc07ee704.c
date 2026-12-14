@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：初始化 netlink 协议：注册协议表、分配 nl_table、初始化各协议哈希表与监听者表，注册 socket 层、pernet 子系统和 rtnetlink；失败时清理。
 // 名称：netlink_proto_init
 // 地址：0xc07ee704
 // 组件：Linux

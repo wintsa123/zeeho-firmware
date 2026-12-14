@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append 的调用。
+// 功能：实现 append：设置、写入或发送数据；调用 QXmlAttributes::append、QListData::append、FUN_00029cb2、operator_new、FUN_00029c64，根据条件分支处理，返回处理结果。
 // 名称：append
 // 地址：0x23a98
 // 组件：libQt5Xml.so.5.3.2

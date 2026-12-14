@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::IsNameStartChar、XMLUtil::IsNameChar 的调用。
+// 功能：StrPair 的 ParseName 实现：从输入指针解析 XML 名称（逐字符校验名称起始/名称字符）并记录到 StrPair 范围。
 // 名称：ParseName
 // 地址：0x3862fe
 // 组件：libaws-cpp-sdk-core.so

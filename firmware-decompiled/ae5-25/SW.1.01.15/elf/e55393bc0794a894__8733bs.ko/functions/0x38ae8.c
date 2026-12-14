@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、get_my_bssid 的调用。
+// 功能：实现 clnt_sa_query_timeout：执行同步、等待或加解锁操作；调用 printk、s、get_my_bssid、receive_disconnect，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：clnt_sa_query_timeout
 // 地址：0x38ae8
 // 组件：8733bs.ko

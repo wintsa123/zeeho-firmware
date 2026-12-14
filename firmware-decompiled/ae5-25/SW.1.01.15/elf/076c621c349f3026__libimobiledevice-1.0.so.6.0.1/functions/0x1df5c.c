@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_array、plist_new_string 的调用。
+// 功能：实现 mobilesync_get_changes_from_device：查询、读取或获取所需数据；调用 plist_new_array、plist_new_string、plist_array_append_item、mobilesync_send、plist_free，使用字符串 "SDMessageGetChangesFromDevice"，根据条件分支处理，读写参数对象字段。
 // 名称：mobilesync_get_changes_from_device
 // 地址：0x1df5c
 // 组件：libimobiledevice-1.0.so.6.0.1

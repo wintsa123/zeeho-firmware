@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_key_create：初始化、分配或创建对象并建立所需关联；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_421122d8、LAB_420fc0ee，根据条件分支处理，包含循环遍历。
 // 名称：pthread_key_create
 // 地址：0x420fc0ac
 // 组件：libpthread-2.30.so

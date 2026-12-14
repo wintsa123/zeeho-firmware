@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：AWSAuthV4Signer::PresignRequest：解析请求 URI/头与 TTL，按 SigV4 规则生成预签名查询参数并写入请求或返回 URL。（参数：Aws::Http::HttpRequest&, char const*, long long const）
 // 名称：PresignRequest
 // 地址：0x377320
 // 组件：libaws-cpp-sdk-core.so

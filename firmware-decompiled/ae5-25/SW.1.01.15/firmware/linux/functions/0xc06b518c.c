@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、unregister_pernet_subsys 的调用。
+// 功能：注销IPv6分片模块：注销sysctl表、pernet子系统、INET6 PROTO_FRAGMENT协议并收尾inet_frags。
 // 名称：ipv6_frag_exit
 // 地址：0xc06b518c
 // 组件：Linux

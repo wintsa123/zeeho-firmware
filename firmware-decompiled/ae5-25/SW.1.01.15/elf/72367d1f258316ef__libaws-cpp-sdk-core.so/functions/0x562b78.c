@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_utf8_decoder_reset 的调用。
+// 功能：结束 UTF-8 解码并校验完整性：读取待续字节计数后重置解码器，若无悬挂的未完成序列返回0，否则上报错误码0x36。
 // 名称：aws_utf8_decoder_finalize
 // 地址：0x562b78
 // 组件：libaws-cpp-sdk-core.so

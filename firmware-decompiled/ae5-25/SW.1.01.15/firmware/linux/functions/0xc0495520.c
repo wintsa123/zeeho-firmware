@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的获取属性路径（vfs_getattr），调用 generic_fillattr，控制流仍需复核。
+// 功能：vfs_getattr 入口：与 nosec 版本一致地优先调用 inode->i_op->getattr，缺省用 generic_fillattr 填充属性
 // 名称：vfs_getattr
 // 地址：0xc0495520
 // 组件：Linux

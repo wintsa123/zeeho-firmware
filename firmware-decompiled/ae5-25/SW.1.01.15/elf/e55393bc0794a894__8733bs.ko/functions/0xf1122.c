@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_tx_rate、memcpy 的调用。
+// 功能：实现 _halrf_get_power_offset_by_thermal_8733b：查询、读取或获取所需数据；调用 phydm_get_tx_rate、memcpy、printk、odm_move_memory，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，并访问全局量 DAT_00125df4，根据条件分支处理。
 // 名称：_halrf_get_power_offset_by_thermal_8733b
 // 地址：0xf1122
 // 组件：8733bs.ko

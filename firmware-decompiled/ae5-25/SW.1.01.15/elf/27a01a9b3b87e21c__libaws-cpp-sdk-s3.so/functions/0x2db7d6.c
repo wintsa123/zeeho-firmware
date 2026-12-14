@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_allocator、vector 的调用。
+// 功能：实现 _M_move_assign：设置、写入或发送数据；调用 get_allocator、vector、allocator、_Vector_impl_data::_M_swap_data、_M_get_Tp_allocator，返回处理结果。
 // 名称：_M_move_assign
 // 地址：0x2db7d6
 // 组件：libaws-cpp-sdk-s3.so

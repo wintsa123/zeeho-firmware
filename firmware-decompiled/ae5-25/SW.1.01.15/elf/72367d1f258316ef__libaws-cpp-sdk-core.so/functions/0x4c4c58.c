@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：设置连接的 PSK 协商模式；先检查 param_1、param_2 是否为空；主要调用 FUN_004c4440、FUN_004fbab4；失败返回 -1。
 // 名称：s2n_connection_set_psk_mode
 // 地址：0x4c4c58
 // 组件：libaws-cpp-sdk-core.so

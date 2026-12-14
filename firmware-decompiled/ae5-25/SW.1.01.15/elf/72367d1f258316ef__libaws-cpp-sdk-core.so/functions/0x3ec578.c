@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_array、aws_byte_buf_init_copy 的调用。
+// 功能：分配并复制字节缓冲区：先用 aws_byte_buf_from_array 包装源数据，再调用 aws_byte_buf_init_copy 在给定 allocator 上申请内存并拷贝内容。
 // 名称：ByteBufNewCopy
 // 地址：0x3ec578
 // 组件：libaws-cpp-sdk-core.so

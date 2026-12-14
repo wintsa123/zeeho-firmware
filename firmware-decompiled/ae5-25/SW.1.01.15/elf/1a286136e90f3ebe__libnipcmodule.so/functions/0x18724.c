@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 QByteArray：在内容两侧加双引号写入输出流并补空格。
 // 名称：operator<<
 // 地址：0x18724
 // 组件：libnipcmodule.so

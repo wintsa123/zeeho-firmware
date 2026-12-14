@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_set_lpm_timeout），调用 set_port_feature、dev_warn。
+// 功能：设置 USB 端口 LPM 超时：检查保留值后通过 set_port_feature 写入最佳/设备发起超时参数。
 // 名称：usb_set_lpm_timeout
 // 地址：0xc05b9630
 // 组件：Linux

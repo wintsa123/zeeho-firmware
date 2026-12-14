@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取 PBAP 协议连接状态并交给 BtConnStateSwitchToAP 归一化。
 // 名称：BTIMPL_GetPbapConnectionState
 // 地址：0x3b5b0
 // 组件：libbluetoothmodule.so

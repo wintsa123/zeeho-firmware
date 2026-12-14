@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGraphicsItemPrivate::initStyleOption。
+// 功能：内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果。
 // 名称：FUN_4195f71a
 // 地址：0x4195f71a
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtHiddMessagePut 的调用。
+// 功能：实现 CsrBtHiddModeChangeIndSend：设置、写入或发送数据；调用 CsrPmemAlloc、__stack_chk_fail、CsrBtHiddMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHiddModeChangeIndSend
 // 地址：0x14b328
 // 组件：libGbtsTask.so

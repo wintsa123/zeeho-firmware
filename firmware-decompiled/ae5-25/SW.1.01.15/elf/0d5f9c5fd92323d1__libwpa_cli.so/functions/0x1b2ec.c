@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 eloop_is_timeout_registered：执行同步、等待或加解锁操作；操作全局量 DAT_000343b0，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：eloop_is_timeout_registered
 // 地址：0x1b2ec
 // 组件：libwpa_cli.so

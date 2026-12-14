@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_rl32、avio_r8、av_log、av_malloc、avio_read，使用字符串 "APE tag size too large. "，并访问全局量 LAB_0002559e，根据条件分支处理。
 // 名称：FUN_00025408
 // 地址：0x25408
 // 组件：libavformat.so.56.15.102

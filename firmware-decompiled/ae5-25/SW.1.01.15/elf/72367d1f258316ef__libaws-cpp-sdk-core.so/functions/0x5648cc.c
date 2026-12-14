@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_hash_string。
+// 功能：校验 aws_string 结构：指针非空、长度字段不等于 -1 时对象不落在非法自引用地址，且数据末尾处应有 NUL 结束符。
 // 名称：FUN_005648cc
 // 地址：0x5648cc
 // 组件：libaws-cpp-sdk-core.so

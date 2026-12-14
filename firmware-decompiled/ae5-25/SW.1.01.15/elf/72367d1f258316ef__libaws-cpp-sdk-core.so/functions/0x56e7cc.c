@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：把完整 aws_string 内容写入 aws_byte_buf：校验缓冲区与字符串合法性，任一为空返回0，否则取字符串数据指针和长度调用 aws_byte_buf_write，返回写入是否成功。
 // 名称：aws_byte_buf_write_from_whole_string
 // 地址：0x56e7cc
 // 组件：libaws-cpp-sdk-core.so

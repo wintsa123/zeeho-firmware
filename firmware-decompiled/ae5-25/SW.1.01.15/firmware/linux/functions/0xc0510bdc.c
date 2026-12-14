@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lzo1x_1_compress 的调用。
+// 功能：LZO 压缩：使用上下文 +0x40 的 0x4000 工作区调用 lzo1x_1_compress 压缩输入，成功回写输出长度返回 0，失败返回 -EINVAL。
 // 名称：lzo_compress
 // 地址：0xc0510bdc
 // 组件：Linux

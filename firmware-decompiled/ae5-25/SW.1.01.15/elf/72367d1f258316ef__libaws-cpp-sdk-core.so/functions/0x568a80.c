@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_Parse 的调用。
+// 功能：解析 JSON 文本：把输入游标复制为 aws_string 并用其 C 字符串调用 cJSON_Parse，之后安全销毁临时字符串并返回解析出的 JSON 根节点（失败为空）。
 // 名称：aws_json_value_new_from_string
 // 地址：0x568a80
 // 组件：libaws-cpp-sdk-core.so

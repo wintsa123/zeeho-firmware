@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_chplan_worldwide、dump_country_chplan 的调用。
+// 功能：实现 dump_country_chplan_map：输出日志或调试信息；调用 rtw_get_chplan_worldwide、dump_country_chplan、rtw_get_chplan_from_country，根据条件分支处理，包含循环遍历。
 // 名称：dump_country_chplan_map
 // 地址：0x49116
 // 组件：8733bs.ko

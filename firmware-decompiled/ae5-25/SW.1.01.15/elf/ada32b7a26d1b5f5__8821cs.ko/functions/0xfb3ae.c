@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_rf_reg 的调用。
+// 功能：实现 phy_lck_done_8821c：处理相关业务逻辑；调用 odm_get_rf_reg，返回处理结果。
 // 名称：phy_lck_done_8821c
 // 地址：0xfb3ae
 // 组件：8821cs.ko

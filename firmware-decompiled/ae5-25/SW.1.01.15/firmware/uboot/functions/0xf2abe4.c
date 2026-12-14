@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined1 *)(iVar2 + 0x12) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f352a0、FUN_00f5822c、FUN_00f3523c、FUN_00f2ab0c、FUN_00f19ce4，使用字符串 "[TCON]error unknown header "，并访问全局量 LAB_00f2addc，按多分支选择处理路径。
 // 名称：FUN_00f2abe4
 // 地址：0xf2abe4
 // 组件：U-Boot

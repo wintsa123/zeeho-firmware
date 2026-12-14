@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprop_reflect_period_single 的调用。
+// 功能：记录一次单计数器版 fprop 事件，必要时刷新跨越的周期
 // 名称：__fprop_inc_single
 // 地址：0xc052e834
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path::_List::_List、getcwd 的调用。
+// 功能：实现 current_path：处理相关业务逻辑；调用 block、std::filesystem::current_path、path::_List::_List、getcwd、__errno_location，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：current_path
 // 地址：0x41d2da80
 // 组件：libstdc++.so.6.0.28

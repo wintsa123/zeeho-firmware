@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_read_rfreg、sprintf 的调用。
+// 功能：实现 rtw_wx_read_rf：查询、读取或获取所需数据；调用 rtw_hal_read_rfreg、sprintf，使用字符串 "0x%05x"，读写参数对象字段，返回处理结果。
 // 名称：rtw_wx_read_rf
 // 地址：0x75300
 // 组件：8821cs.ko

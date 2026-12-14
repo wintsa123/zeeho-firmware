@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::realloc、QListData::detach 的调用。
+// 功能：实现 standardSizes：处理相关业务逻辑；调用 QPlatformFontDatabase::standardSizes、QListData::realloc、QListData::detach、FUN_41b54cc6、FUN_41ad6ab4，操作全局量 DAT_41bcf3b6，根据条件分支处理，包含循环遍历。
 // 名称：standardSizes
 // 地址：0x41b54ebe
 // 组件：libQt5Gui.so.5.3.2

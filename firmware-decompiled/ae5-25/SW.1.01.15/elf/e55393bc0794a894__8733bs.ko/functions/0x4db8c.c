@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_stainfo_offset：处理相关业务逻辑；调用 printk、offset，使用字符串 "%s%sRTW: %s invalid offset(%d), out of range!…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_stainfo_offset
 // 地址：0x4db8c
 // 组件：8733bs.ko

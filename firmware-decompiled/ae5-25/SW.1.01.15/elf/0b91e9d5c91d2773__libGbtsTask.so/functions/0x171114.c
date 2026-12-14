@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtUtilMsgGetTLabel、CsrBtAvrcpUtilDataCheckBrowsing 的调用。
+// 功能：实现 CsrBtAvrcpCtRxBrowsingHandler：处理相关业务逻辑；调用 CsrBtAvrcpCtUtilMsgGetTLabel、FUN_0016fe98、CsrBtAvrcpUtilDataCheckBrowsing、CsrBtAvrcpCtUtilConvertAVCRspType、__stack_chk_fail，操作全局量 LAB_00171154、LAB_00171508，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtAvrcpCtRxBrowsingHandler
 // 地址：0x171114
 // 组件：libGbtsTask.so

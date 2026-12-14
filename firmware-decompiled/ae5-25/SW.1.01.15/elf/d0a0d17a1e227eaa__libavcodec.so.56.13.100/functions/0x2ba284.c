@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_log、av_malloc、avsubtitle_free、av_fast_padded_malloc，使用字符串 "RLE data length %u is %u bytes shorter than e…"，并访问全局量 LAB_002ba890，按多分支选择处理路径。
 // 名称：FUN_002ba284
 // 地址：0x2ba284
 // 组件：libavcodec.so.56.13.100

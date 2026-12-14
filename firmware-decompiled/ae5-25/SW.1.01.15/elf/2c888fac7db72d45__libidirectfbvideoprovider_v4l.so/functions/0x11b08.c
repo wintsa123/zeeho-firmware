@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_rectangle_intersect、getenv 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 dfb_rectangle_intersect、FUN_00011540、pthread_mutex_lock、getenv、dfb_surface_lock_buffer，使用字符串 "DFB_V4L_GRAB"，并访问全局量 LAB_00011cca，根据条件分支处理。
 // 名称：FUN_00011b08
 // 地址：0x11b08
 // 组件：libidirectfbvideoprovider_v4l.so

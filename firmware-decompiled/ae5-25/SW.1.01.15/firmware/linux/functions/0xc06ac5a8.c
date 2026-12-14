@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、xfrm_policy_delete 的调用。
+// 功能：关闭 UDP socket 的公共路径：调用协议关闭钩子、清理定时器与队列，删除两个 XFRM 策略引用并在引用归零时释放 sock。
 // 名称：udp_lib_close
 // 地址：0xc06ac5a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QVariant::userType 的调用。
+// 功能：实现 backgroundColor：处理相关业务逻辑；调用 QImageReader::backgroundColor、FUN_41af89a4、QColor::invalidate、QVariant::userType、QVariant::constData，操作全局量 LAB_41af8f68，根据条件分支处理，读写参数对象字段。
 // 名称：backgroundColor
 // 地址：0x41af8f0c
 // 组件：libQt5Gui.so.5.3.2

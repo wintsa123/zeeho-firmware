@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDate::QDate、QTime::QTime 的调用。
+// 功能：实现 fromString：处理相关业务逻辑；调用 QDateTimeParser::fromString、QDate::QDate、QTime::QTime、QDateTime::QDateTime、FUN_414d5462，操作全局量 LAB_414f869e、LAB_414f869c，根据条件分支处理，读写参数对象字段。
 // 名称：fromString
 // 地址：0x414f85dc
 // 组件：libQt5Core.so.5.3.2

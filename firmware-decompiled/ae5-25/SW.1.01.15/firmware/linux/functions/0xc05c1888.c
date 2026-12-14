@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：给 URB 加引用并尝试从 HCD 取消（unlink），若 URB 仍处于处理中则在等待队列上睡眠直到完成，使该 URB 被永久取消。
 // 名称：usb_poison_urb
 // 地址：0xc05c1888
 // 组件：Linux

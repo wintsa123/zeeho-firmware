@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 random、size 的调用。
+// 功能：按随机种子打乱所有 TestSuite 的顺序及其内部测试顺序，并更新随机种子。
 // 名称：ShuffleTests
 // 地址：0xb6108
 // 组件：libtesting-resources.so

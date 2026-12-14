@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、QTextOption::tabArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 NAN、QTextOption::tabArray、FUN_41b27d38、QPainter::layoutDirection、QFontMetricsF::QFontMetricsF，操作全局量 LAB_41b8a2de、LAB_41b8a3f4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b8a270
 // 地址：0x41b8a270
 // 组件：libQt5Gui.so.5.3.2

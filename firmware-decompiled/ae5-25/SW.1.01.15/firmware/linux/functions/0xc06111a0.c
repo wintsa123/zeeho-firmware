@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：增加 binder_ref 的弱引用计数；首次被引用时把 ref 挂到 node 的引用链表，参数异常时打印告警并返回 -EINVAL。
 // 名称：binder_inc_ref.part.0
 // 地址：0xc06111a0
 // 组件：Linux

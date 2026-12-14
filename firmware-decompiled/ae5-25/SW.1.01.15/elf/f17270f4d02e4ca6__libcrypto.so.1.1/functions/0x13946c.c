@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num 的调用。
+// 功能：实现 RSA_get_multi_prime_extra_count：检查条件或比较数据并返回判断结果；调用 OPENSSL_sk_num，读写参数对象字段，返回处理结果。
 // 名称：RSA_get_multi_prime_extra_count
 // 地址：0x13946c
 // 组件：libcrypto.so.1.1

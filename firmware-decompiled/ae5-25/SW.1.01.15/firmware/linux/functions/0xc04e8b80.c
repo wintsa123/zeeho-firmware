@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_owner_or_capable、capable_wrt_inode_uidgid 的调用。
+// 功能：overlayfs POSIX ACL xattr 设置：校验是否为目录/权限及属主能力，必要时先用 ovl_setattr 调整属性，再调用 ovl_xattr_set 把 ACL 写入底层文件系统，成功后更新 inode 模式并处理 ACL 缓存。
 // 名称：ovl_posix_acl_xattr_set
 // 地址：0xc04e8b80
 // 组件：Linux

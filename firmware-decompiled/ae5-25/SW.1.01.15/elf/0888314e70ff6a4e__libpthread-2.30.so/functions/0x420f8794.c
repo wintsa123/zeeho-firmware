@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 pthread_mutex_clocklock：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420fdb28，使用字符串 "INTERNAL_SYSCALL_ERRNO (e, __err) != EDEADLK …"，并访问全局量 LAB_420f8170，按多分支选择处理路径。
 // 名称：pthread_mutex_clocklock
 // 地址：0x420f8794
 // 组件：libpthread-2.30.so

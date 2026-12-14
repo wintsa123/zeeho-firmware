@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_context_lock、dfb_windowstack_repaint_all 的调用。
+// 功能：实现 dfb_layer_context_set_rotation：设置、写入或发送数据；调用 dfb_layer_context_lock、FUN_00051018、dfb_windowstack_repaint_all、dfb_layer_context_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_layer_context_set_rotation
 // 地址：0x51b4c
 // 组件：libdirectfb-1.6.so.0.3.0

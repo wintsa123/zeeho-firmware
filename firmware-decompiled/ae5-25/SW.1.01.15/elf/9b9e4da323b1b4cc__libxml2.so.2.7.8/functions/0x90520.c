@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictQLookup、xmlDictLookup 的调用。
+// 功能：实现 xmlTextReaderConstName：处理相关业务逻辑；调用 xmlDictQLookup、xmlDictLookup，使用字符串 "#text"，并访问全局量 LAB_000905bc，按多分支选择处理路径。
 // 名称：xmlTextReaderConstName
 // 地址：0x90520
 // 组件：libxml2.so.2.7.8

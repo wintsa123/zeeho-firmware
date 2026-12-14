@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetDtdElementDesc、xmlHashScan3 的调用。
+// 功能：实现 xmlValidateAttributeDecl：检查条件或比较数据并返回判断结果；调用 FUN_00056280、FUN_000554e8、xmlGetDtdElementDesc、xmlHashScan3、FUN_0005675c，使用字符串 "Syntax of default value for attribute %s of %…"，并访问全局量 LAB_00058dbe，根据条件分支处理。
 // 名称：xmlValidateAttributeDecl
 // 地址：0x58d88
 // 组件：libxml2.so.2.9.4

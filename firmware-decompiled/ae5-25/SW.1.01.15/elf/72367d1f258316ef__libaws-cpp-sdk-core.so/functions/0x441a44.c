@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_http2_error_code_to_str 的调用。
+// 功能：响应用户请求发送 RST_STREAM：记录用户请求的错误码名称与数值，然后调用内部重置流函数并传入错误码和错误 ID 0x81e
 // 名称：FUN_00441a44
 // 地址：0x441a44
 // 组件：libaws-cpp-sdk-core.so

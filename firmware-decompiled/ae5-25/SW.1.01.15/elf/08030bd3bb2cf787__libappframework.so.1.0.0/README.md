@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,131 · 未确认 216 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 21 · 已解释 0 · 剩余疑点 21
+正文 1,131 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 21 · 已解释 0 · 剩余疑点 21
 
 原件路径 `filesystems/spapp/lib/libappframework.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、stop、Mutex。以下功能依据静态注释推断。
+共享库 · entry、callback、start。以下功能依据静态注释推断。
 
-- [0x41f978e0](functions/0x41f978e0.c) 功能未能确认；可见对 QEvent::registerEventType 的调用。
-- [0x41fa5980](functions/0x41fa5980.c) 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41f9612c 尾跳到 spappframework::AnimationPrivate::stop()，本件目标 0x41fa5974。伪代码可能省略透传参数。
-- [0x41f97b78](functions/0x41f97b78.c) 构造 Mutex 对象。
+- [0x41f978e0](functions/0x41f978e0.c) 注册 appframework 自定义 Qt 事件类型：依次为 CBKType、UserType、NotifyType、UIType、BaseType 调用 QEvent::registerEventType 申请 0x3e9–0x3ed，供框架内事件分发使用。
+- [0x41f97bb8](functions/0x41f97bb8.c) 线程入口回调：通过虚表槽（偏移 8）调用线程对象的虚函数并返回 0，作为 pthread\_create 的启动例程。
+- [0x41f97bdc](functions/0x41f97bdc.c) 启动线程：初始化 pthread 属性，按需设置调度优先级与 SCHED\_FIFO(1) 策略，以 callback 为入口创建线程并记录成功标志。
 
 ## 调用线索
 

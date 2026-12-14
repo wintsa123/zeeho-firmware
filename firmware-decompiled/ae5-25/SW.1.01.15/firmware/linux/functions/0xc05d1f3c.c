@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kfree 的调用。
+// 功能：释放 gadget_info 顶层对象：确认配置、函数、字符串链表为空后告警，释放序列号缓冲与 gadget_info 内存。
 // 名称：gadget_info_attr_release
 // 地址：0xc05d1f3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_initialize、locale 的调用。
+// 功能：实现 classic：处理相关业务逻辑；调用 std::locale::classic、_S_initialize、locale，操作全局量 DAT_41d6a8fc，返回处理结果。
 // 名称：classic
 // 地址：0x41cabc28
 // 组件：libstdc++.so.6.0.28

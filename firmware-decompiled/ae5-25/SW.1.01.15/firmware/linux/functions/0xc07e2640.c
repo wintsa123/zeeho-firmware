@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cpuhp_setup_state、smpboot_register_percpu_thread_cpumask 的调用。
+// 功能：创建每个 CPU 的 ksoftirqd 线程：注册 softirq:dead CPU 热插拔状态并注册 smpboot percpu 线程，失败时触发 software_udf 异常。
 // 名称：spawn_ksoftirqd
 // 地址：0xc07e2640
 // 组件：Linux

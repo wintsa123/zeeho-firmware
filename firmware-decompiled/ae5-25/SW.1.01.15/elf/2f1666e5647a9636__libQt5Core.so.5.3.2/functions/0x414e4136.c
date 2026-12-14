@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、QByteArray 的调用。
+// 功能：实现 toBase64：处理相关业务逻辑；调用 QByteArray::toBase64、memcpy、QByteArray、data、truncate，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_414e41ea，根据条件分支处理。
 // 名称：toBase64
 // 地址：0x414e4136
 // 组件：libQt5Core.so.5.3.2

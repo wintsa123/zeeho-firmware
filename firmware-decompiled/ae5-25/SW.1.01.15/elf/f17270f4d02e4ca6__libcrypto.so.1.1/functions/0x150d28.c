@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_unlock 的调用。
+// 功能：实现 CRYPTO_THREAD_unlock：执行同步、等待或加解锁操作；调用 pthread_rwlock_unlock，返回处理结果。
 // 名称：CRYPTO_THREAD_unlock
 // 地址：0x150d28
 // 组件：libcrypto.so.1.1

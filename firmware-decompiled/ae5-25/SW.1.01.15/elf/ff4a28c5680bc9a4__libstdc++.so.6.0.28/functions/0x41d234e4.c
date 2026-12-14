@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::path::_List::_List、weakly_canonical 的调用。
+// 功能：实现 proximate：处理相关业务逻辑；调用 std::filesystem::proximate、__cxx11::path::_List::_List、weakly_canonical、__cxx11::path::lexically_proximate、memcpy，操作全局量 LAB_41d235b0、LAB_41d23562，根据条件分支处理，读写参数对象字段。
 // 名称：proximate
 // 地址：0x41d234e4
 // 组件：libstdc++.so.6.0.28

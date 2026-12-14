@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_get_rand_method 的调用。
+// 功能：实现 RAND_seed：处理相关业务逻辑；调用 RAND_get_rand_method，根据条件分支处理。
 // 名称：RAND_seed
 // 地址：0x1337c8
 // 组件：libcrypto.so.1.1

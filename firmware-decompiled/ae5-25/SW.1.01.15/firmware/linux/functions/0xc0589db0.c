@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_qos_read_value 的调用。
+// 功能：读取设备 PM QoS latency 当前有效值：无约束返回 0，否则调 pm_qos_read_value。
 // 名称：__dev_pm_qos_read_value
 // 地址：0xc0589db0
 // 组件：Linux

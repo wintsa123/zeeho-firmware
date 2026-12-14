@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x23c 处的操作。
+// 功能：实现 SSL_CTX_set_num_tickets：设置、写入或发送数据；读写参数对象字段，使用常量 0x23c，返回处理结果。
 // 名称：SSL_CTX_set_num_tickets
 // 地址：0x35e70
 // 组件：libssl.so.1.1

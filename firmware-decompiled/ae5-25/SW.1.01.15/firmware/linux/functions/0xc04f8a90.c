@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs2_checkpt_open 的调用。
+// 功能：恢复 checkpoint：打开读取流并读取有效性标记，读出设备信息、块状态数组与 chunk 位图，逐条读出对象头并重建对象/硬链接/文件 tnode 树与 chunk 位置，完成链接修正后读结束标记和校验和比对，成功置 dev+0xec=1 并校验结构，失败关闭流返回 false。
 // 名称：yaffs2_checkpt_restore
 // 地址：0xc04f8a90
 // 组件：Linux

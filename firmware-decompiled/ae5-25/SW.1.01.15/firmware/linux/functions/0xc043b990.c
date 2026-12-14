@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、software_udf 的调用。
+// 功能：读取 PM QoS 设备当前约束值：关中断取聚合后的目标值，再通过 simple_read_from_buffer 返回用户空间。
 // 名称：pm_qos_power_read
 // 地址：0xc043b990
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsNameStartChar 的调用。
+// 功能：判断字符能否出现在 XML 名称中：名称起始字符或数字、点号、连字符均可。
 // 名称：IsNameChar
 // 地址：0x3ab2a2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SourceLocationTable::Find 的调用。
+// 功能：实现 AddError：输出日志或调试信息；调用 google::protobuf::compiler::SourceTreeDescriptorDatabase::ValidationErrorCollector::AddError、SourceLocationTable::Find，根据条件分支处理，返回处理结果。
 // 名称：AddError
 // 地址：0x97f44
 // 组件：libprotobuf.so.8.0.0

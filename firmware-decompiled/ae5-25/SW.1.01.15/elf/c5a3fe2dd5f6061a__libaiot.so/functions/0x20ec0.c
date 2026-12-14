@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_aes_init、mbedtls_aes_setkey_enc 的调用。
+// 功能：实现 mbedtls_ctr_drbg_seed_entropy_len：处理相关业务逻辑；调用 mbedtls_aes_init、mbedtls_aes_setkey_enc、mbedtls_ctr_drbg_reseed，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ctr_drbg_seed_entropy_len
 // 地址：0x20ec0
 // 组件：libaiot.so

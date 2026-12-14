@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMap、QMapNodeBase::nextNode 的调用。
+// 功能：扫描活动依赖表：把依赖为空或依赖全部已满足的活动标记为就绪并移出依赖表。
 // 名称：parserReadyActivity
 // 地址：0x42099448
 // 组件：libinfomodule.so

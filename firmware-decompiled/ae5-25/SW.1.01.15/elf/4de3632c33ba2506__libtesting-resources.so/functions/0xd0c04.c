@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestProperty 的调用。
+// 功能：调用 testing::TestProperty 的析构函数销毁单个对象。
 // 名称：_Destroy<testing::TestProperty>
 // 地址：0xd0c04
 // 组件：libtesting-resources.so

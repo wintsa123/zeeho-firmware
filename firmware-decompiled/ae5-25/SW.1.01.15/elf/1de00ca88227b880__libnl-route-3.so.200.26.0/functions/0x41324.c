@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_get_user_hz、nl_rtntype2str 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_get_user_hz、FUN_00041158、nl_rtntype2str、FUN_00050020、nl_dump_line，使用字符串 "refcnt %u type %s confirmed %u used %u update…"，读写参数对象字段。
 // 名称：FUN_00041324
 // 地址：0x41324
 // 组件：libnl-route-3.so.200.26.0

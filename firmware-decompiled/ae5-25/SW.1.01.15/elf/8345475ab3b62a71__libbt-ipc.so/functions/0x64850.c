@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：构造并发送 AVRCP/AVCTP 通用事件（含操作码与参数字节）给 Blueware 事件回调。
 // 名称：FUN_00064850
 // 地址：0x64850
 // 组件：libbt-ipc.so

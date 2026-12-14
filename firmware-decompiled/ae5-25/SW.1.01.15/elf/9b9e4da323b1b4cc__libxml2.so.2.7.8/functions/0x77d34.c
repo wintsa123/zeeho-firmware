@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlAutomataNewState、xmlHashLookup2 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlAutomataNewState、xmlHashLookup2、FUN_00075b20、FUN_00076a54、xmlAutomataNewTransition2，使用字符串 "Internal error: xmlSchemaBuildContentModelFor…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00077d34
 // 地址：0x77d34
 // 组件：libxml2.so.2.7.8

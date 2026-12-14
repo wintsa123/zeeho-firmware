@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QtPrivate::RefCount::ref 的调用。
+// 功能：AudioControlPrivate::tagNameFromQtToSp()：在 (param_1+0x20) 的 QHash<AudioControl::AudioTag,QString> 中按标签 ID 查找，找到则把对应 QString 写入 param_3，未找到写入空串。
 // 名称：tagNameFromQtToSp
 // 地址：0x41360
 // 组件：libapis.so.1.0.0

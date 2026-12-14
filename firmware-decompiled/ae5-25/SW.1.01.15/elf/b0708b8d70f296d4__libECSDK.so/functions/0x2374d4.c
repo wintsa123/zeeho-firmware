@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_runtime_error 的调用。
+// 功能：实现 _S_normalize_category：处理相关业务逻辑；调用 std::locale::_S_normalize_category、__throw_runtime_error，使用字符串 "locale::_S_normalize_category category not fo…"，按多分支选择处理路径，返回处理结果。
 // 名称：_S_normalize_category
 // 地址：0x2374d4
 // 组件：libECSDK.so

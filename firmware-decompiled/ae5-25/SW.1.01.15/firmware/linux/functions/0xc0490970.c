@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_file_open_root 的调用。
+// 功能：以 root/mount 打开文件的内核入口：先校验 open flags（O_TMPFILE 与 O_DIRECTORY 组合）合法性，再调用 do_file_open_root
 // 名称：file_open_root
 // 地址：0xc0490970
 // 组件：Linux

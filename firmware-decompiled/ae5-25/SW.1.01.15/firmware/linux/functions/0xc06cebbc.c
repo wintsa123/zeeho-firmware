@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：轻量级信号量(ldsem)读获取：原子给计数字段加1，结果为正(允许读)返回true；否则关中断进入慢路径：尝试原子调整计数(若为等待状态)，把读 waiter 挂入读者等待队列并递增每任务等待计数、条件满足时 __ldsem_wake 唤醒等待者；恢复中断后按调用者指定的状态(0=不可中断，否则 TASK_INTERRUPTIBLE)调用 schedule_timeout 睡眠；醒来处理超时/信号返回false并清理等待计数(可能释放 task_struct 引用)，成功返回true。
 // 名称：ldsem_down_read
 // 地址：0xc06cebbc
 // 组件：Linux

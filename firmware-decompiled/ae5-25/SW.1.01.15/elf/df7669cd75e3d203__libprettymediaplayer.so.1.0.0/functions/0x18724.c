@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：实现 supportedMimeTypes：处理相关业务逻辑；调用 QFunnyPlayerServicePlugin::supportedMimeTypes、QList，返回处理结果。
 // 名称：supportedMimeTypes
 // 地址：0x18724
 // 组件：libprettymediaplayer.so.1.0.0

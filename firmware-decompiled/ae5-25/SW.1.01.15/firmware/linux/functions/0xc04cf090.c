@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、kernfs_remove_by_name_ns 的调用。
+// 功能：从 sysfs 属性组目录中按属性名逐个删除通过 merge 加入的属性文件，并释放组节点引用。
 // 名称：sysfs_unmerge_group
 // 地址：0xc04cf090
 // 组件：Linux

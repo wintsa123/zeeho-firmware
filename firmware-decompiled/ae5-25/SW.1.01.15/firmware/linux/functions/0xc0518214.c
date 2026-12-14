@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_advance、bio_alloc_bioset 的调用。
+// 功能：把用户 iovec 直接映射为 bio：检查方向和对齐约束，按页固定用户页（get_user_pages_fast），用 bio_add_pc_page 按页偏移加入并管理页引用，失败时释放已固定页，成功设置用户映射结束回调。
 // 名称：bio_map_user_iov
 // 地址：0xc0518214
 // 组件：Linux

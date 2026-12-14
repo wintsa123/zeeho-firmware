@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__smpboot_create_thread_part_0 的调用。
+// 功能：注册每 CPU 线程组：加锁按 cpumask 为各 CPU 创建线程，成功后置 RUNNING 并解除 park，失败时销毁已建线程。
 // 名称：smpboot_register_percpu_thread_cpumask
 // 地址：0xc0431e14
 // 组件：Linux

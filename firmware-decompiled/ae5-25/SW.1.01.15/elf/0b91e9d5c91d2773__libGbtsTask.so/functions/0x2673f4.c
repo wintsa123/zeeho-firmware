@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、legacy_security_ok 的调用。
+// 功能：实现 dm_sm_hci_pin_code_request：处理相关业务逻辑；调用 dm_acl_find_by_bd_addr、legacy_security_ok、FUN_0026620c、CsrPmemAlloc、dm_acl_get_cod_by_bd_addr，操作全局量 LAB_00267486，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_hci_pin_code_request
 // 地址：0x2673f4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleGattMgr_Disconnect 的调用。
+// 功能：实现 bleGattMgr_Disconnect：清理、释放相关资源或注销对象；调用 spbt::RG440_BlueTooth::bleGattMgr_Disconnect、__android_log_print、BleGattMgr_Disconnect，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleGattMgr_Disconnect
 // 地址：0x212d4
 // 组件：libmodule_bluetooth_service.so

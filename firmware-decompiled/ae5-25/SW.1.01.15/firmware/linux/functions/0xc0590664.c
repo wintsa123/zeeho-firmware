@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、printk 的调用。
+// 功能：初始化 regmap debugfs 根目录，并为此前登记的 pending regmap 补建调试节点。
 // 名称：regmap_debugfs_initcall
 // 地址：0xc0590664
 // 组件：Linux

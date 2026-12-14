@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、__errno_location 的调用。
+// 功能：递归遍历目录：打开目录并翻译失败 errno，去除根路径末尾斜杠，循环 readdir 跳过点目录并拼接子项完整路径；stat 子项后填充类型标志与文件大小、用 realpath 生成规范路径，可选先递归进入子目录，再以条目结构和用户数据调用回调；回调未返回 1 时置错误 0x33，最终关闭目录并释放缓冲返回状态。
 // 名称：aws_directory_traverse
 // 地址：0x56b472
 // 组件：libaws-cpp-sdk-core.so

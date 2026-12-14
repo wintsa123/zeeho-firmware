@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strspn、av_stristart 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strspn、av_stristart、strchr、av_parse_time，使用字符串 "\t\r "，并访问全局量 DAT_000c76c0，根据条件分支处理。
 // 名称：FUN_0008c174
 // 地址：0x8c174
 // 组件：libavformat.so.56.15.102

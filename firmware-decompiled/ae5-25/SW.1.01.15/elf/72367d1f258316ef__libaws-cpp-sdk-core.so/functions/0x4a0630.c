@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从连接配置返回 ALPN/NPN 协议偏好列表
 // 名称：FUN_004a0630
 // 地址：0x4a0630
 // 组件：libaws-cpp-sdk-core.so

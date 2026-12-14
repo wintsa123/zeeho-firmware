@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::ToStr、SetText 的调用。
+// 功能：将 double 值经 XMLUtil::ToStr 转成文本，再调用 SetText(char const*) 写入元素首文本节点。
 // 名称：SetText
 // 地址：0x388468
 // 组件：libaws-cpp-sdk-core.so

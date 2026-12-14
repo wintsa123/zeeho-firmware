@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、direct_messages_derror 的调用。
+// 功能：实现 dfb_surface_pool_deallocate：处理相关业务逻辑；调用 fusion_skirmish_prevail、printf、FUN_0005ab9c、direct_messages_derror、fusion_skirmish_dismiss，使用字符串 "%s, dealloc size = %d, DFB usage = %d, GPU us…"，并访问全局量 DAT_000c0cf8，根据条件分支处理。
 // 名称：dfb_surface_pool_deallocate
 // 地址：0x5b720
 // 组件：libdirectfb-1.6.so.0.3.0

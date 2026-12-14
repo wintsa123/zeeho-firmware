@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::deallocate、QImage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001225e、operator_delete、FUN_00012e08、QArrayData::deallocate、QImage::~QImage，操作全局量 PTR_FUN_00012288_1_00023e30，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012288
 // 地址：0x12288
 // 组件：libqgif.so

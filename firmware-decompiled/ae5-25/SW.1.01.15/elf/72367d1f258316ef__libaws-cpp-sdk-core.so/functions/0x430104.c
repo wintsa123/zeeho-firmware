@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：向字节缓冲写入固定的 CRLF 两字节游标（DAT_006729e0），先校验缓冲有效性再返回写入结果
 // 名称：FUN_00430104
 // 地址：0x430104
 // 组件：libaws-cpp-sdk-core.so

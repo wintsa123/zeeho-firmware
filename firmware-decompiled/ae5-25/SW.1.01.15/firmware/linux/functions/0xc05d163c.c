@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取 gadget 绑定的 UDC 名称：取偏移 0x244 的字符串指针，为空用空串并带换行输出。
 // 名称：gadget_dev_desc_UDC_show
 // 地址：0xc05d163c
 // 组件：Linux

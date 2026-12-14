@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 X509_STORE_CTX_new：设置、写入或发送数据；调用 CRYPTO_malloc、ERR_put_error、memset，使用字符串 "x509_vfy.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_STORE_CTX_new
 // 地址：0x1e5a98
 // 组件：libECSDK.so

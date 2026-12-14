@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
+// 功能：检查 deque<function<void()>*> 后端是否有足够 map 槽位容纳新增节点，不足时调用 _M_reallocate_map 扩容。
 // 名称：_M_reserve_map_at_back
 // 地址：0x3cfc24
 // 组件：libaws-cpp-sdk-core.so

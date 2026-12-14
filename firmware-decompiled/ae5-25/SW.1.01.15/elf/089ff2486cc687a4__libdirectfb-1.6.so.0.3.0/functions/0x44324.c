@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 CursorEnable：初始化、分配或创建对象并建立所需关联；调用 DirectFB::IWindowStack_Requestor::CursorEnable、fusion_call_execute3、direct_messages_derror、CoreWindowStack_Call，使用字符串 "%s: CoreWindowStack_Call( CoreWindowStack_Cur…"，根据条件分支处理，返回处理结果。
 // 名称：CursorEnable
 // 地址：0x44324
 // 组件：libdirectfb-1.6.so.0.3.0

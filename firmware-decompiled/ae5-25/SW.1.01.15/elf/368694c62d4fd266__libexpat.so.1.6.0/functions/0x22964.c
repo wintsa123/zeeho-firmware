@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlUtf8Encode 的调用。
+// 功能：实现 XmlInitUnknownEncoding：初始化、分配或创建对象并建立所需关联；调用 XmlUtf8Encode，操作全局量 UNK_00035a77、UNK_00035be7，根据条件分支处理，包含循环遍历。
 // 名称：XmlInitUnknownEncoding
 // 地址：0x22964
 // 组件：libexpat.so.1.6.0

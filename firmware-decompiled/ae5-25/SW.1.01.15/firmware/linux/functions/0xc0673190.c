@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、seq_open_net 的调用。
+// 功能：打开 UDP /proc 序列文件：从 PDE_DATA 取得表描述，调用 seq_open_net 绑定 udp_seq_ops，并把协议族号与 udp_table 指针写入 seq 私有遍历状态。
 // 名称：udp_seq_open
 // 地址：0xc0673190
 // 组件：Linux

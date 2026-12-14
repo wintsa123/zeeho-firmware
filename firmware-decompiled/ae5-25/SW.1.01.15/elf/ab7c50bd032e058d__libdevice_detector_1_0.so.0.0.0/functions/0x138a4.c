@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8 的调用。
+// 功能：实现 do_destroy：清理、释放相关资源或注销对象；调用 android::String8::~String8，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：do_destroy
 // 地址：0x138a4
 // 组件：libdevice_detector_1_0.so.0.0.0

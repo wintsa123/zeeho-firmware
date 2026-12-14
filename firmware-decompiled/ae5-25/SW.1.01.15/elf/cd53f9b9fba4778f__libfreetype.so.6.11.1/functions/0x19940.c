@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 FT_Get_SubGlyph_Info：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x636f6d70。
 // 名称：FT_Get_SubGlyph_Info
 // 地址：0x19940
 // 组件：libfreetype.so.6.11.1

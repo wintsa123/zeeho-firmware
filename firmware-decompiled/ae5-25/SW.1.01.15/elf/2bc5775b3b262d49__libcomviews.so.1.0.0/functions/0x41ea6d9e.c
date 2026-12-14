@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setIndexPress、refreshCurrentIndex 的调用。
+// 功能：列表项点击：设置索引按下态、刷新当前索引并重置定时器。
 // 名称：itemClicked
 // 地址：0x41ea6d9e
 // 组件：libcomviews.so.1.0.0

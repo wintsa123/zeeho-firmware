@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、std::__throw_length_error 的调用。
+// 功能：basic_string::_M_create：校验新容量不超过 max_size，按增长规则在旧容量与请求容量间取 2 倍扩容并封顶 max_size，随后用 StlAllocator 分配容量+1 的字符缓冲区返回。
 // 名称：_M_create
 // 地址：0x3536a4
 // 组件：libaws-cpp-sdk-core.so

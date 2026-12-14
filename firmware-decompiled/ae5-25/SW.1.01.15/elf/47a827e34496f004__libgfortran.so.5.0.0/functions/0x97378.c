@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x27] == 0。
+// 功能：实现 _gfortran_st_write_done：设置、写入或发送数据；调用 FUN_0009d024、FUN_00097cbc、FUN_0009d0c0、FUN_000972c8，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_st_write_done
 // 地址：0x97378
 // 组件：libgfortran.so.5.0.0

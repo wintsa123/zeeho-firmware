@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_check_invalid_mac_address、printk 的调用。
+// 功能：实现 rtw_net_set_mac_address：设置、写入或发送数据；调用 rtw_check_invalid_mac_address、printk、s、_rtw_memcpy、rtw_hal_set_hw_macaddr，使用字符串 "%s%sRTW: %s(%s): Invalid Mac Addr for %02x:%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_net_set_mac_address
 // 地址：0x69be4
 // 组件：8821cs.ko

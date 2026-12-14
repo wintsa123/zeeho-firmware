@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_increment 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、std::_Rb_tree_decrement、std::_Rb_tree_increment、_M_get_insert_unique_pos、operator_delete，操作全局量 LAB_001814d0、LAB_0018151e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00181484
 // 地址：0x181484
 // 组件：libECSDK.so

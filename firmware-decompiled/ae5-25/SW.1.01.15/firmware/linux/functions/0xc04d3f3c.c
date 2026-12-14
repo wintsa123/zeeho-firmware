@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的查找路径（squashfs_lookup），调用 kmem_cache_alloc、squashfs_read_metadata、d_splice_alias。
+// 功能：在 SquashFS 目录中查找名称：读取目录项元数据循环比较（支持重定位），命中后 squashfs_iget 并用 d_splice_alias 返回 dentry。
 // 名称：squashfs_lookup
 // 地址：0xc04d3f3c
 // 组件：Linux

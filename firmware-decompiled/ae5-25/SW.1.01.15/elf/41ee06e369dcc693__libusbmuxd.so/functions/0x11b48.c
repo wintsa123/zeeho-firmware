@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_get_item、plist_get_node_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、memset、plist_dict_get_item、plist_get_node_type、plist_get_uint_val，使用字符串 "DeviceID"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011b48
 // 地址：0x11b48
 // 组件：libusbmuxd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system_category、_V2::system_category 的调用。
+// 功能：实现 default_error_condition：输出日志或调试信息；调用 std::error_category::default_error_condition、system_category、_V2::system_category、_V2::generic_category，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：default_error_condition
 // 地址：0x41c9ada0
 // 组件：libstdc++.so.6.0.28

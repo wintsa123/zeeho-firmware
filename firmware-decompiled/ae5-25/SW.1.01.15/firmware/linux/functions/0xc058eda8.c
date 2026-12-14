@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、_regmap_write 的调用。
+// 功能：同步整个 regcache 到硬件：调用 cache_ops 的 sync，处理 dirty 标志与异步完成。
 // 名称：regcache_sync
 // 地址：0xc058eda8
 // 组件：Linux

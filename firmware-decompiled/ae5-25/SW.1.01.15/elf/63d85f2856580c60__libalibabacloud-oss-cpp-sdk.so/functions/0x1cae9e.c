@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001cc37a、FUN_001cc3aa。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cc37a、FUN_001cc3aa、std::max<unsigned_int>、FUN_001cad62、FUN_001c8716，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001cae9e
 // 地址：0x1cae9e
 // 组件：libalibabacloud-oss-cpp-sdk.so

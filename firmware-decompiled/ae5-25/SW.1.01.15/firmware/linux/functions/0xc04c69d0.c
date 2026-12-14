@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、next_tgid 的调用。
+// 功能：读取 /proc 目录：按 dir_context pos 处理，在 0x100 位置用 dir_emit 输出 "self"，0x101 输出 "thread-self"，之后从 pos-0x102 用 next_tgid 遍历进程组，经 has_pid_permissions 检查后以 snprintf("%d", tgid) 和 proc_fill_cache(proc_pid_instantiate) 输出；pos 越界直接返回 0。
 // 名称：proc_pid_readdir
 // 地址：0xc04c69d0
 // 组件：Linux

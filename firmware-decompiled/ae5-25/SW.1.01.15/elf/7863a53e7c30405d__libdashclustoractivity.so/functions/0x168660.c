@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙设备搜索 StopScan 中可见停止定时器。
+// 功能：停止蓝牙扫描：Api_BtPhone 存在且 api_btPhone_isscan 为真时调用 app_btPhone_stopscan、停止 +0xd4 定时器并在日志中记录，最后清空 +0xcc 扫描标志。
 // 名称：StopScan
 // 地址：0x168660
 // 组件：libdashclustoractivity.so

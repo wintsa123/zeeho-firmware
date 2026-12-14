@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ATE 颜色演示：按序号 0/1/2 映射颜色值 0xff/0xff00/0xff00ff（其它为 0）并发出开启状态的 m_signal_ateTestColor。
 // 名称：ate_reqTestColorDemo
 // 地址：0x2d1bc
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415b1d30。
+// 功能：实现 convert：转换、编码或序列化数据；调用 QVariant::convert、FUN_415b1d30，返回处理结果。
 // 名称：convert
 // 地址：0x415b3000
 // 组件：libQt5Core.so.5.3.2

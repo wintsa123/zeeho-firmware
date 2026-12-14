@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get 的调用。
+// 功能：按名称查找 property_set 属性并校验请求的数据长度：返回数据地址，长度不足返回 -EOVERFLOW，空数组返回 -ENODATA。
 // 名称：pset_prop_find
 // 地址：0xc0588098
 // 组件：Linux

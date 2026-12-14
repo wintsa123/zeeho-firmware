@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断字符是否处于可打印 ASCII 范围 0x20–0x7e。
 // 名称：IsPrintableAscii
 // 地址：0xbd320
 // 组件：libtesting-resources.so

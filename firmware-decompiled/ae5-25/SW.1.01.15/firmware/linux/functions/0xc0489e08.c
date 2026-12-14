@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_vm_enough_memory、__vm_enough_memory 的调用。
+// 功能：frontswap 池缩容：遍历已用交换区并尝试通过 try_to_unuse 把页换回内存，配合内存预算检查逐步释放 frontswap 占用
 // 名称：frontswap_shrink
 // 地址：0xc0489e08
 // 组件：Linux

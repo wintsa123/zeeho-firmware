@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、__fmodf_finite 的调用。
+// 功能：实现 __remainderf_finite：处理相关业务逻辑；调用 ABS、__fmodf_finite，操作全局量 LAB_41f3538c、LAB_41f35378，根据条件分支处理，读写参数对象字段。
 // 名称：__remainderf_finite
 // 地址：0x41f35310
 // 组件：libm-2.30.so

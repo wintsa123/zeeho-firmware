@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutexattr_init、pthread_mutexattr_settype 的调用。
+// 功能：实现 direct_util_recursive_pthread_mutex_init：执行同步、等待或加解锁操作；调用 pthread_mutexattr_init、pthread_mutexattr_settype、pthread_mutex_init、pthread_mutexattr_destroy、__errno_location，使用字符串 "Direct/Lock: Could not initialize recursive m…"，根据条件分支处理，返回处理结果。
 // 名称：direct_util_recursive_pthread_mutex_init
 // 地址：0x1f774
 // 组件：libdirect-1.6.so.0.3.0

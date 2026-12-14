@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNumberFunction、NAN 的调用。
+// 功能：实现 xmlXPathRoundFunction：处理相关业务逻辑；调用 xmlXPathNumberFunction、NAN、FUN_00059130、fmod、VectorSignedToFloat，操作全局量 DAT_000d71ec、DAT_000d71e8，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathRoundFunction
 // 地址：0x5f9ac
 // 组件：libxml2.so.2.7.8

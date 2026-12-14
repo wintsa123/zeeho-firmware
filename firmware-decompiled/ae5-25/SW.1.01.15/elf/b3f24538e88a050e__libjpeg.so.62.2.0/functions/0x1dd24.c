@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_alloc_huff_table、jpeg_gen_optimal_table 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 jpeg_alloc_huff_table、jpeg_gen_optimal_table，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0001dd24
 // 地址：0x1dd24
 // 组件：libjpeg.so.62.2.0

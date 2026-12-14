@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按 family/daddr/spi/proto 查 SA：哈希定位后遍历桶，匹配地址与 SPI，命中则原子加引用。
 // 名称：__xfrm_state_lookup
 // 地址：0xc068e3b0
 // 组件：Linux

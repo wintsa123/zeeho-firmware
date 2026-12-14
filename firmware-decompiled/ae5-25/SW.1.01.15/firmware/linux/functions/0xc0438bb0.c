@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：顶层 rt_rq 计数入账：若 on_rt_rq 未置位且 rt_rq 存在可运行 RT 任务，则把 rt_nr_running 加到父 rt_rq 汇总并置 on_rt_rq 标志；层级不符或状态异常时 software_udf 告警。
 // 名称：enqueue_top_rt_rq
 // 地址：0xc0438bb0
 // 组件：Linux

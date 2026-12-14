@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、find_process_by_pid_part_0 的调用。
+// 功能：实现 sched_setscheduler 系统调用：用 arm_copy_from_user 复制用户 param，按 pid 查找任务（0 表示当前），调用 _sched_setscheduler 并清理栈上临时数据。
 // 名称：do_sched_setscheduler
 // 地址：0xc043398c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver_get_log_level、fprintf，使用字符串 "[GOC-E] Unsupported baudrate %d, using the de…"，并访问全局量 DAT_000afc80，根据条件分支处理。
 // 名称：FUN_0002d5a0
 // 地址：0x2d5a0
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_flush_complete_seq 的调用。
+// 功能：MQ 队列中的 flush 数据请求完成回调：关中断将请求从调度器移除，清除 PREFLUSH 标志并推进 flush 序列，完成后启动对应 hardware queue。
 // 名称：mq_flush_data_end_io
 // 地址：0xc051d600
 // 组件：Linux

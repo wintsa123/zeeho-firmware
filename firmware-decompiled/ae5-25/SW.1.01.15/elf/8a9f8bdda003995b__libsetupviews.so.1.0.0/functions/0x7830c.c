@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：QMapData<SetupEqView::SetupSubMode,QList<int>>::destroy：销毁映射子树并释放树与映射数据。
 // 名称：destroy
 // 地址：0x7830c
 // 组件：libsetupviews.so.1.0.0

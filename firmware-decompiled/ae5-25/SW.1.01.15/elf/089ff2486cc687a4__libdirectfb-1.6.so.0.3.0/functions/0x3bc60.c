@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_batchblit、dfb_clip_blit_flipped_rotated 的调用。
+// 功能：实现 Blit：处理相关业务逻辑；调用 DirectFB::IGraphicsState_Real::Blit、dfb_gfxcard_batchblit、FUN_0003b6f8、dfb_clip_blit_flipped_rotated、gBlit，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Blit
 // 地址：0x3bc60
 // 组件：libdirectfb-1.6.so.0.3.0

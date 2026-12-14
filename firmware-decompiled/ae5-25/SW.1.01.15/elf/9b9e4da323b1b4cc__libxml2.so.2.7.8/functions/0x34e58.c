@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlParseName 的调用。
+// 功能：实现 xmlParserHandlePEReference：解析输入并执行相应处理流程；调用 xmlNextChar、xmlParseName、__xmlParserDebugEntities、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "PEReference: %s "，并访问全局量 LAB_000325ec_1，按多分支选择处理路径。
 // 名称：xmlParserHandlePEReference
 // 地址：0x34e58
 // 组件：libxml2.so.2.7.8

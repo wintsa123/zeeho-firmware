@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、is_a2dp_connected 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、strcpy、is_a2dp_connected、a2dp_get_addr_by_index、FUN_0001e62c，使用字符串 "goc_app"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024ccc
 // 地址：0x24ccc
 // 组件：gocsdk

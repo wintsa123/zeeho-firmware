@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _random_read_part_0 的调用。
+// 功能：/dev/random 读入口：调用 _random_read_part_0 完成读取。
 // 名称：random_read
 // 地址：0xc0569034
 // 组件：Linux

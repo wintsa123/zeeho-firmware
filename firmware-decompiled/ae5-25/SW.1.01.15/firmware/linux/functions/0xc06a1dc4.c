@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_dev_mc_inc 的调用。
+// 功能：为指定 IPv6 地址加入对应的 solicited-node 组播组。
 // 名称：addrconf_join_solict
 // 地址：0xc06a1dc4
 // 组件：Linux

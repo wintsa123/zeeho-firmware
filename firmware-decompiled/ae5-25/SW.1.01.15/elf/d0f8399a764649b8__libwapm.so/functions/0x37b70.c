@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 high_pass_split_data：中止执行流程或报告断言失败；调用 webrtc::AudioBuffer::high_pass_split_data、__assert_fail、FUN_00037aac，使用字符串 "channel >= 0 && channel < num_channels_"，根据条件分支处理，返回处理结果。
 // 名称：high_pass_split_data
 // 地址：0x37b70
 // 组件：libwapm.so

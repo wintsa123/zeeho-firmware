@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 nl80211_crit_protocol_start：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null，使用字符串 "net/wireless/nl80211.c"，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_crit_protocol_start
 // 地址：0x18284
 // 组件：cfg80211.ko

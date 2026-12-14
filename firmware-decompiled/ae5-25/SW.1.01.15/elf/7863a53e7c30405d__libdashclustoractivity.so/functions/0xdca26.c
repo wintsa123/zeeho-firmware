@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StateInputFirst::StateInputFirst、QObject::deleteLater 的调用。
+// 功能：StateInputMid::LeftOpt：左键处理；状态号 this+0x1f4(500) 为 1 时回到首状态：置 0、new StateInputFirst 替换 this+0x1e0 并 deleteLater 自身；状态为 2..3 时把当前数字控件 UpdateState(3)、状态减 1 后再取新项 UpdateState(1)。
 // 名称：LeftOpt
 // 地址：0xdca26
 // 组件：libdashclustoractivity.so

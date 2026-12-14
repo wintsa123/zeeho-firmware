@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_transfer 的调用。
+// 功能：mux 通道 I2C 传输封装：select 通道后对父适配器调用 i2c_transfer，结束后 deselect。
 // 名称：i2c_mux_master_xfer
 // 地址：0xc05ededc
 // 组件：Linux

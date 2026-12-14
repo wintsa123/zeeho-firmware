@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 rtw_btc_ex_display_coex_info：处理相关业务逻辑；调用 snprintf、s、printk、DBG_BT_INFO、strcmp，使用字符串 "[BTCoex], %s() "，并访问全局量 LAB_00112db6，根据条件分支处理。
 // 名称：rtw_btc_ex_display_coex_info
 // 地址：0x112aec
 // 组件：8733bs.ko

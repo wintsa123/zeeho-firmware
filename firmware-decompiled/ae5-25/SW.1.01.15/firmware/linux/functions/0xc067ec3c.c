@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：地址删除时同步FIB：遍历所有fib_info，把prefsrc/local指向被删地址的下一跳标记为dead并清除local标志，返回同步的条目数。
 // 名称：fib_sync_down_addr
 // 地址：0xc067ec3c
 // 组件：Linux

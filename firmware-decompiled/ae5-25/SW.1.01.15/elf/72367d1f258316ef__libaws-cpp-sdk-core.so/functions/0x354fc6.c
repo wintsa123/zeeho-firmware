@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：CreateSha256HMACImplementation：调用 FUN_0035415c 取 SHA256 HMAC 工厂，经虚表偏移 8 创建 HMAC 实现输出 shared_ptr。
 // 名称：CreateSha256HMACImplementation
 // 地址：0x354fc6
 // 组件：libaws-cpp-sdk-core.so

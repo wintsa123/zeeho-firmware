@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、skb_clone 的调用。
+// 功能：IP分片重组准备：检查片段完整性，处理首片段与重叠，必要时克隆/扩展skb并调整rbtree节点，准备合并缓冲区。
 // 名称：inet_frag_reasm_prepare
 // 地址：0xc0681640
 // 组件：Linux

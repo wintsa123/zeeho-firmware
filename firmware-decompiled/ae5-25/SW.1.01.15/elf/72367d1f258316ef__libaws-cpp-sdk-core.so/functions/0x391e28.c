@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::pword、__assert_fail 的调用。
+// 功能：校验 ios_base 的 pword 槽位仍指向本对象后，将其清空以解除登记。
 // 名称：DeregisterStream
 // 地址：0x391e28
 // 组件：libaws-cpp-sdk-core.so

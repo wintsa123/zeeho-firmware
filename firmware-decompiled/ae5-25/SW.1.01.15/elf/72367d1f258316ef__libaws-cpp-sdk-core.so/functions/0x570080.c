@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：在线程待回收链表节点 before 前插入节点 to_add：校验 before 的 prev 有效与 to_add 非空，更新双向链接并断言 before->prev==to_add。
 // 名称：FUN_00570080
 // 地址：0x570080
 // 组件：libaws-cpp-sdk-core.so

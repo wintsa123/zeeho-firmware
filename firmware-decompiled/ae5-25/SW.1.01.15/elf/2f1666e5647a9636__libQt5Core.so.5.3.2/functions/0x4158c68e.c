@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 move_backward<int*,int*>：复制、移动或整理数据；调用 std::move_backward<int*, int*>、std::move_backward<int*,int*>，操作全局量 LAB_414d0090，返回处理结果。
 // 名称：move_backward<int*,int*>
 // 地址：0x4158c68e
 // 组件：libQt5Core.so.5.3.2

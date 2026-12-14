@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_shstrdup、direct_messages_warn 的调用。
+// 功能：实现 core_arena_add_shared_field：设置、写入或发送数据；调用 fusion_shstrdup、direct_messages_warn、fusion_hash_replace，使用字符串 "core_arena_add_shared_field"，根据条件分支处理，读写参数对象字段。
 // 名称：core_arena_add_shared_field
 // 地址：0x457bc
 // 组件：libdirectfb-1.6.so.0.3.0

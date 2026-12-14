@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 phydm_rftype2rateid_ac40：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：phydm_rftype2rateid_ac40
 // 地址：0xd9e3c
 // 组件：8821cs.ko

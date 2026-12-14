@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Decode、dfb_surface_lock_buffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 MPEG2_Decode、dfb_surface_lock_buffer、dfb_scale_linear_32、dfb_surface_unlock_buffer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00011b28
 // 地址：0x11b28
 // 组件：libidirectfbimageprovider_mpeg2.so

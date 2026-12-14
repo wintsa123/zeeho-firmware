@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_taskgroup_end 的调用。
+// 功能：实现 GOMP_workshare_task_reduction_unregister：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、GOMP_taskgroup_end、GOMP_taskgroup_reduction_unregister、free、FUN_000262d0，根据条件分支处理，读写参数对象字段。
 // 名称：GOMP_workshare_task_reduction_unregister
 // 地址：0x240d0
 // 组件：libgomp.so.1.0.0

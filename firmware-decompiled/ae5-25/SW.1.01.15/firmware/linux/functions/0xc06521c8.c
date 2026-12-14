@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_route_output_key_hash、__ip_do_redirect 的调用。
+// 功能：对指定 socket 的发送路由执行 ICMP 重定向处理：先通过 socket 查找路由，再调用 __ip_do_redirect 更新路由与邻居信息。
 // 名称：ipv4_sk_redirect
 // 地址：0xc06521c8
 // 组件：Linux

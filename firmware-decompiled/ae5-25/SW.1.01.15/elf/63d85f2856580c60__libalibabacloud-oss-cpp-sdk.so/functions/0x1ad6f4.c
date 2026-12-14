@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 ResumableCopyObject：复制、移动或整理数据；调用 AlibabaCloud::OSS::OssEncryptionClient::ResumableCopyObject、allocator、std::__cxx11::string::string、OssError::OssError、FUN_00196c5e，使用字符串 "EncryptionClientError"，返回处理结果。
 // 名称：ResumableCopyObject
 // 地址：0x1ad6f4
 // 组件：libalibabacloud-oss-cpp-sdk.so

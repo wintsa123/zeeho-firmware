@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：注销 blkcg 策略：检查无 blkg 使用该策略后移除 cgroup 控制文件、清空策略槽并释放 per-cpu 资源。
 // 名称：blkcg_policy_unregister
 // 地址：0xc052a93c
 // 组件：Linux

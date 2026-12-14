@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_move_memory 的调用。
+// 功能：实现 phydm_ra_mask_report_c2h_result：处理相关业务逻辑；调用 odm_move_memory，读写参数对象字段。
 // 名称：phydm_ra_mask_report_c2h_result
 // 地址：0xd7bf2
 // 组件：8821cs.ko

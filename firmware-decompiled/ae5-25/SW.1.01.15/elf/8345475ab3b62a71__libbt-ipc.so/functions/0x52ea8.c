@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、fseek 的调用。
+// 功能：关闭电话本数据库：按需把条目计数写回文件尾并 fsync/fflush 后关闭。
 // 名称：phonebook_db_close
 // 地址：0x52ea8
 // 组件：libbt-ipc.so

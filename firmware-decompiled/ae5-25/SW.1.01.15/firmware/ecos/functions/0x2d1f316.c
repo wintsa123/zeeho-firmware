@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d73eb4、FUN_ram_02d1f1d8。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d73eb4、FUN_ram_02d1f1d8、FUN_ram_02d1f032、FUN_ram_02e6ac52，使用字符串 "pe/pe_ecos.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02d1f316
 // 地址：0x2d1f316
 // 组件：eCos

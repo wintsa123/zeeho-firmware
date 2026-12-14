@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 const char* 指针区间中线性查找其指向的 C 字符串等于目标 std::string 的首个元素。
 // 名称：__find_if<char_const**,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>
 // 地址：0x3bbd2e
 // 组件：libaws-cpp-sdk-core.so

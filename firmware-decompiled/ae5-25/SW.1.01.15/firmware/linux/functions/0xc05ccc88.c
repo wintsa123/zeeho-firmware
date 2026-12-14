@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的清除路径（usb_stor_clear_halt），调用 usb_stor_control_msg、usb_reset_endpoint。
+// 功能：向端点发送 CLEAR_FEATURE(ENDPOINT_HALT) 清除 halt（超时 300），成功后调用 usb_reset_endpoint 复位该端点。
 // 名称：usb_stor_clear_halt
 // 地址：0xc05ccc88
 // 组件：Linux

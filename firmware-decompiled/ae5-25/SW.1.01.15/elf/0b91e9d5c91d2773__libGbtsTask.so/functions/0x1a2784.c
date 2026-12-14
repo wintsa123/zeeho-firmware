@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 CsrBtCmDmFindFreePcmSlot：清理、释放相关资源或注销对象；调用 block，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtCmDmFindFreePcmSlot
 // 地址：0x1a2784
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_ca_find_autoload 的调用。
+// 功能：按名称取拥塞控制算法 key：调用 __tcp_ca_find_autoload 查找/加载后返回其 key，未找到返回 0。
 // 名称：tcp_ca_get_key_by_name
 // 地址：0xc066e664
 // 组件：Linux

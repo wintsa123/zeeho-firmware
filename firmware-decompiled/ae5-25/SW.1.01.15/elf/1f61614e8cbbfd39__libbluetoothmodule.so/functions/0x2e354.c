@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、btPhoneAcceptCall 的调用。
+// 功能：CP 通话资源就绪处理：通话状态 this+0xb4==1 且 this[0xc6]==0 时调用 btPhoneAcceptCall(this) 接听；否则打点记录。
 // 名称：ShowCallRequestInfo_CPResourceReady
 // 地址：0x2e354
 // 组件：libbluetoothmodule.so

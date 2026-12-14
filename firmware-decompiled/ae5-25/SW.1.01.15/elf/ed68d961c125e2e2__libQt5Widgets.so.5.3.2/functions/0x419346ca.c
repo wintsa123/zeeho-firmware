@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::rowsAboutToBeRemoved、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 rowsAboutToBeRemoved：处理相关业务逻辑；调用 QListView::rowsAboutToBeRemoved、QAbstractItemView::rowsAboutToBeRemoved、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418cd874、FUN_419355d4，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：rowsAboutToBeRemoved
 // 地址：0x419346ca
 // 组件：libQt5Widgets.so.5.3.2

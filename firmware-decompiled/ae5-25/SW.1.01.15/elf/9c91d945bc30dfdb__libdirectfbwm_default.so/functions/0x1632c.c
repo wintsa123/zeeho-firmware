@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_window_post_event、dfb_window_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00016050、FUN_00014d98、FUN_00014308、dfb_window_post_event、dfb_window_destroy，使用字符串 "dfb_window"，并访问全局量 LAB_00016376，按多分支选择处理路径。
 // 名称：FUN_0001632c
 // 地址：0x1632c
 // 组件：libdirectfbwm_default.so

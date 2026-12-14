@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ECSDKConfig::getCommonConfig 的字符串重载，按键读取字符串配置。
 // 名称：getCommonConfig
 // 地址：0x5dd0c
 // 组件：libECSDKFramework.so

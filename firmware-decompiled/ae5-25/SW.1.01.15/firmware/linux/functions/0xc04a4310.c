@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_fdtable、synchronize_sched 的调用。
+// 功能：确保 files 的 fd 表能容纳 fd：检查当前 max_fds 与 rlimit NOFILE，分配新 fdtable、copy_fd_bitmaps 复制位图，RCU 发布新表并等待并发 resize 完成，最后释放旧表。
 // 名称：expand_files
 // 地址：0xc04a4310
 // 组件：Linux

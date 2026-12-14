@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __sanitizer_dump_coverage。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000de1d4、FUN_000ed6e4、FUN_000e3af4、FUN_000e6d48、FUN_000e5734，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00189a1c，根据条件分支处理。
 // 名称：FUN_000deb40
 // 地址：0xdeb40
 // 组件：libasan.so.5.0.0

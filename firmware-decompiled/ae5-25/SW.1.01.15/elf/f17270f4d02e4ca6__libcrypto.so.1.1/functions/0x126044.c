@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_nid、OBJ_nid2sn 的调用。
+// 功能：实现 PEM_X509_INFO_write_bio：设置、写入或发送数据；调用 EVP_CIPHER_nid、OBJ_nid2sn、strlen、EVP_CIPHER_iv_length、ERR_put_error，使用字符串 "crypto/pem/pem_info.c"，并访问全局量 LAB_0012607c，根据条件分支处理。
 // 名称：PEM_X509_INFO_write_bio
 // 地址：0x126044
 // 组件：libcrypto.so.1.1

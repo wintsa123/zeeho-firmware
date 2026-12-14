@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics 的调用。
+// 功能：连接关闭时更新 tcp_metrics：取得条目后按当前 RTT、cwnd、ssthresh、重排序计数与标志决定是否写回缓存。
 // 名称：tcp_update_metrics
 // 地址：0xc066f5f0
 // 组件：Linux

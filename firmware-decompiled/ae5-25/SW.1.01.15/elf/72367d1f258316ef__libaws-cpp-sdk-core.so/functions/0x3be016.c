@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_hint_unique_pos 的调用。
+// 功能：以位置提示向 map<string,SsoSession> 红黑树唯一插入常量字符串键与 SsoSession 值，重复键不插入新值。
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string_const&>,std::tuple<>>
 // 地址：0x3be016
 // 组件：libaws-cpp-sdk-core.so

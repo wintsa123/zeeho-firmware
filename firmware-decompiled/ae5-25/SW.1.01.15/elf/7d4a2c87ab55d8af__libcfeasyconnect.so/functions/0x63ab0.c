@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：BaseWidget::refresh_speed：把 this+0x1c0 的速度原始值按 ConfigWord 单位配置（字节+0xb 的 0x1f>>3）分三种量程换算取整，可选按 0.621 转为英里并向上取整，再经仪表对象虚表 +0x194 输出速度。
 // 名称：refresh_speed
 // 地址：0x63ab0
 // 组件：libcfeasyconnect.so

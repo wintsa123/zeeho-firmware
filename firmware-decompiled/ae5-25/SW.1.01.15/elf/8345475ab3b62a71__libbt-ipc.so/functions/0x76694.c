@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：H5 接收/解帧状态机：从 FIFO 收取字节，执行 SLIP 反转义、长度/校验和/CRC 校验，处理 SYNC/CONF/LINK_ACTIVE 及 ACK/序号，分发有效载荷。
 // 名称：FUN_00076694
 // 地址：0x76694
 // 组件：libbt-ipc.so

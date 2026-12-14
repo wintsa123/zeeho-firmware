@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02e6869e、preload_buf_offset、preload_size、FUN_ram_02deeee0，使用字符串 "Set PreLoad Audio STTS Table Buffer Failed %d…"，并访问全局量 LAB_ram_02def354，根据条件分支处理。
 // 名称：FUN_ram_02def320
 // 地址：0x2def320
 // 组件：eCos

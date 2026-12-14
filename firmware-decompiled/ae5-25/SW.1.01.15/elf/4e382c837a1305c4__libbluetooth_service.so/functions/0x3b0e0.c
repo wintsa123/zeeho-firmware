@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BlueToothCallBackHandle::getInstance 的调用。
+// 功能：实现 btSrv_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected、__android_log_print、BlueToothCallBackHandle::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothCallBackHandle::btAddrIsExistInVec，使…
 // 名称：btSrv_isRemoteDeviceAclConnected
 // 地址：0x3b0e0
 // 组件：libbluetooth_service.so

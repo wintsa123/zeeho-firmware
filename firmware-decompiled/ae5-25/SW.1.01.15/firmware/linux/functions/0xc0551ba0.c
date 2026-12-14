@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的注册路径（tty_register_device_attr），调用 tty_line_name、tty_cdev_add、kmem_cache_alloc。
+// 功能：注册 tty 设备节点：校验 index，按驱动类型生成设备名，调用 device_create_with_groups 创建设备，处理 tty 设备属性并返回设备指针
 // 名称：tty_register_device_attr
 // 地址：0xc0551ba0
 // 组件：Linux

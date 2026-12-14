@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：日志加载助手的进度更新：若持有对话框则按进度码显示失败/完成/百分比文案。
 // 名称：uploadLogProgessUpdate
 // 地址：0x41ea75f2
 // 组件：libcomviews.so.1.0.0

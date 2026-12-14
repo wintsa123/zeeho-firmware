@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fread、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fread、strcmp、FUN_0000c96c、fgetc、feof，使用字符串 "fmt"，并访问全局量 DAT_0000ac44，根据条件分支处理。
 // 名称：FUN_0000c990
 // 地址：0xc990
 // 组件：speexenc

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、software_udf 的调用。
+// 功能：修改TPACKET帧状态：按版本写tp_status并flush dcache。
 // 名称：__packet_set_status
 // 地址：0xc06c0d60
 // 组件：Linux

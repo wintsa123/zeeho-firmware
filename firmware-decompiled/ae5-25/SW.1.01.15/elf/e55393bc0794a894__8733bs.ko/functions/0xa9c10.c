@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_get_phy_file_path 的调用。
+// 功能：实现 hal_btcoex_AntIsolationConfig_ParaFile：处理相关业务逻辑；调用 _rtw_memset、rtw_get_phy_file_path、rtw_is_file_readable、rtw_retrieve_from_file、hal_btcoex_ParseAntIsolationConfigFile，使用字符串 "%s%sRTW: %s(): No File %s, Load from *** Arra…"，根据条件分支处理，读写参数对象字段。
 // 名称：hal_btcoex_AntIsolationConfig_ParaFile
 // 地址：0xa9c10
 // 组件：8733bs.ko

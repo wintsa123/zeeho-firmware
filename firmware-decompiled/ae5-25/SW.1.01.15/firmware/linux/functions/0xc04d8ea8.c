@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_cont_expand_simple、current_time 的调用。
+// 功能：连续扩展文件：generic_cont_expand_simple 扩展映射，更新 mtime 和 ctime，写回 inode 并等待数据与缓冲写完成。
 // 名称：fat_cont_expand
 // 地址：0xc04d8ea8
 // 组件：Linux

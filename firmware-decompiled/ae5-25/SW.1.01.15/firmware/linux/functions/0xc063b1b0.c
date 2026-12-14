@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_set_group 的调用。
+// 功能：修改设备分组 group：调用 dev_set_group 设置设备分组并返回 0。
 // 名称：change_group
 // 地址：0xc063b1b0
 // 组件：Linux

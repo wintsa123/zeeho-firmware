@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：写入 IHU ID 属性：把字符串以 persist.sys.ihuid 为键调用 property_set。
 // 名称：SetPERSIST_SYS_PROP_IHUID_MENU
 // 地址：0x14c938
 // 组件：libdashclustoractivity.so

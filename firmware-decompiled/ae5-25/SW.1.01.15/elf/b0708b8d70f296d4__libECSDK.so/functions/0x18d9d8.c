@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fread、__aeabi_idiv 的调用。
+// 功能：实现 FileRead：查询、读取或获取所需数据；调用 ECSDK_MARKUP::FilePos::FileRead、fread、__aeabi_idiv、x_AddResult、memmove，使用字符串 "read"，并访问全局量 LAB_0018da96，根据条件分支处理。
 // 名称：FileRead
 // 地址：0x18d9d8
 // 组件：libECSDK.so

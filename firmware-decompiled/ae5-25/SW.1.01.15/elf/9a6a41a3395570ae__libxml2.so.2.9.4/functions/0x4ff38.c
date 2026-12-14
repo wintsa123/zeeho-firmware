@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlListReverseSearch：查询、读取或获取所需数据；调用 FUN_0004fdcc，根据条件分支处理，返回处理结果。
 // 名称：xmlListReverseSearch
 // 地址：0x4ff38
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 PerformConversion：构造异常对象并抛出异常；调用 ECSDK_MARKUP::TextEncoding::PerformConversion、strlen、std::__cxx11::string::_M_replace、x_GetEncodingCodePage、IConv，使用字符串 "UTF-16BE"，并访问全局量 LAB_0018ab7e，根据条件分支处理。
 // 名称：PerformConversion
 // 地址：0x18a990
 // 组件：libECSDK.so

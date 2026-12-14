@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fputc、fwrite、__ctype_b_loc、putc，使用字符串 "Comment, length %ld: "，并访问全局量 LAB_00011e4e，根据条件分支处理。
 // 名称：FUN_00011cd0
 // 地址：0x11cd0
 // 组件：djpeg

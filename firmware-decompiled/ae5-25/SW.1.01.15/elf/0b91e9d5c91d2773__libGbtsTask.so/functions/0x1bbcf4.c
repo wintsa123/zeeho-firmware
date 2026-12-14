@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_DisconnectReq、CsrSchedTimerSet 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __stack_chk_fail、FUN_001bba4c、L2CA_DisconnectReq、CsrSchedTimerSet、CsrMblkMallocCreateMeta，操作全局量 DAT_0047f2a8、LAB_001bbd44，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001bbcf4
 // 地址：0x1bbcf4
 // 组件：libGbtsTask.so

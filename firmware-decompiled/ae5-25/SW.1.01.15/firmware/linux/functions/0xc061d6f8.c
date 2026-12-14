@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __splice_segment_part_0、__skb_splice_bits 的调用。
+// 功能：遍历 skb 的线性区和分片，按给定偏移与长度逐段调用 __splice_segment 生成 pipe 页段。
 // 名称：__skb_splice_bits
 // 地址：0xc061d6f8
 // 组件：Linux

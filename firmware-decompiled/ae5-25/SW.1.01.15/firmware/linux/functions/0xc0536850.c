@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strncmp 的调用。
+// 功能：解析逗号分隔的字符串 token 并与匹配表比较，返回对应 token 编号
 // 名称：match_token
 // 地址：0xc0536850
 // 组件：Linux

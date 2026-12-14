@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：set<string>::_M_get_insert_unique_pos：从根开始按 less<string> 查找插入点，键已存在返回 (it,空)，否则返回 (父节点,插入点)。
 // 名称：_M_get_insert_unique_pos
 // 地址：0xc997c
 // 组件：libtesting-resources.so

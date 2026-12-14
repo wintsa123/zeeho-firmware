@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::connect、QMetaObject::Connection::~Connection、FUN_000333ee、FUN_00032bfc、FUN_00032c18，使用字符串 "2destroyed(QObject*)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00024dc0
 // 地址：0x24dc0
 // 组件：libQt5DBus.so.5.3.2

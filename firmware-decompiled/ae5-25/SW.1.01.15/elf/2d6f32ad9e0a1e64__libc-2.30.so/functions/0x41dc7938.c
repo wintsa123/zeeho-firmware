@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、coprocessor_movefromRt 的调用。
+// 功能：实现 pvalloc：处理相关业务逻辑；调用 FUN_41dc4000、CARRY4、coprocessor_movefromRt、FUN_41dc7248，操作全局量 DAT_41e61758，根据条件分支处理，读写参数对象字段。
 // 名称：pvalloc
 // 地址：0x41dc7938
 // 组件：libc-2.30.so

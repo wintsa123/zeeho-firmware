@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：创建 request_key_auth 授权密钥：缓存分配 rka 结构并保存 callout info、请求 cred 与目标/dest keyring 引用，生成以请求 key 序列号命名的 key 并实例化链接；失败时释放 cred/key 引用和缓冲并返回错误。
 // 名称：request_key_auth_new
 // 地址：0xc0503250
 // 组件：Linux

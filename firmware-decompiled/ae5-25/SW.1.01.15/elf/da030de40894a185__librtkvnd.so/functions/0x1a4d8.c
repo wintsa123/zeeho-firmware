@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、__errno_location 的调用。
+// 功能：实现 userial_socket_open：初始化、分配或创建对象并建立所需关联；调用 socketpair、__errno_location、strerror、bw_debug、epoll_create，使用字符串 "%s, errno : %s"，并访问全局量 DAT_00046f74，根据条件分支处理。
 // 名称：userial_socket_open
 // 地址：0x1a4d8
 // 组件：librtkvnd.so

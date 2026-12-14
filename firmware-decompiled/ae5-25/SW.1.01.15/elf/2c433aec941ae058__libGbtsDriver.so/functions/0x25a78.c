@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、driver_get_log_level 的调用。
+// 功能：实现 print_time：输出日志或调试信息；调用 clock_gettime、driver_get_log_level、fprintf，使用字符串 "[GOC-D] %s %ld.%ld%s"，根据条件分支处理。
 // 名称：print_time
 // 地址：0x25a78
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rewind、fopen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor_movefromRt，使用字符串 "/etc/shadow"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000142c4
 // 地址：0x142c4
 // 组件：libnss_files-2.30.so

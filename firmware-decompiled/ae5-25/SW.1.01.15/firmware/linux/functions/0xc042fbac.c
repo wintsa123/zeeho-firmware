@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的入队路径（kthread_queue_work），调用 kthread_insert_work。
+// 功能：向 kthread_worker 排队工作：关中断后调用 kthread_insert_work 插入，返回是否成功入队。
 // 名称：kthread_queue_work
 // 地址：0xc042fbac
 // 组件：Linux

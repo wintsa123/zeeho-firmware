@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_filesystem 的调用。
+// 功能：重新挂载 SquashFS：sync_filesystem 同步文件系统并强制设置 MS_RDONLY 标志，返回 0。
 // 名称：squashfs_remount
 // 地址：0xc04d431c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AsymmetricCipher::CreateRSA_NONEImpl、AsymmetricCipher::setPublicKey 的调用。
+// 功能：实现 EncryptCEK：转换、编码或序列化数据；调用 AlibabaCloud::OSS::SimpleRSAEncryptionMaterials::EncryptCEK、AsymmetricCipher::CreateRSA_NONEImpl、AsymmetricCipher::setPublicKey、ContentCryptoMaterial::ContentKey、ContentCryptoMaterial::ContentIV，根据条件分支处理，返回处理结果。
 // 名称：EncryptCEK
 // 地址：0x1ab308
 // 组件：libalibabacloud-oss-cpp-sdk.so

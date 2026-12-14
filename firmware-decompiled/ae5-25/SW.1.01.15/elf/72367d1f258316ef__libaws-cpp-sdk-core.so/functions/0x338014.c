@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::HashingUtils::HashString、allocator 的调用。
+// 功能：按指标名称查表转换为 HttpClientMetricsType 枚举，未知名称返回默认值
 // 名称：GetHttpClientMetricTypeByName
 // 地址：0x338014
 // 组件：libaws-cpp-sdk-core.so

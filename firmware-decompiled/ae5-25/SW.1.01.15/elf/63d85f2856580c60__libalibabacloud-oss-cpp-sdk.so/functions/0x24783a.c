@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_R…：处理相关业务逻辑；调用 std::allocator<std::__cxx11::regex_traits<char>::_RegexMask> >、std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>、__addressof<std::_…
 // 名称：__relocate_a_1<std::__cxx11::regex_traits<char>::_RegexMask*,std::__cxx11::regex_traits<char>::_RegexMask*,std::allocator<std::__cxx11::regex_traits<char>::_RegexMask>>
 // 地址：0x24783a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、kmem_cache_alloc 的调用。
+// 功能：为 IDA 预分配所需内存（扩展位图或 radix 节点）
 // 名称：ida_pre_get
 // 地址：0xc052f5d4
 // 组件：Linux

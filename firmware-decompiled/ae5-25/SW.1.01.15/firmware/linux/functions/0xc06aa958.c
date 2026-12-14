@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：解析 NDISC 报文中的 TLV 选项（链路层地址、前缀、MTU、重定向头等），校验长度并标记解析错误。
 // 名称：ndisc_parse_options.part.0
 // 地址：0xc06aa958
 // 组件：Linux

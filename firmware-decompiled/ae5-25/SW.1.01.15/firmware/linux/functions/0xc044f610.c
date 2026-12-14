@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nr_iowait_cpu、CARRY4 的调用。
+// 功能：更新 idle/iowait 时间统计：按传入的 now 与上次快照累加空闲或 iowait 时间，刷新快照，并把纳秒差值换算成 cputime 输出。
 // 名称：update_ts_time_stats.constprop.0
 // 地址：0xc044f610
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocumentFragment::QTextDocumentFragment、QString::fromLatin1_helper 的调用。
+// 功能：实现 insertFromMimeData：设置、写入或发送数据；调用 QWidgetTextControl::insertFromMimeData、QTextDocumentFragment::QTextDocumentFragment、QString::fromLatin1_helper、FUN_4186e0ca、QMimeData::hasHtml，使用字符串 "application/x-qrichtext"，并访问全局量 LAB_4190b2b6，根据条件分支处理。
 // 名称：insertFromMimeData
 // 地址：0x4190b1d0
 // 组件：libQt5Widgets.so.5.3.2

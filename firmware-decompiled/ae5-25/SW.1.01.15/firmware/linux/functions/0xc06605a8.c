@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：处理 ACK 携带的 SACK 块：解析选项、校验范围并更新重传队列中 skb 的 SACK 状态与拥塞窗口。
 // 名称：tcp_sacktag_write_queue
 // 地址：0xc06605a8
 // 组件：Linux

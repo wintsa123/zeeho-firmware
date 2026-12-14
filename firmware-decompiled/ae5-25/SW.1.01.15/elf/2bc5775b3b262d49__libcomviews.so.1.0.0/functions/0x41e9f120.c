@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ComDialog 确定按钮槽：以按钮 ID 0 发出按钮点击事件。
 // 名称：okClickedSlot
 // 地址：0x41e9f120
 // 组件：libcomviews.so.1.0.0

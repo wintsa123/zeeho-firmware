@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iget5_locked、unlock_new_inode 的调用。
+// 功能：按设备号查找或分配块设备 inode：以 dev_t 为哈希键调用 iget5_locked，新 inode 时初始化 i_rdev、块位图块大小、地址空间操作表并挂入 bdev inode 链表，最后 unlock_new_inode 返回 bdev 指针
 // 名称：bdget
 // 地址：0xc04b2f74
 // 组件：Linux

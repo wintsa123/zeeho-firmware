@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_send_unregister_cfm、CsrPmemFree 的调用。
+// 功能：实现 rfc_handle_unregister_req：清理、释放相关资源或注销对象；调用 rfc_send_unregister_cfm、__stack_chk_fail、CsrPmemFree，操作全局量 LAB_002817b6，根据条件分支处理，包含循环遍历。
 // 名称：rfc_handle_unregister_req
 // 地址：0x281764
 // 组件：libGbtsTask.so

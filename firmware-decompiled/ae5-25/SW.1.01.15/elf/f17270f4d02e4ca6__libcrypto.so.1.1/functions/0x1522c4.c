@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TS_REQ_get_version、BIO_printf 的调用。
+// 功能：实现 TS_REQ_print_bio：输出日志或调试信息；调用 TS_REQ_get_version、BIO_printf、TS_MSG_IMPRINT_print_bio、TS_REQ_get_policy_id、TS_OBJ_print_bio，使用字符串 "Version: %d "，根据条件分支处理，读写参数对象字段。
 // 名称：TS_REQ_print_bio
 // 地址：0x1522c4
 // 组件：libcrypto.so.1.1

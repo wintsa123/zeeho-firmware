@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to、_M_node_allocator 的调用。
+// 功能：释放 Aws::Crt::basic_string_view<char >→std::vector<Aws::Crt::basic_string_view<char >, Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char > > > 的单个哈希节点指针：对节点对象调用分配器 destroy 并 deallocate(1) 归还内存。
 // 名称：_M_deallocate_node_ptr
 // 地址：0x3d9f6a
 // 组件：libaws-cpp-sdk-core.so

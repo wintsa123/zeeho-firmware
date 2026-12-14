@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::readObject、android::RefBase::weakref_type::decWeak 的调用。
+// 功能：实现 unflatten_binder：处理相关业务逻辑；调用 android::unflatten_binder、Parcel::readObject、android::RefBase::weakref_type::decWeak、android::RefBase::weakref_type::incWeak、android::RefBase::createWeak，操作全局量 LAB_0002ad2e、LAB_0002ad5a，根据条件分支处理，读写参数对象字段。
 // 名称：unflatten_binder
 // 地址：0x2ad04
 // 组件：libbinder.so

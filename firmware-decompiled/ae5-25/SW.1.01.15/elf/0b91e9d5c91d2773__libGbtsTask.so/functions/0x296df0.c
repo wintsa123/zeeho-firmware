@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBccmdDeinit：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrHciFreeUpstreamMessageContents、CsrPmemFree、CsrBccmdRemoveBootType，根据条件分支处理，包含循环遍历。
 // 名称：CsrBccmdDeinit
 // 地址：0x296df0
 // 组件：libGbtsTask.so

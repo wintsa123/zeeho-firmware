@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h2_validate_stream_id 的调用。
+// 功能：编码 DATA 帧：校验流 ID 并按连接/流窗口和输出缓冲容量计算读取长度，从输入流读取 body 写入帧区（含可选 padding 和 END_STREAM 标志），扣减连接与流窗口；输出空间不足或读取停滞时记录日志并返回相应状态
 // 名称：aws_h2_encode_data_frame
 // 地址：0x43e858
 // 组件：libaws-cpp-sdk-core.so

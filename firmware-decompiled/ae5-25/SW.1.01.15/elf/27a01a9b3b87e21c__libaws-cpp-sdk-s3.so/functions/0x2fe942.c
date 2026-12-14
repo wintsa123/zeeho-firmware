@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：实现 _M_get_node：查询、读取或获取所需数据；调用 _M_get_Node_allocator、allocate，返回处理结果。
 // 名称：_M_get_node
 // 地址：0x2fe942
 // 组件：libaws-cpp-sdk-s3.so

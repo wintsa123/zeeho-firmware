@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、fopen 的调用。
+// 功能：检查 JPEG 文件有效性：打开文件读取头部并检查 SOI/尺寸标记等，合法返回1。
 // 名称：jpeg_sanity_check
 // 地址：0x55148
 // 组件：libbt-ipc.so

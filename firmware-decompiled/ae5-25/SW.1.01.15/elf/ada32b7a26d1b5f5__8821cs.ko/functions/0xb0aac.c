@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtl8821c_switch_chnl_and_set_bw：设置、写入或发送数据；调用 printk、ATOMIC_READ、phy_switch_wireless_band_8821c、config_phydm_switch_channel_8821c、warn_slowpath_null，使用字符串 "%s%sRTW: [%s] bSwChnl=%d, ch=%d, bSetChnlBW=%…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_switch_chnl_and_set_bw
 // 地址：0xb0aac
 // 组件：8821cs.ko

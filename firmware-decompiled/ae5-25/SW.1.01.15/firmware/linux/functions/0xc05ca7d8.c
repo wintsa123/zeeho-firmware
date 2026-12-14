@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_device、usb_match_one_id_intf 的调用。
+// 功能：按 usb_device_id 表检测设备 quirks：遍历表项调用 usb_match_one_id，命中时累加 quirk 位并返回。
 // 名称：__usb_detect_quirks
 // 地址：0xc05ca7d8
 // 组件：Linux

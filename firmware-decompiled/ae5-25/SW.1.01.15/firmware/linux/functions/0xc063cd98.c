@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、HintPreloadData 的调用。
+// 功能：设置每 CPU 目的缓存项：释放旧 dst 引用，对新 dst 增加引用计数（dst_hold）后写入 dst 指针和 cookie 时间戳。
 // 名称：dst_cache_per_cpu_dst_set
 // 地址：0xc063cd98
 // 组件：Linux

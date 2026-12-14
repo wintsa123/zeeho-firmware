@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__alloc_percpu 的调用。
+// 功能：分配 cpuacct cgroup：分配 cpuusage 等 percpu 计数并初始化根计数，任何一步失败则释放已分配资源并返回错误。
 // 名称：cpuacct_css_alloc
 // 地址：0xc043a7e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_assert 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001fca8、__android_log_assert、valueFor，使用字符串 "WifiStateMachine"，并访问全局量 DAT_00027238，根据条件分支处理。
 // 名称：FUN_0001fd10
 // 地址：0x1fd10
 // 组件：networkmanager

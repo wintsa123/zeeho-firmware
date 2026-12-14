@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits_word、BN_lshift 的调用。
+// 功能：实现 BN_div_word：处理相关业务逻辑；调用 BN_num_bits_word、BN_lshift、FUN_0008a928，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BN_div_word
 // 地址：0x96698
 // 组件：libcrypto.so.1.1

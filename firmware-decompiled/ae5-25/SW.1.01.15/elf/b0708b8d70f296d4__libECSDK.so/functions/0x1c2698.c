@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_cmp_words、bn_sub_words 的调用。
+// 功能：实现 bn_mul_high：处理相关业务逻辑；调用 bn_cmp_words、bn_sub_words、bn_mul_comba8、bn_mul_recursive、bn_add_words，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：bn_mul_high
 // 地址：0x1c2698
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_get_dev 的调用。
+// 功能：取消已提交到 HCD 的 urb：取得设备引用后调用 unlink1 摘除队列并触发归还，随后释放设备引用。
 // 名称：usb_hcd_unlink_urb
 // 地址：0xc05c0c84
 // 组件：Linux

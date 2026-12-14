@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：切换 TCP 套接字状态并维护各状态的连接计数、内存记账与状态统计，必要时更新 socket 的错误/关闭标记。
 // 名称：tcp_set_state
 // 地址：0xc065c650
 // 组件：Linux

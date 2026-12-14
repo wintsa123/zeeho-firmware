@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_next_error_library、ERR_put_error 的调用。
+// 功能：实现 ERR_GOST_error：输出日志或调试信息；调用 ERR_get_next_error_library、ERR_put_error，操作全局量 DAT_0002bf18，根据条件分支处理。
 // 名称：ERR_GOST_error
 // 地址：0x14d30
 // 组件：libgost.so

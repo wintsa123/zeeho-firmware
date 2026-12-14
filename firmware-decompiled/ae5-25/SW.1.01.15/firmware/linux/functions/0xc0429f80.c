@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_is_async、warn_slowpath_null 的调用。
+// 功能：实现 request_module：格式化模块名，分配 argv 参数，构造 /sbin/modprobe 用户态辅助请求并同步执行加载，记录错误并释放缓冲。
 // 名称：__request_module
 // 地址：0xc0429f80
 // 组件：Linux

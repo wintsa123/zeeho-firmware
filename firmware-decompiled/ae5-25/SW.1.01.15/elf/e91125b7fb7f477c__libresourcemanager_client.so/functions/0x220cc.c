@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 associate：处理相关业务逻辑；调用 resourcemanager::CResourceManager::associate、AutoTrace::AutoTrace、android::Mutex::lock、android::Parcel::Parcel、android::Parcel::writeInt32，使用字符串 "CResourceManager"，并访问全局量 PTR___Sp_counted_ptr_0003864c，根据条件分支处理。
 // 名称：associate
 // 地址：0x220cc
 // 组件：libresourcemanager_client.so

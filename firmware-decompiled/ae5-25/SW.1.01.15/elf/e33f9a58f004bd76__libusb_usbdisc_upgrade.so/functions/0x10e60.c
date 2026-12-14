@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkUSBPort、checkCARDPort 的调用。
+// 功能：实现 UsbDisc_Upgrade：处理相关业务逻辑；调用 malloc、puts、checkUSBPort、checkCARDPort、printf，使用字符串 "malloc failed"，并访问全局量 DAT_0001107c，根据条件分支处理。
 // 名称：UsbDisc_Upgrade
 // 地址：0x10e60
 // 组件：libusb_usbdisc_upgrade.so

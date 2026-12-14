@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 Move：复制、移动或整理数据；调用 DirectFB::IWindow_Requestor::Move、fusion_call_execute3、direct_messages_derror、CoreWindow_Call，使用字符串 "%s: CoreWindow_Call( CoreWindow_Move ) failed…"，并访问全局量 DAT_0009bc74，根据条件分支处理。
 // 名称：Move
 // 地址：0x424f8
 // 组件：libdirectfb-1.6.so.0.3.0

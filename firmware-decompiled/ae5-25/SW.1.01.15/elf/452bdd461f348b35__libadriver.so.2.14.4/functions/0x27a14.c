@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plf_mem_phys2virt、FS_Write 的调用。
+// 功能：实现 IPC_FS_WriteHandler：设置、写入或发送数据；调用 printf、puts、plf_mem_phys2virt、FS_Write，使用字符串 "[%s] "，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_FS_WriteHandler
 // 地址：0x27a14
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StringUtils::Split、empty 的调用。
+// 功能：Aws::Utils::IsValidHost：用 StringUtils::Split 按 '.' 切分主机名，要求结果非空且所有标签均通过 IsValidDnsLabel。
 // 名称：IsValidHost
 // 地址：0x33e7cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_new、OPENSSL_sk_push 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_item_new、OPENSSL_sk_push、ASN1_item_free、FUN_0009df60、FUN_0009dfdc，操作全局量 DAT_001c7320、DAT_001c738c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009d380
 // 地址：0x9d380
 // 组件：libcrypto.so.1.1

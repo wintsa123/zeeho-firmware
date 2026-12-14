@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：销毁 QMap<string,QList<WifiStaInfo>> 的内部数据：递归销毁根子树（+0xc），释放树节点并 freeData 释放映射头。
 // 名称：destroy
 // 地址：0x50d2e
 // 组件：libapis.so.1.0.0

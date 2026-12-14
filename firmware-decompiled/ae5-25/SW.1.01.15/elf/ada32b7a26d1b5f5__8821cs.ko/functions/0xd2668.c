@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1bc 处的操作。
+// 功能：实现 phydm_traffic_load_decision：查询、读取或获取所需数据；操作全局量 LAB_000d27e6，根据条件分支处理，读写参数对象字段，使用常量 0x1d4、0x1d0、0x1dc。
 // 名称：phydm_traffic_load_decision
 // 地址：0xd2668
 // 组件：8821cs.ko

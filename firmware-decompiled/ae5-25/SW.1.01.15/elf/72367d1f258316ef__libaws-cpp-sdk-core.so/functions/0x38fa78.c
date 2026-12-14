@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetUpCrtLogsRedirection 的调用。
+// 功能：初始化 CRT 日志：分配/保存 CRTLogSystemInterface 实例并准备线程安全状态。
 // 名称：InitializeCRTLogging
 // 地址：0x38fa78
 // 组件：libaws-cpp-sdk-core.so

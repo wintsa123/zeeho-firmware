@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：发送 MODE SELECT 命令：把模式页写入驱动器并返回执行状态。
 // 名称：cdrom_mode_select
 // 地址：0xc05b5fe4
 // 组件：Linux

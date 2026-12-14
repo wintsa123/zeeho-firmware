@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattRegisterReq_struct、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtGenericSrvAppStartActivate：初始化、分配或创建对象并建立所需关联；调用 CsrBtGattRegisterReq_struct、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGenericSrvAppStartActivate
 // 地址：0x2c203c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<LeakageInfo> 写时复制检查：共享计数<2时直接返回，否则重新 detach 并 node_copy 拷贝元素后递减旧引用计数。
 // 名称：detach
 // 地址：0x3be82
 // 组件：libdashclustormodule.so

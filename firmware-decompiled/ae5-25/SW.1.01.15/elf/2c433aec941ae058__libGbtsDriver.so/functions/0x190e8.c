@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_time_s、driver_get_module 的调用。
+// 功能：实现 driver_watch_goodocom_value：处理相关业务逻辑；调用 driver_get_time_s、driver_get_module、FUN_0001923a、get_enc_pwdtype、Pwd_flag_inter，使用字符串 "[GOC-E] goodcom check fail over.%s"，并访问全局量 DAT_00131460，根据条件分支处理。
 // 名称：driver_watch_goodocom_value
 // 地址：0x190e8
 // 组件：libGbtsDriver.so

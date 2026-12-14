@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：实现 userial_set_port：设置、写入或发送数据；调用 strncpy，操作全局量 DAT_00046fcc，返回处理结果。
 // 名称：userial_set_port
 // 地址：0x1a328
 // 组件：librtkvnd.so

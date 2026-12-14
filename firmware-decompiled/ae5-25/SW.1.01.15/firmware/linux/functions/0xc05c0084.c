@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的映射路径（usb_hcd_map_urb_for_dma），调用 hcd_alloc_coherent、warn_slowpath_fmt、warn_slowpath_null。
+// 功能：为 USB urb 建立 DMA 映射：按传输方向和 HCD 能力处理控制 setup 缓冲、一致性分配、SG 表映射与 bounce buffer。
 // 名称：usb_hcd_map_urb_for_dma
 // 地址：0xc05c0084
 // 组件：Linux

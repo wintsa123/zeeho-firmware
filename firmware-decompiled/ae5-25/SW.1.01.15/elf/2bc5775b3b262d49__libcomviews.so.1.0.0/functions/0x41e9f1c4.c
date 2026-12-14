@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：TopDialog 确定按钮槽：以按钮标志 1 发出点击事件。
 // 名称：okClickedSlot
 // 地址：0x41e9f1c4
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、blkid_new_probe 的调用。
+// 功能：实现 blkid_new_probe_from_filename：初始化、分配或创建对象并建立所需关联；调用 open64、blkid_new_probe、blkid_probe_set_device、close、blkid_free_probe，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：blkid_new_probe_from_filename
 // 地址：0x1b56c
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、dst_release 的调用。
+// 功能：把 Fast Open SYN 携带的数据加入子套接字接收队列：克隆 skb 并剥离/校验 TCP 头，设置数据偏移与长度，更新 copied_seq 和接收内存计数，挂入 sk_receive_queue，带 FIN 时调用 tcp_fin。
 // 名称：tcp_fastopen_add_skb.part.0
 // 地址：0xc066fb24
 // 组件：Linux

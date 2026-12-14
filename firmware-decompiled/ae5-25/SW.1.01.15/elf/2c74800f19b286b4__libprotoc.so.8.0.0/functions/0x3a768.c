@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::FileDescriptorSet::FileDescriptorSet、google::protobuf::internal::RepeatedPtrFieldBase::Reserve 的调用。
+// 功能：实现 WriteDescriptorSet：设置、写入或发送数据；调用 google::protobuf::compiler::CommandLineInterface::WriteDescriptorSet、google::protobuf::FileDescriptorSet::FileDescriptorSet、google::protobuf::internal::RepeatedPtrFieldBase::Reserve、operator_new、google::protobuf::FileDesc…
 // 名称：WriteDescriptorSet
 // 地址：0x3a768
 // 组件：libprotoc.so.8.0.0

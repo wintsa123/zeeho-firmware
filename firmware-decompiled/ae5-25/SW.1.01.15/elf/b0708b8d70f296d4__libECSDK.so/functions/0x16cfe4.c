@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qrcodegen_encodeSegmentsAdvanced 的调用。
+// 功能：实现 qrcodegen_encodeSegments：转换、编码或序列化数据；调用 qrcodegen_encodeSegmentsAdvanced。
 // 名称：qrcodegen_encodeSegments
 // 地址：0x16cfe4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_UTCTIME_print、ASN1_GENERALIZEDTIME_print 的调用。
+// 功能：实现 ASN1_TIME_print：输出日志或调试信息；调用 ASN1_UTCTIME_print、ASN1_GENERALIZEDTIME_print、BIO_write，使用字符串 "Bad time value"，根据条件分支处理，返回处理结果。
 // 名称：ASN1_TIME_print
 // 地址：0x2114c4
 // 组件：libECSDK.so

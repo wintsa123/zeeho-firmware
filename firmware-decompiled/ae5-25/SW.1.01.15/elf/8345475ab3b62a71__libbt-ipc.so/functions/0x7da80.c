@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_CODEC_SBC_DecoderReset 的调用。
+// 功能：重置 mSBC 解码器：调用 SBC 解码器重置后将上下文 +0x16 置 1 以标记 mSBC 模式。
 // 名称：OI_CODEC_mSBC_DecoderReset
 // 地址：0x7da80
 // 组件：libbt-ipc.so

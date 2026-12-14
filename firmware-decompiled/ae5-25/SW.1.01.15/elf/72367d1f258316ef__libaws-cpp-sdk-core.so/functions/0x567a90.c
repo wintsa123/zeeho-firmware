@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：计算字节游标的哈希：校验游标有效，取数据指针和长度调用哈希混合核心，最后再次校验游标有效性并返回64位哈希。
 // 名称：aws_hash_byte_cursor_ptr
 // 地址：0x567a90
 // 组件：libaws-cpp-sdk-core.so

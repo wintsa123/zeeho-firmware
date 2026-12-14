@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。
+// 功能：BaseWidget::refreshBleTirePressure：刷新 BLE 胎压显示——按 ConfigWord 字节+0xc 高位模式及胎压学习标志判断数据有效性，把原始 kPa 值(0.01 精度)四舍五入并为 bar/psi/整数格式，无效显示 "--"，最后按前后轮调用仪表虚表 +0x14c/+0x150 槽更新文本与报警标志。
 // 名称：refreshBleTirePressure
 // 地址：0x64efc
 // 组件：libcfeasyconnect.so

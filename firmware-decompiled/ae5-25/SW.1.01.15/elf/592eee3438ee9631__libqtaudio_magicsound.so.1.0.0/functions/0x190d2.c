@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat::QAudioFormat 的调用。
+// 功能：实现 format：转换、编码或序列化数据；调用 QMagicsoundAudioOutput::format、QAudioFormat::QAudioFormat，返回处理结果。
 // 名称：format
 // 地址：0x190d2
 // 组件：libqtaudio_magicsound.so.1.0.0

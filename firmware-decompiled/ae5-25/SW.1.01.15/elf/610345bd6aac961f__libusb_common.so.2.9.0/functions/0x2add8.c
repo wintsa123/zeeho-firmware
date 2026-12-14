@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、__assert_fail、get、usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient、FUN_0002a4a0，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002add8
 // 地址：0x2add8
 // 组件：libusb_common.so.2.9.0

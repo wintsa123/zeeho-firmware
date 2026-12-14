@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__ 的调用。
+// 功能：实现 _M_allocate_internal_buffer：构造异常对象并抛出异常；调用 std::wfilebuf::_M_allocate_internal_buffer、__cxa_throw_bad_array_new_length、operator_new__，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_allocate_internal_buffer
 // 地址：0x26c68c
 // 组件：libECSDK.so

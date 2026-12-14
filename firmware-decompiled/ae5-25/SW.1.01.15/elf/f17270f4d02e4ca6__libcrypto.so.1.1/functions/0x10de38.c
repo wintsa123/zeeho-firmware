@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TYPE_unpack_sequence、ERR_put_error 的调用。
+// 功能：实现 PKCS5_v2_PBE_keyivgen：处理相关业务逻辑；调用 ASN1_TYPE_unpack_sequence、ERR_put_error、PBE2PARAM_free、OBJ_obj2nid、EVP_PBE_find，使用字符串 "crypto/evp/p5_crpt2.c"，根据条件分支处理。
 // 名称：PKCS5_v2_PBE_keyivgen
 // 地址：0x10de38
 // 组件：libcrypto.so.1.1

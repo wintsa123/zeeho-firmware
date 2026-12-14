@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、EVP_des_ecb 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_new、EVP_des_ecb、EVP_EncryptInit_ex、EVP_CIPHER_CTX_set_padding、EVP_EncryptUpdate，使用字符串 "OpenSSL: DES encrypt failed"，并访问全局量 LAB_000b06cc，根据条件分支处理。
 // 名称：FUN_000b062c
 // 地址：0xb062c
 // 组件：wpa_supplicant

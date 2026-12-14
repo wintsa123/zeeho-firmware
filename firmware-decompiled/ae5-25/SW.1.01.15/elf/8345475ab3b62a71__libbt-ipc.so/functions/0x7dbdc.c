@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：联合立体声 SBC 样本读取：按 bits/scale factors 对 mid/side 通道码字做反量化并恢复左右声道频域样本。
 // 名称：OI_SBC_ReadSamplesJoint
 // 地址：0x7dbdc
 // 组件：libbt-ipc.so

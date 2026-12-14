@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：Android 已启用函数列表 sysfs 显示：mutex_lock 遍历函数链表，用 sprintf %s, 依次拼接函数名，解锁后把末尾逗号替换为换行并返回总长度，空链表返回 0。
 // 名称：functions_show
 // 地址：0xc05df11c
 // 组件：Linux

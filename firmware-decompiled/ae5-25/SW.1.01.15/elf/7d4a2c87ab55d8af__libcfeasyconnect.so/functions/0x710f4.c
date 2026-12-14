@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：左转向灯：param_1==0 调用虚表 +0x340，非0调用 +0x33c。
 // 名称：slots_lamp_turn_left
 // 地址：0x710f4
 // 组件：libcfeasyconnect.so

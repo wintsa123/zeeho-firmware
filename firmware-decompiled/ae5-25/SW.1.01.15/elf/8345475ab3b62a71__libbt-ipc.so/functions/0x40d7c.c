@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_stop_linker 的调用。
+// 功能：断开所有 profile 连接：停止连接器/链路，遍历已连接链表会话，对活动连接发起断开并在开启 removebond 时记录时间戳。
 // 名称：app_disconnect_all_profiles
 // 地址：0x40d7c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_get_next_cid、l2cap_max_mtu 的调用。
+// 功能：建立经典 AVRCP L2CAP 信道：初始化控制块、分配本地 CID，向 PSM 0x17 创建 L2CAP 连接并保存连接参数。
 // 名称：avrcp_connect
 // 地址：0x64044
 // 组件：libbt-ipc.so

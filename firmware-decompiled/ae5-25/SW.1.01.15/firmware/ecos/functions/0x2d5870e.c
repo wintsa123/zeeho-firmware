@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d54cf6、FUN_ram_02d5765c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d54cf6、FUN_ram_02d5765c、FUN_ram_02e6869e、s，使用字符串 "[GCU] Stop PGC Fail "，根据条件分支处理。
 // 名称：FUN_ram_02d5870e
 // 地址：0x2d5870e
 // 组件：eCos

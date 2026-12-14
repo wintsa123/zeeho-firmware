@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtc_DelayEstimatorProcessFix 的调用。
+// 功能：实现 WebRtcAecm_ProcessBlock：中止执行流程或报告断言失败；调用 memcpy、FUN_0002f6f2、WebRtc_DelayEstimatorProcessFix、WebRtcAecm_CalcEnergies、WebRtcAecm_CalcStepSize，使用字符串 "shiftFromNearToNoise >= 0"，并访问全局量 LAB_000305c6，根据条件分支处理。
 // 名称：WebRtcAecm_ProcessBlock
 // 地址：0x3023c
 // 组件：libwapm.so

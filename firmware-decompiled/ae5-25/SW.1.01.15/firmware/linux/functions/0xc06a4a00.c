@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、nla_find 的调用。
+// 功能：处理多路径 IPv6 路由删除：遍历 RTA_MULTIPATH 中每个 nexthop 并逐个调用 ip6_route_del 删除。
 // 名称：ip6_route_multipath_del
 // 地址：0xc06a4a00
 // 组件：Linux

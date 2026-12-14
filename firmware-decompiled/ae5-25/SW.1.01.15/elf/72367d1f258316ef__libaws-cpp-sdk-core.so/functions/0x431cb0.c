@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把节点追加到 chunk 链表尾部：转调 FUN_00431b8c 插入后断言 param_2 已成为链表尾节点
 // 名称：FUN_00431cb0
 // 地址：0x431cb0
 // 组件：libaws-cpp-sdk-core.so

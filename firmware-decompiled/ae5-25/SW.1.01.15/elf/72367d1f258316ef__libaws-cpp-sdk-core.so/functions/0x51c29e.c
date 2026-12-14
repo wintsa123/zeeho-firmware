@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：解析客户端 key_share 扩展：读取条目数量与每组长度，按 ECC/PQ 组类型分发解析服务器公钥并更新连接密钥参数；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051c29e
 // 地址：0x51c29e
 // 组件：libaws-cpp-sdk-core.so

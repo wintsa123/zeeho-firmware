@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：unbound 池 rescuer 线程：把 worker 挂到池上，循环取需要救援的 pwq 并执行其中 work，在内存回收等场景下避免普通 worker 阻塞，空闲时睡眠。
 // 名称：rescuer_thread
 // 地址：0xc042c558
 // 组件：Linux

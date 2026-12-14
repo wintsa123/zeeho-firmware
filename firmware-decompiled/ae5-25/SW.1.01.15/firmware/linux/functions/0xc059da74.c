@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtouint 的调用。
+// 功能：sysfs eh_timeout 写回调：需 CAP_SYS_ADMIN，解析十进制秒数并乘以 100 写入 scsi_device 的错误处理超时字段。
 // 名称：sdev_store_eh_timeout
 // 地址：0xc059da74
 // 组件：Linux

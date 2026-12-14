@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kthread_unpark 的调用。
+// 功能：解除 kthread 暂停的封装：校验 park 状态后调用 __kthread_unpark 唤醒线程。
 // 名称：kthread_unpark
 // 地址：0xc042fe54
 // 组件：Linux

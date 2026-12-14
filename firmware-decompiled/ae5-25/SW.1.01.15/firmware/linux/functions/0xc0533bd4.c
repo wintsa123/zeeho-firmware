@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、SBORROW4 的调用。
+// 功能：向 timerqueue 插入定时器节点：按到期时间放入红黑树
 // 名称：timerqueue_add
 // 地址：0xc0533bd4
 // 组件：Linux

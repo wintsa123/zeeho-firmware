@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_rcv_finish 的调用。
+// 功能：传输模式xfrm处理完成后调用ip6_rcv_finish完成IPv6接收。
 // 名称：xfrm6_transport_finish
 // 地址：0xc06bb85c
 // 组件：Linux

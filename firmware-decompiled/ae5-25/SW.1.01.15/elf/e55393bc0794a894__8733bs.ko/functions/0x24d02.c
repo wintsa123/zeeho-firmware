@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、_rtw_memcpy 的调用。
+// 功能：实现 rtw_macaddr_cfg：处理相关业务逻辑；调用 warn_slowpath_null、_rtw_memcpy、key_2char2num、rtw_check_invalid_mac_address、printk，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_ieee80…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_macaddr_cfg
 // 地址：0x24d02
 // 组件：8733bs.ko

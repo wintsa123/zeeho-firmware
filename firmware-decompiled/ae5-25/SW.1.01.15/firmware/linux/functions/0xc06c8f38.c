@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、klist_dec_and_del 的调用。
+// 功能：klist 反向迭代取前一个节点：无当前节点时取链表尾节点，否则取当前节点前驱并调用 klist_dec_and_del 释放旧节点引用；跳过带删除标记(最低位)的节点，对新节点递增 kref，必要时调用节点的 release 回调释放旧节点，返回新节点或NULL。
 // 名称：klist_prev
 // 地址：0xc06c8f38
 // 组件：Linux

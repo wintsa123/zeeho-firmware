@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、unlink 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00036bf4、FUN_0001bb38、close、unlink，使用字符串 "/var/run/mdnsd"，并访问全局量 DAT_0007ace0，根据条件分支处理。
 // 名称：FUN_0003b890
 // 地址：0x3b890
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：校验 BBT 描述符：检查选项、页偏移、位图长度等字段是否匹配芯片几何，调整 maxblocks 等参数。
 // 名称：verify_bbt_descr
 // 地址：0xc05b1768
 // 组件：Linux

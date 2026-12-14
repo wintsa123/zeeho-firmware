@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 _Sp_counted_ptr_inplace<DefaultMonitoringFactory> 分配 1 个控制块，并用 __allocated_ptr 做异常安全守卫后返回。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<Aws::Monitoring::DefaultMonitoringFactory,std::allocator<Aws::Monitoring::DefaultMonitoringFactory>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x33c458
 // 组件：libaws-cpp-sdk-core.so

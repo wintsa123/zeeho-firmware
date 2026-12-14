@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_FreeConfigPtrs、SIG_SignalCreateConfigSignal 的调用。
+// 功能：实现 CID_FsmConfigRsp：处理相关业务逻辑；调用 FUN_0027249c、FUN_002721fc、L2CA_FreeConfigPtrs、FUN_00272340、SIG_SignalCreateConfigSignal，操作全局量 LAB_00273126、LAB_00273152，根据条件分支处理，包含循环遍历。
 // 名称：CID_FsmConfigRsp
 // 地址：0x2730f4
 // 组件：libGbtsTask.so

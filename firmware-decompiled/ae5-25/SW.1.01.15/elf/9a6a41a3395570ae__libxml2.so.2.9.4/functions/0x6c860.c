@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathStringFunction 的调用。
+// 功能：实现 xmlXPathStartsWithFunction：处理相关业务逻辑；调用 xmlXPathErr、xmlXPathStringFunction、valuePop、xmlStrlen、xmlStrncmp，操作全局量 LAB_0006c8c4，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathStartsWithFunction
 // 地址：0x6c860
 // 组件：libxml2.so.2.9.4

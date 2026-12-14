@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：HID gadget 字符设备 release：全局 hidg 对象为空时打印并返回 -1，否则清零打开计数与端口私有字段。
 // 名称：f_hidg_release
 // 地址：0xc05da4f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_txpwr_lmt_add 的调用。
+// 功能：实现 phy_set_tx_power_limit_ex：设置、写入或发送数据；调用 FUN_00098ffc、printk、FUN_00098f4a、rtw_txpwr_lmt_add，使用字符串 "%s%sRTW: Illegal power limit value [ch %d][va…"，按多分支选择处理路径。
 // 名称：phy_set_tx_power_limit_ex
 // 地址：0x9e26a
 // 组件：8733bs.ko

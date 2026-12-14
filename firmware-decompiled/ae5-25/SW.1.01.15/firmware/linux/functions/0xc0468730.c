@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、start_isolate_page_range 的调用。
+// 功能：连续内存分配：对齐范围后隔离页、迁移与回收页、隔离空闲页；失败路径回滚隔离并释放已取页。
 // 名称：alloc_contig_range
 // 地址：0xc0468730
 // 组件：Linux

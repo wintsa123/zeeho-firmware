@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、String8 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、pthread_mutex_destroy、FUN_000141e8、android::String8::~String8、FUN_00015d02，操作全局量 PTR_FUN_00020a70_1_0003f070、PTR_LAB_00020a84_1_0003f14c，读写参数对象字段，返回处理结果。
 // 名称：FUN_00020a70
 // 地址：0x20a70
 // 组件：resourcemanager

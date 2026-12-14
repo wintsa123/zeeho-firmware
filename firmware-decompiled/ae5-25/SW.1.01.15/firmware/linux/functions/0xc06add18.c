@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udp6_lib_lookup、HintPreloadData 的调用。
+// 功能：处理 UDPv6 收到的 ICMPv6 错误：查找对应 socket、转换错误码、更新 PMTU 与重定向状态并排队错误报告。
 // 名称：__udp6_lib_err
 // 地址：0xc06add18
 // 组件：Linux

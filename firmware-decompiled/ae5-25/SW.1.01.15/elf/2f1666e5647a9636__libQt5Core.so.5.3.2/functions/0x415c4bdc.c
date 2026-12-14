@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 computeStatesToExit、computePendingRestorables 的调用。
+// 功能：实现 microstep：处理相关业务逻辑；调用 QStateMachinePrivate::microstep、computeStatesToExit、computePendingRestorables、computeStatesToEnter、computePropertyAssignments，根据条件分支处理，返回处理结果。
 // 名称：microstep
 // 地址：0x415c4bdc
 // 组件：libQt5Core.so.5.3.2

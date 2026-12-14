@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmalloc_slab、disableIRQinterrupts 的调用。
+// 功能：普通 kmalloc：大小上限校验后由 kmalloc_slab 定位缓存，先走 CPU 快速分配路径，失败调用 cache_alloc_refill，GFP_ZERO 清零
 // 名称：__kmalloc
 // 地址：0xc048aef0
 // 组件：Linux

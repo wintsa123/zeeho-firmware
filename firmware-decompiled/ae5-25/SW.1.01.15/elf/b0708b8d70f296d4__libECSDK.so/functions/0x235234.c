@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::get_unexpected、std::get_terminate 的调用。
+// 功能：实现 __cxa_init_primary_exception：初始化、分配或创建对象并建立所需关联；调用 std::get_unexpected、std::get_terminate，操作全局量 DAT_002351f1，读写参数对象字段，返回处理结果。
 // 名称：__cxa_init_primary_exception
 // 地址：0x235234
 // 组件：libECSDK.so

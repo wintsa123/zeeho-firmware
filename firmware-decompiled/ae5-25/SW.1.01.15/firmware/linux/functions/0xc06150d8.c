@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：NCM function 实例初始化：打印初始化日志，从 kmem_cache 分配私有结构并保存到 function_instance+4。
 // 名称：ncm_function_init
 // 地址：0xc06150d8
 // 组件：Linux

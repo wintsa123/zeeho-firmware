@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__netlink_kernel_create 的调用。
+// 功能：为网络命名空间创建 NETLINK_XFRM 内核 socket，失败返回 -ENOMEM。
 // 名称：xfrm_user_net_init
 // 地址：0xc07f1b9c
 // 组件：Linux

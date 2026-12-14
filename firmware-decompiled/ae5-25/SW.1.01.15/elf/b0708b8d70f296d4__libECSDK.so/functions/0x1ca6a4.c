@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、RAND_bytes 的调用。
+// 功能：实现 RSA_padding_add_SSLv23：设置、写入或发送数据；调用 ERR_put_error、RAND_bytes、builtin_memcpy、memcpy，使用字符串 "rsa_ssl.c"，根据条件分支处理，包含循环遍历。
 // 名称：RSA_padding_add_SSLv23
 // 地址：0x1ca6a4
 // 组件：libECSDK.so

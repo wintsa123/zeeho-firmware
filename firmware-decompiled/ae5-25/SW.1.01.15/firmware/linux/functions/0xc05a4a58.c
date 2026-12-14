@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__memzero 的调用。
+// 功能：设置光盘块长度：构造 MODE SENSE/SELECT 命令（读写块长度页），通过 sr_do_ioctl 查询或修改当前块长度，并检查返回值。
 // 名称：sr_set_blocklength
 // 地址：0xc05a4a58
 // 组件：Linux

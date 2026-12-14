@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、qBadAlloc 的调用。
+// 功能：QVector<unsigned int>::reallocData：容量为 0 时改用 shared_null；共享计数小于 2 且容量相同则仅调整 size 并对新增元素清零；否则重新分配数据块、复制 min(旧size,新size) 个元素、把新增尾部清零并保留共享标记，最后递减并释放旧数据块。
 // 名称：reallocData
 // 地址：0x4103154c
 // 组件：liblut8res.so.1.0.0

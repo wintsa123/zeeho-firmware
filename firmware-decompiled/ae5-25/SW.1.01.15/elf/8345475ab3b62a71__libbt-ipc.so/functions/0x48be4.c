@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avbp_ct_browse_now_playing_list、bw_debug 的调用。
+// 功能：获取 AVRCP 当前播放列表接口：调用 lib_avbp_ct_browse_now_playing_list 读取列表。
 // 名称：btAPI_AVRCP_CT_BROWSING_NowPlayingList
 // 地址：0x48be4
 // 组件：libbt-ipc.so

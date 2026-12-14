@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once 的调用。
+// 功能：pthread_once 包装：先检查 36b318 运行状态，正常时调用 pthread_once 执行一次性初始化，异常时返回 -1。
 // 名称：FUN_003a35b6
 // 地址：0x3a35b6
 // 组件：libaws-cpp-sdk-core.so

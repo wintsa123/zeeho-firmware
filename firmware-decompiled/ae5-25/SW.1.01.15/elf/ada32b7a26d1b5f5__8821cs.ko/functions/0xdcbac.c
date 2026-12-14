@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x4a6 处的操作。
+// 功能：实现 phydm_dfs_parameter_init：初始化、分配或创建对象并建立所需关联；包含循环遍历，读写参数对象字段，使用常量 0x47a、0x496、0x49b。
 // 名称：phydm_dfs_parameter_init
 // 地址：0xdcbac
 // 组件：8821cs.ko

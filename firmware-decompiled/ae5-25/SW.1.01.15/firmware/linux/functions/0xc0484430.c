@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 walk_page_test、walk_pgd_range 的调用。
+// 功能：对单个 VMA 区间执行页表遍历：直接设置 walk->vma 后调用 walk_page_range(vma->vm_start, vma->vm_end) 并返回结果。
 // 名称：walk_page_vma
 // 地址：0xc0484430
 // 组件：Linux

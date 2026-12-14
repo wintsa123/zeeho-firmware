@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__inode_wait_for_writeback 的调用。
+// 功能：同步写回单个 inode：先检查 inode->i_state(0x60) 的 I_DIRTY/I_SYNC 一致性并告警；若 I_SYNC 已置位则仅在 WB_SYNC_ALL 时调用 __inode_wait_for_writeback 等待，否则直接返回；无脏标志且 mapping 无 tagged 项时返回 0；否则置 I_SYNC、调用 __writeback_single_inode 写回；若写回后已不脏则把 inode 从 i_io_list 摘除并 wb_io_lists_depopulated；最后清 I_SYNC、inode_add_lru、wake_up_bit(I_SYNC) 并返回错误码。
 // 名称：writeback_single_inode
 // 地址：0xc04aba60
 // 组件：Linux

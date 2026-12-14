@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda 的调用。
+// 功能：SSO 会话属性访问函数表查找 lambda：比较表项属性名与目标名称是否相等。
 // 名称：operator()
 // 地址：0x3b2410
 // 组件：libaws-cpp-sdk-core.so

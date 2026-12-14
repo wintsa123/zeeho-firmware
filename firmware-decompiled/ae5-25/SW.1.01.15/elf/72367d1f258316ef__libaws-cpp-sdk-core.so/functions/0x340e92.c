@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：DateTime::Diff：计算两个 DateTime 内部时间点之差并转换为毫秒 duration 返回。
 // 名称：Diff
 // 地址：0x340e92
 // 组件：libaws-cpp-sdk-core.so

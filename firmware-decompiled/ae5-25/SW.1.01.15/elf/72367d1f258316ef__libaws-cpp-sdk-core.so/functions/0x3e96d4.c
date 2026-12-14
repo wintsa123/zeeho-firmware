@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_get_string、StlAllocator 的调用。
+// 功能：把 JsonView 当前节点解释为 CrtString：节点有效且 aws_json_value_get_string 成功时按返回缓冲构造字符串，否则返回空串。
 // 名称：AsString[abi:cxx11]
 // 地址：0x3e96d4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实时互斥锁可中断加锁(rt_mutex_lock_interruptible)：原子 CAS 把 owner 设为当前任务成功则直接返回；否则调用 rt_mutex_slowlock 以 TASK_INTERRUPTIBLE(1)、无超时模式进入可中断阻塞等待。
 // 名称：rt_mutex_lock_interruptible
 // 地址：0xc06ce288
 // 组件：Linux

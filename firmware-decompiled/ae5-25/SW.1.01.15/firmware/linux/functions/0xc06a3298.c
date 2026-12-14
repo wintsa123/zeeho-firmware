@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6addrlbl_fill_constprop_0 的调用。
+// 功能：RTM_GETADDRLABEL 批量导出回调：遍历地址标签规则链表，逐条调用 ip6addrlbl_fill 填充响应。
 // 名称：ip6addrlbl_dump
 // 地址：0xc06a3298
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_short_entry、strncmp 的调用。
+// 功能：在 FAT 目录中扫描指定 8.3 短名：逐项调用 fat_get_short_entry 并比较名称，返回匹配项偏移。
 // 名称：fat_scan
 // 地址：0xc04d6960
 // 组件：Linux

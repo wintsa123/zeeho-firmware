@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、hide_cursor 的调用。
+// 功能：控制台工作队列回调：console_lock 下执行挂起的控制台切换、消隐/唤醒、清除选择区及显示更新并广播事件。
 // 名称：console_callback
 // 地址：0xc0561ee0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：验证 device 是否为 I2C adapter：比较 device 的 type 是否为 i2c_adapter_type，匹配时返回对应 i2c_adapter 指针。
 // 名称：i2c_verify_adapter
 // 地址：0xc05eb570
 // 组件：Linux

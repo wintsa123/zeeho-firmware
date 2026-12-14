@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse、printk 的调用。
+// 功能：解析 early 启动保护参数 size@addr：用 memparse 取出长度与地址，要求二者按 4MB 对齐且已有条目少于 3 个才写入全局数组，否则打印非法或超限提示。
 // 名称：early_sp_bootup_prot
 // 地址：0xc07e2038
 // 组件：Linux

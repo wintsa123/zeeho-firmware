@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析启动参数 rootdelay：用 simple_strtoul 把参数解析为以秒为单位的根等待延迟，存入全局变量 DAT_c07f6064，返回1。
 // 名称：root_delay_setup
 // 地址：0xc07debaa
 // 组件：Linux

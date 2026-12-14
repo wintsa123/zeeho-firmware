@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 createNode、copy 的调用。
+// 功能：QMapNode<QString,QMap<QString,QVariant>>::copy：递归复制外层 QMap 节点，createNode 复制 QString key 与内层 QMap 值，复制颜色位并递归复制左右子树、修正父指针。
 // 名称：copy
 // 地址：0x4212b714
 // 组件：libsysset.so.1.0.0

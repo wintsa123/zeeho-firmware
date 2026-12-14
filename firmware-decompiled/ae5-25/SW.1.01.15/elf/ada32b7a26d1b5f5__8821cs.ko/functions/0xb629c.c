@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、rtl8821c_gethwreg 的调用。
+// 功能：实现 gethwreg：处理相关业务逻辑；调用 _rtw_read8、rtl8821c_gethwreg，根据条件分支处理，读写参数对象字段。
 // 名称：gethwreg
 // 地址：0xb629c
 // 组件：8821cs.ko

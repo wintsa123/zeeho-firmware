@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、synchronize_net 的调用。
+// 功能：遍历 offload 类型注册链表查找匹配项并摘除节点，未命中时通过 printk 打印告警，最后统一 synchronize_net 等待在途处理结束。
 // 名称：dev_remove_offload
 // 地址：0xc0624540
 // 组件：Linux

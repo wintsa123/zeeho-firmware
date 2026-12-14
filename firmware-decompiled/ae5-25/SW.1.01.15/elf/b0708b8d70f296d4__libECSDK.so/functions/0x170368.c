@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecQueue_lock、ecQueue_unlock 的调用。
+// 功能：实现 ecQueue_put：设置、写入或发送数据；调用 ecQueue_lock、malloc、ecQueue_unlock，操作全局量 LAB_0017039e，根据条件分支处理，读写参数对象字段。
 // 名称：ecQueue_put
 // 地址：0x170368
 // 组件：libECSDK.so

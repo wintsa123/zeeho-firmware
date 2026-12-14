@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000636b8、FUN_00087e38、CARRY4、FUN_00088458、VectorSignedToFloat，操作全局量 LAB_000554f0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00055494
 // 地址：0x55494
 // 组件：gocsdk

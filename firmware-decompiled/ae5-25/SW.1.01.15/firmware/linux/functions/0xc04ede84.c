@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、DataSynchronizationBarrier 的调用。
+// 功能：按 reg32 描述表打印寄存器：循环 seq_printf 输出每个寄存器名及其在基址+偏移处的 32 位值，支持可选前缀字符串。
 // 名称：debugfs_print_regs32
 // 地址：0xc04ede84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_wait、AudioThread::exitPending 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 RemoteCallNotifierWorker::threadLoop、sem_wait、AudioThread::exitPending、audioPrint、pthread_mutex_lock，使用字符串 "<1>[%s %s %s %d] INF:"，并访问全局量 LAB_0002d888，根据条件分支处理。
 // 名称：threadLoop
 // 地址：0x2d7ec
 // 组件：libasclient.so.2.14.4

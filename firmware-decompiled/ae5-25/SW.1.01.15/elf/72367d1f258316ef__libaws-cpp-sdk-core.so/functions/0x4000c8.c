@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_tls_ctx_options_set_verify_peer 的调用。
+// 功能：设置 TLS 是否校验证书链：断言选项已初始化，调用 aws_tls_ctx_options_set_verify_peer。
 // 名称：SetVerifyPeer
 // 地址：0x4000c8
 // 组件：libaws-cpp-sdk-core.so

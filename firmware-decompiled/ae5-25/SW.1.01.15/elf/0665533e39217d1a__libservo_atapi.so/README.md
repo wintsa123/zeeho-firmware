@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 59 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 59 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libservo_atapi.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getODDdrv\_fd、closeODDdrv\_fd、ioctl\_InvalidateAgid。以下功能依据静态注释推断。
+共享库 · atapiCheckSrDeviceNodeExist、atapiInitRequest、atapiReadDiscStruct。以下功能依据静态注释推断。
 
-- [0x10e00](functions/0x10e00.c) 读取 ODDdrv\_fd。
-- [0x10e70](functions/0x10e70.c) 关闭 ODDdrv\_fd。
-- [0x112a0](functions/0x112a0.c) 将调用转交给 atapiReportKey。
+- [0x10e94](functions/0x10e94.c) 实现 atapiCheckSrDeviceNodeExist：检查条件或比较数据并返回判断结果；调用 sprintf、access、getODDdrv\_fd、\_\_android\_log\_print、closeODDdrv\_fd，使用字符串 "/dev/sr%d"，根据条件分支处理，包含循环遍历。
+- [0x10f08](functions/0x10f08.c) 实现 atapiInitRequest：初始化、分配或创建对象并建立所需关联；调用 memset，根据条件分支处理，读写参数对象字段。
+- [0x10f68](functions/0x10f68.c) 实现 atapiReadDiscStruct：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

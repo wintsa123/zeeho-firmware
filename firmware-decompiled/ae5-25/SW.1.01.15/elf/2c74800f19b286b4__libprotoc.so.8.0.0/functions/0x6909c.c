@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OptionsValue、std::__cxx11::string::compare 的调用。
+// 功能：实现 FixOptionsForEnum：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixOptionsForEnum、ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::MessageLite::SerializeAsString_ab…
 // 名称：FixOptionsForEnum
 // 地址：0x6909c
 // 组件：libprotoc.so.8.0.0

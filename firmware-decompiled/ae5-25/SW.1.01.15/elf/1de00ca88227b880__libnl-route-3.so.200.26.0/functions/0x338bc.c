@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_af_alloc 的调用。
+// 功能：实现 rtnl_link_inet6_set_addr_gen_mode：设置、写入或发送数据；调用 rtnl_link_af_alloc，操作全局量 DAT_00071548，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_inet6_set_addr_gen_mode
 // 地址：0x338bc
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_match_name、av_guess_format 的调用。
+// 功能：实现 av_guess_codec：处理相关业务逻辑；调用 av_match_name、av_guess_format，使用字符串 "segment"，根据条件分支处理。
 // 名称：av_guess_codec
 // 地址：0x3e4a0
 // 组件：libavformat.so.56.15.102

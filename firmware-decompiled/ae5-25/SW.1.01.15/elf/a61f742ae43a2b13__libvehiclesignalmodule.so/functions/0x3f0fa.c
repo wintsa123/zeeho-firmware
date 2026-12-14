@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、_Rb_tree 的调用。
+// 功能：加锁后将 queued 分片映射（句柄 +0x50）拷贝构造到输出参数。
 // 名称：GetQueuedParts
 // 地址：0x3f0fa
 // 组件：libvehiclesignalmodule.so

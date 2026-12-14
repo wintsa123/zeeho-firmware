@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：将 property_entry 数组转换为 property_set 并作为 secondary fwnode 绑定到设备：深拷贝名称、值、字符串数组并登记。
 // 名称：device_add_properties
 // 地址：0xc058824c
 // 组件：Linux

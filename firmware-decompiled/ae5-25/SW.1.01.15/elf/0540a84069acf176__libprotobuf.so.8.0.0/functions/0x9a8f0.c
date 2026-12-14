@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、TryConsume 的调用。
+// 功能：实现 ParseUserDefinedType：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseUserDefinedType、find、TryConsume、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，并访问全局量 DAT_000c1540，根据条件分支处理。
 // 名称：ParseUserDefinedType
 // 地址：0x9a8f0
 // 组件：libprotobuf.so.8.0.0

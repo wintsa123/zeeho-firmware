@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、convertToPostscriptFontFamilyName 的调用。
+// 功能：实现 properties：处理相关业务逻辑；调用 QFontEngine::properties、QString::toUtf8_helper、convertToPostscriptFontFamilyName、FUN_41adc2cc、QByteArray::append，读写参数对象字段，返回处理结果。
 // 名称：properties
 // 地址：0x41b0ec30
 // 组件：libQt5Gui.so.5.3.2

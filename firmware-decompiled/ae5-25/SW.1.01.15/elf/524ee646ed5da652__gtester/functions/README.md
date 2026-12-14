@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 90 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 90 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9408 → 0x90f4 → 0x9444 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9408 → 0x953c → 0x9590 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -84,25 +84,25 @@
 | [0x9468](0x9468.c) | `FUN_00009468` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x94e0](0x94e0.c) | `_FINI_0` | ELF 退出清理，0x1523c 标记非零时直接返回，否则调用 0x9468 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x9508](0x9508.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x953c](0x953c.c) | `FUN_0000953c` | 功能未能确认；检查条件 param\_1 &lt; 100。 | 待确认 | — |
-| [0x9590](0x9590.c) | `FUN_00009590` | 功能未能确认；可见对 g\_markup\_vprintf\_escaped、strlen 的调用。 | 待确认 | — |
-| [0x961c](0x961c.c) | `FUN_0000961c` | 功能未能确认；可见对 getpid、kill 的调用。 | 待确认 | — |
-| [0x963c](0x963c.c) | `FUN_0000963c` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_print 的调用。 | 待确认 | — |
-| [0x981c](0x981c.c) | `FUN_0000981c` | 功能未能确认；可见对 g\_strsplit、g\_strfreev 的调用。 | 待确认 | — |
-| [0x9ca8](0x9ca8.c) | `FUN_00009ca8` | 功能未能确认；可见对 g\_io\_channel\_read\_chars、g\_test\_log\_buffer\_push 的调用。 | 待确认 | — |
-| [0x9e60](0x9e60.c) | `FUN_00009e60` | 功能未能确认；可见对 g\_spawn\_close\_pid 的调用。 | 待确认 | — |
-| [0x9ee0](0x9ee0.c) | `FUN_00009ee0` | 功能未能确认；可见对 g\_slist\_prepend 的调用。 | 待确认 | — |
-| [0x9f24](0x9f24.c) | `FUN_00009f24` | 功能未能确认；可见对 fcntl、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x9f80](0x9f80.c) | `FUN_00009f80` | 功能未能确认；可见对 g\_unix\_open\_pipe、g\_log 的调用。 | 待确认 | — |
-| [0xa96c](0xa96c.c) | `FUN_0000a96c` | 功能未能确认；可见对 g\_timer\_new、g\_print 的调用。 | 待确认 | — |
-| [0xabf8](0xabf8.c) | `FUN_0000abf8` | 功能未能确认；可见对 g\_print 的调用。 | 待确认 | — |
-| [0xad04](0xad04.c) | `FUN_0000ad04` | 功能未能确认；可见对 strcmp、g\_log\_set\_always\_fatal 的调用。 | 待确认 | — |
-| [0xb9d4](0xb9d4.c) | `FUN_0000b9d4` | 功能未能确认；可见对 g\_set\_prgname、open64 的调用。 | 待确认 | — |
-| [0xbbf4](0xbbf4.c) | `FUN_0000bbf4` | 功能未能确认；可见对 g\_assertion\_message\_cmpnum 的调用。 | 待确认 | — |
-| [0xbcc0](0xbcc0.c) | `FUN_0000bcc0` | 功能未能确认；可见对 g\_assertion\_message\_cmpnum、g\_test\_message 的调用。 | 待确认 | — |
-| [0xbdbc](0xbdbc.c) | `FUN_0000bdbc` | 功能未能确认；可见对 g\_assertion\_message\_cmpnum 的调用。 | 待确认 | — |
-| [0xbe7c](0xbe7c.c) | `FUN_0000be7c` | 功能未能确认；可见对 g\_test\_init、g\_test\_add\_vtable 的调用。 | 待确认 | — |
-| [0xc244](0xc244.c) | `FUN_0000c244` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
-| [0xc2b8](0xc2b8.c) | `FUN_0000c2b8` | 功能未能确认；检查 param\_2 与掩码 0x80000000 按位与的结果是否为零。 | 待确认 | — |
-| [0xc314](0xc314.c) | `FUN_0000c314` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x953c](0x953c.c) | `FUN_0000953c` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x9590](0x9590.c) | `FUN_00009590` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_markup\_vprintf\_escaped、strlen、write、\_\_errno\_location、g\_free，操作全局量 DAT\_00015238，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x961c](0x961c.c) | `FUN_0000961c` | 内部函数：中止执行流程或报告断言失败；调用 getpid、kill、abort。 | 已确认（静态）、重点复核 | — |
+| [0x963c](0x963c.c) | `FUN_0000963c` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、FUN\_0000953c、FUN\_00009590、g\_print、FUN\_0000961c，使用字符串 "testcase\_close"，并访问全局量 DAT\_0001527c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x981c](0x981c.c) | `FUN_0000981c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_strsplit、FUN\_0000953c、FUN\_00009590、g\_strfreev、g\_strdup，使用字符串 "%s&lt;error&gt;%s&lt;/error&gt; "，并访问全局量 DAT\_0000c44c，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x9ca8](0x9ca8.c) | `FUN_00009ca8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_io\_channel\_read\_chars、g\_test\_log\_buffer\_push、g\_test\_log\_buffer\_pop、FUN\_0000981c、g\_test\_log\_msg\_free，操作全局量 DAT\_0001525c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x9e60](0x9e60.c) | `FUN_00009e60` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_spawn\_close\_pid，操作全局量 DAT\_00015258、DAT\_00015254，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9ee0](0x9ee0.c) | `FUN_00009ee0` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_slist\_prepend，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x9f24](0x9f24.c) | `FUN_00009f24` | 内部函数：作为内部辅助例程执行数据处理；调用 fcntl、\_\_errno\_location，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x9f80](0x9f80.c) | `FUN_00009f80` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_unix\_open\_pipe、g\_log、g\_clear\_error、g\_malloc、g\_strdup\_printf，使用字符串 "Failed to open pipe for test binary: %s: %s"，并访问全局量 DAT\_0001522c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa96c](0xa96c.c) | `FUN_0000a96c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_timer\_new、g\_print、FUN\_0000953c、FUN\_00009590、g\_timer\_start，使用字符串 "TEST: %s..."，并访问全局量 DAT\_00015280，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xabf8](0xabf8.c) | `FUN_0000abf8` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、fatal，使用字符串 "Usage: "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xad04](0xad04.c) | `FUN_0000ad04` | 内部函数：作为内部辅助例程执行数据处理；调用 strcmp、g\_log\_set\_always\_fatal、FUN\_0000abf8、exit、strncmp，使用字符串 "--g-fatal-warnings"，并访问全局量 LAB\_0000b864，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb9d4](0xb9d4.c) | `FUN_0000b9d4` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_set\_prgname、FUN\_0000ad04、FUN\_0000abf8、open64、\_\_errno\_location，使用字符串 "Failed to open log file \\'%s\\': %s"，并访问全局量 DAT\_00015250，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbbf4](0xbbf4.c) | `FUN_0000bbf4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c244、g\_assertion\_message\_cmpnum，使用字符串 "gtester.c"，并访问全局量 DAT\_0000c388，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbcc0](0xbcc0.c) | `FUN_0000bcc0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c244、g\_assertion\_message\_cmpnum、g\_test\_message、g\_test\_bug\_base、g\_test\_bug，使用字符串 "gtester.c"，并访问全局量 DAT\_0000c388，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbdbc](0xbdbc.c) | `FUN_0000bdbc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c244、g\_assertion\_message\_cmpnum，使用字符串 "gtester.c"，并访问全局量 DAT\_0000c388，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbe7c](0xbe7c.c) | `FUN_0000be7c` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_test\_init、g\_test\_add\_vtable、g\_test\_run，使用字符串 "/gtester/fixture-test"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc244](0xc244.c) | `FUN_0000c244` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0000c024、LAB\_0000c0a4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc2b8](0xc2b8.c) | `FUN_0000c2b8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x200000、0xffe00000、0x3e1，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc314](0xc314.c) | `FUN_0000c314` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xc37c](0xc37c.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

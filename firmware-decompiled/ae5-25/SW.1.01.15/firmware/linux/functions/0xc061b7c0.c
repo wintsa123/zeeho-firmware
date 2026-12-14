@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_dequeue、kfree_skb 的调用。
+// 功能：逐个取出 skb 队列中的报文并调用 kfree_skb 释放，循环直至队列为空，用于清空残留收发队列。
 // 名称：skb_queue_purge
 // 地址：0xc061b7c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_ok、nla_next 的调用。
+// 功能：实现 nla_validate：检查条件或比较数据并返回判断结果；调用 nla_ok、FUN_00017328、nla_next，包含循环遍历，返回处理结果。
 // 名称：nla_validate
 // 地址：0x1756c
 // 组件：libnl-3.so.200.26.0

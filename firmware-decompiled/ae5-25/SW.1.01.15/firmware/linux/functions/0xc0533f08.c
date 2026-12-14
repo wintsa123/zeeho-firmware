@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skip_atoi、warn_slowpath_fmt 的调用。
+// 功能：解析 printf 格式说明符：提取标志、宽度、精度、长度修饰与转换类型
 // 名称：format_decode
 // 地址：0xc0533f08
 // 组件：Linux

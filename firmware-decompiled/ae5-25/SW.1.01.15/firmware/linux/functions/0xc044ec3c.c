@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_check_percpu_constprop_0、tick_check_preferred 的调用。
+// 功能：先由 tick_check_percpu 检查候选设备是否可用于该 CPU，再用 tick_check_preferred 比较优先级，作为替换判断的封装。
 // 名称：tick_check_replacement
 // 地址：0xc044ec3c
 // 组件：Linux

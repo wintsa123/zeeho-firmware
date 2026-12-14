@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_memcmp：处理相关业务逻辑；包含循环遍历，返回处理结果。
 // 名称：CRYPTO_memcmp
 // 地址：0x65fd0
 // 组件：libcrypto.so.1.1

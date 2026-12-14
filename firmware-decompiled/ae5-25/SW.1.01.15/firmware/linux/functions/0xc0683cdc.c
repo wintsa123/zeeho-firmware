@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：配置隧道封装参数：校验类型/端口并填充encap字段，清零未用项。
 // 名称：ip_tunnel_encap_setup
 // 地址：0xc0683cdc
 // 组件：Linux

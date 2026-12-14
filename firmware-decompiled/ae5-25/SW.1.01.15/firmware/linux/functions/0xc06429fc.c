@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tc_classify、__qdisc_calculate_pkt_len 的调用。
+// 功能：htb 入队流程：优先用 skb->priority 中的类 ID 在 htb 哈希表查找目标类，叶子类直接交给其叶子 qdisc 入队回调，非叶子类则用其 filter_list 运行 tc_classify 继续分类（支持直接判决、丢弃/队列返回码及默认类回退）；包成功入队且类原先未激活时置 active 位并调用 htb_activate_prios 将类加入优先级树，更新 qlen/backlog 统计；类查找失败或直接队列超过 direct_qlen 时把 skb 丢入 to_free 并计数。
 // 名称：htb_enqueue
 // 地址：0xc06429fc
 // 组件：Linux

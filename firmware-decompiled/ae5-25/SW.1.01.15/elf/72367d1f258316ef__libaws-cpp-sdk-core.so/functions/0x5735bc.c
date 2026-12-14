@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按索引获取 XML 属性：断言节点非空，调用列表读取函数复制 16 字节属性，索引无效触发断言
 // 名称：aws_xml_node_get_attribute
 // 地址：0x5735bc
 // 组件：libaws-cpp-sdk-core.so

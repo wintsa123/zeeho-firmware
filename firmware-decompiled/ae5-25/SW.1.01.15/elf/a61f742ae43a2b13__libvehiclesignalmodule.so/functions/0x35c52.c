@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：TransferHandle::SetContext：在互斥锁保护下写入 AsyncCallerContext 的裸指针与控制块。
 // 名称：SetContext
 // 地址：0x35c52
 // 组件：libvehiclesignalmodule.so

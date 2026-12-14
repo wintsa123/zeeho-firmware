@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、_AddFree 的调用。
+// 功能：从 GCK MMU 页表中分配 param_2 个连续页，必要时先合并空闲块，再更新页表返回物理地址。
 // 名称：_AllocatePages
 // 地址：0xc057977c
 // 组件：Linux

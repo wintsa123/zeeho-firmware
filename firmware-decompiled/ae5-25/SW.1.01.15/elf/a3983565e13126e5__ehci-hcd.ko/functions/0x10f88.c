@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、down_write 的调用。
+// 功能：实现 ehci_run：解析输入并执行相应处理流程；调用 DataSynchronizationBarrier、down_write、msleep、up_write、ktime_get_with_offset，使用字符串 ", overcurrent ignored"，并访问全局量 LAB_00011020，根据条件分支处理。
 // 名称：ehci_run
 // 地址：0x10f88
 // 组件：ehci-hcd.ko

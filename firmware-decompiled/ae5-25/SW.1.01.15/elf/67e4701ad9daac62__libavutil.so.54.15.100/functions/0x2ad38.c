@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_pix_fmt_desc_get_id：查询、读取或获取所需数据；操作全局量 PTR_s_bottom_000583e0，根据条件分支处理，读写参数对象字段，使用常量 0x1a03、0x583e4、0x33333333。
 // 名称：av_pix_fmt_desc_get_id
 // 地址：0x2ad38
 // 组件：libavutil.so.54.15.100

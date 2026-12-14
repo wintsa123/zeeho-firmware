@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039edb0。
+// 功能：EndpointParameter 拷贝构造辅助：为 39fda6 的只读查找准备临时参数对象。
 // 名称：FUN_0039fd86
 // 地址：0x39fd86
 // 组件：libaws-cpp-sdk-core.so

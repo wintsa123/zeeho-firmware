@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_pid、queue_work_on 的调用。
+// 功能：Ctrl-Alt-Del 处理：若未启用重启则向 init 进程发信号，否则通过 queue_work_on 调度重启工作。
 // 名称：fn_boot_it
 // 地址：0xc055ca70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_DigestSign：转换、编码或序列化数据；调用 EVP_DigestUpdate、EVP_DigestSignFinal，根据条件分支处理，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：EVP_DigestSign
 // 地址：0x10d4f0
 // 组件：libcrypto.so.1.1

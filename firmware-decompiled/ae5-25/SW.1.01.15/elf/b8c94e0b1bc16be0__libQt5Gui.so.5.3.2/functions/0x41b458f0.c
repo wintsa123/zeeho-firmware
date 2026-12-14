@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QFileInfo::QFileInfo 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 QTextDocumentWriter::write、QMetaObject::cast、QFileInfo::QFileInfo、QFileInfo::suffix、QString::toLower，使用字符串 "html"，并访问全局量 LAB_41b45a9e，根据条件分支处理。
 // 名称：write
 // 地址：0x41b458f0
 // 组件：libQt5Gui.so.5.3.2

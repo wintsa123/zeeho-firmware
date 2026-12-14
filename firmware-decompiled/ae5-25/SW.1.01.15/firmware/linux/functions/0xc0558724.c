@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的归还路径（tty_port_put），调用 warn_slowpath_null、free_pages、tty_buffer_cancel_work，控制流仍需复核。
+// 功能：递减 tty_port 引用计数：归零时释放 xmit_buf、销毁 buffer、调用 ops->destruct 或 kfree 释放 port
 // 名称：tty_port_put
 // 地址：0xc0558724
 // 组件：Linux

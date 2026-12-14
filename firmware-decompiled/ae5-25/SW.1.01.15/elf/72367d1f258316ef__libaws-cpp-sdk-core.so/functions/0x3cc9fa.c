@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：返回 std::_Any_data 内 _Simple_type_wrapper<void (Aws::Config::Profile::*)(std::string const&)> 对象的const 引用（包装成员函数指针），供 std::function 存储/取出指向成员函数的可调用对象。
 // 名称：_M_access<std::_Simple_type_wrapper<void(Aws::Config::Profile::*)(std::__cxx11::string_const&)>>
 // 地址：0x3cc9fa
 // 组件：libaws-cpp-sdk-core.so

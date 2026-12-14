@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_EXT_get_nid、ASN1_item_free 的调用。
+// 功能：实现 X509V3_EXT_free：清理、释放相关资源或注销对象；调用 X509V3_EXT_get_nid、ASN1_item_free、ERR_put_error，使用字符串 "v3_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：X509V3_EXT_free
 // 地址：0x1e9530
 // 组件：libECSDK.so

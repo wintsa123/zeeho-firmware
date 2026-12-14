@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：VFAT 挂载回调 setup：把 VFAT dentry 操作表写入 sbi 的 s_dops，并按 sbi+0x72 处字符是否为 's' 在超级块 s_d_op 上选用两套 dentry 操作表之一。
 // 名称：setup
 // 地址：0xc04dc24c
 // 组件：Linux

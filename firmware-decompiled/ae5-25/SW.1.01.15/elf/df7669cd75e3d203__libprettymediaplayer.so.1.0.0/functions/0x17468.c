@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QFunnyPlayerSession::manageActList 的调用。
+// 功能：实现 pause：处理相关业务逻辑；调用 QFunnyPlayerControl::pause、QVariant::QVariant、QFunnyPlayerSession::manageActList、QVariant::~QVariant、setState，返回处理结果。
 // 名称：pause
 // 地址：0x17468
 // 组件：libprettymediaplayer.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、FUN_003e7d00、FUN_00340694、abort、memset，使用字符串 "skipping small junk packet "，并访问全局量 DAT_005729cc，根据条件分支处理。
 // 名称：FUN_003726e4
 // 地址：0x3726e4
 // 组件：libavcodec.so.56.13.100

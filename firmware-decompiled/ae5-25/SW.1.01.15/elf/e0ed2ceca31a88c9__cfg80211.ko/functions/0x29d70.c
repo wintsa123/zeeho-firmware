@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 __cfg80211_roamed：处理相关业务逻辑；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess、warn_slowpath_null、cfg80211_put_bss，使用字符串 "net/wireless/core.h"，根据条件分支处理，包含循环遍历。
 // 名称：__cfg80211_roamed
 // 地址：0x29d70
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、gpio_set_first 的调用。
+// 功能：控制 USB 供电路径：参数为端口索引（0/1），关闭时输出 GPIO 0x1a 低电平并置位控制器寄存器 bit2，开启时清除 bit2 并把 GPIO 拉高。
 // 名称：Reset_Usb_PowerCtrl
 // 地址：0xc05c0420
 // 组件：Linux

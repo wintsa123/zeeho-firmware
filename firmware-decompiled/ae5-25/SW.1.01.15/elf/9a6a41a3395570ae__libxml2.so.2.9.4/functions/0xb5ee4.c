@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlInitializeDict、xmlRMutexLock 的调用。
+// 功能：实现 __xmlRandom：处理相关业务逻辑；调用 __xmlInitializeDict、xmlRMutexLock、rand_r、xmlRMutexUnlock，操作全局量 DAT_000f7c74、DAT_000f7c78，根据条件分支处理，返回处理结果。
 // 名称：__xmlRandom
 // 地址：0xb5ee4
 // 组件：libxml2.so.2.9.4

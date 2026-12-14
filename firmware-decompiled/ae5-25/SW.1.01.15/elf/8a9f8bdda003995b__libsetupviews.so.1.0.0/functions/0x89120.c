@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupGPLVer::clickedReturn：打印返回日志并关闭 GPL 许可界面。
 // 名称：clickedReturn
 // 地址：0x89120
 // 组件：libsetupviews.so.1.0.0

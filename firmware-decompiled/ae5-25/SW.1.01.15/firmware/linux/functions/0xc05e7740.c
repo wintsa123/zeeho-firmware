@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、erase_effect 的调用。
+// 功能：清空设备上所有力反馈效果：持锁遍历效果位图逐个调用 erase_effect 擦除。
 // 名称：flush_effects
 // 地址：0xc05e7740
 // 组件：Linux

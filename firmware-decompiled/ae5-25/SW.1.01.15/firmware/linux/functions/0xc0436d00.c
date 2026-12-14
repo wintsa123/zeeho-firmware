@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_slice、hrtick_start 的调用。
+// 功能：为 fair 实体设置高精度 hrtick：用 sched_slice 估算本实体时间片，计算距下次调度的剩余时间，到达时 hrtick_start 触发重调度并 resched_curr。
 // 名称：hrtick_start_fair
 // 地址：0xc0436d00
 // 组件：Linux

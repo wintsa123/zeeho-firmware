@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrameFormat::QTextFrameFormat、QTextFrameFormat::setMargin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextFrameFormat::QTextFrameFormat、QTextFrameFormat::setMargin、FUN_41b2e33e、FUN_41b2fff0、QTextFormat::~QTextFormat，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b2e3e4
 // 地址：0x41b2e3e4
 // 组件：libQt5Gui.so.5.3.2

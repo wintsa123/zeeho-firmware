@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 aws_array_list 结构：通过 FUN_003fddb0 检查 item_size 乘法是否溢出，并验证 data/length/current_size 的一致性。
 // 名称：FUN_003fddd0
 // 地址：0x3fddd0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<__gnu_cxx::__normal_iterator<std::pair<char,char>const*,std::vector<std::pair<…：处理相关业务逻辑；调用 std::allocator<std::pair<char, char> > > >, std::pair<char, char>*>、std::allocator<std::pair<char,char>>>>,std::pair<char,char>*>。
 // 名称：uninitialized_copy<__gnu_cxx::__normal_iterator<std::pair<char,char>const*,std::vector<std::pair<char,char>,std::allocator<std::pair<char,char>>>>,std::pair<char,char>*>
 // 地址：0x246dd2
 // 组件：libalibabacloud-oss-cpp-sdk.so

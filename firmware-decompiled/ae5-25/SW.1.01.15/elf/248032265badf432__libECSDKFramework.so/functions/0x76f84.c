@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：Json::Value::resize(uint)：把数组调整为指定长度；null 自动转数组，扩容时创建末尾元素，缩容时 erase 多余索引，非数组抛 LogicError。
 // 名称：resize
 // 地址：0x76f84
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpClient::ContinueRequest、Aws::Http::HttpClient::IsRequestProcessingEnabled 的调用。
+// 功能：libcurl 请求读回调：检查请求状态后从请求体流读取上传数据，处理 aws-chunked 分块长度与数据发送通知
 // 名称：FUN_00328ed4
 // 地址：0x328ed4
 // 组件：libaws-cpp-sdk-core.so

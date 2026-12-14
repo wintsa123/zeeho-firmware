@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：校验对象头（object header）与内存中 yaffs_obj 是否一致：比较类型、父对象 ID/名称校验和，并在指定深度检查对象头字段，不匹配时 printk 输出。
 // 名称：yaffs_verify_oh
 // 地址：0xc04fa590
 // 组件：Linux

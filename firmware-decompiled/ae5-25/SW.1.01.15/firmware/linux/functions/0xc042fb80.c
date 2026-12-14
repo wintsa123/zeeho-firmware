@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的插入路径（kthread_insert_work），调用 kthread_insert_work_sanity_check、wake_up_process。
+// 功能：把工作插入 kthread_worker 队列：做一致性检查后按 FIFO 追加节点，并唤醒 worker 任务执行。
 // 名称：kthread_insert_work
 // 地址：0xc042fb80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_get_idx、ping_get_next 的调用。
+// 功能：/proc/net/ping序列遍历推进：按位置取下一个ping socket（ping_get_next或ping_get_idx）。
 // 名称：ping_seq_next
 // 地址：0xc0681b8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::GetInstance、UnitTest::impl 的调用。
+// 功能：取得被忽略的参数化测试套件名称集合。
 // 名称：GetIgnoredParameterizedTestSuites[abi:cxx11]
 // 地址：0xa63e0
 // 组件：libtesting-resources.so

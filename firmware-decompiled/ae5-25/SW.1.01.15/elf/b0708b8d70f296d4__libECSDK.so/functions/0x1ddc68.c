@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_get_object、ERR_put_error 的调用。
+// 功能：实现 ASN1_template_d2i：处理相关业务逻辑；调用 ASN1_get_object、ERR_put_error、FUN_001dd39c、FUN_001dc478、ASN1_template_free，使用字符串 "tasn_dec.c"，并访问全局量 LAB_001ddd02，按多分支选择处理路径。
 // 名称：ASN1_template_d2i
 // 地址：0x1ddc68
 // 组件：libECSDK.so

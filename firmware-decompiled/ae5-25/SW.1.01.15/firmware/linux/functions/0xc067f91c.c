@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_table_print、seq_puts 的调用。
+// 功能：/proc/net/fib_trie行输出：打印前缀地址与长度、scope/link标记，以及节点上各fib_alias的目标/网关/设备信息。
 // 名称：fib_trie_seq_show
 // 地址：0xc067f91c
 // 组件：Linux

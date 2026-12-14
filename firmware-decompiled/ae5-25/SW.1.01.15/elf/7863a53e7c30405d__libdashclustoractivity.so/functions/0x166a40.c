@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<_BTAddr> 节点释放器：倒序释放 6 字节蓝牙地址节点，再调用 QListData::dispose。
 // 名称：FUN_00166a40
 // 地址：0x166a40
 // 组件：libdashclustoractivity.so

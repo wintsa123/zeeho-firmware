@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_ns 的调用。
+// 功能：从类的 sysfs 目录删除属性文件。
 // 名称：class_remove_file_ns
 // 地址：0xc0585f24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、printk 的调用。
+// 功能：实现 phydm_dfs_rpt_distinguish：处理相关业务逻辑；调用 odm_get_bb_reg、printk、pw_rpt、loct_rpt、pri_rpt，使用字符串 "%s%sRTW: [PHYDM] Anti-FRD Rdr Drop "，并访问全局量 LAB_000dba5a，根据条件分支处理。
 // 名称：phydm_dfs_rpt_distinguish
 // 地址：0xdb610
 // 组件：8733bs.ko

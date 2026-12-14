@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_mutex_unlock 的调用。
+// 功能：把线程包装器节点加入待 join 列表：初始化临时链表并加全局互斥锁，先交换取出当前待加入链表，再把传入节点追加到全局待加入链表 DAT_00692b04，解锁后对取出的旧链表调用 aws_thread_join_and_free_wrapper_list 回收线程资源。
 // 名称：aws_thread_pending_join_add
 // 地址：0x570688
 // 组件：libaws-cpp-sdk-core.so

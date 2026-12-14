@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu 的调用。
+// 功能：实现 CsrBtGattAttReadByTypeCfmHandler：查询、读取或获取所需数据；调用 CsrCmnListSearch、CsrBtGattValidateBtConnIdByMtu、CsrBtGattCheckSecurity、memset、memcpy，使用字符串 "CSR_BT_GATT_DISCOVER_CHARAC_REQ prim->handle:…"，并访问全局量 LAB_002d28e0，按多分支选择处理路径。
 // 名称：CsrBtGattAttReadByTypeCfmHandler
 // 地址：0x2d2640
 // 组件：libGbtsTask.so

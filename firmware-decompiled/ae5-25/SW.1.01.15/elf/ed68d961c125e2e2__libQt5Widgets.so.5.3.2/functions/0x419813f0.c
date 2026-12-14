@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free、operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 free、FUN_4198207c、operator_delete、FUN_41981f3c、FUN_41981f7c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_419813f0
 // 地址：0x419813f0
 // 组件：libQt5Widgets.so.5.3.2

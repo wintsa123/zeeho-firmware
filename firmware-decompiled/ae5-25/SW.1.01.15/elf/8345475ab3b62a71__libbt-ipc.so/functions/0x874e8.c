@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：创建模拟 AGC 对象：分配 0x298 字节实例并清零状态字。
 // 名称：WebRtcAgc_Create
 // 地址：0x874e8
 // 组件：libbt-ipc.so

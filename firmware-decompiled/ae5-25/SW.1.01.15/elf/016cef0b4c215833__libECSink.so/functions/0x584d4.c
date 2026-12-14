@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Semaphore::down、Autolock::Autolock 的调用。
+// 功能：实现 dequeueWork：处理相关业务逻辑；调用 OALWorkQueue::dequeueWork、Semaphore::down、Autolock::Autolock、size、shared_ptr，根据条件分支处理，返回处理结果。
 // 名称：dequeueWork
 // 地址：0x584d4
 // 组件：libECSink.so

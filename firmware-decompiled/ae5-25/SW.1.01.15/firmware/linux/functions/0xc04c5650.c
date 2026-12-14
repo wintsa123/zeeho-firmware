@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、mm_access 的调用。
+// 功能：map_files_d_revalidate：/proc/pid/map_files 目录项重验证；get_pid_task 取任务，mm_access 获取 mm，解析 dentry 名中的地址区间后 down_read 并 find_vma 检查该 VMA 起止是否匹配，同时按任务 cred 更新 inode uid/gid，返回 1 有效或 0（重验证失败）。
 // 名称：map_files_d_revalidate
 // 地址：0xc04c5650
 // 组件：Linux

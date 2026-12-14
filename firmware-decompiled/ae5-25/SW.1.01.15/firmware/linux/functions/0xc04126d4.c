@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __arm_dma_mmap_constprop_0 的调用。
+// 功能：DMA mmap 入口：根据 VMA 是否可写设置 VM_IO/VM_PFNMAP 等标志，再调用通用映射辅助函数
 // 名称：arm_dma_mmap
 // 地址：0xc04126d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 consume_skb、__sk_mem_reclaim 的调用。
+// 功能：释放已接收的数据报 skb：consume_skb 释放 skb，并检查 socket 内存计费超限时调用 __sk_mem_reclaim 回收内存。
 // 名称：skb_free_datagram
 // 地址：0xc0620390
 // 组件：Linux

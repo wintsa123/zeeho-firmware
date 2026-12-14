@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strcpy 的调用。
+// 功能：实现 tc_create：中止执行流程或报告断言失败；调用 __android_log_print、malloc、memset、strcpy、pthread_create，使用字符串 "tc_param"，并访问全局量 LAB_0001111c，根据条件分支处理。
 // 名称：tc_create
 // 地址：0x11104
 // 组件：libtransport.so.1.0.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find、aws_logger_get 的调用。
+// 功能：检查请求头列表是否包含禁止签名的授权头，若存在记录日志并报错 0x1804。
 // 名称：FUN_0040e638
 // 地址：0x40e638
 // 组件：libaws-cpp-sdk-core.so

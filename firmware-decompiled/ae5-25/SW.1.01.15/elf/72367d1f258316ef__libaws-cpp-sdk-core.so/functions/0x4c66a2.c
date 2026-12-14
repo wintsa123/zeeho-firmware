@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 记录读取：按记录保护类型分派记录解密与解析；主要调用 FUN_004c6440、FUN_004c6668、FUN_004c8940、FUN_004c75b0；失败返回 -1。
 // 名称：FUN_004c66a2
 // 地址：0x4c66a2
 // 组件：libaws-cpp-sdk-core.so

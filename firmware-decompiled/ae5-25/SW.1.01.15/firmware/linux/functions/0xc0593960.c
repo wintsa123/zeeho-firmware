@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放指定 slot 的存储：有 zs 对象则 zs_free 并扣减压缩数据量和页数统计；零页则清零页标志并减 zero_pages。
 // 名称：zram_free_page
 // 地址：0xc0593960
 // 组件：Linux

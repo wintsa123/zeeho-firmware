@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：按当前线程 pid 在 proc 的 threads 红黑树中查找或新建 binder_thread，初始化其等待队列、todo 链表、默认优先级并插入。
 // 名称：binder_get_thread
 // 地址：0xc060e88c
 // 组件：Linux

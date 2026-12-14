@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies、kblockd_schedule_delayed_work 的调用。
+// 功能：延迟唤醒 mq requeue 工作：把队列的 requeue_work 按指定毫秒延迟调度到 kblockd。
 // 名称：blk_mq_delay_kick_requeue_list
 // 地址：0xc0520a60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusArgument::currentSignature、QDBusArgument::currentType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusArgument::currentSignature、QDBusArgument::currentType、QDBusArgument::asVariant、FUN_000319e4、QVariant::~QVariant，使用字符串 "[Argument:"，并访问全局量 LAB_000320fe，按多分支选择处理路径。
 // 名称：FUN_00032084
 // 地址：0x32084
 // 组件：libQt5DBus.so.5.3.2

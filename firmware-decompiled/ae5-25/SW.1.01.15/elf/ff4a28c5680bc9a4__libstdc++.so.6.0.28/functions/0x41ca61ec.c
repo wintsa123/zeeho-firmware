@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv、_M_get_free_list 的调用。
+// 功能：实现 _M_allocate_chunk：初始化、分配或创建对象并建立所需关联；调用 __gnu_cxx::__pool_alloc_base::_M_allocate_chunk、__aeabi_uidiv、_M_get_free_list、operator_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_allocate_chunk
 // 地址：0x41ca61ec
 // 组件：libstdc++.so.6.0.28

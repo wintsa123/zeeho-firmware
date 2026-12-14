@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_0008be58。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000204c8、FUN_0008be58，使用字符串 "%s: WPA authenticator requests disconnect: ST…"。
 // 名称：FUN_00089d8c
 // 地址：0x89d8c
 // 组件：wpa_supplicant

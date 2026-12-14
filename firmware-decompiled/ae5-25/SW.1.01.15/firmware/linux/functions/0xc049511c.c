@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_chrdev_region 的调用。
+// 功能：动态分配字符设备号段：调用 __register_chrdev_region 获取区域，成功则把 major<<20|first 写入 dev_t 并返回 0
 // 名称：alloc_chrdev_region
 // 地址：0xc049511c
 // 组件：Linux

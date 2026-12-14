@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：从 int→std::pair<int const, std::pair<std::string, std::string > > 红黑树的重绑分配器分配一个 _Rb_tree_node<std::pair<int const, std::pair<std::string, std::string > >> 节点，返回裸节点指针（仅分配不构造）。
 // 名称：_M_get_node
 // 地址：0x3de742
 // 组件：libaws-cpp-sdk-core.so

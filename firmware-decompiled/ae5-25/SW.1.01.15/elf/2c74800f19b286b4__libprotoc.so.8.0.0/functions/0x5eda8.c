@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、WriteFieldDocComment 的调用。
+// 功能：实现 GenerateMembers：处理相关业务逻辑；调用 google::protobuf::compiler::java::MessageFieldGenerator::GenerateMembers、google::protobuf::io::Printer::Print、WriteFieldDocComment，根据条件分支处理，返回处理结果。
 // 名称：GenerateMembers
 // 地址：0x5eda8
 // 组件：libprotoc.so.8.0.0

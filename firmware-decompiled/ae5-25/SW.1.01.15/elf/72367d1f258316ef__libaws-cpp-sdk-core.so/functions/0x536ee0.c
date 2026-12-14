@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nearly data 记录字节；入参 param_1、param_2，主要调用 FUN_00536e86、CARRY4、s2n_connection_get_max_early_data_size，并写入 p1+0x6ec、p1+0x6e8 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00536ee0
 // 地址：0x536ee0
 // 组件：libaws-cpp-sdk-core.so

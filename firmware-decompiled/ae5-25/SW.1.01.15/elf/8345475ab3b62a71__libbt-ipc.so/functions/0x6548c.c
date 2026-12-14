@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_disconnect 的调用。
+// 功能：断开 AVRCP/AVCTP 控制信道：仅当连接状态建立后调用 l2cap_disconnect。
 // 名称：lib_avctp_controller_disconnect
 // 地址：0x6548c
 // 组件：libbt-ipc.so

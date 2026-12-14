@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewTCLight：若牵引力控制（TC）指示灯图形项存在则将其加入场景。
 // 名称：NewTCLight
 // 地址：0x4dfcc
 // 组件：libcfeasyconnect.so

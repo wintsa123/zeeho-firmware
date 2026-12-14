@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *in_r1 + 0xe4 处的函数指针间接调用。
+// 功能：实现 visualItemRect：处理相关业务逻辑；调用 QListWidget::visualItemRect、FUN_4194af5c、FUN_41948f12，返回处理结果，反编译提示：通过 *in_r1 + 0xe4 处的函数指针间接调用。
 // 名称：visualItemRect
 // 地址：0x41949032
 // 组件：libQt5Widgets.so.5.3.2

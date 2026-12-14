@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、sprintf 的调用。
+// 功能：加锁显示当前配置描述符的 bNumInterfaces 字段。
 // 名称：bNumInterfaces_show
 // 地址：0xc05c6718
 // 组件：Linux

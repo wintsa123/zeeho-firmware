@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、QMutex::QMutex 的调用。
+// 功能：实现 globalInstanceGet：查询、读取或获取所需数据；调用 QMutexPool::globalInstanceGet、FUN_414df2aa、__aeabi_uidivmod、operator_new、QMutex::QMutex，操作全局量 DAT_4178d418，根据条件分支处理，包含循环遍历。
 // 名称：globalInstanceGet
 // 地址：0x414df3f8
 // 组件：libQt5Core.so.5.3.2

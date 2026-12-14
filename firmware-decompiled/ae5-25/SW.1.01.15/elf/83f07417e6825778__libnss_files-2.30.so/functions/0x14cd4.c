@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_files_getaliasent_r：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_00014bf0、FUN_00014858、__pthread_mutex_unlock，操作全局量 DAT_000271cc、DAT_000271e4，根据条件分支处理，包含循环遍历。
 // 名称：_nss_files_getaliasent_r
 // 地址：0x14cd4
 // 组件：libnss_files-2.30.so

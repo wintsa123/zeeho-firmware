@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_414df644。
+// 功能：实现 stackSize：检查条件或比较数据并返回判断结果；调用 QThread::stackSize、FUN_414de02c、FUN_414df644，返回处理结果。
 // 名称：stackSize
 // 地址：0x414df80e
 // 组件：libQt5Core.so.5.3.2

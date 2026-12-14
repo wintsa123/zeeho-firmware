@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sysfs 设置队列 poll 开关：要求队列具备 mq poll 操作，解析布尔值后置位或清除 QUEUE_FLAG_POLL，失败返回 -EINVAL。
 // 名称：queue_poll_store
 // 地址：0xc051d008
 // 组件：Linux

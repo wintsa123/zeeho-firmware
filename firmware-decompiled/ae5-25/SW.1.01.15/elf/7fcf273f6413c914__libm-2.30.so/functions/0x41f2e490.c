@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feraiseexcept、coprocessor_movefromRt 的调用。
+// 功能：实现 fromfpf64：处理相关业务逻辑；调用 feraiseexcept、coprocessor_movefromRt、CARRY4，操作全局量 LAB_41f2e5b8、LAB_41f2e520，按多分支选择处理路径，读写参数对象字段。
 // 名称：fromfpf64
 // 地址：0x41f2e490
 // 组件：libm-2.30.so

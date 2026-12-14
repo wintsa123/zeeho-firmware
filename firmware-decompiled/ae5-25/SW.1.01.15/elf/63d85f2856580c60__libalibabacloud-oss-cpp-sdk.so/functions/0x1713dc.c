@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018f088。
+// 功能：实现 ListMultipartUploads：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListMultipartUploads、FUN_0017cf3a、FUN_0018f088，返回处理结果。
 // 名称：ListMultipartUploads
 // 地址：0x1713dc
 // 组件：libalibabacloud-oss-cpp-sdk.so

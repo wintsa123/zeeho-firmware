@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：拥塞避免线性增长：累计 snd_cwnd_cnt，每累计 w 个 ACK 将 cwnd 加一并取模，w 取当前 cwnd 并限幅。
 // 名称：tcp_cong_avoid_ai
 // 地址：0xc066e3cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jdiv_round_up 的调用。
+// 功能：实现 jpeg_calc_output_dimensions：处理相关业务逻辑；调用 jdiv_round_up、FUN_00044924、FUN_0002d6b0，操作全局量 LAB_0002d84a、LAB_0002da96，按多分支选择处理路径，包含循环遍历。
 // 名称：jpeg_calc_output_dimensions
 // 地址：0x2d738
 // 组件：libjpeg.so.62.2.0

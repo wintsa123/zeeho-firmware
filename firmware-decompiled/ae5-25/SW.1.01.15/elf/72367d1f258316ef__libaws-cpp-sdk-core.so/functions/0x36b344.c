@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock 的调用。
+// 功能：按需对给定 pthread_mutex_t 执行 pthread_mutex_lock；前置初始化/类静态检查失败时返回 0，否则返回加锁结果。
 // 名称：FUN_0036b344
 // 地址：0x36b344
 // 组件：libaws-cpp-sdk-core.so

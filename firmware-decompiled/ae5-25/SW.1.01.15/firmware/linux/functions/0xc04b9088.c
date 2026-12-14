@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_destroy_inode_mark 的调用。
+// 功能：摘除 fsnotify mark：若 mark 带挂载关系清除标志则直接返回；根据 inode/vfsmount 类型调用对应 destroy_inode_mark/destroy_vfsmount_mark 并摘链，inode mark 需 iput 释放锁定的 inode，最后递减 group->num_marks
 // 名称：fsnotify_detach_mark
 // 地址：0xc04b9088
 // 组件：Linux

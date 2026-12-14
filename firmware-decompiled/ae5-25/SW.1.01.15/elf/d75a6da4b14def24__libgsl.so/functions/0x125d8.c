@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_settime、__errno_location 的调用。
+// 功能：实现 GL_TimerReschedule：处理相关业务逻辑；调用 pthread_mutex_lock、timer_settime、pthread_mutex_unlock、__errno_location、printf，使用字符串 "[gsl][gsl]Err-%s(),line=%d: timer_settime,err…"，根据条件分支处理，读写参数对象字段。
 // 名称：GL_TimerReschedule
 // 地址：0x125d8
 // 组件：libgsl.so

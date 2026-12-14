@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 modf、SUB84 的调用。
+// 功能：实现 nmea_degree2ndeg：处理相关业务逻辑；调用 modf，返回处理结果。
 // 名称：nmea_degree2ndeg
 // 地址：0x12fb0
 // 组件：libnmea.so.0.5.3

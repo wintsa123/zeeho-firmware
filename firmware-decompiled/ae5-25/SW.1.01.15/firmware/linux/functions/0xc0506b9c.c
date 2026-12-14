@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_get_attr_type、crypto_attr_alg_name 的调用。
+// 功能：解析 geniv 模板属性（底层算法名、ivsize、authsize 等），从缓存分配实例结构并抓取底层 aead spawn，失败时按标签释放相关资源。
 // 名称：aead_geniv_alloc
 // 地址：0xc0506b9c
 // 组件：Linux

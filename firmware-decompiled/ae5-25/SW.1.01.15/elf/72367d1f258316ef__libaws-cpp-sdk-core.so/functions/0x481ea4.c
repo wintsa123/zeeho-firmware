@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：先按 blob 初始化 stuffer，再将 blob 长度作为已写入量推进写游标以标记现有数据可读
 // 名称：FUN_00481ea4
 // 地址：0x481ea4
 // 组件：libaws-cpp-sdk-core.so

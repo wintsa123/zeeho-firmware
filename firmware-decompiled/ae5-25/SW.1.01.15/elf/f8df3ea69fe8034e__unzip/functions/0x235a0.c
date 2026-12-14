@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcpy、free、FUN_00018790、sprintf、strlen，使用字符串 "checkdir warning: path too long; truncating …"，并访问全局量 DAT_000d2b20，根据条件分支处理。
 // 名称：FUN_000235a0
 // 地址：0x235a0
 // 组件：unzip

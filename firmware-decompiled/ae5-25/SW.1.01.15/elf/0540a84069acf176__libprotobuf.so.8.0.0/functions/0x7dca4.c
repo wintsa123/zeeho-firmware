@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback 的调用。
+// 功能：实现 MergePartialFromCodedStream：复制、移动或整理数据；调用 google::protobuf::SourceCodeInfo_Location::MergePartialFromCodedStream、io::CodedInputStream::ReadTagFallback、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesU…
 // 名称：MergePartialFromCodedStream
 // 地址：0x7dca4
 // 组件：libprotobuf.so.8.0.0

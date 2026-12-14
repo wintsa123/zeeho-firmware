@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::chop、QString::remove 的调用。
+// 功能：实现 unquotedLexem：处理相关业务逻辑；调用 QCss::Parser::unquotedLexem、FUN_41b4ca7a、FUN_41b4ca1a、QString::chop、QString::remove，根据条件分支处理，返回处理结果。
 // 名称：unquotedLexem
 // 地址：0x41b475f0
 // 组件：libQt5Gui.so.5.3.2

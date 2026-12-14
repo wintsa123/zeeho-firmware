@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Bearer 签名器的预签名重载，把请求和 64 位过期时间传给 HttpRequest 虚表的预签名方法。
 // 名称：PresignRequest
 // 地址：0x3a6072
 // 组件：libaws-cpp-sdk-core.so

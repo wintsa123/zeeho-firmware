@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断节点是否为 raw 原始 JSON 类型（type==0x80）
 // 名称：cJSON_AS4CPP_IsRaw
 // 地址：0x31d892
 // 组件：libaws-cpp-sdk-core.so

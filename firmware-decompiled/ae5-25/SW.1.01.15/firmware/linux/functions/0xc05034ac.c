@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：user 类型密钥的 preparse 回调：校验数据长度 1..0x7fff 且指针非空，用 __kmalloc 分配 len+0x10 的 payload 结构，记录长度并拷贝用户数据，失败返回错误。
 // 名称：user_preparse
 // 地址：0xc05034ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_mi_get_ch_setting_union_by_ifbmp：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x108、0x104、0x47dc。
 // 名称：rtw_mi_get_ch_setting_union_by_ifbmp
 // 地址：0x3c4d0
 // 组件：8821cs.ko

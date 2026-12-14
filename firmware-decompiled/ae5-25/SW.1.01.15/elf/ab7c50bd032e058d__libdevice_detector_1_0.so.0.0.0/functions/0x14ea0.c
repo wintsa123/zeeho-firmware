@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x20。
+// 功能：实现 MFiLogDataChar：输出日志或调试信息；根据条件分支处理，返回处理结果。
 // 名称：MFiLogDataChar
 // 地址：0x14ea0
 // 组件：libdevice_detector_1_0.so.0.0.0

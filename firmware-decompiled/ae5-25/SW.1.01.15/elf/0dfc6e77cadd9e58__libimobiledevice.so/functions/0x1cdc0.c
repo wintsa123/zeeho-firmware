@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist、debug_info_real 的调用。
+// 功能：实现 device_link_service_receive_message：查询、读取或获取所需数据；调用 property_list_service_receive_plist、FUN_0001c940、debug_info_real，使用字符串 "device_link_service_receive_message"，根据条件分支处理，读写参数对象字段。
 // 名称：device_link_service_receive_message
 // 地址：0x1cdc0
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：profile 位掩码到位指示编号的映射：把单一 profile 位（1..0x8000）转换为对应的 AT 指示编号。
 // 名称：app_get_profile_indicate_id
 // 地址：0x405cc
 // 组件：libbt-ipc.so

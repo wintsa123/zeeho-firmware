@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbitmap_queue_wake_all 的调用。
+// 功能：唤醒 tag set 上所有等待标签的进程，通过 sbitmap 队列的 wake_all 接口批量唤醒。
 // 名称：blk_mq_tag_wakeup_all
 // 地址：0xc0522c18
 // 组件：Linux

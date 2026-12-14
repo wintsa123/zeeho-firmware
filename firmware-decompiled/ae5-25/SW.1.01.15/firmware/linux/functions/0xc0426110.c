@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pid_task、__lock_task_sighand 的调用。
+// 功能：以指定 cred 向 pid 发送信号：校验信号号与权限（比较 uid/euid），锁定 sighand 后调用 __send_signal_constprop_0。
 // 名称：kill_pid_info_as_cred
 // 地址：0xc0426110
 // 组件：Linux

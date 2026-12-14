@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_cipher_info_from_type 的调用。
+// 功能：实现 mbedtls_ssl_derive_keys：处理相关业务逻辑；调用 mbedtls_debug_print_msg、mbedtls_cipher_info_from_type、mbedtls_md_info_from_type、mbedtls_debug_print_buf、mbedtls_platform_zeroize，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_000267b2，根据条件分支处理。
 // 名称：mbedtls_ssl_derive_keys
 // 地址：0x26770
 // 组件：libaiot.so

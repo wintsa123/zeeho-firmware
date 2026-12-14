@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VendorDataControl::getVendorPosOffset、QMessageLogger::debug 的调用。
+// 功能：SetupFactoryPage::exeAECQuality：按选项设置厂测 AEC 音质参数（normal=0、enhanced=1），先查 vendor data 偏移长度，再调用 saveVendorDataInt 写回并记录结果或错误日志。
 // 名称：exeAECQuality
 // 地址：0x75460
 // 组件：libsetupviews.so.1.0.0

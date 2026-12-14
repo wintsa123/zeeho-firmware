@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_get_pkt_pos、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_frame_get_pkt_pos、FUN_0007d5ac、VectorSignedToFloat、FUN_0007d7a8、FUN_00069068，使用字符串 "n:%f t:%f pos:%f x:%f xi:%d y:%f yi:%d "，并访问全局量 LAB_000697ea，根据条件分支处理。
 // 名称：FUN_000690f8
 // 地址：0x690f8
 // 组件：libavfilter.so.5.2.103

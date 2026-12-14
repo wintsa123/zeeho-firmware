@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kfree 的调用。
+// 功能：在指定异步域提交工作：分配 entry、生成 cookie 并挂入域链表，通过 queue_work_on 排队，返回用于同步的 cookie。
 // 名称：async_schedule_domain
 // 地址：0xc04317b8
 // 组件：Linux

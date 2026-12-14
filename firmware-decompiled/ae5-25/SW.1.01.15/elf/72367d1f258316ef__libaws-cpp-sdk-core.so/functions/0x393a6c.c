@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、External::tinyxml2::XMLPrinter::XMLPrinter 的调用。
+// 功能：用 XMLPrinter 遍历当前节点子树序列化出文本并返回，节点为空时返回空串。
 // 名称：GetText[abi:cxx11]
 // 地址：0x393a6c
 // 组件：libaws-cpp-sdk-core.so

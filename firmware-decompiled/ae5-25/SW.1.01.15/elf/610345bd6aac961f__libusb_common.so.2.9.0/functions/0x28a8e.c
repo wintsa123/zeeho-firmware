@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 getUsbSerialNumber[abi:cxx11]：查询、读取或获取所需数据；调用 usb::BnUsbManager::getUsbSerialNumber_abi_cxx11_，返回处理结果。
 // 名称：getUsbSerialNumber[abi:cxx11]
 // 地址：0x28a8e
 // 组件：libusb_common.so.2.9.0

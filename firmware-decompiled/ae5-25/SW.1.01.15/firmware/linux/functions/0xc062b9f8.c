@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：获取新的 link_ksettings：若驱动实现 get_link_ksettings 直接调用，否则调用旧 get_settings 并转换结构，未实现返回 -EOPNOTSUPP。
 // 名称：__ethtool_get_link_ksettings
 // 地址：0xc062b9f8
 // 组件：Linux

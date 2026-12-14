@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_create、memcpy 的调用。
+// 功能：实现 _M_clone：复制、移动或整理数据；调用 std::string::_Rep::_M_clone、_S_create、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_clone
 // 地址：0x41ccccec
 // 组件：libstdc++.so.6.0.28

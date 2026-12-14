@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_init），调用 tty_sysctl_init、cdev_init、cdev_add。
+// 功能：初始化终端核心：初始化 tty sysctl，注册 /dev/tty 与 /dev/console 两个字符设备及其设备节点，最后调用 vty_init 建立虚拟终端驱动；注册失败时 panic。
 // 名称：tty_init
 // 地址：0xc07ea556
 // 组件：Linux

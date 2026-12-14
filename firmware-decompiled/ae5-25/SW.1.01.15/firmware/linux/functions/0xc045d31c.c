@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：获取任务当前可用的 CPU 掩码：关中断读取 cpuset 的 cpus_allowed 并与 online CPU 掩码按位与，沿父 cpuset 回溯确保结果非空，写出掩码。
 // 名称：cpuset_cpus_allowed
 // 地址：0xc045d31c
 // 组件：Linux

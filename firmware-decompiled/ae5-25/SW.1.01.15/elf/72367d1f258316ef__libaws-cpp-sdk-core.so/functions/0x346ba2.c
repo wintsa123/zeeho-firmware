@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithObject 的调用。
+// 功能：Document::WithObject(const string&, Document&&)：键转 c_str 后委托 char* 键的右值重载。
 // 名称：WithObject
 // 地址：0x346ba2
 // 组件：libaws-cpp-sdk-core.so

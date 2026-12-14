@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_break 的调用。
+// 功能：断点陷入处理入口：取 current 后调用 ptrace_break 通知调试器
 // 名称：break_trap
 // 地址：0xc040ec70
 // 组件：Linux

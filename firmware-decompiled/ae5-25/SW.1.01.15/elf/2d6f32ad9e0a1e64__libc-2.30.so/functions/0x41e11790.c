@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fortify_fail 的调用。
+// 功能：实现 __chk_fail：处理相关业务逻辑；调用 __fortify_fail，使用字符串 "buffer overflow detected"。
 // 名称：__chk_fail
 // 地址：0x41e11790
 // 组件：libc-2.30.so

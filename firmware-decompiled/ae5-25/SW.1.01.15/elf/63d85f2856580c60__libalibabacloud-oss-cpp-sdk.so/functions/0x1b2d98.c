@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_counted_base 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001b1da4、_Sp_counted_base，操作全局量 PTR_FUN_001b2d98_1_00271e90，读写参数对象字段。
 // 名称：FUN_001b2d98
 // 地址：0x1b2d98
 // 组件：libalibabacloud-oss-cpp-sdk.so

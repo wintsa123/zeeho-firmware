@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：FUN_000e0bd8：QList<QString> 元素拷贝辅助；把源区间(以 param_3 前 4 字节为起点)逐个指针拷贝到目标区间，并对每个 QString 调用 QtPrivate::RefCount::ref 增加引用计数。
 // 名称：FUN_000e0bd8
 // 地址：0xe0bd8
 // 组件：libdashclustoractivity.so

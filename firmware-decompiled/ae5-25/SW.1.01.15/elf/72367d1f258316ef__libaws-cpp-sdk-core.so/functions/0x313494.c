@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：通过 std::allocate_shared 默认构造一个 std::stringstream 并返回其共享指针
 // 名称：MakeShared<std::__cxx11::stringstream>
 // 地址：0x313494
 // 组件：libaws-cpp-sdk-core.so

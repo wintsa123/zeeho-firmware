@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_startUnZIP 中可见请求重绘。
+// 功能：开始解压槽：界面可见且处于升级状态时置状态 4，调用 unZIPProgress(0) 并刷新界面。
 // 名称：slot_startUnZIP
 // 地址：0x161244
 // 组件：libdashclustoractivity.so

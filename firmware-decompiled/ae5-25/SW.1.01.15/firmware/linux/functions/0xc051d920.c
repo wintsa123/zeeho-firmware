@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 flush 辅助结构：先释放其中的 flush_rq 数组，再释放 flush_queue 本体。
 // 名称：blk_free_flush_queue
 // 地址：0xc051d920
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：创建一次性身份代理策略包装对象：校验参数，分配 0x1c 字节结构，初始化引用计数并绑定虚表 DAT_006738a8，返回引用计数部分
 // 名称：FUN_0044b7f2
 // 地址：0x44b7f2
 // 组件：libaws-cpp-sdk-core.so

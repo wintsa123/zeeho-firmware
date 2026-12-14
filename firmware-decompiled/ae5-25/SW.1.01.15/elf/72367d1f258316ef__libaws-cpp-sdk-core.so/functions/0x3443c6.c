@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：_Rb_tree 的 _M_get_insert_hint_unique_pos：根据提示位置位于 begin/end 或左右子树比较键，快速确定唯一插入点；退回调用 _M_get_insert_unique_pos。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x3443c6
 // 组件：libaws-cpp-sdk-core.so

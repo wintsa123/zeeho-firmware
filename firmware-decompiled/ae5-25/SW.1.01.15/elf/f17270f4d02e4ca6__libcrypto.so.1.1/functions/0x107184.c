@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_num、EVP_CIPHER_CTX_iv_noconst、CRYPTO_ofb128_encrypt、EVP_CIPHER_CTX_set_num，返回处理结果。
 // 名称：FUN_00107184
 // 地址：0x107184
 // 组件：libcrypto.so.1.1

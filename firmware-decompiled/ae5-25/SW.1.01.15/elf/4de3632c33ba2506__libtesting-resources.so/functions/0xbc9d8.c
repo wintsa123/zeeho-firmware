@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：发送流式协议握手行 "gtest_streaming_protocol_version=1.0"。
 // 名称：Start
 // 地址：0xbc9d8
 // 组件：libtesting-resources.so

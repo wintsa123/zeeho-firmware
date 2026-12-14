@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_datagram_connect 的调用。
+// 功能：仅IPv6连接入口：先排除IPv4映射地址再调用ip6_datagram_connect。
 // 名称：ip6_datagram_connect_v6_only
 // 地址：0xc06b8ba4
 // 组件：Linux

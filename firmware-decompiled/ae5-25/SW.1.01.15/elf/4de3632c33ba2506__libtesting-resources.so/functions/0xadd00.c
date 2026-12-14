@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将测试迭代开始事件转发给所有已注册监听器。
 // 名称：OnTestIterationStart
 // 地址：0xadd00
 // 组件：libtesting-resources.so

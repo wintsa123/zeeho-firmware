@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QRspec_getVersionPattern 的调用。
+// 功能：QRspec_newFrame：构造并缓存标准 QR 版本 1..40 的基础帧：按尺寸表分配矩阵、绘制三个 7x7 定位图案、时序列(0x90|交替)、对齐图案、0x84 格式信息区、0xc0 分隔符、版本信息 0x88 与暗模块 0x81，最后复制返回。
 // 名称：QRspec_newFrame
 // 地址：0x17ba54
 // 组件：libdashclustoractivity.so

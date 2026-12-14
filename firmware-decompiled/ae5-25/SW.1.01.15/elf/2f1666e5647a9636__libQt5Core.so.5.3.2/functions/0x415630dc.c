@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen、QMetaObject::tr 的调用。
+// 功能：实现 cancelWriting：处理相关业务逻辑；调用 QSaveFile::cancelWriting、QIODevice::isOpen、QMetaObject::tr、FUN_41555b04、FUN_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：cancelWriting
 // 地址：0x415630dc
 // 组件：libQt5Core.so.5.3.2

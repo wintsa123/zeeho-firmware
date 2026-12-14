@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepend_path 的调用。
+// 功能：__d_path：调用 prepend_path 得到相对于 root 的路径字符串，返回缓冲中路径起点；path 不在 root 下时 prepend_path 给出“(unreachable)”结果。
 // 名称：__d_path
 // 地址：0xc04a1ea8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now 的调用。
+// 功能：带超时的条件等待：将毫秒 duration 转 steady_clock 时间点（不足 1ns 则 ++）后调用 39feaa 等待，返回谓词结果。
 // 名称：FUN_0039ef54
 // 地址：0x39ef54
 // 组件：libaws-cpp-sdk-core.so

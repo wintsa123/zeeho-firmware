@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_input_stream_release 的调用。
+// 功能：清理 Cognito 单次请求上下文：释放缓冲、输入流与 HTTP 消息，调用签名实现回调清理并重置暂存缓冲。
 // 名称：FUN_00413b50
 // 地址：0x413b50
 // 组件：libaws-cpp-sdk-core.so

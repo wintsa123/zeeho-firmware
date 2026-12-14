@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecAboutView::returnSignal、ecAboutView::dialogClicked 的调用。
+// 功能：ecAboutView 信号派发/索引映射：按信号索引调用返回/弹窗点击/显示弹窗/计时槽，参数10时映射 returnSignal 为0。
 // 名称：FUN_000815c0
 // 地址：0x815c0
 // 组件：libcfeasyconnect.so

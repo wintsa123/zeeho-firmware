@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_fd_access_allowed、__get_free_pages 的调用。
+// 功能：proc_pid_readlink：读取 /proc/pid/exe/cwd/root 等符号链接；proc_fd_access_allowed 做访问检查，调用 proc inode 的 get_link/readlink 回调取得 path，d_path 转成字符串，按用户缓冲长度 arm_copy_to_user 拷贝并 path_put 释放。
 // 名称：proc_pid_readlink
 // 地址：0xc04c4168
 // 组件：Linux

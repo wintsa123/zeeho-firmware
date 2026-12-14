@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrPmemFree 的调用。
+// 功能：实现 CsrBtScIgnoreMessage：输出日志或调试信息；调用 CsrMessageQueuePop、CsrPmemFree、CsrMessageQueuePush、__stack_chk_fail，操作全局量 LAB_0018b3b0，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtScIgnoreMessage
 // 地址：0x18b340
 // 组件：libGbtsTask.so

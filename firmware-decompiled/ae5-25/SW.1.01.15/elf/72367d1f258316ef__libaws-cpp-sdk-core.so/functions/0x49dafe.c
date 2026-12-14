@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004acd16、FUN_004fbab4。
+// 功能：释放握手阶段产生的哈希、stuffer 与临时密钥材料
 // 名称：s2n_connection_free_handshake
 // 地址：0x49dafe
 // 组件：libaws-cpp-sdk-core.so

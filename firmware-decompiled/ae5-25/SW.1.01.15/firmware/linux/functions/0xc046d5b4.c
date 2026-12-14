@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、software_udf 的调用。
+// 功能：从页缓存/交换缓存移除页映射：检查页引用与脏状态，删除页或 swap 项并释放。
 // 名称：__remove_mapping
 // 地址：0xc046d5b4
 // 组件：Linux

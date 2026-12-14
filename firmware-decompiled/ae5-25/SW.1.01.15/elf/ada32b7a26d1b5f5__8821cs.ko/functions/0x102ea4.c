@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、printk、LPS、Fail、save，使用字符串 "[BTCoex], %s == FW for 1Ant AP mode "，并访问全局量 LAB_00102ee4，根据条件分支处理。
 // 名称：FUN_00102ea4
 // 地址：0x102ea4
 // 组件：8821cs.ko

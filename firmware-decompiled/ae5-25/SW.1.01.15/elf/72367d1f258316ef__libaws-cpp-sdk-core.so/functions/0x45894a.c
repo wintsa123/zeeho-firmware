@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减事件循环组引用计数，归零后销毁所有事件循环
 // 名称：aws_event_loop_group_release
 // 地址：0x45894a
 // 组件：libaws-cpp-sdk-core.so

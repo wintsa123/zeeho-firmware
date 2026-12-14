@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 setSpacing：设置、写入或发送数据；调用 QGraphicsAnchorLayout::setSpacing，读写参数对象字段，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：setSpacing
 // 地址：0x41988a8c
 // 组件：libQt5Widgets.so.5.3.2

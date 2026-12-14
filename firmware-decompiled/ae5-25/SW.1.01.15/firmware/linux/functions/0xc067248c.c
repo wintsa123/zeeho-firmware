@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：生成并发送 UDP 报文：写入源端口、目的端口与长度字段，处理 UDP-Lite 长度截断，依据校验和模式计算 UDP 校验和并调用 ip_send_skb，更新 UDP 发出/出错统计并处理 EAGAIN 丢包。
 // 名称：udp_send_skb
 // 地址：0xc067248c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_neigh_alloc、nlmsg_data 的调用。
+// 功能：实现 rtnl_neigh_parse：解析输入并执行相应处理流程；调用 rtnl_neigh_alloc、nlmsg_data、nlmsg_parse、nl_addr_alloc_attr、nl_addr_guess_family，使用字符串 "route/link"，并访问全局量 DAT_00071d48，根据条件分支处理。
 // 名称：rtnl_neigh_parse
 // 地址：0x40ddc
 // 组件：libnl-route-3.so.200.26.0

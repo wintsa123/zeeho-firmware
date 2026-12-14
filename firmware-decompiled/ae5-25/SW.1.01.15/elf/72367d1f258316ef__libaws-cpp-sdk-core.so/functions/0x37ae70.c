@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Millis、__aeabi_l2d 的调用。
+// 功能：RetryTokenBucket 的 CUBICSuccess 实现：在无超时/成功请求后按 CUBIC 曲线调整令牌桶速率与窗口。
 // 名称：CUBICSuccess
 // 地址：0x37ae70
 // 组件：libaws-cpp-sdk-core.so

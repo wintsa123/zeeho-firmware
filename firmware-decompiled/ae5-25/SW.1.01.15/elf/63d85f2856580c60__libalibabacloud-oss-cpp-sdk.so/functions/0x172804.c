@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_001902aa。
+// 功能：实现 GetLiveChannelStat：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetLiveChannelStat、FUN_0017cf3a、FUN_001902aa，返回处理结果。
 // 名称：GetLiveChannelStat
 // 地址：0x172804
 // 组件：libalibabacloud-oss-cpp-sdk.so

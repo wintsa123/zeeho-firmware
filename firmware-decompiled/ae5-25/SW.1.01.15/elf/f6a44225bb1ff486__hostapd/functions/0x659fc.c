@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、memcmp、FUN_000337a0，使用字符串 "DPP: No PKEX code identifier received, but ex…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000659fc
 // 地址：0x659fc
 // 组件：hostapd

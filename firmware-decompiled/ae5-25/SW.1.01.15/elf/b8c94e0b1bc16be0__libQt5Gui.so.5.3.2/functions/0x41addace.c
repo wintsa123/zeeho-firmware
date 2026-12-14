@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate，操作全局量 DAT_41beba84，读写参数对象字段。
 // 名称：FUN_41addace
 // 地址：0x41addace
 // 组件：libQt5Gui.so.5.3.2

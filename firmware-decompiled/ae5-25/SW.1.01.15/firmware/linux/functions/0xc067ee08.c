@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_detect_death 的调用。
+// 功能：路由查找后选择默认路由：当结果存在多条默认网关时，按优先级与fib_detect_death检测存活，选出最佳默认下一跳写入fib_result。
 // 名称：fib_select_default
 // 地址：0xc067ee08
 // 组件：Linux

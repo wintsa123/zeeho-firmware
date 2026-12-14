@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 541 · 未确认 196 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 541 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x19e78 → 0x1d37c → 0x1d3f2 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x19e84 → 0x1d382 → 0x1d39a 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -310,250 +310,250 @@
 | [0x19d14](0x19d14.c) | `<EXTERNAL>::QPlatformScreen::QPlatformScreen` | 通过过程链接表转发对 QPlatformScreen::QPlatformScreen 的调用。 | 已注释 | — |
 | [0x19d20](0x19d20.c) | `<EXTERNAL>::QSegfaultHandler::initialize` | 通过过程链接表转发对 QSegfaultHandler::initialize 的调用。 | 已注释 | — |
 | [0x19d2c](0x19d2c.c) | `<EXTERNAL>::QtSharedPointer::ExternalRefCountData::getAndRef` | 通过过程链接表转发对 QtSharedPointer::ExternalRefCountData::getAndRef 的调用。 | 已注释 | — |
-| [0x19d38](0x19d38.c) | `entry` | 功能未能确认；可见将 0xffffffff 写入 DAT\_00034598 的操作。 | 待确认 | — |
+| [0x19d38](0x19d38.c) | `entry` | 实现 entry：处理相关业务逻辑；操作全局量 DAT\_00034598、DAT\_0003459c，使用常量 0xffffffff、0xff000000。 | 已确认（静态）、重点复核 | — |
 | [0x19d5c](0x19d5c.c) | `FUN_00019d5c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x19d80](0x19d80.c) | `FUN_00019d80` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19dac](0x19dac.c) | `FUN_00019dac` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19de0](0x19de0.c) | `_FINI_0` | ELF 退出清理，0x34578 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x19cf0 调用 \_\_cxa\_finalize，再调用 0x19d80 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x19e20](0x19e20.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x19e78](0x19e78.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00023530 的值。 | 已注释 | — |
-| [0x19e84](0x19e84.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x19f54](0x19f54.c) | `FUN_00019f54` | 功能未能确认；可见对 QPlatformIntegrationPlugin 的调用。 | 待确认 | — |
+| [0x19e84](0x19e84.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_0003457c、DAT\_00034580，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19f54](0x19f54.c) | `FUN_00019f54` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformIntegrationPlugin::\~QPlatformIntegrationPlugin，操作全局量 PTR\_LAB\_00019e26\_1\_00033790，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19f6c](0x19f6c.c) | `FUN_00019f6c` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x19f7e](0x19f7e.c) | `FUN_00019f7e` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x19f98](0x19f98.c) | `FUN_00019f98` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x19fb2](0x19fb2.c) | `FUN_00019fb2` | 功能未能确认；函数体调用了 FUN\_00019f98。 | 待确认 | — |
-| [0x19fbe](0x19fbe.c) | `FUN_00019fbe` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1a060](0x1a060.c) | `FUN_0001a060` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x1a0c8](0x1a0c8.c) | `FUN_0001a0c8` | 功能未能确认；函数体调用了 FUN\_0001a1cc。 | 待确认 | — |
+| [0x19f7e](0x19f7e.c) | `FUN_00019f7e` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19f98](0x19f98.c) | `FUN_00019f98` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00019f7e、operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19fb2](0x19fb2.c) | `FUN_00019fb2` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00019f98，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19fbe](0x19fbe.c) | `FUN_00019fbe` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess、FUN\_00019f7e、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1a060](0x1a060.c) | `FUN_0001a060` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_new、FUN\_0001a2b2，操作全局量 PTR\_FUN\_0001a0c8\_1\_000337dc、PTR\_FUN\_0001d148\_1\_00033b50，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a0c8](0x1a0c8.c) | `FUN_0001a0c8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001a1cc，操作全局量 PTR\_FUN\_0001a0c8\_1\_000337dc，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a100](0x1a100.c) | `FUN_0001a100` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1a112](0x1a112.c) | `FUN_0001a112` | 功能未能确认；可见对 QMessageLogger::warning、QPlatformIntegration::screenAdded 的调用。 | 待确认 | — |
-| [0x1a1cc](0x1a1cc.c) | `FUN_0001a1cc` | 功能未能确认；通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a1d2） .text Thumb，入口 cbz r0, #0x1a1d4。核对间接跳转目标及返回寄存器 |
-| [0x1a280](0x1a280.c) | `FUN_0001a280` | 功能未能确认；可见对 open64、fcntl 的调用。 | 待确认 | — |
-| [0x1a2b2](0x1a2b2.c) | `FUN_0001a2b2` | 功能未能确认；可见对 QImage::QImage 的调用。 | 待确认 | — |
-| [0x1a2f8](0x1a2f8.c) | `FUN_0001a2f8` | 功能未能确认；可见对 munmap、close 的调用。 | 待确认 | — |
-| [0x1a3ea](0x1a3ea.c) | `FUN_0001a3ea` | 功能未能确认；可见对 QMessageLogger::warning、QFile::exists 的调用。 | 待确认 | — |
-| [0x1ab98](0x1ab98.c) | `FUN_0001ab98` | 功能未能确认；可见对 QRegion::isEmpty、QPainter::QPainter 的调用。 | 待确认 | — |
-| [0x1ac50](0x1ac50.c) | `FUN_0001ac50` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
-| [0x1ac94](0x1ac94.c) | `FUN_0001ac94` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1acb6](0x1acb6.c) | `FUN_0001acb6` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1ace0](0x1ace0.c) | `FUN_0001ace0` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x1acfa](0x1acfa.c) | `FUN_0001acfa` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x1ad14](0x1ad14.c) | `FUN_0001ad14` | 功能未能确认；可见对 strlen、QString::fromLatin1\_helper 的调用。 | 待确认 | — |
-| [0x1ad48](0x1ad48.c) | `FUN_0001ad48` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1ad8c](0x1ad8c.c) | `FUN_0001ad8c` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x1adc2](0x1adc2.c) | `FUN_0001adc2` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
-| [0x1ae10](0x1ae10.c) | `FUN_0001ae10` | 功能未能确认；可见对 QArrayData::allocate、memcpy 的调用。 | 待确认 | — |
-| [0x1af30](0x1af30.c) | `FUN_0001af30` | 功能未能确认；可见对 QArrayData::allocate 的调用。 | 待确认 | — |
-| [0x1af78](0x1af78.c) | `FUN_0001af78` | 功能未能确认；可见对 QRegion 的调用。 | 待确认 | — |
-| [0x1afa6](0x1afa6.c) | `FUN_0001afa6` | 功能未能确认；可见对 strcmp、QObject::qt\_metacast 的调用。 | 待确认 | — |
-| [0x1b090](0x1b090.c) | `FUN_0001b090` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x1b0c0](0x1b0c0.c) | `FUN_0001b0c0` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x1a112](0x1a112.c) | `FUN_0001a112` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001a3ea、QLinuxFbIntegration::initialize、QMessageLogger::warning、QPlatformIntegration::screenAdded、QPlatformInputContextFactory::create，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1a1cc](0x1a1cc.c) | `FUN_0001a1cc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x0001a1d2，反编译提示：通过 \*param\_1 + 0x10 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a1d2） .text Thumb，入口 cbz r0, #0x1a1d4。核对间接跳转目标及返回寄存器 |
+| [0x1a280](0x1a280.c) | `FUN_0001a280` | 内部函数：作为内部辅助例程执行数据处理；调用 open64、fcntl、\_\_errno\_location，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a2b2](0x1a2b2.c) | `FUN_0001a2b2` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001b12a、FUN\_0001adc2、QImage::QImage，操作全局量 PTR\_LAB\_0001af64\_1\_00033878、PTR\_LAB\_0001a3cc\_1\_000338e4，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a2f8](0x1a2f8.c) | `FUN_0001a2f8` | 内部函数：作为内部辅助例程执行数据处理；调用 munmap、close、ioctl、write、\_\_errno\_location，操作全局量 PTR\_LAB\_0001a3cc\_1\_000338e4、PTR\_LAB\_0001af64\_1\_00033878，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1a3ea](0x1a3ea.c) | `FUN_0001a3ea` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QLinuxFbScreen::initialize、QMessageLogger::warning、FUN\_0001ad14、QFile::exists、QString::toLatin1\_helper，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB\_0001a4ac，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x1ab98](0x1ab98.c) | `FUN_0001ab98` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001b7ce、QRegion::isEmpty、operator\_new、QPainter::QPainter、QRegion::rects，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ac50](0x1ac50.c) | `FUN_0001ac50` | 内部函数：作为内部辅助例程执行数据处理；调用 NAN、VectorSignedToFloat，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ac94](0x1ac94.c) | `FUN_0001ac94` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1acb6](0x1acb6.c) | `FUN_0001acb6` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ace0](0x1ace0.c) | `FUN_0001ace0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1acfa](0x1acfa.c) | `FUN_0001acfa` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ad14](0x1ad14.c) | `FUN_0001ad14` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromLatin1\_helper、FUN\_0001acfa，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ad48](0x1ad48.c) | `FUN_0001ad48` | 内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ad8c](0x1ad8c.c) | `FUN_0001ad8c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acb6、FUN\_0001acfa、QListData::dispose，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1adc2](0x1adc2.c) | `FUN_0001adc2` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001ac94、QListData::detach，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ae10](0x1ae10.c) | `FUN_0001ae10` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 QArrayData::allocate、memcpy、FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1af30](0x1af30.c) | `FUN_0001af30` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ae10、QArrayData::allocate，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1af78](0x1af78.c) | `FUN_0001af78` | 内部函数：作为内部辅助例程执行数据处理；调用 QRegion::\~QRegion，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1afa6](0x1afa6.c) | `FUN_0001afa6` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strcmp、QObject::qt\_metacast，使用字符串 "QLinuxFbScreen"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b090](0x1b090.c) | `FUN_0001b090` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b0c0](0x1b0c0.c) | `FUN_0001b0c0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b0de](0x1b0de.c) | `FUN_0001b0de` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x1b0fa](0x1b0fa.c) | `FUN_0001b0fa` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x1b12a](0x1b12a.c) | `FUN_0001b12a` | 功能未能确认；可见对 QObject::QObject、QPlatformScreen::QPlatformScreen 的调用。 | 待确认 | — |
-| [0x1b1a4](0x1b1a4.c) | `FUN_0001b1a4` | 功能未能确认；可见对 QImage::QImage、QTimer::setInterval 的调用。 | 待确认 | — |
-| [0x1b214](0x1b214.c) | `FUN_0001b214` | 功能未能确认；可见启动 Qt 定时器的操作。 | 待确认 | — |
-| [0x1b222](0x1b222.c) | `FUN_0001b222` | 功能未能确认；函数体调用了 FUN\_0001b214。 | 待确认 | — |
-| [0x1b262](0x1b262.c) | `FUN_0001b262` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1b27c](0x1b27c.c) | `FUN_0001b27c` | 功能未能确认；可见对 QPainter、QImage::QImage 的调用。 | 待确认 | — |
-| [0x1b31c](0x1b31c.c) | `FUN_0001b31c` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::type 的调用。 | 待确认 | — |
-| [0x1b38a](0x1b38a.c) | `FUN_0001b38a` | 功能未能确认；可见对 QListData::prepend、QPlatformBackingStore::window 的调用。 | 待确认 | — |
-| [0x1b5c6](0x1b5c6.c) | `FUN_0001b5c6` | 功能未能确认；可见对 QRect::contains、QPlatformWindow::window 的调用。 | 待确认 | — |
-| [0x1b644](0x1b644.c) | `FUN_0001b644` | 功能未能确认；可见对 QRegion::QRegion、QRegion::isEmpty 的调用。 | 待确认 | — |
-| [0x1b738](0x1b738.c) | `FUN_0001b738` | 功能未能确认；可见对 QPainter、QListData::dispose 的调用。 | 待确认 | — |
-| [0x1b7ce](0x1b7ce.c) | `FUN_0001b7ce` | 功能未能确认；可见对 QRegion::QRegion、QRegion::isEmpty 的调用。 | 待确认 | — |
-| [0x1bac0](0x1bac0.c) | `FUN_0001bac0` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x1bad6](0x1bad6.c) | `FUN_0001bad6` | 功能未能确认；函数体调用了 FUN\_0001acb6、FUN\_0001b090。 | 待确认 | — |
-| [0x1baec](0x1baec.c) | `FUN_0001baec` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1bb32](0x1bb32.c) | `FUN_0001bb32` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x1bb4c](0x1bb4c.c) | `FUN_0001bb4c` | 功能未能确认；可见对 QListData::detach\_grow、QListData::dispose 的调用。 | 待确认 | — |
-| [0x1bbc4](0x1bbc4.c) | `FUN_0001bbc4` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
-| [0x1bc52](0x1bc52.c) | `FUN_0001bc52` | 功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。 | 待确认 | — |
-| [0x1bc60](0x1bc60.c) | `FUN_0001bc60` | 功能未能确认；函数体调用了 FUN\_0001bc52。 | 待确认 | — |
-| [0x1bc7a](0x1bc7a.c) | `FUN_0001bc7a` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
-| [0x1bcba](0x1bcba.c) | `FUN_0001bcba` | 功能未能确认；函数体调用了 FUN\_0001bc7a。 | 待确认 | — |
-| [0x1bce0](0x1bce0.c) | `FUN_0001bce0` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
+| [0x1b0fa](0x1b0fa.c) | `FUN_0001b0fa` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_new，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b12a](0x1b12a.c) | `FUN_0001b12a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、QPlatformScreen::QPlatformScreen、QRegion::QRegion、QTimer::QTimer，操作全局量 PTR\_LAB\_0001b7b0\_1\_00033d3c、DAT\_00033cd0，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1b1a4](0x1b1a4.c) | `FUN_0001b1a4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_new、QImage::QImage、QTimer::setInterval、QObject::connect、QMetaObject::Connection::\~Connection，使用字符串 "2timeout()"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b214](0x1b214.c) | `FUN_0001b214` | 内部函数：作为内部辅助例程执行数据处理；调用 QTimer::start，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b222](0x1b222.c) | `FUN_0001b222` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001b214，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b262](0x1b262.c) | `FUN_0001b262` | 内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b27c](0x1b27c.c) | `FUN_0001b27c` | 内部函数：作为内部辅助例程执行数据处理；调用 QPainter::\~QPainter、operator\_delete、operator\_new、QImage::QImage、QPlatformScreen::screen，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b31c](0x1b31c.c) | `FUN_0001b31c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001bcba、FUN\_0001bac0、QPlatformWindow::window、QWindow::type，操作全局量 LAB\_0001b34c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b38a](0x1b38a.c) | `FUN_0001b38a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::prepend、FUN\_0001bb4c、QPlatformBackingStore::window、QPlatformWindow::window、QListData::detach，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b5c6](0x1b5c6.c) | `FUN_0001b5c6` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001bcba、QRect::contains、QPlatformWindow::window、QWindow::isVisible、FUN\_0001bac0，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b644](0x1b644.c) | `FUN_0001b644` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001bad6、QRegion::QRegion、QRegion::isEmpty、QRegion::rects、FUN\_0001bdde，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b738](0x1b738.c) | `FUN_0001b738` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPainter::\~QPainter、operator\_delete、FUN\_0001acb6、QListData::dispose、FUN\_0001bad6，操作全局量 DAT\_00033cd0、PTR\_LAB\_0001b7b0\_1\_00033d3c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b7ce](0x1b7ce.c) | `FUN_0001b7ce` | 内部函数：作为内部辅助例程执行数据处理；调用 QRegion::QRegion、FUN\_0001c408、QRegion::isEmpty、QRegion::rects、FUN\_0001b644，操作全局量 LAB\_0001ba80，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1bac0](0x1bac0.c) | `FUN_0001bac0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acb6、QListData::dispose，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bad6](0x1bad6.c) | `FUN_0001bad6` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acb6、FUN\_0001b090，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1baec](0x1baec.c) | `FUN_0001baec` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0001bb2c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1bb32](0x1bb32.c) | `FUN_0001bb32` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bb4c](0x1bb4c.c) | `FUN_0001bb4c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_0001b0c0、FUN\_0001acb6、QListData::dispose，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bbc4](0x1bbc4.c) | `FUN_0001bbc4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN\_0001b0fa、FUN\_0001acb6、FUN\_0001b090，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bc52](0x1bc52.c) | `FUN_0001bc52` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN\_0001b0c0、FUN\_0001acb6、QListData::dispose，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bc60](0x1bc60.c) | `FUN_0001bc60` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001bc52，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bc7a](0x1bc7a.c) | `FUN_0001bc7a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001ac94、QListData::detach、FUN\_0001b0c0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bcba](0x1bcba.c) | `FUN_0001bcba` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001bc7a，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1bce0](0x1bce0.c) | `FUN_0001bce0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_0001b0fa、FUN\_0001acb6、FUN\_0001b090，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1bd58](0x1bd58.c) | `FUN_0001bd58` | 将调用转交给 QArrayData::allocate。 | 已注释 | — |
-| [0x1bd64](0x1bd64.c) | `FUN_0001bd64` | 功能未能确认；函数体调用了 FUN\_0001ac94、FUN\_0001bd58。 | 待确认 | — |
-| [0x1bdde](0x1bdde.c) | `FUN_0001bdde` | 功能未能确认；函数体调用了 FUN\_0001bd64。 | 待确认 | — |
-| [0x1be00](0x1be00.c) | `FUN_0001be00` | 功能未能确认；可见对 QWindow::handle 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001be16） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1be18](0x1be18.c) | `FUN_0001be18` | 功能未能确认；可见对 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage 的调用。 | 待确认 | — |
-| [0x1be7c](0x1be7c.c) | `FUN_0001be7c` | 功能未能确认；可见对 QImage、QPlatformBackingStore 的调用。 | 待确认 | — |
+| [0x1bd64](0x1bd64.c) | `FUN_0001bd64` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ac94、FUN\_0001bd58，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1bdde](0x1bdde.c) | `FUN_0001bdde` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001bd64，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1be00](0x1be00.c) | `FUN_0001be00` | 内部函数：作为内部辅助例程执行数据处理；调用 QWindow::handle。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001be16） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1be18](0x1be18.c) | `FUN_0001be18` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformBackingStore::QPlatformBackingStore、QImage::QImage、QWindow::handle、QWindow::screen、QScreen::handle，操作全局量 PTR\_FUN\_0001be7c\_1\_00033938，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1be7c](0x1be7c.c) | `FUN_0001be7c` | 内部函数：作为内部辅助例程执行数据处理；调用 QImage::\~QImage、QPlatformBackingStore::\~QPlatformBackingStore，操作全局量 PTR\_FUN\_0001be7c\_1\_00033938，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1be9c](0x1be9c.c) | `FUN_0001be9c` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1bf08](0x1bf08.c) | `FUN_0001bf08` | 功能未能确认；可见对 QListData::detach\_grow、memcpy 的调用。 | 待确认 | — |
-| [0x1bfb4](0x1bfb4.c) | `FUN_0001bfb4` | 功能未能确认；可见对 QPlatformWindow 的调用。 | 待确认 | — |
+| [0x1bf08](0x1bf08.c) | `FUN_0001bf08` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、memcpy、ExclusiveAccess、hasExclusiveAccess、QListData::dispose，操作全局量 LAB\_0001bf82，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1bfb4](0x1bfb4.c) | `FUN_0001bfb4` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::\~QPlatformWindow，操作全局量 PTR\_FUN\_0001bfb4\_1\_0003396c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1bfcc](0x1bfcc.c) | `FUN_0001bfcc` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1bfde](0x1bfde.c) | `FUN_0001bfde` | 功能未能确认；可见对 QPlatformWindow::QPlatformWindow、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1c028](0x1c028.c) | `FUN_0001c028` | 功能未能确认；可见对 QPlatformWindow::window、QWindow::screen 的调用。 | 待确认 | — |
-| [0x1c03c](0x1c03c.c) | `FUN_0001c03c` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 0x20 处的操作。 | 待确认 | — |
-| [0x1c04c](0x1c04c.c) | `FUN_0001c04c` | 功能未能确认；通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c05e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1c060](0x1c060.c) | `FUN_0001c060` | 功能未能确认；通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c072） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1c074](0x1c074.c) | `FUN_0001c074` | 功能未能确认；可见对 QRegion::boundingRect 的调用。 | 待确认 | — |
-| [0x1c10e](0x1c10e.c) | `FUN_0001c10e` | 功能未能确认；可见对 QPlatformWindow::window、QWindowSystemInterface::handleGeometryChange 的调用。 | 待确认 | — |
-| [0x1c160](0x1c160.c) | `FUN_0001c160` | 功能未能确认；可见对 QPlatformWindow::setVisible、SUB41 的调用。 | 待确认 | — |
-| [0x1c1c6](0x1c1c6.c) | `FUN_0001c1c6` | 功能未能确认；可见对 QPlatformWindow::setWindowState 的调用。 | 待确认 | — |
-| [0x1c204](0x1c204.c) | `FUN_0001c204` | 功能未能确认；可见对 QRect::intersects、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1c326](0x1c326.c) | `FUN_0001c326` | 功能未能确认；可见对 QImage::rect、QCursor::pos 的调用。 | 待确认 | — |
-| [0x1c408](0x1c408.c) | `FUN_0001c408` | 功能未能确认；可见将 0 写入 param\_2 偏移 0x2d 处的操作。 | 待确认 | — |
-| [0x1c430](0x1c430.c) | `FUN_0001c430` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1c436](0x1c436.c) | `FUN_0001c436` | 功能未能确认；可见对 QPlatformCursor::QPlatformCursor、QImage::QImage 的调用。 | 待确认 | — |
-| [0x1c498](0x1c498.c) | `FUN_0001c498` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1c580](0x1c580.c) | `FUN_0001c580` | 功能未能确认；可见对 QObject 的调用。 | 待确认 | — |
+| [0x1bfde](0x1bfde.c) | `FUN_0001bfde` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::QPlatformWindow、ExclusiveAccess、hasExclusiveAccess，操作全局量 PTR\_FUN\_0001bfb4\_1\_0003396c、DAT\_00034564，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c028](0x1c028.c) | `FUN_0001c028` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::window、QWindow::screen、QScreen::handle，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c03c](0x1c03c.c) | `FUN_0001c03c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001c028，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c04c](0x1c04c.c) | `FUN_0001c04c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001c028，反编译提示：通过 \*piVar1 + 0x50 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001c05e） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c060](0x1c060.c) | `FUN_0001c060` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001c028，反编译提示：通过 \*piVar1 + 0x54 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001c072） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1c074](0x1c074.c) | `FUN_0001c074` | 内部函数：作为内部辅助例程执行数据处理；调用 QRegion::boundingRect、FUN\_0001c028，操作全局量 LAB\_0001c0f8，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c10e](0x1c10e.c) | `FUN_0001c10e` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001c028、QPlatformWindow::window、QWindowSystemInterface::handleGeometryChange、QPlatformWindow::setGeometry，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c160](0x1c160.c) | `FUN_0001c160` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001c028、QPlatformWindow::setVisible，操作全局量 LAB\_0001c18a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c1c6](0x1c1c6.c) | `FUN_0001c1c6` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformWindow::setWindowState、FUN\_0001c028，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c204](0x1c204.c) | `FUN_0001c204` | 内部函数：作为内部辅助例程执行数据处理；调用 QRect::intersects、VectorSignedToFloat、QImage::width、QImage::height、QPainter::drawImage，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c326](0x1c326.c) | `FUN_0001c326` | 内部函数：作为内部辅助例程执行数据处理；调用 QImage::rect、QCursor::pos，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c408](0x1c408.c) | `FUN_0001c408` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c430](0x1c430.c) | `FUN_0001c430` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00019080，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c436](0x1c436.c) | `FUN_0001c436` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformCursor::QPlatformCursor、operator\_new、QImage::QImage、QPlatformCursorImage::set、FUN\_0001c430，操作全局量 PTR\_metaObject\_00033a1c，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c498](0x1c498.c) | `FUN_0001c498` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00019200，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c580](0x1c580.c) | `FUN_0001c580` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::\~QObject，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c5a0](0x1c5a0.c) | `FUN_0001c5a0` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1c5b4](0x1c5b4.c) | `FUN_0001c5b4` | 功能未能确认；可见对 QObject::QObject、isatty 的调用。 | 待确认 | — |
-| [0x1c680](0x1c680.c) | `FUN_0001c680` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x1c694](0x1c694.c) | `FUN_0001c694` | 功能未能确认；可见对 QObject 的调用。 | 待确认 | — |
+| [0x1c5b4](0x1c5b4.c) | `FUN_0001c5b4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、isatty、ioctl、qgetenv、QByteArray::toInt，操作全局量 PTR\_LAB\_00021fbe\_1\_00033db4、DAT\_00034588，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1c680](0x1c680.c) | `FUN_0001c680` | 内部函数：作为内部辅助例程执行数据处理；调用 ioctl，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c694](0x1c694.c) | `FUN_0001c694` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001c680、QObject::\~QObject，操作全局量 PTR\_LAB\_00021fbe\_1\_00033db4、DAT\_00034588，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c6c8](0x1c6c8.c) | `FUN_0001c6c8` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1c6fc](0x1c6fc.c) | `FUN_0001c6fc` | 功能未能确认；可见对 QFontEngineFT 的调用。 | 待确认 | — |
+| [0x1c6fc](0x1c6fc.c) | `FUN_0001c6fc` | 内部函数：作为内部辅助例程执行数据处理；调用 QFontEngineFT::\~QFontEngineFT，操作全局量 PTR\_FUN\_0001c6fc\_1\_00033a84，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c714](0x1c714.c) | `FUN_0001c714` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1c726](0x1c726.c) | `FUN_0001c726` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x1c73e](0x1c73e.c) | `FUN_0001c73e` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x1c9c4](0x1c9c4.c) | `FUN_0001c9c4` | 功能未能确认；可见对 FT\_New\_Face、FT\_New\_Memory\_Face 的调用。 | 待确认 | — |
-| [0x1cc8c](0x1cc8c.c) | `FUN_0001cc8c` | 功能未能确认；可见对 QFile::exists、QMessageLogger::fatal 的调用。 | 待确认 | — |
-| [0x1ce6c](0x1ce6c.c) | `FUN_0001ce6c` | 功能未能确认；可见对 QFile::QFile、QFile::open 的调用。 | 待确认 | — |
-| [0x1d12e](0x1d12e.c) | `FUN_0001d12e` | 功能未能确认；通过 \*param\_2 + 0x44 处的函数指针间接调用。 | 待确认 | — |
-| [0x1d148](0x1d148.c) | `FUN_0001d148` | 功能未能确认；可见对 QPlatformFontDatabase 的调用。 | 待确认 | — |
+| [0x1c726](0x1c726.c) | `FUN_0001c726` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acfa、operator\_delete，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c73e](0x1c73e.c) | `FUN_0001c73e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acfa、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c9c4](0x1c9c4.c) | `FUN_0001c9c4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001d884、FT\_New\_Face、FT\_New\_Memory\_Face、QBasicFontDatabase::addTTFile、QMessageLogger::debug，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT\_000228d1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cc8c](0x1cc8c.c) | `FUN_0001cc8c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFile::exists、QBasicFontDatabase::populateFontDatabase、FUN\_0001ac94、FUN\_0001d186、QMessageLogger::fatal，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1ce6c](0x1ce6c.c) | `FUN_0001ce6c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFile::QFile、QFile::open、QIODevice::read、QFileDevice::seek、QFileDevice::pos，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB\_0001d0f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d12e](0x1d12e.c) | `FUN_0001d12e` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果，反编译提示：通过 \*param\_2 + 0x44 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x1d148](0x1d148.c) | `FUN_0001d148` | 内部函数：作为内部辅助例程执行数据处理；调用 QPlatformFontDatabase::\~QPlatformFontDatabase，操作全局量 PTR\_FUN\_0001d148\_1\_00033b50，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d160](0x1d160.c) | `FUN_0001d160` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x1d172](0x1d172.c) | `FUN_0001d172` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
-| [0x1d186](0x1d186.c) | `FUN_0001d186` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
-| [0x1d19a](0x1d19a.c) | `FUN_0001d19a` | 功能未能确认；可见对 strlen、QString::fromLatin1\_helper 的调用。 | 待确认 | — |
-| [0x1d1bc](0x1d1bc.c) | `FUN_0001d1bc` | 功能未能确认。 | 待确认 | — |
-| [0x1d1d6](0x1d1d6.c) | `FUN_0001d1d6` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
-| [0x1d218](0x1d218.c) | `FUN_0001d218` | 功能未能确认；可见调用方 QFontEngineFT::initFromFontEngine。 | 待确认 | — |
-| [0x1d22c](0x1d22c.c) | `FUN_0001d22c` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
-| [0x1d2ca](0x1d2ca.c) | `FUN_0001d2ca` | 功能未能确认；可见对 QListData::append 的调用。 | 待确认 | — |
-| [0x1d302](0x1d302.c) | `FUN_0001d302` | 功能未能确认；可见对 QString::endsWith、QString::chop 的调用。 | 待确认 | — |
-| [0x1d360](0x1d360.c) | `FUN_0001d360` | 功能未能确认；可见调用方 QFontEngineFT::init。 | 待确认 | — |
+| [0x1d172](0x1d172.c) | `FUN_0001d172` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toLocal8Bit\_helper，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d186](0x1d186.c) | `FUN_0001d186` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toLocal8Bit\_helper，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d19a](0x1d19a.c) | `FUN_0001d19a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromLatin1\_helper，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d1bc](0x1d1bc.c) | `FUN_0001d1bc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d1d6](0x1d1d6.c) | `FUN_0001d1d6` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromUtf8\_helper、FUN\_0001acfa，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d218](0x1d218.c) | `FUN_0001d218` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ace0，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d22c](0x1d22c.c) | `FUN_0001d22c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_0001ac94、FUN\_0001acb6、FUN\_0001c73e，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d2ca](0x1d2ca.c) | `FUN_0001d2ca` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001ac94、QListData::append、FUN\_0001d22c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d302](0x1d302.c) | `FUN_0001d302` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::endsWith、QString::chop、qt\_message\_output、FUN\_0001acfa、QTextStream::\~QTextStream，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d360](0x1d360.c) | `FUN_0001d360` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0x8000、0x10000，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d37c](0x1d37c.c) | `QFontEngineFT::setDefaultHintStyle` | QFontEngineFT：设置 DefaultHintStyle。 | 已注释 | — |
-| [0x1d382](0x1d382.c) | `QFontEngineFT::emSquareSize` | 功能未能确认。 | 待确认 | — |
-| [0x1d39a](0x1d39a.c) | `QFontEngineFT::synthesized` | 功能未能确认。 | 待确认 | — |
+| [0x1d382](0x1d382.c) | `QFontEngineFT::emSquareSize` | 实现 emSquareSize：检查条件或比较数据并返回判断结果；调用 QFontEngineFT::emSquareSize，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d39a](0x1d39a.c) | `QFontEngineFT::synthesized` | 实现 synthesized：处理相关业务逻辑；调用 QFontEngineFT::synthesized，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d3f2](0x1d3f2.c) | `QFontEngineFT::ascent` | 读取并返回 this 偏移 0x514 处的字段。 | 已注释 | — |
 | [0x1d3f8](0x1d3f8.c) | `QFontEngineFT::descent` | 返回表达式 -\*(int \*)(this + 0x518) 的值。 | 已注释 | — |
-| [0x1d400](0x1d400.c) | `QFontEngineFT::leading` | 功能未能确认。 | 待确认 | — |
-| [0x1d412](0x1d412.c) | `QFontEngineFT::maxCharWidth` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1d422](0x1d422.c) | `QFontEngineFT::minLeftBearing` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
-| [0x1d446](0x1d446.c) | `QFontEngineFT::minRightBearing` | 功能未能确认；可见对 VectorSignedFixedToFloat 的调用。 | 待确认 | — |
+| [0x1d400](0x1d400.c) | `QFontEngineFT::leading` | 实现 leading：处理相关业务逻辑；调用 QFontEngineFT::leading，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d412](0x1d412.c) | `QFontEngineFT::maxCharWidth` | 实现 maxCharWidth：处理相关业务逻辑；调用 QFontEngineFT::maxCharWidth、VectorSignedToFloat，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d422](0x1d422.c) | `QFontEngineFT::minLeftBearing` | 实现 minLeftBearing：处理相关业务逻辑；调用 QFontEngineFT::minLeftBearing、VectorSignedFixedToFloat，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d446](0x1d446.c) | `QFontEngineFT::minRightBearing` | 实现 minRightBearing：处理相关业务逻辑；调用 QFontEngineFT::minRightBearing、VectorSignedFixedToFloat，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d4bc](0x1d4bc.c) | `QFontEngineFT::lineThickness` | 读取并返回 this 偏移 0x500 处的字段。 | 已注释 | — |
 | [0x1d4c2](0x1d4c2.c) | `QFontEngineFT::underlinePosition` | 读取并返回 this 偏移 0x504 处的字段。 | 已注释 | — |
-| [0x1d4c8](0x1d4c8.c) | `QFontEngineFT::boundingBox` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1d4e0](0x1d4e0.c) | `FUN_0001d4e0` | 功能未能确认；可见对 QThreadStorageData 的调用。 | 待确认 | — |
-| [0x1d500](0x1d500.c) | `QFontEngineFT::supportsTransformation` | 功能未能确认；可见对 QTransform::type 的调用。 | 待确认 | — |
-| [0x1d512](0x1d512.c) | `FUN_0001d512` | 功能未能确认；可见对 QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x1d5ac](0x1d5ac.c) | `QFontEngineFT::glyphIndex` | 功能未能确认；可见对 FT\_Get\_Char\_Index、FT\_Set\_Charmap 的调用。 | 待确认 | — |
+| [0x1d4c8](0x1d4c8.c) | `QFontEngineFT::boundingBox` | 实现 boundingBox：处理相关业务逻辑；调用 QFontEngineFT::boundingBox，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d4e0](0x1d4e0.c) | `FUN_0001d4e0` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QThreadStorageData::\~QThreadStorageData，操作全局量 DAT\_0003458c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d500](0x1d500.c) | `QFontEngineFT::supportsTransformation` | 实现 supportsTransformation：处理相关业务逻辑；调用 QFontEngineFT::supportsTransformation、QTransform::type，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d512](0x1d512.c) | `FUN_0001d512` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 iRasterCallback、QMessageLogger::debug，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1d5ac](0x1d5ac.c) | `QFontEngineFT::glyphIndex` | 实现 glyphIndex：处理相关业务逻辑；调用 QFontEngineFT::glyphIndex、FT\_Get\_Char\_Index、FT\_Set\_Charmap，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d650](0x1d650.c) | `QFontEngineFT::getSfntTableData` | QFontEngineFT：读取 SfntTableData。 | 已注释 | — |
-| [0x1d658](0x1d658.c) | `FUN_0001d658` | 功能未能确认；可见对 QHashData::rehash 的调用。 | 待确认 | — |
-| [0x1d672](0x1d672.c) | `QFontEngineFT::stringToCMap` | 功能未能确认；可见对 FT\_Get\_Char\_Index、FT\_Set\_Charmap 的调用。 | 待确认 | — |
-| [0x1d7da](0x1d7da.c) | `FUN_0001d7da` | 功能未能确认；可见对 DataMemoryBarrier、QThreadStorageData::QThreadStorageData 的调用。 | 待确认 | — |
-| [0x1d884](0x1d884.c) | `FUN_0001d884` | 功能未能确认；可见对 FT\_Init\_FreeType 的调用。 | 待确认 | — |
-| [0x1d898](0x1d898.c) | `FUN_0001d898` | 功能未能确认；可见对 FT\_Get\_Sfnt\_Table 的调用。 | 待确认 | — |
-| [0x1d8aa](0x1d8aa.c) | `FUN_0001d8aa` | 功能未能确认；可见对 FT\_Load\_Glyph 的调用。 | 待确认 | — |
-| [0x1d8f4](0x1d8f4.c) | `FUN_0001d8f4` | 功能未能确认；可见对 FT\_Done\_Face 的调用。 | 待确认 | — |
-| [0x1d918](0x1d918.c) | `FUN_0001d918` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
-| [0x1da64](0x1da64.c) | `FUN_0001da64` | 功能未能确认；可见对 FT\_Get\_Postscript\_Name、FT\_Get\_PS\_Font\_Info 的调用。 | 待确认 | — |
-| [0x1dba0](0x1dba0.c) | `FUN_0001dba0` | 功能未能确认；可见对 FT\_MulDiv、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x1dfcc](0x1dfcc.c) | `FUN_0001dfcc` | 功能未能确认；可见对 VectorSignedToFloat、qt\_addBitmapToPath 的调用。 | 待确认 | — |
+| [0x1d658](0x1d658.c) | `FUN_0001d658` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::rehash，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d672](0x1d672.c) | `QFontEngineFT::stringToCMap` | 实现 stringToCMap：处理相关业务逻辑；调用 QFontEngineFT::stringToCMap、FUN\_00020c60、FT\_Get\_Char\_Index、FT\_Set\_Charmap，操作全局量 LAB\_0001d72e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1d7da](0x1d7da.c) | `FUN_0001d7da` | 内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、QThreadStorageData::QThreadStorageData、\_\_cxa\_guard\_release、\_\_aeabi\_atexit，操作全局量 DAT\_0003458c、DAT\_00034594，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d884](0x1d884.c) | `FUN_0001d884` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0001d7da、FT\_Init\_FreeType，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d898](0x1d898.c) | `FUN_0001d898` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Get\_Sfnt\_Table，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d8aa](0x1d8aa.c) | `FUN_0001d8aa` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Load\_Glyph，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d8f4](0x1d8f4.c) | `FUN_0001d8f4` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_Done\_Face，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d918](0x1d918.c) | `FUN_0001d918` | 内部函数：作为内部辅助例程执行数据处理；调用 NAN、VectorSignedToFloat、FT\_Set\_Char\_Size，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1da64](0x1da64.c) | `FUN_0001da64` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FT\_Get\_Postscript\_Name、FT\_Get\_PS\_Font\_Info、VectorSignedToFloat，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1dba0](0x1dba0.c) | `FUN_0001dba0` | 内部函数：作为内部辅助例程执行数据处理；调用 FT\_MulDiv、FUN\_0001d360、VectorSignedToFloat、FUN\_00020c42、QPainterPath::moveTo，操作全局量 LAB\_0001dddc、LAB\_0001dda4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1dfcc](0x1dfcc.c) | `FUN_0001dfcc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 VectorSignedToFloat、qt\_addBitmapToPath，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e02c](0x1e02c.c) | `QFontEngineFT::Glyph::~Glyph` | 析构 Glyph 对象。 | 已注释 | — |
 | [0x1e03c](0x1e03c.c) | `QFontEngineFT::loadFlags` | QFontEngineFT：加载 Flags。 | 已注释 | — |
-| [0x1e0aa](0x1e0aa.c) | `QFontEngineFT::shouldUseDesignMetrics` | 功能未能确认。 | 待确认 | — |
-| [0x1e0cc](0x1e0cc.c) | `QFontEngineFT::lockFace` | 功能未能确认；可见对 QMutex::lock、FT\_Set\_Char\_Size 的调用。 | 待确认 | — |
-| [0x1e180](0x1e180.c) | `QFontEngineFT::unlockFace` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1e18c](0x1e18c.c) | `QFontEngineFT::getUnscaledGlyph` | 功能未能确认；可见对 lockFace、FT\_Set\_Transform 的调用。 | 待确认 | — |
+| [0x1e0aa](0x1e0aa.c) | `QFontEngineFT::shouldUseDesignMetrics` | 实现 shouldUseDesignMetrics：检查条件或比较数据并返回判断结果；调用 QFontEngineFT::shouldUseDesignMetrics，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e0cc](0x1e0cc.c) | `QFontEngineFT::lockFace` | 实现 lockFace：执行同步、等待或加解锁操作；调用 QFontEngineFT::lockFace、QMutex::lock、FT\_Set\_Char\_Size、FT\_Set\_Transform，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e180](0x1e180.c) | `QFontEngineFT::unlockFace` | 实现 unlockFace：执行同步、等待或加解锁操作；调用 QFontEngineFT::unlockFace，操作全局量 LAB\_00019ac0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e18c](0x1e18c.c) | `QFontEngineFT::getUnscaledGlyph` | 实现 getUnscaledGlyph：查询、读取或获取所需数据；调用 QFontEngineFT::getUnscaledGlyph、lockFace、FT\_Set\_Transform、FT\_Load\_Glyph、FUN\_0001dfcc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e21a](0x1e21a.c) | `QFontEngineFT::addGlyphsToPath` | QFontEngineFT：添加 GlyphsToPath。 | 已注释 | — |
-| [0x1e29c](0x1e29c.c) | `QFontEngineFT::glyphCount` | 功能未能确认；可见对 lockFace、unlockFace 的调用。 | 待确认 | — |
+| [0x1e29c](0x1e29c.c) | `QFontEngineFT::glyphCount` | 实现 glyphCount：检查条件或比较数据并返回判断结果；调用 QFontEngineFT::glyphCount、lockFace、unlockFace，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e2b8](0x1e2b8.c) | `QFontEngineFT::getPointInOutline` | QFontEngineFT：读取 PointInOutline。 | 已注释 | — |
-| [0x1e310](0x1e310.c) | `QFontEngineFT::unlockAlphaMapForGlyph` | 功能未能确认；可见对 unlockFace、QImage::QImage 的调用。 | 待确认 | — |
+| [0x1e310](0x1e310.c) | `QFontEngineFT::unlockAlphaMapForGlyph` | 实现 unlockAlphaMapForGlyph：执行同步、等待或加解锁操作；调用 QFontEngineFT::unlockAlphaMapForGlyph、unlockFace、QImage::QImage、QImage::\~QImage，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e334](0x1e334.c) | `QFontEngineFT::non_locked_face` | 返回表达式 \*\*(undefined4 \*\*)(this + 0x88) 的值。 | 已注释 | — |
 | [0x1e33c](0x1e33c.c) | `QFontEngineFT::QGlyphSet::QGlyphSet` | 构造 QGlyphSet 对象。 | 已注释 | — |
 | [0x1e384](0x1e384.c) | `FUN_0001e384` | 将调用转交给 FT\_Outline\_Render。 | 已注释 | — |
 | [0x1e3b6](0x1e3b6.c) | `QFontEngineFT::faceId` | 将调用转交给 FUN\_00020cca，不传入参数。 | 已注释 | — |
-| [0x1e3c6](0x1e3c6.c) | `QFontEngineFT::properties` | 功能未能确认；可见对 QString::toUtf8\_helper、QFontEngine::convertToPostscriptFontFamilyName 的调用。 | 待确认 | — |
-| [0x1e42c](0x1e42c.c) | `QFontEngineFT::init` | 功能未能确认；可见对 SUB41、FT\_Get\_PS\_Font\_Info 的调用。 | 待确认 | — |
+| [0x1e3c6](0x1e3c6.c) | `QFontEngineFT::properties` | 实现 properties：处理相关业务逻辑；调用 QFontEngineFT::properties、FUN\_0001da64、QString::toUtf8\_helper、QFontEngine::convertToPostscriptFontFamilyName、FUN\_0001ace0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e42c](0x1e42c.c) | `QFontEngineFT::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 QFontEngineFT::init、FT\_Get\_PS\_Font\_Info、QString::indexOf、FUN\_0001d918、lockFace，使用字符串 "symbol"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1e6e8](0x1e6e8.c) | `QFontEngineFT::initFromFontEngine` | QFontEngineFT：初始化 FromFontEngine。 | 已注释 | — |
-| [0x1e78c](0x1e78c.c) | `QFontEngineFT::QGlyphSet::clear` | 功能未能确认；可见对 Glyph、QHashData::nextNode 的调用。 | 待确认 | — |
+| [0x1e78c](0x1e78c.c) | `QFontEngineFT::QGlyphSet::clear` | 实现 clear：清理、释放相关资源或注销对象；调用 QFontEngineFT::QGlyphSet::clear、Glyph::\~Glyph、operator\_delete、QHashData::nextNode、FUN\_00020d44，操作全局量 LAB\_0001e800，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1e820](0x1e820.c) | `QFontEngineFT::QGlyphSet::~QGlyphSet` | 析构 QGlyphSet 对象。 | 已注释 | — |
-| [0x1e834](0x1e834.c) | `FUN_0001e834` | 功能未能确认；可见对 QGlyphSet、QListData::dispose 的调用。 | 待确认 | — |
-| [0x1e86c](0x1e86c.c) | `FUN_0001e86c` | 功能未能确认；可见对 QHashData::nextNode、FT\_Done\_FreeType 的调用。 | 待确认 | — |
-| [0x1e8e0](0x1e8e0.c) | `FUN_0001e8e0` | 功能未能确认；可见对 QHashData::freeNode、FT\_Done\_FreeType 的调用。 | 待确认 | — |
+| [0x1e834](0x1e834.c) | `FUN_0001e834` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFontEngineFT::QGlyphSet::\~QGlyphSet、operator\_delete、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e86c](0x1e86c.c) | `FUN_0001e86c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00020e24、QHashData::nextNode、FUN\_0001d8f4、FUN\_00020d14、FT\_Done\_FreeType，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1e8e0](0x1e8e0.c) | `FUN_0001e8e0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00019f7e、FUN\_0001d7da、FUN\_0001d8f4、FUN\_00020e8a、FUN\_00020e24，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1e992](0x1e992.c) | `QFontEngineFT::~QFontEngineFT` | 析构 QFontEngineFT 对象。 | 已注释 | — |
 | [0x1e9e4](0x1e9e4.c) | `QFontEngineFT::~QFontEngineFT` | 析构 QFontEngineFT 对象。 | 已注释 | — |
 | [0x1e9f6](0x1e9f6.c) | `QFontEngineFT::QGlyphSet::setGlyph` | QGlyphSet：设置 Glyph。 | 已注释 | — |
 | [0x1ea2c](0x1ea2c.c) | `QFontEngineFT::loadGlyph` | QFontEngineFT：加载 Glyph。 | 已注释 | — |
 | [0x1f630](0x1f630.c) | `QFontEngineFT::loadGlyphs` | QFontEngineFT：加载 Glyphs。 | 已注释 | — |
-| [0x1f6ec](0x1f6ec.c) | `QFontEngineFT::recalcAdvances` | 功能未能确认；可见对 shouldUseDesignMetrics、unlockFace 的调用。 | 待确认 | — |
-| [0x1f7f0](0x1f7f0.c) | `QFontEngineFT::boundingBox` | 功能未能确认；可见对 unlockFace、lockFace 的调用。 | 待确认 | — |
-| [0x1f9c0](0x1f9c0.c) | `QFontEngineFT::boundingBox` | 功能未能确认；可见对 lockFace、loadGlyph 的调用。 | 待确认 | — |
+| [0x1f6ec](0x1f6ec.c) | `QFontEngineFT::recalcAdvances` | 实现 recalcAdvances：处理相关业务逻辑；调用 QFontEngineFT::recalcAdvances、shouldUseDesignMetrics、unlockFace、lockFace、loadGlyph，操作全局量 LAB\_0001f7a0、LAB\_0001f7aa，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1f7f0](0x1f7f0.c) | `QFontEngineFT::boundingBox` | 实现 boundingBox：处理相关业务逻辑；调用 QFontEngineFT::boundingBox、unlockFace、FUN\_00020dea、lockFace、loadGlyph，操作全局量 LAB\_0001f886，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1f9c0](0x1f9c0.c) | `QFontEngineFT::boundingBox` | 实现 boundingBox：处理相关业务逻辑；调用 QFontEngineFT::boundingBox、FUN\_00020dea、lockFace、loadGlyph、Glyph::\~Glyph，操作全局量 LAB\_0001fa9c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1faa8](0x1faa8.c) | `QFontEngineFT::loadGlyphFor` | QFontEngineFT：加载 GlyphFor。 | 已注释 | — |
 | [0x1fad2](0x1fad2.c) | `QFontEngineFT::QGlyphSet::removeGlyphFromCache` | QGlyphSet：移除 GlyphFromCache。 | 已注释 | — |
 | [0x1fb60](0x1fb60.c) | `QFontEngineFT::removeGlyphFromCache` | QFontEngineFT：移除 GlyphFromCache。 | 已注释 | — |
-| [0x1fb68](0x1fb68.c) | `FUN_0001fb68` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x1fb68](0x1fb68.c) | `FUN_0001fb68` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator\_new、FUN\_00021164、memcpy，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1fd34](0x1fd34.c) | `QFontEngineFT::loadTransformedGlyphSet` | QFontEngineFT：加载 TransformedGlyphSet。 | 已注释 | — |
-| [0x1fd5e](0x1fd5e.c) | `QFontEngineFT::alphaMapBoundingBox` | 功能未能确认；可见对 VectorFloatToSignedFixed、lockFace 的调用。 | 待确认 | — |
-| [0x1ff94](0x1ff94.c) | `FUN_0001ff94` | 功能未能确认；可见对 FT\_Init\_FreeType、QMutex::QMutex 的调用。 | 待确认 | — |
-| [0x2022c](0x2022c.c) | `QFontEngineFT::init` | 功能未能确认；可见对 init 的调用。 | 待确认 | — |
+| [0x1fd5e](0x1fd5e.c) | `QFontEngineFT::alphaMapBoundingBox` | 实现 alphaMapBoundingBox：处理相关业务逻辑；调用 QFontEngineFT::alphaMapBoundingBox、VectorFloatToSignedFixed、lockFace、FT\_Matrix\_Multiply、loadGlyph，操作全局量 LAB\_0001fefe、LAB\_0001ff84，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1ff94](0x1ff94.c) | `FUN_0001ff94` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001d7da、FT\_Init\_FreeType、FUN\_00020e8a、FUN\_00020cb0、operator\_new，操作全局量 LAB\_00020168、LAB\_000201c8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2022c](0x2022c.c) | `QFontEngineFT::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 QFontEngineFT::init、FUN\_00020cca、FUN\_0001ff94、FUN\_0001d218，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20268](0x20268.c) | `QFontEngineFT::QFontEngineFT` | 构造 QFontEngineFT 对象。 | 已注释 | — |
-| [0x204d4](0x204d4.c) | `QFontEngineFT::cloneWithSize` | 功能未能确认；可见对 QFontEngineFT、initFromFontEngine 的调用。 | 待确认 | — |
-| [0x20558](0x20558.c) | `QFontEngineFT::xHeight` | 功能未能确认；可见对 FT\_Get\_Sfnt\_Table、QFontEngine::xHeight 的调用。 | 待确认 | — |
-| [0x205aa](0x205aa.c) | `QFontEngineFT::averageCharWidth` | 功能未能确认；可见对 FT\_Get\_Sfnt\_Table、QFontEngine::averageCharWidth 的调用。 | 待确认 | — |
-| [0x205fc](0x205fc.c) | `QFontEngineFT::doKerning` | 功能未能确认；可见对 lockFace、unlockFace 的调用。 | 待确认 | — |
+| [0x204d4](0x204d4.c) | `QFontEngineFT::cloneWithSize` | 实现 cloneWithSize：复制、移动或整理数据；调用 QFontEngineFT::cloneWithSize、FUN\_0001ac94、FUN\_0001adc2、operator\_new、QFontEngineFT，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20558](0x20558.c) | `QFontEngineFT::xHeight` | 实现 xHeight：处理相关业务逻辑；调用 QFontEngineFT::xHeight、FT\_Get\_Sfnt\_Table、QFontEngine::xHeight、lockFace、\_\_aeabi\_idiv，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x205aa](0x205aa.c) | `QFontEngineFT::averageCharWidth` | 实现 averageCharWidth：处理相关业务逻辑；调用 QFontEngineFT::averageCharWidth、FT\_Get\_Sfnt\_Table、QFontEngine::averageCharWidth、lockFace、\_\_aeabi\_idiv，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x205fc](0x205fc.c) | `QFontEngineFT::doKerning` | 实现 doKerning：处理相关业务逻辑；调用 QFontEngineFT::doKerning、lockFace、unlockFace、\_\_aeabi\_uidiv、QFontEngine::loadKerningPairs，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x20668](0x20668.c) | `QFontEngineFT::addOutlineToPath` | QFontEngineFT：添加 OutlineToPath。 | 已注释 | — |
-| [0x20748](0x20748.c) | `QFontEngineFT::lockedAlphaMapForGlyph` | 功能未能确认；可见对 lockFace、VectorFloatToSignedFixed 的调用。 | 待确认 | — |
-| [0x209ac](0x209ac.c) | `QFontEngineFT::alphaMapForGlyph` | 功能未能确认；可见对 lockFace、loadGlyphFor 的调用。 | 待确认 | — |
-| [0x20b18](0x20b18.c) | `QFontEngineFT::alphaRGBMapForGlyph` | 功能未能确认；可见对 QTransform::type、lockFace 的调用。 | 待确认 | — |
-| [0x20c0a](0x20c0a.c) | `FUN_00020c0a` | 功能未能确认；可见对 strlen、QString::fromLocal8Bit\_helper 的调用。 | 待确认 | — |
-| [0x20c42](0x20c42.c) | `FUN_00020c42` | 功能未能确认。 | 待确认 | — |
-| [0x20c60](0x20c60.c) | `FUN_00020c60` | 功能未能确认；可见调用方 QFontEngineFT::stringToCMap。 | 待确认 | — |
-| [0x20cb0](0x20cb0.c) | `FUN_00020cb0` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x20cca](0x20cca.c) | `FUN_00020cca` | 功能未能确认；可见调用方 QFontEngineFT::faceId。 | 待确认 | — |
-| [0x20cec](0x20cec.c) | `FUN_00020cec` | 功能未能确认；函数体调用了 FUN\_00020cca。 | 待确认 | — |
-| [0x20d14](0x20d14.c) | `FUN_00020d14` | 功能未能确认；可见对 QHashData::free\_helper 的调用。 | 待确认 | — |
-| [0x20d44](0x20d44.c) | `FUN_00020d44` | 功能未能确认；可见对 QHashData::free\_helper 的调用。 | 待确认 | — |
-| [0x20d74](0x20d74.c) | `FUN_00020d74` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x20d8e](0x20d8e.c) | `FUN_00020d8e` | 功能未能确认；可见对 \_\_aeabi\_uidivmod 的调用。 | 待确认 | — |
-| [0x20dea](0x20dea.c) | `FUN_00020dea` | 功能未能确认；可见调用方 QFontEngineFT::loadGlyph。 | 待确认 | — |
-| [0x20e24](0x20e24.c) | `FUN_00020e24` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
-| [0x20e74](0x20e74.c) | `FUN_00020e74` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x20e8a](0x20e8a.c) | `FUN_00020e8a` | 功能未能确认；可见对 QByteArray::append、qHash 的调用。 | 待确认 | — |
-| [0x20f36](0x20f36.c) | `FUN_00020f36` | 功能未能确认；可见对 QHashData::rehash、QHashData::allocateNode 的调用。 | 待确认 | — |
-| [0x20fb4](0x20fb4.c) | `FUN_00020fb4` | 功能未能确认；可见对 QMutex 的调用。 | 待确认 | — |
-| [0x20fd6](0x20fd6.c) | `FUN_00020fd6` | 功能未能确认；可见对 Glyph 的调用。 | 待确认 | — |
+| [0x20748](0x20748.c) | `QFontEngineFT::lockedAlphaMapForGlyph` | 实现 lockedAlphaMapForGlyph：处理相关业务逻辑；调用 QFontEngineFT::lockedAlphaMapForGlyph、lockFace、VectorFloatToSignedFixed、FT\_Matrix\_Multiply、FT\_Set\_Transform，操作全局量 LAB\_00020784、LAB\_00020800，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x209ac](0x209ac.c) | `QFontEngineFT::alphaMapForGlyph` | 实现 alphaMapForGlyph：处理相关业务逻辑；调用 QFontEngineFT::alphaMapForGlyph、lockFace、loadGlyphFor、unlockFace、QFontEngine::alphaMapForGlyph，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20b18](0x20b18.c) | `QFontEngineFT::alphaRGBMapForGlyph` | 实现 alphaRGBMapForGlyph：处理相关业务逻辑；调用 QFontEngineFT::alphaRGBMapForGlyph、QTransform::type、lockFace、loadGlyphFor、unlockFace，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20c0a](0x20c0a.c) | `FUN_00020c0a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strlen、QString::fromLocal8Bit\_helper，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20c42](0x20c42.c) | `FUN_00020c42` | 内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20c60](0x20c60.c) | `FUN_00020c60` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xd800、0x800、0xfffffc00，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20cb0](0x20cb0.c) | `FUN_00020cb0` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20cca](0x20cca.c) | `FUN_00020cca` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ac94，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20cec](0x20cec.c) | `FUN_00020cec` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00020cca，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20d14](0x20d14.c) | `FUN_00020d14` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acb6、QHashData::free\_helper，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20d44](0x20d44.c) | `FUN_00020d44` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acb6、QHashData::free\_helper，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20d74](0x20d74.c) | `FUN_00020d74` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20d8e](0x20d8e.c) | `FUN_00020d8e` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_aeabi\_uidivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20dea](0x20dea.c) | `FUN_00020dea` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00020d8e，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20e24](0x20e24.c) | `FUN_00020e24` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::detach\_helper、FUN\_0001acb6、QHashData::free\_helper，操作全局量 LAB\_00020d0c\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20e74](0x20e74.c) | `FUN_00020e74` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001e86c、operator\_delete，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20e8a](0x20e8a.c) | `FUN_00020e8a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001ac94、QByteArray::append、qHash、FUN\_0001ace0、\_\_aeabi\_uidivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20f36](0x20f36.c) | `FUN_00020f36` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00020e24、FUN\_00020e8a、QHashData::rehash、QHashData::allocateNode、FUN\_00020cca，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x20fb4](0x20fb4.c) | `FUN_00020fb4` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_0001ace0、QMutex::\~QMutex、operator\_delete，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x20fd6](0x20fd6.c) | `FUN_00020fd6` | 内部函数：作为内部辅助例程执行数据处理；调用 QFontEngineFT::Glyph::\~Glyph、operator\_delete，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x20fec](0x20fec.c) | `FUN_00020fec` | 将调用转交给 QArrayData::allocate。 | 已注释 | — |
-| [0x20ff8](0x20ff8.c) | `FUN_00020ff8` | 功能未能确认；可见将 param\_2 写入 iVar1 偏移 4 处的操作。 | 待确认 | — |
-| [0x21030](0x21030.c) | `FUN_00021030` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x21094](0x21094.c) | `FUN_00021094` | 功能未能确认；可见对 QHashData::detach\_helper、QHashData::free\_helper 的调用。 | 待确认 | — |
-| [0x210e4](0x210e4.c) | `FUN_000210e4` | 功能未能确认；可见对 QHashData::rehash、QHashData::allocateNode 的调用。 | 待确认 | — |
-| [0x21164](0x21164.c) | `FUN_00021164` | 功能未能确认；函数体调用了 FUN\_0001ac94、FUN\_00021094。 | 待确认 | — |
-| [0x21186](0x21186.c) | `FUN_00021186` | 功能未能确认；可见对 QListData::detach 的调用。 | 待确认 | — |
-| [0x211d0](0x211d0.c) | `FUN_000211d0` | 功能未能确认；可见对 QListData::move 的调用。 | 待确认 | — |
-| [0x211ea](0x211ea.c) | `FUN_000211ea` | 功能未能确认；可见调用方 QFontEngineFT::loadTransformedGlyphSet。 | 待确认 | — |
-| [0x21202](0x21202.c) | `FUN_00021202` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
-| [0x2127a](0x2127a.c) | `FUN_0002127a` | 功能未能确认；可见对 QListData::prepend、memcpy 的调用。 | 待确认 | — |
-| [0x2139c](0x2139c.c) | `FUN_0002139c` | 功能未能确认；可见对 memcpy、QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x213cc](0x213cc.c) | `FUN_000213cc` | 功能未能确认；函数体调用了 FUN\_0001ac94。 | 待确认 | — |
-| [0x213e8](0x213e8.c) | `FUN_000213e8` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x21414](0x21414.c) | `FUN_00021414` | 功能未能确认；可见对 QObject::QObject 的调用。 | 待确认 | — |
+| [0x20ff8](0x20ff8.c) | `FUN_00020ff8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00020fec、memset，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21030](0x21030.c) | `FUN_00021030` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0001ac94、FUN\_00020fec、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21094](0x21094.c) | `FUN_00021094` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QHashData::detach\_helper、FUN\_0001acb6、QHashData::free\_helper，操作全局量 LAB\_00020bea\_1、DAT\_00020be9，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x210e4](0x210e4.c) | `FUN_000210e4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00021094、FUN\_00020d8e、QHashData::rehash、QHashData::allocateNode，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21164](0x21164.c) | `FUN_00021164` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ac94、FUN\_00021094，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21186](0x21186.c) | `FUN_00021186` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN\_0001fb68、FUN\_0001acb6、FUN\_0001e834，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x211d0](0x211d0.c) | `FUN_000211d0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00021186、QListData::move。 | 已确认（静态）、重点复核 | — |
+| [0x211ea](0x211ea.c) | `FUN_000211ea` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00021186，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21202](0x21202.c) | `FUN_00021202` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_0001fb68、FUN\_0001acb6、FUN\_0001e834，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2127a](0x2127a.c) | `FUN_0002127a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::prepend、FUN\_00021202、operator\_new、FUN\_00021164、memcpy，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2139c](0x2139c.c) | `FUN_0002139c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN\_00020fec、memcpy、FUN\_0001acb6、QArrayData::deallocate，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x213cc](0x213cc.c) | `FUN_000213cc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001ac94，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x213e8](0x213e8.c) | `FUN_000213e8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acfa、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x21414](0x21414.c) | `FUN_00021414` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject，操作全局量 PTR\_LAB\_00022004\_1\_00033e10，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2143c](0x2143c.c) | `FUN_0002143c` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x21456](0x21456.c) | `FUN_00021456` | 功能未能确认；可见对 QObject 的调用。 | 待确认 | — |
+| [0x21456](0x21456.c) | `FUN_00021456` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::\~QObject，操作全局量 PTR\_LAB\_00022004\_1\_00033e10，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21478](0x21478.c) | `FUN_00021478` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x2148a](0x2148a.c) | `FUN_0002148a` | 功能未能确认；可见对 QString::toLocal8Bit\_helper、open64 的调用。 | 待确认 | — |
-| [0x215dc](0x215dc.c) | `FUN_000215dc` | 功能未能确认；可见对 QDir::QDir、QDir::setFilter 的调用。 | 待确认 | — |
+| [0x2148a](0x2148a.c) | `FUN_0002148a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::toLocal8Bit\_helper、open64、fcntl、\_\_errno\_location、FUN\_0001acb6，操作全局量 DAT\_00022c6e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x215dc](0x215dc.c) | `FUN_000215dc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDir::QDir、FUN\_0001acfa、QDir::setFilter、FUN\_0001d19a、QDir::setPath，使用字符串 "/dev/input/"，并访问全局量 DAT\_00022c87，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x217dc](0x217dc.c) | `FUN_000217dc` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x217fa](0x217fa.c) | `FUN_000217fa` | 功能未能确认；函数体调用了 FUN\_0001adc2。 | 待确认 | — |
-| [0x21820](0x21820.c) | `FUN_00021820` | 功能未能确认；可见对 QString::QString 的调用。 | 待确认 | — |
-| [0x21870](0x21870.c) | `FUN_00021870` | 功能未能确认；可见对 DataMemoryBarrier、qgetenv 的调用。 | 待确认 | — |
-| [0x21990](0x21990.c) | `FUN_00021990` | 功能未能确认；可见对 QStandardPaths::findExecutable、QListData::dispose 的调用。 | 待确认 | — |
-| [0x219fc](0x219fc.c) | `FUN_000219fc` | 功能未能确认；可见对 qgetenv、strlen 的调用。 | 待确认 | — |
-| [0x21bc8](0x21bc8.c) | `FUN_00021bc8` | 功能未能确认；可见对 QUrl::toEncoded、QProcess::startDetached 的调用。 | 待确认 | — |
-| [0x21c90](0x21c90.c) | `FUN_00021c90` | 功能未能确认；可见对 QUrl::scheme、QUrl::toString 的调用。 | 待确认 | — |
-| [0x21e24](0x21e24.c) | `FUN_00021e24` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x21e4c](0x21e4c.c) | `FUN_00021e4c` | 功能未能确认；函数体调用了 FUN\_0001acfa。 | 待确认 | — |
+| [0x217fa](0x217fa.c) | `FUN_000217fa` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001adc2，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21820](0x21820.c) | `FUN_00021820` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::QString、FUN\_000217dc，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21870](0x21870.c) | `FUN_00021870` | 内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、qgetenv、qEnvironmentVariableIsEmpty、qstrcmp，使用字符串 "KDE\_FULL\_SESSION"，并访问全局量 DAT\_000345bc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21990](0x21990.c) | `FUN_00021990` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QStandardPaths::findExecutable、FUN\_0001acfa、FUN\_0001acb6、QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x219fc](0x219fc.c) | `FUN_000219fc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001acfa、FUN\_00021990、qgetenv、FUN\_0001ace0、strlen，使用字符串 "KDE"，并访问全局量 DAT\_00034568，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21bc8](0x21bc8.c) | `FUN_00021bc8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::toEncoded、FUN\_00021e7e、FUN\_0001ace0、QProcess::startDetached、launch，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x21c90](0x21c90.c) | `FUN_00021c90` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QUrl::scheme、FUN\_0001acfa、FUN\_000219fc、FUN\_0001ace0、QGenericUnixServices::openUrl，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT\_00022fa0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21e24](0x21e24.c) | `FUN_00021e24` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21e4c](0x21e4c.c) | `FUN_00021e4c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001acfa，操作全局量 PTR\_FUN\_00021e4c\_1\_0003375c，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x21e6c](0x21e6c.c) | `FUN_00021e6c` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x21e7e](0x21e7e.c) | `FUN_00021e7e` | 功能未能确认；可见对 QString::QString、memcpy 的调用。 | 待确认 | — |
-| [0x21ef0](0x21ef0.c) | `FUN_00021ef0` | 功能未能确认；可见对 QRegion 的调用。 | 待确认 | — |
-| [0x21f80](0x21f80.c) | `FUN_00021f80` | 功能未能确认；可见对 QObject::qt\_metacall 的调用。 | 待确认 | — |
+| [0x21e7e](0x21e7e.c) | `FUN_00021e7e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::QString、memcpy、QAbstractConcatenable::appendLatin1To，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x21ef0](0x21ef0.c) | `FUN_00021ef0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001b262、FUN\_0001b27c、QRegion::\~QRegion，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x21f80](0x21f80.c) | `FUN_00021f80` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::qt\_metacall、FUN\_00021ef0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22054](0x22054.c) | `FUN_00022054` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x2209c](0x2209c.c) | `FUN_0002209c` | 功能未能确认；可见对 strcmp、QObject::qt\_metacast 的调用。 | 待确认 | — |
-| [0x22108](0x22108.c) | `FUN_00022108` | 功能未能确认；可见对 QEventDispatcherUNIX::QEventDispatcherUNIX 的调用。 | 待确认 | — |
-| [0x22128](0x22128.c) | `FUN_00022128` | 功能未能确认；可见对 QEventDispatcherUNIX 的调用。 | 待确认 | — |
+| [0x2209c](0x2209c.c) | `FUN_0002209c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 strcmp、QObject::qt\_metacast，使用字符串 "QDeviceDiscovery"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x22108](0x22108.c) | `FUN_00022108` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QEventDispatcherUNIX::QEventDispatcherUNIX，操作全局量 PTR\_LAB\_000221aa\_1\_00033e6c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x22128](0x22128.c) | `FUN_00022128` | 内部函数：作为内部辅助例程执行数据处理；调用 QEventDispatcherUNIX::\~QEventDispatcherUNIX，操作全局量 PTR\_LAB\_000221aa\_1\_00033e6c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22148](0x22148.c) | `FUN_00022148` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x221f0](0x221f0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

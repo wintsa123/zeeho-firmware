@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_create_and_add、printk 的调用。
+// 功能：初始化模块参数 sysfs 接口：创建 module kset，为内核内置参数建立模块 kobject 与属性分组，注册每个参数文件并处理冲突与回滚。
 // 名称：param_sysfs_init
 // 地址：0xc07e2da2
 // 组件：Linux

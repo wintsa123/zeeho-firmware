@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、bw_debug 的调用。
+// 功能：初始化 IAP 串口实例：检查 profile 使能并清零上下文、注册服务槽位。
 // 名称：iap_init
 // 地址：0x4e5bc
 // 组件：libbt-ipc.so

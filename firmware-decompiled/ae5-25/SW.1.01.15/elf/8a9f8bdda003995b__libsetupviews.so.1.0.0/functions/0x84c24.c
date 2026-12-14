@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QProgressBar::setValue 的调用。
+// 功能：SetupDisplayView::decBtnClicked：当前显示参数值减 1（值<1 时忽略）并更新进度条，然后按参数类型与驱动选择调用 DisplayControl 的 setPanel*/setCvbs* 下发亮度/对比度/色调/饱和度并保存设置（内联了 exeDisplaySetting 的分派逻辑）。
 // 名称：decBtnClicked
 // 地址：0x84c24
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_manager_lock、direct_hash_iterate 的调用。
+// 功能：实现 dfb_font_dispose：处理相关业务逻辑；调用 dfb_font_manager_lock、direct_hash_iterate、memset、dfb_font_manager_unlock，读写参数对象字段，返回处理结果。
 // 名称：dfb_font_dispose
 // 地址：0x478f0
 // 组件：libdirectfb-1.6.so.0.3.0

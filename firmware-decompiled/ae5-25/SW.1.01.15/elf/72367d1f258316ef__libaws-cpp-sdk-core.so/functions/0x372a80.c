@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：DefaultAuthSignerProvider::GetSigner 在已注册的签名器映射/列表中按 authScheme 名称查找并返回对应 shared_ptr<AuthSigner>；名称未命中时记录 "not found in the signer's map" 类日志并返回空指针，不动态构造新签名器。
 // 名称：GetSigner
 // 地址：0x372a80
 // 组件：libaws-cpp-sdk-core.so

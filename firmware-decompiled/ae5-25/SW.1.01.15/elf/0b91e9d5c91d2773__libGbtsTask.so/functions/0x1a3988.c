@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmSetEventFilterCommonCfmHandler：设置、写入或发送数据；调用 FUN_001a37e4、CsrBtCmDmLocalQueueHandler、__stack_chk_fail、memset，操作全局量 LAB_001a39cc，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmSetEventFilterCommonCfmHandler
 // 地址：0x1a3988
 // 组件：libGbtsTask.so

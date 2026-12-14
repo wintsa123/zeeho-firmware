@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_log、avio_r8、FUN_00047a20、av_malloc，使用字符串 "Failed to alloc %zu bytes "，并访问全局量 LAB_000483c8，根据条件分支处理。
 // 名称：FUN_00048304
 // 地址：0x48304
 // 组件：libavformat.so.56.15.102

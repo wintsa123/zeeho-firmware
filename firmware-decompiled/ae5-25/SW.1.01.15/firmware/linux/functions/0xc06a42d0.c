@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dst_destroy_metrics_generic、free_percpu 的调用。
+// 功能：销毁 IPv6 目的项：释放 metrics 与每 CPU 指标、递减 inet6_dev 引用并清理嵌套目的项。
 // 名称：ip6_dst_destroy
 // 地址：0xc06a42d0
 // 组件：Linux

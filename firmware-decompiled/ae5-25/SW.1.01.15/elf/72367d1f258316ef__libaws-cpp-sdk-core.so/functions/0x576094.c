@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_GetObjectItem、cJSON_DetachItemViaPointer 的调用。
+// 功能：从 cJSON 对象按名称摘除节点：忽略大小写查找成员后脱离链表
 // 名称：cJSON_DetachItemFromObject
 // 地址：0x576094
 // 组件：libaws-cpp-sdk-core.so

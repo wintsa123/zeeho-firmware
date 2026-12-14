@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_create、bw_debug 的调用。
+// 功能：实现 poll_timer_flush：复制、移动或整理数据；调用 timer_create、bw_debug、timer_settime，使用字符串 "[Flush] Failed to timer create"，并访问全局量 DAT_0004935c，根据条件分支处理。
 // 名称：poll_timer_flush
 // 地址：0x279c8
 // 组件：librtkvnd.so

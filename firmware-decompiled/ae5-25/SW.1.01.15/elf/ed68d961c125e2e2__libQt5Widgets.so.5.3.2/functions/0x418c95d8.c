@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 count：检查条件或比较数据并返回判断结果；调用 QComboBox::count、QPersistentModelIndex::operator_cast_to_QModelIndex_，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：count
 // 地址：0x418c95d8
 // 组件：libQt5Widgets.so.5.3.2

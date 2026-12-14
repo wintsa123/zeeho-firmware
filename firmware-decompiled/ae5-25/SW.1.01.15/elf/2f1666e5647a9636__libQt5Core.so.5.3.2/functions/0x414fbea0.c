@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 freeNode、operator_delete__ 的调用。
+// 功能：实现 free_helper：清理、释放相关资源或注销对象；调用 QHashData::free_helper、freeNode、operator_delete__、operator_delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：free_helper
 // 地址：0x414fbea0
 // 组件：libQt5Core.so.5.3.2

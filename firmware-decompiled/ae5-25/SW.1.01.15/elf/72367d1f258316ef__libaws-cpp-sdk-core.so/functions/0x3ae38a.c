@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 NoopUpDownCounter 并封装为带 Aws::Deleter 的自定义 unique_ptr 返回。
 // 名称：MakeUnique<smithy::components::tracing::NoopUpDownCounter>
 // 地址：0x3ae38a
 // 组件：libaws-cpp-sdk-core.so

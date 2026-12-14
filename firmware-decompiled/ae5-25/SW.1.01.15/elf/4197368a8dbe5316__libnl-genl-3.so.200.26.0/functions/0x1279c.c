@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_valid_hdr、nlmsg_data 的调用。
+// 功能：实现 genlmsg_validate：检查条件或比较数据并返回判断结果；调用 genlmsg_valid_hdr、nlmsg_data、genlmsg_attrdata、genlmsg_attrlen、nla_validate，根据条件分支处理。
 // 名称：genlmsg_validate
 // 地址：0x1279c
 // 组件：libnl-genl-3.so.200.26.0

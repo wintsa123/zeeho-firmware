@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、HintPreloadData 的调用。
+// 功能：为邻居触发解析探测：从邻居队列克隆一个 skb，调用 neigh->output 发送探测请求，失败时释放克隆的 skb。
 // 名称：neigh_probe
 // 地址：0xc062f2d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：调用底层 skcipher 算法的 exit 回调（相对偏移 -0x30）释放 tfm 私有上下文。
 // 名称：crypto_skcipher_exit_tfm
 // 地址：0xc05080ac
 // 组件：Linux

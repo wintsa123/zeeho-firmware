@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：configfs 解除 OS 描述符链接：持锁检查 gadget 是否已注册，已注册则调用 unregister_gadget 卸载，再清空 os_desc 指针。
 // 名称：os_desc_unlink
 // 地址：0xc05d2350
 // 组件：Linux

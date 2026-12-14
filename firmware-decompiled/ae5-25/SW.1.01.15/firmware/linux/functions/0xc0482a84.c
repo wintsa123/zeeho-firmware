@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap_page_range_part_0、pmd_clear_bad 的调用。
+// 功能：解除内核虚拟区间页表：遍历 pgd/pud/pmd/pte，清除有效 PTE 并释放变空页表页，批量刷新内核 TLB；用于 vmalloc/vmap 区域释放。
 // 名称：vunmap_page_range
 // 地址：0xc0482a84
 // 组件：Linux

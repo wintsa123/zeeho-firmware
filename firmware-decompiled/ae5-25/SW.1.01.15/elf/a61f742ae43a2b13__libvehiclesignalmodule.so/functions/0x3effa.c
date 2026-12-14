@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：使用 _Alloc_node 深拷贝分片映射红黑树，为每个节点经 FUN_0003e670 复制键和 shared_ptr 并递归处理左右子树。
 // 名称：_M_copy<std::_Rb_tree<int,std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>,std::_Select1st<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>,std::less<int>,std::allocator<std::pair<int_const,std::shared_ptr<Aws::Transfer::PartState>>>>::_Alloc_node>
 // 地址：0x3effa
 // 组件：libvehiclesignalmodule.so

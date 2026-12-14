@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_init、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000272ac、FUN_000428e4、SSL_in_init、FUN_00042048、memcpy，使用字符串 "ssl/record/rec_layer_s3.c"，并访问全局量 LAB_00026c3a，根据条件分支处理。
 // 名称：FUN_000269a0
 // 地址：0x269a0
 // 组件：libssl.so.1.1

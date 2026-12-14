@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::primaryScreen、QScreen::handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::primaryScreen、QScreen::handle、QImage::size、QImage::QImage、QImage::~QImage，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001996a
 // 地址：0x1996a
 // 组件：libqoffscreen.so

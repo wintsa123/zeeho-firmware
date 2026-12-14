@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、fclose 的调用。
+// 功能：实现 _nss_files_getaliasbyname_r：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_00014bf0、FUN_00014858、fclose，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_nss_files_getaliasbyname_r
 // 地址：0x14d70
 // 组件：libnss_files-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、xdr_free 的调用。
+// 功能：实现 yp_master：处理相关业务逻辑；调用 FUN_00013d40、strdup、xdr_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：yp_master
 // 地址：0x13f24
 // 组件：libnsl-2.30.so

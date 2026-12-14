@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007aca4、FUN_00073080、ResetIfNeeded、FUN_00072600、FUN_00072144，使用字符串 "resampler_.ResetIfNeeded(sample_rate_hz, kSam…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006d27c
 // 地址：0x6d27c
 // 组件：gocsdk

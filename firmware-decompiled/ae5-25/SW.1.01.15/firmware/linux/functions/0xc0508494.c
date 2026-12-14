@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg 的调用。
+// 功能：倒序注销 skcipher 算法数组（每项 0x140 字节，算法位于 +0x40）。
 // 名称：crypto_unregister_skciphers
 // 地址：0xc0508494
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::keyClickRight：打印日志后判断蓝牙电话状态，处于 7 或 8 时调用 Api_BtPhone::playNextSig 切换到下一曲。
 // 名称：keyClickRight
 // 地址：0xca3a0
 // 组件：libdashclustoractivity.so

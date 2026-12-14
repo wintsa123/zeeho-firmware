@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QMetaObjectBuilder::addEnumerator。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4151b712、FUN_415155e0、FUN_414d7bbc，读写参数对象字段，返回处理结果。
 // 名称：FUN_415a7df6
 // 地址：0x415a7df6
 // 组件：libQt5Core.so.5.3.2

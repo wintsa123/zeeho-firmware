@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_creds、install_session_keyring_to_cred 的调用。
+// 功能：加入或创建会话 keyring：互斥锁下按名称 find_keyring_by_name 查找，缺失则 keyring_alloc 创建；prepare_creds 后用 install_session_keyring_to_cred 替换会话 keyring 并 commit_creds，释放旧引用返回序列号。
 // 名称：join_session_keyring
 // 地址：0xc0502434
 // 组件：Linux

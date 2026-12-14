@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_read 的调用。
+// 功能：读取 regmap_field 对应寄存器并提取字段位值。
 // 名称：regmap_field_read
 // 地址：0xc058d520
 // 组件：Linux

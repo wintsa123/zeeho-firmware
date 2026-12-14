@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BTSrv_getState：查询、读取或获取所需数据；调用 __stack_chk_fail，操作全局量 DAT_0003e45c，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_getState
 // 地址：0x1a140
 // 组件：libbt-ipc.so

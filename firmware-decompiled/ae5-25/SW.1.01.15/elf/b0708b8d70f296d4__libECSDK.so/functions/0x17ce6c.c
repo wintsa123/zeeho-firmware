@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 valueToString[abi:cxx11]：处理相关业务逻辑；调用 Json::valueToString_abi_cxx11_、strlen、FUN_0017cab8，使用字符串 "true"，根据条件分支处理，返回处理结果。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x17ce6c
 // 组件：libECSDK.so

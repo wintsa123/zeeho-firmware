@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_markup_error_quark、gettext 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_markup_error_quark、gettext、g_set_error_literal、g_set_error、hyphen，使用字符串 "empty names are not permitted"，并访问全局量 DAT_0001adf8，根据条件分支处理。
 // 名称：FUN_0000d7a0
 // 地址：0xd7a0
 // 组件：glib-compile-schemas

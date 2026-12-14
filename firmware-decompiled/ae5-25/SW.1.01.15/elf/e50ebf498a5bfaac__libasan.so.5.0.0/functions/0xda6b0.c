@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、__asan_default_suppressions 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN_000ed6e4、FUN_000eaca4、FUN_000eb090、__asan_default_suppressions，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015ecc0，根据条件分支处理。
 // 名称：FUN_000da6b0
 // 地址：0xda6b0
 // 组件：libasan.so.5.0.0

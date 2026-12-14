@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__throw_bad_alloc 的调用。
+// 功能：std::deque<Json::Reader::ErrorInfo>::_M_new_elements_at_back：为尾部新增元素预留并分配 deque 节点块，计算新增 chunk 数，搬运原节点指针，长度或分配失败时抛 length_error/bad_alloc。
 // 名称：_M_new_elements_at_back
 // 地址：0x73144
 // 组件：libECSDKFramework.so

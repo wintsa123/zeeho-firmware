@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：为 shmem 文件添加 seals：校验 F_SEAL 参数与可写映射页，设置 seal 标志并可能回写只读映射。
 // 名称：shmem_add_seals
 // 地址：0xc0470cc4
 // 组件：Linux

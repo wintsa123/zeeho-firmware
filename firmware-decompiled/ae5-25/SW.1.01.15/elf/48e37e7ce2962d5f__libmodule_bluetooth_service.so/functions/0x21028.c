@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTHidMgr_regDesc 的调用。
+// 功能：实现 btHidMgr_regDesc_ex：处理相关业务逻辑；调用 spbt::RG440_BlueTooth::btHidMgr_regDesc_ex、__android_log_print、BTHidMgr_regDesc，使用字符串 "RG440_BlueTooth"，并访问全局量 UNK_0002359d，返回处理结果。
 // 名称：btHidMgr_regDesc_ex
 // 地址：0x21028
 // 组件：libmodule_bluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：通用文件写迭代器内部实现：获取 bdi、去掉权限与更新时间；带 IOCB_DIRECT 时走 generic_file_direct_write，否则 generic_perform_write，最后更新写入位置与错误。
 // 名称：__generic_file_write_iter
 // 地址：0xc0462fe8
 // 组件：Linux

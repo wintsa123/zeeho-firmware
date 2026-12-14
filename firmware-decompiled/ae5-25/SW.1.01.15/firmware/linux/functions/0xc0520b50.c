@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_rq_merge_ok、blk_try_merge 的调用。
+// 功能：尝试把 bio 与 mq 派发链表中的现有请求合并：最多检查 8 个候选请求，blk_rq_merge_ok/blk_try_merge 判定后执行前向或后向合并。
 // 名称：blk_mq_attempt_merge
 // 地址：0xc0520b50
 // 组件：Linux

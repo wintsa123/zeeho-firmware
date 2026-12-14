@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 CDDA_Get_CurrentTrkElapsedTime：查询、读取或获取所需数据；调用 BpDiscPlayer::CDDA_Get_CurrentTrkElapsedTime、android::Parcel::Parcel、__android_log_print、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "DiscPlayerServer"，根据条件分支…
 // 名称：CDDA_Get_CurrentTrkElapsedTime
 // 地址：0x2da30
 // 组件：libdiscplayer_service.so

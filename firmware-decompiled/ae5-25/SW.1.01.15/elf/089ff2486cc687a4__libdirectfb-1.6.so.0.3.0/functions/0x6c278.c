@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IImageProvider_Requestor::Dispose 的调用。
+// 功能：实现 ImageProvider_Dispose：处理相关业务逻辑；调用 DirectFB::IImageProvider_Requestor::Dispose，操作全局量 PTR_Dispose_000bde8c。
 // 名称：ImageProvider_Dispose
 // 地址：0x6c278
 // 组件：libdirectfb-1.6.so.0.3.0

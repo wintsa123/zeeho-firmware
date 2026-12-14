@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、EVP_PKEY_free、FUN_0002df6c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002dfc8
 // 地址：0x2dfc8
 // 组件：libssl.so.1.1

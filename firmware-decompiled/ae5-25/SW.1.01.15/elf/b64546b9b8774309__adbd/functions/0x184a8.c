@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001ed60、FUN_00017ff4、builtin_strncpy、strncpy、getenv，使用字符串 "ANDROID_SOCKET_"，并访问全局量 DAT_000e34b4，根据条件分支处理。
 // 名称：FUN_000184a8
 // 地址：0x184a8
 // 组件：adbd

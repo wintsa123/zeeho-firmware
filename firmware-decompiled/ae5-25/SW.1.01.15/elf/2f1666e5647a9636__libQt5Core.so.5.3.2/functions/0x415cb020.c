@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::QStringList_sort、QFileInfo::QFileInfo 的调用。
+// 功能：实现 mimeTypeForFile：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForFile、FUN_414de02c、FUN_415ca7e0、FUN_414d5462、FUN_415ca518，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mimeTypeForFile
 // 地址：0x415cb020
 // 组件：libQt5Core.so.5.3.2

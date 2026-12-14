@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_walk_next、rhashtable_walk_stop 的调用。
+// 功能：netlink 顺序文件迭代器：从当前协议哈希表取下一个 socket，遍历完一个协议后切到下一个协议（0..0x1f）重新开始，全部协议结束返回 0。
 // 名称：__netlink_seq_next
 // 地址：0xc0646288
 // 组件：Linux

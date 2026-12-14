@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、AT_INDICATE_A2DP_CODEC_INFO 的调用。
+// 功能：解析 A2DP 对端能力信息：判断 SBC/AAC 编码参数并上报 AT_INDICATE_A2DP_CODEC_INFO。
 // 名称：a2dp_codec_handle_cap
 // 地址：0x46d88
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN_00019d28，操作全局量 LAB_00017394，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000172a4
 // 地址：0x172a4
 // 组件：libswresample.so.1.1.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的归还路径（devm_gpiod_put_array），调用 devres_release、warn_slowpath_null。
+// 功能：释放设备托管的 GPIO 数组：调用 devres_release(dev, 释放回调 0xc0545985, 匹配回调 0xc0545779, &desc_array) 释放 devres 资源，失败时 warn_slowpath_null（drivers/gpio/devres.c:0x11f）。
 // 名称：devm_gpiod_put_array
 // 地址：0xc0545a78
 // 组件：Linux

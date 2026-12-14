@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ilogbf64、VectorSignedToFloat 的调用。
+// 功能：实现 significandl：处理相关业务逻辑；调用 ilogbf64、VectorSignedToFloat、__scalb_finite，返回处理结果。
 // 名称：significandl
 // 地址：0x41f323f8
 // 组件：libm-2.30.so

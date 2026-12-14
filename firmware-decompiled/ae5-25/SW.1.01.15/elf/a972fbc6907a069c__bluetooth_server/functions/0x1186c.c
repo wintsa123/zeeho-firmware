@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spbt::BlueToothIBinderOperationFactory::createOperate、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 spbt::BlueToothIBinderOperationFactory::createOperate、spbt::BlueToothIBinderOperationFactory::getServiceName_abi_cxx11_、__android_log_print、android::defaultServiceManager、android::String16::String16，使用字符串 "BluetoothServer"，根据条件分支…
 // 名称：FUN_0001186c
 // 地址：0x1186c
 // 组件：bluetooth_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的撤销映射路径（__blk_rq_unmap_user），调用 bio_unmap_user、bio_uncopy_user。
+// 功能：按 bio 映射方式撤销用户空间映射：若 bio 标记为用户映射则调用 bio_unmap_user，否则调用 bio_uncopy_user 解除拷贝，返回结果。
 // 名称：__blk_rq_unmap_user
 // 地址：0xc051e47c
 // 组件：Linux

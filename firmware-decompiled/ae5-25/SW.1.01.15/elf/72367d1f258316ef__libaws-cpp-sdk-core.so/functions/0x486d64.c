@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用 vsnprintf 按格式串向 stuffer 写入文本，按需扩容并在失败时擦除临时缓冲
 // 名称：FUN_00486d64
 // 地址：0x486d64
 // 组件：libaws-cpp-sdk-core.so

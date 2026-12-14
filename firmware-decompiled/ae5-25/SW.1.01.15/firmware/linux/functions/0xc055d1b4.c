@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_diacr 的调用。
+// 功能：死键组合处理核心：若已有待组合字符则调用 handle_diacr 进行重音合成，否则记录新的死键码点。
 // 名称：k_deadunicode.part.0
 // 地址：0xc055d1b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_set_ble_connection_parameters_req、CsrBtCmCallbackSendSimpleBlock 的调用。
+// 功能：实现 CsrBtCmLeConnparamReqHandler：处理相关业务逻辑；调用 dm_set_ble_connection_parameters_req、CsrBtCmCallbackSendSimpleBlock、CsrPmemAlloc、CsrSchedMessagePut、__stack_chk_fail，操作全局量 DAT_001b7821，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeConnparamReqHandler
 // 地址：0x1b8720
 // 组件：libGbtsTask.so

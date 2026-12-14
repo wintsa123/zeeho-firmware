@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rmap_walk_anon、rmap_walk_file 的调用。
+// 功能：在调用者已持 anon_vma/i_mmap 锁时执行 rmap 遍历：按 PageAnon 分派 rmap_walk_anon(locked=1) 或 rmap_walk_file(locked=1)，不重复获取锁。
 // 名称：rmap_walk_locked
 // 地址：0xc0482724
 // 组件：Linux

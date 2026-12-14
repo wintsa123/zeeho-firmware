@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、alloc_inode 的调用。
+// 功能：创建新 inode：alloc_inode 分配并初始化后把 i_state 清 0，并将 inode 经 i_sb_list 加入超级块 s_inodes 链表，返回 inode 或 NULL；供文件系统新建文件时使用。
 // 名称：new_inode
 // 地址：0xc04a2710
 // 组件：Linux

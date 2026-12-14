@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x110 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建 cJSON 字符串引用节点：设置类型 0x110 并直接引用传入字符串地址，不复制内容
 // 名称：cJSON_CreateStringReference
 // 地址：0x576514
 // 组件：libaws-cpp-sdk-core.so

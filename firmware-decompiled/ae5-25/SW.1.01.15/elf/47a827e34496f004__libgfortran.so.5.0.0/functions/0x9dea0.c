@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0009d888。
+// 功能：实现 _gfortran_cshift0_8_char4：处理相关业务逻辑；调用 FUN_0009d888，根据条件分支处理。
 // 名称：_gfortran_cshift0_8_char4
 // 地址：0x9dea0
 // 组件：libgfortran.so.5.0.0

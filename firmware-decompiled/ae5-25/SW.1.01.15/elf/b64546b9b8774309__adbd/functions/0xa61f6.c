@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、tolower 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003d636、__ctype_b_loc、tolower、FUN_00029df8、FUN_0003ffa8，使用字符串 "asn_mime.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000a61f6
 // 地址：0xa61f6
 // 组件：adbd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：标记设备无 runtime PM 回调：设置 power.no_callbacks 并移除相应 sysfs 属性。
 // 名称：pm_runtime_no_callbacks
 // 地址：0xc058a36c
 // 组件：Linux

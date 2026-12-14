@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验节点的后向回链：param_1 非空、其 next 非空且 next->prev 指回自身时返回 1
 // 名称：FUN_0042f75e
 // 地址：0x42f75e
 // 组件：libaws-cpp-sdk-core.so

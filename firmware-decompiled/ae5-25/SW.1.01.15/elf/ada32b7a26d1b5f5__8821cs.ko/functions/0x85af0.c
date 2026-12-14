@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、rtw_atoi 的调用。
+// 功能：实现 get_int_from_command：查询、读取或获取所需数据；调用 strlen、rtw_atoi，操作全局量 LAB_00085b10，根据条件分支处理，包含循环遍历。
 // 名称：get_int_from_command
 // 地址：0x85af0
 // 组件：8821cs.ko

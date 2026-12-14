@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_release_queue），调用 bdi_exit、blkcg_exit_queue、ioc_clear_queue。
+// 功能：kobject 释放回调：回收队列所有资源，包括 bdi、blkcg、io_context、调度器、request_list、标签表、flush queue/MQ 标签、bioset，注销 id 后通过 RCU 释放 queue。
 // 名称：blk_release_queue
 // 地址：0xc051d140
 // 组件：Linux

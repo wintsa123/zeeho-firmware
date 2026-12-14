@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、VectorSignedToFloat 的调用。
+// 功能：Document::AsInteger(int)：释放旧根，把整数通过 VectorSignedToFloat 转换后交 cJSON_CreateNumber 创建数值根。
 // 名称：AsInteger
 // 地址：0x3466e6
 // 组件：libaws-cpp-sdk-core.so

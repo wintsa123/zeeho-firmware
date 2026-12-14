@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x10 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f2d0、operator_new、FUN_0001ee80、FUN_0001f6ca、FUN_00014a64，使用字符串 "retake resource fail, arbitration fail"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001f87c
 // 地址：0x1f87c
 // 组件：resourcemanager

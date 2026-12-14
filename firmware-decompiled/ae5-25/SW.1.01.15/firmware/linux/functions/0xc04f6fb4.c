@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的标记路径（yaffs_mtd_mark_bad），调用 mtd_block_markbad。
+// 功能：MTD 标记坏块回调：计算块字节偏移后调用 mtd_block_markbad 把块标记为坏块，返回是否成功。
 // 名称：yaffs_mtd_mark_bad
 // 地址：0xc04f6fb4
 // 组件：Linux

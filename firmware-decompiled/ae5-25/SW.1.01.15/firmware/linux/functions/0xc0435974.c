@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：折叠当前 CPU 的运行队列活跃任务数：用 nr_running-nr_uninterruptible+nr_active 计算 calc_load_active，返回与上次折叠值的差值。
 // 名称：calc_load_fold_active
 // 地址：0xc0435974
 // 组件：Linux

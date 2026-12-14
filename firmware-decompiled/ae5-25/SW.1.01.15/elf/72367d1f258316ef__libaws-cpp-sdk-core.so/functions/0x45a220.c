@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_fatal_assert 的调用。
+// 功能：分配并初始化 future 实现对象，设置引用计数、互斥锁与条件变量
 // 名称：FUN_0045a220
 // 地址：0x45a220
 // 组件：libaws-cpp-sdk-core.so

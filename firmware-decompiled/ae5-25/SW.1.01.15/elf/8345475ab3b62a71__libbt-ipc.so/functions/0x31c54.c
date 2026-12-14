@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strcmp 的调用。
+// 功能：按全局配置初始化 BPIO/GPIO 引脚：支持 gpio sysfs 导出、rfkill state 文件、sp_gpio 和 GPIO ioctl 四种模式并保存引脚号与文件描述符。
 // 名称：FUN_00031c54
 // 地址：0x31c54
 // 组件：libbt-ipc.so

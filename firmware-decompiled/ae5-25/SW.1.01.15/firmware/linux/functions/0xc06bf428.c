@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、software_udf 的调用。
+// 功能：IPv6 GSO分段：拉取扩展头确定上层协议与gso_size，调用对应协议的分段函数并处理IPv6头与分片选项。
 // 名称：ipv6_gso_segment
 // 地址：0xc06bf428
 // 组件：Linux

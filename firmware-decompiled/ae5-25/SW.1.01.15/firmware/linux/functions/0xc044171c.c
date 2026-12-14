@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_fwnode），调用 warn_slowpath_null。
+// 功能：释放 irq_domain 的 fwnode，指针为空时触发告警
 // 名称：irq_domain_free_fwnode
 // 地址：0xc044171c
 // 组件：Linux

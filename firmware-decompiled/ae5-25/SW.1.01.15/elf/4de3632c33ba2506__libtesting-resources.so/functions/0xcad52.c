@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：在 map<string,unsigned int> 的红黑树中从指定子树根向下按 string 键查找首个不小于给定键的结点并返回其迭代器。
 // 名称：_M_lower_bound
 // 地址：0xcad52
 // 组件：libtesting-resources.so

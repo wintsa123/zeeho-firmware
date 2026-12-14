@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_buf_init 的调用。
+// 功能：分配 ECS/IMDS 凭证请求上下文（0x20 字节）：calloc 后初始化 100 字节字节缓冲，保存分配器、提供者（并 acquire）、用户回调与上下文，初始化失败则回收返回空。
 // 名称：FUN_00416fb8
 // 地址：0x416fb8
 // 组件：libaws-cpp-sdk-core.so

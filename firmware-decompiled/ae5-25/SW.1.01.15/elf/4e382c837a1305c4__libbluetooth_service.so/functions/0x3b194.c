@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BlueToothCallBackHandle::getInstance 的调用。
+// 功能：实现 btSrv_enable：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv_enable、__android_log_print、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::setIsBtOffToTurnON、BTSrv_enable，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_enable
 // 地址：0x3b194
 // 组件：libbluetooth_service.so

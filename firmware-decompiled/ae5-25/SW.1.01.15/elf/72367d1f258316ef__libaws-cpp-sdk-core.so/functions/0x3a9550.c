@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、begin 的调用。
+// 功能：冲刷配置解析的当前节：按节类型校验并提交累积的键值对，处理 sso-session 属性与未知属性告警。
 // 名称：FlushSection
 // 地址：0x3a9550
 // 组件：libaws-cpp-sdk-core.so

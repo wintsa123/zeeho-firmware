@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、tty_ldisc_ref_wait 的调用。
+// 功能：已打开 tty 的重开流程：拒绝特定 hung 驱动/未分配 tty，检查 capable，取 ldisc 引用并在 ldisc 缺失时加锁重初始化，最后递增打开计数
 // 名称：tty_reopen
 // 地址：0xc0551434
 // 组件：Linux

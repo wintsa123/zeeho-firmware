@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlXPtrNewRangeNodeObject：初始化、分配或创建对象并建立所需关联；调用 FUN_00073d9c、__xmlGenericError、__xmlGenericErrorContext、FUN_00073f30，使用字符串 "allocating range"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPtrNewRangeNodeObject
 // 地址：0x74440
 // 组件：libxml2.so.2.9.4

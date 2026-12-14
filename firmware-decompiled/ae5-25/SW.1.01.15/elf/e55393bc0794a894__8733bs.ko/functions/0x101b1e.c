@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_set_mac_reg 的调用。
+// 功能：实现 halrf_dis_cca_8733b：处理相关业务逻辑；调用 odm_set_bb_reg、odm_set_mac_reg，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_dis_cca_8733b
 // 地址：0x101b1e
 // 组件：8733bs.ko

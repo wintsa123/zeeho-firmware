@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKOTAManagerImpl::initialize，保存 OTA 监听器与配置并启动 OTA 线程。
 // 名称：initialize
 // 地址：0x64fb4
 // 组件：libECSDKFramework.so

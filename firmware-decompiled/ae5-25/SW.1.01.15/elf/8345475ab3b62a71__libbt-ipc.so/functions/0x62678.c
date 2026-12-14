@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_remove、btFree 的调用。
+// 功能：注销并释放指定的 SDP 服务记录。
 // 名称：sdp_decreate_service
 // 地址：0x62678
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 instproxy_archive：处理相关业务逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy、FUN_00019c2c，使用字符串 "Archive"，根据条件分支处理。
 // 名称：instproxy_archive
 // 地址：0x1a0b4
 // 组件：libimobiledevice.so

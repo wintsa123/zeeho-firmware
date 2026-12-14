@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __uninit_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>：清理、释放相关资源或注销对象；调用 std::shared_ptr<OALServiceBase>*>, std::shared_ptr<OALServiceBase>*>、std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*…
 // 名称：__uninit_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>
 // 地址：0x517be
 // 组件：libECSink.so

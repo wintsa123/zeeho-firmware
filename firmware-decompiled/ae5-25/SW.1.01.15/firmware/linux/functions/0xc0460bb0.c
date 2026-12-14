@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、vprintk 的调用。
+// 功能：WARN 实现：打印警告位置/进程信息及传入的 fmt 参数，若 panic_on_warn 置位则 panic，否则 print_modules、dump_stack/show_regs 输出栈并 add_taint。
 // 名称：__warn
 // 地址：0xc0460bb0
 // 组件：Linux

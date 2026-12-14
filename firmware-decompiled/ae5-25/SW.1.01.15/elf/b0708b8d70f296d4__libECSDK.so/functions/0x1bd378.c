@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_nid2obj、sk_num 的调用。
+// 功能：实现 PKCS7_get_attribute：查询、读取或获取所需数据；调用 OBJ_nid2obj、sk_num、sk_value、OBJ_cmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PKCS7_get_attribute
 // 地址：0x1bd378
 // 组件：libECSDK.so

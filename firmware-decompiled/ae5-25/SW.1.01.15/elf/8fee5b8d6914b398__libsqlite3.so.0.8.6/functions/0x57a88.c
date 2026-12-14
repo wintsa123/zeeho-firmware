@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_reset：清理、释放相关资源或注销对象；调用 sqlite3_mutex_enter、FUN_0001c390、FUN_000567f4、FUN_00027830、sqlite3_mutex_leave，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_reset
 // 地址：0x57a88
 // 组件：libsqlite3.so.0.8.6

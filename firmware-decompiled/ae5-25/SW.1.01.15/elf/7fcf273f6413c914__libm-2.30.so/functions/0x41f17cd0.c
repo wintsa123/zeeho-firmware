@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feraiseexcept、VectorSignedToFloat 的调用。
+// 功能：实现 ynf64：处理相关业务逻辑；调用 feraiseexcept、VectorSignedToFloat、FUN_41f185e0、__yn_finite，操作全局量 LAB_41f17d00，根据条件分支处理，返回处理结果。
 // 名称：ynf64
 // 地址：0x41f17cd0
 // 组件：libm-2.30.so

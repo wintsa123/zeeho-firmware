@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：全局静态初始化：按 GTEST_* 环境变量初始化所有 GoogleTest 标志（filter、output、repeat、death_test_style、color 等默认值）。
 // 名称：FUN_000b90ce
 // 地址：0xb90ce
 // 组件：libtesting-resources.so

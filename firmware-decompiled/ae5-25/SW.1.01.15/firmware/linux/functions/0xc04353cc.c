@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：任务组上线：关中断后将 task_group 加入全局 task_groups 列表，调用 online_fair_sched_group 并初始化 shares 等字段，带 kernel/sched/core.c 的告警检查。
 // 名称：sched_online_group
 // 地址：0xc04353cc
 // 组件：Linux

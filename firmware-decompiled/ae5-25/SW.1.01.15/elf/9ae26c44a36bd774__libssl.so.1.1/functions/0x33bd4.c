@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_session、SSL_set_session 的调用。
+// 功能：实现 SSL_copy_session_id：复制、移动或整理数据；调用 SSL_get_session、SSL_set_session、ExclusiveAccess、hasExclusiveAccess、FUN_0002dfc8，根据条件分支处理，包含循环遍历。
 // 名称：SSL_copy_session_id
 // 地址：0x33bd4
 // 组件：libssl.so.1.1

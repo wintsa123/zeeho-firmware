@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_enter、irq_find_mapping 的调用。
+// 功能：处理中断域中的硬件中断：irq_enter 进入中断上下文，irq_find_mapping 查 IRQ 号并 generic_handle_irq 分发，irq_exit 退出；映射为空时打印错误提示。
 // 名称：__handle_domain_irq
 // 地址：0xc043e910
 // 组件：Linux

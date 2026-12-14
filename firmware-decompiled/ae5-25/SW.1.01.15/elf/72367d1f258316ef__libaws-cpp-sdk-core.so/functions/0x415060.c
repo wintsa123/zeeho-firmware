@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、aws_byte_cursor_from_string 的调用。
+// 功能：默认凭证链的环境探测辅助：读取容器凭证相对/完整 URI、授权令牌与 IMDS 禁用开关，按优先级创建 ECS 或 IMDS 提供者。
 // 名称：FUN_00415060
 // 地址：0x415060
 // 组件：libaws-cpp-sdk-core.so

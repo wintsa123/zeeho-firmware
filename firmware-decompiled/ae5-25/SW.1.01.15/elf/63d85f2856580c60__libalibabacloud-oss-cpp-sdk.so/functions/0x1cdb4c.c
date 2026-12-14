@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __copy_m<AlibabaCloud::OSS::Json::Reader::ErrorInfo*>，返回处理结果。
 // 名称：FUN_001cdb4c
 // 地址：0x1cdb4c
 // 组件：libalibabacloud-oss-cpp-sdk.so

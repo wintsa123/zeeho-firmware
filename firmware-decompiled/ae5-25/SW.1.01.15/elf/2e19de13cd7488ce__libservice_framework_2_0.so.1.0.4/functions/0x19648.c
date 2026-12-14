@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、android::Parcel::writeInt32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::Parcel、android::Parcel::writeInt32、android::Parcel::writeCString、std::__cxx11::string::_M_dispose、__android_log_print，使用字符串 "[ServiceFramework][NotifierManager]"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019648
 // 地址：0x19648
 // 组件：libservice_framework_2_0.so.1.0.4

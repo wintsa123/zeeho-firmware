@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：写页完成回调：按错误码标记 inode 错误状态，将同一请求后续挂起的相邻写请求移入写回链表并继续发送，最后递减 inode 写页计数并收尾释放。
 // 名称：fuse_writepage_end
 // 地址：0xc04e4904
 // 组件：Linux

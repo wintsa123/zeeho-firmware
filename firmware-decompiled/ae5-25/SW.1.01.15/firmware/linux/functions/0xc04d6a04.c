@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat__get_entry、mark_buffer_dirty_inode 的调用。
+// 功能：从指定目录槽开始删除若干目录项：将对应扇区中的目录项标记为已删除并 mark_buffer_dirty_inode 写脏。
 // 名称：__fat_remove_entries
 // 地址：0xc04d6a04
 // 组件：Linux

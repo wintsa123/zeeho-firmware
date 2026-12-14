@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach_grow、FUN_41961a0c、FUN_4186e0b6、FUN_419619dc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_419626a2
 // 地址：0x419626a2
 // 组件：libQt5Widgets.so.5.3.2

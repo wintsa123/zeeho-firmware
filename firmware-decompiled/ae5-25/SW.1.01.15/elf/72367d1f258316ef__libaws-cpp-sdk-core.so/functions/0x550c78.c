@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_json_value_is_array 的调用。
+// 功能：解析端点头部集合：遍历数组构造头部哈希表，失败时清理已建条目；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00550c78
 // 地址：0x550c78
 // 组件：libaws-cpp-sdk-core.so

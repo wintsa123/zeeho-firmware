@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_dec_size、std::__detail::_List_node_base::_M_unhook 的调用。
+// 功能：list<Array<uchar>>::_M_erase(iterator)：把节点从链表摘除、递减计数、销毁并归还节点内存，返回下一个节点。
 // 名称：_M_erase
 // 地址：0x34aed6
 // 组件：libaws-cpp-sdk-core.so

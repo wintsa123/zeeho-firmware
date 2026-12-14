@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_map_lookup 的调用。
+// 功能：实现 direct_config_get：查询、读取或获取所需数据；调用 direct_map_lookup，操作全局量 DAT_000354ec，根据条件分支处理，包含循环遍历。
 // 名称：direct_config_get
 // 地址：0x16f6c
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、kmem_cache_alloc 的调用。
+// 功能：初始化调度器核心：建立根 task_group 的 CFS/RT/DEADLINE 队列与带宽、初始化每个 CPU 的 rq 与等待队列、时钟及 idle 任务，并注册公平调度类。
 // 名称：sched_init
 // 地址：0xc07e3098
 // 组件：Linux

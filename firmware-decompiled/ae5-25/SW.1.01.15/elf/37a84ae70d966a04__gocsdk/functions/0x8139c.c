@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、VectorMultiply 的调用。
+// 功能：实现 WebRtcSpl_CrossCorrelationNeon：处理相关业务逻辑；调用 undefined1、VectorShiftRight、VectorMultiply、VectorPairwiseAddAccumulateLong、VectorAdd，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_CrossCorrelationNeon
 // 地址：0x8139c
 // 组件：gocsdk

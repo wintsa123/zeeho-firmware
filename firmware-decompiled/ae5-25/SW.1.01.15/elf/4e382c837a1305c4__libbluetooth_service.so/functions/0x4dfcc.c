@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver、android::RefBase::incStrong 的调用。
+// 功能：实现 connectRfcommReceiver：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueToothDataReceiverServer::connectRfcommReceiver、operator_new、BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver、android::RefBase::incStrong、BnBlueToothDataReceiver::BnBlueToothDataReceiver，根据条件分支…
 // 名称：connectRfcommReceiver
 // 地址：0x4dfcc
 // 组件：libbluetooth_service.so

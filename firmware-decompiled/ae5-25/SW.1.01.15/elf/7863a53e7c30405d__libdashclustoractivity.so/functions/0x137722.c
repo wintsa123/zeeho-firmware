@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：MenuSet::DownOperator：取列表当前行与总行数；若下一行等于总行数则回绕到 0，否则加一；调用 SetSelectRow 选中。
 // 名称：DownOperator
 // 地址：0x137722
 // 组件：libdashclustoractivity.so

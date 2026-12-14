@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：实现 qt_addBitmapToPath：设置、写入或发送数据；调用 operator_new__、operator_delete__、VectorSignedToFloat、QPainterPath::moveTo、QPainterPath::lineTo，操作全局量 LAB_41b0dd70、LAB_41b0dcde，根据条件分支处理，包含循环遍历。
 // 名称：qt_addBitmapToPath
 // 地址：0x41b0dadc
 // 组件：libQt5Gui.so.5.3.2

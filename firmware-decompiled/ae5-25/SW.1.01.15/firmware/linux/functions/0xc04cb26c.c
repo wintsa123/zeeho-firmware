@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：proc_sys inode 淘汰处理：把该 inode 从 sysctl header 的 inode 链表摘除，递减 sysctl header 引用计数；计数归零时通过 call_rcu_sched 延迟释放 header。
 // 名称：proc_sys_evict_inode
 // 地址：0xc04cb26c
 // 组件：Linux

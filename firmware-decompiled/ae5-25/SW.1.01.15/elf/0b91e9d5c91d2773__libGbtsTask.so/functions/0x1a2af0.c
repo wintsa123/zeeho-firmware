@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmLocalQueueHandler、dm_sync_disconnect_req 的调用。
+// 功能：实现 CsrBtCmDmSyncConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmDmLocalQueueHandler、dm_sync_disconnect_req、CsrCmnListSearch、CsrBtCmDmSyncConnectRfcCfmHandler、__stack_chk_fail，操作全局量 LAB_001a2b3c、LAB_001a2b8a，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSyncConnectCfmHandler
 // 地址：0x1a2af0
 // 组件：libGbtsTask.so

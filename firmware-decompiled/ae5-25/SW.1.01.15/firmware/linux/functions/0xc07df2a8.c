@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir 的调用。
+// 功能：创建 /proc/cpu 目录：调用 proc_mkdir("cpu", NULL) 建立 proc 目录；失败返回 -ENOMEM(-12=0xfffffff4)，成功返回0。
 // 名称：proc_cpu_init
 // 地址：0xc07df2a8
 // 组件：Linux

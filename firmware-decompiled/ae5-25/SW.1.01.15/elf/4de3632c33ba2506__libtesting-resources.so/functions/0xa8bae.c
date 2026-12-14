@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end、_List_const_iterator 的调用。
+// 功能：把待处理的删除/添加行列表 splice 到当前块的行列表中。
 // 名称：FUN_000a8bae
 // 地址：0xa8bae
 // 组件：libtesting-resources.so

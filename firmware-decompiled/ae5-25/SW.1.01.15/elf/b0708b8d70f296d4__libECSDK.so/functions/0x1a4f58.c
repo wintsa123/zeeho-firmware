@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen64、fclose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a4f08、fopen64、fclose、FUN_001b3fc0、thunk_FUN_001af08c，使用字符串 "Set-Cookie:"，并访问全局量 DAT_003624ec，根据条件分支处理。
 // 名称：FUN_001a4f58
 // 地址：0x1a4f58
 // 组件：libECSDK.so

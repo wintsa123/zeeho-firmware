@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：通过移动赋值设置认证方案的签名名称可选字段。
 // 名称：SetSigningName
 // 地址：0x3a641c
 // 组件：libaws-cpp-sdk-core.so

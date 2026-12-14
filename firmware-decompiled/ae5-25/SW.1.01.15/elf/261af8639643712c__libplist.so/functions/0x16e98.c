@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2c 处的操作。
+// 功能：实现 node_iterator_bind：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：node_iterator_bind
 // 地址：0x16e98
 // 组件：libplist.so

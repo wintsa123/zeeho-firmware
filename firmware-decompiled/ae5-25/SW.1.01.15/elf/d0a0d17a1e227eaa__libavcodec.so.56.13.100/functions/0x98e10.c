@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc 的调用。
+// 功能：实现 av_audio_convert_alloc：转换、编码或序列化数据；调用 av_malloc，根据条件分支处理，返回处理结果。
 // 名称：av_audio_convert_alloc
 // 地址：0x98e10
 // 组件：libavcodec.so.56.13.100

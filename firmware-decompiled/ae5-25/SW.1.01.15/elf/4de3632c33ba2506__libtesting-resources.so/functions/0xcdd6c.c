@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配结点上用给定 string 键和 TypeParameterizedTestSuiteInfo 值分段构造红黑树结点中的 pair。
 // 名称：_M_construct_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>
 // 地址：0xcdd6c
 // 组件：libtesting-resources.so

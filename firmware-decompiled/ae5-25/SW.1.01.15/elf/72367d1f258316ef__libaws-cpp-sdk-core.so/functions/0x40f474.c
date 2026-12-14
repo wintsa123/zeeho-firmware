@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_split_on_char 的调用。
+// 功能：从规范请求中提取 SignedHeaders 行：按 '\n' 分割成数组后取倒数第二行，返回其游标。
 // 名称：FUN_0040f474
 // 地址：0x40f474
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00024768、sprintf、strdup、VectorSignedToFloat，使用字符串 "%0.1f TB"，根据条件分支处理。
 // 名称：FUN_000240cc
 // 地址：0x240cc
 // 组件：libimobiledevice-1.0.so.6.0.1

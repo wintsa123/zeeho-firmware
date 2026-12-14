@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：初始握手收到 renegotiation_info 时校验内容为空并标记安全重协商能力
 // 名称：FUN_0048eef0
 // 地址：0x48eef0
 // 组件：libaws-cpp-sdk-core.so

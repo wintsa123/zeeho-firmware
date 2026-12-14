@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc74 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048d20、FUN_00020a34、FUN_0004f620、FUN_00020b58、FUN_000256e6，使用字符串 "P2P: Could not determine whether 4-way handsh…"，并访问全局量 LAB_000524b4，根据条件分支处理。
 // 名称：FUN_0005247c
 // 地址：0x5247c
 // 组件：wpa_supplicant

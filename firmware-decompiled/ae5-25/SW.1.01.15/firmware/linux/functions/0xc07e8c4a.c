@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、proc_create_data 的调用。
+// 功能：为指定 IPC 类型创建 /proc 下的展示目录：分配 proc_dir_entry，设置名称与读操作，并调用 proc_create_data 创建条目，失败时释放内存。
 // 名称：ipc_init_proc_interface
 // 地址：0xc07e8c4a
 // 组件：Linux

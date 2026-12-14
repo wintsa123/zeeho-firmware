@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaValueGetNext、xmlSchemaGetValType 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlSchemaValueGetNext、xmlSchemaGetValType、xmlSchemaGetCanonValue、xmlSchemaValueGetAsString、xmlSchemaCollapseString，操作全局量 LAB_00076ad2、LAB_00076b02，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00076abc
 // 地址：0x76abc
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：实现 rtw_regsty_load_alpha2：查询、读取或获取所需数据；调用 strlen、strncmp、is_alpha、_rtw_memcpy、printk，使用字符串 "00"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_regsty_load_alpha2
 // 地址：0x6a246
 // 组件：8821cs.ko

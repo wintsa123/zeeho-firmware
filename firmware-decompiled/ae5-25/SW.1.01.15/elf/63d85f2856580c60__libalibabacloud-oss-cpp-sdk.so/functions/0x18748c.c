@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 _M_set：设置、写入或发送数据；调用 FUN_00187600、FUN_00187376、operator_new、FUN_0017d448。
 // 名称：_M_set
 // 地址：0x18748c
 // 组件：libalibabacloud-oss-cpp-sdk.so

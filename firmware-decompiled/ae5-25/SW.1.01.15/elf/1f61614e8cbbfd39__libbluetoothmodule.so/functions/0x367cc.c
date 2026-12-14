@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换器：为 std::vector<unsigned char> 初始化 QSequentialIterableImpl 的迭代器操作表，返回转换成功。
 // 名称：convert
 // 地址：0x367cc
 // 组件：libbluetoothmodule.so

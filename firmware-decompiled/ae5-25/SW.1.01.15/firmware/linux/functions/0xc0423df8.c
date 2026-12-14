@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_mm、ptracer_capable 的调用。
+// 功能：访问被追踪任务虚拟内存：get_task_mm 后校验 ptrace 权限或 capability，调用 __access_remote_vm 读写并 mmput。
 // 名称：ptrace_access_vm
 // 地址：0xc0423df8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_sq_make_request），调用 blk_queue_split、blk_plug_queued_count、blk_mq_map_request。
+// 功能：单队列 mq 提交路径：切分大 bio 后映射并分配请求、初始化，尝试与 plug 链表合并；不能合并时处理 flush 请求，或标记 hctx pending 并插入后触发派发。
 // 名称：blk_sq_make_request
 // 地址：0xc05220c0
 // 组件：Linux

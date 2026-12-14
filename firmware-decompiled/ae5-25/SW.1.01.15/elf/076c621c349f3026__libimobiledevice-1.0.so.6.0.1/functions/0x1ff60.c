@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 diagnostics_relay_goodbye：处理相关业务逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、FUN_0001fd60、plist_free，使用字符串 "Goodbye"，根据条件分支处理，返回处理结果。
 // 名称：diagnostics_relay_goodbye
 // 地址：0x1ff60
 // 组件：libimobiledevice-1.0.so.6.0.1

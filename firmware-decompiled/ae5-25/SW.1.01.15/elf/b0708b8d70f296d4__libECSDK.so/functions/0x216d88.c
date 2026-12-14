@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_new、ERR_put_error 的调用。
+// 功能：实现 PKCS12_pack_p7data：转换、编码或序列化数据；调用 PKCS7_new、ERR_put_error、OBJ_nid2obj、ASN1_STRING_type_new、ASN1_item_pack，使用字符串 "p12_add.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_pack_p7data
 // 地址：0x216d88
 // 组件：libECSDK.so

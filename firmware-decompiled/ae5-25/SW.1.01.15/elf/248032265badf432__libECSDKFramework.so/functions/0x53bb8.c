@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：按新桶数重哈希字符串键值表并迁移全部节点。
 // 名称：_M_rehash
 // 地址：0x53bb8
 // 组件：libECSDKFramework.so

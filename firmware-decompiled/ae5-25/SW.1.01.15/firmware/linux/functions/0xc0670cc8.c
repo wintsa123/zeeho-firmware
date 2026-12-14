@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_route_output_flow、HintPreloadData 的调用。
+// 功能：IPv4 数据报 socket 路由释放回调：取出缓存的目的项并校验路由 genid 与 cookie，若不匹配或已失效则释放目的项并清空 sk_dst_cache。
 // 名称：ip4_datagram_release_cb
 // 地址：0xc0670cc8
 // 组件：Linux

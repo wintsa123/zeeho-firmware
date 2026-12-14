@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41589e30。
+// 功能：实现 filterChanged：处理相关业务逻辑；调用 QSortFilterProxyModel::filterChanged、FUN_41589e30，返回处理结果。
 // 名称：filterChanged
 // 地址：0x4158a0b2
 // 组件：libQt5Core.so.5.3.2

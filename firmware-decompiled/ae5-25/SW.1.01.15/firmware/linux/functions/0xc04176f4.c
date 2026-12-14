@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_chunk_va、sp_chunk_pa 的调用。
+// 功能：等待并确认 RPC 序列号：当响应头 seq 不等于请求 seq 时不断 DMA unmap 并延时重试
 // 名称：rpc_check_seq
 // 地址：0xc04176f4
 // 组件：Linux

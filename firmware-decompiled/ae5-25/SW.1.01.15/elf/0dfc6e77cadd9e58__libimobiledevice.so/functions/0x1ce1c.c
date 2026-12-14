@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist、strcmp 的调用。
+// 功能：实现 device_link_service_receive_process_message：查询、读取或获取所需数据；调用 property_list_service_receive_plist、FUN_0001c940、strcmp、debug_info_real、plist_array_get_size，使用字符串 "DLMessageProcessMessage"，并访问全局量 LAB_0001ce66，根据条件分支处理。
 // 名称：device_link_service_receive_process_message
 // 地址：0x1ce1c
 // 组件：libimobiledevice.so

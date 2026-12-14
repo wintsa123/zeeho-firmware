@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar9 偏移 0xe4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7e090、FUN_ram_02e6869e、FUN_ram_02d80aa4、FUN_ram_02d80b20、FUN_ram_02d978f0，使用字符串 ">>>>> Video Track parser boundary flush "，并访问全局量 LAB_ram_02d81166，根据条件分支处理。
 // 名称：FUN_ram_02d80b46
 // 地址：0x2d80b46
 // 组件：eCos

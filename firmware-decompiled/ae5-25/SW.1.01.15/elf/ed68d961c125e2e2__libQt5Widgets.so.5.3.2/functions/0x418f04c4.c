@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4186dff2。
+// 功能：实现 format：转换、编码或序列化数据；调用 QProgressBar::format、FUN_4186dff2，返回处理结果。
 // 名称：format
 // 地址：0x418f04c4
 // 组件：libQt5Widgets.so.5.3.2

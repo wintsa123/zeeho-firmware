@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CsrBtHfHsSendCmDataReq 的调用。
+// 功能：实现 CsrBtHfConnectedStateHfAtCmdReqHandler：处理相关业务逻辑；调用 strlen、__stack_chk_fail、CsrBtHfHsSendCmDataReq，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateHfAtCmdReqHandler
 // 地址：0x17616c
 // 组件：libGbtsTask.so

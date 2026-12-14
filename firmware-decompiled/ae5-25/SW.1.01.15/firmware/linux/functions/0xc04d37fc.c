@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的查找路径（squashfs_frag_lookup），调用 squashfs_read_metadata。
+// 功能：按 fragment 编号查 fragment 索引项：squashfs_read_metadata 读取该项，返回压缩大小、块起始和未压缩大小。
 // 名称：squashfs_frag_lookup
 // 地址：0xc04d37fc
 // 组件：Linux

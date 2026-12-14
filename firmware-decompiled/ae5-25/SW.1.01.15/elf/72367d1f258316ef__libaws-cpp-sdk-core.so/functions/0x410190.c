@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_trim_padded_sigv4a_signature 的调用。
+// 功能：验证 SigV4A 授权签名：去填充并十六进制解码签名，对 string-to-sign 做 SHA256，再用 ECC 公钥验签。
 // 名称：aws_validate_v4a_authorization_value
 // 地址：0x410190
 // 组件：libaws-cpp-sdk-core.so

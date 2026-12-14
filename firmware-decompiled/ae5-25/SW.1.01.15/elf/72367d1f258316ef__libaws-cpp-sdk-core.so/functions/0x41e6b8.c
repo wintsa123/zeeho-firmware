@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：常量时间比较大端字节缓冲：长度不等报错误码 0x22；长度相等时逐字节累积差异并输出 -1/0/1 比较结果，全程避免数据相关分支。
 // 名称：aws_be_bytes_compare_constant_time
 // 地址：0x41e6b8
 // 组件：libaws-cpp-sdk-core.so

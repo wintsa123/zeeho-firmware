@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_tag_busy_iter），调用 bt_for_each。
+// 功能：遍历请求队列所有硬件队列上忙碌的请求：对每个 hctx 调用 bt_for_each 执行回调函数。
 // 名称：blk_mq_queue_tag_busy_iter
 // 地址：0xc0522d04
 // 组件：Linux

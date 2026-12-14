@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418f6090、FUN_418f609a。
+// 功能：实现 handle：解析输入并执行相应处理流程；调用 QSplitter::handle、FUN_418f6090、FUN_418f609a，根据条件分支处理，返回处理结果。
 // 名称：handle
 // 地址：0x418f485a
 // 组件：libQt5Widgets.so.5.3.2

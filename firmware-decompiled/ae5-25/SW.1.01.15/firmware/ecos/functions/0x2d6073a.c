@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar4 与掩码 3 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d5ba2a、FUN_ram_02d54ef2、FUN_ram_02d54efe、FUN_ram_02e6869e，使用字符串 "This Cmd Is Prohibited "，并访问全局量 DAT_ram_02e947dc，根据条件分支处理。
 // 名称：FUN_ram_02d6073a
 // 地址：0x2d6073a
 // 组件：eCos

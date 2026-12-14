@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cfg80211_get_bss 的调用。
+// 功能：实现 __cfg80211_ibss_joined：处理相关业务逻辑；调用 warn_slowpath_null、cfg80211_get_bss、HintPreloadData、ExclusiveAccess、hasExclusiveAccess，使用字符串 "net/wireless/ibss.c"，根据条件分支处理，包含循环遍历。
 // 名称：__cfg80211_ibss_joined
 // 地址：0x28978
 // 组件：cfg80211.ko

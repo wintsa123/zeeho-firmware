@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePush、CsrBtCmLogicalChannelTypeReq_struct 的调用。
+// 功能：实现 CsrBtSppDeactivateStateCmDisconnectIndHandler：清理、释放相关资源或注销对象；调用 CsrMessageQueuePush、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport、FUN_00180524、FUN_0018018c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppDeactivateStateCmDisconnectIndHandler
 // 地址：0x18256c
 // 组件：libGbtsTask.so

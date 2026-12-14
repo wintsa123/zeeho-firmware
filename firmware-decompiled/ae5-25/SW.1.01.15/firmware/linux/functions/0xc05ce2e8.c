@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：usb-storage 控制线程主循环：等待控制命令完成量、加锁处理 SCSI 命令、填充 INQUIRY 响应、执行 usb_stor_invoke_transport 并完成命令，直到停止标志置位。
 // 名称：usb_stor_control_thread
 // 地址：0xc05ce2e8
 // 组件：Linux

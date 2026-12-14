@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、SBORROW4 的调用。
+// 功能：设置 shmem inode 属性：校验属性修改，处理大小变更、seals 与 truncate、写入时间与 ACL chmod。
 // 名称：shmem_setattr
 // 地址：0xc0473004
 // 组件：Linux

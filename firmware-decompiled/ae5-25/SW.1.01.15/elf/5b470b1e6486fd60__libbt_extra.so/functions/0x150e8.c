@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingAppAdaptee::impl_setQualityOfAEC 的调用。
+// 功能：实现 impl_setQualityOfAEC：设置、写入或发送数据；调用 ISettingAppAdaptor::impl_setQualityOfAEC、ISettingAppAdaptee::impl_setQualityOfAEC，读写参数对象字段，返回处理结果。
 // 名称：impl_setQualityOfAEC
 // 地址：0x150e8
 // 组件：libbt_extra.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::model、QAbstractItemView::selectionModel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002192e、QAbstractItemView::model、QAbstractItemView::selectionModel、QAbstractItemView::rootIndex、FUN_00024048，操作全局量 LAB_00021bf8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021b14
 // 地址：0x21b14
 // 组件：libqtaccessiblewidgets.so

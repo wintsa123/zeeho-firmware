@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlTableModel::clear 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QSqlRelationalTableModel::clear、FUN_0002a04e、FUN_0002a9f0、FUN_0002a364、QSqlTableModel::clear，读写参数对象字段，返回处理结果。
 // 名称：clear
 // 地址：0x2a0ba
 // 组件：libQt5Sql.so.5.3.2

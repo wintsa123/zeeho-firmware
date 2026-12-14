@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLatin1_helper 的调用。
+// 功能：实现 cleanFilterList：清理、释放相关资源或注销对象；调用 QPlatformFileDialogHelper::cleanFilterList、strlen、QString::fromLatin1_helper、QRegExp::QRegExp、FUN_41ad6ade，根据条件分支处理，返回处理结果。
 // 名称：cleanFilterList
 // 地址：0x41aef694
 // 组件：libQt5Gui.so.5.3.2

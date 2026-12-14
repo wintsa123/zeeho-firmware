@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_readv_writev 的调用。
+// 功能：vfs_writev：校验 FMODE_WRITE 与 FMODE_CAN_WRITE 后调用 do_readv_writev(写方向)
 // 名称：vfs_writev
 // 地址：0xc0492b58
 // 组件：Linux

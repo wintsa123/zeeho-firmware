@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp 的调用。
+// 功能：实现 rtw_get_wpa_cipher_suite：查询、读取或获取所需数据；调用 _rtw_memcmp，根据条件分支处理，返回处理结果。
 // 名称：rtw_get_wpa_cipher_suite
 // 地址：0x23c80
 // 组件：8733bs.ko

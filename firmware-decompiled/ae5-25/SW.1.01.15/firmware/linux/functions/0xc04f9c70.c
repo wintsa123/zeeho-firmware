@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_chunk_bit），调用 software_udf、yaffs_verify_chunk_bit_id。
+// 功能：查询指定 chunk 的占用位：校验参数后从块位图读出对应位并返回 0 或 1。
 // 名称：yaffs_check_chunk_bit
 // 地址：0xc04f9c70
 // 组件：Linux

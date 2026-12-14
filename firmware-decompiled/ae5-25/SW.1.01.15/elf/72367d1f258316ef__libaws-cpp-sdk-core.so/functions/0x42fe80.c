@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_headers_count、aws_http_headers_get_index 的调用。
+// 功能：校验并序列化 H1 trailer 头集合：逐个检查名称和值合法性，拒绝 Content-Length、Transfer-Encoding 等禁止出现的 trailer 字段，把允许的头按 k: v\r\n 形式追加复制到连续的字符串缓冲
 // 名称：FUN_0042fe80
 // 地址：0x42fe80
 // 组件：libaws-cpp-sdk-core.so

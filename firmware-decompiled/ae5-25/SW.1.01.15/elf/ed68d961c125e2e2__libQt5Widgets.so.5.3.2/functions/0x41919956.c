@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDialogButtonBox::button、QDialogButtonBox::buttons 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDialogButtonBox::button、QDialogButtonBox::buttons、QDialogButtonBox::buttonRole、FUN_418c0236，操作全局量 LAB_4191999c、LAB_419199e2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41919956
 // 地址：0x41919956
 // 组件：libQt5Widgets.so.5.3.2

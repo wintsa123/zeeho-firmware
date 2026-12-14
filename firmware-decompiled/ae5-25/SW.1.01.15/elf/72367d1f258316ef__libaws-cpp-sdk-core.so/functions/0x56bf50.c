@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、read 的调用。
+// 功能：检测当前进程是否被调试器跟踪：打开 /proc/self/status 并读取最多 4095 字节，查找 TracerPid: 字段，跳过空白后若首字符为非零数字返回 1，否则返回 0；打开或读取失败同样返回 0。
 // 名称：aws_is_debugger_present
 // 地址：0x56bf50
 // 组件：libaws-cpp-sdk-core.so

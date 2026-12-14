@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSUrlPresigner::AWSUrlPresigner、shared_ptr 的调用。
+// 功能：另一中间参数输出重载：按请求/方法/区域等参数生成预签名 URL。
 // 名称：GeneratePresignedUrl
 // 地址：0x39b10e
 // 组件：libaws-cpp-sdk-core.so

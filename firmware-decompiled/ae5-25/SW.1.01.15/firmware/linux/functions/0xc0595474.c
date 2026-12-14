@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的查找路径（scsi_device_lookup），调用 scsi_device_get。
+// 功能：按 channel/target/lun 在 host 中查找 sdev 并对其取得引用返回。
 // 名称：scsi_device_lookup
 // 地址：0xc0595474
 // 组件：Linux

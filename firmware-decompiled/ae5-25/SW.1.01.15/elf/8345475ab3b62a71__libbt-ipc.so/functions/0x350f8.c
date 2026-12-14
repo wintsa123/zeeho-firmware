@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：返回可发现超时时间固定值 120 秒。
 // 名称：BTSrv_getDiscoverableTimeout
 // 地址：0x350f8
 // 组件：libbt-ipc.so

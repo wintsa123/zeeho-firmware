@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_dict_remove_item、memcmp 的调用。
+// 功能：实现 Remove：清理、释放相关资源或注销对象；调用 PList::Dictionary::Remove、plist_dict_remove_item、memcmp、std::tuple<std::__cxx11::string_const&>,std::tuple<>>、erase，操作全局量 LAB_00017450、DAT_00018490，根据条件分支处理，包含循环遍历。
 // 名称：Remove
 // 地址：0x173dc
 // 组件：libplist++-2.0.so.3.3.0

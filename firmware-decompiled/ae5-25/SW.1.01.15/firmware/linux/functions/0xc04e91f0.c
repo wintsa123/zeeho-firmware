@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dput、mntput 的调用。
+// 功能：销毁 overlayfs 超级块私有数据：dput workdir，mntput upper 挂载，循环 mntput 所有 lower 挂载，释放 mount/路径数组与字符串，释放凭证引用并 kfree ovl_fs。
 // 名称：ovl_put_super
 // 地址：0xc04e91f0
 // 组件：Linux

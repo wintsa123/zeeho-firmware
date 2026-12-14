@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_return_if_fail_warning、gst_element_query_position 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_return_if_fail_warning、gst_element_query_position、gst_query_new_seeking、gst_element_query、FUN_0000a6b0，使用字符串 "relative_seek"，并访问全局量 DAT_0000fe9c，根据条件分支处理。
 // 名称：FUN_0000c274
 // 地址：0xc274
 // 组件：gst-play-1.0

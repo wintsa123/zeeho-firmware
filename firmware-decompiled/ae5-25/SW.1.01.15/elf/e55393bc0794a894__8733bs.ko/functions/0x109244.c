@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、odm_get_rf_reg 的调用。
+// 功能：实现 _dpk_rf_setting_8733b：处理相关业务逻辑；调用 odm_set_rf_reg、odm_get_rf_reg、printk，使用字符串 "%s%sRTW: [RF] [DPK] txagc=0x%x, S%d RF_0x1=0x…"，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_rf_setting_8733b
 // 地址：0x109244
 // 组件：8733bs.ko

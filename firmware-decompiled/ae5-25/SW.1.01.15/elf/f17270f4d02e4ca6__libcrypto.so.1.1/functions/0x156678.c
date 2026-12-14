@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 UI_get0_result_string：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：UI_get0_result_string
 // 地址：0x156678
 // 组件：libcrypto.so.1.1

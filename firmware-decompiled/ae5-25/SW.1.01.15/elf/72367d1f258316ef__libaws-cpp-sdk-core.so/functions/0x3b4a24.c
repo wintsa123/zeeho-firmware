@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unordered_map、Free 的调用。
+// 功能：销毁并释放组件注册表 unordered_map：非空时析构后调用 Free 回收内存。
 // 名称：Delete<std::unordered_map<void*,Aws::Utils::ComponentRegistry::ComponentDescriptor,std::hash<void*>,std::equal_to<void*>,std::allocator<std::pair<void*const,Aws::Utils::ComponentRegistry::ComponentDescriptor>>>>
 // 地址：0x3b4a24
 // 组件：libaws-cpp-sdk-core.so

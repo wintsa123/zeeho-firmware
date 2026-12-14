@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、down_killable 的调用。
+// 功能：chunk 分配核心：按池索引选择地址并切换 bank，调用 sp_get_devive_by_pool 获取设备后用 dlMalloc_cma 分配
 // 名称：__chunk_malloc
 // 地址：0xc0416528
 // 组件：Linux

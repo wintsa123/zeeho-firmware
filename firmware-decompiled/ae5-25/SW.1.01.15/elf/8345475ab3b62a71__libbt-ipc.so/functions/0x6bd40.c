@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、little_endian_read_16 的调用。
+// 功能：RFCOMM 多路复用控制/数据包处理器：接收 L2CAP PSM 3 事件与数据，解析地址/控制域/Length/信用并处理 SABM/UA/DM/DISC/UA 及 UIH 帧，管理 DLC 状态、连接打开、分段重组与上层回调。
 // 名称：FUN_0006bd40
 // 地址：0x6bd40
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open 的调用。
+// 功能：打开 /proc/iomem 的 seq_file：绑定 r_start/r_next/r_show 资源遍历操作，并将私有数据设为 iomem 资源根。
 // 名称：iomem_open
 // 地址：0xc0421a00
 // 组件：Linux

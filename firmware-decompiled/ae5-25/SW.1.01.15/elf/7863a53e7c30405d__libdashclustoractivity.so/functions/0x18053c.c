@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toUInt、QGraphicsPixmapItem::pixmap 的调用。
+// 功能：MyQGraphicsPixmapItem::itemChange：当 change 类型为 2 且 QVariant::toUInt()==1 时，检查当前 pixmap 是否为空，若为空则用 this+0x10 保存的 QString 路径重新加载 QPixmap 并 setPixmap 设置，随后清除该路径字符串（置 shared_null 并析构），输出日志，最后调基类 QGraphicsItem::itemChange。
 // 名称：itemChange
 // 地址：0x18053c
 // 组件：libdashclustoractivity.so

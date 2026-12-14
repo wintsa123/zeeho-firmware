@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0xc 处的函数指针间接调用。
+// 功能：设置凭证提供器：从 shared_ptr<ICredentialsProvider> 取底层 aws_credentials_provider* 并存入签名配置。
 // 名称：SetCredentialsProvider
 // 地址：0x3f1cda
 // 组件：libaws-cpp-sdk-core.so

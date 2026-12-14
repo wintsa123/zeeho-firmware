@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001c9956、FUN_001cd78c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::forward<std::piecewise_construct_t_const&>、FUN_001c9956、std::forward<std::tuple<>>、FUN_001cd78c。
 // 名称：FUN_001cc8fc
 // 地址：0x1cc8fc
 // 组件：libalibabacloud-oss-cpp-sdk.so

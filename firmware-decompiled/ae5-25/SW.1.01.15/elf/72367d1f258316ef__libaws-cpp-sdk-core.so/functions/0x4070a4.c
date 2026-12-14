@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_default_allocator、aws_sdkutils_library_init 的调用。
+// 功能：初始化 aws_auth 库单例：设置分配器，初始化 sdkutils/cal/http 子库，注册错误与日志主题并构建签名表。
 // 名称：aws_auth_library_init
 // 地址：0x4070a4
 // 组件：libaws-cpp-sdk-core.so

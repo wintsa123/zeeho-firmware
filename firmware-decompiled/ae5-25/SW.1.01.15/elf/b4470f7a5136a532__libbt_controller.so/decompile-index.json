@@ -9,7 +9,7 @@
     "external": 12,
     "entries": 33,
     "functions": 21,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -167,9 +167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106cc.c",
-      "sha256": "72c8088f800dc09a5c7ef526efb6ebf6a23ff84b3bf951d93c5aa63f79820e6b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "daf6fc143bbcd8936d512f77cf6c689c4d6cc3d83ed35277ae98c73539cb1e34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 controller_module_init、logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_CONTROLLER]controller_init succ…\"；根据条件分支处理"
     },
     {
       "address": "0x10730",
@@ -177,9 +178,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10730.c",
-      "sha256": "683f7e913b8fd304d5ebbb5628edfb58fc55460c7328fd4da1c9b608e3da6fc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f2207d1d2481427be9fdf07dd1bd093248ff51bd30657c59d2e3488379e71fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 controller_module_enable、logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_CONTROLLER]controller_enable su…\"；根据条件分支处理"
     },
     {
       "address": "0x1076c",
@@ -187,9 +189,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1076c.c",
-      "sha256": "bdf1470ea35dd02df5ccd094781304081d87cbb6255ce9c232c6f2b86754e6b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ab6cce4f6b1a6bf2644948313cf678259a7f81e72393d858f9c5ce6645c6b1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 controller_module_disable、logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_CONTROLLER]controller_disable s…\"；根据条件分支处理"
     },
     {
       "address": "0x107a8",
@@ -197,9 +200,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107a8.c",
-      "sha256": "cef388f82315de3a9d30bf2b00168423903a36a03438ec7e45a22c96c5f732b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05683e24ba079cc7f0821af78b14577e0261f68d58563508ec687a4199ee89e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 controller_module_deinit、logsystem_get_level、puts；使用字符串 \"[Bt_Stack][BT_CONTROLLER]controller_deinit su…\"；根据条件分支处理"
     },
     {
       "address": "0x107e4",
@@ -207,9 +211,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107e4.c",
-      "sha256": "86b1d9fc99829605318eece45709a5542bcd56a4219d985b35564464076758e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ab890f262dbcf688bf6054fe5663835a8d8c43fbaae921cdbc8e34c956dd61e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 controller_module_ioctl、logsystem_get_level、printf；使用字符串 \"[Bt_Stack][BT_CONTROLLER]controller_ioctl cmd…\"；根据条件分支处理"
     },
     {
       "address": "0x10828",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0005ae40、FUN_0005aecc、FUN_0005b130、xmlNextChar、xmlStrEqual，使用字符串 "htmlParseEndTag: \'</\' not found "，并访问全局量 LAB_0005b266，根据条件分支处理。
 // 名称：FUN_0005b1a8
 // 地址：0x5b1a8
 // 组件：libxml2.so.2.9.4

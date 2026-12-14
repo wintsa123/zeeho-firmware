@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、strlen 的调用。
+// 功能：sysfs 写全局 unbound cpumask：解析位图字符串并检查尾部换行，调用 workqueue_set_unbound_cpumask 应用新掩码。
 // 名称：wq_unbound_cpumask_store
 // 地址：0xc042dc0c
 // 组件：Linux

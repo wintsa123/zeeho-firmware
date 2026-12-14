@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：BPF 辅助函数 bpf_skb_vlan_pop：检查/更新校验和，调用 skb_vlan_pop 弹出 VLAN 标签并再次修正校验和，返回操作结果。
 // 名称：bpf_skb_vlan_pop
 // 地址：0xc0637b60
 // 组件：Linux

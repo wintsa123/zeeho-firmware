@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 170 · 未确认 108 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 170 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libz.so.1.2.8`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · adler32\_combine、get\_crc\_table、crc32\_combine。以下功能依据静态注释推断。
+共享库 · adler32、adler32\_combine64、crc32。以下功能依据静态注释推断。
 
-- [0x11de2](functions/0x11de2.c) 将调用转交给 FUN\_00011b38，不传入参数。
-- [0x11ed0](functions/0x11ed0.c) 读取 crc\_table。
-- [0x1216c](functions/0x1216c.c) 将调用转交给 FUN\_00011e22，不传入参数。
+- [0x11bb4](functions/0x11bb4.c) 实现 adler32：处理相关业务逻辑；调用 FUN\_0001864c，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x11de6](functions/0x11de6.c) 实现 adler32\_combine64：处理相关业务逻辑；调用 FUN\_00018918、FUN\_0001864c，根据条件分支处理，返回处理结果。
+- [0x11edc](functions/0x11edc.c) 实现 crc32：处理相关业务逻辑；操作全局量 LAB\_00011f46、DAT\_00018ae0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x11de2](functions/0x11de2.c) → [0x11b38](functions/0x11b38.c) · [0x1216c](functions/0x1216c.c) → [0x11e22](functions/0x11e22.c) · [0x11810](functions/0x11810.c) → [0x11a70](functions/0x11a70.c) · [0x11af4](functions/0x11af4.c) → [0x11a94](functions/0x11a94.c) · [0x11b38](functions/0x11b38.c) → [0x18918](functions/0x18918.c)
+[0x11bb4](functions/0x11bb4.c) → [0x1864c](functions/0x1864c.c) · [0x11de6](functions/0x11de6.c) → [0x18918](functions/0x18918.c) · [0x11de6](functions/0x11de6.c) → [0x1864c](functions/0x1864c.c) · [0x11810](functions/0x11810.c) → [0x11a70](functions/0x11a70.c) · [0x11af4](functions/0x11af4.c) → [0x11a94](functions/0x11a94.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、DataSynchronizationBarrier 的调用。
+// 功能：USB 端点 1 的中断/传输处理：获取控制器锁后根据端点状态处理 IN/OUT 传输完成、数据拷贝与状态切换，调用 sp_udc_done 报告请求并处理长短包。
 // 名称：ep1_handle
 // 地址：0xc05d4454
 // 组件：Linux

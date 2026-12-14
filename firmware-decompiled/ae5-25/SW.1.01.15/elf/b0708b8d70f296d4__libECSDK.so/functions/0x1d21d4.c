@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_DigestUpdate：设置、写入或发送数据；使用常量 0x001d21d6，返回处理结果。
 // 名称：EVP_DigestUpdate
 // 地址：0x1d21d4
 // 组件：libECSDK.so

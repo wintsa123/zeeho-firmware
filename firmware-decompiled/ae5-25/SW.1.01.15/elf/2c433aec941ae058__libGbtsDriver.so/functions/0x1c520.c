@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、get_enc_pwdtype 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、driver_get_log_level、fprintf、get_enc_pwdtype、usleep，使用字符串 "[GOC-D] %s%s"，并访问全局量 LAB_0001c668，根据条件分支处理。
 // 名称：FUN_0001c520
 // 地址：0x1c520
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror、std::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strerror、std::string::string，返回处理结果。
 // 名称：FUN_41c9ac5c
 // 地址：0x41c9ac5c
 // 组件：libstdc++.so.6.0.28

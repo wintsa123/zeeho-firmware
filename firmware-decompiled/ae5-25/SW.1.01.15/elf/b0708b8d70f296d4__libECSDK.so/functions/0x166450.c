@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、mDNS_StartQuery_internal 的调用。
+// 功能：实现 mDNS_StartQuery：初始化、分配或创建对象并建立所需关联；调用 mDNS_Lock_、mDNS_StartQuery_internal、mDNS_Unlock_，使用字符串 "mDNS_StartQuery"，返回处理结果。
 // 名称：mDNS_StartQuery
 // 地址：0x166450
 // 组件：libECSDK.so

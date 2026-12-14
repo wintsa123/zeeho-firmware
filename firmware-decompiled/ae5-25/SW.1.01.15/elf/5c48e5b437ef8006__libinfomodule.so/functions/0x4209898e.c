@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::QStringList_contains、append 的调用。
+// 功能：登记已就绪模块：若列表不含该模块名则追加。
 // 名称：moduleAlready
 // 地址：0x4209898e
 // 组件：libinfomodule.so

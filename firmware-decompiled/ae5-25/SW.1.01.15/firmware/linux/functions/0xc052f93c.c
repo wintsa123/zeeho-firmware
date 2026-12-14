@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_stack 的调用。
+// 功能：初始化 kobject：设置 ktype、kref=1、entry 链表并检查参数
 // 名称：kobject_init
 // 地址：0xc052f93c
 // 组件：Linux

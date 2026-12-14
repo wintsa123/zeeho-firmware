@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_free、direct_messages_error 的调用。
+// 功能：实现 direct_modules_unregister：清理、释放相关资源或注销对象；调用 FUN_00019d70、direct_free、direct_messages_error，使用字符串 "Direct/Modules: Unregister failed, could not …"，根据条件分支处理，读写参数对象字段。
 // 名称：direct_modules_unregister
 // 地址：0x19f68
 // 组件：libdirect-1.6.so.0.3.0

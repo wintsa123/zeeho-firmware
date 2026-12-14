@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 fill_txdesc_check_sum_8821c：检查条件或比较数据并返回判断结果；使用字符串 "[ERR]null pointer "，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fill_txdesc_check_sum_8821c
 // 地址：0xc7f30
 // 组件：8821cs.ko

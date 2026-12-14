@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::internalUndo、QWidgetLineControl::finishChange 的调用。
+// 功能：实现 undo：处理相关业务逻辑；调用 QLineEdit::undo、FUN_418e0a02、QWidgetLineControl::internalUndo、QWidgetLineControl::finishChange，返回处理结果。
 // 名称：undo
 // 地址：0x418e2232
 // 组件：libQt5Widgets.so.5.3.2

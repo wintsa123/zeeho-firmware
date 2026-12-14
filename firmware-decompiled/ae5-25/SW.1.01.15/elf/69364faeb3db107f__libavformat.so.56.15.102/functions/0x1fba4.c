@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、VectorAdd 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcmp、FUN_0001f860、VectorAdd、builtin_strncpy、FUN_0001f6d0，使用字符串 "rela"，并访问全局量 DAT_000c8d98，根据条件分支处理。
 // 名称：FUN_0001fba4
 // 地址：0x1fba4
 // 组件：libavformat.so.56.15.102

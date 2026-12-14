@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<token_pair>>::destroy：调用 assign 分配器的 destroy 析构单个 token_pair。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>,aws_cognito_identity_provider_token_pair>
 // 地址：0x3f0664
 // 组件：libaws-cpp-sdk-core.so

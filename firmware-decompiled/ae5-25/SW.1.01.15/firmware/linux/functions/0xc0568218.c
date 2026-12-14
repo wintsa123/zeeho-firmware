@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、CARRY4 的调用。
+// 功能：/dev/mem 的 llseek：持锁校验物理地址范围并更新文件位置。
 // 名称：memory_lseek
 // 地址：0xc0568218
 // 组件：Linux

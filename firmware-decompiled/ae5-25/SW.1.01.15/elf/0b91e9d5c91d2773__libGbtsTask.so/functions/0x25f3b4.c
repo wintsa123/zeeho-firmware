@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_bd_addr、__android_log_print 的调用。
+// 功能：实现 dm_acl_switch_role：处理相关业务逻辑；调用 dm_acl_find_by_bd_addr、ap_is_log_enable、get_log_level、__android_log_print、dm_acl_set_active_mode，使用字符串 "%s flag:0x%x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：dm_acl_switch_role
 // 地址：0x25f3b4
 // 组件：libGbtsTask.so

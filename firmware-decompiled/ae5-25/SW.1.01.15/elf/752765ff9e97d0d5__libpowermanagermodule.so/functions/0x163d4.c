@@ -1,4 +1,4 @@
-// 功能：功能未能确认；电源管理 offStateExit 中可见停止定时器。
+// 功能：PowerManagerModule::offStateExit 关机状态退出处理：打印日志，停止关机定时器 this+0x30，并把上一状态字段 this+0x48 置 2。
 // 名称：offStateExit
 // 地址：0x163d4
 // 组件：libpowermanagermodule.so

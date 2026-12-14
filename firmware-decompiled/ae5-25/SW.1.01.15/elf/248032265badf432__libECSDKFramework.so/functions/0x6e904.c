@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、addError 的调用。
+// 功能：解析 JSON 字符串中的 \uXXXX 转义：从输入读取并校验 4 位十六进制数字，成功时把码点写入出参并前进输入指针，字符不足或非法时报错并返回 0。
 // 名称：decodeUnicodeEscapeSequence
 // 地址：0x6e904
 // 组件：libECSDKFramework.so

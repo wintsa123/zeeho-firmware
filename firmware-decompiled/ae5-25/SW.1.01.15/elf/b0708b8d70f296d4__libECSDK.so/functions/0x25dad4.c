@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__facet_shims::__messages_get<char>、std::__throw_logic_error、FUN_0025d904，使用字符串 "uninitialized __any_string"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0025dad4
 // 地址：0x25dad4
 // 组件：libECSDK.so

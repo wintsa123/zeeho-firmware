@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_get_pg_ant_num、rtw_btcoex_get_pg_single_ant_path 的调用。
+// 功能：实现 EXhalbtcoutsrc_AntInfoSetting：处理相关业务逻辑；调用 rtw_btcoex_get_pg_ant_num、rtw_btcoex_get_pg_single_ant_path、rtw_btcoex_is_tfbga_package_type、rtw_btcoex_get_pg_rfe_type、rtw_btcoex_get_ant_div_cfg，根据条件分支处理。
 // 名称：EXhalbtcoutsrc_AntInfoSetting
 // 地址：0xab0aa
 // 组件：8821cs.ko

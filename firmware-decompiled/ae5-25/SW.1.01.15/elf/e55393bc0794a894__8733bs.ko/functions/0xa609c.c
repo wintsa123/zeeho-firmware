@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_thermal_trim_offset、phydm_get_power_trim_offset 的调用。
+// 功能：实现 rtw_phydm_read_efuse：查询、读取或获取所需数据；调用 phydm_get_thermal_trim_offset、phydm_get_power_trim_offset，读写参数对象字段。
 // 名称：rtw_phydm_read_efuse
 // 地址：0xa609c
 // 组件：8733bs.ko

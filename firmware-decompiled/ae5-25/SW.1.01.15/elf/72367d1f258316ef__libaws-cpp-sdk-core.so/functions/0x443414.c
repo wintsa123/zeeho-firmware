@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码 WINDOW_UPDATE：拒绝零增量（PROTOCOL_ERROR），调用流窗口调整函数累加对端窗口，溢出时返回流控错误并重置流
 // 名称：aws_h2_stream_on_decoder_window_update
 // 地址：0x443414
 // 组件：libaws-cpp-sdk-core.so

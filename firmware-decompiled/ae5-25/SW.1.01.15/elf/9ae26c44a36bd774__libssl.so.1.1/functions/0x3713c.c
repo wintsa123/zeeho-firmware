@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_client_hello_get0_random：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x5b0，返回处理结果。
 // 名称：SSL_client_hello_get0_random
 // 地址：0x3713c
 // 组件：libssl.so.1.1

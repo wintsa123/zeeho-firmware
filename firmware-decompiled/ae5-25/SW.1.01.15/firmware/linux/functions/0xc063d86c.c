@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：计算设备发送队列的 trans_start：遍历所有 tx_queue，按 jiffies 有符号比较取最晚的 trans_start 时间戳（跳过为 0 的项）并返回。
 // 名称：dev_trans_start
 // 地址：0xc063d86c
 // 组件：Linux

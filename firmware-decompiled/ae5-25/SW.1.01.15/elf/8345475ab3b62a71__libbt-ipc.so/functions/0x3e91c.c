@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：LE 特征值发现指示：把服务/特征参数整理为嵌套 GATT 数据库元素结构，经 mBTGattCbk 事件类型 4 上报 EVENT_GATT_SERVICE_IND。
 // 名称：AT_INDICATE_LE_CHARACTERISTIC
 // 地址：0x3e91c
 // 组件：libbt-ipc.so

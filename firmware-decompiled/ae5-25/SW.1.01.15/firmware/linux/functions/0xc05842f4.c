@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var、device_get_devnode 的调用。
+// 功能：生成设备 uevent 环境变量：填充 MAJOR/MINOR/DEVNAME/DEVMODE/DEVTYPE/DRIVER 并调用 type/bus/class 的 uevent 回调。
 // 名称：dev_uevent
 // 地址：0xc05842f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fib_get_table 的调用。
+// 功能：在main表查询IPv4地址类型（RTN_LOCAL/RTN_BROADCAST/RTN_UNICAST等），供路由与绑定判断。
 // 名称：inet_addr_type
 // 地址：0xc067d0f0
 // 组件：Linux

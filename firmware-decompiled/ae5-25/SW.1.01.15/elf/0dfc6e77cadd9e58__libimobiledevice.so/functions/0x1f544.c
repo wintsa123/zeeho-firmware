@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 lockdownd_goodbye：处理相关业务逻辑；调用 plist_new_dict、FUN_0001e19c、plist_new_string、plist_dict_set_item、debug_info_real，使用字符串 "Goodbye"，根据条件分支处理，读写参数对象字段。
 // 名称：lockdownd_goodbye
 // 地址：0x1f544
 // 组件：libimobiledevice.so

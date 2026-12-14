@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、driver_get_time_s 的调用。
+// 功能：实现 thunk_FUN_0001923a：处理相关业务逻辑；调用 block、driver_get_module、driver_get_time_s、get_enc_pwdtype、Pwd_flag_inter，使用字符串 "[GOC-E] goodcom check fail over.%s"，并访问全局量 DAT_0013145c，根据条件分支处理。
 // 名称：thunk_FUN_0001923a
 // 地址：0x1919c
 // 组件：libGbtsDriver.so

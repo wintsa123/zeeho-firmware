@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归删除 map<string,Aws::Config::Profile> 红黑树的所有节点：先处理右子树再处理左子树，最后调用 _M_drop_node 释放节点。
 // 名称：_M_erase
 // 地址：0x3bdb5e
 // 组件：libaws-cpp-sdk-core.so

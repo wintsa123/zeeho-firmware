@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 fb_cmap 动态分配的色表：依次 kfree red(+8)、green(+0xc)、blue(+0x10)、transp(+0x14) 四个数组，随后将这些指针清零并把颜色项数 len(+4) 置 0。
 // 名称：fb_dealloc_cmap
 // 地址：0xc054b498
 // 组件：Linux

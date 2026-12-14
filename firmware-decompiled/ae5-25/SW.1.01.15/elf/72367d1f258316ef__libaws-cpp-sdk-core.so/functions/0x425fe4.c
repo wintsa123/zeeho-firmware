@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：增加连接管理器内部引用计数：对指定类型计数槽累加 n，并对 manager 引用计数循环 acquire n 次。
 // 名称：FUN_00425fe4
 // 地址：0x425fe4
 // 组件：libaws-cpp-sdk-core.so

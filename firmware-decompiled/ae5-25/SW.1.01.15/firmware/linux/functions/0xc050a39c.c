@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sha1_generic_block_fn 的调用。
+// 功能：SHA-1 收尾：追加 0x80 与 64 位位长度，调用块处理函数并输出 20 字节摘要。
 // 名称：sha1_final
 // 地址：0xc050a39c
 // 组件：Linux

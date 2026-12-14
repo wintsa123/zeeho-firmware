@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now、Utils::DateTime::Millis 的调用。
+// 功能：AWSCredentialsProvider 基类虚函数的默认空实现，不执行任何凭据重载；具体提供者覆盖它以实现各自的凭据刷新逻辑。
 // 名称：Reload
 // 地址：0x36b3a4
 // 组件：libaws-cpp-sdk-core.so

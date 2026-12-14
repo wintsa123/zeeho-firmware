@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 lockdownd_strerror：处理相关业务逻辑；使用字符串 "Unknown Error"，并访问全局量 DAT_00038d54，按多分支选择处理路径，包含循环遍历。
 // 名称：lockdownd_strerror
 // 地址：0x1a314
 // 组件：libimobiledevice-1.0.so.6.0.1

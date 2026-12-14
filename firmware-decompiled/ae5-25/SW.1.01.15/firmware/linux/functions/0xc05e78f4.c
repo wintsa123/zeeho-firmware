@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：evdev poll：设备已注销返回 POLLERR|POLLHUP，客户端缓冲可写返回 POLLOUT，有事件待读时返回 POLLIN|POLLRDNORM。
 // 名称：evdev_poll
 // 地址：0xc05e78f4
 // 组件：Linux

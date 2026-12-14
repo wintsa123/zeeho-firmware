@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TXTRecordRemoveValue、memcpy 的调用。
+// 功能：实现 TXTRecordSetValue：设置、写入或发送数据；调用 TXTRecordRemoveValue、malloc、memcpy、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：TXTRecordSetValue
 // 地址：0x11250
 // 组件：libdns_sd.so.1

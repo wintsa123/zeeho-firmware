@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：创建邻居项：校验地址长度和表参数，计算哈希并查找已有项；不存在时分配 neighbour 并调用表的 constructor 初始化，设置状态/定时器/parms 引用后加入哈希链，失败时回滚并返回错误指针。
 // 名称：__neigh_create
 // 地址：0xc0630600
 // 组件：Linux

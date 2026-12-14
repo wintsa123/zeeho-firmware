@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__local_bh_enable_ip 的调用。
+// 功能：初始化 dst 结构：绑定协议操作表与设备（递增设备引用）、设置初始引用计数和过期标志、安装默认 input/output 回调，清零路由缓存/时间戳等字段。
 // 名称：dst_init
 // 地址：0xc062e8dc
 // 组件：Linux

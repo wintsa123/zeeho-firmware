@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OssObjectRequest::specialHeaders_abi_cxx11_、std::__cxx11::string::string 的调用。
+// 功能：实现 specialHeaders[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::UploadPartCopyRequest::specialHeaders_abi_cxx11_、OssObjectRequest::specialHeaders_abi_cxx11_、std::__cxx11::string::string、std::__cxx11::string::append、FUN_0022949c，使用字符串 "x-oss-copy-source"，根据条件分支处…
 // 名称：specialHeaders[abi:cxx11]
 // 地址：0x211950
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<AlibabaCloud::OSS::HttpResponse,std::allocator<AlibabaCloud::OSS::HttpResponse>,s…：初始化、分配或创建对象并建立所需关联；调用 std::shared_ptr<AlibabaCloud::OSS::HttpRequest> const&>、std::shared_ptr<AlibabaCloud::OSS::HttpRequest>const&>。
 // 名称：allocate_shared<AlibabaCloud::OSS::HttpResponse,std::allocator<AlibabaCloud::OSS::HttpResponse>,std::shared_ptr<AlibabaCloud::OSS::HttpRequest>const&>
 // 地址：0x1d7226
 // 组件：libalibabacloud-oss-cpp-sdk.so

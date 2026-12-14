@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedSignature 的调用。
+// 功能：实现 indexOfMethod：处理相关业务逻辑；调用 QMetaObjectBuilder::indexOfMethod、QMetaObject::normalizedSignature、FUN_415a7e74、FUN_415a8960、FUN_414d7b48，操作全局量 LAB_415a6222，根据条件分支处理，包含循环遍历。
 // 名称：indexOfMethod
 // 地址：0x415a61e6
 // 组件：libQt5Core.so.5.3.2

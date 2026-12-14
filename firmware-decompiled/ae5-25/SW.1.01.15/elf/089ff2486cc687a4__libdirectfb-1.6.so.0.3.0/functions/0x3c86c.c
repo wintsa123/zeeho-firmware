@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_is_master、dfb_gfxcard_fillspans 的调用。
+// 功能：实现 CoreGraphicsStateClient_FillSpans：处理相关业务逻辑；调用 dfb_core_is_master、dfb_gfxcard_fillspans、CoreGraphicsStateClient_Update、DirectFB::IGraphicsState_Real::FillSpans、DirectFB::IGraphicsState_Requestor::FillSpans，操作全局量 PTR_SetDrawingFlags_000bd780、PTR_SetDrawing…
 // 名称：CoreGraphicsStateClient_FillSpans
 // 地址：0x3c86c
 // 组件：libdirectfb-1.6.so.0.3.0

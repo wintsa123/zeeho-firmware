@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_gate_vma、vma_merge 的调用。
+// 功能：实施单个 VMA 的锁定状态变更：合并/拆分相邻 VMA，若去除 VM_LOCKED 则递减 mm->locked_vm 并 munlock_vma_pages_range，若加锁则累加 locked_vm 并设置 vm_flags，失败回退。
 // 名称：mlock_fixup
 // 地址：0xc047d5e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、pow 的调用。
+// 功能：实现 xmlXPathStringEvalNumber：处理相关业务逻辑；调用 VectorSignedToFloat、pow，操作全局量 LAB_0005e5d8、LAB_0005e5f0，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathStringEvalNumber
 // 地址：0x5e5b2
 // 组件：libxml2.so.2.7.8

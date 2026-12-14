@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的变更路径（fuse_change_attributes），调用 fuse_change_attributes_common、truncate_pagecache、invalidate_inode_pages2。
+// 功能：FUSE inode 属性更新入口：版本旧于当前属性则忽略，否则调用公共属性更新函数；对普通文件处理大小变化、截断超长页缓存并更新时间、清除 ACL 缓存和失效页。
 // 名称：fuse_change_attributes
 // 地址：0xc04e7994
 // 组件：Linux

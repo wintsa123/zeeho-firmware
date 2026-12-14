@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：调度 future 完成回调：按注册类型直接调用或投递事件循环/通道任务
 // 名称：FUN_0045a672
 // 地址：0x45a672
 // 组件：libaws-cpp-sdk-core.so

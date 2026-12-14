@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_io_list_move_locked 的调用。
+// 功能：将 inode 重新放到 wb 脏链表尾部：若 wb 的对应链表为空则直接调用 inode_io_list_move_locked 移入；否则比较 inode->dirtied_when(0x70) 与链表尾项的 dirtied_when，若 inode 更早则把其 dirtied_when 刷新为时间基准 0xffff8ad0，再移入 wb 链表尾。
 // 名称：redirty_tail
 // 地址：0xc04ab0fc
 // 组件：Linux

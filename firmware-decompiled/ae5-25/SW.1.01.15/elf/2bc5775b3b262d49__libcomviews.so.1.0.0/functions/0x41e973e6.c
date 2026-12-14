@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、data 的调用。
+// 功能：刷新音频流类型音量列表：对已创建的 ComListView 更新模型数据并重绘全部条目。
 // 名称：refreshStreamTypeVolumes
 // 地址：0x41e973e6
 // 组件：libcomviews.so.1.0.0

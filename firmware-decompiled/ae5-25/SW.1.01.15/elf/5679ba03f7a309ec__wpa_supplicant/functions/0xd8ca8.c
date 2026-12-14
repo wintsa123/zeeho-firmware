@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000d8aa4、FUN_000d8404、nla_nest_start、nla_put、nla_nest_end，使用字符串 "macsec_linux: %s: failed to communicate: %d (…"，并访问全局量 LAB_000d8cd0，根据条件分支处理。
 // 名称：FUN_000d8ca8
 // 地址：0xd8ca8
 // 组件：wpa_supplicant

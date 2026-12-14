@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 krealloc 的调用。
+// 功能：按需扩容会话的 scatterlist 与页指针数组：容量不足时按倍数增长，分别 krealloc 页数组和 sg 数组，成功更新容量字段，分配失败返回 -ENOMEM。
 // 名称：adjust_sg_array
 // 地址：0xc051678c
 // 组件：Linux

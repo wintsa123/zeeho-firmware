@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(iVar1 + 4) 分派处理分支。
+// 功能：实现 xmlXPathNextChild：处理相关业务逻辑；按多分支选择处理路径，读写参数对象字段，使用常量 0xfffffffb，返回处理结果。
 // 名称：xmlXPathNextChild
 // 地址：0x66f74
 // 组件：libxml2.so.2.9.4

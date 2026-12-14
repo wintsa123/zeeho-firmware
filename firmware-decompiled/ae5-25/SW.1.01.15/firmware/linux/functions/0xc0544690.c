@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put、__memzero 的调用。
+// 功能：在 skb 尾部预留不带属性头的 netlink 数据区：调用 skb_put 并清零，返回数据指针。
 // 名称：__nla_reserve_nohdr
 // 地址：0xc0544690
 // 组件：Linux

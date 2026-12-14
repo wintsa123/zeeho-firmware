@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_netdev_mqs、register_netdev 的调用。
+// 功能：为网络命名空间初始化 SIT 隧道：初始化每 netns 的隧道参数，分配并注册 sit0 网络设备、设置隧道协议与标志，失败时释放设备。
 // 名称：sit_init_net
 // 地址：0xc07f3004
 // 组件：Linux

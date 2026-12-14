@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_enum_to_chroma_pos 的调用。
+// 功能：实现 avcodec_chroma_pos_to_enum：处理相关业务逻辑；调用 avcodec_enum_to_chroma_pos，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：avcodec_chroma_pos_to_enum
 // 地址：0x33fdf8
 // 组件：libavcodec.so.56.13.100

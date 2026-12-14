@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 + 4。
+// 功能：实现 curl_easy_option_next：处理相关业务逻辑；操作全局量 DAT_00075884，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_easy_option_next
 // 地址：0x24bac
 // 组件：libcurl.so

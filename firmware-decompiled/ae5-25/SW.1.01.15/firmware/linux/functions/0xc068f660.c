@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_state_lookup_byaddr、__xfrm_state_lookup 的调用。
+// 功能：更新已有 SA：按地址/SPI 查找旧状态，校验可替换性后原子替换并释放旧状态。
 // 名称：xfrm_state_update
 // 地址：0xc068f660
 // 组件：Linux

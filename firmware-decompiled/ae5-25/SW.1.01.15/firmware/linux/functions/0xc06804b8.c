@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_child、update_children 的调用。
+// 功能：用新节点替换旧trie节点：更新父节点child指针并交换suffix，递归更新子节点，然后tnode_free释放旧节点；必要时先resize。
 // 名称：replace
 // 地址：0xc06804b8
 // 组件：Linux

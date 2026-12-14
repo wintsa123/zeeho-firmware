@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_right_trim_pred、aws_logger_get 的调用。
+// 功能：分派解析一行配置文本：识别注释、空行、段头、属性或续行并交给对应解析器；入参 param_1、param_2，返回无返回值。
 // 名称：FUN_0054b924
 // 地址：0x54b924
 // 组件：libaws-cpp-sdk-core.so

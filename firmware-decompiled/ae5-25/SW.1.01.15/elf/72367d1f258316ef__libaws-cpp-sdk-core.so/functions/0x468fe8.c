@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_thread_is_callers_thread 的调用。
+// 功能：在通道线程启动客户端 TLS 协商任务
 // 名称：aws_tls_client_handler_start_negotiation
 // 地址：0x468fe8
 // 组件：libaws-cpp-sdk-core.so

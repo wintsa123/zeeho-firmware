@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_service 的调用。
+// 功能：实现 dm_sm_pair_at_link_setup：处理相关业务逻辑；调用 find_service、__stack_chk_fail，操作全局量 DAT_0047f392、DAT_0047f396，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_pair_at_link_setup
 // 地址：0x265930
 // 组件：libGbtsTask.so

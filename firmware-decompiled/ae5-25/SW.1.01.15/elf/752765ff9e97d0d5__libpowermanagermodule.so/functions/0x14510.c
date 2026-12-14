@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：spappframework::ModuleProperty 的 QSharedPointer 删除器：析构 +0xc 与 +4 两个 QSharedPointer<QStringList>、+0 的 QString，再释放 0x18 字节对象。
 // 名称：deleter
 // 地址：0x14510
 // 组件：libpowermanagermodule.so

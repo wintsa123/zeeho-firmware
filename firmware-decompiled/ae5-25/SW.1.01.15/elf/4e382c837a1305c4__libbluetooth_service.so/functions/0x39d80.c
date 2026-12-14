@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_getRemoteDevicesNum 的调用。
+// 功能：实现 btSrv_getRemoteDevicesNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv_getRemoteDevicesNum、__android_log_print、BTSrv_getRemoteDevicesNum，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_getRemoteDevicesNum
 // 地址：0x39d80
 // 组件：libbluetooth_service.so

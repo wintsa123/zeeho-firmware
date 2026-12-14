@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getname_flags、filename_parentat 的调用。
+// 功能：rmdir(2) 系统调用实现：getname_flags 复制路径，filename_parentat 取父目录，mnt_want_write 与 down_write 锁目录，__lookup_hash 找目标，确认是目录后调用 vfs_rmdir，最后统一释放锁/写标志、dput/putname。
 // 名称：do_rmdir
 // 地址：0xc049c184
 // 组件：Linux

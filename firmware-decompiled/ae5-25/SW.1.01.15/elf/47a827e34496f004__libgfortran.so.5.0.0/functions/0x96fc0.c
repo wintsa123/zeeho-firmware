@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error 的调用。
+// 功能：实现 _gfortran_st_read：查询、读取或获取所需数据；调用 block、FUN_00091a8c、memset、FUN_00097ea4、_gfortran_generate_error，使用字符串 "Unit number is negative and unit was not alre…"，并访问全局量 DAT_000c49b8，根据条件分支处理。
 // 名称：_gfortran_st_read
 // 地址：0x96fc0
 // 组件：libgfortran.so.5.0.0

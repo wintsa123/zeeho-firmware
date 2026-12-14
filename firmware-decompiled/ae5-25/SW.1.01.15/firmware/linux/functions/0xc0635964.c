@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock、kfree_skb 的调用。
+// 功能：释放 RTNL 锁并处理延迟 skb：取出全局延迟链表（_DAT_c084c0f8）并清零，mutex_unlock 后逐个 kfree_skb 并调用 _cond_resched。
 // 名称：__rtnl_unlock
 // 地址：0xc0635964
 // 组件：Linux

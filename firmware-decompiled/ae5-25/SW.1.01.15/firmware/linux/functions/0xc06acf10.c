@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、udp_v6_flush_pending_frames 的调用。
+// 功能：销毁 UDPv6 socket：持锁刷新待发帧，再调用 inet6_destroy_sock 清理 IPv6 socket 资源。
 // 名称：udpv6_destroy_sock
 // 地址：0xc06acf10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListModel::DeviceListModel、ItemStyle::ItemStyle 的调用。
+// 功能：蓝牙电话页初始化列表模型：创建 DeviceListModel 与各项标题样式（箭头/开关/状态/删除），加入初始项并配置设备数据。
 // 名称：InitListModel
 // 地址：0x151328
 // 组件：libdashclustoractivity.so

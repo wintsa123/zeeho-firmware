@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、inet6_add_protocol 的调用。
+// 功能：注册 ICMPv6 协议：注册 pernet 子系统、登记 IP 协议号 0x3a 并设置 ICMP 发送函数，失败时逐级回滚。
 // 名称：icmpv6_init
 // 地址：0xc07f29aa
 // 组件：Linux

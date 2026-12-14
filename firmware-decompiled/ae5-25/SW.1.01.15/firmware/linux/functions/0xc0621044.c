@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait、release_sock 的调用。
+// 功能：关闭流程中等待 socket 完成：在 sk_sleep 上等待直到 SOCK_DEAD 或状态位满足，按 timeout 循环调度并释放/重获 socket 锁。
 // 名称：sk_stream_wait_close
 // 地址：0xc0621044
 // 组件：Linux

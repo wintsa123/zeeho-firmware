@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsString、cJSON_GetStringValue 的调用。
+// 功能：读取 JSON 节点的字符串值：确认节点为字符串类型否则上报错误0x22，取 C 字符串并转换为字节游标写入输出参数。
 // 名称：aws_json_value_get_string
 // 地址：0x5681ce
 // 组件：libaws-cpp-sdk-core.so

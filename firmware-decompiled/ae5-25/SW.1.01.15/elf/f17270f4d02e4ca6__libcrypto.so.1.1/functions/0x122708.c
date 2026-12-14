@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OCSP_SIGNATURE_new、OPENSSL_sk_new_null 的调用。
+// 功能：实现 OCSP_request_add1_cert：设置、写入或发送数据；调用 OCSP_SIGNATURE_new、OPENSSL_sk_new_null、OPENSSL_sk_push、X509_up_ref，根据条件分支处理，返回处理结果。
 // 名称：OCSP_request_add1_cert
 // 地址：0x122708
 // 组件：libcrypto.so.1.1

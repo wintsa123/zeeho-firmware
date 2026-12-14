@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateLabel、VectorSignedToFloat 的调用。
+// 功能：SetupBongiovi::volumeChange：音量值变化时更新标签、调用 AudioControl::setDpsUserGain 设置 DPS 增益并保存设置项 setupDpsUserGain。
 // 名称：volumeChange
 // 地址：0x91104
 // 组件：libsetupviews.so.1.0.0

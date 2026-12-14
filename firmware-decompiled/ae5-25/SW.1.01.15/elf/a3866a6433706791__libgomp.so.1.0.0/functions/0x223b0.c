@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_taskgroup_start 的调用。
+// 功能：实现 GOMP_taskgroup_reduction_register：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、FUN_0001f3a0、GOMP_taskgroup_start、FUN_00019dd8、memset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GOMP_taskgroup_reduction_register
 // 地址：0x223b0
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、ptrace_may_access 的调用。
+// 功能：跟随 /proc/pid/ns/<类型> 符号链接：从 inode 扩展区取命名空间操作表和 pid，get_pid_task 获取 task 并做 ptrace_may_access(9) 检查，调用 ns_get_path 生成对应 namespace 的路径（struct path），成功后 nd_jump_link 跳转到该路径；失败返回 -EACCES 等错误，最后释放 task。
 // 名称：proc_ns_get_link
 // 地址：0xc04c9f08
 // 组件：Linux

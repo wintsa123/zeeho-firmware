@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_page_frag_refill、mmiocpy 的调用。
+// 功能：splice 的页段处理：把 skb 线性区或分片中的一段映射成 pipe buffer 描述（页、偏移、长度），处理跨页与用户页。
 // 名称：__splice_segment.part.0
 // 地址：0xc061d560
 // 组件：Linux

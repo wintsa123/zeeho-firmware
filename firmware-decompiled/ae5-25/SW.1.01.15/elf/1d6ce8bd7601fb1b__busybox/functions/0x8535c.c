@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、software_interrupt 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000852c0、DataMemoryBarrier、software_interrupt、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00085462、DAT_000a0344，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0008535c
 // 地址：0x8535c
 // 组件：busybox

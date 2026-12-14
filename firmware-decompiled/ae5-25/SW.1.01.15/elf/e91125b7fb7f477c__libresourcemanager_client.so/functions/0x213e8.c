@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 state：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::state、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、std::__cxx11::string::string，使用字符串 "state"，根据条件分支处理，包含循环遍历。
 // 名称：state
 // 地址：0x213e8
 // 组件：libresourcemanager_client.so

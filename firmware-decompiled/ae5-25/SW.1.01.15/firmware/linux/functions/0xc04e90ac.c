@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_want_write、down_write 的调用。
+// 功能：准备 overlay work 目录：获取 upper 挂载写权限并持目录写锁，查找或创建名为 work 的目录，移除继承的 POSIX ACL xattr 并设置 0o4000 等属性，处理已存在目录的校验与清理，失败时释放锁与写引用。
 // 名称：ovl_workdir_create
 // 地址：0xc04e90ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理优先队列容器数组列表：验证结构后释放 data 并清零 20 字节列表结构
 // 名称：FUN_00578d9a
 // 地址：0x578d9a
 // 组件：libaws-cpp-sdk-core.so

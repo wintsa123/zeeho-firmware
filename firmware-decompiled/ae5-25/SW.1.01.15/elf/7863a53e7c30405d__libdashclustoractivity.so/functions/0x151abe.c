@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<_BtBondedDeviceInfo>::detach_helper：detach 后 node_copy 复制完整节点区间，并释放旧共享数据。
 // 名称：detach_helper
 // 地址：0x151abe
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_free_packet、av_init_packet 的调用。
+// 功能：实现 avcodec_encode_audio2：转换、编码或序列化数据；调用 av_free_packet、av_init_packet、av_sample_fmt_is_planar、av_log、av_frame_alloc，使用字符串 "Encoding to a planar sample format, with more…"，并访问全局量 LAB_00340dee，根据条件分支处理。
 // 名称：avcodec_encode_audio2
 // 地址：0x340db8
 // 组件：libavcodec.so.56.13.100

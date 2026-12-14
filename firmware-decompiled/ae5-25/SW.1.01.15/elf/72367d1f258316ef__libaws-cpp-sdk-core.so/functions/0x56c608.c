@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_backtrace、aws_backtrace_symbols 的调用。
+// 功能：向 FILE 输出当前栈信息：若提供信号信息则打印信号编号、errno，对 SIGSEGV 额外打印故障地址；采集最多 128 帧并打印带分隔线的 Stack trace 标题，跳过首帧逐行输出符号，无法解析符号时写错误提示，最后释放符号数组。
 // 名称：aws_backtrace_print
 // 地址：0x56c608
 // 组件：libaws-cpp-sdk-core.so

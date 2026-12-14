@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::invalidateBuffer、QWidgetPrivate::deactivateWidgetCleanup 的调用。
+// 功能：实现 destroy：清理、释放相关资源或注销对象；调用 QWidget::destroy、FUN_41876b0e、QWidgetPrivate::invalidateBuffer、QWidgetPrivate::deactivateWidgetCleanup、QApplicationPrivate::closePopup，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：destroy
 // 地址：0x41893418
 // 组件：libQt5Widgets.so.5.3.2

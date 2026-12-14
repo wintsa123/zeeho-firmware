@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 driver_version：处理相关业务逻辑；使用字符串 "D4.7N"，返回处理结果。
 // 名称：driver_version
 // 地址：0x229ec
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、ERR_put_error 的调用。
+// 功能：实现 PKCS5_PBE_keyivgen：处理相关业务逻辑；调用 EVP_MD_CTX_init、ERR_put_error、d2i_PBEPARAM、ASN1_INTEGER_get、strlen，使用字符串 "p5_crpt.c"，并访问全局量 LAB_001d4a76，根据条件分支处理。
 // 名称：PKCS5_PBE_keyivgen
 // 地址：0x1d49e4
 // 组件：libECSDK.so

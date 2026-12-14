@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_alloc 的调用。
+// 功能：由传统 9 位权限 mode 生成最小 3 条目 ACL：posix_acl_alloc(3) 分配（失败返回 -ENOMEM）；依次填 USER_OBJ(1) perm=(mode&0x1ff)>>6、GROUP_OBJ(4) perm=(mode&0x3f)>>3、OTHER(0x20) perm=mode&7；返回 ACL 指针
 // 名称：posix_acl_from_mode
 // 地址：0xc04c1d40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：MQRspec_clearCache：释放 4 个 Micro QR 基础帧缓存指针并清零。
 // 名称：MQRspec_clearCache
 // 地址：0x17a098
 // 组件：libdashclustoractivity.so

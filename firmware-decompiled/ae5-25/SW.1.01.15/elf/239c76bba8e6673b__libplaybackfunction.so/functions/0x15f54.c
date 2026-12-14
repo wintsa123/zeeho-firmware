@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_Stop 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 playback::PePlayer::stop、LogPrint、PE_Stop、PE_WaitPEAVDIdle、PE_FILE_CloseFile，使用字符串 "<0>[xxxxxxxxxx][%s %s %s %d]"，并访问全局量 LAB_00015fc6，根据条件分支处理。
 // 名称：stop
 // 地址：0x15f54
 // 组件：libplaybackfunction.so

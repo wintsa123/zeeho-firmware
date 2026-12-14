@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CharReaderBuilder::CharReaderBuilder、parseFromStream 的调用。
+// 功能：Json::operator>>(istream&, Value&)：用 CharReaderBuilder 的 parseFromStream 解析输入流到 Value，失败时以错误消息抛出 RuntimeError，成功返回输入流引用。
 // 名称：operator>>
 // 地址：0x71e78
 // 组件：libECSDKFramework.so

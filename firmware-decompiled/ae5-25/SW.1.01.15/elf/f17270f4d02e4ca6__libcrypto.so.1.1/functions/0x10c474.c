@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c 处的操作。
+// 功能：实现 EVP_MD_meth_set_copy：复制、移动或整理数据；读写参数对象字段，返回处理结果。
 // 名称：EVP_MD_meth_set_copy
 // 地址：0x10c474
 // 组件：libcrypto.so.1.1

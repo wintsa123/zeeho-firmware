@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、_rtw_memcmp 的调用。
+// 功能：实现 sta2sta_data_frame：处理相关业务逻辑；调用 _rtw_memcpy、_rtw_memcmp、rtw_get_stainfo，操作全局量 DAT_0011a27c，根据条件分支处理，读写参数对象字段。
 // 名称：sta2sta_data_frame
 // 地址：0x4aaf0
 // 组件：8821cs.ko

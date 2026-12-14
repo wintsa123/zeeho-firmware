@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_action_type、kobject_uevent 的调用。
+// 功能：处理设备的 uevent 属性写入：解析动作字符串，合法时向该设备发送 uevent。
 // 名称：uevent_store
 // 地址：0xc0584b28
 // 组件：Linux

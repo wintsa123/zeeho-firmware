@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、setVisibleSenceItem 的调用。
+// 功能：platformtheme::PgearUiSheet：复制 this+0x7c 与 this+0xd4 的图形项共享指针并调用 setVisibleSenceItem 显示场景项，随后设置坐标 (584,0) 和 (648,5)。
 // 名称：PgearUiSheet
 // 地址：0xd0c44
 // 组件：libdashclustoractivity.so

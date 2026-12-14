@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_verify_obj_part_0 的调用。
+// 功能：遍历设备按类型分桶的对象链表（dev+0x16c 起），对每个未删除对象调用 yaffs_verify_obj.part.0 做逐对象校验。
 // 名称：yaffs_verify_objects
 // 地址：0xc04fa9c4
 // 组件：Linux

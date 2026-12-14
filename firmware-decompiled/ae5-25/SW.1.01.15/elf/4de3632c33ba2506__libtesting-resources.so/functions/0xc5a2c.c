@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：vector<EditType>::_M_default_initialize：对已分配内存调用 __uninitialized_default_n_a 默认构造 n 个 EditType 并设置 finish。
 // 名称：_M_default_initialize
 // 地址：0xc5a2c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_create 的调用。
+// 功能：由 C 字符串构造 std::string：不超过 15 字节时使用对象内 SSO 缓冲，超过时经 _M_create 分配堆存储并复制内容、末尾补 NUL。
 // 名称：FUN_00015b1c
 // 地址：0x15b1c
 // 组件：ec_manager_service

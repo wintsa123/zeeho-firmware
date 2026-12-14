@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScRemoveLastPendingMessage、CsrBtScAddPendingMessage 的调用。
+// 功能：实现 CsrBtScReplaceLastPendingMessage：输出日志或调试信息；调用 CsrBtScRemoveLastPendingMessage、__stack_chk_fail、CsrBtScAddPendingMessage，根据条件分支处理。
 // 名称：CsrBtScReplaceLastPendingMessage
 // 地址：0x18b298
 // 组件：libGbtsTask.so

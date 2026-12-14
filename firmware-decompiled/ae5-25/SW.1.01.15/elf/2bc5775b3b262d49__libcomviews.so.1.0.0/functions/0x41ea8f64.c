@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_append、__errno_location 的调用。
+// 功能：追加 ECI 头：以模式 5 写入 3 字节（4 字节缓冲）ECI 编号，编号须 <1000000。
 // 名称：QRinput_appendECIheader
 // 地址：0x41ea8f64
 // 组件：libcomviews.so.1.0.0

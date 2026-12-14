@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::verticalScrollMode、QAbstractScrollArea::verticalScrollBar 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractItemView::verticalScrollMode、QAbstractScrollArea::verticalScrollBar、QAbstractSlider::value，操作全局量 LAB_41934ec2、LAB_4192fc7a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4192fc32
 // 地址：0x4192fc32
 // 组件：libQt5Widgets.so.5.3.2

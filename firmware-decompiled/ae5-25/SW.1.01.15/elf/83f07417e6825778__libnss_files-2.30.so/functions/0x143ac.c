@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、coprocessor_movefromRt 的调用。
+// 功能：实现 _nss_files_getspent_r：处理相关业务逻辑；调用 __pthread_mutex_lock、coprocessor_movefromRt、FUN_000142c4、FUN_000141ec、__pthread_mutex_unlock，操作全局量 DAT_000271b0、DAT_000271c8，根据条件分支处理。
 // 名称：_nss_files_getspent_r
 // 地址：0x143ac
 // 组件：libnss_files-2.30.so

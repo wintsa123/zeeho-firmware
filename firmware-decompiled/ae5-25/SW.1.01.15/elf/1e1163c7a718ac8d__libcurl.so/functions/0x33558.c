@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getifaddrs、freeifaddrs 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getifaddrs、freeifaddrs、curl_strequal、inet_ntop、curl_msnprintf，使用字符串 "%s%s"，并访问全局量 LAB_0003361e，根据条件分支处理。
 // 名称：FUN_00033558
 // 地址：0x33558
 // 组件：libcurl.so

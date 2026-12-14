@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 acc_free：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、__assert_fail、free、ExclusiveAccess、hasExclusiveAccess，使用字符串 "thr && thr->dev"，并访问全局量 LAB_0002daf2，根据条件分支处理。
 // 名称：acc_free
 // 地址：0x2dab0
 // 组件：libgomp.so.1.0.0

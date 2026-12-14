@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PropertyDelegate::SetSYSPRO_NAME_AUTOLIGHT：把 QString 转 std::string 后写入 Android 风格系统属性 persist.sys.autolight，并输出调试日志。
 // 名称：SetSYSPRO_NAME_AUTOLIGHT
 // 地址：0x1176b8
 // 组件：libdashclustoractivity.so

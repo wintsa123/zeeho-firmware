@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、schedule 的调用。
+// 功能：SCSI 错误处理内核线程主循环：host 进入 recovering 时取队列命令、执行恢复流程并刷新完成队列，恢复 host 状态，可被停止。
 // 名称：scsi_error_handler
 // 地址：0xc05986d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：map<string,TypeParameterizedTestSuiteInfo>::_M_create_node：调用 _M_get_node 分配节点并转发键值构造到 _M_construct_node，返回新节点。
 // 名称：_M_create_node<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>
 // 地址：0xc9caa
 // 组件：libtesting-resources.so

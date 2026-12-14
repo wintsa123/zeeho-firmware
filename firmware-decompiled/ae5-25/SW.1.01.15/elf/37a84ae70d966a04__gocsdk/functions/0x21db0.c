@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、hfp_get_connection_addr_by_index 的调用。
+// 功能：实现 delay_disconnect_sco：清理、释放相关资源或注销对象；调用 FUN_0001e62c、get_log_level、__android_log_print、hfp_get_connection_addr_by_index、hfp_is_audio_connected_by_addr，使用字符串 "goc_app"，并访问全局量 DAT_000c04fc，根据条件分支处理。
 // 名称：delay_disconnect_sco
 // 地址：0x21db0
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isInt、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 asInt：处理相关业务逻辑；调用 Json::Value::asInt、isInt、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError，使用字符串 "LargestInt out of Int range"，并访问全局量 LAB_0017a1a4，按多分支选择处理路径。
 // 名称：asInt
 // 地址：0x17a0f8
 // 组件：libECSDK.so

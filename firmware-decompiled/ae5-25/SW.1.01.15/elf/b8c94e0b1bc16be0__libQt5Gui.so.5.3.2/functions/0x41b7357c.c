@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 map：处理相关业务逻辑；调用 QMatrix::map、VectorSignedToFloat、FUN_41ad8038，读写参数对象字段，返回处理结果。
 // 名称：map
 // 地址：0x41b7357c
 // 组件：libQt5Gui.so.5.3.2

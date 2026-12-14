@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x160 处的操作。
+// 功能：实现 av_frame_set_channel_layout：设置、写入或发送数据；读写参数对象字段，使用常量 0x160、0x164。
 // 名称：av_frame_set_channel_layout
 // 地址：0x205e4
 // 组件：libavutil.so.54.15.100

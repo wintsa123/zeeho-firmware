@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock、regcomp 的调用。
+// 功能：实现 repairLogDatFile：输出日志或调试信息；调用 splog::LogService::repairLogDatFile、clock、regcomp、last_、log_，使用字符串 "^last_([0-9]+)$"，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：repairLogDatFile
 // 地址：0x18dd0
 // 组件：libsplog.so

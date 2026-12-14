@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsString 的调用。
+// 功能：判断 JsonView 指向节点是否为 JSON 字符串。
 // 名称：IsString
 // 地址：0x3699ca
 // 组件：libaws-cpp-sdk-core.so

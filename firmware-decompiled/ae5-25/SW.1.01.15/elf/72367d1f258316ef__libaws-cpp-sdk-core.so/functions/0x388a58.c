@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x10 处的函数指针间接调用。
+// 功能：在元素属性链表中定位给定 XMLAttribute 节点，找到后删除该节点并返回 true，否则返回 false。
 // 名称：DeleteAttribute
 // 地址：0x388a58
 // 组件：libaws-cpp-sdk-core.so

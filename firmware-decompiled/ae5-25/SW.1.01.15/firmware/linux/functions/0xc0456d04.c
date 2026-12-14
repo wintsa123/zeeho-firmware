@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按当前任务 cgroup namespace 查找路径起点，用 kernfs_path_from_node 生成 cgroup 路径并转义写入 seq_file。
 // 名称：cgroup_show_path
 // 地址：0xc0456d04
 // 组件：Linux

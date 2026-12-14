@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、console_lock 的调用。
+// 功能：从 /dev/vcs 或 /dev/vcsa 读屏：console_lock 下按屏幕位置用 vcs_scr_readw 取字符与属性，拼装到临时页后 arm_copy_to_user 返回用户，并处理光标信息与 EOF。
 // 名称：vcs_read
 // 地址：0xc055bacc
 // 组件：Linux

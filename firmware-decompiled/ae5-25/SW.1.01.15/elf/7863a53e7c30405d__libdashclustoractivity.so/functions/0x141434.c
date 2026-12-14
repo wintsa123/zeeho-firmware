@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configListItem 的调用。
+// 功能：QList<configListItem*> 释放辅助：倒序析构每个 configListItem 并 operator_delete(…,0x2c)。
 // 名称：FUN_00141434
 // 地址：0x141434
 // 组件：libdashclustoractivity.so

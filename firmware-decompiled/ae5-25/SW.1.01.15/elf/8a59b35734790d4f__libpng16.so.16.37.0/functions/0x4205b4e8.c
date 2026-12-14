@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：实现 png_read_update_info：设置、写入或发送数据；调用 FUN_42057d44、FUN_4206464c、png_error，使用字符串 "png_read_update_info/png_start_read_image: du…"，并访问全局量 LAB_4205ee86，根据条件分支处理。
 // 名称：png_read_update_info
 // 地址：0x4205b4e8
 // 组件：libpng16.so.16.37.0

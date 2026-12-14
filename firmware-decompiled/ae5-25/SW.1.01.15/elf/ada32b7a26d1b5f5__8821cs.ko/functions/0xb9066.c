@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：实现 rtw_halmac_write_logical_efuse：设置、写入或发送数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xcdc、0x128、0xffffffff。
 // 名称：rtw_halmac_write_logical_efuse
 // 地址：0xb9066
 // 组件：8821cs.ko

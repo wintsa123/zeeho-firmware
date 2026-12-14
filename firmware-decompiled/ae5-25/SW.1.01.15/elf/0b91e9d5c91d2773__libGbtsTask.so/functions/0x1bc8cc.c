@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、L2CA_RegisterReq 的调用。
+// 功能：实现 CsrBtBnepHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、L2CA_RegisterReq、FUN_001bbaf8、FUN_001bb960、CsrPmemAlloc，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 LAB_001bc934，按多分支选择处理路径。
 // 名称：CsrBtBnepHandler
 // 地址：0x1bc8cc
 // 组件：libGbtsTask.so

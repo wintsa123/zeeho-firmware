@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 attlib_free：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：attlib_free
 // 地址：0x2861f8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_delayed_work_on、disableIRQinterrupts 的调用。
+// 功能：配件 class-specific 控制请求处理：解析 setup 包字段，处理 START 请求时置标志 +0x680 并用 queue_delayed_work_on 调度延迟的配件启动通知；处理 GET_PROTOCOL、SEND_STRING、SET_HID_REPORT_DESC 等控制请求，分配 usb_request 缓冲并 usb_ep_queue 响应；未知请求打印 unknown class-specific control req 并返回 -ENOTSUPP。
 // 名称：acc_ctrlrequest
 // 地址：0xc05de230
 // 组件：Linux

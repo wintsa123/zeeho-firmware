@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hwmem_cache_clean、EIPC_FunctionCall 的调用。
+// 功能：实现 decodeFrame：解析输入并执行相应处理流程；调用 video::VideoDecoder::decodeFrame、hwmem_cache_clean、EIPC_FunctionCall、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：decodeFrame
 // 地址：0x14898
 // 组件：libvideofunction.so

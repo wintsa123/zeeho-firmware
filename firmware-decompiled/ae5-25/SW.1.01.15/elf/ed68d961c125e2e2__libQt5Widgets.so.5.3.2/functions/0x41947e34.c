@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::flags、QFileInfo::isWritable 的调用。
+// 功能：实现 flags：处理相关业务逻辑；调用 QDirModel::flags、QAbstractItemModel::flags、FUN_41947fe2、QFileInfo::isWritable、fileInfo，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：flags
 // 地址：0x41947e34
 // 组件：libQt5Widgets.so.5.3.2

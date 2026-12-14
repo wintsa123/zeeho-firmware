@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashScanFull、xmlHashSize 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 xmlHashScanFull、xmlHashSize、xmlHashFree，操作全局量 LAB_00033dd4_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033da0
 // 地址：0x33da0
 // 组件：libxml2.so.2.7.8

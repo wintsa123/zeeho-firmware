@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、try_to_munlock 的调用。
+// 功能：munlock 单个已隔离页：根据 page_mapcount 判断是否仍被映射，必要时 try_to_munlock 等待映射解除并回退放回 LRU，否则清除 mlocked 标记，处理 page lock。
 // 名称：__munlock_isolated_page
 // 地址：0xc047cf38
 // 组件：Linux

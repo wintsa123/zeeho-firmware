@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioFormat::sampleType、QAudioFormat::sampleSize 的调用。
+// 功能：实现 testSettings：检查条件或比较数据并返回判断结果；调用 QMagicsoundAudioDeviceInfo::testSettings、QAudioFormat::sampleType、QAudioFormat::sampleSize、QAudioFormat::codec、QString::~QString，使用字符串 "qmagicsoundaudiodeviceinfo.cpp"，并访问全局量 LAB_00018b56，根据条件分支处理。
 // 名称：testSettings
 // 地址：0x189f4
 // 组件：libqtaudio_magicsound.so.1.0.0

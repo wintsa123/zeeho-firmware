@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_array_new_iter、plist_array_next_item 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 plist_array_new_iter、plist_array_next_item、PList::Node::FromPlist、std::__throw_length_error、PList::Structure::Structure，使用字符串 "vector::_M_realloc_insert"，并访问全局量 PTR__Array_00028dac，根据条件分支处理。
 // 名称：FUN_000162c4
 // 地址：0x162c4
 // 组件：libplist++-2.0.so.3.3.0

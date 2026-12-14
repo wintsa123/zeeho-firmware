@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_get_version、SSL_get_session 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_get_version、SSL_get_session、SSL_get_current_cipher、SSL_CIPHER_get_cipher_nid、SSL_CIPHER_get_digest_nid，使用字符串 "OpenSSL: cipher nid %d digest nid %d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000aec56
 // 地址：0xaec56
 // 组件：wpa_supplicant

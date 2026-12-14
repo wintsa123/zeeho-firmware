@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 FT_Has_PS_Glyph_Names：检查条件或比较数据并返回判断结果；使用字符串 "postscript-info"，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Has_PS_Glyph_Names
 // 地址：0x20ccc
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x2c 处的操作。
+// 功能：实现 TS_RESP_CTX_set_clock_precision_digits：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：TS_RESP_CTX_set_clock_precision_digits
 // 地址：0x152f08
 // 组件：libcrypto.so.1.1

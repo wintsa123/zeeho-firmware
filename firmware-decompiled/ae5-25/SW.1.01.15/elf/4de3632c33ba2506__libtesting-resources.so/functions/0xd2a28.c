@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TraceInfo 的调用。
+// 功能：调用 testing::internal::TraceInfo 的析构函数销毁单个对象。
 // 名称：_Destroy<testing::internal::TraceInfo>
 // 地址：0xd2a28
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 phydm_la_bb_adv_cmd_show_jgr3：处理相关业务逻辑；调用 snprintf，使用字符串 "*And0 Disable=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_la_bb_adv_cmd_show_jgr3
 // 地址：0xe05ce
 // 组件：8733bs.ko

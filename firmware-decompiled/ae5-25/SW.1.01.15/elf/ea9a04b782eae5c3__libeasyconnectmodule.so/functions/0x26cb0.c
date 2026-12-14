@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、QMessageLogger::debug 的调用。
+// 功能：ECVideoPlayer::play：加锁后在已启动且渲染器非空时调用 SPVideoUiRender 写帧接口，失败输出错误日志。
 // 名称：play
 // 地址：0x26cb0
 // 组件：libeasyconnectmodule.so

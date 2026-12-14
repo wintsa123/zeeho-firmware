@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：计算噪声抑制谱差异：求谱均值、方差与协方差并平滑更新谱差异指标。
 // 名称：WebRtcNs_ComputeSpectralDifference
 // 地址：0x8834c
 // 组件：libbt-ipc.so

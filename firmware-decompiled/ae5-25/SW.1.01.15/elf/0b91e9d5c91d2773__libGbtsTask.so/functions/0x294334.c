@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、__android_log_print 的调用。
+// 功能：实现 print_time：输出日志或调试信息；调用 clock_gettime、ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "%s %ld.%ld"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：print_time
 // 地址：0x294334
 // 组件：libGbtsTask.so

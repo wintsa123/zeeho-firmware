@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrvTest_vcoInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueToothImpl::btSrvTest_vcoInit、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：btSrvTest_vcoInit
 // 地址：0x39cd2
 // 组件：libspbluetooth.so

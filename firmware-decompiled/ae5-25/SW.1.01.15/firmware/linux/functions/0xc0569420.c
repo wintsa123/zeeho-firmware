@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _extract_crng_constprop_0、disableIRQinterrupts 的调用。
+// 功能：CRNG 回溯保护：从 CRNG 再提取数据重新初始化密钥，并保存输入缓冲用于回溯防护。
 // 名称：_crng_backtrack_protect.constprop.0
 // 地址：0xc0569420
 // 组件：Linux

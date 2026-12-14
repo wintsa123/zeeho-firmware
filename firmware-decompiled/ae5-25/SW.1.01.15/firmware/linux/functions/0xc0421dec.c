@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_resource、__request_resource 的调用。
+// 功能：请求 I/O 资源区域：查找空闲窗口、处理冲突等待（BUSY 时加入等待队列），插入资源并返回指针。
 // 名称：__request_region
 // 地址：0xc0421dec
 // 组件：Linux

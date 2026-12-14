@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_skb_free、rtw_os_recvbuf_resource_free 的调用。
+// 功能：实现 rtl8733bs_free_recv_priv：清理、释放相关资源或注销对象；调用 _rtw_skb_free、rtw_os_recvbuf_resource_free、sdio_freerecvbuf、_rtw_mfree，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtl8733bs_free_recv_priv
 // 地址：0xb3d72
 // 组件：8733bs.ko

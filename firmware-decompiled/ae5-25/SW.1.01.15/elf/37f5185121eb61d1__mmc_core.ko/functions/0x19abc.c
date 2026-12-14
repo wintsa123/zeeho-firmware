@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 mmc_gpio_set_cd_isr：设置、写入或发送数据；调用 warn_slowpath_null，使用字符串 "drivers/mmc/core/slot-gpio.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_gpio_set_cd_isr
 // 地址：0x19abc
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_maximum_speed），调用 device_property_read_string、match_string。
+// 功能：从设备树读取 "maximum-speed" 属性并匹配为 USB 速度枚举，属性缺失或匹配失败返回 0。
 // 名称：usb_get_maximum_speed
 // 地址：0xc05e33a4
 // 组件：Linux

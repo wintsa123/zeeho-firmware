@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRemoveID、xmlFreeNodeList 的调用。
+// 功能：实现 xmlSetNsProp：设置、写入或发送数据；调用 FUN_00042df0、FUN_00041d04、xmlRemoveID、xmlFreeNodeList、xmlCheckUTF8，使用字符串 "string is not in UTF-8 "，根据条件分支处理，包含循环遍历。
 // 名称：xmlSetNsProp
 // 地址：0x44b78
 // 组件：libxml2.so.2.7.8

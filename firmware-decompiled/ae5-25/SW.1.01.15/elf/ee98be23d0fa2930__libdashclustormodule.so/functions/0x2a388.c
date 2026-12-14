@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理蓝牙音乐信息：打印各字段并记录日志，把 BtMusicInfo 的 0x40c 字节缓存到 this+0x1c 后发出 m_signal_mbtMusicInfo。
 // 名称：dashclutorModule_btMusicInfo
 // 地址：0x2a388
 // 组件：libdashclustormodule.so

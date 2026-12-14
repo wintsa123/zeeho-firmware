@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002eecc。
+// 功能：实现 gcoHAL_QueryTiled：查询、读取或获取所需数据；调用 FUN_0002eecc，操作全局量 DAT_00055528。
 // 名称：gcoHAL_QueryTiled
 // 地址：0x1f498
 // 组件：libGAL.so

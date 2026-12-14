@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo ReInit 中可见请求重绘。
+// 功能：PkwhDataInfo::ReInit：经 MCUCOMModule::mcucom_get_TripInfo_total 取总里程并钳制写入 this+0xd4（负数→0、≥1000→999），里程状态 this+0xb8 按 total<1 置 2 否则 1；再取 mcucom_get_TripInfo_1 写入 this+0xac，状态 this+0x90 按值<1 置 2 否则 1；最后刷新界面。
 // 名称：ReInit
 // 地址：0x1308ac
 // 组件：libdashclustoractivity.so

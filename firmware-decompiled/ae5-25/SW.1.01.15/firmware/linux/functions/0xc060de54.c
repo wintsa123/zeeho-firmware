@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64、sched_clock 的调用。
+// 功能：logger 写入：生成带时间戳、pid/tid 的日志条目，复制用户负载到日志缓冲，按 uid 维护读队列并唤醒读者。
 // 名称：logger_write_iter
 // 地址：0xc060de54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x80。
+// 功能：用 OBEX 响应包初始化头迭代器：CONNECT 响应 0x80 跳过 7 字节，其余跳过 3 字节固定头。
 // 名称：obex_iterator_init_with_response_packet
 // 地址：0x6f568
 // 组件：libbt-ipc.so

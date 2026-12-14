@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_lookupat、restore_nameidata 的调用。
+// 功能：按用户提供的 flags 查找路径：getname_flags 复制路径名，path_lookupat 解析到 struct path，restore_nameidata 并 putname 释放。
 // 名称：filename_lookup
 // 地址：0xc049bef4
 // 组件：Linux

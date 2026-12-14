@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uname、allocator 的调用。
+// 功能：调用 GetSysCommandOutput 读取系统发行版/内核信息并拼装成 OS 版本描述字符串。
 // 名称：ComputeOSVersionString[abi:cxx11]
 // 地址：0x38bccc
 // 组件：libaws-cpp-sdk-core.so

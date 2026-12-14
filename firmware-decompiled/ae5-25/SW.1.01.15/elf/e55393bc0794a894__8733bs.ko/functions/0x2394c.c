@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、_rtw_memset 的调用。
+// 功能：实现 rtw_filter_suppport_rateie：处理相关业务逻辑；调用 rtw_get_ie、_rtw_memset、rtw_is_cck_rate、rtw_is_ofdm_rate、rtw_is_basic_rate_ofdm，操作全局量 LAB_000239d4，根据条件分支处理，包含循环遍历。
 // 名称：rtw_filter_suppport_rateie
 // 地址：0x2394c
 // 组件：8733bs.ko

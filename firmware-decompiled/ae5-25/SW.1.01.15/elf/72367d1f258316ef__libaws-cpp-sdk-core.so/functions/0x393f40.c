@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：无文档返回空串；否则用 XMLPrinter 打印 XML 头并以虚表 +0x38 遍历文档，返回 CStr 文本。
 // 名称：ConvertToString[abi:cxx11]
 // 地址：0x393f40
 // 组件：libaws-cpp-sdk-core.so

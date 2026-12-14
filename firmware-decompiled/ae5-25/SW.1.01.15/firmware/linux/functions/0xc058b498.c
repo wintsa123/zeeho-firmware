@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_driver_string 的调用。
+// 功能：把已分配的 wakeirq 结构挂到设备 power.wakeirq 字段：字段非空时告警并返回 -EEXIST（-17），参数无效返回 -EINVAL。
 // 名称：dev_pm_attach_wake_irq.constprop.0
 // 地址：0xc058b498
 // 组件：Linux

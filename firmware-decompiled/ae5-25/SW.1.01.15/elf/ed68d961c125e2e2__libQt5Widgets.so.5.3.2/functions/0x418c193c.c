@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::startTimer、QVariant::QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418c17a2、QObject::startTimer、QVariant::QVariant、QAccessible::updateAccessibility、FUN_418c0cc0，操作全局量 PTR_FUN_418c0cc0_1_41a28f78，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418c193c
 // 地址：0x418c193c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns 的调用。
+// 功能：启动运行队列高精度 tick 定时器：更新 rq 时钟后调用 hrtimer_start_range_ns，按指定延迟设置下一次调度中断。
 // 名称：hrtick_start
 // 地址：0xc0433a94
 // 组件：Linux

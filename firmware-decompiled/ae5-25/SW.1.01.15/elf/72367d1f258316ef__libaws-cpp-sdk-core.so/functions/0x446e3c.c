@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：初始化 HTTP 协议版本字符串的全局字节游标数组，依次为 Unknown、HTTP/1.0、HTTP/1.1、HTTP/2
 // 名称：FUN_00446e3c
 // 地址：0x446e3c
 // 组件：libaws-cpp-sdk-core.so

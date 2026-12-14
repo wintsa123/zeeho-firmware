@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint8 的调用。
+// 功能：实现 att_read_uuid：查询、读取或获取所需数据；调用 read_uint8、__stack_chk_fail，操作全局量 LAB_00278a5e、LAB_00278ab8，根据条件分支处理，包含循环遍历。
 // 名称：att_read_uuid
 // 地址：0x278a34
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_check_attr_type、shash_attr_alg 的调用。
+// 功能：创建 HMAC 模板实例：检查属性类型、解析底层 shash 算法名、分配实例并初始化 shash spawn、设置名称与操作表，最后注册实例。
 // 名称：hmac_create
 // 地址：0xc0509e94
 // 组件：Linux

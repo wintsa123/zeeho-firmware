@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DI_IF_Servo_GetVersion 的调用。
+// 功能：实现 DI_Servo_GetVersion：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::DI_Servo_GetVersion、DI_IF_Servo_GetVersion，返回处理结果。
 // 名称：DI_Servo_GetVersion
 // 地址：0x372a4
 // 组件：libdiscplayer_service.so

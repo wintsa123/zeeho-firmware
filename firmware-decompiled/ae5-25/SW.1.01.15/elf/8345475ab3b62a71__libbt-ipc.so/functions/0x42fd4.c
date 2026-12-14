@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：分配 cJSON 根节点并解析输入文本，可选要求末尾无多余字符，失败时释放节点并返回空。
 // 名称：cJSON_ParseWithOpts
 // 地址：0x42fd4
 // 组件：libbt-ipc.so

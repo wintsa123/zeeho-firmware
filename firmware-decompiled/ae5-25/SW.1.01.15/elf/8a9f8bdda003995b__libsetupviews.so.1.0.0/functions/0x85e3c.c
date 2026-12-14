@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级包校验结果槽：按 param_1 切换 Verify Pass/Verify Failed 文案，设置 ComDialog 按钮禁用状态并显示校验信息。
 // 名称：ChecksumVerified
 // 地址：0x85e3c
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_masked_rrsr_set_register、phydm_rate_order_compute 的调用。
+// 功能：实现 phydm_rrsr_mask：处理相关业务逻辑；调用 phydm_masked_rrsr_set_register、phydm_rate_order_compute、phydm_gen_bitmask、printk，使用字符串 "%s%sRTW: [PHYDM] tx{rate, rate_order_min}={0x…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_rrsr_mask
 // 地址：0xda878
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToLower_abi_cxx11_、string 的调用。
+// 功能：StringUtils::ConvertToBool(const char*)：空指针返回 false，否则转小写后等于 "true" 或 "1" 即判为 true。
 // 名称：ConvertToBool
 // 地址：0x34c870
 // 组件：libaws-cpp-sdk-core.so

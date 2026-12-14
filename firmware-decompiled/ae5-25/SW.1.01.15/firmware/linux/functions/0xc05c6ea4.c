@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的创建路径（usb_create_sysfs_dev_files），调用 device_create_bin_file、sysfs_add_file_to_group、sysfs_merge_group。
+// 功能：创建 USB 设备的 sysfs 文件：descriptors 二进制文件、power 组属性与 USB2/USB3 LPM 属性组，失败时回滚。
 // 名称：usb_create_sysfs_dev_files
 // 地址：0xc05c6ea4
 // 组件：Linux

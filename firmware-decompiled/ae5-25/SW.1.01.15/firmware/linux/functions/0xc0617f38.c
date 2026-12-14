@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 4 处的操作。
+// 功能：通用协议 recvmsg 回调：调用 sk_prot->recvmsg(sk,msg,...)，成功时清零 msghdr 的名称长度字段。
 // 名称：sock_common_recvmsg
 // 地址：0xc0617f38
 // 组件：Linux

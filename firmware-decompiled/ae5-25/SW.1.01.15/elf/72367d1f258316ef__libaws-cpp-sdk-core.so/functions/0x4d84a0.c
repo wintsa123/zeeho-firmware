@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_is_quic_enabled、__tls_get_addr 的调用。
+// 功能：TLS 发送主流程：检查连接状态并刷新待发数据，QUIC 连接跳过刷新；计算 iovec 总长度，按记录大小拆分并写入连接记录层，处理写缓冲满和重试，返回状态或 -1。
 // 名称：FUN_004d84a0
 // 地址：0x4d84a0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：reserved 区域迭代辅助：仅当传入的 64 位索引为 0 时读取 memblock.reserved 的第一个 region，输出其起始与结束地址并把索引置为 1；其他索引则置为 0xffffffffffffffff 结束迭代。
 // 名称：__next_reserved_mem_region
 // 地址：0xc0485314
 // 组件：Linux

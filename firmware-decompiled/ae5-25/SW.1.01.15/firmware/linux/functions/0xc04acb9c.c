@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_pipe_buf_steal 的调用。
+// 功能：尝试窃取用户页 pipe_buffer：若 buf->flags 不含 4(PIPE_BUF_FLAG_GIFT/用户页标记)则直接返回 1 表示失败；否则给 flags 置 1 并调用 generic_pipe_buf_steal 获取页引用，返回其结果。
 // 名称：user_page_pipe_buf_steal
 // 地址：0xc04acb9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：查询整数 ID 对应对象：若高位缓存前缀匹配则直接从缓存数组取，否则走 idr_find_slowpath；未命中返回 -ENOENT。
 // 名称：_QueryIntegerId
 // 地址：0xc056b1e4
 // 组件：Linux

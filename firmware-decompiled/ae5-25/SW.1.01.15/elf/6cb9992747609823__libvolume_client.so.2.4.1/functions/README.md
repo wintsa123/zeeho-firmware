@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 97 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 97 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x12910 → 0x12920 → 0x12934 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12a60 → 0x12c58 → 0x12910 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -60,7 +60,7 @@
 | [0x12774](0x12774.c) | `<EXTERNAL>::exit` | 通过过程链接表转发对 exit 的调用。 | 已注释 | — |
 | [0x12780](0x12780.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x1278c](0x1278c.c) | `volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier` | 通过过程链接表转发对 volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier 的调用。 | 已注释 | — |
-| [0x12798](0x12798.c) | `entry` | 功能未能确认；可见对 \_\_aeabi\_atexit、pthread\_mutex\_init 的调用。 | 待确认 | — |
+| [0x12798](0x12798.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit、pthread\_mutex\_init，操作全局量 DAT\_00024114、DAT\_000240ec。 | 已确认（静态）、重点复核 | — |
 | [0x12848](0x12848.c) | `FUN_00012848` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1286c](0x1286c.c) | `FUN_0001286c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12898](0x12898.c) | `FUN_00012898` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -82,7 +82,7 @@
 | [0x12a10](0x12a10.c) | `android::sp<volume::VolumeManagerDeathNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12a2a](0x12a2a.c) | `android::sp<volume::VolumeManagerNotifierProxy>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12a44](0x12a44.c) | `android::sp<volume::IVolumeManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x12a60](0x12a60.c) | `volume::VolumeManagerDeathNotifier::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、exit 的调用。 | 待确认 | — |
+| [0x12a60](0x12a60.c) | `volume::VolumeManagerDeathNotifier::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 volume::VolumeManagerDeathNotifier::binderDied、\_\_android\_log\_print、exit，使用字符串 "VolumeManager"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12a80](0x12a80.c) | `android::Mutex::~Mutex` | 析构 Mutex 对象。 | 已注释 | — |
 | [0x12a8c](0x12a8c.c) | `volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier` | 构造 VolumeManagerDeathNotifier 对象。 | 已注释 | — |
 | [0x12aa8](0x12aa8.c) | `volume::VolumeManagerDeathNotifier::VolumeManagerDeathNotifier` | 构造 VolumeManagerDeathNotifier 对象。 | 已注释 | — |
@@ -96,7 +96,7 @@
 | [0x12c08](0x12c08.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12c22](0x12c22.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12c3c](0x12c3c.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x12c58](0x12c58.c) | `FUN_00012c58` | 功能未能确认；可见对 android::defaultServiceManager、android::String16::String16 的调用。 | 待确认 | — |
+| [0x12c58](0x12c58.c) | `FUN_00012c58` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_mutex\_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "VolumeManager"，并访问全局量 DAT\_000240f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12ee4](0x12ee4.c) | `android::sp<volume::VolumeManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x12f00](0x12f00.c) | `volume::VolumeManager::VolumeManager` | 构造 VolumeManager 对象。 | 已注释 | — |
 | [0x12f90](0x12f90.c) | `volume::VolumeManager::VolumeManager` | 构造 VolumeManager 对象。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_curr_dl、__dequeue_dl_entity 的调用。
+// 功能：DL 类 dequeue_task 回调：update_curr_dl 记账后调用 __dequeue_dl_entity 把任务移出 dl_rq。
 // 名称：dequeue_task_dl
 // 地址：0xc0439ca0
 // 组件：Linux

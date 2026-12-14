@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dst_destroy_metrics_generic、HintPreloadData 的调用。
+// 功能：销毁xfrm4 dst：释放关联xfrm策略、xfrm_state引用与metrics，最后dst_release。
 // 名称：xfrm4_dst_destroy
 // 地址：0xc0688d94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ec004、FUN_000ec2e4。
+// 功能：实现 __sanitizer_get_module_and_offset_for_pc：查询、读取或获取所需数据；调用 FUN_000ec004、FUN_000ec2e4、FUN_000e2d38，根据条件分支处理，读写参数对象字段。
 // 名称：__sanitizer_get_module_and_offset_for_pc
 // 地址：0xe8d78
 // 组件：libasan.so.5.0.0

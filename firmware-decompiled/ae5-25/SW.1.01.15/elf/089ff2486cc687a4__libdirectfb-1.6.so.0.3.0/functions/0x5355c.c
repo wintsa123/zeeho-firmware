@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_region_lock、dfb_layer_region_unlock 的调用。
+// 功能：实现 dfb_layer_region_flip_update_stereo：设置、写入或发送数据；调用 dfb_layer_region_lock、dfb_layer_region_unlock、dfb_layer_at、FUN_00052f10、direct_messages_derror，使用字符串 "Core/LayerRegion: set_region() in dfb_layer_r…"，并访问全局量 LAB_00053800，按多分支选择处理路径。
 // 名称：dfb_layer_region_flip_update_stereo
 // 地址：0x5355c
 // 组件：libdirectfb-1.6.so.0.3.0

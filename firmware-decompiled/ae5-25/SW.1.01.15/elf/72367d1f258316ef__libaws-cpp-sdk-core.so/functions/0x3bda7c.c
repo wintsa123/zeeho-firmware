@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_init_functor 的调用。
+// 功能：将 SsoSession 的 const 字符串引用 getter 成员函数指针写入 _Simple_type_wrapper 函数对象缓冲。
 // 名称：_M_init_functor
 // 地址：0x3bda7c
 // 组件：libaws-cpp-sdk-core.so

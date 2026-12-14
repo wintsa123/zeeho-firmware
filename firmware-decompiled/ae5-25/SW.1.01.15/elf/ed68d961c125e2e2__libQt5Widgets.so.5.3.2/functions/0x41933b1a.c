@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBitArray::resize、QBitArray::setBit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_419359b0、FUN_41934ff8、FUN_41935ef0、FUN_41876a52、FUN_41876a1c，操作全局量 LAB_4193600c_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41933b1a
 // 地址：0x41933b1a
 // 组件：libQt5Widgets.so.5.3.2

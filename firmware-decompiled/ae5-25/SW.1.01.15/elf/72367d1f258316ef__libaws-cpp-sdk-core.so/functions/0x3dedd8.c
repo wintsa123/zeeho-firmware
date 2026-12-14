@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：uninitialized_copy 的内层实现：对源迭代器区间的 Aws::Utils::Threading::ThreadTask* 元素逐个调用 _Construct 拷贝构造到 Aws::Utils::Threading::ThreadTask** 并返回尾指针，异常时回滚已构造对象。
 // 名称：__uninit_copy<std::move_iterator<Aws::Utils::Threading::ThreadTask**>,Aws::Utils::Threading::ThreadTask**>
 // 地址：0x3dedd8
 // 组件：libaws-cpp-sdk-core.so

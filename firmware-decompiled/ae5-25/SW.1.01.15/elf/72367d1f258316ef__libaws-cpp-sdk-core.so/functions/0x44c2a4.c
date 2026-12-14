@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_last_error 的调用。
+// 功能：执行 NTLM 代理认证步骤：状态未开始时调用 NTLM 上下文获取挑战令牌并写入代理请求头，成功调用完成回调；状态已结束或非法时以 0x817、0x26 或 3 通知失败
 // 名称：FUN_0044c2a4
 // 地址：0x44c2a4
 // 组件：libaws-cpp-sdk-core.so

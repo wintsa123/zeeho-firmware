@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_NDEF、ERR_put_error 的调用。
+// 功能：实现 i2d_ASN1_bio_stream：处理相关业务逻辑；调用 BIO_new_NDEF、ERR_put_error、SMIME_crlf_copy、BIO_ctrl、BIO_pop，使用字符串 "crypto/asn1/asn_mime.c"，根据条件分支处理，包含循环遍历。
 // 名称：i2d_ASN1_bio_stream
 // 地址：0x6eda4
 // 组件：libcrypto.so.1.1

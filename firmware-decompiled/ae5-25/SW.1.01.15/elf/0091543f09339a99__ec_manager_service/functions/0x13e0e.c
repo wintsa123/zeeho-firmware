@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012f5a、FUN_00013da8。
+// 功能：SetCertificateTime 动作执行器：把动作对象 +8 处的字符串经 FUN_00012f5a 写入服务 +0x118 证书时间字段，并返回空结果句柄。
 // 名称：FUN_00013e0e
 // 地址：0x13e0e
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 vector<unique_ptr<MonitoringInterface>> 扩容后的长度：检查 requested 是否超过 max_size()，不足则抛 length_error，否则返回 max(size+request, 2*size) 并封顶 max_size()。
 // 名称：_M_check_len
 // 地址：0x33bbb0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：释放凭证对象引用：计数减至 1 时调用 FUN_00410a86 销毁。
 // 名称：aws_credentials_release
 // 地址：0x410b3e
 // 组件：libaws-cpp-sdk-core.so

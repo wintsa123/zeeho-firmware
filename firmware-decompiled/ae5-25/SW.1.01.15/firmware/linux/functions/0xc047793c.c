@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 < uVar2。
+// 功能：检查 compaction 是否处于延迟期：比较失败计数与窗口，返回是否应跳过。
 // 名称：compaction_deferred
 // 地址：0xc047793c
 // 组件：Linux

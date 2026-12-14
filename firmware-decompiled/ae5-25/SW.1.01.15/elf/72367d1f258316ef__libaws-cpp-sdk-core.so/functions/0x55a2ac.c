@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：按索引取数组元素地址：索引小于长度时写出 data+index*item_size 并返回0，越界返回错误。
 // 名称：FUN_0055a2ac
 // 地址：0x55a2ac
 // 组件：libaws-cpp-sdk-core.so

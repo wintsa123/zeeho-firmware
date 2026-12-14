@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet::AddFixed32、UnknownFieldSet::AddVarint 的调用。
+// 功能：实现 SetInt32：设置、写入或发送数据；调用 google::protobuf::DescriptorBuilder::OptionInterpreter::SetInt32、UnknownFieldSet::AddFixed32、UnknownFieldSet::AddVarint、internal::LogMessage::LogMessage、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/descriptor.cc"，根据条件分支…
 // 名称：SetInt32
 // 地址：0x60e04
 // 组件：libprotobuf.so.8.0.0

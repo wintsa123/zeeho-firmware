@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：校验显示模式时序是否符合显示器规格：读取 fb_info->monspecs（+0x170 附近）的 hfmin/hfmax、vfmin/vfmax、dclkmin/dclkmax，字段未配置或为 0 时使用默认值（29–30kHz 行频、60Hz 场频、25MHz 点时钟上限）；由 var 的 pixclock 与水平/垂直总周期像素数（考虑 sync 标志的倍频/分频）计算实际点时钟、行频和场频，全部落在规格范围内返回 0，否则返回 -EINVAL。
 // 名称：fb_validate_mode
 // 地址：0xc054b27c
 // 组件：Linux

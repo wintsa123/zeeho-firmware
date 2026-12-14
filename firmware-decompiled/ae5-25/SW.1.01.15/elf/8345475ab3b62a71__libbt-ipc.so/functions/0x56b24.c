@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、hci_can_send_prepared_acl_packet_now 的调用。
+// 功能：发送已预留的 ACL 数据包：按句柄校验发送窗口与连接记录，依据 BR/EDR 或 LE 单包上限逐片写入 ACL 头并经传输层发送，全部发完时上报 ACL 完成事件。
 // 名称：hci_send_acl_packet
 // 地址：0x56b24
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_child_forget 的调用。
+// 功能：把已完成的子请求加入监听套接字的 accept 队列，若套接字已关闭则通过 inet_child_forget 丢弃。
 // 名称：inet_csk_reqsk_queue_add
 // 地址：0xc065b324
 // 组件：Linux

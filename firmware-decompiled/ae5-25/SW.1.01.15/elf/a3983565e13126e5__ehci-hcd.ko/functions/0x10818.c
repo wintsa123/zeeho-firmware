@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：实现 ehci_remove_device：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、kfree、enableIRQinterrupts，操作全局量 LAB_00010862，根据条件分支处理，包含循环遍历。
 // 名称：ehci_remove_device
 // 地址：0x10818
 // 组件：ehci-hcd.ko

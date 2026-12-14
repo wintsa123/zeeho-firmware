@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：Json::valueToString(bool)：把布尔值转为字符串 "true" 或 "false"，写入返回的 std::string。
 // 名称：valueToString[abi:cxx11]
 // 地址：0x790a4
 // 组件：libECSDKFramework.so

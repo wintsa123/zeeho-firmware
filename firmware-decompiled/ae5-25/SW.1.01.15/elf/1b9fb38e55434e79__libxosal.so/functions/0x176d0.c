@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：实现 printf：处理相关业务逻辑；调用 VsnPrinter::printf、vsnprintf，读写参数对象字段，返回处理结果。
 // 名称：printf
 // 地址：0x176d0
 // 组件：libxosal.so

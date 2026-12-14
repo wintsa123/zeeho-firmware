@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_hci_ulp_test_end_req、CsrBtCmCallbackSendSimpleBlock 的调用。
+// 功能：实现 CsrBtCmLeTestEndReqHandler：检查条件或比较数据并返回判断结果；调用 dm_hci_ulp_test_end_req、CsrBtCmCallbackSendSimpleBlock、__stack_chk_fail，操作全局量 DAT_001b79dd，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeTestEndReqHandler
 // 地址：0x1b8e80
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_InitHooks 的调用。
+// 功能：初始化 JSON 模块：仅首次执行时把传入的分配器保存到全局变量，用全局函数指针初始化 cJSON 的 hooks，并设置模块已初始化标志；重复调用直接返回。
 // 名称：aws_json_module_init
 // 地址：0x5688f0
 // 组件：libaws-cpp-sdk-core.so

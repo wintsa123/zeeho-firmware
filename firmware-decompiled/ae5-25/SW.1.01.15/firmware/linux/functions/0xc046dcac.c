@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isolate_lru_page、software_udf 的调用。
+// 功能：从 LRU 批量隔离页：按是否顺序扫描调整策略，跳过不可隔离页并返回隔离页数。
 // 名称：isolate_lru_pages
 // 地址：0xc046dcac
 // 组件：Linux

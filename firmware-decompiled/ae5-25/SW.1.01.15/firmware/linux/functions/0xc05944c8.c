@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：zram bio 入口：拆分 bio，按块映射执行 zram_bvec_rw；对 discard 请求释放对应 slot，越界/失败设置 bio 错误并结束。
 // 名称：zram_make_request
 // 地址：0xc05944c8
 // 组件：Linux

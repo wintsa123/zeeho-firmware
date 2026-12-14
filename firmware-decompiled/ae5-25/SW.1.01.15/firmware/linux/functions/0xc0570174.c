@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、gckOS_GetProcessID 的调用。
+// 功能：打开 galcore 设备：分配 fd 私有数据、记录进程 ID 并向各内核 attach、映射共享内存。
 // 名称：drv_open
 // 地址：0xc0570174
 // 组件：Linux

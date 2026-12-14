@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x400。
+// 功能：实现 thunk_FUN_00012be0：处理相关业务逻辑；调用 FUN_0003ced4、malloc、FUN_0003cede、FUN_00011972，操作全局量 DAT_0007aae4、DAT_0007aadc，根据条件分支处理，读写参数对象字段。
 // 名称：thunk_FUN_00012be0
 // 地址：0x11918
 // 组件：mdnsd

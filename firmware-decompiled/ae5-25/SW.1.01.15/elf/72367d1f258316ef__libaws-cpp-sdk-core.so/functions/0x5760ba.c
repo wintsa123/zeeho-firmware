@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_GetObjectItemCaseSensitive、cJSON_DetachItemViaPointer 的调用。
+// 功能：从 cJSON 对象按大小写敏感名称摘除节点：查找后脱离链表
 // 名称：cJSON_DetachItemFromObjectCaseSensitive
 // 地址：0x5760ba
 // 组件：libaws-cpp-sdk-core.so

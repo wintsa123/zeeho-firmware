@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_rsa_get_len、mbedtls_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、mbedtls_rsa_get_len、FUN_0002129c、mbedtls_calloc、mbedtls_rsa_private，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00022ff8
 // 地址：0x22ff8
 // 组件：libaiot.so

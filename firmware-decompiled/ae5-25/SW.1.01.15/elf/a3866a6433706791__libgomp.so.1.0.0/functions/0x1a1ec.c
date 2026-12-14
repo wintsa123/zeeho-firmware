@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 omp_get_proc_bind：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt，操作全局量 DAT_000421e6，根据条件分支处理，读写参数对象字段。
 // 名称：omp_get_proc_bind
 // 地址：0x1a1ec
 // 组件：libgomp.so.1.0.0

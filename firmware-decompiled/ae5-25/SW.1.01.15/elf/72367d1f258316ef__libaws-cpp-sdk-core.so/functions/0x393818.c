@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、External::tinyxml2::XMLNode::SetValue 的调用。
+// 功能：调用 tinyxml2::XMLNode::SetValue(name,false) 设置节点名/值。
 // 名称：SetName
 // 地址：0x393818
 // 组件：libaws-cpp-sdk-core.so

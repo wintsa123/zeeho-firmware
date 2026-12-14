@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、memblock_virt_alloc_internal 的调用。
+// 功能：memblock 虚拟分配的强制版本：调用内部实现按节点/范围申请内存，失败时打印请求大小并 panic。
 // 名称：memblock_virt_alloc_try_nid
 // 地址：0xc07e6870
 // 组件：Linux

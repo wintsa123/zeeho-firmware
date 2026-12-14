@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_new 的调用。
+// 功能：实现 EC_KEY_generate_key：处理相关业务逻辑；调用 ERR_put_error、BN_new、BN_CTX_new、BN_free、EC_GROUP_get_order，使用字符串 "ec_key.c"，并访问全局量 LAB_001c8940，根据条件分支处理。
 // 名称：EC_KEY_generate_key
 // 地址：0x1c8900
 // 组件：libECSDK.so

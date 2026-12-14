@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、_rtw_free_sema 的调用。
+// 功能：实现 rtw_free_pwrctrl_priv：清理、释放相关资源或注销对象；调用 cancel_work_sync、_rtw_free_sema、_rtw_mutex_free，读写参数对象字段。
 // 名称：rtw_free_pwrctrl_priv
 // 地址：0x4462c
 // 组件：8733bs.ko

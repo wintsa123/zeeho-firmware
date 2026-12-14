@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、nis_leaf_of_r 的调用。
+// 功能：实现 nis_removemember：处理相关业务逻辑；调用 strlen、nis_leaf_of_r、rawmemchr、builtin_strncpy、nis_domain_of_r，使用字符串 "zotypes"，根据条件分支处理，包含循环遍历。
 // 名称：nis_removemember
 // 地址：0x183cc
 // 组件：libnsl-2.30.so

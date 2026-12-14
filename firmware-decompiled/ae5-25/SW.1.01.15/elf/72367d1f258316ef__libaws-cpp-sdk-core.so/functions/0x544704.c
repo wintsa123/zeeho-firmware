@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLSconfigure 连接；入参 param_1，主要调用 FUN_005443ac、FUN_004fbab4，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_connection_ktls_enable_recv
 // 地址：0x544704
 // 组件：libaws-cpp-sdk-core.so

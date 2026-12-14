@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：恢复已保存的环境变量：非空值调用 SetEnv 写回，空值调用 UnSetEnv 删除。
 // 名称：RestoreEnvironmentVariables
 // 地址：0x9f624
 // 组件：libtesting-resources.so

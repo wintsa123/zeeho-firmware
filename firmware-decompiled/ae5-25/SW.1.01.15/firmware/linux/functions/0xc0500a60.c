@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：keyring 描述回调：匿名 keyring 输出 "[anon]"，否则输出名称；若为 ring 类型再追加 ": empty" 或密钥数量。
 // 名称：keyring_describe
 // 地址：0xc0500a60
 // 组件：Linux

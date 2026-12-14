@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002414c、FUN_000204c8、ac，使用字符串 "WMM AC: TSID %i already exists on different a…"，并访问全局量 LAB_000241ac，根据条件分支处理。
 // 名称：FUN_00024180
 // 地址：0x24180
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar2 与掩码 0x1f 按位与的结果是否为零。
+// 功能：实现 maximumSize：检查条件或比较数据并返回判断结果；调用 QBoxLayout::maximumSize、FUN_418779a2，根据条件分支处理，返回处理结果。
 // 名称：maximumSize
 // 地址：0x41877ece
 // 组件：libQt5Widgets.so.5.3.2

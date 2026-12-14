@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d1c09a。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1c09a、FUN_ram_02d1c118、FUN_ram_02da0446、FUN_ram_02d9c2ea，使用字符串 "try to reset RG start "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d95384
 // 地址：0x2d95384
 // 组件：eCos

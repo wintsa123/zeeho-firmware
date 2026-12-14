@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_stream_get_incoming_response_status 的调用。
+// 功能：读取响应状态码：调用 aws_http_stream_get_incoming_response_status，失败时返回 -1，成功返回状态码。
 // 名称：GetResponseStatusCode
 // 地址：0x3f6ba2
 // 组件：libaws-cpp-sdk-core.so

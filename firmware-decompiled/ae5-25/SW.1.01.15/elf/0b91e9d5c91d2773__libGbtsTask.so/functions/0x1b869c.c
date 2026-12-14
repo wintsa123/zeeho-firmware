@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_hci_ulp_clear_white_list_req、CsrBtCmCallbackSendSimpleBlock 的调用。
+// 功能：实现 CsrBtCmLeWhitelistSetReqHandler：设置、写入或发送数据；调用 dm_hci_ulp_clear_white_list_req、CsrBtCmCallbackSendSimpleBlock、FUN_001b76a8、CsrBtCmFreeDownstreamMessageContents、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeWhitelistSetReqHandler
 // 地址：0x1b869c
 // 组件：libGbtsTask.so

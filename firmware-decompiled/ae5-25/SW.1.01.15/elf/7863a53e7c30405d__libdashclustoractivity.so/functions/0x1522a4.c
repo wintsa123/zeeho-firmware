@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、QMessageLogger::debug 的调用。
+// 功能：蓝牙电话页信号连接：查询 Api_BtPhone 单例，连接连接状态、名称、配对列表等信号到本页槽。
 // 名称：ConnectSignal
 // 地址：0x1522a4
 // 组件：libdashclustoractivity.so

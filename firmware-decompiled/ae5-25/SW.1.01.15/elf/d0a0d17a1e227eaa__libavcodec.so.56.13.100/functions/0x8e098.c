@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、strcspn 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、memset、move、pos、org，使用字符串 "\\%1[nN]"，并访问全局量 LAB_0008e21c，根据条件分支处理。
 // 名称：FUN_0008e098
 // 地址：0x8e098
 // 组件：libavcodec.so.56.13.100

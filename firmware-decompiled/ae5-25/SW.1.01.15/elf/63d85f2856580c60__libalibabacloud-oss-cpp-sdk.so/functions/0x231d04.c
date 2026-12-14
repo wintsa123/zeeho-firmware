@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_regex_error、narrow 的调用。
+// 功能：实现 _M_eat_escape_ecma：处理相关业务逻辑；调用 __throw_regex_error、narrow、_ScannerBase::_M_find_escape、std::__cxx11::string::assign、std::__cxx11::string::erase，使用字符串 "Unexpected end of regex when escaping."，根据条件分支处理，包含循环遍历。
 // 名称：_M_eat_escape_ecma
 // 地址：0x231d04
 // 组件：libalibabacloud-oss-cpp-sdk.so

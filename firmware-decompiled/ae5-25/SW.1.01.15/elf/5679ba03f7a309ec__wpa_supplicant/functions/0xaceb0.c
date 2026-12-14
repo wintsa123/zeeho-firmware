@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_serialNumber、ASN1_STRING_get0_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 memset、FUN_000ace80、FUN_000b07ba、X509_get_serialNumber、ASN1_STRING_get0_data，使用字符串 "OpenSSL: Certificate Policy %s"，并访问全局量 LAB_000acf3a，根据条件分支处理。
 // 名称：FUN_000aceb0
 // 地址：0xaceb0
 // 组件：wpa_supplicant

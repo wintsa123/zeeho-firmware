@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unuse_table_part_0 的调用。
+// 功能：释放 sysctl header 引用：param 为空直接返回，否则递减 header+4 的使用计数，计数归零时调用 unuse_table_part_0 完成等待唤醒，使注销流程可继续。
 // 名称：sysctl_head_finish
 // 地址：0xc04caac4
 // 组件：Linux

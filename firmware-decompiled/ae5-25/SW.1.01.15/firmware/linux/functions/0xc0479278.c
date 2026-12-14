@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_normal_page、warn_slowpath_null 的调用。
+// 功能：在 VMA 内按页表逐级查找地址的 struct page：处理缺页、hugepage、device 私有页、PTE 权限及 COW，按 FOLL_* 标志决定是否可写/锁定，返回页指针或错误指针。
 // 名称：follow_page_mask
 // 地址：0xc0479278
 // 组件：Linux

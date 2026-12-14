@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 RAND_SSLeay：处理相关业务逻辑；返回处理结果。
 // 名称：RAND_SSLeay
 // 地址：0x1d105c
 // 组件：libECSDK.so

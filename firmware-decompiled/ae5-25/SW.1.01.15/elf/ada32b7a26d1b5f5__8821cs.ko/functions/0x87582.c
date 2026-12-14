@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、printk 的调用。
+// 功能：实现 proc_set_napi_th：设置、写入或发送数据；调用 warn_slowpath_null、printk、CARRY4、arm_copy_from_user、sscanf，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/rt…"，并访问全局量 LAB_00087624，根据条件分支处理。
 // 名称：proc_set_napi_th
 // 地址：0x87582
 // 组件：8821cs.ko

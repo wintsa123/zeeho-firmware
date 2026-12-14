@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_cursor_eq_ignore_case 的调用。
+// 功能：代理响应头处理回调：当认证尚未完成且状态为成功时遍历响应头列表，忽略大小写查找名称匹配全局认证质询头的条目，把其值复制为新字符串并替换保存
 // 名称：FUN_0044c00a
 // 地址：0x44c00a
 // 组件：libaws-cpp-sdk-core.so

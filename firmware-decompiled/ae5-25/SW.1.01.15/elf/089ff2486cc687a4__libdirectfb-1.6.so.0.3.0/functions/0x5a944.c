@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_pool_bridge_destroy、dfb_surface_pool_destroy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_surface_pool_bridge_destroy、dfb_surface_pool_destroy，读写参数对象字段，返回处理结果。
 // 名称：FUN_0005a944
 // 地址：0x5a944
 // 组件：libdirectfb-1.6.so.0.3.0

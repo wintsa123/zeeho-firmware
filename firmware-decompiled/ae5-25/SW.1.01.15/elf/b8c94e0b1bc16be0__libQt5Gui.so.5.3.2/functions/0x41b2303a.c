@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::toInt 的调用。
+// 功能：实现 objectIndex：处理相关业务逻辑；调用 QTextFormat::objectIndex、FUN_41b24c70、QVariant::userType、QVariant::toInt、QVariant::~QVariant，根据条件分支处理，返回处理结果。
 // 名称：objectIndex
 // 地址：0x41b2303a
 // 组件：libQt5Gui.so.5.3.2

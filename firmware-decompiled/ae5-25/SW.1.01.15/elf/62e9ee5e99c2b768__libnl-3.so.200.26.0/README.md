@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 569 · 未确认 279 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
+正文 569 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 7 · 已解释 0 · 剩余疑点 7
 
 原件路径 `filesystems/spsdk/lib/libnl-3.so.200.26.0`
 
@@ -16,9 +16,9 @@
 
 Netlink 通信。以下功能依据静态注释推断。
 
-- [0x168b4](functions/0x168b4.c) 返回表达式 1 &lt; \*(int \*)(param\_1 + 0x10) 的值。
-- [0x16b7c](functions/0x16b7c.c) 将 param\_2 写入 \*param\_1。
-- [0x16b80](functions/0x16b80.c) 读取并返回 param\_1 指向的值。
+- [0x16810](functions/0x16810.c) 实现 nl\_addr\_alloc：初始化、分配或创建对象并建立所需关联；调用 calloc，根据条件分支处理，读写参数对象字段。
+- [0x16828](functions/0x16828.c) 实现 nl\_addr\_build：处理相关业务逻辑；调用 nl\_addr\_alloc、memcpy，根据条件分支处理，返回处理结果。
+- [0x16860](functions/0x16860.c) 实现 nl\_addr\_alloc\_attr：初始化、分配或创建对象并建立所需关联；调用 nla\_data、nla\_len、nl\_addr\_build。
 
 ## 调用线索
 

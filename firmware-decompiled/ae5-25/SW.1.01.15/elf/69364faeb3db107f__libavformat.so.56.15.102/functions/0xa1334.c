@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_seek_frame 的调用。
+// 功能：实现 avformat_seek_file：处理相关业务逻辑；调用 SBORROW4、av_seek_frame、FUN_0009e404、av_rescale_q、VectorShiftRight，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avformat_seek_file
 // 地址：0xa1334
 // 组件：libavformat.so.56.15.102

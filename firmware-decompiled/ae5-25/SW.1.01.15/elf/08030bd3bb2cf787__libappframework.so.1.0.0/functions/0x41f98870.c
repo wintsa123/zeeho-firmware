@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _ModuleInfo 的调用。
+// 功能：释放 QList<_ModuleInfo*>：逆序析构非空 _ModuleInfo 对象并按 0x14 字节释放。
 // 名称：FUN_41f98870
 // 地址：0x41f98870
 // 组件：libappframework.so.1.0.0

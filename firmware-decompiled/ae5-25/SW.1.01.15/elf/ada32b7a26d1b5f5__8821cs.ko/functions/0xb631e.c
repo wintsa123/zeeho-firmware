@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kthread_create_on_node 的调用。
+// 功能：实现 run_thread：解析输入并执行相应处理流程；调用 printk、s、kthread_create_on_node、wake_up_process、rtl8821c_run_thread，使用字符串 "%s%sRTW: %s(%s) start RTWHALXT "，根据条件分支处理，读写参数对象字段。
 // 名称：run_thread
 // 地址：0xb631e
 // 组件：8821cs.ko

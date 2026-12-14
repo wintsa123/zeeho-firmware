@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、software_udf 的调用。
+// 功能：分配 radix 树节点：优先从 per-cpu 预加载池取，否则 slab 分配并初始化
 // 名称：radix_tree_node_alloc
 // 地址：0xc053136c
 // 组件：Linux

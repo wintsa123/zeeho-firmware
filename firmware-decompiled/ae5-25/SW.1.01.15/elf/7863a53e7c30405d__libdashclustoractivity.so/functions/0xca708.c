@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::keyDoubleClickBack：双击返回键挂断电话；打印日志后清空 this+0x7a8，若蓝牙电话状态为 3、4 或 5 则调用 Api_BtPhone::api_btphone_RejectCall 拒接/挂断。
 // 名称：keyDoubleClickBack
 // 地址：0xca708
 // 组件：libdashclustoractivity.so

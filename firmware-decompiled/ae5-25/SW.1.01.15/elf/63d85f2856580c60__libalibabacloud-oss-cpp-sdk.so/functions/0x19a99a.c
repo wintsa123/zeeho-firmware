@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LifecycleRule 的调用。
+// 功能：实现 _Destroy<AlibabaCloud::OSS::LifecycleRule>：清理、释放相关资源或注销对象；调用 std::_Destroy<AlibabaCloud::OSS::LifecycleRule>、AlibabaCloud::OSS::LifecycleRule::~LifecycleRule，返回处理结果。
 // 名称：_Destroy<AlibabaCloud::OSS::LifecycleRule>
 // 地址：0x19a99a
 // 组件：libalibabacloud-oss-cpp-sdk.so

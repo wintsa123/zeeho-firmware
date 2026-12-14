@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_InitMarkup、SetDoc 的调用。
+// 功能：实现 GetError[abi:cxx11]：输出日志或调试信息；调用 ECSDK_MARKUP::CMarkup::GetError_abi_cxx11_、x_InitMarkup、SetDoc、FindElem、CMarkup，使用字符串 "root_has_sibling"，并访问全局量 LAB_0018fbf0，根据条件分支处理。
 // 名称：GetError[abi:cxx11]
 // 地址：0x18fb90
 // 组件：libECSDK.so

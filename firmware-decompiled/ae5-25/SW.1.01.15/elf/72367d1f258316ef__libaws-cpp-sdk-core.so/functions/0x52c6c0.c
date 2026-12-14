@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 释放原始消息；入参 param_1，主要调用 FUN_0052c5dc、FUN_004f7fdc，并写入 p1+0x236 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_free
 // 地址：0x52c6c0
 // 组件：libaws-cpp-sdk-core.so

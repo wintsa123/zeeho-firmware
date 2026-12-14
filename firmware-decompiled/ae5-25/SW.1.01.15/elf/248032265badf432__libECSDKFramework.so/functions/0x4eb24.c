@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、ecLog 的调用。
+// 功能：向车机发送 0xd00 TTS 播放事件，携带文本和类型参数；未初始化返回 -1。
 // 名称：playCarTTS
 // 地址：0x4eb24
 // 组件：libECSDKFramework.so

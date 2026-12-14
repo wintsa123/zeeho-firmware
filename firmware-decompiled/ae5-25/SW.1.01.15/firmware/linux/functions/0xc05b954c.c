@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit 的调用。
+// 功能：释放 USB 设备号：清除总线 devnum 位图中对应的位。
 // 名称：release_devnum
 // 地址：0xc05b954c
 // 组件：Linux

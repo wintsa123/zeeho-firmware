@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_samples_get_buffer_size、av_sample_fmt_is_planar 的调用。
+// 功能：实现 avcodec_fill_audio_frame：处理相关业务逻辑；调用 av_samples_get_buffer_size、av_sample_fmt_is_planar、SBORROW4、av_mallocz、av_samples_fill_arrays，根据条件分支处理，读写参数对象字段。
 // 名称：avcodec_fill_audio_frame
 // 地址：0x33fe40
 // 组件：libavcodec.so.56.13.100

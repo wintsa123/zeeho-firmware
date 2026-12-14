@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取任务 mm_struct 并原子增加 mm_users 引用计数，任务已退出或无 mm 时不返回。
 // 名称：get_task_mm
 // 地址：0xc041d200
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：延迟释放 BPF 程序：把程序内嵌 work 的回调设为 bpf_prog_free_deferred 并用 queue_work_on 投递到工作队列。
 // 名称：bpf_prog_free
 // 地址：0xc045e9bc
 // 组件：Linux

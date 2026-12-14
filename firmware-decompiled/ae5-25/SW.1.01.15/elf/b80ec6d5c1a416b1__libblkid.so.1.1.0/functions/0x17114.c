@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、blkid_verify 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 access、blkid_verify、__ctype_b_loc、FUN_0002996c、FUN_00018308，使用字符串 "/dev/mapper"，并访问全局量 LAB_0001724a，根据条件分支处理。
 // 名称：FUN_00017114
 // 地址：0x17114
 // 组件：libblkid.so.1.1.0

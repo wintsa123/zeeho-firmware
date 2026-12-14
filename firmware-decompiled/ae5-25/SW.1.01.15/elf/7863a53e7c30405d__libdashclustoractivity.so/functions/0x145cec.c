@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：取自定义功能栈下一个可用索引：遍历 this+0x3c 的 5 个槽，找到第一个 0 返回 index-1，全满返回 4。
 // 名称：property_Stack_getStackCntindex
 // 地址：0x145cec
 // 组件：libdashclustoractivity.so

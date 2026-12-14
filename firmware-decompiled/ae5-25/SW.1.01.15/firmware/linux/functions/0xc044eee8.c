@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_switch_state、clockevents_program_event 的调用。
+// 功能：编程 tick 事件：若到期为 KTIME_MAX 则切到 ONESHOT_STOPPED；必要时从停止状态恢复单次模式，再调用 clockevents_program_event，允许按需重试。
 // 名称：tick_program_event
 // 地址：0xc044eee8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Reader::skipSpaces，跳过输入流当前位置的空白字符。
 // 名称：skipSpaces
 // 地址：0x6b27c
 // 组件：libECSDKFramework.so

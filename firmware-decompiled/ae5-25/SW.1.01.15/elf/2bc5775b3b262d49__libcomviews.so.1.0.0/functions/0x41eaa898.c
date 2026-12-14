@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：创建二维码 UI 场景：pQrScene 为空时实例化 QrScene 并设置几何尺寸。
 // 名称：creatQrUiScene
 // 地址：0x41eaa898
 // 组件：libcomviews.so.1.0.0

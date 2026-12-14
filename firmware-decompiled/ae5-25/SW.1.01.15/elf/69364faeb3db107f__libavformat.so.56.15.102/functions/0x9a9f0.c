@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_crc_get_table、av_crc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_crc_get_table、av_crc。
 // 名称：FUN_0009a9f0
 // 地址：0x9a9f0
 // 组件：libavformat.so.56.15.102

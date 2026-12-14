@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、fusion_reactor_detach_global 的调用。
+// 功能：实现 dfb_surface_set_palette：设置、写入或发送数据；调用 fusion_skirmish_prevail、fusion_reactor_detach_global、fusion_ref_down、fusion_ref_up、fusion_reactor_attach_global，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_surface_set_palette
 // 地址：0x588bc
 // 组件：libdirectfb-1.6.so.0.3.0

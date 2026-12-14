@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取取反布尔模块参数：对存储值取反后用 sprintf 输出 N 或 Y，配合 param_set_invbool 使用。
 // 名称：param_get_invbool
 // 地址：0xc042eda0
 // 组件：Linux

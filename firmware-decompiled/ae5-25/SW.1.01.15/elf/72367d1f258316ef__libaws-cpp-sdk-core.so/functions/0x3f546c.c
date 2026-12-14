@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<_Hash_node>::allocate：断言 allocator 后按 n 个哈希节点大小通过 aws_mem_acquire 分配节点内存。
 // 名称：allocate
 // 地址：0x3f546c
 // 组件：libaws-cpp-sdk-core.so

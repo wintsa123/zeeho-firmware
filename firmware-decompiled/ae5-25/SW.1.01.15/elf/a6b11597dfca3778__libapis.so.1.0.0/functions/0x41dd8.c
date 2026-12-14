@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<int>::detach_helper_grow()：调用 QListData::detach_grow 分配扩容后的新数据块，用 memcpy 迁移增长位置前后两段 int 元素，旧数据引用归零时 QListData::dispose，返回新增元素位置指针。
 // 名称：detach_helper_grow
 // 地址：0x41dd8
 // 组件：libapis.so.1.0.0

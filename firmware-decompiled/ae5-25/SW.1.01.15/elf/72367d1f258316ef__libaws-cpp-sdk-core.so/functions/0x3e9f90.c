@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_get_number、__aeabi_d2lz 的调用。
+// 功能：判断 JSON 数字是否为可精确表示的整数类型：取 double 数值后经 __aeabi_d2lz 转 long long 再转回 double 比较是否相等。
 // 名称：IsIntegerType
 // 地址：0x3e9f90
 // 组件：libaws-cpp-sdk-core.so

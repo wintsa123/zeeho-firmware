@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimation::start、QMessageLogger::debug 的调用。
+// 功能：platformtheme::Animation_Aend_init：ACC 场景退场动画入口，启动 this+0x53c 的 QAbstractAnimation 并输出日志。
 // 名称：Animation_Aend_init
 // 地址：0xd5310
 // 组件：libdashclustoractivity.so

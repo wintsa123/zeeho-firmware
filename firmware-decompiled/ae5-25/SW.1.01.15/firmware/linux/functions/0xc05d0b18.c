@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、composite_dev_prepare 的调用。
+// 功能：复合设备绑定：分配 composite_dev 并初始化函数/字符串链表，调用 composite_dev_prepare、驱动 bind 回调与描述符配置，失败时 __composite_unbind 回滚。
 // 名称：composite_bind
 // 地址：0xc05d0b18
 // 组件：Linux

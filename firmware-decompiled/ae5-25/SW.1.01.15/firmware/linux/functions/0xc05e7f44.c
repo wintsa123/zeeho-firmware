@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、input_set_keycode 的调用。
+// 功能：处理 EVIOCSKEYCODE_V2：拷贝 input_keymap_entry 并调用 input_set_keycode 设置新键码。
 // 名称：evdev_handle_set_keycode_v2
 // 地址：0xc05e7f44
 // 组件：Linux

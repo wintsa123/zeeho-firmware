@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PHY_InitTxPowerByRate、phy_ConfigBBWithPgParaFile 的调用。
+// 功能：实现 phy_load_tx_power_by_rate：查询、读取或获取所需数据；调用 PHY_InitTxPowerByRate、phy_ConfigBBWithPgParaFile、odm_config_bb_with_header_file、printk、s，使用字符串 "PHY_REG_PG.txt"，根据条件分支处理，读写参数对象字段。
 // 名称：phy_load_tx_power_by_rate
 // 地址：0xa078c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 slab 缓存是否不可合并：检查 SLAB_NEVER_MERGE 标志、ctor 与特殊属性。
 // 名称：slab_unmergeable
 // 地址：0xc0476b38
 // 组件：Linux

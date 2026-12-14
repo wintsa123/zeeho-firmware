@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_lookup_template、crypto_register_instance 的调用。
+// 功能：算法探测内核线程：查找模板并调用其 create 回调实例化算法，成功时注册实例并唤醒等待者，失败则将算法标记测试失败并释放资源。
 // 名称：cryptomgr_probe
 // 地址：0xc0509af0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、strcmp 的调用。
+// 功能：实现 callrpc：处理相关业务逻辑；调用 FUN_41e25938、calloc、malloc、strcmp、close，操作全局量 LAB_41e1f428，根据条件分支处理，读写参数对象字段。
 // 名称：callrpc
 // 地址：0x41e1f394
 // 组件：libc-2.30.so

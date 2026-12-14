@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Now、Millis 的调用。
+// 功能：DateTime::CurrentTimeMillis：先调用 Now 取得当前 DateTime 再取其 Millis 毫秒值返回。
 // 名称：CurrentTimeMillis
 // 地址：0x340c88
 // 组件：libaws-cpp-sdk-core.so

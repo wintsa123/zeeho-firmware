@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QMessageLogger::debug 的调用。
+// 功能：打印连接失败列表：遍历 QList<_BTAddr>，把每个 6 字节地址转 hex 并输出调试日志。
 // 名称：PrintConnectFiled
 // 地址：0x1527a4
 // 组件：libdashclustoractivity.so

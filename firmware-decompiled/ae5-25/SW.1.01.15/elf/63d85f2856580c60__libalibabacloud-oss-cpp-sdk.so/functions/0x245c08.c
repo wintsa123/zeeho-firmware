@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare 的调用。
+// 功能：实现 operator<=：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE、std::__cxx11::string::compare。
 // 名称：operator<=
 // 地址：0x245c08
 // 组件：libalibabacloud-oss-cpp-sdk.so

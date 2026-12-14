@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_task_permission、current_kernel_time64 的调用。
+// 功能：keyring 搜索辅助：校验搜索凭据权限与 keyring 有效性，用 search_nested_keyrings 搜索目标 keyring 并处理返回的 key 引用/错误码，超时或无效返回相应错误。
 // 名称：keyring_search_aux
 // 地址：0xc0500abc
 // 组件：Linux

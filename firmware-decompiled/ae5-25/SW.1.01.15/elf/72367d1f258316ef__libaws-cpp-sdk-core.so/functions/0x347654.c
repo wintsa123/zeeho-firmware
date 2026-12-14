@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、allocator 的调用。
+// 功能：DocumentView::GetAllObjects() const：遍历当前 cJSON 对象的子节点，取出键名并以 DocumentView 包装子节点，构造 map<string, DocumentView> 返回。
 // 名称：GetAllObjects[abi:cxx11]
 // 地址：0x347654
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_serial_port_can_send 的调用。
+// 功能：查询 AAP 当前是否可发送数据（已连接且串口允许发送）。
 // 名称：aap_can_send
 // 地址：0x4e640
 // 组件：libbt-ipc.so

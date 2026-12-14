@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMouseEvent::QMouseEvent、QGraphicsSceneMouseEvent::screenPos 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、QMouseEvent::QMouseEvent、QGraphicsSceneMouseEvent::screenPos、FUN_41873984、QGraphicsSceneMouseEvent::button，操作全局量 LAB_4198cb5e、LAB_4198cb88，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4198cb48
 // 地址：0x4198cb48
 // 组件：libQt5Widgets.so.5.3.2

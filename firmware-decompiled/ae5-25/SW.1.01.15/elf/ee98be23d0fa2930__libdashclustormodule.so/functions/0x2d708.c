@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理蓝牙电话连接状态变化：写入 this[0x10]、转交 ATE 结果处理并发出 m_signal_mbtConnect。
 // 名称：dashclutorModule_btphoneConnect
 // 地址：0x2d708
 // 组件：libdashclustormodule.so

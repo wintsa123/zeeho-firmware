@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 d2i_RSAPrivateKey_fp：处理相关业务逻辑；操作全局量 LAB_000e240c，返回处理结果。
 // 名称：d2i_RSAPrivateKey_fp
 // 地址：0x1e7f84
 // 组件：libECSDK.so

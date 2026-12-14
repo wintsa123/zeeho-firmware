@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：创建并初始化 H2 连接对象（0x300 字节）：安装 vtable、分配器与客户端/服务端角色，保存选项；初始化两个通道任务 "HTTP/2 cross-thread work"、"HTTP/2 outgoing frames"、引用计数、流控窗口默认值、五个双链表、活动流哈希表、已关闭流 FIFO 缓存、互斥量及帧编解码器，失败处记录具体初始化错误
 // 名称：FUN_004344cc
 // 地址：0x4344cc
 // 组件：libaws-cpp-sdk-core.so

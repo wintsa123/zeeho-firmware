@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ConfigAndCredentialsCacheManager::GetCredentialsProfile 的调用。
+// 功能：Config 的 GetCachedCredentialsProfile 实现：从全局凭据缓存复制返回指定 profile 的凭据配置。
 // 名称：GetCachedCredentialsProfile
 // 地址：0x382398
 // 组件：libaws-cpp-sdk-core.so

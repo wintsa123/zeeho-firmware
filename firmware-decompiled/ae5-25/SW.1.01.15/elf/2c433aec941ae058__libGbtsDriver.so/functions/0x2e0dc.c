@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_CsrPmemFree 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver_get_log_level、fprintf、driver_CsrPmemFree、driver_get_module、rechange_nvm_qcom，使用字符串 "[GOC-D] get_patch:%d,fw_len:%ld,rampatch_down…"，并访问全局量 DAT_00143bbc，根据条件分支处理。
 // 名称：FUN_0002e0dc
 // 地址：0x2e0dc
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseField、ExtensionFinder 的调用。
+// 功能：实现 ParseField：解析输入并执行相应处理流程；调用 google::protobuf::internal::ExtensionSet::ParseField、ExtensionFinder::~ExtensionFinder，操作全局量 PTR__FieldSkipper_00036d7c、PTR__GeneratedExtensionFinder_00036d1c，返回处理结果。
 // 名称：ParseField
 // 地址：0x1fe14
 // 组件：libprotobuf-lite.so.8.0.0

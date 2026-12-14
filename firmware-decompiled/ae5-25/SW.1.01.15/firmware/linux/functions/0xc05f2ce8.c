@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_frequency_table_cpuinfo、printk 的调用。
+// 功能：校验频率表并绑定到 policy：调用 cpuinfo 计算频率范围，按驱动要求检查排序与重复项，设置 policy->freq_table。
 // 名称：cpufreq_table_validate_and_show
 // 地址：0xc05f2ce8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、allocate 的调用。
+// 功能：QVector<LineElement> 写时复制 detach：共享时按当前元素数重分配；容量为 0 时分配空数据块。
 // 名称：detach
 // 地址：0x112000
 // 组件：libdashclustoractivity.so

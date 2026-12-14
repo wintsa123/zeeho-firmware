@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、_M_transform 的调用。
+// 功能：实现 do_transform：构造异常对象并抛出异常；调用 __cxx11::wstring::_M_construct<wchar_t_const*>、__cxa_throw_bad_array_new_length、operator_new__、_M_transform、operator_delete__，使用字符串 "basic_string::append"，根据条件分支处理，包含循环遍历。
 // 名称：do_transform
 // 地址：0x41cda3c4
 // 组件：libstdc++.so.6.0.28

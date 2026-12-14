@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_physts_0_jgr3、phydm_get_physts_ofdm_cmn_jgr3 的调用。
+// 功能：实现 phydm_rx_physts_jgr3：处理相关业务逻辑；调用 phydm_get_physts_0_jgr3、phydm_get_physts_ofdm_cmn_jgr3、phydm_get_physts_1_others_jgr3、phydm_get_physts_4_others_jgr3、phydm_get_physts_6_jgr3，按多分支选择处理路径，读写参数对象字段。
 // 名称：phydm_rx_physts_jgr3
 // 地址：0xcf784
 // 组件：8733bs.ko

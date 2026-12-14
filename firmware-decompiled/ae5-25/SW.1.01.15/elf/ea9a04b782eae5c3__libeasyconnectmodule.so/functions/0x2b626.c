@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECSDKFrameWork::ECOTAUpdateSoftware::ECOTAUpdateSoftware、push_back 的调用。
+// 功能：EasyConnectModuleImpl::OnOTAUpdateCheckResultHandler：遍历 ECOTAUpdateSoftware 向量把每项首字段 std::string 收集到 vector<string>，再调用 ECSDKFrameWork::ECSDKOTAManager::getInstance() 虚表 +0xc 的方法处理 OTA 检查结果。
 // 名称：OnOTAUpdateCheckResultHandler
 // 地址：0x2b626
 // 组件：libeasyconnectmodule.so

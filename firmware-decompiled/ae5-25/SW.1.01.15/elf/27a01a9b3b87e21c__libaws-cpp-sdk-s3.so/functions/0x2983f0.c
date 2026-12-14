@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Any_data::_M_access<std::type_info_const*>、FUN_002a2ef2、FUN_002a2ed8、FUN_002a2f0a、FUN_002a2f46，操作全局量 PTR_vtable_00344dd4，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_002983f0
 // 地址：0x2983f0
 // 组件：libaws-cpp-sdk-s3.so

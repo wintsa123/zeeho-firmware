@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECIntegration::getQRCodeUrlRequest 的调用。
+// 功能：实现 getQRCodeUrlRequest：查询、读取或获取所需数据；调用 ECSink::getQRCodeUrlRequest、ECIntegration::getQRCodeUrlRequest，返回处理结果。
 // 名称：getQRCodeUrlRequest
 // 地址：0x5dcc8
 // 组件：libECSink.so

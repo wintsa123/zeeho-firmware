@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__ops::_Iter_less_iter::operator 的调用。
+// 功能：遍历无符号整数区间并返回指向最小元素的迭代器
 // 名称：__min_element<unsigned_int_const*,__gnu_cxx::__ops::_Iter_less_iter>
 // 地址：0x32600e
 // 组件：libaws-cpp-sdk-core.so

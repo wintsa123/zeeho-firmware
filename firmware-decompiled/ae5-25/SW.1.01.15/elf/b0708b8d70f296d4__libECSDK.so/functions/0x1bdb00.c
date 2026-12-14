@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_get_signed_attribute、OBJ_nid2obj 的调用。
+// 功能：实现 PKCS7_add_attrib_content_type：设置、写入或发送数据；调用 PKCS7_get_signed_attribute、OBJ_nid2obj、PKCS7_add_signed_attribute，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add_attrib_content_type
 // 地址：0x1bdb00
 // 组件：libECSDK.so

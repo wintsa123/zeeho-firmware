@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：蓝牙音乐播放状态槽：保存状态值；状态1走虚表 +0x10c，状态0或2走 +0x110，其它值忽略。
 // 名称：signal_btMusic_Play_Status
 // 地址：0x6b9fc
 // 组件：libcfeasyconnect.so

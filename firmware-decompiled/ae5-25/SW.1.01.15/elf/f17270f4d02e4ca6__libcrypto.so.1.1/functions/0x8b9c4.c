@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_current_id 的调用。
+// 功能：实现 BN_BLINDING_set_current_thread：设置、写入或发送数据；调用 CRYPTO_THREAD_get_current_id，读写参数对象字段。
 // 名称：BN_BLINDING_set_current_thread
 // 地址：0x8b9c4
 // 组件：libcrypto.so.1.1

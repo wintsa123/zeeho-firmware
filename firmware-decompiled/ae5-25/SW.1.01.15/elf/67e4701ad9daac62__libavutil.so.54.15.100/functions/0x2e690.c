@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 10。
+// 功能：实现 av_get_planar_sample_fmt：查询、读取或获取所需数据；操作全局量 DAT_0004556c、DAT_00045570，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff。
 // 名称：av_get_planar_sample_fmt
 // 地址：0x2e690
 // 组件：libavutil.so.54.15.100

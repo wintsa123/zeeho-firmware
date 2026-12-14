@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、coprocessor_moveto 的调用。
+// 功能：exec 时清理线程 FPU 状态：清零任务 0x4c/0x68 区域、重置 CP15 协处理器访问控制并通知线程 notifier 链
 // 名称：flush_thread
 // 地址：0xc040e65c
 // 组件：Linux

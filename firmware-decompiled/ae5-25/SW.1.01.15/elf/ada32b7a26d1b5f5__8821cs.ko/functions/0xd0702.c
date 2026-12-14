@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_fw_trace_handler、phydm_c2h_ra_report_handler 的调用。
+// 功能：实现 phydm_c2H_content_parsing：处理相关业务逻辑；调用 phydm_fw_trace_handler、phydm_c2h_ra_report_handler、odm_c2h_ra_para_report_handler、phydm_clm_c2h_report_handler、phydm_fw_trace_handler_code，使用字符串 "[Warning] Error C2H ID=%d, len=%d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：phydm_c2H_content_parsing
 // 地址：0xd0702
 // 组件：8821cs.ko

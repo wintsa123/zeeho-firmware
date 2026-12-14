@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire、aws_logger_get 的调用。
+// 功能：socket 事件处理：按可读、可写、错误事件分发处理
 // 名称：FUN_004664d4
 // 地址：0x4664d4
 // 组件：libaws-cpp-sdk-core.so

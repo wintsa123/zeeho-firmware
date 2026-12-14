@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、software_udf 的调用。
+// 功能：合并 memblock_type 中相邻且同类型的 region：遍历 regions 数组，若前一项 end==后一项 base 则扩展前项并移除后项，使数组保持紧凑，返回合并后的数量。
 // 名称：memblock_merge_regions
 // 地址：0xc0485134
 // 组件：Linux

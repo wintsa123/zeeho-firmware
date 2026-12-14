@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type 的调用。
+// 功能：实现 plist_get_bool_val：查询、读取或获取所需数据；调用 plist_get_node_type、FUN_00014a1e，根据条件分支处理。
 // 名称：plist_get_bool_val
 // 地址：0x15264
 // 组件：libplist.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPortParDefault、CsrBtCmSdsUnRegisterExtReqSend 的调用。
+// 功能：实现 CsrBtSppActivatedStateSdsUnregisterCfmHandler：清理、释放相关资源或注销对象；调用 CsrBtPortParDefault、FUN_00180260、CsrBtCmSdsUnRegisterExtReqSend、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppActivatedStateSdsUnregisterCfmHandler
 // 地址：0x182044
 // 组件：libGbtsTask.so

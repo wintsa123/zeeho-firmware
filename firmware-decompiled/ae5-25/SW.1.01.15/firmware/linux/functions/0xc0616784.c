@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release 的调用。
+// 功能：socket 文件的 close 回调：由 inode 找回嵌入的 struct socket 并调用 sock_release，返回 0。
 // 名称：sock_close
 // 地址：0xc0616784
 // 组件：Linux

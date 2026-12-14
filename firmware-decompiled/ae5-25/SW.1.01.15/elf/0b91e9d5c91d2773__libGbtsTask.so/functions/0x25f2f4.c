@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Send_DM_Mode_Change_Event、timer_start 的调用。
+// 功能：实现 dm_acl_hci_mode_change：处理相关业务逻辑；调用 block、Send_DM_Mode_Change_Event、__stack_chk_fail、timer_start、dm_acl_set_link_policy，使用字符串 "%s"，并访问全局量 LAB_0025f2c0，根据条件分支处理。
 // 名称：dm_acl_hci_mode_change
 // 地址：0x25f2f4
 // 组件：libGbtsTask.so

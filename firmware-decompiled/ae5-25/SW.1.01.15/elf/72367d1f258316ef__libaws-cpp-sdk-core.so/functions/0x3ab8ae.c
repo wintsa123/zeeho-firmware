@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindAttribute、XMLAttribute::QueryBoolValue 的调用。
+// 功能：按名称查找 XML 元素属性并解析为 bool；属性缺失时返回错误码 1。
 // 名称：QueryBoolAttribute
 // 地址：0x3ab8ae
 // 组件：libaws-cpp-sdk-core.so

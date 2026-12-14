@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SRP_get_default_gN、RAND_bytes 的调用。
+// 功能：实现 SRP_create_verifier：初始化、分配或创建对象并建立所需关联；调用 SRP_get_default_gN、RAND_bytes、BN_bin2bn、SRP_create_verifier_BN、BN_bn2bin，使用字符串 "crypto/srp/srp_vfy.c"，并访问全局量 LAB_0014e290，根据条件分支处理。
 // 名称：SRP_create_verifier
 // 地址：0x14e1f0
 // 组件：libcrypto.so.1.1

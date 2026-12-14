@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtol 的调用。
+// 功能：实现 selectSource：查询、读取或获取所需数据；调用 ClientSourceSetting::selectSource、getenv、strtol、RemoteCall::rcalloc、RemoteCall::call，使用字符串 "USE_NEW_MAIN_AUDIO_SOURCE_MANAGEMENT"，根据条件分支处理，读写参数对象字段。
 // 名称：selectSource
 // 地址：0x257b8
 // 组件：libasclient.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、AutoConnectDevice::getInstance 的调用。
+// 功能：实现 btSrv_startAutoConnection：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv_startAutoConnection、__android_log_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv_startAutoConnection，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_startAutoConnection
 // 地址：0x3b2d0
 // 组件：libbluetooth_service.so

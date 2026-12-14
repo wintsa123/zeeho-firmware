@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec、rtnl_trylock 的调用。
+// 功能：处理 forwarding sysctl 写入：更新 devconf 后调用 dev_forward_change 调整组播与转发，清理默认路由并发送 netconf 通知。
 // 名称：addrconf_sysctl_forward
 // 地址：0xc069f56c
 // 组件：Linux

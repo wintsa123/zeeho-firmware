@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 IDirectFBFont_FT2_dtor：处理相关业务逻辑；操作全局量 LAB_00010cc8、PTR_s_HxDpG_000240b0。
 // 名称：IDirectFBFont_FT2_dtor
 // 地址：0x10dd0
 // 组件：libidirectfbfont_ft2.so

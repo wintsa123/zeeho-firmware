@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：取消蓝牙设备发现：发送 AT+SCAN 停止扫描命令并返回结果符号位。
 // 名称：BTSrv_cancelDiscovery
 // 地址：0x34950
 // 组件：libbt-ipc.so

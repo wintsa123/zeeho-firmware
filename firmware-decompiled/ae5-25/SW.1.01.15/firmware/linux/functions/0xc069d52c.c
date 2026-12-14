@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mmiocpy 的调用。
+// 功能：从 IPv6 接口地址项出发，按前缀长度掩码构造任播地址并清零主机位，若地址非全零则调用 __ipv6_dev_ac_dec 从设备的任播地址表中移除该地址。
 // 名称：addrconf_leave_anycast
 // 地址：0xc069d52c
 // 组件：Linux

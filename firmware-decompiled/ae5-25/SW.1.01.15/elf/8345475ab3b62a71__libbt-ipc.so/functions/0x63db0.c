@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CAP_EVENT_DEBUG、reverse_bd_addr 的调用。
+// 功能：AVCTP 连接事件回调：处理 L2CAP 事件/连接请求，解析连接确认与配置，生成连接指示并查询远端 SDP。
 // 名称：avrcp_packet_handler
 // 地址：0x63db0
 // 组件：libbt-ipc.so

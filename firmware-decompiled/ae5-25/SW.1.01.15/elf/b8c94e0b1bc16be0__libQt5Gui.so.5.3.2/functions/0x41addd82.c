@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCursor::pos、QPixmap::size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QCursor::pos、QPixmap::size、QPixmap::isNull、QBackingStore::size、QBackingStore::resize，操作全局量 LAB_41adddd8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41addd82
 // 地址：0x41addd82
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 string 迭代器的元素距离，按 sizeof(string)=0x18 换算指针差。
 // 名称：operator-
 // 地址：0xca116
 // 组件：libtesting-resources.so

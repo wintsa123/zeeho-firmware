@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewParserCtxt、xmlCanonicPath 的调用。
+// 功能：实现 xmlSAXParseDTD：解析输入并执行相应处理流程；调用 xmlNewParserCtxt、xmlCanonicPath、xmlFreeParserCtxt、xmlPushInput、xmlDetectCharEncoding，使用字符串 "1.0"，并访问全局量 LAB_00042b0c，根据条件分支处理。
 // 名称：xmlSAXParseDTD
 // 地址：0x429c0
 // 组件：libxml2.so.2.9.4

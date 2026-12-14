@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_write、CARRY4 的调用。
+// 功能：MTD 向量写：遍历 kvec 数组逐个调用 mtd_write 写入数据，累加实际写入长度，出现短写时返回 -EIO。
 // 名称：mtd_writev
 // 地址：0xc05a7ea4
 // 组件：Linux

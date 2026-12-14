@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rwflow_find_first_good_block、__android_log_print 的调用。
+// 功能：实现 vendor_data_fast_load：查询、读取或获取所需数据；调用 rwflow_find_first_good_block、__android_log_print、malloc、memset、vendor_data_read_partition，使用字符串 "VENDORDATA"，根据条件分支处理，读写参数对象字段。
 // 名称：vendor_data_fast_load
 // 地址：0x12c84
 // 组件：libspvendordata.so

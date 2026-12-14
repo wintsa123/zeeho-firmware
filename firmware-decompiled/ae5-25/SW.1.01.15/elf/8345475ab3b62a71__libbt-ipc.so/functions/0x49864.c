@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 挂断通话接口：按通话状态分派挂断/拒接/释放/三方通话操作，必要时启动语音识别或延迟音频停止。
 // 名称：btAPI_HFP_SNK_Call_Terminate
 // 地址：0x49864
 // 组件：libbt-ipc.so

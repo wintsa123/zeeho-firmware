@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dabe4、FUN_414f8bc8。
+// 功能：实现 path：处理相关业务逻辑；调用 QFileInfo::path、FUN_414dabe4、FUN_414f8bc8、FUN_415737c8，操作全局量 DAT_4168a095，根据条件分支处理，返回处理结果。
 // 名称：path
 // 地址：0x415569cc
 // 组件：libQt5Core.so.5.3.2

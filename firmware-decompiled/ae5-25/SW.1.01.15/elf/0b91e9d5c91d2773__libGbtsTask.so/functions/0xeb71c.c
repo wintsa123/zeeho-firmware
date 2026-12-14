@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_max_pair_list、CsrPmemAlloc 的调用。
+// 功能：实现 pairlist_sort：复制、移动或整理数据；调用 ap_get_max_pair_list、CsrPmemAlloc、memset、pthread_mutex_lock、config_read，使用字符串 "pairlistindex"，并访问全局量 DAT_004787d0，根据条件分支处理。
 // 名称：pairlist_sort
 // 地址：0xeb71c
 // 组件：libGbtsTask.so

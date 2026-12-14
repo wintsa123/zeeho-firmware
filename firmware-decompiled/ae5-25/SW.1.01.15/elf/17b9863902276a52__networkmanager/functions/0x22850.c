@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001d746、operator_new、std::__cxx11::string::string、FUN_000227f0、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_00022946、LAB_000228ca，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00022850
 // 地址：0x22850
 // 组件：networkmanager

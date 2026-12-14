@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：实现 dfb_gfxcard_calc_buffer_size：检查条件或比较数据并返回判断结果；调用 __aeabi_uidivmod，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_gfxcard_calc_buffer_size
 // 地址：0x4e634
 // 组件：libdirectfb-1.6.so.0.3.0

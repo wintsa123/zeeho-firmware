@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetIntSubset、xmlUnlinkNode 的调用。
+// 功能：实现 xmlSAX2InternalSubset：处理相关业务逻辑；调用 xmlGetIntSubset、xmlUnlinkNode、xmlFreeDtd、xmlCreateIntSubset、FUN_0009ae68，使用字符串 "xmlSAX2InternalSubset"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSAX2InternalSubset
 // 地址：0x9c504
 // 组件：libxml2.so.2.7.8

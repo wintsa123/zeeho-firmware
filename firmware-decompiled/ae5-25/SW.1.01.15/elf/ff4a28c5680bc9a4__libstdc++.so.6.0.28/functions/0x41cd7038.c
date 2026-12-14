@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：实现 _M_extract_num：查询、读取或获取所需数据；调用 use_facet<std::ctype<char>>，操作全局量 LAB_41cd7198、LAB_41cd71b8，根据条件分支处理，包含循环遍历。
 // 名称：_M_extract_num
 // 地址：0x41cd7038
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateReset 的调用。
+// 功能：实现 inflateReset2：清理、释放相关资源或注销对象；调用 inflateReset，操作全局量 LAB_00014a52，根据条件分支处理，读写参数对象字段。
 // 名称：inflateReset2
 // 地址：0x14a1e
 // 组件：libz.so.1.2.8

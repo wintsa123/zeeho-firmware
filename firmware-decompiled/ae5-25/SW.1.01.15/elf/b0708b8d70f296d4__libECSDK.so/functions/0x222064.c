@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_set 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_s_file、BIO_set、BIO_ctrl、BIO_printf，使用字符串 "%s"。
 // 名称：FUN_00222064
 // 地址：0x222064
 // 组件：libECSDK.so

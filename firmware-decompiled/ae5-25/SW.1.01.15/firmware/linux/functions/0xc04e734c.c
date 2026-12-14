@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的分配路径（fuse_alloc_inode），调用 kmem_cache_alloc、__init_waitqueue_head、__mutex_init。
+// 功能：从 slab 分配 fuse_inode：初始化写文件链表、写回请求链表、页等待队列、mutex 及各项计数，并预分配 forget 请求对象，任一分配失败则释放并返回空。
 // 名称：fuse_alloc_inode
 // 地址：0xc04e734c
 // 组件：Linux

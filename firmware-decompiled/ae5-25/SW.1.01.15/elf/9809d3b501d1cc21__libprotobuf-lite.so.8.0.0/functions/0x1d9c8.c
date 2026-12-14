@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：实现 Swap：复制、移动或整理数据；调用 google::protobuf::internal::ExtensionSet::Swap，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Swap
 // 地址：0x1d9c8
 // 组件：libprotobuf-lite.so.8.0.0

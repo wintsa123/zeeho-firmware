@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::style 的调用。
+// 功能：实现 _q_hslide：处理相关业务逻辑；调用 QAbstractScrollAreaPrivate::_q_hslide、QWidget::style、FUN_418f183a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_q_hslide
 // 地址：0x419059f4
 // 组件：libQt5Widgets.so.5.3.2

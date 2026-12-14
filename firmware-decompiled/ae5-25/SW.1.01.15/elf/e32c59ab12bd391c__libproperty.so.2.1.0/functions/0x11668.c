@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、PropertyLogError 的调用。
+// 功能：实现 PropertyGet：中止执行流程或报告断言失败；调用 __assert_fail、PropertyLogError、PropertyLog、pthread_mutex_lock、FUN_00010f14，使用字符串 "property"，并访问全局量 LAB_00011686，根据条件分支处理。
 // 名称：PropertyGet
 // 地址：0x11668
 // 组件：libproperty.so.2.1.0

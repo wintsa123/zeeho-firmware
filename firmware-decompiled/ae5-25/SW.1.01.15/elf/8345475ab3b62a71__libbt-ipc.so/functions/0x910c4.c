@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_CalculateFeatures、WebRtcVad_GaussianProbability 的调用。
+// 功能：执行 8 kHz VAD 判决：提取子带特征、更新自适应噪声模型和最小统计并输出语音/非语音状态。
 // 名称：WebRtcVad_CalcVad8khz
 // 地址：0x910c4
 // 组件：libbt-ipc.so

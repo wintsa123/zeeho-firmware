@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示 serio 端口描述字符串，未设置描述时输出 "(none)"。
 // 名称：description_show
 // 地址：0xc05e3a14
 // 组件：Linux

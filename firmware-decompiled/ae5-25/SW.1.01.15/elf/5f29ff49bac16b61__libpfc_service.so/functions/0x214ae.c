@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 TCON_GET_PWM_Duty：查询、读取或获取所需数据；调用 spplfctrl::PlatformControl::TCON_GET_PWM_Duty，操作全局量 LAB_0001c798，返回处理结果。
 // 名称：TCON_GET_PWM_Duty
 // 地址：0x214ae
 // 组件：libpfc_service.so

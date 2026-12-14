@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 1。
+// 功能：单字节 NLS 代码页 uni2char：按 Unicode 高位索引映射表行并取低位字符，空间不足返回 -ENAMETOOLONG，未定义字符返回 -EINVAL。
 // 名称：uni2char
 // 地址：0xc04de770
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GetLength：检查条件或比较数据并返回判断结果；调用 DirectFB::IDataBuffer_Real::GetLength，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GetLength
 // 地址：0x6bfd0
 // 组件：libdirectfb-1.6.so.0.3.0

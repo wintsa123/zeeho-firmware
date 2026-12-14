@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：原子递减引用计数，若计数降为 0 则获取互斥锁并返回 true，否则返回 false，用于对象析构时的加锁保护。
 // 名称：atomic_dec_and_mutex_lock
 // 地址：0xc043a9b4
 // 组件：Linux

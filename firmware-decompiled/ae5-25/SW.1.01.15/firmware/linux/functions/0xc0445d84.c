@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：按 timer_id 从 idr 中查找 POSIX timer 并锁定，校验其属于当前进程，失败返回错误指针
 // 名称：__lock_timer
 // 地址：0xc0445d84
 // 组件：Linux

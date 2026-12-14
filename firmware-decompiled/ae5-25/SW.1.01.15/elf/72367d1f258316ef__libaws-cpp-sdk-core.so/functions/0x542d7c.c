@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset、__tls_get_addr 的调用。
+// 功能：s2n 流密码 RC4 初始化；入参 param_1，主要调用 EVP_CIPHER_CTX_reset，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00542d7c
 // 地址：0x542d7c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btAudioMgr_listPlayerSettingValidValues：处理相关业务逻辑；调用 spbt::BpBlueTooth::btAudioMgr_listPlayerSettingValidValues、__android_log_print，使用字符串 "SPBlueTooth"，返回处理结果。
 // 名称：btAudioMgr_listPlayerSettingValidValues
 // 地址：0x2d9d0
 // 组件：libspbluetooth.so

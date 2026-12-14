@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enableIRQinterrupts、down_read_trylock 的调用。
+// 功能：ARM 一级页表缺页主处理：加读锁查 VMA、按需扩展栈、调用 handle_mm_fault，失败时按用户/内核路径发送信号或修复/终止
 // 名称：do_page_fault
 // 地址：0xc0412a60
 // 组件：Linux

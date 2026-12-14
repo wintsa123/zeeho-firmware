@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、kmem_cache_alloc 的调用。
+// 功能：获取或创建 qdisc 速率表：校验 ratespec（rate 非零、cell_log 等、cellsize 标志），在全局速率表链表中按 12 字节配置与 1024 字节数据表 memcmp 查找，命中则增引用计数；否则从 kmem_cache 分配并复制，按 cell_log 校验合法性后可置标志，返回表指针或 NULL。
 // 名称：qdisc_get_rtab
 // 地址：0xc063f11c
 // 组件：Linux

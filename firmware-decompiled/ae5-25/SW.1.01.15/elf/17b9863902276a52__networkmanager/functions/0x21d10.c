@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、unlink 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、access、unlink、__errno_location、strerror，使用字符串 "WifiConfig"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021d10
 // 地址：0x21d10
 // 组件：networkmanager

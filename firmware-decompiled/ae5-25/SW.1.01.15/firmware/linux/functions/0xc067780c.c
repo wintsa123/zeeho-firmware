@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ping_err、ipv4_update_pmtu 的调用。
+// 功能：处理 ICMP 差错：若带原始 IP 头则调用 ping_err 通知关联套接字，遇需分片码调用 ipv4_update_pmtu 更新 PMTU，遇重定向码调用 ipv4_redirect 更新路由。
 // 名称：icmp_err
 // 地址：0xc067780c
 // 组件：Linux

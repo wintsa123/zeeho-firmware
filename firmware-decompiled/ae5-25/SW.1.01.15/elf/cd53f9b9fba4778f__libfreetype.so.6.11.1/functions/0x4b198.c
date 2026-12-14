@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Done_Glyph、ft_mem_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FT_Done_Glyph、FUN_0004b110、ft_mem_free，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b198
 // 地址：0x4b198
 // 组件：libfreetype.so.6.11.1

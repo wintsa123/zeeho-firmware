@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、testing::internal::posix::FileNo 的调用。
+// 功能：按颜色需求将格式串包裹 ANSI 转义序列后执行 printf 风格输出，并恢复默认颜色。
 // 名称：FUN_000ac6c8
 // 地址：0xac6c8
 // 组件：libtesting-resources.so

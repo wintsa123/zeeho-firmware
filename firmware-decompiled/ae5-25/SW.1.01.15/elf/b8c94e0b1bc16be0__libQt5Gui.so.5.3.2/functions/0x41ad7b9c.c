@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFactoryLoader::keyMap、QFactoryLoader::instance 的调用。
+// 功能：实现 initialize：初始化、分配或创建对象并建立所需关联；调用 QPlatformAccessibility::initialize、FUN_41ad7b00、QFactoryLoader::keyMap、QFactoryLoader::instance、QMetaObject::cast，操作全局量 DAT_41bfa754、DAT_41bfa750，根据条件分支处理，包含循环遍历。
 // 名称：initialize
 // 地址：0x41ad7b9c
 // 组件：libQt5Gui.so.5.3.2

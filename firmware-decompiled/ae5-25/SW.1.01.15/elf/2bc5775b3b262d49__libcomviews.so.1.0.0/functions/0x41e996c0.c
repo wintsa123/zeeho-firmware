@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BaseControl 自定义事件分发：按事件类型与 SysEvent 索引驱动蓝牙可见、CarPlay 确认、配对超限、可用设备、CP 无线超时等提示框，并处理视图反转事件。
 // 名称：customEvent
 // 地址：0x41e996c0
 // 组件：libcomviews.so.1.0.0

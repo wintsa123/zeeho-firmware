@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __aeabi_vec_ctor_cookie_nodtor：处理相关业务逻辑；调用 __cxa_vec_ctor，根据条件分支处理，读写参数对象字段。
 // 名称：__aeabi_vec_ctor_cookie_nodtor
 // 地址：0x41c9d374
 // 组件：libstdc++.so.6.0.28

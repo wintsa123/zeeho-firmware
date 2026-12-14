@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_free、av_freep 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_dict_free、av_freep、FUN_002499fc、av_log、big，使用字符串 "MJPEG packet 0x%x too big (%d/%d), corrupt da…"，并访问全局量 LAB_00249de6，按多分支选择处理路径。
 // 名称：FUN_00249c88
 // 地址：0x249c88
 // 组件：libavcodec.so.56.13.100

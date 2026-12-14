@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parse 的调用。
+// 功能：Reader::parse(istream&, Value&, bool) 重载：用 std::getline 从输入流读一行到临时 std::string，再调用区间版 parse，最后释放临时缓冲区。
 // 名称：parse
 // 地址：0x707f4
 // 组件：libECSDKFramework.so

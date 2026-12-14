@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SignAndMagnitudeToBiased 的调用。
+// 功能：计算两个 double 的符号-幅值编码之间的偏置调整距离，用于浮点近似比较。
 // 名称：DistanceBetweenSignAndMagnitudeNumbers
 // 地址：0xcb74e
 // 组件：libtesting-resources.so

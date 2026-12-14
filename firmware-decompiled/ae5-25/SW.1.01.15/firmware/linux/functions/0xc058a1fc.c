@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_pm_qos_read_value 的调用。
+// 功能：检查设备是否允许 runtime suspend：校验 error、disable_depth、usage_count、irq_safe、last_busy 与 QoS 约束。
 // 名称：rpm_check_suspend_allowed
 // 地址：0xc058a1fc
 // 组件：Linux

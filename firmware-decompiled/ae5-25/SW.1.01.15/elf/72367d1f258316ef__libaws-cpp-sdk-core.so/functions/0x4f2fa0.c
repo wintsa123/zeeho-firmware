@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、__tls_get_addr 的调用。
+// 功能：动态数组：从动态数组指定位置移除并返回元素；主要调用 FUN_004f206c、FUN_004fbab4、FUN_004fc4e0；复制输入数据到目标缓冲；失败返回 -1。
 // 名称：FUN_004f2fa0
 // 地址：0x4f2fa0
 // 组件：libaws-cpp-sdk-core.so

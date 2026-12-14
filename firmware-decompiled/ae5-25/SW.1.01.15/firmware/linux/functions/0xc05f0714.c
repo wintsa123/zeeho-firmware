@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：快速读取 CPU 对应的 cpufreq_policy 指针：不增加引用计数，仅检查全局 policy 是否覆盖该 CPU 位，不覆盖时返回 NULL。
 // 名称：cpufreq_cpu_get_raw
 // 地址：0xc05f0714
 // 组件：Linux

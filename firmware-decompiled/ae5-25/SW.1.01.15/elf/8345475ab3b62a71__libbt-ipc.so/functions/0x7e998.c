@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shift_buffer、dct2_8 的调用。
+// 功能：8 子带 SBC 合成：按块遍历，移位历史缓冲、执行 8 点 DCT 和 80 点合成窗，输出 PCM 样本。
 // 名称：OI_SBC_SynthFrame_80
 // 地址：0x7e998
 // 组件：libbt-ipc.so

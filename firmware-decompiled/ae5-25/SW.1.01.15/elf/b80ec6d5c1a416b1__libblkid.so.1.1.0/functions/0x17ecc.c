@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、time 的调用。
+// 功能：实现 blkid_probe_all：处理相关业务逻辑；调用 getpid、fprintf、FUN_00016e68、FUN_00017420、time，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_probe_all
 // 地址：0x17ecc
 // 组件：libblkid.so.1.1.0

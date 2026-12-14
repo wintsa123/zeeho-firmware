@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::demo_download_recv_handler()：OTA 下载数据回调，handle 为空打印错误；类型 0 时把数据 fwrite 到全局文件 fp，进度 100 关闭文件；进度变化超过 4% 或达到 100 时打印日志、上报进度、发出 emitDownloadProgress 并记录 downSize。
 // 名称：demo_download_recv_handler
 // 地址：0x344d8
 // 组件：libapis.so.1.0.0

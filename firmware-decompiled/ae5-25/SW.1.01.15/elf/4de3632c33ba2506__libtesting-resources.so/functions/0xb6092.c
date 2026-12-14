@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OsStackTraceGetter::OsStackTraceGetter 的调用。
+// 功能：若栈跟踪获取器尚未创建则创建 OsStackTraceGetter 单例并返回。
 // 名称：os_stack_trace_getter
 // 地址：0xb6092
 // 组件：libtesting-resources.so

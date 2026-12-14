@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_is_private_resolvable、tbdaddr_is_private_nonresolvable 的调用。
+// 功能：实现 sm_handle_advertising_report：解析输入并执行相应处理流程；调用 tbdaddr_is_private_resolvable、tbdaddr_is_private_nonresolvable、tbdaddr_copy、CsrPmemFree、dm_sm_resolve_address，操作全局量 LAB_0026ce40，根据条件分支处理，读写参数对象字段。
 // 名称：sm_handle_advertising_report
 // 地址：0x26cdb4
 // 组件：libGbtsTask.so

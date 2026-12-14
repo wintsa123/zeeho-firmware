@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStandardItem::isEnabled、QVariant::QVariant 的调用。
+// 功能：SmartPhoneListView::setupItemChanged：当 item 非空时取出 DisplayRole(0x104) 的 QVariant 与启用状态，调用 specialItemDataChanged 通知特殊行数据变更。
 // 名称：setupItemChanged
 // 地址：0xa026e
 // 组件：libsetupviews.so.1.0.0

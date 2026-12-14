@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::property、QVariant::userType 的调用。
+// 功能：实现 anchorNames：处理相关业务逻辑；调用 QTextCharFormat::anchorNames、QTextFormat::property、QVariant::userType、QVariant::toStringList、QVariant::toString，根据条件分支处理，返回处理结果。
 // 名称：anchorNames
 // 地址：0x41b237f8
 // 组件：libQt5Gui.so.5.3.2

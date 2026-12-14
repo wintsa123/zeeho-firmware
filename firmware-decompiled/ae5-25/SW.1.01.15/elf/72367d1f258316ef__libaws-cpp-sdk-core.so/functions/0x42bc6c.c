@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h1_decoder_get_header_block 的调用。
+// 功能：入站响应头回调：打印每个头，若收到 Connection: close 且并非 200 升级响应，则把连接标记为最后一条流并在锁内设置关闭标志，随后调用流的头回调并返回其结果
 // 名称：FUN_0042bc6c
 // 地址：0x42bc6c
 // 组件：libaws-cpp-sdk-core.so

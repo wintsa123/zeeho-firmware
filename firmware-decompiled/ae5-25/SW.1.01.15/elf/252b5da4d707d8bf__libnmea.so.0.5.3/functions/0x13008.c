@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqrt、SUB84 的调用。
+// 功能：实现 nmea_calc_pdop：处理相关业务逻辑；调用 sqrt、SQRT，根据条件分支处理，返回处理结果。
 // 名称：nmea_calc_pdop
 // 地址：0x13008
 // 组件：libnmea.so.0.5.3

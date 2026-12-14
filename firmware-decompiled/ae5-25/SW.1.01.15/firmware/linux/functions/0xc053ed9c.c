@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：删除后用于节点折叠的回调：在收缩时取出子树中唯一剩余的对象并回填编辑记录，非法节点分支用 software_udf 报错。
 // 名称：assoc_array_delete_collapse_iterator
 // 地址：0xc053ed9c
 // 组件：Linux

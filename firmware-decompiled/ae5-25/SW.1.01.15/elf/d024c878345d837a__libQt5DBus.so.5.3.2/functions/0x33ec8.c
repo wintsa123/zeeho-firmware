@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::createReply、QString::multiArg 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusMessage::createReply、FUN_000242b0、FUN_00033978、FUN_0002a962、FUN_00034710，使用字符串 "Invalid arguments for writing to property %1%…"，并访问全局量 LAB_00033f4c，按多分支选择处理路径。
 // 名称：FUN_00033ec8
 // 地址：0x33ec8
 // 组件：libQt5DBus.so.5.3.2

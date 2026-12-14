@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：实现 WebRtcAec_get_echo_status：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0x2ee3、0x5ca6、0x2ee2，返回处理结果。
 // 名称：WebRtcAec_get_echo_status
 // 地址：0x2b9ac
 // 组件：libwapm.so

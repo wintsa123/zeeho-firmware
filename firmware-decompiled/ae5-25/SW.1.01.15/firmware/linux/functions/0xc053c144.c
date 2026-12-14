@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：RCU 回调：把 percpu_ref 从每 CPU 计数模式切换为原子模式，汇总各 CPU 计数写入 atomic_count，结果异常时 warn_slowpath_fmt 报告并唤醒等待者。
 // 名称：percpu_ref_switch_to_atomic_rcu
 // 地址：0xc053c144
 // 组件：Linux

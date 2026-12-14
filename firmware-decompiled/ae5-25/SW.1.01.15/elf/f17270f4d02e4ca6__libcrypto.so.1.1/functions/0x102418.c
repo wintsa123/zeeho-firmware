@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、BIO_get_callback 的调用。
+// 功能：实现 BIO_set_cipher：设置、写入或发送数据；调用 BIO_get_data、BIO_get_callback、BIO_set_init、EVP_CipherInit_ex，根据条件分支处理。
 // 名称：BIO_set_cipher
 // 地址：0x102418
 // 组件：libcrypto.so.1.1

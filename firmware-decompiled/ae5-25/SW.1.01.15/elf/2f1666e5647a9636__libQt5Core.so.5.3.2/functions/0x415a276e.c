@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4159f808、FUN_4159f6ae。
+// 功能：实现 debugStream：输出日志或调试信息；调用 QMetaType::debugStream、FUN_4159f808、FUN_4159f6ae、FUN_415a4fa0、FUN_4159f6cc，操作全局量 LAB_415a2790，根据条件分支处理，返回处理结果。
 // 名称：debugStream
 // 地址：0x415a276e
 // 组件：libQt5Core.so.5.3.2

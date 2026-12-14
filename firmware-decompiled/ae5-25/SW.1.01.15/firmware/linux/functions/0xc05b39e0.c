@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SPI 总线的写入路径（spi_nand_write_by_dma），调用 spi_nand_trigger_and_wait_dma、spi_nand_getfeatures、spi_nand_wait_dev_idle。
+// 功能：通过 DMA 执行 SPI NAND 编程：按写模式配置命令/地址/数据寄存器并触发 DMA，完成后读取状态寄存器检查失败位。
 // 名称：spi_nand_write_by_dma
 // 地址：0xc05b39e0
 // 组件：Linux

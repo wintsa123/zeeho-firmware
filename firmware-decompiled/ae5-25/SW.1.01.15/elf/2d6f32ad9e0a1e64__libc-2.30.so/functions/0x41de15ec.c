@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__close_nocancel 的调用。
+// 功能：实现 closedir：处理相关业务逻辑；调用 coprocessor_movefromRt、free、__close_nocancel，根据条件分支处理，返回处理结果。
 // 名称：closedir
 // 地址：0x41de15ec
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：忽略大小写比较两个字节游标内容：校验两者有效后调用 aws_array_eq_ignore_case。
 // 名称：aws_byte_cursor_eq_ignore_case
 // 地址：0x55c550
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8codepoint、utf8uprcodepoint 的调用。
+// 功能：实现 utf8upr：处理相关业务逻辑；调用 utf8codepoint、utf8uprcodepoint、utf8codepointsize、utf8catcodepoint，根据条件分支处理，包含循环遍历。
 // 名称：utf8upr
 // 地址：0x1437c8
 // 组件：libECSDK.so

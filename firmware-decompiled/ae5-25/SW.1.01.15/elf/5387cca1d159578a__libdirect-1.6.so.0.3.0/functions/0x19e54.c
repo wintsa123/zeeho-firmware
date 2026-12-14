@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 direct_modules_register：初始化、分配或创建对象并建立所需关联；调用 FUN_00019d70、direct_calloc、direct_messages_warn、direct_strdup、strcmp，使用字符串 "direct_modules_register"，根据条件分支处理，包含循环遍历。
 // 名称：direct_modules_register
 // 地址：0x19e54
 // 组件：libdirect-1.6.so.0.3.0

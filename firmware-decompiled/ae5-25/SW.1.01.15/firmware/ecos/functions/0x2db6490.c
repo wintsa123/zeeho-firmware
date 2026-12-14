@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d2ce5e、FUN_ram_02db240e、FUN_ram_02e6869e、FUN_ram_02e472a8，使用字符串 "[PE] Set Audio OUT_STEREO "，并访问全局量 LAB_ram_02db6530，按多分支选择处理路径。
 // 名称：FUN_ram_02db6490
 // 地址：0x2db6490
 // 组件：eCos

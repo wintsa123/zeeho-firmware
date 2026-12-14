@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_disjunct：处理相关业务逻辑；调用 std::string::_M_disjunct，根据条件分支处理，返回处理结果。
 // 名称：_M_disjunct
 // 地址：0x41ccb990
 // 组件：libstdc++.so.6.0.28

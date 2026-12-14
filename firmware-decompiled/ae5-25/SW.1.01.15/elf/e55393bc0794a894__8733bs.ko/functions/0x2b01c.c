@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、linked_status_chk 的调用。
+// 功能：实现 rtw_iface_dynamic_check_timer_handlder：检查条件或比较数据并返回判断结果；调用 rtw_btcoex_IsBtControlLps、linked_status_chk、traffic_status_watchdog、rtw_hal_dm_watchdog_in_lps、rtw_mlme_reset_auto_scan_int，使用字符串 "%s%sRTW: signal_strength_data.avg_val = %d "，并访问全局量 LAB_0002b054…
 // 名称：rtw_iface_dynamic_check_timer_handlder
 // 地址：0x2b01c
 // 组件：8733bs.ko

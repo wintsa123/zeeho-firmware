@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、DES_decrypt3 的调用。
+// 功能：实现 DES_ede3_cbc_encrypt：转换、编码或序列化数据；调用 HintPreloadData、DES_decrypt3、DES_encrypt3，操作全局量 LAB_0022ad04、LAB_0022acf2，按多分支选择处理路径，包含循环遍历。
 // 名称：DES_ede3_cbc_encrypt
 // 地址：0x22a788
 // 组件：libECSDK.so

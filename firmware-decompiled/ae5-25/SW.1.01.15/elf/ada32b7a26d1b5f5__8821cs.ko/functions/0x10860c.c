@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、snprintf 的调用。
+// 功能：实现 ex_halbtc8821c1ant_scan_notify：解析输入并执行相应处理流程；调用 printk、FUN_00102868、notify、FUN_00103a12、FUN_0010493e，使用字符串 "[BTCoex], ********** WL is not connected bef…"，根据条件分支处理，包含循环遍历。
 // 名称：ex_halbtc8821c1ant_scan_notify
 // 地址：0x10860c
 // 组件：8821cs.ko

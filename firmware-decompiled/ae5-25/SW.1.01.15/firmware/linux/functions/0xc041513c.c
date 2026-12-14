@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、printk 的调用。
+// 功能：Cortex-A8 IBE 检查：若 ACTLR 的 IBE 位未置则打印固件未开启分支预测隔离的警告
 // 名称：cpu_v7_ca8_ibe
 // 地址：0xc041513c
 // 组件：Linux

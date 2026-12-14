@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromUtf8 的调用。
+// 功能：QString::fromStdString 实现：用 std::string 的 data 与长度调用 QString::fromUtf8 构造返回。
 // 名称：fromStdString
 // 地址：0x145cdc
 // 组件：libdashclustoractivity.so

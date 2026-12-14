@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbFree 的调用。
+// 功能：实现 skb_free：清理、释放相关资源或注销对象；调用 RtbFree，读写参数对象字段。
 // 名称：skb_free
 // 地址：0x19140
 // 组件：libbt-vendor.so

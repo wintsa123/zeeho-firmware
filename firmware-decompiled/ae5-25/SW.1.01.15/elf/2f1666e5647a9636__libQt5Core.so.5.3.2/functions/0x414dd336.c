@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::ResultStoreBase::count 的调用。
+// 功能：实现 resultCount：检查条件或比较数据并返回判断结果；调用 QFutureInterfaceBase::resultCount、FUN_414de02c、QtPrivate::ResultStoreBase::count、FUN_414dd1d8，返回处理结果。
 // 名称：resultCount
 // 地址：0x414dd336
 // 组件：libQt5Core.so.5.3.2

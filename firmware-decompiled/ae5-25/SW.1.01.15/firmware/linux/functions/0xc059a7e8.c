@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的申请路径（scsi_request_fn），调用 blk_peek_request、sdev_prefix_printk、blk_start_request。
+// 功能：旧式请求队列处理函数：循环取请求、检查设备状态、分配 tag、初始化并派发命令，处理资源不足时的延迟/重排队。
 // 名称：scsi_request_fn
 // 地址：0xc059a7e8
 // 组件：Linux

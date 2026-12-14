@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_time 的调用。
+// 功能：实现 direct_clock_get_abs_millis：查询、读取或获取所需数据；调用 direct_clock_get_time、FUN_000209a0。
 // 名称：direct_clock_get_abs_millis
 // 地址：0x163a0
 // 组件：libdirect-1.6.so.0.3.0

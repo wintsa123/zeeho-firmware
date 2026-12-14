@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Event::EventStreamHandler::operator_cast_to_bool、allocator 的调用。
+// 功能：实现 OnEvent：处理相关业务逻辑；调用 Aws::S3::Model::SelectObjectContentHandler::OnEvent、Utils::Event::EventStreamHandler::operator_cast_to_bool、allocator、std::__cxx11::string::string、find，使用字符串 "Unexpected message type:"，根据条件分支处理，返回处理结果。
 // 名称：OnEvent
 // 地址：0x21d5f4
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：实现 IPC_REQ_FS_FUNC：处理相关业务逻辑；调用 puts，使用字符串 "eCOS -> Linux IPC Arg is Null Ptr !"，并访问全局量 PTR_IPC_FS_BeginHandler_00042e8c，根据条件分支处理。
 // 名称：IPC_REQ_FS_FUNC
 // 地址：0x27b40
 // 组件：libadriver.so.2.14.4

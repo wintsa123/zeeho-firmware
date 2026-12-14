@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlValidateDocumentFinal 的调用。
+// 功能：实现 xmlRelaxNGValidateDoc：检查条件或比较数据并返回判断结果；调用 FUN_000955d8、FUN_000931f2、FUN_000992a4、FUN_000954fa、FUN_000936b4，操作全局量 LAB_0009a15c、LAB_0009a18c，根据条件分支处理，包含循环遍历。
 // 名称：xmlRelaxNGValidateDoc
 // 地址：0x9a12c
 // 组件：libxml2.so.2.7.8

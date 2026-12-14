@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SlowForward：处理相关业务逻辑；调用 spfileplayer::FilePlayer::SlowForward，操作全局量 LAB_00023690，返回处理结果。
 // 名称：SlowForward
 // 地址：0x2d0a0
 // 组件：libfileplayer_service.so

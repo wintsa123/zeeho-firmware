@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的归还路径（blk_put_request），调用 __blk_put_request、blk_mq_free_request。
+// 功能：请求释放统一入口：根据队列是否使用 MQ 操作表，分别调用 __blk_put_request 释放 legacy 请求或 blk_mq_free_request 释放 MQ 请求。
 // 名称：blk_put_request
 // 地址：0xc051b04c
 // 组件：Linux

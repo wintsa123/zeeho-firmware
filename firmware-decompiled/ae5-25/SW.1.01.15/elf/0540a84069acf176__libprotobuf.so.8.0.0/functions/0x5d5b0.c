@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strtoul 的调用。
+// 功能：实现 strtou32_adaptor：处理相关业务逻辑；调用 google::protobuf::strtou32_adaptor、__errno_location、strtoul，根据条件分支处理，返回处理结果。
 // 名称：strtou32_adaptor
 // 地址：0x5d5b0
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 piVar8 偏移 3 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00011e38、FUN_00036d94、FUN_0003cd9c、FUN_0001bf40、FUN_000398f8，使用字符串 "udsserver_handle_configchange: Calling deregi…"，并访问全局量 DAT_0007ace0，根据条件分支处理。
 // 名称：FUN_0003b4e0
 // 地址：0x3b4e0
 // 组件：mdnsd

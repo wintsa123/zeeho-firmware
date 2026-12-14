@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：MakeUniqueArray<CryptoBuffer>：用 NewArray<CryptoBuffer> 构造指定个数的 CryptoBuffer 数组并交给 ArrayDeleter 管理的 unique_ptr。
 // 名称：MakeUniqueArray<Aws::Utils::CryptoBuffer>
 // 地址：0x33df2c
 // 组件：libaws-cpp-sdk-core.so

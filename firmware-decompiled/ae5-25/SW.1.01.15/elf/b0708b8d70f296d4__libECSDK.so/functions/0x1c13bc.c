@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_expand2 的调用。
+// 功能：实现 BN_set_word：设置、写入或发送数据；调用 bn_expand2，根据条件分支处理，返回处理结果。
 // 名称：BN_set_word
 // 地址：0x1c13bc
 // 组件：libECSDK.so

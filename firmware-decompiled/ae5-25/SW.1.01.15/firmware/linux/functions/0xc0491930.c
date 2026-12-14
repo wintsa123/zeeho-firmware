@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：文件定位入口 vfs_llseek：检查 FMODE_LSEEK，取 f_op->llseek（缺省 no_llseek）并尾调用执行
 // 名称：vfs_llseek
 // 地址：0xc0491930
 // 组件：Linux

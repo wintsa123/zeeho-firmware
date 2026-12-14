@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_swap_cache_async、HintPreloadData 的调用。
+// 功能：swap 预读的 pmd 遍历回调：对 pmd 范围内的每个 PTE 若为 swap 项则调用 swapin_readahead 预读并更新预读统计，返回 0；处理 pmd 大页/缺页分支。
 // 名称：swapin_walk_pmd_entry
 // 地址：0xc0484838
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_action_type、kobject_uevent 的调用。
+// 功能：处理总线的 uevent 属性写入：解析动作类型并对其子系统 kobject 发送 uevent。
 // 名称：bus_uevent_store
 // 地址：0xc0584b54
 // 组件：Linux

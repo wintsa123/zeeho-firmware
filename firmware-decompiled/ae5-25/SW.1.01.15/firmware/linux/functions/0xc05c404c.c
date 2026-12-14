@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar2 & 1。
+// 功能：按 usb_device_id 匹配接口信息：class/subclass/protocol，并处理设备类为 0xFF 时的特殊匹配条件。
 // 名称：usb_match_one_id_intf
 // 地址：0xc05c404c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_offset_by_chbw、rtw_get_center_ch 的调用。
+// 功能：实现 rtw_chset_chk_non_ocp_finish：处理相关业务逻辑；调用 rtw_get_offset_by_chbw、rtw_get_center_ch、rtw_get_op_chs_by_cch_bw、rtw_chset_search_ch、_rtw_get_current_time，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_chset_chk_non_ocp_finish
 // 地址：0x2d6ee
 // 组件：8821cs.ko

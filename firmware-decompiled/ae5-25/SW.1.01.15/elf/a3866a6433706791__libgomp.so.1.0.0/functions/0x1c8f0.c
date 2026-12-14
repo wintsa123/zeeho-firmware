@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 GOMP_loop_ull_ordered_guided_start：初始化、分配或创建对象并建立所需关联；调用 FUN_000253f4、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB_0001c9ca、LAB_0001c948，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_loop_ull_ordered_guided_start
 // 地址：0x1c8f0
 // 组件：libgomp.so.1.0.0

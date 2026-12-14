@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：从块设备 inode 专用 slab 缓存分配 inode 对象，成功时返回内嵌 inode 起始地址（对象基址加 0x70），失败返回 NULL
 // 名称：bdev_alloc_inode
 // 地址：0xc04b2c18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、HintPreloadData 的调用。
+// 功能：pagemap_read：/proc/pid/pagemap 的 read 实现；校验偏移与长度 8 字节对齐，获取 mm 引用并分配 2MB 页表项缓冲，循环 down_read 后 walk_page_range 调 pmd_range/pte_hole 回调，arm_copy_to_user 拷回用户，更新文件位置并返回字节数。
 // 名称：pagemap_read
 // 地址：0xc04c2e04
 // 组件：Linux

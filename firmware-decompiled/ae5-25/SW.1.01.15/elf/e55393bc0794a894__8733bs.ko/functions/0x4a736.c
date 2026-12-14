@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、_rtw_memcmp 的调用。
+// 功能：实现 rtw_sta_rx_data_validate_hdr：检查条件或比较数据并返回判断结果；调用 _rtw_memcpy、_rtw_memcmp、rtw_get_stainfo、_rtw_get_passing_time_ms、_rtw_get_current_time，使用字符串 "%s%sRTW: %s(%s) issue_deauth to %02x:%02x:%02…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sta_rx_data_validate_hdr
 // 地址：0x4a736
 // 组件：8733bs.ko

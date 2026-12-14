@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：制动液不足警告灯：param_1==1 调用虚表 +0x30c，否则调用 +0x310。
 // 名称：slots_lamp_low_brake_fluid
 // 地址：0x703a4
 // 组件：libcfeasyconnect.so

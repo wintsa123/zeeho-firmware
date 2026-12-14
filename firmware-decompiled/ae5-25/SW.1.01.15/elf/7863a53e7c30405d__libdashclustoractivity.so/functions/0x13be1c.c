@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：RideSet::Init：设置标题 DAT_0019ec98、this+0x90=5；按 ConfigWord 字节 0x12 的条件依次添加列表项：bit5(0x20) 置位时 "BSD"、字节最高位(bit7) 置位时 "RCW"、bit6 置位时 "FCW"、（bit5 与 bit4 同时置位）时 DAT_0019f05f、除（字节 10==0x1b 且 bit2 置位）外都添加 DAT_0019f09e；均为 type 2 项。列表赋给 this+0x8c，InitListView，连接 Menu::signal_clearSelect→slot_ClearSelect；IpcModule 存在时注册 _tStrInfo_SetIt3/SetIt4 并连接 m_signal_setItem3/4 到对应槽。
 // 名称：Init
 // 地址：0x13be1c
 // 组件：libdashclustoractivity.so

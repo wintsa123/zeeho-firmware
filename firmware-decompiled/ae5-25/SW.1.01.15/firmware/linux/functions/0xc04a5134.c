@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_remove 的调用。
+// 功能：mnt_free_id：释放 mount 的 id 号，调用 ida_remove(&mnt_id_ida, mnt_id)；用于 mount 销毁时回收 id。
 // 名称：mnt_free_id
 // 地址：0xc04a5134
 // 组件：Linux

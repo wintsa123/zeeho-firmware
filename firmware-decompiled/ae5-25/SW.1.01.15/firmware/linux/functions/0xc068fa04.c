@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_get_mode_part_0、module_put 的调用。
+// 功能：初始化 SA 状态对象：填充模式/proto/family，获取 mode/type 模块、初始化重放并设置输出回调。
 // 名称：__xfrm_init_state
 // 地址：0xc068fa04
 // 组件：Linux

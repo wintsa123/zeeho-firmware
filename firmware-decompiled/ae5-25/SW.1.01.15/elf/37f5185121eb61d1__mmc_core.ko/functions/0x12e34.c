@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_timer 的调用。
+// 功能：实现 mmc_retune_enable：初始化、分配或创建对象并建立所需关联；调用 mod_timer，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_retune_enable
 // 地址：0x12e34
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、QMessageLogger::debug 的调用。
+// 功能：CfcpControl::cfcpInit()：打开 /dev/cfmoto_cfcp 设备（O_RDWR）并将 fd 存入 this+8，失败打印 errno 返回 -1，成功返回 0。
 // 名称：cfcpInit
 // 地址：0x3e184
 // 组件：libapis.so.1.0.0

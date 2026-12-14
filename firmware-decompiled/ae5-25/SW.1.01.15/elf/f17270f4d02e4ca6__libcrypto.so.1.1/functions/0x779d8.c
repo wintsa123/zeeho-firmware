@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BF_encrypt：转换、编码或序列化数据；使用常量 0xffffff、0x100、0xffff。
 // 名称：BF_encrypt
 // 地址：0x779d8
 // 组件：libcrypto.so.1.1

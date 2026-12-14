@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 GenerateParsingCodeFromPacked：处理相关业务逻辑；调用 google::protobuf::compiler::java::FieldGenerator::GenerateParsingCodeFromPacked、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/compil…
 // 名称：GenerateParsingCodeFromPacked
 // 地址：0x57964
 // 组件：libprotoc.so.8.0.0

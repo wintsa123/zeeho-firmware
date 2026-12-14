@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、posix::Stat 的调用。
+// 功能：判断路径是否存在且为目录。
 // 名称：DirectoryExists
 // 地址：0xa3b92
 // 组件：libtesting-resources.so

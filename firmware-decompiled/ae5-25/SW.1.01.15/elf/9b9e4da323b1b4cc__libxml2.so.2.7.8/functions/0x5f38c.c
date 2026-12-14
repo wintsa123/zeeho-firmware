@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNumberFunction、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathValueFlipSign：转换、编码或序列化数据；调用 xmlXPathNumberFunction、xmlXPathErr、NAN、FUN_00059130、FUN_000595a8，操作全局量 DAT_000d71e8、DAT_000d71ec，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathValueFlipSign
 // 地址：0x5f38c
 // 组件：libxml2.so.2.7.8

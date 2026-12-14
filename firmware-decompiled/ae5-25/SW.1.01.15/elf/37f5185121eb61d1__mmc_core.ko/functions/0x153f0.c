@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_set_chip_select、_cond_resched 的调用。
+// 功能：实现 mmc_go_idle：处理相关业务逻辑；调用 memset、mmc_set_chip_select、_cond_resched、mmc_wait_for_cmd，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_go_idle
 // 地址：0x153f0
 // 组件：mmc_core.ko

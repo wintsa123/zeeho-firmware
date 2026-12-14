@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QSharedPointer<ImplicitRuleTrigger> 自定义删除器：以 4 字节大小释放 ImplicitRuleTriggerImpl 对象。
 // 名称：deleter
 // 地址：0x41fa4734
 // 组件：libappframework.so.1.0.0

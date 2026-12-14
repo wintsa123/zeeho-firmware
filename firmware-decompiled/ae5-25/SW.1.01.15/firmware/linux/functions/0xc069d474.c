@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、ip6_route_add 的调用。
+// 功能：添加 IPv6 前缀路由：构造路由配置（protonum 0xfe、dst_len 0x100、flags）并 ip6_route_add。
 // 名称：addrconf_prefix_route
 // 地址：0xc069d474
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_event 的调用。
+// 功能：向 HID 设备挂接的每个输入设备发送 EV_SYN/SYN_REPORT，完成一次输入事件的同步提交。
 // 名称：hidinput_report_event
 // 地址：0xc060741c
 // 组件：Linux

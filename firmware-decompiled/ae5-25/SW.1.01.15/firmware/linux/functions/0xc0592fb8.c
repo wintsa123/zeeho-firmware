@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdget_disk、mutex_lock 的调用。
+// 功能：删除 zram 设备：检查块设备未被占用，标记删除、同步并复位设备、清理队列与 gendisk 后释放结构。
 // 名称：zram_remove
 // 地址：0xc0592fb8
 // 组件：Linux

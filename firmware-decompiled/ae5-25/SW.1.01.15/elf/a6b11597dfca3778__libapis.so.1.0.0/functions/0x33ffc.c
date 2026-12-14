@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::substr、e_three 的调用。
+// 功能：base64::encode：按 3 字节分组调用 e_three 编码并 append，余 1 字节编码 2 字符加两个 '='，余 2 字节编码 3 字符加一个 '='。
 // 名称：encode
 // 地址：0x33ffc
 // 组件：libapis.so.1.0.0

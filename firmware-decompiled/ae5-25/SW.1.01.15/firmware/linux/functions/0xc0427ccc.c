@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：设置进程 auxv 向量：通过 arm_copy_from_user 从用户态复制 auxv，校验长度后用 mmiocpy 写入 mm 缓冲区，不足部分清零。
 // 名称：prctl_set_auxv
 // 地址：0xc0427ccc
 // 组件：Linux

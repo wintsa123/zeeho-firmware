@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、inet_addr_type_dev_table 的调用。
+// 功能：netfilter重路由(ip_route_me_harder)：依据skb新目的/源地址查地址类型与路由，应用xfrm策略，必要时扩展skb头。
 // 名称：ip_route_me_harder
 // 地址：0xc0686f80
 // 组件：Linux

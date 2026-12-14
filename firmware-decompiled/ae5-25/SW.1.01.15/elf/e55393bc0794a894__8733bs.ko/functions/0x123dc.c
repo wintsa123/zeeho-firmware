@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_sta_rate 的调用。
+// 功能：实现 rtw_dm_ra_mask_hdl：处理相关业务逻辑；调用 set_sta_rate，根据条件分支处理。
 // 名称：rtw_dm_ra_mask_hdl
 // 地址：0x123dc
 // 组件：8733bs.ko

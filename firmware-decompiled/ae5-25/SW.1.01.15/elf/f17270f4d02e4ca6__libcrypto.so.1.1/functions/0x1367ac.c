@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_pack、i2d_RSAPrivateKey 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ASN1_item_pack、i2d_RSAPrivateKey、ERR_put_error、ASN1_STRING_free、OBJ_nid2obj，使用字符串 "crypto/rsa/rsa_ameth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001367ac
 // 地址：0x1367ac
 // 组件：libcrypto.so.1.1

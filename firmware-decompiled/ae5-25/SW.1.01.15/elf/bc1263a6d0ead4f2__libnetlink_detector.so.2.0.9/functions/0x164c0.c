@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong 的调用。
+// 功能：实现 do_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::decStrong，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：do_destroy
 // 地址：0x164c0
 // 组件：libnetlink_detector.so.2.0.9

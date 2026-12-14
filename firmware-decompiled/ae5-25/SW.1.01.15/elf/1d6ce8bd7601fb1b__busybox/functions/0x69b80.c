@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_000d9a60 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00069afc、FUN_00097344、FUN_0009ee90、FUN_00069ae4、FUN_000100e0，使用字符串 "\r Console escape. Commands are:\r l\tgo to…"，并访问全局量 DAT_000d9a60，根据条件分支处理。
 // 名称：FUN_00069b80
 // 地址：0x69b80
 // 组件：busybox

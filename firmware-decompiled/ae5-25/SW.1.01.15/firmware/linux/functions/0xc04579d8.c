@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 css_set 引用：以原子方式递减 css_set 引用计数，计数从 1 减到 0 时关中断调用 put_css_set_locked 完成实际释放。
 // 名称：put_css_set
 // 地址：0xc04579d8
 // 组件：Linux

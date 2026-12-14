@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0034cff6。
+// 功能：normal_iterator 区间 find_if 实现：按距离循环并四路展开调用 FUN_0034cff6 判定字符，命中返回当前迭代器，遍历完返回区间末尾。
 // 名称：FUN_0034cb88
 // 地址：0x34cb88
 // 组件：libaws-cpp-sdk-core.so

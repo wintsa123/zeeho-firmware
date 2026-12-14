@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：处理 devkmsg 控制输入：用 strncmp 解析 clear、ratelimit 等控制命令，按命令更新 devkmsg_log 状态并返回结果。
 // 名称：__control_devkmsg
 // 地址：0xc043c684
 // 组件：Linux

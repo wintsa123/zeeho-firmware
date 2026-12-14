@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_get_keycode 的调用。
+// 功能：键盘 keycode 查询辅助回调：调用 input_get_keycode 读取扫描码映射，把返回值写入上下文并返回成功与否。
 // 名称：getkeycode_helper
 // 地址：0xc055cb68
 // 组件：Linux

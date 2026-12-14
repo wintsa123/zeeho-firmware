@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x10 处的操作。
+// 功能：实现 AddError：输出日志或调试信息；调用 google::protobuf::compiler::Parser::AddError，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddError
 // 地址：0x990d0
 // 组件：libprotobuf.so.8.0.0

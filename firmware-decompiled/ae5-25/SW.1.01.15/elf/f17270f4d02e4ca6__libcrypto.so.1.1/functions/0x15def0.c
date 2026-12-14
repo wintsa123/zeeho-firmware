@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_value、X509_get0_pubkey、FUN_0015de10、X509_verify，操作全局量 LAB_0015df8a、LAB_0015dff4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0015def0
 // 地址：0x15def0
 // 组件：libcrypto.so.1.1

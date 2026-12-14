@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_buffer_unref 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_buffer_unref、av_frame_unref、pthread_mutex_lock、av_fast_realloc，使用字符串 "thread_release_buffer called on pic %p "，并访问全局量 DAT_00444444，根据条件分支处理。
 // 名称：FUN_002c2df4
 // 地址：0x2c2df4
 // 组件：libavcodec.so.56.13.100

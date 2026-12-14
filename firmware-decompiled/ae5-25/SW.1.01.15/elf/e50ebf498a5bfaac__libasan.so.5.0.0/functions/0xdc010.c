@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：实现 __sanitizer_start_switch_fiber：初始化、分配或创建对象并建立所需关联；调用 FUN_000d6180、FUN_000e6f10、FUN_000ed68c、DataMemoryBarrier、FUN_0003c8e0，使用字符串 "__asan_start_switch_fiber called from unknown…"，并访问全局量 DAT_00189984，根据条件分支处理。
 // 名称：__sanitizer_start_switch_fiber
 // 地址：0xdc010
 // 组件：libasan.so.5.0.0

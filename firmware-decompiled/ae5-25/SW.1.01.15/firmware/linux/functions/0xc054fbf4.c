@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__do_div64 的调用。
+// 功能：fixed factor 时钟重算速率：执行 parent_rate * mult / div 的 64 位乘除并返回结果
 // 名称：clk_factor_recalc_rate
 // 地址：0xc054fbf4
 // 组件：Linux

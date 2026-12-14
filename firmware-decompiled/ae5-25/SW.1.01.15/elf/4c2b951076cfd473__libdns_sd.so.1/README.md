@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 96 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 96 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libdns_sd.so.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · TXTRecordGetLength、TXTRecordGetBytesPtr、get\_uint32。以下功能依据静态注释推断。
+共享库 · DNSServiceConstructFullName、TXTRecordCreate、TXTRecordDeallocate。以下功能依据静态注释推断。
 
-- [0x1133c](functions/0x1133c.c) 读取并返回 param\_1 偏移 6 处的字段。
-- [0x11340](functions/0x11340.c) 读取并返回 param\_1 指向的值。
-- [0x1336a](functions/0x1336a.c) 读取 uint32。
+- [0x110bc](functions/0x110bc.c) 实现 DNSServiceConstructFullName：处理相关业务逻辑；调用 strlen、entry、strncasecmp，使用字符串 "\_tcp"，并访问全局量 LAB\_000111c0，根据条件分支处理。
+- [0x111f4](functions/0x111f4.c) 实现 TXTRecordCreate：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段。
+- [0x11208](functions/0x11208.c) 实现 TXTRecordDeallocate：处理相关业务逻辑；调用 free，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 

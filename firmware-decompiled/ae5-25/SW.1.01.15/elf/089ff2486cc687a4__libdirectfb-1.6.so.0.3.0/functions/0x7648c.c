@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_pixelformat_name：处理相关业务逻辑；使用字符串 "<invalid>"，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：dfb_pixelformat_name
 // 地址：0x7648c
 // 组件：libdirectfb-1.6.so.0.3.0

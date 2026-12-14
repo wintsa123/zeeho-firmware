@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 naturalWidgetFont、QFont::resolve 的调用。
+// 功能：实现 resolveFont：解析输入并执行相应处理流程；调用 QWidgetPrivate::resolveFont、naturalWidgetFont、QFont::resolve、FUN_4188b36c、QFont::~QFont，返回处理结果。
 // 名称：resolveFont
 // 地址：0x418846a8
 // 组件：libQt5Widgets.so.5.3.2

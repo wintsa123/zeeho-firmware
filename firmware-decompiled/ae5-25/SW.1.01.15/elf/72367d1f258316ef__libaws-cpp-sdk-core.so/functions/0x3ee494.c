@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CredentialsProviderCallbackArgs、aws_mem_release 的调用。
+// 功能：释放 CredentialsProviderCallbackArgs：先调用其析构释放内部回调/成员，再用 aws_mem_release 按传入 allocator 归还对象内存。
 // 名称：Delete<Aws::Crt::Auth::CredentialsProviderCallbackArgs>
 // 地址：0x3ee494
 // 组件：libaws-cpp-sdk-core.so

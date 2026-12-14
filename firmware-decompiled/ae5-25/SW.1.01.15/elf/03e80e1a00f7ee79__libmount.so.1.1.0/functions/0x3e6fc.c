@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、open64 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、open64、memset、read、__errno_location，使用字符串 "/proc/%d/%s"，并访问全局量 LAB_0003e768，根据条件分支处理。
 // 名称：FUN_0003e6fc
 // 地址：0x3e6fc
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::paintEngine、QVariant::toPointF 的调用。
+// 功能：实现 process：解析输入并执行相应处理流程；调用 QPaintEngineExReplayer::process、QPainter::paintEngine、QVariant::toPointF、software_udf、QVariant::toBool，操作全局量 LAB_41ba8e4e、LAB_41ba8b4e，按多分支选择处理路径，读写参数对象字段。
 // 名称：process
 // 地址：0x41ba8ac8
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、SUB41 的调用。
+// 功能：实现 CRYPTO_128_wrap：处理相关业务逻辑；调用 memmove，操作全局量 DAT_002e883c、LAB_0021c62a，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_128_wrap
 // 地址：0x21c564
 // 组件：libECSDK.so

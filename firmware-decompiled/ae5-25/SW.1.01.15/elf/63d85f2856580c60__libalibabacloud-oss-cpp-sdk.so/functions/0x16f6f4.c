@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018975e。
+// 功能：实现 SetBucketWebsite：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketWebsite、FUN_0017cf3a、FUN_0018975e，返回处理结果。
 // 名称：SetBucketWebsite
 // 地址：0x16f6f4
 // 组件：libalibabacloud-oss-cpp-sdk.so

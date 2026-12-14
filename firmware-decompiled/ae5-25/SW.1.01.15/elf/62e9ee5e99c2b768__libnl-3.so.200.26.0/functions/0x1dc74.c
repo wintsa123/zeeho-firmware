@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_object_diff64 的调用。
+// 功能：实现 nl_object_diff：处理相关业务逻辑；调用 nl_object_diff64，根据条件分支处理，返回处理结果。
 // 名称：nl_object_diff
 // 地址：0x1dc74
 // 组件：libnl-3.so.200.26.0

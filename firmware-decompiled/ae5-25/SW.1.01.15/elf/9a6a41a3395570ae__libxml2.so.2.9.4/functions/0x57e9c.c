@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashCreateDict、xmlStrdup 的调用。
+// 功能：实现 xmlAddID：设置、写入或发送数据；调用 xmlHashCreateDict、FUN_00055320、xmlStrdup、xmlGetLineNo、xmlHashAddEntry，使用字符串 "xmlAddID: Table creation failed! "，并访问全局量 LAB_00057f28，根据条件分支处理。
 // 名称：xmlAddID
 // 地址：0x57e9c
 // 组件：libxml2.so.2.9.4

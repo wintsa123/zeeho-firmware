@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qSmartMinSize、QWidget::maximumSize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418f609a、FUN_4188ab80、FUN_418f41f4、qSmartMinSize、QWidget::maximumSize，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418f465a
 // 地址：0x418f465a
 // 组件：libQt5Widgets.so.5.3.2

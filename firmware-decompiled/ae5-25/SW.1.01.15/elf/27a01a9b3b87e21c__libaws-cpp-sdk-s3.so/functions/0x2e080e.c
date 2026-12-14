@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_clone 的调用。
+// 功能：实现 _M_clone：复制、移动或整理数据；调用 lambda、Aws::S3::S3ClientConfiguration::identityProviderSupplier::_lambda、_Any_data::_M_access、operator_new。
 // 名称：_M_clone
 // 地址：0x2e080e
 // 组件：libaws-cpp-sdk-s3.so

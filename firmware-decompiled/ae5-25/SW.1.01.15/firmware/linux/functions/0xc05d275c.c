@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：通知 Gadget 驱动 VBUS 已断开：调用 gadget->ops 的 vbus_session(gadget,0) 回调。
 // 名称：usb_gadget_vbus_disconnect
 // 地址：0xc05d275c
 // 组件：Linux

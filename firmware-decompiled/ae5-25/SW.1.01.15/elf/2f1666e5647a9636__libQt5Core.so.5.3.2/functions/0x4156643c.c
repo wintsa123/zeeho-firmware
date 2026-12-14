@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isLocalFile、path 的调用。
+// 功能：实现 toLocalFile：处理相关业务逻辑；调用 QUrl::toLocalFile、isLocalFile、path、host、FUN_41563d30，操作全局量 DAT_4167fc00，根据条件分支处理，返回处理结果。
 // 名称：toLocalFile
 // 地址：0x4156643c
 // 组件：libQt5Core.so.5.3.2

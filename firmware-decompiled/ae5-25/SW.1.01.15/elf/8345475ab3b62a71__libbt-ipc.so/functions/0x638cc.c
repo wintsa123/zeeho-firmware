@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、memcmp 的调用。
+// 功能：发起 SDP 客户端查询：初始化会话/解析器、分配并加入查询队列，创建 L2CAP PSM 1 信道发送服务搜索请求。
 // 名称：sdp_client_query
 // 地址：0x638cc
 // 组件：libbt-ipc.so

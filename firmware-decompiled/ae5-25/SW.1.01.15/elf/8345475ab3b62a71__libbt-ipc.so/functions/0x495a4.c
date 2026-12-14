@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_hfp_hf_general_operations 的调用。
+// 功能：HFP Sink 断开接口：状态≥3时调用 lib_hfp_hf_general_operations(4) 断开连接。
 // 名称：btAPI_HFP_SNK_Disconnect
 // 地址：0x495a4
 // 组件：libbt-ipc.so

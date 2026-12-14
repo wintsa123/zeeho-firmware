@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 4 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBFont/libidirectfbfont_dgiff.so`
 
@@ -16,9 +16,9 @@
 
 DirectFB 图像与媒体。以下功能依据静态注释推断。
 
-- [0x10b50](functions/0x10b50.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10b74](functions/0x10b74.c) 直接返回，伪代码中未见其他操作。
-- [0x10ba0](functions/0x10ba0.c) 直接返回，伪代码中未见其他操作。
+- [0x10b38](functions/0x10b38.c) 实现 IDirectFBFont\_DGIFF\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010a44、PTR\_s\_HxDpG\_00022090。
+- [0x10b44](functions/0x10b44.c) 实现 IDirectFBFont\_DGIFF\_ctor：处理相关业务逻辑；操作全局量 LAB\_00010acc、PTR\_s\_HxDpG\_00022090。
+- [0x10c94](functions/0x10c94.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 open、\_\_errno\_location、errno2result、direct\_messages\_perror、\_\_fxstat，使用字符串 "Font/DGIFF: Failure during open() of \\'%s\\'! "，并访问全局量 LAB\_00010d26，根据条件分支处理。
 
 ## 调用线索
 

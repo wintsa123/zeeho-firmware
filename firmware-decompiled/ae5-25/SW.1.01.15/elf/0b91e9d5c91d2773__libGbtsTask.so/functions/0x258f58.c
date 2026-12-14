@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、CsrPmemAlloc 的调用。
+// 功能：实现 SDS_Dataread_Indication：处理相关业务逻辑；调用 CsrMblkGetLength、CsrPmemAlloc、CsrMblkCopyToMemory、CsrMblkDestroy、sdp_uint16_r，操作全局量 LAB_00258fa8，按多分支选择处理路径，读写参数对象字段。
 // 名称：SDS_Dataread_Indication
 // 地址：0x258f58
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断给定 mount 是否属于当前进程的挂载命名空间：比较 mount->mnt_ns 与 current->nsproxy->mnt_ns
 // 名称：our_mnt
 // 地址：0xc04a7ca8
 // 组件：Linux

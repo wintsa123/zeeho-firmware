@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>>::node_copy：为每个节点新分配 8 字节共享指针对并复制对象/计数指针，计数非空时递增引用。
 // 名称：node_copy
 // 地址：0x1144e4
 // 组件：libdashclustoractivity.so

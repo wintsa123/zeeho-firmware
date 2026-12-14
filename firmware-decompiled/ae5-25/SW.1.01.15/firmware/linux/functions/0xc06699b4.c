@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcp_retransmit_skb、disableIRQinterrupts 的调用。
+// 功能：重传 skb 入口：关闭中断检查状态与序号后调用 __tcp_retransmit_skb。
 // 名称：tcp_retransmit_skb
 // 地址：0xc06699b4
 // 组件：Linux

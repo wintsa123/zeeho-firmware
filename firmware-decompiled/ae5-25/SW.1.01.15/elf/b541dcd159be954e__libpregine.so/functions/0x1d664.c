@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SOBJ_SetVODReadTimeOut：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x2310。
 // 名称：SOBJ_SetVODReadTimeOut
 // 地址：0x1d664
 // 组件：libpregine.so

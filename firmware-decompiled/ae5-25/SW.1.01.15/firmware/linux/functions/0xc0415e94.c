@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、show_nodes_of_bank 的调用。
+// 功能：打印分配器报告：分别输出两个 bank 的地址范围并列出各自节点
 // 名称：dlReport
 // 地址：0xc0415e94
 // 组件：Linux

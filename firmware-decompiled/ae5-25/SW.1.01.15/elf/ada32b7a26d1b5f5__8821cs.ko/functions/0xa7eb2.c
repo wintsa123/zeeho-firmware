@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_trx_path、printk 的调用。
+// 功能：实现 rtw_hal_runtime_trx_path_decision：处理相关业务逻辑；调用 rtw_hal_get_trx_path、printk、warn_slowpath_null、tx_path_nss_set_default、dump_hal_runtime_trx_mode，使用字符串 "%s%sRTW: ERROR %s tx_path_bmp is empty "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_runtime_trx_path_decision
 // 地址：0xa7eb2
 // 组件：8821cs.ko

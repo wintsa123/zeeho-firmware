@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 duration 执行静态类型转换，按目标比例换算计数（可能截断）
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000ll>>
 // 地址：0x31e1c2
 // 组件：libaws-cpp-sdk-core.so

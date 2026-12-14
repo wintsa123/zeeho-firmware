@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：输出并返回 H1 写回压窗口统计：计算已用/剩余窗口差值，在日志级别足够时打印 connection/stream/buffer 窗口数据，非写回压态返回 -1
 // 名称：FUN_0042a064
 // 地址：0x42a064
 // 组件：libaws-cpp-sdk-core.so

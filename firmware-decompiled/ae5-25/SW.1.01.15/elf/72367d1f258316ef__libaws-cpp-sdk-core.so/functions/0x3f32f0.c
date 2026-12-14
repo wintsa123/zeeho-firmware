@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_resolved_endpoint_get_headers、unordered_map 的调用。
+// 功能：读取端点解析结果中的 headers：取 C 哈希表迭代器，逐项把键和值 ByteCursor 转 string_view 并插入 unordered_map。
 // 名称：GetHeaders
 // 地址：0x3f32f0
 // 组件：libaws-cpp-sdk-core.so

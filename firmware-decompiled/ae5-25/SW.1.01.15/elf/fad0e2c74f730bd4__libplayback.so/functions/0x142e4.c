@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parameter::Parameter、Parameter::readLongLong 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 playback::ClientPlayer::notify、operator_new、Parameter::Parameter、Parameter::readLongLong、Parameter::readInt，使用字符串 "<3>[-lplayback][%s %s %s %d] ERR:"，并访问全局量 LAB_0001440e，按多分支选择处理路径。
 // 名称：notify
 // 地址：0x142e4
 // 组件：libplayback.so

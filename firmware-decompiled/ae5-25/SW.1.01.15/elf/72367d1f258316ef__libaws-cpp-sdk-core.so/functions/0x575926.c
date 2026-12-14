@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：获取 cJSON 数组长度：从 child 指针沿 next 链表计数，空节点返回 0
 // 名称：cJSON_GetArraySize
 // 地址：0x575926
 // 组件：libaws-cpp-sdk-core.so

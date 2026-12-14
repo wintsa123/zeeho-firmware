@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm 的调用。
+// 功能：释放 HMAC 模板实例内嵌的 shash tfm：根据对齐计算内部 tfm 地址并调用 crypto_destroy_tfm。
 // 名称：hmac_exit_tfm
 // 地址：0xc0509e2c
 // 组件：Linux

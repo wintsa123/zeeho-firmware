@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_window_set_bounds 的调用。
+// 功能：实现 SetBounds：设置、写入或发送数据；调用 DirectFB::IWindow_Real::SetBounds、dfb_window_set_bounds，读写参数对象字段，返回处理结果。
 // 名称：SetBounds
 // 地址：0x4421c
 // 组件：libdirectfb-1.6.so.0.3.0

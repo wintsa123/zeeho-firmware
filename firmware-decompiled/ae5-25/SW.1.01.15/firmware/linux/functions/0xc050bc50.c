@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkcipher_walk_virt、mmiocpy 的调用。
+// 功能：CBC 解密：用 blkcipher walk 逐段遍历数据，将每块密文与前一密文块（首块为 IV）异或后交给底层 cipher 解密，并回写 IV/推进游标。
 // 名称：crypto_cbc_decrypt
 // 地址：0xc050bc50
 // 组件：Linux

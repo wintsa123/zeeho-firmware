@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_dpk_lut_sram_clear_8733b 的调用。
+// 功能：实现 do_dpk_8733b：处理相关业务逻辑；调用 printk、_dpk_lut_sram_clear_8733b、_dpk_force_bypass_8733b、_dpk_information_8733b、_dpk_result_reset_8733b，使用字符串 "%s%sRTW: [RF] [DPK] Skip DPK due to DPD PWR o…"，根据条件分支处理，读写参数对象字段。
 // 名称：do_dpk_8733b
 // 地址：0x10ae30
 // 组件：8733bs.ko

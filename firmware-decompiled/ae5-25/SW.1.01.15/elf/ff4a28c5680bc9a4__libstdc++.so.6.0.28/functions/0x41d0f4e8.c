@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_group_int：处理相关业务逻辑；调用 __add_grouping<wchar_t>，读写参数对象字段。
 // 名称：_M_group_int
 // 地址：0x41d0f4e8
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QPainter::save 的调用。
+// 功能：列表项绘制委托：对当前索引项绘制选中背景块与底部分隔线。
 // 名称：paint
 // 地址：0x41ea704e
 // 组件：libcomviews.so.1.0.0

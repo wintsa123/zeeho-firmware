@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::QObject、qgetenv 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject、qgetenv、FUN_000129ba、FUN_000129a0、FUN_000129f2，使用字符串 "/dev/"，并访问全局量 PTR_LAB_000132d8_1_00027df0，根据条件分支处理。
 // 名称：FUN_00012658
 // 地址：0x12658
 // 组件：libqevdevkeyboardplugin.so

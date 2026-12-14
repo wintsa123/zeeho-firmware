@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、software_udf 的调用。
+// 功能：为packet socket处理virtio_net元数据：设置vnet_hdr、gso与校验和状态。
 // 名称：__packet_rcv_vnet
 // 地址：0xc06c05d8
 // 组件：Linux

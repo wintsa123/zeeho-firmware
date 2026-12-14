@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4 与掩码 2 按位与的结果是否为零。
+// 功能：实现 rfc_update_msc_fc_status：设置、写入或发送数据；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_update_msc_fc_status
 // 地址：0x281b80
 // 组件：libGbtsTask.so

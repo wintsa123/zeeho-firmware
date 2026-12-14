@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Call 的调用。
+// 功能：实现 gcoHAL_NameVideoMemory：处理相关业务逻辑；调用 gcoHAL_Call，读写参数对象字段。
 // 名称：gcoHAL_NameVideoMemory
 // 地址：0x1acb0
 // 组件：libGAL.so

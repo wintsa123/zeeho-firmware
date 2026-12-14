@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getNewSubInst、getSlotHandle 的调用。
+// 功能：实现 CsrBtHidhConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 getNewSubInst、getSlotHandle、CsrPmemFree、CsrBtHidhConnectCfmSend、memset，操作全局量 LAB_0014818a、LAB_001481bc，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhConnectReqHandler
 // 地址：0x14807c
 // 组件：libGbtsTask.so

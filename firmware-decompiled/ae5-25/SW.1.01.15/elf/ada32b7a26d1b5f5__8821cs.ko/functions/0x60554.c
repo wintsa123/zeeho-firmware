@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 dhcp_flag_bcast：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: DHCP: change flag of DHCP request to…"，根据条件分支处理，读写参数对象字段。
 // 名称：dhcp_flag_bcast
 // 地址：0x60554
 // 组件：8821cs.ko

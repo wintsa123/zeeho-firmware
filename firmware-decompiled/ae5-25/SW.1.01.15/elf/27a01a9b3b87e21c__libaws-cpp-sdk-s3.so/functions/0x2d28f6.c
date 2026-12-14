@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda 的调用。
+// 功能：实现 _M_not_empty_function<Aws::S3::S3Client_const&>：检查条件或比较数据并返回判断结果；调用 lambda、_M_not_empty_function<Aws::S3::S3Client const&>。
 // 名称：_M_not_empty_function<Aws::S3::S3Client_const&>
 // 地址：0x2d28f6
 // 组件：libaws-cpp-sdk-s3.so

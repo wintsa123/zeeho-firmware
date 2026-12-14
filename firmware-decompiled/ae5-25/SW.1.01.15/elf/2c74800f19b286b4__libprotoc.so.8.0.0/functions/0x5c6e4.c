@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateMessageSerializationMethods：输出日志或调试信息；调用 google::protobuf::compiler::java::MessageGenerator::GenerateMessageSerializationMethods、FUN_0005b478、_M_realloc_insert<google::protobuf::Descriptor::ExtensionRange_const*>、google::protobuf::io::Printer::Pr…
 // 名称：GenerateMessageSerializationMethods
 // 地址：0x5c6e4
 // 组件：libprotoc.so.8.0.0

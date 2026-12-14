@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：定点均值估计器更新：按右移步长把估计值向目标值逼近。
 // 名称：WebRtc_MeanEstimatorFix
 // 地址：0x8b50c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_get_irq_data、warn_slowpath_null 的调用。
+// 功能：销毁 virq 映射：检查合法性、解除 domain 关联并释放该 virq 描述符
 // 名称：irq_dispose_mapping
 // 地址：0xc0442304
 // 组件：Linux

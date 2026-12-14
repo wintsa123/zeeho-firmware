@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c4c90、FUN_000204c8、FUN_000c3126、FUN_000c4cb4，使用字符串 "40 MHz affected channel range: [%d,%d] MHz"，并访问全局量 LAB_000c4ea6，根据条件分支处理。
 // 名称：FUN_000c4de4
 // 地址：0xc4de4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTabletEvent::QTabletEvent、QCoreApplication::sendSpontaneousEvent 的调用。
+// 功能：实现 processTabletEnterProximityEvent：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processTabletEnterProximityEvent、QTabletEvent::QTabletEvent、QCoreApplication::sendSpontaneousEvent、QTabletEvent::~QTabletEvent，读写参数对象字段，返回处理结果。
 // 名称：processTabletEnterProximityEvent
 // 地址：0x41ae17f8
 // 组件：libQt5Gui.so.5.3.2

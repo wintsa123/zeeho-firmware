@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_log_get_timestamp 的调用。
+// 功能：实现 core_diag：处理相关业务逻辑；调用 core_log_get_timestamp，操作全局量 DAT_000559c4、DAT_00053700。
 // 名称：core_diag
 // 地址：0x34720
 // 组件：libaiot.so

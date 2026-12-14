@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecInLevel 的调用。
+// 功能：实现 CsrBtHidhSecurityInReqHandler：处理相关业务逻辑；调用 ap_get_module、CsrBtScSetSecInLevel、__stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhSecurityInReqHandler
 // 地址：0x148314
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：析构 QList<QPointF> 的堆节点并释放共享数据。
 // 名称：FUN_00076a82
 // 地址：0x76a82
 // 组件：libsetupviews.so.1.0.0

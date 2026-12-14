@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::Part::Part、Part 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00216a6c、FUN_00216aa4、FUN_00216aca、std::move<AlibabaCloud::OSS::Part&>、AlibabaCloud::OSS::Part::Part，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00216744
 // 地址：0x216744
 // 组件：libalibabacloud-oss-cpp-sdk.so

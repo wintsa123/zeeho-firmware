@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend、CsrPmemFree 的调用。
+// 功能：实现 CsrBtHfHsDeactivateHandler：处理相关业务逻辑；调用 CsrBtCmSdsUnRegisterExtReqSend、CsrPmemFree、CsrBtHfSendHfDeactivateCfm、CsrBtHfCleanup_queue、CsrBtHfFreeInactiveLinkData，操作全局量 LAB_00179194、LAB_000e9acc，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtHfHsDeactivateHandler
 // 地址：0x179140
 // 组件：libGbtsTask.so

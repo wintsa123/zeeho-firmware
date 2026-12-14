@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_KEY_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、EC_KEY_new、EC_KEY_set_group、EVP_PKEY_assign、EC_KEY_free，使用字符串 "ec_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00203944
 // 地址：0x203944
 // 组件：libECSDK.so

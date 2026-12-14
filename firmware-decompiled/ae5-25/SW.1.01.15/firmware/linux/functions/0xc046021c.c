@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、mutex_lock 的调用。
+// 功能：增加 static key 计数：0→1 时持 jump_label_mutex、置 -1 并调用 jump_label_update 启用静态分支，否则原子递增计数。
 // 名称：static_key_slow_inc
 // 地址：0xc046021c
 // 组件：Linux

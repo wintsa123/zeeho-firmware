@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toLongLong、SBORROW4 的调用。
+// 功能：实现 variantLessThan：处理相关业务逻辑；调用 QAbstractItemModelPrivate::variantLessThan、FUN_4157ca0e、QVariant::toLongLong、SBORROW4、QVariant::toReal，根据条件分支处理，返回处理结果。
 // 名称：variantLessThan
 // 地址：0x4157cfe0
 // 组件：libQt5Core.so.5.3.2

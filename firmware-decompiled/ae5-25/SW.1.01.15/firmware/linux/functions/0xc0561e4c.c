@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：唤醒已消隐的控制台：检查锁，若处于消隐状态则取消消隐并重设消隐定时器。
 // 名称：poke_blanked_console
 // 地址：0xc0561e4c
 // 组件：Linux

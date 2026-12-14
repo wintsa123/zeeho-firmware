@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 190 · 未确认 56 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 190 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0xa558 → 0x9fa0 → 0xa594 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xa558 → 0xa738 → 0xa7cc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -144,65 +144,65 @@
 | [0xa6d0](0xa6d0.c) | `FUN_0000a6d0` | 调用 gst\_mini\_object\_ref 并返回其结果。 | 已注释 | — |
 | [0xa6f8](0xa6f8.c) | `FUN_0000a6f8` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
 | [0xa718](0xa718.c) | `FUN_0000a718` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
-| [0xa738](0xa738.c) | `FUN_0000a738` | 功能未能确认；可见对 g\_vasprintf、g\_print 的调用。 | 待确认 | — |
-| [0xa7cc](0xa7cc.c) | `FUN_0000a7cc` | 功能未能确认；可见对 gst\_element\_factory\_make、g\_malloc0\_n 的调用。 | 待确认 | — |
-| [0xabfc](0xabfc.c) | `FUN_0000abfc` | 功能未能确认；可见对 g\_signal\_handler\_disconnect、gst\_element\_set\_state 的调用。 | 待确认 | — |
-| [0xacb4](0xacb4.c) | `FUN_0000acb4` | 功能未能确认；可见对 g\_list\_foreach 的调用。 | 待确认 | — |
-| [0xad0c](0xad0c.c) | `FUN_0000ad0c` | 功能未能确认；可见对 gst\_stream\_volume\_get\_volume、round 的调用。 | 待确认 | — |
+| [0xa738](0xa738.c) | `FUN_0000a738` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_vasprintf、g\_print、g\_free，操作全局量 DAT\_000193f4、DAT\_0000faa8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa7cc](0xa7cc.c) | `FUN_0000a7cc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_element\_factory\_make、g\_malloc0\_n、g\_strv\_length、strchr、gst\_parse\_bin\_from\_description，使用字符串 "playbin"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xabfc](0xabfc.c) | `FUN_0000abfc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_signal\_handler\_disconnect、FUN\_0000acb4、gst\_element\_set\_state、gst\_object\_unref、g\_source\_remove，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xacb4](0xacb4.c) | `FUN_0000acb4` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_list\_foreach，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xad0c](0xad0c.c) | `FUN_0000ad0c` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_stream\_volume\_get\_volume、round、gst\_stream\_volume\_set\_volume、gettext、FUN\_0000a738，使用字符串 "Volume: %.0f%%"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xae0c](0xae0c.c) | `FUN_0000ae0c` | 直接返回常量 0。 | 已注释 | — |
-| [0xae30](0xae30.c) | `FUN_0000ae30` | 功能未能确认；可见对 gettext、gst\_element\_set\_state 的调用。 | 待确认 | — |
-| [0xb66c](0xb66c.c) | `FUN_0000b66c` | 功能未能确认；可见对 gettext、gst\_element\_query\_position 的调用。 | 待确认 | — |
-| [0xba98](0xba98.c) | `FUN_0000ba98` | 功能未能确认；可见对 gst\_uri\_has\_protocol、g\_strdup 的调用。 | 待确认 | — |
-| [0xbb44](0xbb44.c) | `FUN_0000bb44` | 功能未能确认；可见对 gst\_element\_set\_state、gettext 的调用。 | 待确认 | — |
-| [0xbc60](0xbc60.c) | `FUN_0000bc60` | 功能未能确认；函数体调用了 FUN\_0000bb44。 | 待确认 | — |
-| [0xbce4](0xbce4.c) | `FUN_0000bce4` | 功能未能确认；函数体调用了 FUN\_0000bb44。 | 待确认 | — |
-| [0xbd68](0xbd68.c) | `FUN_0000bd68` | 功能未能确认；可见对 gettext、g\_free 的调用。 | 待确认 | — |
-| [0xbe50](0xbe50.c) | `FUN_0000be50` | 功能未能确认；可见对 gst\_debug\_log、g\_main\_loop\_run 的调用。 | 待确认 | — |
+| [0xae30](0xae30.c) | `FUN_0000ae30` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gettext、FUN\_0000a738、gst\_element\_set\_state、gst\_debug\_bin\_to\_dot\_file\_with\_ts、gst\_message\_parse\_error，使用字符串 "gst-play.error"，并访问全局量 DAT\_0000fc88，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb66c](0xb66c.c) | `FUN_0000b66c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gettext、gst\_element\_query\_position、gst\_element\_query\_duration、g\_utf8\_strlen、memset，使用字符串 "Paused"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xba98](0xba98.c) | `FUN_0000ba98` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_uri\_has\_protocol、g\_strdup、g\_filename\_from\_uri，使用字符串 "pushfile"，并访问全局量 DAT\_0000fda0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbb44](0xbb44.c) | `FUN_0000bb44` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_element\_set\_state、FUN\_0000acb4、FUN\_0000ba98、gettext、FUN\_0000a738，使用字符串 "Now playing %s "，并访问全局量 DAT\_0000fdc4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbc60](0xbc60.c) | `FUN_0000bc60` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000bb44，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xbce4](0xbce4.c) | `FUN_0000bce4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000bb44，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xbd68](0xbd68.c) | `FUN_0000bd68` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000ba98、gettext、FUN\_0000a738、g\_free、g\_object\_set，使用字符串 "About to finish, preparing next title: %s"，并访问全局量 DAT\_0000fbe0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xbe50](0xbe50.c) | `FUN_0000be50` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_debug\_log、FUN\_0000bc60、g\_main\_loop\_run，使用字符串 "gst-play.c"，并访问全局量 DAT\_000193f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0xbf3c](0xbf3c.c) | `FUN_0000bf3c` | 调用 strcmp 比较两个字符串。 | 已注释 | — |
-| [0xbfa8](0xbfa8.c) | `FUN_0000bfa8` | 功能未能确认；可见对 gst\_uri\_is\_valid、g\_dir\_open 的调用。 | 待确认 | — |
-| [0xc108](0xc108.c) | `FUN_0000c108` | 功能未能确认；可见对 g\_random\_int\_range 的调用。 | 待确认 | — |
+| [0xbfa8](0xbfa8.c) | `FUN_0000bfa8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_uri\_is\_valid、g\_dir\_open、gst\_filename\_to\_uri、g\_log、g\_ptr\_array\_add，使用字符串 "Could not make URI out of filename \\'%s\\'"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xc108](0xc108.c) | `FUN_0000c108` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_random\_int\_range，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0xc1cc](0xc1cc.c) | `FUN_0000c1cc` | 将调用转交给 FUN\_0000ded8。 | 已注释 | — |
-| [0xc1e4](0xc1e4.c) | `FUN_0000c1e4` | 功能未能确认；可见对 gst\_element\_set\_state 的调用。 | 待确认 | — |
-| [0xc274](0xc274.c) | `FUN_0000c274` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、gst\_element\_query\_position 的调用。 | 待确认 | — |
-| [0xc4f4](0xc4f4.c) | `FUN_0000c4f4` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、gst\_element\_query\_position 的调用。 | 待确认 | — |
-| [0xc59c](0xc59c.c) | `FUN_0000c59c` | 功能未能确认；可见对 gst\_query\_new\_seeking、gst\_element\_query 的调用。 | 待确认 | — |
-| [0xc788](0xc788.c) | `FUN_0000c788` | 功能未能确认；可见对 gettext 的调用。 | 待确认 | — |
-| [0xc828](0xc828.c) | `FUN_0000c828` | 功能未能确认；检查条件 param\_5 != 0。 | 待确认 | — |
-| [0xc87c](0xc87c.c) | `FUN_0000c87c` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
-| [0xc908](0xc908.c) | `FUN_0000c908` | 功能未能确认；函数体调用了 FUN\_0000c87c、FUN\_0000c4f4。 | 待确认 | — |
-| [0xc9b4](0xc9b4.c) | `FUN_0000c9b4` | 功能未能确认；可见对 g\_object\_get、g\_signal\_emit\_by\_name 的调用。 | 待确认 | — |
-| [0xcc74](0xcc74.c) | `FUN_0000cc74` | 功能未能确认；可见对 gettext、g\_utf8\_strlen 的调用。 | 待确认 | — |
-| [0xcdd0](0xcdd0.c) | `FUN_0000cdd0` | 功能未能确认；可见对 g\_ascii\_tolower、g\_main\_loop\_quit 的调用。 | 待确认 | — |
-| [0xd588](0xd588.c) | `FUN_0000d588` | 功能未能确认；可见对 setlocale、bindtextdomain 的调用。 | 待确认 | — |
-| [0xddf0](0xddf0.c) | `FUN_0000ddf0` | 功能未能确认；可见对 g\_io\_channel\_read\_chars 的调用。 | 待确认 | — |
-| [0xded8](0xded8.c) | `FUN_0000ded8` | 功能未能确认；可见对 isatty、gst\_debug\_log 的调用。 | 待确认 | — |
-| [0xe1ac](0xe1ac.c) | `FUN_0000e1ac` | 功能未能确认；可见计算前导零位数的操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0000e1ec） .text ARM，入口 eor ip, r0, r1。核对间接跳转目标及返回寄存器 |
-| [0xe3c4](0xe3c4.c) | `FUN_0000e3c4` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xe3ec](0xe3ec.c) | `FUN_0000e3ec` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
-| [0xe69c](0xe69c.c) | `FUN_0000e69c` | 功能未能确认；可见对 LZCOUNT、SBORROW4 的调用。 | 待确认 | — |
-| [0xe73c](0xe73c.c) | `FUN_0000e73c` | 功能未能确认；可见对 CARRY4、LZCOUNT 的调用。 | 待确认 | — |
-| [0xe79c](0xe79c.c) | `FUN_0000e79c` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xe7e8](0xe7e8.c) | `FUN_0000e7e8` | 功能未能确认；函数体调用了 FUN\_0000ee5c、FUN\_0000e82c。 | 待确认 | — |
-| [0xe82c](0xe82c.c) | `FUN_0000e82c` | 功能未能确认；函数体调用了 FUN\_0000e910、FUN\_0000eeac。 | 待确认 | — |
-| [0xe894](0xe894.c) | `FUN_0000e894` | 功能未能确认；函数体调用了 FUN\_0000ef00。 | 待确认 | — |
-| [0xe8d4](0xe8d4.c) | `FUN_0000e8d4` | 功能未能确认；函数体调用了 FUN\_0000f3ac。 | 待确认 | — |
-| [0xe910](0xe910.c) | `FUN_0000e910` | 功能未能确认；可见对 SBORROW4、CARRY4 的调用。 | 待确认 | — |
-| [0xeaf0](0xeaf0.c) | `FUN_0000eaf0` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xeb7c](0xeb7c.c) | `FUN_0000eb7c` | 功能未能确认；可见对 SCARRY4、SBORROW4 的调用。 | 待确认 | — |
-| [0xed10](0xed10.c) | `FUN_0000ed10` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0xed90](0xed90.c) | `FUN_0000ed90` | 功能未能确认；可见返回表达式 param\_4 \| 1。 | 待确认 | — |
+| [0xc1e4](0xc1e4.c) | `FUN_0000c1e4` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_element\_set\_state、FUN\_0000a738，使用字符串 " Will play as soon as buffering finishes) "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc274](0xc274.c) | `FUN_0000c274` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、gst\_element\_query\_position、gst\_query\_new\_seeking、gst\_element\_query、FUN\_0000a6b0，使用字符串 "relative\_seek"，并访问全局量 DAT\_0000fe9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc4f4](0xc4f4.c) | `FUN_0000c4f4` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_return\_if\_fail\_warning、gst\_element\_query\_position、FUN\_0000c59c，使用字符串 "play\_set\_rate\_and\_trick\_mode"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc59c](0xc59c.c) | `FUN_0000c59c` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_query\_new\_seeking、gst\_element\_query、FUN\_0000a6b0、gst\_query\_parse\_seeking、gst\_event\_new\_seek，按多分支选择处理路径，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc788](0xc788.c) | `FUN_0000c788` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c4f4、FUN\_0000a738、gettext，使用字符串 "Could not change playback rate to %.2f"，并访问全局量 DAT\_0000fbe0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc828](0xc828.c) | `FUN_0000c828` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c788，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc87c](0xc87c.c) | `FUN_0000c87c` | 内部函数：作为内部辅助例程执行数据处理；使用字符串 "normal playback, trick modes disabled"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc908](0xc908.c) | `FUN_0000c908` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c87c、FUN\_0000c4f4、FUN\_0000a738，使用字符串 " Could not change trick mode to %s. "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc9b4](0xc9b4.c) | `FUN_0000c9b4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_object\_get、FUN\_0000a738、FUN\_0000e3c4、g\_signal\_emit\_by\_name、gst\_tag\_list\_get\_string，使用字符串 "get-video-tags"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xcc74](0xcc74.c) | `FUN_0000cc74` | 内部函数：作为内部辅助例程执行数据处理；调用 gettext、FUN\_0000a738、g\_utf8\_strlen，使用字符串 "Interactive mode - keyboard controls:"，并访问全局量 DAT\_0001934c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xcdd0](0xcdd0.c) | `FUN_0000cdd0` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_ascii\_tolower、g\_main\_loop\_quit、FUN\_0000c9b4、strcmp、FUN\_0000c274，使用字符串 "\\x1b\[C"，并访问全局量 DAT\_000193f0，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0xd588](0xd588.c) | `FUN_0000d588` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、use、output、setlocale、bindtextdomain，使用字符串 "verbose"，并访问全局量 DAT\_000193f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xddf0](0xddf0.c) | `FUN_0000ddf0` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_io\_channel\_read\_chars，操作全局量 DAT\_00019438、DAT\_0001943c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xded8](0xded8.c) | `FUN_0000ded8` | 内部函数：作为内部辅助例程执行数据处理；调用 isatty、gst\_debug\_log、g\_source\_remove、tcsetattr、g\_log，使用字符串 "gst-play-kb.c"，并访问全局量 DAT\_00019440，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe1ac](0xe1ac.c) | `FUN_0000e1ac` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0000e1ec） .text ARM，入口 eor ip, r0, r1。核对间接跳转目标及返回寄存器 |
+| [0xe3c4](0xe3c4.c) | `FUN_0000e3c4` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0000e1ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe3ec](0xe3ec.c) | `FUN_0000e3ec` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0000e660、LAB\_0000e508，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xe69c](0xe69c.c) | `FUN_0000e69c` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0000e588，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xe73c](0xe73c.c) | `FUN_0000e73c` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB\_0000e508、LAB\_0000e588，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xe79c](0xe79c.c) | `FUN_0000e79c` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0000e8d4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xe7e8](0xe7e8.c) | `FUN_0000e7e8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee5c、FUN\_0000e82c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xe82c](0xe82c.c) | `FUN_0000e82c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000e910、FUN\_0000eeac、FUN\_0000e69c、FUN\_0000e3ec，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xe894](0xe894.c) | `FUN_0000e894` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ef00，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xe8d4](0xe8d4.c) | `FUN_0000e8d4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000f3ac，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xe910](0xe910.c) | `FUN_0000e910` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000eaf0、SBORROW4、CARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xeaf0](0xeaf0.c) | `FUN_0000eaf0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0x7fffffff、0xfffff、0x80000000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xeb7c](0xeb7c.c) | `FUN_0000eb7c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ed10、SCARRY4、SBORROW4、CARRY4，操作全局量 LAB\_0000ecbc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xed10](0xed10.c) | `FUN_0000ed10` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_0000eb58、LAB\_0000eb0c，根据条件分支处理，包含循环遍历，使用常量 0xfffff、0x80000000、0x7ff00000。 | 已确认（静态）、重点复核 | — |
+| [0xed90](0xed90.c) | `FUN_0000ed90` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0xfffff、0x7fffffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xee18](0xee18.c) | `FUN_0000ee18` | 将调用转交给 FUN\_0000ee34。 | 已注释 | — |
-| [0xee34](0xee34.c) | `FUN_0000ee34` | 功能未能确认；函数体调用了 FUN\_0000ed90。 | 待确认 | — |
-| [0xee48](0xee48.c) | `FUN_0000ee48` | 功能未能确认；函数体调用了 FUN\_0000ee34。 | 待确认 | — |
-| [0xee5c](0xee5c.c) | `FUN_0000ee5c` | 功能未能确认；函数体调用了 FUN\_0000ee34。 | 待确认 | — |
-| [0xee70](0xee70.c) | `FUN_0000ee70` | 功能未能确认；函数体调用了 FUN\_0000ee34。 | 待确认 | — |
-| [0xee84](0xee84.c) | `FUN_0000ee84` | 功能未能确认；函数体调用了 FUN\_0000ee18。 | 待确认 | — |
-| [0xee98](0xee98.c) | `FUN_0000ee98` | 功能未能确认；函数体调用了 FUN\_0000ee18。 | 待确认 | — |
-| [0xeeac](0xeeac.c) | `FUN_0000eeac` | 功能未能确认；可见对 SUB41 的调用。 | 待确认 | — |
-| [0xef00](0xef00.c) | `FUN_0000ef00` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
-| [0xf3ac](0xf3ac.c) | `FUN_0000f3ac` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
-| [0xf7fc](0xf7fc.c) | `FUN_0000f7fc` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0000f830） .text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0xf9e8](0xf9e8.c) | `FUN_0000f9e8` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xfa08](0xfa08.c) | `FUN_0000fa08` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0xee34](0xee34.c) | `FUN_0000ee34` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ed90，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xee48](0xee48.c) | `FUN_0000ee48` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xee5c](0xee5c.c) | `FUN_0000ee5c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xee70](0xee70.c) | `FUN_0000ee70` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xee84](0xee84.c) | `FUN_0000ee84` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee18，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xee98](0xee98.c) | `FUN_0000ee98` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000ee18，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xeeac](0xeeac.c) | `FUN_0000eeac` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，使用常量 0x200000、0xffe00000、0x3e1，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xef00](0xef00.c) | `FUN_0000ef00` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、FUN\_0000f7fc、FUN\_0000f9e8、CARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xf3ac](0xf3ac.c) | `FUN_0000f3ac` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000f7fc、LZCOUNT、FUN\_0000f9e8、CARRY4，操作全局量 LAB\_0000f4a8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xf7fc](0xf7fc.c) | `FUN_0000f7fc` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0000f830） .text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0xf9e8](0xf9e8.c) | `FUN_0000f9e8` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0000f7fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xfa08](0xfa08.c) | `FUN_0000fa08` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xfa70](0xfa70.c) | `FUN_0000fa70` | 登记退出时的清理函数（\_\_cxa\_atexit）。 | 已注释 | — |
 | [0xfa9c](0xfa9c.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

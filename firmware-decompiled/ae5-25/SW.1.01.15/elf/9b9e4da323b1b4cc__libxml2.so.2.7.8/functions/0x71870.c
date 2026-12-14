@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStringCurrentChar 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000716b0、xmlStringCurrentChar、FUN_000712e0、FUN_00070054，使用字符串 "Expecting \']\'"，并访问全局量 LAB_0007193a，根据条件分支处理。
 // 名称：FUN_00071870
 // 地址：0x71870
 // 组件：libxml2.so.2.7.8

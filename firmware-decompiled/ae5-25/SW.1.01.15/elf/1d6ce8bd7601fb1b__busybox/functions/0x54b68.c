@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000547f4、FUN_0009cd58。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000547f4、FUN_0009cd58、FUN_000986b4、FUN_0009eb1e、FUN_00053ec0，使用字符串 "change directory, want remove old logfile"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_00054b68
 // 地址：0x54b68
 // 组件：busybox

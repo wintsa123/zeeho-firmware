@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、setup_per_zone_wmarks 的调用。
+// 功能：watermark_scale_factor 的 sysctl 处理器：proc_dointvec_minmax 写入后调用 setup_per_zone_wmarks 重建水位。
 // 名称：watermark_scale_factor_sysctl_handler
 // 地址：0xc04684d0
 // 组件：Linux

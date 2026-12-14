@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的写入路径（uart_write_wakeup），调用 software_udf、tty_port_tty_wakeup。
+// 功能：串口发送唤醒：检查激活与 xmit 缓冲到达阈值，唤醒 tty 写等待者。
 // 名称：uart_write_wakeup
 // 地址：0xc0566ee8
 // 组件：Linux

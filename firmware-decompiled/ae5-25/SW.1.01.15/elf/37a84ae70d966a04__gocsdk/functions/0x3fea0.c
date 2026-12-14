@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003fd04、VectorSignedToFloat、NAN、FUN_0003fdc8、FUN_0003fca8，使用字符串 "Output array overflow"，并访问全局量 LAB_000400f6，根据条件分支处理。
 // 名称：FUN_0003fea0
 // 地址：0x3fea0
 // 组件：gocsdk

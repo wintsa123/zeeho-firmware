@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_try_keep_open、disableIRQinterrupts 的调用。
+// 功能：处理 Tail Loss Probe ACK：若 TLP 探测被确认则更新恢复状态并进入新的发送窗口处理。
 // 名称：tcp_process_tlp_ack
 // 地址：0xc06610c0
 // 组件：Linux

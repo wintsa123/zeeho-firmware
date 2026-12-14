@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMap、BaseControlPrivate::refreshStreamTypeVolumes 的调用。
+// 功能：音频流类型音量刷新槽：将参数中的 QMap 按值拷贝后转发给 BaseControlPrivate 的刷新逻辑。
 // 名称：refreshStreamTypeVolumesSlot
 // 地址：0x41e97734
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __uselocale、vsnprintf 的调用。
+// 功能：实现 __convert_from_v：转换、编码或序列化数据；调用 std::__convert_from_v、__uselocale、vsnprintf，返回处理结果。
 // 名称：__convert_from_v
 // 地址：0x23d704
 // 组件：libECSDK.so

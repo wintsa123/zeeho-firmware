@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_system_info_processor_count、aws_event_loop_group_new_pinned_to_cpu_group 的调用。
+// 功能：按默认处理器数量创建绑定 CPU 组的事件循环组
 // 名称：aws_event_loop_group_new_default_pinned_to_cpu_group
 // 地址：0x4588bc
 // 组件：libaws-cpp-sdk-core.so

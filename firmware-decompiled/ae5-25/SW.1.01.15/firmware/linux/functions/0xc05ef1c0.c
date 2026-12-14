@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用数据同步屏障的操作。
+// 功能：设置 I2CM 模块 0 的 SG DMA 访问 LLI 索引。
 // 名称：hal_i2cm_sg_dma_access_lli_set
 // 地址：0xc05ef1c0
 // 组件：Linux

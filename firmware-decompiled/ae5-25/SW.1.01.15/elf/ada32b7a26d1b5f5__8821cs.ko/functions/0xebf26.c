@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 _halrf_display_dpk_info：处理相关业务逻辑；调用 snprintf、d、Ver、result、thermal，使用字符串 " ===============[ DPK info %s ]==============…"，并访问全局量 LAB_000ebf3c，根据条件分支处理。
 // 名称：_halrf_display_dpk_info
 // 地址：0xebf26
 // 组件：8821cs.ko

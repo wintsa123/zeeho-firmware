@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取配置唯一默认证书链
 // 名称：FUN_0049ab2e
 // 地址：0x49ab2e
 // 组件：libaws-cpp-sdk-core.so

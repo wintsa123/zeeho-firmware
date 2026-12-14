@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：释放 unbound pwq 的工作函数：持 wq 锁解除 pwq 与队列的关联，引用归零时释放底层 worker_pool，并通过 call_rcu_sched 延迟释放 pwq。
 // 名称：pwq_unbound_release_workfn
 // 地址：0xc042b4fc
 // 组件：Linux

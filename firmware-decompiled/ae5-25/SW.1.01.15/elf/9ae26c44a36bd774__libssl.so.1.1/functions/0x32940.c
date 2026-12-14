@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、CRYPTO_strdup 的调用。
+// 功能：实现 SSL_CONF_CTX_set1_prefix：设置、写入或发送数据；调用 CRYPTO_free、CRYPTO_strdup、strlen，使用字符串 "ssl/ssl_conf.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_CONF_CTX_set1_prefix
 // 地址：0x32940
 // 组件：libssl.so.1.1

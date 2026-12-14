@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::locale::locale 的调用。
+// 功能：实现 imbue：处理相关业务逻辑；调用 swap<std::locale>、std::locale::locale，返回处理结果。
 // 名称：imbue
 // 地址：0x245346
 // 组件：libalibabacloud-oss-cpp-sdk.so

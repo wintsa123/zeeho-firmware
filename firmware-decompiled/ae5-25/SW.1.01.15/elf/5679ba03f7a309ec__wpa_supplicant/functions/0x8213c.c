@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x10。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000b2ea6、FUN_000b2ebe、FUN_000204c8，使用字符串 "MKA: AES-CMAC failed for ICV calculation"，根据条件分支处理。
 // 名称：FUN_0008213c
 // 地址：0x8213c
 // 组件：wpa_supplicant

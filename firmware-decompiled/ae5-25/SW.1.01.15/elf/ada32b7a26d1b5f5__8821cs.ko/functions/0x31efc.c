@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe 的调用。
+// 功能：实现 issue_probersp：处理相关业务逻辑；调用 rtw_rfctl_is_tx_blocked_by_ch_waiting、_alloc_mgtxmitframe、printk、update_mgntframe_attrib、_rtw_memset，使用字符串 "%s%sRTW: %s, alloc mgnt frame fail "，根据条件分支处理，读写参数对象字段。
 // 名称：issue_probersp
 // 地址：0x31efc
 // 组件：8821cs.ko

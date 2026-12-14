@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::Value、Value 的调用。
+// 功能：实现 uploadReqFiles：处理相关业务逻辑；调用 CarbitECSDK::OTAManager::uploadReqFiles、Json::Value::Value、Json::Value::~Value、uploadFile、ecLog，使用字符串 "cnt"，并访问全局量 LAB_0013ed12，根据条件分支处理。
 // 名称：uploadReqFiles
 // 地址：0x13eb30
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、xfrm_output 的调用。
+// 功能：xfrm4输出收尾：清零临时结构并调用xfrm_output执行实际加密输出。
 // 名称：xfrm4_output_finish
 // 地址：0xc06895a4
 // 组件：Linux

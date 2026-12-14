@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_is_valid、aws_fatal_assert 的调用。
+// 功能：推进哈希迭代器到下一个条目：校验迭代器，调用定位函数从当前槽下标+1开始扫描，随后断言迭代器状态合法。
 // 名称：aws_hash_iter_next
 // 地址：0x567640
 // 组件：libaws-cpp-sdk-core.so

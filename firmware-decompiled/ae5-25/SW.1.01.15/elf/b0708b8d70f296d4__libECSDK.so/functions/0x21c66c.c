@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、SUB41 的调用。
+// 功能：实现 CRYPTO_128_unwrap：处理相关业务逻辑；调用 memmove、memcmp、OPENSSL_cleanse，操作全局量 DAT_002e883c，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_128_unwrap
 // 地址：0x21c66c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_switch_state、clockevents_program_event 的调用。
+// 功能：把 tick 设备设置为周期或单次工作方式，绑定 tick_handle_periodic 处理函数，并在单次模式下立即编程下一次 tick 事件。
 // 名称：tick_setup_periodic
 // 地址：0xc044eb1c
 // 组件：Linux

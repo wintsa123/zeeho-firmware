@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionSlider::QStyleOptionSlider、QSlider::initStyleOption 的调用。
+// 功能：实现 qt_qsliderStyleOption：处理相关业务逻辑；调用 QStyleOptionSlider::QStyleOptionSlider、QSlider::initStyleOption，返回处理结果。
 // 名称：qt_qsliderStyleOption
 // 地址：0x418f2cde
 // 组件：libQt5Widgets.so.5.3.2

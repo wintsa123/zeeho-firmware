@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSBearerToken::IsEmpty 的调用。
+// 功能：SSOBearerTokenProvider 的 GetAWSBearerToken 实现：获取当前 bearer token；缓存为空或临近过期时刷新并返回包含令牌与过期时间的对象。
 // 名称：GetAWSBearerToken
 // 地址：0x371090
 // 组件：libaws-cpp-sdk-core.so

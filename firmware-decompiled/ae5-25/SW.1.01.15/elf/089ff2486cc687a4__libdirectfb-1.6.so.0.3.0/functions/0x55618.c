@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_screen_get_screen_size：检查条件或比较数据并返回判断结果；读写参数对象字段。
 // 名称：dfb_screen_get_screen_size
 // 地址：0x55618
 // 组件：libdirectfb-1.6.so.0.3.0

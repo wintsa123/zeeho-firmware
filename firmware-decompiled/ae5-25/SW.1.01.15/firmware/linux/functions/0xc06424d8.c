@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、warn_slowpath_null 的调用。
+// 功能：导出 htb 调度器参数：通过嵌套属性写入 0x14 字节的 TCA_HTB_INIT 结构（版本 0x30011、defcls、rate2quantum 等）以及 4 字节 TCA_HTB_DIRECT_QLEN（qdisc+0xe0），成功后回填属性长度返回 skb 长度，失败裁剪 skb 返回 -1。
 // 名称：htb_dump
 // 地址：0xc06424d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning，使用字符串 "png_do_encode_alpha: unexpected call"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001e97a
 // 地址：0x1e97a
 // 组件：libpng16.so.16.2.0

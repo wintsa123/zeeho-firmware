@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::data、std::__cxx11::string::size 的调用。
+// 功能：CRC32Impl::Calculate(string)：按 0x7fffffff 字节分段调用 aws_checksums_crc32 并用 aws_byte_cursor_advance 推进，最终把结果封装为大端 4 字节数组返回。
 // 名称：Calculate
 // 地址：0x34ef64
 // 组件：libaws-cpp-sdk-core.so

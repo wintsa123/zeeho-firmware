@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsXDigit 的调用。
+// 功能：以带引号并转义的形式打印 char16_t 字符数组。
 // 名称：FUN_000b75f8
 // 地址：0xb75f8
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlDictLookup 的调用。
+// 功能：实现 xmlNodeSetName：设置、写入或发送数据；调用 block、xmlStrdup、xmlDictLookup、xmlDictOwns，按多分支选择处理路径，读写参数对象字段。
 // 名称：xmlNodeSetName
 // 地址：0x4aae4
 // 组件：libxml2.so.2.9.4

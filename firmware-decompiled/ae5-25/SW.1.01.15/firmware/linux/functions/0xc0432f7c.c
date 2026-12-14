@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 to_ratio_part_0、SBORROW4 的调用。
+// 功能：沿任务组层级检查 CFS 带宽：计算子组 quota/period 比例并与父组上限比较，保证层级配额约束成立。
 // 名称：tg_cfs_schedulable_down
 // 地址：0xc0432f7c
 // 组件：Linux

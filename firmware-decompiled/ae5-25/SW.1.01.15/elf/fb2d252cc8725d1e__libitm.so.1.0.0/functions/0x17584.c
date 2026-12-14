@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_changeTransactionMode：中止执行流程或报告断言失败；调用 __assert_fail、coprocessor_movefromRt、FUN_00017204，使用字符串 "state == modeSerialIrrevocable"，根据条件分支处理，返回处理结果。
 // 名称：_ITM_changeTransactionMode
 // 地址：0x17584
 // 组件：libitm.so.1.0.0

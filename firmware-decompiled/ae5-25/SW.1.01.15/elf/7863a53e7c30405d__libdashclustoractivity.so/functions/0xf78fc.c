@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：BaseWidget::viewShowPasswordUi(QWidget*)：显示密码输入界面；对 param_1 调虚函数 vtable+0xc8（index 200）传参数 6 与封装 0x80000000 的 QVariant，随后置 param_1+0x198=6 记录当前界面状态。
 // 名称：viewShowPasswordUi
 // 地址：0xf78fc
 // 组件：libdashclustoractivity.so

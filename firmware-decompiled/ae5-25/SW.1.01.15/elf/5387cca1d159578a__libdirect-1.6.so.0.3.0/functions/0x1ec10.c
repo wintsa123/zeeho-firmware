@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __D_util_init：初始化、分配或创建对象并建立所需关联；使用字符串 "Operation not permitted"，并访问全局量 DAT_00036484。
 // 名称：__D_util_init
 // 地址：0x1ec10
 // 组件：libdirect-1.6.so.0.3.0

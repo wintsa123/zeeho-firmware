@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_try_to_cancel 的调用。
+// 功能：POSIX alarm 定时器删除：调用 alarm_try_to_cancel 取消 alarm，返回删除结果状态。
 // 名称：alarm_timer_del
 // 地址：0xc044df54
 // 组件：Linux

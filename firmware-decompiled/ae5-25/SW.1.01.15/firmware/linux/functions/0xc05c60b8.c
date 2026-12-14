@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、dma_pool_free 的调用。
+// 功能：释放 HCD 的 DMA 缓冲：按大小走 dma_pool_free、coherent 释放或 HCD 驱动自定义释放回调。
 // 名称：hcd_buffer_free
 // 地址：0xc05c60b8
 // 组件：Linux

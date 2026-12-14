@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_io_fatal_assert_library_initialized 的调用。
+// 功能：解析目标主机并创建客户端 socket 通道，串联引导回调与连接流程
 // 名称：aws_client_bootstrap_new_socket_channel
 // 地址：0x456192
 // 组件：libaws-cpp-sdk-core.so

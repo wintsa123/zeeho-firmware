@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：sysfs debug_enable 写回调：将用户写入的十进制字符串用 simple_strtoul 解析后保存到全局调试开关，并返回写入长度。
 // 名称：debug_enable_store
 // 地址：0xc05e8e98
 // 组件：Linux

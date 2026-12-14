@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfGetNumberOfRecordsInUse、__android_log_print 的调用。
+// 功能：实现 CsrBtHfActivateStateCmConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtHfGetNumberOfRecordsInUse、ap_is_log_enable、get_log_level、__android_log_print、ap_get_dual_mode，使用字符串 "null"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtHfActivateStateCmConnectAcceptCfmHandler
 // 地址：0x1773e4
 // 组件：libGbtsTask.so

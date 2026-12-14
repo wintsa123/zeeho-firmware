@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：创建节点入口：持全局锁按 mode 类型分支创建普通文件/目录/特殊文件（yaffs_create_file/dir/special），符号链接直接失败；成功后 yaffs_get_inode、d_instantiate、更新时间戳并 yaffs_fill_inode_from_obj。
 // 名称：yaffs_mknod
 // 地址：0xc04f0144
 // 组件：Linux

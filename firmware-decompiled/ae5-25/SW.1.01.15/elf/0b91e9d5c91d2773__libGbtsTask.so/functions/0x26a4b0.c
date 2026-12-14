@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_DataWriteReqEx 的调用。
+// 功能：实现 sm_l2cap_pairing_failed：处理相关业务逻辑；调用 CsrPmemAlloc、__stack_chk_fail、L2CA_DataWriteReqEx，根据条件分支处理。
 // 名称：sm_l2cap_pairing_failed
 // 地址：0x26a4b0
 // 组件：libGbtsTask.so

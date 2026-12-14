@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_chk_wl_func、rtw_xframe_del_wfd_ie 的调用。
+// 功能：实现 rtw_xframe_chk_wfd_ie：处理相关业务逻辑；调用 hal_chk_wl_func、rtw_xframe_del_wfd_ie、rtw_xframe_build_wfd_ie，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_xframe_chk_wfd_ie
 // 地址：0x5c2ac
 // 组件：8733bs.ko

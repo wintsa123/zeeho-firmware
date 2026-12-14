@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewCCSLight：配置 +0x74 非空时把 +0x18 图元加入场景并移到 (584,56)；+0xcc 文本框用 "Alibaba PuHuiTi" 24号字、按 "0" 尺寸定位到 (640,61) 并以 QColor(3) 黑色显示。
 // 名称：NewCCSLight
 // 地址：0x16ddd8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：ECSDKFrameworkImpl::getECConnectStatus，读取多项连接状态并输出。
 // 名称：getECConnectStatus
 // 地址：0x5dd5c
 // 组件：libECSDKFramework.so

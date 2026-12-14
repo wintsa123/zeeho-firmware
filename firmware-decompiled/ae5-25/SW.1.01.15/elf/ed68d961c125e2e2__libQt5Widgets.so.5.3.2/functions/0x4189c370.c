@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::isNull、QIcon::actualSize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418a77c0、QIcon::isNull、QIcon::actualSize、FUN_418a7786、QStyle::visualRect，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4189c370
 // 地址：0x4189c370
 // 组件：libQt5Widgets.so.5.3.2

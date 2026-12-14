@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：延迟释放 mount 引用（避免 __mntput 递归过深）：对 mnt_count 减 count，若未归零直接返回，归零时调用 cleanup_mnt 完成清理。
 // 名称：delayed_mntput
 // 地址：0xc04a561c
 // 组件：Linux

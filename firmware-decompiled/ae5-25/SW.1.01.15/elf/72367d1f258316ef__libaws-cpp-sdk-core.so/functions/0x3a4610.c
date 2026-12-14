@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置用于签名的 Region 字符串（+0xac 槽位）。
 // 名称：SetSigningRegion
 // 地址：0x3a4610
 // 组件：libaws-cpp-sdk-core.so

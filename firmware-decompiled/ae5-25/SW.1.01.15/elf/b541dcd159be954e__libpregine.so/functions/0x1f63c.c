@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 IPC_FS_EndHandler：处理相关业务逻辑；调用 __android_log_print，使用字符串 "Filesystem"，返回处理结果。
 // 名称：IPC_FS_EndHandler
 // 地址：0x1f63c
 // 组件：libpregine.so

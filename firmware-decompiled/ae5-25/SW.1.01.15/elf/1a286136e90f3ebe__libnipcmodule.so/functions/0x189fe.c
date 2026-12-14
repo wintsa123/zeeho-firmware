@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：Qt 共享指针控制块释放：先减弱引用计数并在归零时回调 deleter，再减强引用计数并在归零时释放控制块。
 // 名称：FUN_000189fe
 // 地址：0x189fe
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 PrintFieldDescriptorsInDescriptor：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintFieldDescriptorsInDescriptor、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、PrintFieldDescriptor、google::protobuf::io::Printer:…
 // 名称：PrintFieldDescriptorsInDescriptor
 // 地址：0x6c928
 // 组件：libprotoc.so.8.0.0

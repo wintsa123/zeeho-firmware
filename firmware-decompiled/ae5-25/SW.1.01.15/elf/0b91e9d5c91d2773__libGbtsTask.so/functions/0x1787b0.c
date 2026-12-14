@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、ap_get_ioCapability 的调用。
+// 功能：实现 CsrBtHfInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、ap_get_ioCapability、ap_get_module、CsrBtScSetSecInLevel，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHfInit
 // 地址：0x1787b0
 // 组件：libGbtsTask.so

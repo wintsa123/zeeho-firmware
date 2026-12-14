@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对指向 void** 的区间调用析构函数，释放其资源
 // 名称：_Destroy<void**,void*>
 // 地址：0x327a12
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tjBufSizeYUV、tjEncodeYUV2 的调用。
+// 功能：实现 tjCompress：转换、编码或序列化数据；调用 tjBufSizeYUV、tjEncodeYUV2、tjCompress2，根据条件分支处理，读写参数对象字段。
 // 名称：tjCompress
 // 地址：0x405b8
 // 组件：libturbojpeg.so.0.1.0

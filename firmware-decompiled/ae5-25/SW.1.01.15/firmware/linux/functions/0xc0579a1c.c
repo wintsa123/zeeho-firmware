@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AcquireMutex、gckOS_ReleaseMutex 的调用。
+// 功能：释放 GCK MMU 页表页：把对应页表项标为 0xabc 结束符并按块大小写回 0x20/单页标记。
 // 名称：_FreePages
 // 地址：0xc0579a1c
 // 组件：Linux

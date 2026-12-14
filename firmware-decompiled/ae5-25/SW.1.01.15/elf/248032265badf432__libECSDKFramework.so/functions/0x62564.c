@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKFrameworkImpl::bindTransportDevice，按传输类型创建并绑定接入设备。
 // 名称：bindTransportDevice
 // 地址：0x62564
 // 组件：libECSDKFramework.so

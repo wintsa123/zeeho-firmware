@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Json::Value::hasComment：对 Value 的 Comments 子对象（this+0xc）调用 Comments::has，判断指定类型注释是否存在。
 // 名称：hasComment
 // 地址：0x75c94
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateCallMethod：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateCallMethod、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、std::tuple<std::__cxx11::string&&>,std::tuple<>>、google::protobuf::SimpleItoa…
 // 名称：GenerateCallMethod
 // 地址：0x63db4
 // 组件：libprotoc.so.8.0.0

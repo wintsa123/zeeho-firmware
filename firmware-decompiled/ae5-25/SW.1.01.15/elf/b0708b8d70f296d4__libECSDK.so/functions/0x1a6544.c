@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN_001af08c、FUN_001a0fa8、strchr、__rawmemchr，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001a6544
 // 地址：0x1a6544
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、console_lock 的调用。
+// 功能：关闭 console 驱动：console_lock 下调用驱动 shutdown 回调并解锁。
 // 名称：con_shutdown
 // 地址：0xc056127c
 // 组件：Linux

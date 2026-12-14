@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0042c47c。
+// 功能：创建 HTTP/1.1 客户端连接：以客户端角色调用 FUN_0042c47c 初始化，成功后在连接 offset 0x38 填入客户端回调入口
 // 名称：aws_http_connection_new_http1_1_client
 // 地址：0x42c76c
 // 组件：libaws-cpp-sdk-core.so

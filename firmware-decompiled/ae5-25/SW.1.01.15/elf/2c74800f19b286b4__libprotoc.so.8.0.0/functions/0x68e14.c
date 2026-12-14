@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 PrintImports：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintImports、FUN_00068cb0、google::protobuf::io::Printer::Print、operator_delete，使用字符串 "import $module$ "，根据条件分支处理，包含循环遍历。
 // 名称：PrintImports
 // 地址：0x68e14
 // 组件：libprotoc.so.8.0.0

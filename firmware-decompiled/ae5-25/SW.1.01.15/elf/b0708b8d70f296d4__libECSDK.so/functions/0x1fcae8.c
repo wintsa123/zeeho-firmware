@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_copy、BN_num_bits 的调用。
+// 功能：实现 BN_mod_lshift_quick：处理相关业务逻辑；调用 BN_copy、BN_num_bits、ERR_put_error、BN_lshift、BN_lshift1，使用字符串 "bn_mod.c"，并访问全局量 LAB_001fcafc，根据条件分支处理。
 // 名称：BN_mod_lshift_quick
 // 地址：0x1fcae8
 // 组件：libECSDK.so

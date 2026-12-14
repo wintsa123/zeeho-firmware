@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<testing::internal::GTestFlagSaver> 的内部元组第 0 项取出 GTestFlagSaver* 指针并返回可修改引用。
 // 名称：__get_helper<0u,testing::internal::GTestFlagSaver*,std::default_delete<testing::internal::GTestFlagSaver>>
 // 地址：0xcf106
 // 组件：libtesting-resources.so

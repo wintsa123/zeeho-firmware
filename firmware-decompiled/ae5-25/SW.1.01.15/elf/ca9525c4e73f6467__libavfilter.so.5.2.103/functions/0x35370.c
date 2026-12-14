@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_rescale_q、av_rescale 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007cfc4、av_rescale_q、av_rescale、FUN_000399b0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00035370
 // 地址：0x35370
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_register_target、xt_unregister_target 的调用。
+// 功能：批量注册 xt targets 数组：顺序调用 xt_register_target，失败时逆序注销已注册项并返回错误码。
 // 名称：xt_register_targets
 // 地址：0xc064d24c
 // 组件：Linux

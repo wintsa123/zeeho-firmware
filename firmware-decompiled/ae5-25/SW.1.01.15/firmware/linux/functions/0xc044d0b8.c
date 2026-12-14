@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：初始化 timecounter：绑定 clocksource 回调，设置 cycle_last、初始纳秒值、掩码和 mult/shift，并清零分数累计字段。
 // 名称：timecounter_init
 // 地址：0xc044d0b8
 // 组件：Linux

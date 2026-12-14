@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlErrMemory 的调用。
+// 功能：实现 xmlEscapeFormatString：转换、编码或序列化数据；调用 xmlErrMemory，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlEscapeFormatString
 // 地址：0x81ed4
 // 组件：libxml2.so.2.9.4

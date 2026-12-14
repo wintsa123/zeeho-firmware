@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::toAffine、QMatrix::QMatrix 的调用。
+// 功能：实现 sceneMatrix：处理相关业务逻辑；调用 QGraphicsItem::sceneMatrix、FUN_4195ff86、QTransform::toAffine、QMatrix::QMatrix，返回处理结果。
 // 名称：sceneMatrix
 // 地址：0x41956f26
 // 组件：libQt5Widgets.so.5.3.2

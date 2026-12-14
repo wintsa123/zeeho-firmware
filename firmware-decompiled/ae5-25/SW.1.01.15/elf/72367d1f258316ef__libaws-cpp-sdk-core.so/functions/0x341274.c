@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConvertTimestampToGmtStruct、ConvertTimestampToLocalTimeStruct 的调用。
+// 功能：DateTime::GetTimeStruct(bool)：按标志选择 UTC 或本地时间的 tm 转换，返回转换得到的 tm 结构副本。
 // 名称：GetTimeStruct
 // 地址：0x341274
 // 组件：libaws-cpp-sdk-core.so

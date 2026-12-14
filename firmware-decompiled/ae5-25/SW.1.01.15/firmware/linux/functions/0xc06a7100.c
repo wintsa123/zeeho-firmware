@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：FIB6 垃圾回收老化回调：检查路由项过期时间与引用状态，过期时删除并释放克隆。
 // 名称：fib6_age
 // 地址：0xc06a7100
 // 组件：Linux

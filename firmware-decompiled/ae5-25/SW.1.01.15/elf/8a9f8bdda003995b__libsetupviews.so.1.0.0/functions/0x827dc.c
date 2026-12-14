@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、__aeabi_idiv 的调用。
+// 功能：TouchCalibration::nextTouch：采样结束后取坐标平均值记录触摸点（SetTounchXY）并刷新指示点与文字；全部点完成后执行标定，成功则取新标定值写设备与配置文件并退出，失败回滚旧配置或提示忽略。
 // 名称：nextTouch
 // 地址：0x827dc
 // 组件：libsetupviews.so.1.0.0

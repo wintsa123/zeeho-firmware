@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferHandle::GetStatus、TransferHandle::GetBytesTotalSize 的调用。
+// 功能：TransferManager::SubmitUpload：检查句柄状态后按是否支持分片选择单分片或多分片上传，把句柄加入任务表并向执行器投递对应的上传函数。
 // 名称：SubmitUpload
 // 地址：0x389b4
 // 组件：libvehiclesignalmodule.so

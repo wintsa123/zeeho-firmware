@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、scnprintf 的调用。
+// 功能：格式化输出已注册压缩算法列表，并用方括号标出当前选中的算法。
 // 名称：zcomp_available_show
 // 地址：0xc0592d28
 // 组件：Linux

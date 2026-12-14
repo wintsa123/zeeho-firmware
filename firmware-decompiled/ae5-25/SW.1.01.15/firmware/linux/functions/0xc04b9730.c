@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_alloc 的调用。
+// 功能：为 inotify mark 构造并投递事件：按是否带文件名分别用 kmem_cache_alloc 或 __kmalloc（长度+0x1d 含内联名称）分配事件并填充 wd、cookie、名称；调用 fsnotify_add_event（合并回调 0xc04b96f1），失败则 fsnotify_destroy_event；若 mark 掩码为负（最高位置位）则投递后 fsnotify_destroy_mark 销毁 mark
 // 名称：inotify_handle_event
 // 地址：0xc04b9730
 // 组件：Linux

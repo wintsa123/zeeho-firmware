@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::QTextStream、QTextStream 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d5462、QTextStream::QTextStream、FUN_41575124、QTextStream::~QTextStream、FUN_414d7bdc。
 // 名称：FUN_41575528
 // 地址：0x41575528
 // 组件：libQt5Core.so.5.3.2

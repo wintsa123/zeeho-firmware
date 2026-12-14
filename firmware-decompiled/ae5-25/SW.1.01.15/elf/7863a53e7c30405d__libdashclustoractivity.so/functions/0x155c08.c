@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、WifiStaInfo 的调用。
+// 功能：移除未配对 Wi-Fi 项：遍历已保存网络列表，与设备列表模型比对，删除未配对成功的 WifiStaInfo。
 // 名称：RemoveUnPairedFailed
 // 地址：0x155c08
 // 组件：libdashclustoractivity.so

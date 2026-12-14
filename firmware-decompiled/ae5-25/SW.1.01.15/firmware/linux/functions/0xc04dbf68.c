@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：编码 FAT 的 NFS 文件句柄：写入 i_ino、i_pos 和连接代，父目录存在时追加父 inode 位置与代，返回 0x71/0x72 句柄类型。
 // 名称：fat_encode_fh_nostale
 // 地址：0xc04dbf68
 // 组件：Linux

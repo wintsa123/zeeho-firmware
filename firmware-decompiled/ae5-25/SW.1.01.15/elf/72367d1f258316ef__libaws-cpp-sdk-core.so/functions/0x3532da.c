@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::_Destroy<uchar*,StlAllocator<uchar>>：遍历 [first,last) 逐字节调用 allocator_traits<StlAllocator<uchar>>::destroy 销毁元素（平凡析构）。
 // 名称：_Destroy<unsigned_char*,Aws::Crt::StlAllocator<unsigned_char>>
 // 地址：0x3532da
 // 组件：libaws-cpp-sdk-core.so

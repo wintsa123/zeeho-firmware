@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：清空 QSharedPointer<Notify>：保存并清零数据指针与引用块指针，随后析构释放旧引用。
 // 名称：clear
 // 地址：0x41fa5164
 // 组件：libappframework.so.1.0.0

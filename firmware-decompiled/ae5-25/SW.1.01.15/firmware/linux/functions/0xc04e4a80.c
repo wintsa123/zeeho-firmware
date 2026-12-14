@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_release_user_pages、fuse_aio_complete 的调用。
+// 功能：FUSE AIO 请求完成处理：释放异步 IO 锁定的用户页，根据实际写长度/读长度与错误码计算返回结果并交由 fuse_aio_complete 汇总。
 // 名称：fuse_aio_complete_req
 // 地址：0xc04e4a80
 // 组件：Linux

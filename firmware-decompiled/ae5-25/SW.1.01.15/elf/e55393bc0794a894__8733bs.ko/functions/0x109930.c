@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_write_1byte 的调用。
+// 功能：实现 _dpk_lut_sram_read_8733b：查询、读取或获取所需数据；调用 odm_set_bb_reg、odm_write_1byte、odm_get_bb_reg、_dpk_dbg_report_read_8733b、_dpk_lms_iq_check_8733b，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_dpk_lut_sram_read_8733b
 // 地址：0x109930
 // 组件：8733bs.ko

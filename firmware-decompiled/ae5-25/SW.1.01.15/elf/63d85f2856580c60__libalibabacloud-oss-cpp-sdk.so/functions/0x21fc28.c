@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0021ff1a。
+// 功能：实现 __uninit_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::PartRecord_const*,std::vector<Aliba…：清理、释放相关资源或注销对象；调用 FUN_0021ff1a。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::PartRecord_const*,std::vector<AlibabaCloud::OSS::PartRecord,std::allocator<AlibabaCloud::OSS::PartRecord>>>,AlibabaCloud::OSS::PartRecord*>
 // 地址：0x21fc28
 // 组件：libalibabacloud-oss-cpp-sdk.so

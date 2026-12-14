@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_Function_base 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Function_base::_Function_base、FUN_00179788、FUN_0017979e、FUN_001797b4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00178c52
 // 地址：0x178c52
 // 组件：libalibabacloud-oss-cpp-sdk.so

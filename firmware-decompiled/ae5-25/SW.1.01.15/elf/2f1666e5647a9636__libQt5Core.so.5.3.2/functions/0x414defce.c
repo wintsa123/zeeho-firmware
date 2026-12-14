@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::currentThreadId、QWaitCondition::wait 的调用。
+// 功能：实现 tryLockForRead：查询、读取或获取所需数据；调用 QReadWriteLock::tryLockForRead、FUN_414de02c、QThread::currentThreadId、FUN_414df1bc、FUN_414df0a0，操作全局量 LAB_414df022，根据条件分支处理，包含循环遍历。
 // 名称：tryLockForRead
 // 地址：0x414defce
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcpy 的调用。
+// 功能：实现 string_build_path：处理相关业务逻辑；调用 strlen、malloc、strcpy、strcat，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：string_build_path
 // 地址：0x18ce4
 // 组件：libimobiledevice.so

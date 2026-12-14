@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 4。
+// 功能：转向/车速曲线换算：按区间分段计算显示车速，低速取0，分段加偏移，上限0xbae。
 // 名称：speedTurnWheel
 // 地址：0x805d0
 // 组件：libcfeasyconnect.so

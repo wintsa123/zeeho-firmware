@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、MessageSendLater 的调用。
+// 功能：启动蓝牙看门狗：清零心跳计数并立即投递 6 号看门狗消息。
 // 名称：app_start_watchdog
 // 地址：0x413f8
 // 组件：libbt-ipc.so

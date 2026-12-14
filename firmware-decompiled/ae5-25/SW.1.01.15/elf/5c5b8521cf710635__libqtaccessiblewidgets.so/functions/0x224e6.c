@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionModel、QItemSelectionModel::selectedRows 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002192e、QAbstractItemView::selectionModel、QItemSelectionModel::selectedRows、FUN_0002426a，根据条件分支处理，返回处理结果。
 // 名称：FUN_000224e6
 // 地址：0x224e6
 // 组件：libqtaccessiblewidgets.so

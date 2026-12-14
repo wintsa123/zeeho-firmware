@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::path::_List::_List、_V2::generic_category 的调用。
+// 功能：实现 absolute：处理相关业务逻辑；调用 std::filesystem::absolute、__cxx11::path::_List::_List、_V2::generic_category、_V2::system_category、__cxx11::path::has_root_directory，操作全局量 LAB_41d1f830，根据条件分支处理，读写参数对象字段。
 // 名称：absolute
 // 地址：0x41d1f7b4
 // 组件：libstdc++.so.6.0.28

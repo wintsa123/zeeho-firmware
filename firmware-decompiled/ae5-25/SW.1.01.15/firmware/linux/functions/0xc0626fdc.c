@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、raise_softirq_irqoff 的调用。
+// 功能：调度 qdisc 发送：在关中断下把发送队列挂入 softnet output_queue，若队列尚未在运行列表中则置位并调用 raise_softirq_irqoff 触发 NET_TX_SOFTIRQ。
 // 名称：__netif_schedule
 // 地址：0xc0626fdc
 // 组件：Linux

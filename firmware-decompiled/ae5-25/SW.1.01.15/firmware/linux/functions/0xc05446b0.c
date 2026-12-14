@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nla_reserve_nohdr 的调用。
+// 功能：为不带头的 netlink 数据区预留空间：校验 skb 空间后调用 __nla_reserve_nohdr，返回数据区指针。
 // 名称：nla_reserve_nohdr
 // 地址：0xc05446b0
 // 组件：Linux

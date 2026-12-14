@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算前导零位数的操作。
+// 功能：实现 __lsan_register_root_region：初始化、分配或创建对象并建立所需关联；调用 FUN_000e39e4、FUN_000ed6e4、capacity、LZCOUNT、FUN_000e44b8，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0058a0d0，根据条件分支处理。
 // 名称：__lsan_register_root_region
 // 地址：0xf06f0
 // 组件：libasan.so.5.0.0

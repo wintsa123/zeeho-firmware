@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitstring_match 的调用。
+// 功能：按inet_diag字节码判断socket是否匹配：逐条解释条件（地址/端口/状态/uid等）并返回bool。
 // 名称：inet_diag_bc_sk
 // 地址：0xc0687544
 // 组件：Linux

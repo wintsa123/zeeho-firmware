@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CDDA_GetVersion 的调用。
+// 功能：实现 CDDA_Get_Version：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::CDDA_Get_Version、CDDA_GetVersion，返回处理结果。
 // 名称：CDDA_Get_Version
 // 地址：0x374ca
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc03 写入 puVar2 偏移 1 处的操作。
+// 功能：实现 hw_usb_config_start：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x11f、0xffff0000、0xc03。
 // 名称：hw_usb_config_start
 // 地址：0x206a4
 // 组件：libbt-vendor.so

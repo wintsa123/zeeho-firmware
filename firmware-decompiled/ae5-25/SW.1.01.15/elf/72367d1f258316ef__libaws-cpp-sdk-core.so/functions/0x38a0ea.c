@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：结束当前元素访问并调用 CloseElement 输出闭合标签，返回 true。
 // 名称：VisitExit
 // 地址：0x38a0ea
 // 组件：libaws-cpp-sdk-core.so

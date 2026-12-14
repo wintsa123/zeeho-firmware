@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：保存并上报 Wi-Fi MAC 地址：打印 macAddr/type 日志，把传入 MAC 字符串格式化存入 this+0x78 的 QString，并发出 sigGetWifiMacAddr 信号。
 // 名称：getWifiMacAddr
 // 地址：0x574ac
 // 组件：libapis.so.1.0.0

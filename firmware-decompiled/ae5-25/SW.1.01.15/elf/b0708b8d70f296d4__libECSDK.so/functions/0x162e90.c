@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、debugf_ 的调用。
+// 功能：实现 CreateNewCacheEntry：初始化、分配或创建对象并建立所需关联；调用 GetRRDisplayString_rdb、debugf_、DomainNameLengthLimit、FUN_00158fa4、LogMsgWithLevel，使用字符串 "CreateNewCacheEntry %s"，并访问全局量 LAB_00162ecc，根据条件分支处理。
 // 名称：CreateNewCacheEntry
 // 地址：0x162e90
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x268 处的函数指针间接调用。
+// 功能：通过 ONFI GET_FEATURES 命令读取芯片特性寄存器值并返回。
 // 名称：nand_onfi_get_features
 // 地址：0xc05aee94
 // 组件：Linux

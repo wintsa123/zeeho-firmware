@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：TypedTestSuitePState::VerifyRegisteredTestNames：解析注册测试名列表，重复或缺失项报错，并把未注册套件登记为忽略。
 // 名称：VerifyRegisteredTestNames
 // 地址：0xa5b02
 // 组件：libtesting-resources.so

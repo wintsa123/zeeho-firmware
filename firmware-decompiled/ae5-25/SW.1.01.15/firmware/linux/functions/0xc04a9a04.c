@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr 的调用。
+// 功能：空目录 getattr 回调：直接调用 generic_fillattr 以 inode(在 dentry+0x28) 填充 kstat 属性并返回 0。
 // 名称：empty_dir_getattr
 // 地址：0xc04a9a04
 // 组件：Linux

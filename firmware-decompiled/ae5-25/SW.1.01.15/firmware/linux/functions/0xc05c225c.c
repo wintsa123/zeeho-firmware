@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的等待路径（usb_sg_wait），调用 usb_submit_urb、usb_sg_cancel、wait_for_completion。
+// 功能：提交 SG 请求中的全部 URB 并等待完成：提交遇 -EBUSY/-ENODEV 时重试，失败则取消其余传输并记录首个错误，最后等待完成并 sg_clean。
 // 名称：usb_sg_wait
 // 地址：0xc05c225c
 // 组件：Linux

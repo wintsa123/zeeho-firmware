@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：spappframework::ImplicitSource 共享指针的自定义删除器：成员需释放时调用 FUN_00024cb2 释放共享控制块，析构 QString 名称并 operator_delete 对象。
 // 名称：deleter
 // 地址：0x24cd8
 // 组件：libeasyconnectmodule.so

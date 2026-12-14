@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：释放 HCI 包缓冲占用标志。
 // 名称：hci_release_packet_buffer
 // 地址：0x56954
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 userpref_read_pair_record、debug_info_real 的调用。
+// 功能：实现 idevice_connection_enable_ssl：初始化、分配或创建对象并建立所需关联；调用 userpref_read_pair_record、debug_info_real、pair_record_import_crt_with_name、pair_record_import_key_with_name、plist_free，使用字符串 "idevice_connection_enable_ssl"，按多分支选择处理路径，返回处理结果。
 // 名称：idevice_connection_enable_ssl
 // 地址：0x2024c
 // 组件：libimobiledevice.so

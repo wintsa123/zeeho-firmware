@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、bd_addr_to_str 的调用。
+// 功能：查询本机 MAC 地址命令：读取 app_get_database()+0x18 的 BD 地址转字符串并按 "命令名=值" 输出。
 // 名称：cmdMACAddressSetting
 // 地址：0x39e4c
 // 组件：libbt-ipc.so

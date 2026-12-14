@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CRYPTO_THREAD_read_lock 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 memcpy、CRYPTO_THREAD_read_lock、OPENSSL_LH_retrieve、SSL_SESSION_up_ref、CRYPTO_THREAD_unlock，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_0003a19c
 // 地址：0x3a19c
 // 组件：libssl.so.1.1

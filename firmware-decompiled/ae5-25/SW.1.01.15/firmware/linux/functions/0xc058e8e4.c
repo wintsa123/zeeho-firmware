@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、regmap_volatile 的调用。
+// 功能：写入缓存中的寄存器值：分派 cache_ops 的 write 回调。
 // 名称：regcache_write
 // 地址：0xc058e8e4
 // 组件：Linux

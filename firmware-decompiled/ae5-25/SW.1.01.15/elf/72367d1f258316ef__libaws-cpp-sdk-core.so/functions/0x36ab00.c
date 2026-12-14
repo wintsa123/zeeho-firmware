@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：把已构造的 JsonView 红黑树节点插入指定父位置并做平衡调整，返回插入节点迭代器。
 // 名称：_M_insert_node
 // 地址：0x36ab00
 // 组件：libaws-cpp-sdk-core.so

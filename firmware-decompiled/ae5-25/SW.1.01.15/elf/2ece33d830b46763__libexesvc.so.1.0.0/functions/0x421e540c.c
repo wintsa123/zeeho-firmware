@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QDebug::maybeSpace 的调用。
+// 功能：QDebug 输出 QList<QString>：临时关闭自动空格，输出 “(” 后逐个输出 QString 并以 “, ” 分隔，输出 “)” 恢复原标志，再 maybeSpace 并返回 QDebug 副本。
 // 名称：operator<<
 // 地址：0x421e540c
 // 组件：libexesvc.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btGetRemoteDeviceState、QMessageLogger::debug 的调用。
+// 功能：连接 HFP profile：设备未绑定时（btGetRemoteDeviceState==0）打日志并返回 1，否则调用 BTIMPL_Connect_Profile_Hfp。
 // 名称：btConnectProfileHfp
 // 地址：0x2eaa4
 // 组件：libbluetoothmodule.so

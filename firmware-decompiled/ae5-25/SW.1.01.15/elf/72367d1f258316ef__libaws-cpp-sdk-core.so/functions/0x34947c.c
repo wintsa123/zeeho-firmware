@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_hint_unique_pos 的调用。
+// 功能：_Rb_tree<int,string>::_M_emplace_hint_unique：按 piecewise 参数构造 int→string 节点并按提示位置做唯一插入，重复键释放新节点。
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<int_const&>,std::tuple<>>
 // 地址：0x34947c
 // 组件：libaws-cpp-sdk-core.so

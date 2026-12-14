@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atoi、strstr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 atoi、strstr、FUN_00023d50、FUN_000337a0、channel，使用字符串 "role=configurator"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006b154
 // 地址：0x6b154
 // 组件：hostapd

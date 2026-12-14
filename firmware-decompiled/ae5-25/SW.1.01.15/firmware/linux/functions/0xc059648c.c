@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的入队路径（scsi_queue_work），调用 dev_printk、dump_stack、queue_work_on。
+// 功能：向 host 的 SCSI 工作队列投递工作项；工作队列不存在时打印错误并 dump_stack。
 // 名称：scsi_queue_work
 // 地址：0xc059648c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00029de8。
+// 功能：实现 WebRtcSpl_AllPassQMF：处理相关业务逻辑；调用 FUN_00029de8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_AllPassQMF
 // 地址：0x29e10
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_subdir、copy_tree 的调用。
+// 功能：为挂载传播创建一个副本挂载并挂到对应挂载点：要求目标挂载有传播关系且当前根目录是其挂载点子目录(is_subdir)；根据共享/从属/私有等传播属性沿父链/peer 组选定源挂载与 copy_tree 标志(2/8/0xa 及 lock 位 0x40)；copy_tree 克隆挂载树，成功后清副本锁定标志、mnt_set_mountpoint 挂接、更新传播缓存(_DAT_c08448c8/cc)、给源父挂载打 MNT_LOCKED 位(0x4000000)、把副本插入 _DAT_c08448dc 全局链表并 count_mounts 校验挂载数上限，返回错误码或结果。
 // 名称：propagate_one
 // 地址：0xc04ac064
 // 组件：Linux

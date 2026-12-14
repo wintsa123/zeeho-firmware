@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、realpath 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000342d6、snprintf、realpath、open、fcntl，使用字符串 "/sys/class/net/%s/phy80211"，并访问全局量 LAB_00057876，根据条件分支处理。
 // 名称：FUN_000577c4
 // 地址：0x577c4
 // 组件：hostapd

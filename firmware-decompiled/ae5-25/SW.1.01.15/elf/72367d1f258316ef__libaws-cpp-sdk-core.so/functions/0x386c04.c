@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：XMLUtil 的 ToDouble 实现：将字符串解析为 double 并检查完整匹配，失败返回错误码。
 // 名称：ToDouble
 // 地址：0x386c04
 // 组件：libaws-cpp-sdk-core.so

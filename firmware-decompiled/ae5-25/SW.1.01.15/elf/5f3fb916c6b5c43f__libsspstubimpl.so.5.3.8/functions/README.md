@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 38 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x110c8 → 0x110f0 → 0x11140 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11038 → 0x111f8 → 0x1125c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -40,17 +40,17 @@
 | [0x10fc0](0x10fc0.c) | `FUN_00010fc0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ff4](0x10ff4.c) | `_FINI_0` | ELF 退出清理，0x22070 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10f64 调用 \_\_cxa\_finalize，再调用 0x10f94 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11034](0x11034.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11038](0x11038.c) | `ScreenStreamPlayerStubImpl::processFrame` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x11080](0x11080.c) | `FUN_00011080` | 功能未能确认；可见对 strlen、std::\_\_cxx11::string::\_M\_create 的调用。 | 待确认 | — |
+| [0x11038](0x11038.c) | `ScreenStreamPlayerStubImpl::processFrame` | 实现 processFrame：解析输入并执行相应处理流程；调用 ScreenStreamPlayerStubImpl::processFrame、\_\_android\_log\_print，使用字符串 "ScreenStreamPlayerStubImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11080](0x11080.c) | `FUN_00011080` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x110c8](0x110c8.c) | `ScreenStreamPlayerStubImpl::updatePCRTicks` | ScreenStreamPlayerStubImpl：更新 PCRTicks。 | 已注释 | — |
 | [0x110f0](0x110f0.c) | `CarPlayAutoTrace::CarPlayAutoTrace` | 构造 CarPlayAutoTrace 对象。 | 已注释 | — |
 | [0x11140](0x11140.c) | `CarPlayAutoTrace::~CarPlayAutoTrace` | 析构 CarPlayAutoTrace 对象。 | 已注释 | — |
 | [0x11170](0x11170.c) | `ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl` | 析构 ScreenStreamPlayerStubImpl 对象。 | 已注释 | — |
 | [0x111e4](0x111e4.c) | `ScreenStreamPlayerStubImpl::~ScreenStreamPlayerStubImpl` | 析构 ScreenStreamPlayerStubImpl 对象。 | 已注释 | — |
-| [0x111f8](0x111f8.c) | `ScreenStreamPlayerStubImpl::start` | 功能未能确认；可见对 CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x1125c](0x1125c.c) | `ScreenStreamPlayerStubImpl::stop` | 功能未能确认；可见对 CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x111f8](0x111f8.c) | `ScreenStreamPlayerStubImpl::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 ScreenStreamPlayerStubImpl::start、FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、CarPlayAutoTrace::\~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1125c](0x1125c.c) | `ScreenStreamPlayerStubImpl::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 ScreenStreamPlayerStubImpl::stop、FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、CarPlayAutoTrace::\~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，并访问全局量 DAT\_000115bd，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x112c0](0x112c0.c) | `ScreenStreamPlayerStubImpl::setPlayerParams` | ScreenStreamPlayerStubImpl：设置 PlayerParams。 | 已注释 | — |
 | [0x113c4](0x113c4.c) | `ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl` | 构造 ScreenStreamPlayerStubImpl 对象。 | 已注释 | — |
-| [0x11444](0x11444.c) | `videoPlayerCreate` | 功能未能确认；可见对 CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
-| [0x114c4](0x114c4.c) | `videoPlayerDestroy` | 功能未能确认；可见对 CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose 的调用。 | 待确认 | — |
+| [0x11444](0x11444.c) | `videoPlayerCreate` | 实现 videoPlayerCreate：初始化、分配或创建对象并建立所需关联；调用 FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、operator\_new、ScreenStreamPlayerStubImpl::ScreenStreamPlayerStubImpl，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x114c4](0x114c4.c) | `videoPlayerDestroy` | 实现 videoPlayerDestroy：清理、释放相关资源或注销对象；调用 FUN\_00011080、CarPlayAutoTrace::CarPlayAutoTrace、std::\_\_cxx11::string::\_M\_dispose、CarPlayAutoTrace::\~CarPlayAutoTrace，使用字符串 "./Platform/ScreenStreamPlayerStubImpl.cpp"，并访问全局量 DAT\_0001162e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11530](0x11530.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

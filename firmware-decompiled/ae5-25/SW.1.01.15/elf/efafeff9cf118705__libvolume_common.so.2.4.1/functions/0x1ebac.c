@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 size：检查条件或比较数据并返回判断结果；调用 volume::VolumeManagerNotifierProxy::size、__android_log_print，使用字符串 "VolumeManagerNotifierProxy"，返回处理结果。
 // 名称：size
 // 地址：0x1ebac
 // 组件：libvolume_common.so.2.4.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：把 LogLevel 枚举转换为日志前缀文本：1→[FATAL]、2→[ERROR]、3→[WARN]、4→[INFO]、5→[DEBUG]、6→[TRACE]，0 触发断言。
 // 名称：FUN_003901e6
 // 地址：0x3901e6
 // 组件：libaws-cpp-sdk-core.so

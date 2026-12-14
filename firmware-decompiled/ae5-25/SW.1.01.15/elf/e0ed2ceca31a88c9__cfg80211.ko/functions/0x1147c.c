@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 __cfg80211_leave：处理相关业务逻辑；调用 rtnl_is_locked、printk、dump_stack、__cfg80211_leave_ibss、__cfg80211_stop_sched_scan，使用字符串 "net/wireless/core.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：__cfg80211_leave
 // 地址：0x1147c
 // 组件：cfg80211.ko

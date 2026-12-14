@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resize 的调用。
+// 功能：实现 fill：处理相关业务逻辑；调用 QByteArray::fill、resize、memset，根据条件分支处理，返回处理结果。
 // 名称：fill
 // 地址：0x414e4388
 // 组件：libQt5Core.so.5.3.2

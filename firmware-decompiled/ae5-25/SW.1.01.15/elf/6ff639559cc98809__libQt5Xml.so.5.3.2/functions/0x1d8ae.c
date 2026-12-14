@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomEntity::QDomEntity 的调用。
+// 功能：实现 toEntity：处理相关业务逻辑；调用 QDomNode::toEntity、FUN_00021c7a、QDomEntity::QDomEntity，根据条件分支处理，返回处理结果。
 // 名称：toEntity
 // 地址：0x1d8ae
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBits、GetProgramConfigElement 的调用。
+// 功能：实现 GetGASSpecificConfig：查询、读取或获取所需数据；调用 GetBits、GetProgramConfigElement、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "ERROR, Version 3 not supported "，并访问全局量 DAT_0047b234，根据条件分支处理。
 // 名称：GetGASSpecificConfig
 // 地址：0x114898
 // 组件：libGbtsTask.so

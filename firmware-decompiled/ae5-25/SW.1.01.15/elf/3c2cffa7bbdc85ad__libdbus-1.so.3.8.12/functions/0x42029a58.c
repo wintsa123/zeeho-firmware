@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x14 处的操作。
+// 功能：实现 dbus_timeout_set_data：执行同步、等待或加解锁操作；根据条件分支处理，读写参数对象字段。
 // 名称：dbus_timeout_set_data
 // 地址：0x42029a58
 // 组件：libdbus-1.so.3.8.12

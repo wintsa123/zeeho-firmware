@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_dup、ASN1_OBJECT_free 的调用。
+// 功能：实现 X509_add1_reject_object：设置、写入或发送数据；调用 OBJ_dup、ASN1_OBJECT_free、X509_CERT_AUX_new、sk_new_null、sk_push，操作全局量 LAB_001d8e38，根据条件分支处理，读写参数对象字段。
 // 名称：X509_add1_reject_object
 // 地址：0x1d8e0c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、Message::Message 的调用。
+// 功能：实现 loop：处理相关业务逻辑；调用 HierarchicalStateMachine::Looper::loop、AutoTrace::AutoTrace、Message::Message、Autolock::Autolock、__android_log_print，使用字符串 "Looper"，并访问全局量 DAT_0001d71c，根据条件分支处理。
 // 名称：loop
 // 地址：0x1c0b8
 // 组件：libHStateMachine.so.2.0.3

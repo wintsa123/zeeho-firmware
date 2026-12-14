@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QMetaObject::normalizedType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0004144c、FUN_0004146c、FUN_0004148c、FUN_00024d24、FUN_000259e8，操作全局量 DAT_000591fc、LAB_000415e0，按多分支选择处理路径。
 // 名称：FUN_000414ac
 // 地址：0x414ac
 // 组件：libQt5DBus.so.5.3.2

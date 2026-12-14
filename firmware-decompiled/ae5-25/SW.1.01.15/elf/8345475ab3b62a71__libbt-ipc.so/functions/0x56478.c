@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：返回 HCI 连接链表的首节点（主连接）。
 // 名称：hci_get_primary_connection
 // 地址：0x56478
 // 组件：libbt-ipc.so

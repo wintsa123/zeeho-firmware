@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算 profile 行首空白后位置：校验 aws_string 有效并返回跳过前导空白/指定前缀后的指针；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00549c88
 // 地址：0x549c88
 // 组件：libaws-cpp-sdk-core.so

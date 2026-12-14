@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_counted_base、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _Sp_counted_base、allocator、FUN_002aadb0、FUN_002aaa16、FUN_00290a74，操作全局量 PTR_FUN_002ad43c_1_00340bf4，读写参数对象字段。
 // 名称：FUN_002aa97c
 // 地址：0x2aa97c
 // 组件：libaws-cpp-sdk-s3.so

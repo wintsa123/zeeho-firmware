@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_value、OBJ_obj2nid、FUN_00163f2c、FUN_00163f9c，操作全局量 LAB_0016417c、LAB_001641a4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001640c0
 // 地址：0x1640c0
 // 组件：libcrypto.so.1.1

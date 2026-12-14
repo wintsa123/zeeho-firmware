@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的注册路径（devm_watchdog_register_device），调用 devres_alloc_node、watchdog_register_device、devres_add。
+// 功能：设备托管式看门狗注册：用 devres 分配释放动作节点，调用 watchdog_register_device，成功后登记 devres 以便设备卸载时自动注销。
 // 名称：devm_watchdog_register_device
 // 地址：0xc05ef920
 // 组件：Linux

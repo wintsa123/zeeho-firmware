@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once 的调用。
+// 功能：实现 omp_pause_resource：处理相关业务逻辑；调用 FUN_0002521c、pthread_once，操作全局量 DAT_000423d8、LAB_00027a2c_1，根据条件分支处理，返回处理结果。
 // 名称：omp_pause_resource
 // 地址：0x2b5fc
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strncmp 的调用。
+// 功能：解析 ip= 参数中的自动配置协议字段：识别 on/any/off/none/dhcp/both 并设置自动配置方式掩码；若为 dhcp,<client-id> 则解析并保存客户端标识。
 // 名称：ic_proto_name
 // 地址：0xc07f087c
 // 组件：Linux

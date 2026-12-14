@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btAPI_HFP_SNK_Call_Dial、memcpy 的调用。
+// 功能：HFP 拨号命令：号码为空时发起空拨号，否则截断至最多 32 字节写入局部结构并在 HFP 功能位开启时调用 btAPI_HFP_SNK_Call_Dial，未开启返回 0x56。
 // 名称：FUN_0003b5e0
 // 地址：0x3b5e0
 // 组件：libbt-ipc.so

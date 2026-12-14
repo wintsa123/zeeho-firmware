@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _FS_GetFileTempReadBuffer、read 的调用。
+// 功能：实现 FS_Read：查询、读取或获取所需数据；调用 _FS_GetFileTempReadBuffer、printf、GL_MemAllocAlignedB、read，使用字符串 "[FS ERR] Call GL_MemAllocAlignedB() Fail at %…"，根据条件分支处理，读写参数对象字段。
 // 名称：FS_Read
 // 地址：0x27890
 // 组件：libadriver.so.2.14.4

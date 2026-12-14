@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0021e934。
+// 功能：实现 __uninit_copy<AlibabaCloud::OSS::PartRecord*,AlibabaCloud::OSS::PartRecord*>：清理、释放相关资源或注销对象；调用 FUN_0021e934。
 // 名称：__uninit_copy<AlibabaCloud::OSS::PartRecord*,AlibabaCloud::OSS::PartRecord*>
 // 地址：0x21f96c
 // 组件：libalibabacloud-oss-cpp-sdk.so

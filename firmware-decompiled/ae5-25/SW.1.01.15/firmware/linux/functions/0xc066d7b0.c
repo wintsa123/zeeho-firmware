@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_ca_find_key、try_module_get 的调用。
+// 功能：为子连接选择拥塞控制：从监听套接字继承算法 key，查找对应 ca 并 try_module_get，失败时回退 tcp_assign_congestion_control。
 // 名称：tcp_ca_openreq_child
 // 地址：0xc066d7b0
 // 组件：Linux

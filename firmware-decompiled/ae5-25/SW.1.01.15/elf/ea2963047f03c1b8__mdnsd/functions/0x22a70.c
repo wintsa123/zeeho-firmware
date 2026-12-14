@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00011d68、FUN_0003cd9c、d、FUN_0001c86c、FUN_00031012，使用字符串 "SendSPSRegistration: %s SPS %d (%d) %##s not …"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_00022a70
 // 地址：0x22a70
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、rt6_fill_node_constprop_0 的调用。
+// 功能：构造并发送 IPv6 路由新增/删除的 rtnetlink 通知（RTM_NEWROUTE/DELROUTE）。
 // 名称：inet6_rt_notify
 // 地址：0xc06a6e34
 // 组件：Linux

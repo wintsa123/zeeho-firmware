@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：解析 blkio cgroup 配置字符串：sscanf 提取 "major:minor" 与值，get_gendisk 定位磁盘并查找/创建 blkg；并发失败时 msleep 重试。
 // 名称：blkg_conf_prep
 // 地址：0xc052b1dc
 // 组件：Linux

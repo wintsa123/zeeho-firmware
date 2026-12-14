@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：动态初始化优先队列容器数组列表：断言参数，计算初始容量并申请内存、空项填 0xdd，保存 allocator/item_size，返回状态
 // 名称：FUN_00578a50
 // 地址：0x578a50
 // 组件：libaws-cpp-sdk-core.so

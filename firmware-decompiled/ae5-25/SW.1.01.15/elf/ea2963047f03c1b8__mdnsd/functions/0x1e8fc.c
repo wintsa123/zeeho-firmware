@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000331be、FUN_0003cd9c。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_000331be、FUN_0003cd9c、FUN_00034734、FUN_000324dc、FUN_0003debc，使用字符串 "mDNSParseNSEC3Records: ERROR can\'t locate au…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001e8fc
 // 地址：0x1e8fc
 // 组件：mdnsd

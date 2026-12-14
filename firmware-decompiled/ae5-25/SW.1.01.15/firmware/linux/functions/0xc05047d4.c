@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：清空设备异常规则链表：遍历 +0x68 链表逐项摘除并 call_rcu_sched 延迟释放每个异常结构，用于 cgroup 销毁时清理。
 // 名称：__dev_exception_clean
 // 地址：0xc05047d4
 // 组件：Linux

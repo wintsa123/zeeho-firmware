@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list_lru_del、disableIRQinterrupts 的调用。
+// 功能：从超级块 LRU 摘除 inode：关中断下检查 I_LRU 状态位并调用 list_lru_del，清除 LRU 标记。
 // 名称：inode_lru_list_del
 // 地址：0xc04a2ce4
 // 组件：Linux

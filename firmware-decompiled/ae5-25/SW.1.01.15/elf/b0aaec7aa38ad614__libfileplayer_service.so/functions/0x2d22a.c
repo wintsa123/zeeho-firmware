@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_GetFileAudioAttribute：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::FILE_GetFileAudioAttribute，操作全局量 LAB_000233e0，返回处理结果。
 // 名称：FILE_GetFileAudioAttribute
 // 地址：0x2d22a
 // 组件：libfileplayer_service.so

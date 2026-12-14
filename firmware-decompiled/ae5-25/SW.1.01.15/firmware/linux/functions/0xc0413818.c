@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、HintPreloadData 的调用。
+// 功能：释放进程页全局目录：清除高级页表、递减计数并释放页表页
 // 名称：pgd_free
 // 地址：0xc0413818
 // 组件：Linux

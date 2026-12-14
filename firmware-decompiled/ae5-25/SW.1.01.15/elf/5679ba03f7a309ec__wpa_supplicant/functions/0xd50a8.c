@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x1b4 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000252ba、FUN_000204c8、FUN_00041eb4、free，使用字符串 "Failed to allocate WPA context."，并访问全局量 LAB_000d4588_1，根据条件分支处理。
 // 名称：FUN_000d50a8
 // 地址：0xd50a8
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验 struct page 是否位于指定 zone 的 memmap 范围内。
 // 名称：memmap_valid_within
 // 地址：0xc0474460
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TS_STATUS_INFO_new、ASN1_INTEGER_set 的调用。
+// 功能：实现 TS_RESP_CTX_set_status_info：设置、写入或发送数据；调用 TS_STATUS_INFO_new、ASN1_INTEGER_set、TS_RESP_set_status_info、ASN1_UTF8STRING_new、strlen，使用字符串 "crypto/ts/ts_rsp_sign.c"，并访问全局量 LAB_00152d90，根据条件分支处理。
 // 名称：TS_RESP_CTX_set_status_info
 // 地址：0x152d3c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear、push_back 的调用。
+// 功能：InitGoogleTestImpl<wchar_t>：首次初始化时把宽字符 argv 逐项转为 string 存入全局向量，再解析 gtest 标志并调用 PostFlagParsingInit。
 // 名称：InitGoogleTestImpl<wchar_t>
 // 地址：0xc397c
 // 组件：libtesting-resources.so

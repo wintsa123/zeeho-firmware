@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssResumableBaseRequest::RequestPayer、AlibabaCloud::OSS::OssObjectRequest::setRequestPayer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssResumableBaseRequest::Bucket_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Key_abi_cxx11_、AlibabaCloud::OSS::GetObjectMetaRequest::GetObjectMetaRequest、AlibabaCloud::OSS::OssResumableBaseRequest::Request…
 // 名称：FUN_0018fa78
 // 地址：0x18fa78
 // 组件：libalibabacloud-oss-cpp-sdk.so

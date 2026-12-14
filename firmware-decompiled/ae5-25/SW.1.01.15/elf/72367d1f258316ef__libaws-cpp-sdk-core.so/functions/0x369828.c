@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、allocator 的调用。
+// 功能：遍历 JSON 对象成员并将每个键值对转换为 map<string, JsonView> 返回。
 // 名称：GetAllObjects[abi:cxx11]
 // 地址：0x369828
 // 组件：libaws-cpp-sdk-core.so

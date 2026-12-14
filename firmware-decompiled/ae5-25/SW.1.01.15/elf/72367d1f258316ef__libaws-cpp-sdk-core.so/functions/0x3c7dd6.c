@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：向 tinyxml2 MemPoolT<52> 的块指针 DynArray 追加一个 Block*：必要时 EnsureCapacity 扩容，然后写入当前末尾并递增大小。
 // 名称：Push
 // 地址：0x3c7dd6
 // 组件：libaws-cpp-sdk-core.so

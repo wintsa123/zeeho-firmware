@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 subsys_interface_unregister、remove_boost_sysfs_file 的调用。
+// 功能：注销 cpufreq 驱动：移除 boost sysfs、注销 CPU 热插拔状态、清空全局驱动指针并释放相关资源。
 // 名称：cpufreq_unregister_driver
 // 地址：0xc05f1040
 // 组件：Linux

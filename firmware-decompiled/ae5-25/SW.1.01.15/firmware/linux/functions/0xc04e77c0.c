@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_dev_free），调用 fuse_conn_put。
+// 功能：释放 fuse_dev：若仍关联连接则从连接设备链表摘除并递减连接引用，最后 kfree 设备对象。
 // 名称：fuse_dev_free
 // 地址：0xc04e77c0
 // 组件：Linux

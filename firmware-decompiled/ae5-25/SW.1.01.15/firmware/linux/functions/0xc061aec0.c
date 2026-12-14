@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按给定偏移增量平移 skb 的各协议头指针：更新 transport_header、network_header、mac_header，以及存在内层头时的 inner_transport/inner_network/inner_mac 偏移。
 // 名称：skb_headers_offset_update
 // 地址：0xc061aec0
 // 组件：Linux

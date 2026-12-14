@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cleancache_invalidate_inode、pagevec_lookup_entries 的调用。
+// 功能：截断 inode 页缓存区间：按页对齐处理边界页的部分清零、锁定并删除页与 swap 项，支持全文件截断与部分范围。
 // 名称：truncate_inode_pages_range
 // 地址：0xc046cb9c
 // 组件：Linux

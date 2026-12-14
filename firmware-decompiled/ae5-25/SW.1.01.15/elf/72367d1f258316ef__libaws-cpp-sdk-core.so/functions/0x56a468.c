@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_linked_hash_table_put、aws_linked_hash_table_get_element_count 的调用。
+// 功能：向 LRU 缓存写入键值：调用链式哈希表 put，成功后比较元素数与容量上限，超出时取迭代链表头节点并用其键调用 remove 淘汰最旧条目；put 失败返回 -1。
 // 名称：FUN_0056a468
 // 地址：0x56a468
 // 组件：libaws-cpp-sdk-core.so

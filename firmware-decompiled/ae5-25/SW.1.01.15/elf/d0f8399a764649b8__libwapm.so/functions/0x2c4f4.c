@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_ReadBuffer、VectorSignedToFloat 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、WebRtc_ReadBuffer、VectorSignedToFloat、memcpy、WebRtc_available_read，使用字符串 "?ProcessBlock"，并访问全局量 LAB_0002c5dc，根据条件分支处理。
 // 名称：FUN_0002c4f4
 // 地址：0x2c4f4
 // 组件：libwapm.so

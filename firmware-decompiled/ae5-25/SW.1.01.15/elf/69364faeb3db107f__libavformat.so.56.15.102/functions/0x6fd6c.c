@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、av_fast_realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_feof、av_fast_realloc、avio_read、memcpy、av_log，使用字符串 "Found EOI before SOI, skipping "，并访问全局量 LAB_0006fd86，根据条件分支处理。
 // 名称：FUN_0006fd6c
 // 地址：0x6fd6c
 // 组件：libavformat.so.56.15.102

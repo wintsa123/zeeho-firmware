@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendCkpd、CsrStrDup 的调用。
+// 功能：实现 CsrBtHfConnectedStateHfCallEndReqHandler：处理相关业务逻辑；调用 sendCkpd、CsrStrDup、CsrBtHfHsSendCmDataReq、__stack_chk_fail，使用字符串 "AT+CHUP\r"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateHfCallEndReqHandler
 // 地址：0x176458
 // 组件：libGbtsTask.so

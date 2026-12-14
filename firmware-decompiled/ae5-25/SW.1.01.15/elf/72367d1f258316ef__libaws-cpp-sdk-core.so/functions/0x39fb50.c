@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1490、FUN_0037573c。
+// 功能：调用器：取捕获上下文，把 shared_ptr<aws_crt_http_HttpRequest>& 与 int 转发给 37573c 处理 CRT HTTP 请求事件。
 // 名称：FUN_0039fb50
 // 地址：0x39fb50
 // 组件：libaws-cpp-sdk-core.so

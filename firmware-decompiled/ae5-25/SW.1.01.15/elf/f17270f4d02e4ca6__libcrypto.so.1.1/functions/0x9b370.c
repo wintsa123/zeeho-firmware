@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free、X509_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_free、X509_free、EVP_MD_CTX_free，返回处理结果。
 // 名称：FUN_0009b370
 // 地址：0x9b370
 // 组件：libcrypto.so.1.1

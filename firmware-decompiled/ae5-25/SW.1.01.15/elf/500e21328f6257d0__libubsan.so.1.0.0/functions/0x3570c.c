@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 __asan_cplus_demangle_mangled_name：处理相关业务逻辑；调用 FUN_000351a4、FUN_000332bc、FUN_0002e7a8，操作全局量 LAB_000357c4，根据条件分支处理，包含循环遍历。
 // 名称：__asan_cplus_demangle_mangled_name
 // 地址：0x3570c
 // 组件：libubsan.so.1.0.0

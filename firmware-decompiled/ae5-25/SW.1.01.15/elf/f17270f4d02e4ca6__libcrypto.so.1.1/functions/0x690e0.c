@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_md、EVP_MD_CTX_pkey_ctx 的调用。
+// 功能：实现 ASN1_item_sign_ctx：转换、编码或序列化数据；调用 EVP_MD_CTX_md、EVP_MD_CTX_pkey_ctx、EVP_PKEY_CTX_get0_pkey、ERR_put_error、EVP_MD_type，使用字符串 "crypto/asn1/a_sign.c"，并访问全局量 LAB_000691ae，根据条件分支处理。
 // 名称：ASN1_item_sign_ctx
 // 地址：0x690e0
 // 组件：libcrypto.so.1.1

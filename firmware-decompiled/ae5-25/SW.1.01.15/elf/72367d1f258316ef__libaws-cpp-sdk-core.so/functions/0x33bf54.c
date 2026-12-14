@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 unique_ptr<MonitoringInterface>* 区间执行 _Destroy（单类型版本，逐元素调用 unique_ptr 析构）。
 // 名称：_Destroy<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>*>
 // 地址：0x33bf54
 // 组件：libaws-cpp-sdk-core.so

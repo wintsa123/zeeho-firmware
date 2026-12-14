@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SealElementIfJustOpened、Putc 的调用。
+// 功能：封装父标签并输出 '<?'、声明文本与 '?>' 结束符。
 // 名称：PushDeclaration
 // 地址：0x389ee8
 // 组件：libaws-cpp-sdk-core.so

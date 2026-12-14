@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_evaluate_tag 的调用。
+// 功能：实现 mnt_resolve_tag：解析输入并执行相应处理流程；调用 blkid_evaluate_tag、FUN_0001950c、FUN_000196b8、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_resolve_tag
 // 地址：0x1a0a0
 // 组件：libmount.so.1.1.0

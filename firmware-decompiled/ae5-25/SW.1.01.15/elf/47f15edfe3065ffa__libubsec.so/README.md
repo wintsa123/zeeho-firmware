@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 60 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 60 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/engines/libubsec.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · v\_check、bind\_engine。以下功能依据静态注释推断。
 
-- [0x10dfc](functions/0x10dfc.c) 调用 entry 并返回其结果。
-- [0x11050](functions/0x11050.c) 直接返回，伪代码中未见其他操作。
-- [0x12fd0](functions/0x12fd0.c) 直接返回，伪代码中未见其他操作。
+- [0x12d40](functions/0x12d40.c) 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。
+- [0x12d50](functions/0x12d50.c) 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "ubsec"，并访问全局量 DAT\_0001b6d0，根据条件分支处理。
+- [0x11168](functions/0x11168.c) 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001b400，根据条件分支处理。
 
 ## 调用线索
 

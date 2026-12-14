@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：第二份数组列表的末尾追加封装：取当前长度、按索引写入元素，处理无分配器时的错误码 0x1b。
 // 名称：FUN_004134ac
 // 地址：0x4134ac
 // 组件：libaws-cpp-sdk-core.so

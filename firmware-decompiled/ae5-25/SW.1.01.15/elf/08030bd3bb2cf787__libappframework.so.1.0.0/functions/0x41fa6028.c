@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QWeakPointer<QObject>::internalSet：替换弱引用控制块；新块非空时在全局独占访问自旋后递增引用计数，旧块引用归零时释放，并更新对象指针。
 // 名称：internalSet
 // 地址：0x41fa6028
 // 组件：libappframework.so.1.0.0

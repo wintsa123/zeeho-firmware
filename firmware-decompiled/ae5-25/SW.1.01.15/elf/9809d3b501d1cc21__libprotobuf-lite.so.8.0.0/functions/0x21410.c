@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SerializePartialToArray 的调用。
+// 功能：实现 SerializeToArray：转换、编码或序列化数据；调用 google::protobuf::MessageLite::SerializeToArray、SerializePartialToArray，返回处理结果。
 // 名称：SerializeToArray
 // 地址：0x21410
 // 组件：libprotobuf-lite.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcsRECT_Width、SBORROW4 的调用。
+// 功能：实现 gal_get_stretch_factors：查询、读取或获取所需数据；调用 gcsRECT_Width、SBORROW4、FUN_00018878、gcsRECT_Height，根据条件分支处理，读写参数对象字段。
 // 名称：gal_get_stretch_factors
 // 地址：0x16e08
 // 组件：libdirectfb_gal.so

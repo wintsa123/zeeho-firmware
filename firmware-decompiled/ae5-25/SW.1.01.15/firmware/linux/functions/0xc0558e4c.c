@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ldsem 读等待者唤醒：持锁调整 count，清理读等待队列，唤醒排队的读者，必要时更新写者唤醒标志
 // 名称：__ldsem_wake_readers
 // 地址：0xc0558e4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：蓝牙电话页部件初始化：创建定时器，初始化列表模型与视图并加载数据。
 // 名称：InitWidget
 // 地址：0x154328
 // 组件：libdashclustoractivity.so

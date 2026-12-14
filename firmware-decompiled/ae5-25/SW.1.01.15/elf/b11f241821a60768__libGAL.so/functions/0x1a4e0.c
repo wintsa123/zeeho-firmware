@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Call、gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoHAL_UnmapMemory：处理相关业务逻辑；调用 gcoHAL_Call、gcoOS_DebugStatus2Name，操作全局量 DAT_00055504，根据条件分支处理，返回处理结果。
 // 名称：gcoHAL_UnmapMemory
 // 地址：0x1a4e0
 // 组件：libGAL.so

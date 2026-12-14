@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_singular：处理相关业务逻辑；调用 __gnu_debug::_Safe_iterator_base::_M_singular，根据条件分支处理，返回处理结果。
 // 名称：_M_singular
 // 地址：0x41cb9278
 // 组件：libstdc++.so.6.0.28

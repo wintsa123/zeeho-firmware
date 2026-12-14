@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __acosh_finite、SUB84 的调用。
+// 功能：实现 acoshf64：处理相关业务逻辑；调用 FUN_41f185e0、__acosh_finite，根据条件分支处理，返回处理结果。
 // 名称：acoshf64
 // 地址：0x41f176ac
 // 组件：libm-2.30.so

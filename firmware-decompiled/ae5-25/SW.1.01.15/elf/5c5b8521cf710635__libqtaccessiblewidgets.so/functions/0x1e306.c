@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessible::deleteAccessibleInterface、QHashData::free_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001e8fc、FUN_0001e9b0、FUN_0001e52a、QAccessible::deleteAccessibleInterface、FUN_0001cfce，操作全局量 PTR_FUN_0001e306_1_00036edc、PTR_LAB_0001e3b8_1_00036f44，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001e306
 // 地址：0x1e306
 // 组件：libqtaccessiblewidgets.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 pbVar2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 memset、length、FUN_000204c8，使用字符串 "EAP-SAKE: Too short attribute"，并访问全局量 LAB_0006e6a0，按多分支选择处理路径。
 // 名称：FUN_0006e66c
 // 地址：0x6e66c
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：实现 hex：处理相关业务逻辑；调用 std::hex、ios_base::setf，返回处理结果。
 // 名称：hex
 // 地址：0x22e01a
 // 组件：libalibabacloud-oss-cpp-sdk.so

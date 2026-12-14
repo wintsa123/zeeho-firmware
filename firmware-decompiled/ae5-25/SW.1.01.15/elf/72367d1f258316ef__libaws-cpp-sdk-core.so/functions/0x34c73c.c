@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：StringUtils::RTrim(const char*)：用逆序 find_if 从末尾找到最后一个非空白字符，erase 其后空白返回。
 // 名称：RTrim[abi:cxx11]
 // 地址：0x34c73c
 // 组件：libaws-cpp-sdk-core.so

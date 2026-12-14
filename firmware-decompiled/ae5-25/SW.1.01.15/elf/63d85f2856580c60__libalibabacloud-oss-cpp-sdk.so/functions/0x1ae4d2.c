@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetObjectRequest::GetObjectRequest、Runnable::Runnable 的调用。
+// 功能：实现 GetObjectCallable：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObjectCallable、GetObjectRequest::GetObjectRequest、FUN_001aee10、FUN_001ae45c、FUN_0017cf3a，返回处理结果。
 // 名称：GetObjectCallable
 // 地址：0x1ae4d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

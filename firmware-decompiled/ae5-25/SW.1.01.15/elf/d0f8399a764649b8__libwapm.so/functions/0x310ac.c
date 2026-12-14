@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x116 处的操作。
+// 功能：实现 WebRtcAgc_SaturationCtrl：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x36bfffff、0x116、0x7eb8。
 // 名称：WebRtcAgc_SaturationCtrl
 // 地址：0x310ac
 // 组件：libwapm.so

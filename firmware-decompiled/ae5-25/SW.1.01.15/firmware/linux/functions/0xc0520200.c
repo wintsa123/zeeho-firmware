@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_abort_request），调用 blk_rq_timed_out、blk_mq_rq_timed_out。
+// 功能：中止超时请求：原子置 COMPLETE 位并从超时链表摘除，mq 队列请求交给 blk_mq_rq_timed_out，非 mq 队列调用 blk_rq_timed_out。
 // 名称：blk_abort_request
 // 地址：0xc0520200
 // 组件：Linux

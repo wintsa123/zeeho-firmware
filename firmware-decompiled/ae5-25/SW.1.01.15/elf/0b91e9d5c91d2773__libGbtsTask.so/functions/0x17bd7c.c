@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtHfSendConfirmMessage：输出日志或调试信息；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理。
 // 名称：CsrBtHfSendConfirmMessage
 // 地址：0x17bd7c
 // 组件：libGbtsTask.so

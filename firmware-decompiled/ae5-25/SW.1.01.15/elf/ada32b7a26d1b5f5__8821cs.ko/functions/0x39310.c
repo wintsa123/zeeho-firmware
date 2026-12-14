@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_client_associated_to_ap、issue_nulldata 的调用。
+// 功能：实现 rtw_ps_annc：处理相关业务逻辑；调用 is_client_associated_to_ap、issue_nulldata，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_ps_annc
 // 地址：0x39310
 // 组件：8821cs.ko

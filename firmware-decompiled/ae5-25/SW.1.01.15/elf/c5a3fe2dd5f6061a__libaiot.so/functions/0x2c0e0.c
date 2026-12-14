@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、strlen 的调用。
+// 功能：实现 mbedtls_pem_read_buffer：查询、读取或获取所需数据；调用 strstr、strlen、memcmp、mbedtls_base64_decode、mbedtls_calloc，使用字符串 "Proc-Type: 4,ENCRYPTED"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_pem_read_buffer
 // 地址：0x2c0e0
 // 组件：libaiot.so

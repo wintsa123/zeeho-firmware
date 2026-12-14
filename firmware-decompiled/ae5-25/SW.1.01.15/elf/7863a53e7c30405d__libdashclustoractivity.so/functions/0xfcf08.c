@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::app_key_fn：Fn 键点击处理（基类默认实现）；仅输出带时间戳的 [BaseWidget] ... app_key_fn 调试日志，无其他动作。
 // 名称：app_key_fn
 // 地址：0xfcf08
 // 组件：libdashclustoractivity.so

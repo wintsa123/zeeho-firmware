@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectView::keyReleaseEvent：输出 [QT][easyconnectview_cf] keyReleaseEvent line:94 run 调试日志后返回（空覆写）。
 // 名称：keyReleaseEvent
 // 地址：0x50b04
 // 组件：libcfeasyconnect.so

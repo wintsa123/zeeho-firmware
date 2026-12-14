@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、PlatformControl::findCallbackHandlers 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 spplfctrl::ResetCallbackThread::threadLoop、_M_erase、PlatformControl::findCallbackHandlers、std::_Rb_tree_increment、android::RefBase::incStrong，使用字符串 "[%s:%d] FATAL! PFC handle does not exist!! "，并访问全局量 LAB_000222c0，根据条件分支处理。
 // 名称：threadLoop
 // 地址：0x2214c
 // 组件：libpfc_service.so

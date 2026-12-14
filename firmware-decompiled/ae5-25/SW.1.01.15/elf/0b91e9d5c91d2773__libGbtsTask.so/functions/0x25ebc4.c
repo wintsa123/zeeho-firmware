@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
+// 功能：实现 dm_acl_role_policy：处理相关业务逻辑；调用 CsrBtBdAddrEq、FUN_0025e74c、__stack_chk_fail，操作全局量 DAT_0047f35c、LAB_0025ec1a，根据条件分支处理，包含循环遍历。
 // 名称：dm_acl_role_policy
 // 地址：0x25ebc4
 // 组件：libGbtsTask.so

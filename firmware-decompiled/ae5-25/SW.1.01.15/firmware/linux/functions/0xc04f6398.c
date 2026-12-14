@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0xa8 处的函数指针间接调用。
+// 功能：标记坏块：递增坏块统计，若配置了 mtd_mark_bad 回调（dev+0x7c 为 0 表示走默认 markbad）则调用 dev+0xa8 回调标记块坏，否则返回 1。
 // 名称：yaffs_mark_bad
 // 地址：0xc04f6398
 // 组件：Linux

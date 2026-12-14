@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、FUN_000337a0、FUN_000342de、FUN_00057eb4、__errno_location，使用字符串 "%s.sta%d"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004f5f0
 // 地址：0x4f5f0
 // 组件：hostapd

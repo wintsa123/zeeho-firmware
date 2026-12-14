@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、software_udf 的调用。
+// 功能：创建 cgroup 后台销毁工作队列，包括 cgroup_destroy 与 cgroup_pidlist_destroy，分配失败则触发异常。
 // 名称：cgroup_wq_init
 // 地址：0xc07e449c
 // 组件：Linux

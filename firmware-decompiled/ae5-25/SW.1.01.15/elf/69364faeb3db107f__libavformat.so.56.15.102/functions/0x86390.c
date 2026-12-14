@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_gettime_relative 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0008587c、FUN_00085b6c、FUN_00096a34、av_log、av_gettime_relative，使用字符串 "Invalid length for RTCP SR packet "，并访问全局量 LAB_000863c6，根据条件分支处理。
 // 名称：FUN_00086390
 // 地址：0x86390
 // 组件：libavformat.so.56.15.102

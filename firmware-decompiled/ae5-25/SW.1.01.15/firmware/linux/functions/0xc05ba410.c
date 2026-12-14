@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：hub 激活与恢复主流程：按激活类型初始化端口状态、读取端口/扩展状态、恢复供电、设置 hub 深度并重新提交中断 URB。
 // 名称：hub_activate
 // 地址：0xc05ba410
 // 组件：Linux

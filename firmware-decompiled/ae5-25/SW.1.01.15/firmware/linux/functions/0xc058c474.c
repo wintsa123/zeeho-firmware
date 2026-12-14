@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：2 位寄存器加 6 位值的写入格式编码：将 reg 左移 6 位与 val 合并为单字节写入 map->format.buf。
 // 名称：regmap_format_2_6_write
 // 地址：0xc058c474
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kern_mount_data、panic 的调用。
+// 功能：初始化匿名 inode 文件系统：调用 kern_mount_data 挂载 anon_inodefs 并分配根 inode，失败时 panic 或打印错误。
 // 名称：anon_inode_init
 // 地址：0xc07e81c8
 // 组件：Linux

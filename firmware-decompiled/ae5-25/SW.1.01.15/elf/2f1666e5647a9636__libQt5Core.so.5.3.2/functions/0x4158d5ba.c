@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41586fd6、FUN_4158c35e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41586fd6、FUN_4158c35e、FUN_4158c3ae、std::__rotate_adaptive<int*,int*,int>、std::__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<int>，操作全局量 LAB_4158d644，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4158d5ba
 // 地址：0x4158d5ba
 // 组件：libQt5Core.so.5.3.2

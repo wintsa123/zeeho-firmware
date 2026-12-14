@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：usb-storage 透明 SCSI 命令处理的默认入口：准备命令与缓冲区、执行传输并解析 sense，处理自动请求、设备复位与重试，回填 scsi_cmnd 结果。
 // 名称：usb_stor_transparent_scsi_command
 // 地址：0xc05cc9d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtHfDeinit：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrBtHfFreeDownstreamMessageContents、CsrBtCmFreeUpstreamMessageContents、CsrGeneralExceptionWithInfo，使用字符串 "Unhandled PRIM in HF Deinit"，并访问全局量 LAB_00178964，根据条件分支处理。
 // 名称：CsrBtHfDeinit
 // 地址：0x1788b0
 // 组件：libGbtsTask.so

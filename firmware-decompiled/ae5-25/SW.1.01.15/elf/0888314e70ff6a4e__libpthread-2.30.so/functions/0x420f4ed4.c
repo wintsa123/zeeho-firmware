@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、_exit 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 write、nCopyright、_exit，使用字符串 "Native POSIX Threads Library Copyright (C) 20…"。
 // 名称：entry
 // 地址：0x420f4ed4
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar2 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3c8dc、FUN_ram_02e6869e、FUN_ram_02e36660、FUN_ram_02e3b878、FUN_ram_02e3b830，使用字符串 "[Disp][%s:%d] Get display source is fail "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e44834
 // 地址：0x2e44834
 // 组件：eCos

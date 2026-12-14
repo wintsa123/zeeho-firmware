@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：查找位图中第 n 个置位位的位置（ordinal 转 position）
 // 名称：bitmap_ord_to_pos
 // 地址：0xc0537c60
 // 组件：Linux

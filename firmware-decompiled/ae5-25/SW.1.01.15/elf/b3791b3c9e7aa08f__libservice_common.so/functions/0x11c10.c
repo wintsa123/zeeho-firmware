@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、sp 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 sp、operator_delete，包含循环遍历，读写参数对象字段。
 // 名称：_M_erase
 // 地址：0x11c10
 // 组件：libservice_common.so

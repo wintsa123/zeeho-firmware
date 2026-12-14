@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nCRL 加载 PEM；入参 param_1、param_2、param_3，主要调用 FUN_004f3c00、FUN_00481d3c、FUN_004836e0、FUN_004820d8，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crl_load_pem
 // 地址：0x5349aa
 // 组件：libaws-cpp-sdk-core.so

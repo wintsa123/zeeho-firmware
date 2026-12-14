@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::EndpointParameter::EndpointParameter 的调用。
+// 功能：复制构造 ClientContextParameters 设置传入的 EndpointParameter 并返回地址，用于写入参数表。
 // 名称：FUN_00384574
 // 地址：0x384574
 // 组件：libaws-cpp-sdk-core.so

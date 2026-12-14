@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、arm_copy_from_user 的调用。
+// 功能：设置网卡通道数：拷贝 ethtool_channels 并调用驱动 get_channels 取当前配置，校验请求值不超过上限后调用 set_channels。
 // 名称：ethtool_set_channels
 // 地址：0xc062b0ac
 // 组件：Linux

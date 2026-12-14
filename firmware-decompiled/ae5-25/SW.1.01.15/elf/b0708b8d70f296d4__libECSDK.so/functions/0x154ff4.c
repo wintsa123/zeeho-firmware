@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、LogMsgWithLevel 的调用。
+// 功能：实现 ShowTaskSchedulingError：输出日志或调试信息；调用 mDNS_Lock_、LogMsgWithLevel、DNSTypeName、s、GetRRDisplayString_rdb，使用字符串 "ShowTaskSchedulingError"，并访问全局量 LAB_00155120，根据条件分支处理。
 // 名称：ShowTaskSchedulingError
 // 地址：0x154ff4
 // 组件：libECSDK.so

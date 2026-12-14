@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、mnt_reset_iter 的调用。
+// 功能：实现 mnt_table_find_srcpath：查询、读取或获取所需数据；调用 getpid、fprintf、FUN_0001d888、mnt_reset_iter、mnt_table_next_fs，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_table_find_srcpath
 // 地址：0x1e864
 // 组件：libmount.so.1.1.0

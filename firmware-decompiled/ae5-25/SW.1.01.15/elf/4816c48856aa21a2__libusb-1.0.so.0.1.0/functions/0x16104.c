@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_cancel_transfer、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 pthread_mutex_lock、FUN_00018c60、libusb_cancel_transfer、__errno_location、FUN_00013230，使用字符串 "handle_timeout"，并访问全局量 DAT_000301f8，根据条件分支处理。
 // 名称：FUN_00016104
 // 地址：0x16104
 // 组件：libusb-1.0.so.0.1.0

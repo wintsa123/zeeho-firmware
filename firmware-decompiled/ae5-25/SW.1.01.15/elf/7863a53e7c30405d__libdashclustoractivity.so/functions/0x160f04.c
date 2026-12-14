@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_transferFinish 中可见请求重绘。
+// 功能：传输完成槽：界面可见且处于升级状态时置状态 2，调用 transferProgress(100) 并刷新界面。
 // 名称：slot_transferFinish
 // 地址：0x160f04
 // 组件：libdashclustoractivity.so

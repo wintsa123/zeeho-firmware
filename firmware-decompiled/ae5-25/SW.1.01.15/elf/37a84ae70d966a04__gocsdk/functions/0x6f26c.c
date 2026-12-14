@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply、SUB168 的调用。
+// 功能：实现 WebRtcAecm_CalcLinearEnergiesNeon：处理相关业务逻辑；调用 undefined1、VectorMultiply、SUB168、VectorMultiplyAccumulate、VectorAdd，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcAecm_CalcLinearEnergiesNeon
 // 地址：0x6f26c
 // 组件：gocsdk

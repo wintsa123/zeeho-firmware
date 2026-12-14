@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_db_cacheflush：处理相关业务逻辑；调用 sqlite3_mutex_enter、FUN_0001f49c、FUN_0001f4d0、sqlite3_mutex_leave、FUN_0001aae8，操作全局量 LAB_00047ece、LAB_00047f66，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_db_cacheflush
 // 地址：0x47eb8
 // 组件：libsqlite3.so.0.8.6

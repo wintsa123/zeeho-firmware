@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、CARRY4 的调用。
+// 功能：补充 DL 实体配额：以 period 推进 deadline、重设 runtime 与 deadline；若滞后过多则打印 sched: DL replenish lagged too much 告警并修正，参数非法时 software_udf。
 // 名称：replenish_dl_entity
 // 地址：0xc0439674
 // 组件：Linux

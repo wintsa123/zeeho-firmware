@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_read、avio_feof 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_read、avio_feof、avio_rl32、avio_skip、av_get_packet，操作全局量 LAB_00021a94、LAB_00021ab2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000219f4
 // 地址：0x219f4
 // 组件：libavformat.so.56.15.102

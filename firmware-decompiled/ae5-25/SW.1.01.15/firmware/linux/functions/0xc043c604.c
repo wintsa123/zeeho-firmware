@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down 的调用。
+// 功能：获取全局 console 锁：对 console_sem 调用 down，保证控制台输出串行化。
 // 名称：console_lock
 // 地址：0xc043c604
 // 组件：Linux

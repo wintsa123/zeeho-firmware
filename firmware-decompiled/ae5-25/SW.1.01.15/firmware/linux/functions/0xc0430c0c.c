@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmiocpy 的调用。
+// 功能：准备可修改的凭据副本：从 cred 缓存分配并复制当前任务 cred 的全部字段，增加 user/group/keyring 等引用。
 // 名称：prepare_creds
 // 地址：0xc0430c0c
 // 组件：Linux

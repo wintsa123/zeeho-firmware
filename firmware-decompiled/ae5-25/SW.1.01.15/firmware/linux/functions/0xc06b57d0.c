@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v4_syn_recv_sock、mmiocpy 的调用。
+// 功能：TCPv6三次握手完成创建子套接字：tcp_v4_syn_recv_sock建立child，复制IPv6地址与选项，查路由并设置dst缓存，初始化拥塞控制后加入ehash与监听队列。
 // 名称：tcp_v6_syn_recv_sock
 // 地址：0xc06b57d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slot_longClick 的调用。
+// 功能：PasswordUL::clickLongBack：长按返回键处理；this[0x218] 非 0 且虚函数 (*(int*)this+0x50c) 返回 0 时调用 slot_longClick(this,3)，固定返回 1。
 // 名称：clickLongBack
 // 地址：0xdd5a0
 // 组件：libdashclustoractivity.so

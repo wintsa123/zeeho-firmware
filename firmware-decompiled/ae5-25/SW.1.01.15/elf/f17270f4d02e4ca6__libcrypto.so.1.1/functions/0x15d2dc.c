@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_EXTENSION_free 的调用。
+// 功能：实现 X509v3_add_ext：设置、写入或发送数据；调用 ERR_put_error、X509_EXTENSION_free、OPENSSL_sk_new_null、OPENSSL_sk_num、X509_EXTENSION_dup，使用字符串 "crypto/x509/x509_v3.c"，并访问全局量 LAB_0015d34a，根据条件分支处理。
 // 名称：X509v3_add_ext
 // 地址：0x15d2dc
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __usb_hcd_giveback_urb、disableIRQinterrupts 的调用。
+// 功能：安排 urb 完成处理：根据上下文将完成工作排入 tasklet 或直接归还 urb。
 // 名称：usb_hcd_giveback_urb
 // 地址：0xc05bf09c
 // 组件：Linux

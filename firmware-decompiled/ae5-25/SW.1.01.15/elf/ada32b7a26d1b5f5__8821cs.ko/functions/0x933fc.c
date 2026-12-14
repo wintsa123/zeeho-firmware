@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_c2H_content_parsing 的调用。
+// 功能：实现 c2h_handler：处理相关业务逻辑；调用 printk、phydm_c2H_content_parsing、rtw_btcoex_BtInfoNotify、rtw_btcoex_BtMpRptNotify、c2h_iqk_offload，使用字符串 "%s%sRTW: [C2H], FW Scan Complete "，并访问全局量 LAB_0009355e，按多分支选择处理路径。
 // 名称：c2h_handler
 // 地址：0x933fc
 // 组件：8821cs.ko

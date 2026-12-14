@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_puts、BIO_printf 的调用。
+// 功能：实现 ASN1_item_print：输出日志或调试信息；调用 FUN_00075198、FUN_00074e6c、FUN_00074d98、BIO_puts、FUN_000762a8，使用字符串 "{ "，并访问全局量 DAT_001db810，按多分支选择处理路径。
 // 名称：ASN1_item_print
 // 地址：0x75838
 // 组件：libcrypto.so.1.1

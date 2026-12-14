@@ -8,7 +8,7 @@
     "written": 279,
     "entries": 279,
     "functions": 279,
-    "unconfirmed": 28,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -473,10 +473,9 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10140c.c",
-      "sha256": "915931bb959425869b68b0bf773a4ae7b9a6b141bb285fc4b038ef0e784ad35c",
-      "unconfirmed": true,
+      "sha256": "7ce1c84a0ecb079e7d0407d066440c5447816b9a4edacb9663c38e5c28be46b9",
       "status": "written",
-      "analysis_evidence": "BL 来自 0x104924、0x10669e。复核 135 条 Thumb 指令。0x101420 从 0x101524 取 0x10e52c。0x101434 从 0x101528 取 0x10e0ac。0x101424 cmp r3, #1。0x1014ee str r4, [r3]。0x101452 bl #0xd8828。0x101520 str r0, [r3]。0x1014a4 的 LDRH 和随后左移 18、右移 29 从 +0x14 提取三位。0x1014b0 调用前未改动 r1，补回第二参数",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000d8828、func_0x000d853c、func_0x000d8648、FUN_0010135c；操作全局量 DAT_0010e52c、DAT_0010e530；根据条件分支处理",
       "entry_bytes": "f0b5de464f464646c0b582b080460091",
       "original_warnings": [
         "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
@@ -484,7 +483,8 @@
       "prior_sha256": "11da37fb5ec99c7c4b169c9a3da102a5b85b770bb528eecd829f8f93ab0f0295",
       "prior_commit": "11d43895156ed9800ddc609c2845f5e716a7f583",
       "reason": "BL 来自 0x104924、0x10669e。复核 135 条 Thumb 指令。0x101420 从 0x101524 取 0x10e52c。0x101434 从 0x101528 取 0x10e0ac。0x101424 cmp r3, #1。0x1014ee str r4, [r3]。0x101452 bl #0xd8828。0x101520 str r0, [r3]。0x1014a4 的 LDRH 和随后左移 18、右移 29 从 +0x14 提取三位。0x1014b0 调用前未改动 r1，补回第二参数",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x101534",
@@ -979,10 +979,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x102984.c",
-      "sha256": "2d7df7b03a1b9e9bc25085c572df0a2ab6ef1deb1615a4e5f9090141fe0477bf",
-      "unconfirmed": true,
+      "sha256": "d41a7d3cd8888b24d28c858cc452b60dd9a074bc0d9c3fb1dd3b6d26c56f1b5f",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 43 项，0x161a7c 对应奇地址 0x102985。复核 332 条 Thumb 指令。0x10299a 从 0x102c2c 取 0x162738。0x1029ac 从 0x102c30 取 0x4061654c。0x102998 lsls r2, r7, #2。0x1029ba orrs r6, r4。0x102aa0 blx r3。0x102c24 bl #0x82068"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00081fe8、func_0x000d8648、func_0x0008203c、func_0x00082068；操作全局量 LAB_00102a16、LAB_001029fe；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x102c64",
@@ -1065,10 +1065,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10326c.c",
-      "sha256": "a03a40c62e77ebb3019021cb207383e4eb7075587ee64e71aa20c72aae2f3972",
-      "unconfirmed": true,
+      "sha256": "810ed20c438f9d11808e1dd5857970595f09c0b0eacac95cc265a754684602fc",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 35 项，0x161a64 对应奇地址 0x10326d。BL 来自 0x106240。复核 304 条 Thumb 指令。0x103280 从 0x1034d8 取 0x162738。0x1032a2 从 0x1034dc 取 0x406169ca。0x10327e lsls r2, r0, #2。0x103292 orrs r7, r3。0x103304 bl #0x848cc。0x1034d0 str r6, [r4, r3]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000848cc、func_0x00081fe8、func_0x0008203c、func_0x0008c228、FUN_001031b4；操作全局量 LAB_001034a0；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x1034f8",
@@ -1154,10 +1154,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103774.c",
-      "sha256": "d0a3227c25d68a1e11ba7e541f5d5f76eac1cade1e417a9f9d6ae04bc4ee3770",
-      "unconfirmed": true,
+      "sha256": "d5abc9f249ef0f38baddb5e1ce2cbfcd6f75c17bfd57a7896e182e686b9ad7d1",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 37 项，0x1619bc 对应奇地址 0x103775。复核 403 条 Thumb 指令。0x10379a 从 0x103ac8 取 0x16a264。0x1037a0 从 0x103acc 取 0x605。0x103796 lsrs r4, r0, #8。0x1037b2 orrs r3, r6。0x1037a2 bl #0x81f58。0x103ac2 bl #0x1036fc"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00081f58、func_0x00082794、func_0x000b3738、func_0x000a9448、func_0x000d8648；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x103ae0",
@@ -1165,10 +1165,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103ae0.c",
-      "sha256": "207f76d5cc6573a5699e273ebdbdb150c3f401d3c291b7984dbf34ec7dbc4ad9",
-      "unconfirmed": true,
+      "sha256": "df7ac303d66beba190e3de11b353bca8466721a04b7427a27d084180305de05f",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 42 项，0x1619b8 对应奇地址 0x103ae1。复核 311 条 Thumb 指令。0x103afe 从 0x103d70 取 0x16a264。0x103b02 从 0x103d74 取 0x16a0c0。0x103afa lsrs r4, r0, #8。0x103b0c strh r0, [r1, r3]。0x103b36 bl #0xab848。0x103d6a bl #0x9973c"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000b3738、func_0x000ab848、func_0x00099984、func_0x000d853c、func_0x000d7d20；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x103d84",
@@ -1271,10 +1271,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x103fd0.c",
-      "sha256": "1b91116041fc5a293b9870fbab59acc4b1ef968fd62936c0a717c2ee9e3d88a2",
-      "unconfirmed": true,
+      "sha256": "e3dea6ee1ff842531a158f1709e72eb99c1ca8cdd9f94a07d091a5ce07945265",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 39 项，0x161a40 对应奇地址 0x103fd1。复核 240 条 Thumb 指令。0x10d014 为 rx_invalid:%x,%x,%x。0x103fe2 从 0x1041bc 取 0x162754。0x103ff8 从 0x1041c0 取 0x161928。0x103fe0 lsls r3, r0, #2。0x104062 str r1, [r6]。0x104002 blx r3。0x1041b8 blx r3"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000848cc、func_0x0008c490、func_0x0008c444、func_0x00081fe8、func_0x000841f0；使用字符串 \"rx_invalid:%x,%x,%x \"；并访问全局量 DAT_00162754",
+      "reviewed": true
     },
     {
       "address": "0x1041e4",
@@ -1293,10 +1293,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x104298.c",
-      "sha256": "d66971a2c26124e6bb15e1d3b244d1aea9cff3407a5179854ab0e968a4b3127c",
-      "unconfirmed": true,
+      "sha256": "69663c05a653a960d6b510fba4220866cb7a407e945dc7da416a7c7ed0b4f651",
       "status": "written",
-      "analysis_evidence": "BL 来自 0x106062。复核 185 条 Thumb 指令。0x1042a8 从 0x104414 取 0x162738。0x1042da 从 0x104418 取 0xd917c。0x1042a6 lsls r2, r6, #2。0x1042ba str r3, [r0, #0x2c]。0x1042be bl #0xd6f50。0x10440e strb r3, [r2, #0x17]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000d6f50、func_0x000d752c、func_0x000d8648、func_0x000d853c；操作全局量 DAT_000d9186；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x104444",
@@ -1379,14 +1379,14 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "new",
-      "analysis_evidence": "BL 来自 0x1050ac。新增 151 条 Thumb 指令，不与其他入口重叠，返回点 0x104cc8。0x104ba6 从 0x104ccc 取 0x40600408。0x104bfc 从 0x104cd0 取 0x161928。0x104baa lsls r4, r4, #0x12。0x104bde ands r1, r3。0x104bc0 bl #0xd853c。0x104cbc str r6, [r3]",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000d853c、func_0x000d8648；根据条件分支处理",
       "entry_bytes": "f8b5de4657464e464546e0b506000d00",
       "reason": "BL 来自 0x1050ac。新增 151 条 Thumb 指令，不与其他入口重叠，返回点 0x104cc8。0x104ba6 从 0x104ccc 取 0x40600408。0x104bfc 从 0x104cd0 取 0x161928。0x104baa lsls r4, r4, #0x12。0x104bde ands r1, r3。0x104bc0 bl #0xd853c。0x104cbc str r6, [r3]",
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x104b94.c",
-      "unconfirmed": true,
-      "sha256": "02738d5874c06a3e839d21b37f3b288d24a7e4648f246ee4a3ea05d8da364708"
+      "sha256": "901511bc28982f380c3fd09c994866210187a752c89f0ba885ae4ea02890364f",
+      "reviewed": true
     },
     {
       "address": "0x104d04",
@@ -1394,14 +1394,14 @@
       "block": ".text",
       "mode": "Thumb",
       "old_status": "new",
-      "analysis_evidence": "按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 776 条 Thumb 指令，不与其他入口重叠，返回点 0x104d56。0x104d58 从 0x1050d4 取 0x161928。0x104d7c 从 0x1050d8 取 0x10de9c。0x104d3c cmp r7, #0。0x104d22 ands r7, r3。0x104d30 bl #0x8218c。0x105390 blx r3",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x0008218c、enableIRQinterrupts；操作全局量 LAB_00105326、LAB_00104d42；根据条件分支处理",
       "entry_bytes": "f0b5de4657464e464546e0b58fb08046",
       "reason": "按独立返回及相邻代码、字面量边界分离，当前未见入口引用。新增 776 条 Thumb 指令，不与其他入口重叠，返回点 0x104d56。0x104d58 从 0x1050d4 取 0x161928。0x104d7c 从 0x1050d8 取 0x10de9c。0x104d3c cmp r7, #0。0x104d22 ands r7, r3。0x104d30 bl #0x8218c。0x105390 blx r3",
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x104d04.c",
-      "unconfirmed": true,
-      "sha256": "0382119ae4ebdf737462127ea1e688698fc681831aca89e48c75924e1e9a3394"
+      "sha256": "7837c30d30e0e51c188e3121d2cfbe5c868d88d17e25c60fc280df32ebfd66ef",
+      "reviewed": true
     },
     {
       "address": "0x1053c8",
@@ -1418,10 +1418,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1053cc.c",
-      "sha256": "d4f6eaaf3e890fd720b0eb65886cc6b04ddb5e875d2c97a4359cf73fc6a857fa",
-      "unconfirmed": true,
+      "sha256": "3cbd2f33aa4205c68f7c79762ac75e62bf91671ee9b121cf190a89e300a10084",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 12 项，0x161938 对应奇地址 0x1053cd。复核 181 条 Thumb 指令。0x1053de 从 0x105540 取 0x40600400。0x1053e6 从 0x105540 取 0x40600400。0x1053e2 lsls r3, r3, #0x17。0x1053d6 ands r4, r3。0x10541e bl #0x8037c。0x10553a str r2, [r3]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x0008037c、func_0x000822d4；操作全局量 DAT_0010e5b0、DAT_0016a530；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10559c",
@@ -1429,10 +1429,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10559c.c",
-      "sha256": "417f5e93670ad27a36501a5aa957bd5ca410328e1a08f48201011c26d10e0a67",
-      "unconfirmed": true,
+      "sha256": "488ae32a372792482f35edd2e4c8b64427fc275a2a9bec61b9055dd3c4b2e7bd",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 13 项，0x161b1c 对应奇地址 0x10559d。复核 227 条 Thumb 指令。0x1055a8 从 0x10576c 取 0x40580018。0x1055b0 从 0x105770 取 0x40044240。0x1055ac lsls r3, r3, #0x1c。0x1055c0 str r3, [r2]。0x1055dc bl #0x88c88。0x10575c str r3, [r1]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00088c88、func_0x00088c96；操作全局量 DAT_001697d8、DAT_001698d8；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x1057a8",
@@ -1440,10 +1440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1057a8.c",
-      "sha256": "8cc5b908ed822fd312632ba655cc2ec6d5e5726f07a6914adb395352c4e0ca96",
-      "unconfirmed": true,
+      "sha256": "956cbf624ed9733bfa72250e44316c48666aa95ff049e94bdf1d3c1921908d3f",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 14 项，0x161b24 对应奇地址 0x1057a9。复核 224 条 Thumb 指令。0x1057b4 从 0x105970 取 0x40344060。0x1057b8 从 0x105974 取 0xfffff7ff。0x1057e4 lsls r3, r3, #3。0x1057ba ands r3, r6。0x1057c8 bl #0x88c88。0x105962 str r2, [r3]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00088c88、func_0x00088c96；操作全局量 DAT_00169bd8；包含循环遍历",
+      "reviewed": true
     },
     {
       "address": "0x1059c4",
@@ -1717,10 +1717,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1060ac.c",
-      "sha256": "4ae946d80c8d678dd5b3b2103042f1df47ca42220859a9024c0a2e624abcb9b1",
-      "unconfirmed": true,
+      "sha256": "51fec908f6e241013f1885a7dadd1aef5c7bf471d4d880581c5551fcad54445f",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 38 项，0x161a68 对应奇地址 0x1060ad。复核 287 条 Thumb 指令。0x10d0bc 为 lmt:%x,%x。0x1060c0 从 0x106310 取 0x162738。0x1060f4 从 0x106314 取 0x161928。0x1060be lsls r2, r0, #2。0x1060e8 strb r3, [r5, r2]。0x106104 bl #0x81fe8。0x10630a strb r2, [r5, r3]"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00081fe8、func_0x0008203c、func_0x0008c228、func_0x000841f0、entry_0010326c；使用字符串 \"lmt:%x,%x \"；并访问全局量 DAT_0010df08",
+      "reviewed": true
     },
     {
       "address": "0x10634c",
@@ -1728,10 +1728,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10634c.c",
-      "sha256": "51e0ade39cefba6b56f4e0b37016465307de47eae2e15726f321eeb229025d54",
-      "unconfirmed": true,
+      "sha256": "1aa1b185fd1a8f61b9a9936b4ffc6e4e368a4b2bb9cf020dae29c06e3d4999e0",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 8 项，0x161a6c 对应奇地址 0x10634d。复核 636 条 Thumb 指令。0x10635e 从 0x106648 取 0x162738。0x106372 从 0x10664c 取 0x10df08。0x10635c lsls r2, r0, #2。0x106368 strb r2, [r4, r3]。0x1063be bl #0x1030e0。0x1068a2 blx r3"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00106090、FUN_001030e0、FUN_00102104、FUN_001016d8、FUN_00103688；操作全局量 DAT_0010df08、LAB_00105ff4_1；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x1068ec",
@@ -1846,10 +1846,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106ebc.c",
-      "sha256": "a0a031ff0d2944b86372d264a4dff9de99933d2145e5f079740b21a8c4406019",
-      "unconfirmed": true,
+      "sha256": "079fd18fc3334ad6bc418feed4b234b9a1076f55af2f01d93370e90aa2566864",
       "status": "written",
-      "analysis_evidence": "补丁表类型 2 第 23 项，0x1619f4 对应奇地址 0x106ebd。复核 53 条 Thumb 指令。0x106ec6 从 0x106f30 取 0x162728。0x106ee6 从 0x106f34 取 0x162724。0x106eca cmp r0, #0。0x106efe str r3, [r2]。0x106ebe bl #0xade08。0x106f2a blx r3"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000ade08、isCurrentModePrivileged、isIRQinterruptsEnabled、func_0x000d68b0、disableIRQinterrupts；根据条件分支处理；读写参数对象字段",
+      "reviewed": true
     },
     {
       "address": "0x106f40",
@@ -2438,10 +2438,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1084ec.c",
-      "sha256": "8d6c8ce92ae47eefdd461ef4e6d5fbd09d3e349ab9a05fcc285136e905921538",
-      "unconfirmed": true,
+      "sha256": "91707f1cbe6b4429ae9c4cc7bdc77821fb3b6b7b720301885ddf37c15a1c29df",
       "status": "written",
-      "analysis_evidence": "复核 471 条 Thumb 指令。0x10d164 为 i = :%x。0x10d170 为 i:%x。0x10850e 从 0x10877c 取 0x16a4ec。0x108510 从 0x108780 取 0x46d。0x108514 cmp r3, #1。0x108502 strb r2, [r3, #7]。0x10850a bl #0x800f0。0x1088b2 bl #0xbb4b8"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000800f0、func_0x000bb4d4、func_0x00084268、func_0x000bba28、func_0x000d7d20；使用字符串 \"i = :%x \"；并访问全局量 DAT_0016a959",
+      "reviewed": true
     },
     {
       "address": "0x1088ec",
@@ -2519,10 +2519,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108cbc.c",
-      "sha256": "76c3aa8e2851ae2ff244f1aa79c08fdafc3c79475008d56f3c082612a9a82ab7",
-      "unconfirmed": true,
+      "sha256": "997e68fa44987b61f6b8f14cc29462076fa21655981b02ea86d9f6a3f72c0eaa",
       "status": "written",
-      "analysis_evidence": "BL 来自 0x108d9a。复核 74 条 Thumb 指令。0x108cc4 从 0x108d68 取 0x16a264。0x108cec 从 0x108d6c 取 0x2af。0x108cc0 lsrs r6, r0, #8。0x108d56 strb r3, [r5, r2]。0x108cce bl #0xa9800。0x108d60 bl #0x9c57c"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000a9800、func_0x0009c57c、func_0x000b2f14、func_0x0009a1b4、func_0x000826d4；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x108d74",
@@ -2530,10 +2530,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108d74.c",
-      "sha256": "a95baa6468e7282902816f34757df0fb24878c6ca1f90673dab27ca8d85c05b0",
-      "unconfirmed": true,
+      "sha256": "ca8bd1c3bb68f314519582d40b45c087ae2a17862ea490d68354099dee589c5d",
       "status": "written",
-      "analysis_evidence": "BL 来自 0x108ed2。复核 58 条 Thumb 指令。0x108d7e 从 0x108df4 取 0x16a264。0x108d82 从 0x108df8 取 0x2b9。0x108d7a lsrs r7, r0, #8。0x108d8e strb r2, [r4, r3]。0x108d9a bl #0x108cbc。0x108dec bl #0x9c57c"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x0009c008、func_0x00081fe8、func_0x000d3ca8、func_0x0009c57c、FUN_00108cbc；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x108e04",
@@ -2541,10 +2541,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108e04.c",
-      "sha256": "0ff318014499e1e2b31da65eaa987874e40c264e89fa7c59c33513d3c774ce4a",
-      "unconfirmed": true,
+      "sha256": "b4d681923235039f1c23ae70a04fa177b25647b18d3a2e56abbd1e4abe04ccb5",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 13 项，0x161004 对应奇地址 0x108e05。复核 135 条 Thumb 指令。0x108e14 从 0x108f2c 取 0x16a264。0x108e26 从 0x108f30 取 0xa4a01。0x108e10 lsrs r7, r1, #8。0x108e36 ands r3, r2。0x108e1a bl #0x82794。0x108f22 bl #0x9c664"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000d8dd8、func_0x0008cb28、func_0x000a9cae、func_0x00081fe8；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x108f40",
@@ -2563,10 +2563,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108f80.c",
-      "sha256": "d0400d6407c0d75b358e87706c816d74e1faf709605c0bc5de87db52b7c82928",
-      "unconfirmed": true,
+      "sha256": "344939c72b8a9812ea64d114256982aa190f16dda9e98602bac7c94570be8167",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 19 项，0x160fe4 对应奇地址 0x108f81。复核 95 条 Thumb 指令。0x108f90 从 0x109050 取 0x16a264。0x108fb2 从 0x109054 取 0x1400001。0x108f8c lsrs r7, r1, #8。0x108f98 ands r3, r2。0x108fa6 bl #0x82794。0x109048 lsls r0, r3, #1"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000b33a8、func_0x00081f58、func_0x00081fe8、func_0x000d3ca8；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10906c",
@@ -2653,10 +2653,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1096ac.c",
-      "sha256": "7afc38340fc1c4996fa2cf79222cc58248b1b02bf955b75d809e490a6057801c",
-      "unconfirmed": true,
+      "sha256": "0c4aa680ba61be494d35218cd2684882adf1427ffc58c5c04d7d192789078ebc",
       "status": "written",
-      "analysis_evidence": "补丁表类型 1 第 25 项，0x16ea38 对应奇地址 0x1096ad。BL 来自 0x109ca6。复核 669 条 Thumb 指令。0x10d2ac 为 latency。0x10d2b8 为 rf_reset:%x。0x1096d6 从 0x109964 取 0x1629f4。0x1096e0 从 0x109968 取 0x109c69。0x1096d4 lsls r3, r2, #2。0x1096c8 ands r1, r3。0x109720 bl #0x841f0。0x109c34 lsls r2, r3, #2"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x000841f0、FUN_0010137c；使用字符串 \"latency \"；并访问全局量 LAB_00109c68_1",
+      "reviewed": true
     },
     {
       "address": "0x109c68",
@@ -2819,10 +2819,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a2d0.c",
-      "sha256": "98f3599aa09572fd5341cef8e6247e04ad5fbeaa72cbade5db51fb4a40709b0e",
-      "unconfirmed": true,
+      "sha256": "fd0504d655eb28fc0c9408702faf0ee8e6a8ac8eee3f5544a264a1f2a17e1ed5",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 3 项，0x1612bc 对应奇地址 0x10a2d1。复核 282 条 Thumb 指令。0x10d37c 为 op:0x%x 0x%x。0x10a2e6 从 0x10a52c 取 0x16a264。0x10a304 从 0x10a530 取 0x10d37c。0x10a2e2 lsrs r7, r2, #8。0x10a368 strb r3, [r2]。0x10a306 bl #0x841f0。0x10a51a lsls r3, r2"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x000841f0、func_0x0008c624、func_0x000a9a8c、func_0x000a9a6e、func_0x00082794；使用字符串 \"op:0x%x 0x%x\\r \"；并访问全局量 DAT_0016a264",
+      "reviewed": true
     },
     {
       "address": "0x10a554",
@@ -2885,10 +2885,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a698.c",
-      "sha256": "d56edc200f6a3471cc2d74d3db374da04f64568d9cef3d3aa7806c45ff7125d9",
-      "unconfirmed": true,
+      "sha256": "29f5f77b93bd776efe66de8a106fe766d891d0fffecd0fa95906ed58ff9f7f5c",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 20 项，0x1613ec 对应奇地址 0x10a699。复核 47 条 Thumb 指令。0x10a6a0 从 0x10a700 取 0x16a264。0x10a6cc 从 0x10a704 取 0x1103。0x10a69c lsrs r5, r2, #8。0x10a6d4 strb r3, [r0]。0x10a6a6 bl #0x82794。0x10a6f6 bl #0x10a66c"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、FUN_0010a66c、func_0x00081fe8、func_0x000d3ca8；操作全局量 DAT_0016a264、LAB_0010a6c6；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10a708",
@@ -2896,10 +2896,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a708.c",
-      "sha256": "9490d57350349983de9c95195cea34945ae8602b66e158f7026b15dcb7987901",
-      "unconfirmed": true,
+      "sha256": "4f75ce13d86d26c147a0ec962794889e1a542270f1ce92563514e853449557b3",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 24 项，0x161374 对应奇地址 0x10a709。复核 68 条 Thumb 指令。0x10a712 从 0x10a7a4 取 0x16a264。0x10a732 从 0x10a7a8 取 0x1103。0x10a70e lsrs r5, r2, #8。0x10a73a strb r3, [r0]。0x10a718 bl #0x82794。0x10a79a bl #0xd3ca8"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000a99c8、FUN_0010a620、func_0x000826d4、func_0x00081fe8；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10a7ac",
@@ -2907,10 +2907,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a7ac.c",
-      "sha256": "6b0c06c97564f430cfe0184493f14a01e3a6b9a83662cdfd7387869181a85860",
-      "unconfirmed": true,
+      "sha256": "4a266aa133ece6612d67887e60b90744888e1898167d79b1f7851975fff0648a",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 25 项，0x161404 对应奇地址 0x10a7ad。复核 42 条 Thumb 指令。0x10a7b4 从 0x10a808 取 0x16a264。0x10a7b0 lsrs r3, r2, #8。0x10a7d0 strb r2, [r5, r3]。0x10a7ba bl #0x82794。0x10a7f8 bl #0x94524"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x00094524、func_0x00095974、func_0x0009b7cc；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10a80c",
@@ -2973,10 +2973,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ab30.c",
-      "sha256": "3b2e1558fa56a211a7c5c3011522fc8168510f808782070403265fd533d48a44",
-      "unconfirmed": true,
+      "sha256": "4a9d91ee23b8cd1e10cd398065e6d5114ee9355f0eb836aaf703597594bef865",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 18 项，0x16104c 对应奇地址 0x10ab31。复核 113 条 Thumb 指令。0x10ab42 从 0x10ac18 取 0x16a264。0x10ab5c 从 0x10ac1c 取 0x16a0c0。0x10ab3e lsrs r6, r1, #8。0x10ab4a ands r3, r2。0x10ab66 bl #0x82794。0x10ac00 bl #0xa9a6e"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000a9a6e；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10ac24",
@@ -3006,10 +3006,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ad84.c",
-      "sha256": "fb7698c936fc3ac0a1085ae5903509983ee8753cb83d18454cac7e9838e2a08c",
-      "unconfirmed": true,
+      "sha256": "783944cb109b066adb6d137f738b7f38e62fa72295aad858648db50ffebd4fd2",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 26 项，0x16144c 对应奇地址 0x10ad85。复核 37 条 Thumb 指令。0x10ad8c 从 0x10add4 取 0x16a264。0x10ad88 lsrs r3, r2, #8。0x10ad92 bl #0x82794。0x10adca bl #0x998b0"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000998b0；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10add8",
@@ -3102,10 +3102,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b224.c",
-      "sha256": "89e795096d01858c130b6a94bbc7694083a48a12c0ec415c09c15f1fad96c7d2",
-      "unconfirmed": true,
+      "sha256": "e25f83790058da62a6d9c96d1f6c77d346c211dd56f429a35c82f642216738bb",
       "status": "written",
-      "analysis_evidence": "补丁表类型 5 第 21 项，0x16130c 对应奇地址 0x10b225。复核 65 条 Thumb 指令。0x10b22e 从 0x10b2b0 取 0x16a264。0x10b22a lsrs r5, r2, #8。0x10b276 strb r2, [r6, r3]。0x10b234 bl #0x82794。0x10b2a6 bl #0x826d4"
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x00082794、func_0x000a99c8、func_0x0009a1b4、func_0x000826d4；操作全局量 DAT_0016a264；根据条件分支处理",
+      "reviewed": true
     },
     {
       "address": "0x10b2b4",

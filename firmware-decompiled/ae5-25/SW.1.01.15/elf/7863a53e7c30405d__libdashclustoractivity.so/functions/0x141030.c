@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：音量设置上操作：读取当前选中项，按通道查询/设置音量并刷新列表与选中行。
 // 名称：UpOperator
 // 地址：0x141030
 // 组件：libdashclustoractivity.so

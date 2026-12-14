@@ -9,7 +9,7 @@
     "external": 32,
     "entries": 73,
     "functions": 41,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -340,9 +340,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10af0.c",
-      "sha256": "3a681d5f10bea4268817f58897130b7578f197496dc0c81b2e1d79fa3b4393ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "554905871eb652576de5cc90a393616e52b49798b0a074b84252e33f0d17213b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、strcmp、free、strrchr、printf；使用字符串 \"--infile\"；并访问全局量 LAB_00010b84"
     },
     {
       "address": "0x10ff4",
@@ -406,9 +407,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110b4.c",
-      "sha256": "4469db4132e6470c3177f125acd634ac5ec943fa74faba00e8f566b9c5899a86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd414ec8a62b9807e1ad2676fbba37e8c3804f74e1715d0db6419271be674c79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x110f8",

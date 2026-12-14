@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_5 写入 iVar1 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000a4148、FUN_00020f40、FUN_000c6672、FUN_000a44ae，使用字符串 "DPP: Too long response to fit in initial resp…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a4636
 // 地址：0xa4636
 // 组件：wpa_supplicant

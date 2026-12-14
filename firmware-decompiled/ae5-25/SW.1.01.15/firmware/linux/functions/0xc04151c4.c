@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpu_v7_spectre_init_part_0 的调用。
+// 功能：CPU v7 bugs 初始化：若尚未设置分支预测加固回调则调用 Spectre 初始化
 // 名称：cpu_v7_bugs_init
 // 地址：0xc04151c4
 // 组件：Linux

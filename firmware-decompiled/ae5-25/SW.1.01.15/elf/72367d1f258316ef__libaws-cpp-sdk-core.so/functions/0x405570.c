@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_checksums_crc32 的调用。
+// 功能：读取 string/bytebuf 值长度的首字节：保存到状态字段 0x20，递增计数与 CRC，并切换状态 0x4054c5 等待第二个字节。
 // 名称：FUN_00405570
 // 地址：0x405570
 // 组件：libaws-cpp-sdk-core.so

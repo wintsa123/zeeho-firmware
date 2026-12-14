@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：实现 gcoBRUSH_CACHE_GetBrushID：查询、读取或获取所需数据；操作全局量 DAT_000554f8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：gcoBRUSH_CACHE_GetBrushID
 // 地址：0x194e0
 // 组件：libGAL.so

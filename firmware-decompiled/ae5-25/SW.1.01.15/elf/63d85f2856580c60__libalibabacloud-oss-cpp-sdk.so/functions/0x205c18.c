@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 std::ios_base::Init::Init、__aeabi_atexit、allocator、std::__cxx11::string::string，操作全局量 DAT_0027c910、DAT_0027c080，根据条件分支处理。
 // 名称：FUN_00205c18
 // 地址：0x205c18
 // 组件：libalibabacloud-oss-cpp-sdk.so

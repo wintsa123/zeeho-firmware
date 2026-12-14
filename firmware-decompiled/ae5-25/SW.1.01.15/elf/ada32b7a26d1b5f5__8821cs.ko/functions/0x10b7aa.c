@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、printk，使用字符串 "[BTCoex], %s: return for nochange "，并访问全局量 DAT_001c935e，根据条件分支处理。
 // 名称：FUN_0010b7aa
 // 地址：0x10b7aa
 // 组件：8821cs.ko

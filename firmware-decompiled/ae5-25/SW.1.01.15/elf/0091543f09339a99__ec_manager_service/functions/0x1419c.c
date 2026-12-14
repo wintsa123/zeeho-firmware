@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：首次调用时初始化全局动作处理器链表，遍历两个已注册处理器匹配并分派 param_3 代表的动作，未匹配时打印 not handdle action 及动作名并返回空结果。
 // 名称：FUN_0001419c
 // 地址：0x1419c
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bvec_free_part_0、HintPreloadData 的调用。
+// 功能：把子 bio 链接到父 bio：要求父 bio 的私有结束回调为空否则触发陷阱，设置父 bio 的 end_io 为 bio_chain_endio、私有指针为子 bio，并给子 bio 置链标志和增加引用计数。
 // 名称：bio_chain
 // 地址：0xc0517928
 // 组件：Linux

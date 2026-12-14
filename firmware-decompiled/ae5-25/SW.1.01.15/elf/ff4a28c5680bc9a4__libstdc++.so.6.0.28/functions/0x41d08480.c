@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 1 处的操作。
+// 功能：实现 seekoff：处理相关业务逻辑；调用 std::wstreambuf::seekoff，读写参数对象字段，返回处理结果。
 // 名称：seekoff
 // 地址：0x41d08480
 // 组件：libstdc++.so.6.0.28

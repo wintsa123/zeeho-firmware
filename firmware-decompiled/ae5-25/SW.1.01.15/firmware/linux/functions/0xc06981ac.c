@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、kfree 的调用。
+// 功能：释放 IPv6 MIB 统计的 per-cpu 计数器和内存。
 // 名称：ipv6_cleanup_mibs
 // 地址：0xc06981ac
 // 组件：Linux

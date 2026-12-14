@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfifo_copy_in 的调用。
+// 功能：向 kfifo 写入内核数据：计算可用空间后调用 kfifo_copy_in 并推进 in 索引，返回写入字节数。
 // 名称：__kfifo_in
 // 地址：0xc053ba18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x98 处的函数指针间接调用。
+// 功能：实现 flags：处理相关业务逻辑；调用 QSortFilterProxyModel::flags、FUN_4158af3c，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar2 + 0x98 处的函数指针间接调用。
 // 名称：flags
 // 地址：0x41587670
 // 组件：libQt5Core.so.5.3.2

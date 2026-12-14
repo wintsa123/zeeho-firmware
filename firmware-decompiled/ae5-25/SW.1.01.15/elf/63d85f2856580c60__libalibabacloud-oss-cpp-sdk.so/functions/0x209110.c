@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、AlibabaCloud::OSS::OutputFormat::OutputRawData 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 function<std::shared_ptr<std::iostream>、shared_ptr、std::function<std::shared_ptr<std::iostream>、operator、AlibabaCloud::OSS::OutputFormat::OutputRawData，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00209110
 // 地址：0x209110
 // 组件：libalibabacloud-oss-cpp-sdk.so

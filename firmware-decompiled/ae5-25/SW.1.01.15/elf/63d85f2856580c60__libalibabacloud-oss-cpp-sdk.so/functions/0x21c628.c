@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::string::empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssResumableBaseRequest::hasCheckpointDir、std::__cxx11::stringstream::stringstream、AlibabaCloud::OSS::OssResumableBaseRequest::Bucket_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Key_abi_cxx11_、AlibabaClou…
 // 名称：FUN_0021c628
 // 地址：0x21c628
 // 组件：libalibabacloud-oss-cpp-sdk.so

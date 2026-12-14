@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、goep_client_request_can_send_now 的调用。
+// 功能：BIP 客户端拉取封面艺术：在客户端状态==5 时保存 ImageHandle/ImageDescriptor，进入请求状态并把图像句柄字符串写入 OBEX 头缓冲，随后请求 GOEP 发送。
 // 名称：lib_bip_pull_cover_art
 // 地址：0x6e65c
 // 组件：libbt-ipc.so

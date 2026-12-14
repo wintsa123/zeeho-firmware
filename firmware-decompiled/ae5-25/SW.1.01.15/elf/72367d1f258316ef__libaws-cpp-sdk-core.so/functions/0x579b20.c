@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_priority_queue_is_valid 的调用。
+// 功能：动态初始化优先队列：保存比较器，零初始化 backpointers 结构，动态初始化容器列表，失败时确认两个列表清零，返回状态
 // 名称：aws_priority_queue_init_dynamic
 // 地址：0x579b20
 // 组件：libaws-cpp-sdk-core.so

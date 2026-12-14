@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose 的调用。
+// 功能：实现 direct_module_unref：处理相关业务逻辑；调用 dlclose，根据条件分支处理，读写参数对象字段。
 // 名称：direct_module_unref
 // 地址：0x1a1b8
 // 组件：libdirect-1.6.so.0.3.0

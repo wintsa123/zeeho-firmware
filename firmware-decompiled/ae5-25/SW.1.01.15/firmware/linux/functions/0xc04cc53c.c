@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、warn_slowpath_null 的调用。
+// 功能：在 kernfs_mutex 已持有时生成从根/基准节点到目标节点的路径：沿 parent 指针求深度与最近公共祖先，不同根时 warn_slowpath_null 返回 -EINVAL(-22)；用 strlcpy 逐段追加 '/', '..' 和节点名到缓冲，返回累计写入长度，超长按 strlcpy 语义截断。
 // 名称：kernfs_path_from_node_locked
 // 地址：0xc04cc53c
 // 组件：Linux

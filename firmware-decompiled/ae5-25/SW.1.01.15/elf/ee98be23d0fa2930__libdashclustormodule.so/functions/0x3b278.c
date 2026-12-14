@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 m_signal_bt960Device1ConnState、m_signal_bt960Device2ConnState 的调用。
+// 功能：处理 BT936 配对设备列表回调：列表为空时把设备1/2状态清零并发 Device1/2ConnState(0)；非空时遍历 _Pair_List（0x118 字节）按地址匹配设备1/设备2，依据配对项的连接标志（+0x114==1）更新连接状态与电量0xff并清空离线设备地址，最后发出 m_signal_getbt960_pairlist。
 // 名称：rec_device_bt960pairlist
 // 地址：0x3b278
 // 组件：libdashclustormodule.so

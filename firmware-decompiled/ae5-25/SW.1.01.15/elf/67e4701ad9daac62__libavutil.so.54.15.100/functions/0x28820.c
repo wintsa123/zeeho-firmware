@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find、av_opt_find2 的调用。
+// 功能：实现 av_set_q：设置、写入或发送数据；调用 av_opt_find、av_opt_find2、VectorSignedToFloat、llrint、av_log，使用字符串 "Value %f for parameter \'%s\' is not a valid …"，按多分支选择处理路径，读写参数对象字段。
 // 名称：av_set_q
 // 地址：0x28820
 // 组件：libavutil.so.54.15.100

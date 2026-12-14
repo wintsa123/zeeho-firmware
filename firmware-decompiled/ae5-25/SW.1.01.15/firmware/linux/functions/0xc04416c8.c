@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_fwnode），调用 kmem_cache_alloc。
+// 功能：为 irq_domain 分配并命名 fwnode（irqchip@%p），设置其类型与属性
 // 名称：irq_domain_alloc_fwnode
 // 地址：0xc04416c8
 // 组件：Linux

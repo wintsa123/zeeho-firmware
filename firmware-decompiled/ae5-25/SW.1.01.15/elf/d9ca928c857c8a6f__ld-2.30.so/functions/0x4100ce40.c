@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __tls_get_addr。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_4100bef4、FUN_41012038，使用字符串 "cannot allocate memory for thread-local data:…"。
 // 名称：FUN_4100ce40
 // 地址：0x4100ce40
 // 组件：ld-2.30.so

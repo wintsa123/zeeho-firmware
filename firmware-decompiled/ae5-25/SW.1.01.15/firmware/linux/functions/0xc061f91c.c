@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_panic 的调用。
+// 功能：将 skb 数据指针向前移动 len 字节以在头部压入数据：data 减 len、len 加 len，越界时调用 skb_panic；返回新 data 指针。
 // 名称：skb_push
 // 地址：0xc061f91c
 // 组件：Linux

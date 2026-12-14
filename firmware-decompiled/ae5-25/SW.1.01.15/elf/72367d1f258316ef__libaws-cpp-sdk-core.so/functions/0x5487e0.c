@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：向数组列表指定位置插入/追加元素：必要时确保容量并移动元素，更新长度；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005487e0
 // 地址：0x5487e0
 // 组件：libaws-cpp-sdk-core.so

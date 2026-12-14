@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：尝试从 socket 接收队列取数据报（非阻塞路径）：加锁摘取 skb 或返回克隆，支持 MSG_PEEK、忙轮询与错误队列，更新 off/peeked/err，返回 skb 或 NULL。
 // 名称：__skb_try_recv_datagram
 // 地址：0xc0620184
 // 组件：Linux

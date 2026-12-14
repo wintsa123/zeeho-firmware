@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_gmtime_adj 的调用。
+// 功能：实现 asn1_utctime_to_tm：处理相关业务逻辑；调用 OPENSSL_gmtime_adj，操作全局量 DAT_002e71a8、DAT_002e71c8，按多分支选择处理路径，包含循环遍历。
 // 名称：asn1_utctime_to_tm
 // 地址：0x20d3d8
 // 组件：libECSDK.so

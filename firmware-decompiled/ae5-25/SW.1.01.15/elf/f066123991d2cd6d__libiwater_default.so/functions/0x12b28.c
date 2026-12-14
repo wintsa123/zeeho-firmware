@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_debug_at_always、direct_messages_bug 的调用。
+// 功能：实现 TEST_Render_Triangle：检查条件或比较数据并返回判断结果；调用 direct_debug_at_always、direct_messages_bug、s、TEST_Transform_Triangles、dfb_gfxcard_filltriangles，使用字符串 "-> %d triangles "，并访问全局量 LAB_00012f00，根据条件分支处理。
 // 名称：TEST_Render_Triangle
 // 地址：0x12b28
 // 组件：libiwater_default.so

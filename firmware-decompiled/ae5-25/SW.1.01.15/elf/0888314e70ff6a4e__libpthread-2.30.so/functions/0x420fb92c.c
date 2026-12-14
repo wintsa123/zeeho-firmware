@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_cond_broadcast：执行同步、等待或加解锁操作；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420ffc30、FUN_420fb8ec，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fb964，根据条件分支处理。
 // 名称：pthread_cond_broadcast
 // 地址：0x420fb92c
 // 组件：libpthread-2.30.so

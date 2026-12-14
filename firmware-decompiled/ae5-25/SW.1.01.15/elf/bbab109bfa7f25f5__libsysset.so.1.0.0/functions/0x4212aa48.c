@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、__aeabi_atexit 的调用。
+// 功能：静态初始化 ResumeStrIdConst 的一组 QString 常量：断点续播/媒体播放与活动恢复相关的键名，包括 streaming play/file play、Media Type、Device Type、Play Time、offsetId in dir、Device uuid、Resume Data、File Path、File Name、Photo path/name/offset、Activity Resume/name、Festival Eggs、里程节点 Odo 1000/3000/5000/10000/15000km、Oneday Predate/Startodo/Nowodo/Over100km/Over200km/Over300km、Ride Reverse100times，并注册析构。
 // 名称：_INIT_2
 // 地址：0x4212aa48
 // 组件：libsysset.so.1.0.0

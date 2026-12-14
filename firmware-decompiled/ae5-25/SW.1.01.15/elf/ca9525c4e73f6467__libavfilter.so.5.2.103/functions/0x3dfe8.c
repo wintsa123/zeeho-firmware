@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、FUN_0003d390、FUN_0003fe9c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_0003dfe8
 // 地址：0x3dfe8
 // 组件：libavfilter.so.5.2.103

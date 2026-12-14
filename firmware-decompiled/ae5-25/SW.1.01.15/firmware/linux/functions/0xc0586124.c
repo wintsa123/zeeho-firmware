@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_class_attrs、kset_unregister 的调用。
+// 功能：注销 class：删除全部类属性并注销其底层 kset。
 // 名称：class_unregister
 // 地址：0xc0586124
 // 组件：Linux

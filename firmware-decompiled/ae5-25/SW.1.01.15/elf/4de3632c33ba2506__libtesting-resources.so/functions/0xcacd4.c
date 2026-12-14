@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：iter_swap 对 EditType 迭代器区间：解引用两个迭代器并调用 swap<EditType> 交换两个元素值。
 // 名称：iter_swap<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>
 // 地址：0xcacd4
 // 组件：libtesting-resources.so

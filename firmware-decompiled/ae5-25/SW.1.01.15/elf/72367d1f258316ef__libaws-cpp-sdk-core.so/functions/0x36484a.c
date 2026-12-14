@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：返回 vector<unsigned char> 可容纳元素的最大数量（size_type 上限/元素大小）。
 // 名称：_S_max_size
 // 地址：0x36484a
 // 组件：libaws-cpp-sdk-core.so

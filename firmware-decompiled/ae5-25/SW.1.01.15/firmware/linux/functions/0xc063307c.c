@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_reserve_64bit、dev_get_stats 的调用。
+// 功能：填充 RTM_NEWLINK 的统计属性：调用 dev_get_stats 获取设备统计，分别用 nla_reserve_64bit 写 IFLA_STATS64、nla_reserve 写 IFLA_STATS，处理对齐与 32 位截断。
 // 名称：rtnl_fill_stats
 // 地址：0xc063307c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fd、read 的调用。
+// 功能：实现 xsgetn：处理相关业务逻辑；调用 fd、read、__errno_location，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：xsgetn
 // 地址：0x41cb4dd4
 // 组件：libstdc++.so.6.0.28

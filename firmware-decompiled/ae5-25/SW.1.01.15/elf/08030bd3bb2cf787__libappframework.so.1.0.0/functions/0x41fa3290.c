@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：销毁 QMap<int,QSharedPointer<ImplicitRule>> 的共享数据：递归析构节点树、回收节点并释放树与 QMapData。
 // 名称：destroy
 // 地址：0x41fa3290
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__aeabi_uidivmod 的调用。
+// 功能：实现 phydm_find_intf_distance：查询、读取或获取所需数据；调用 printk、__aeabi_uidivmod，使用字符串 "%s%sRTW: [PHYDM] [f_l, fc, fh] = [ %d, %d, %d…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_find_intf_distance
 // 地址：0xecac8
 // 组件：8733bs.ko

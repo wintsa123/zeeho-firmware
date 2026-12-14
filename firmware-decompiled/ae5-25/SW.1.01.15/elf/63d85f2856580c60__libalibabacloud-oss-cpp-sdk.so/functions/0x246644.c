@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<std::__cxx11::regex_traits<char>::_RegexMask*>,std::__cxx11…：复制、移动或整理数据；调用 std::__cxx11::regex_traits<char>::_RegexMask*>。
 // 名称：uninitialized_copy<std::move_iterator<std::__cxx11::regex_traits<char>::_RegexMask*>,std::__cxx11::regex_traits<char>::_RegexMask*>
 // 地址：0x246644
 // 组件：libalibabacloud-oss-cpp-sdk.so

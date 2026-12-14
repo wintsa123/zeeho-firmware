@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaddset、sigprocmask 的调用。
+// 功能：实现 sigset：处理相关业务逻辑；调用 sigaddset、sigprocmask、sigaction，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sigset
 // 地址：0x41d97ddc
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 ateScreenColor 中可见请求重绘。
+// 功能：ATE 屏幕颜色测试：保存颜色值，置有效标志并重绘控件。
 // 名称：ateScreenColor
 // 地址：0x74d5c
 // 组件：libcfeasyconnect.so

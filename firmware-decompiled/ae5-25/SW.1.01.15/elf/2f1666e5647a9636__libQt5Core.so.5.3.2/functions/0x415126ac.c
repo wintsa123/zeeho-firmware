@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toIntegral_helper 的调用。
+// 功能：实现 toIntegral_helper<unsigned_short>：处理相关业务逻辑；调用 QString::toIntegral_helper<unsigned short>、QString::toIntegral_helper<unsigned_short>、toIntegral_helper，根据条件分支处理，读写参数对象字段。
 // 名称：toIntegral_helper<unsigned_short>
 // 地址：0x415126ac
 // 组件：libQt5Core.so.5.3.2

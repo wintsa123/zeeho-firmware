@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strlen 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、strlen、realloc、memcpy，使用字符串 "name"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001c7b0
 // 地址：0x1c7b0
 // 组件：libmount.so.1.1.0

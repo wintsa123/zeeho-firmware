@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__uninitialized_copy<true>::__uninit_copy：调用 std::copy 将源指针区间复制到目标原始存储并返回目标尾指针。
 // 名称：__uninit_copy<Aws::Utils::Array<unsigned_char>*const*,Aws::Utils::Array<unsigned_char>**>
 // 地址：0x351f92
 // 组件：libaws-cpp-sdk-core.so

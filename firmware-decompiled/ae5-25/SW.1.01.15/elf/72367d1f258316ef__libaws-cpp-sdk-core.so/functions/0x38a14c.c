@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、PushComment 的调用。
+// 功能：取注释节点内容并调用 PushComment 输出注释标记。
 // 名称：Visit
 // 地址：0x38a14c
 // 组件：libaws-cpp-sdk-core.so

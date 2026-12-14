@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 UI 管理器保存的系统视图区域 QRect（成员 +0x34 起四个 int）的拷贝。
 // 名称：getSystemViewRect
 // 地址：0x41fa498c
 // 组件：libappframework.so.1.0.0

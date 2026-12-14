@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFrame::event 的调用。
+// 功能：实现 viewportEvent：处理相关业务逻辑；调用 QAbstractScrollArea::viewportEvent、QFrame::event，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：viewportEvent
 // 地址：0x419066a0
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：xt match 列表的 seq show 回调：当遍历状态（1/2）有效且当前 match 名称非空时输出一行 match 名称。
 // 名称：xt_match_seq_show
 // 地址：0xc064db54
 // 组件：Linux

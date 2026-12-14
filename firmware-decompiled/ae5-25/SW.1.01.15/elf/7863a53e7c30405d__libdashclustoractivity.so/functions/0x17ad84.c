@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BitStream_free、QRspec_maximumWords 的调用。
+// 功能：为单个 QRinput 段生成位流：按模式 0..7 写模式指示符/长度/数据（数字、字母数字、8bit、Kanji、ECI、FNC1 等）；若内容超过该版本最大字符数则拆成两段递归再合并位流，返回总比特数。
 // 名称：FUN_0017ad84
 // 地址：0x17ad84
 // 组件：libdashclustoractivity.so

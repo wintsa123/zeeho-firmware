@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gap_reg_uuid_callback：处理相关业务逻辑；调用 block。
 // 名称：gap_reg_uuid_callback
 // 地址：0x134c1c
 // 组件：libGbtsTask.so

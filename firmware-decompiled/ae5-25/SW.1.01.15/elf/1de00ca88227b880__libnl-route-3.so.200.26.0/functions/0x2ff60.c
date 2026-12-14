@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_data、nla_len 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 nla_data、nla_len、nla_ok、nla_type、nla_get_u16，使用字符串 "DBG<1>%20s:%-4u %s: VLAN range flags differ; …"，并访问全局量 LAB_00030062，根据条件分支处理。
 // 名称：FUN_0002ff60
 // 地址：0x2ff60
 // 组件：libnl-route-3.so.200.26.0

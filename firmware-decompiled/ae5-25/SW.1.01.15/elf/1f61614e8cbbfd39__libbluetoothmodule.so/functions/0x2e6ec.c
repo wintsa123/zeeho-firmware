@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：BtUiTransferProgram::taked：记录电话 UI 源被其他模块占用的日志，并清除共享状态偏移 0x3c 的 bit3。
 // 名称：taked
 // 地址：0x2e6ec
 // 组件：libbluetoothmodule.so

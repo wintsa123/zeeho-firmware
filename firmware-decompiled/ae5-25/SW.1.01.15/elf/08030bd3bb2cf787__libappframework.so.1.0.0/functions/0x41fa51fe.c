@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、data 的调用。
+// 功能：显示通知：弱指针 UI 对象有效时调用 QWidget::show；参数大于 0 时启动 this+0x14 的 QTimer 定时器。
 // 名称：start
 // 地址：0x41fa51fe
 // 组件：libappframework.so.1.0.0

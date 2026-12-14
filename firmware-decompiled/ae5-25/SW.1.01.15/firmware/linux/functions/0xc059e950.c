@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的退出路径（scsi_exit_devinfo），调用 remove_proc_entry、scsi_dev_info_remove_list。
+// 功能：退出时清理 scsi/device_info proc 项并删除默认 devinfo 列表。
 // 名称：scsi_exit_devinfo
 // 地址：0xc059e950
 // 组件：Linux

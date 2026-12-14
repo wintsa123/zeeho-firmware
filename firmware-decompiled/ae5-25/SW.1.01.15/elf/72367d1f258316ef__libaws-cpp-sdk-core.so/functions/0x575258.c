@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：解析 JSON 数组：限制嵌套深度最多 1000，循环创建子节点、调用 parse_value 并以 next/prev 串联，兼容空数组和尾逗号错误，失败释放链
 // 名称：FUN_00575258
 // 地址：0x575258
 // 组件：libaws-cpp-sdk-core.so

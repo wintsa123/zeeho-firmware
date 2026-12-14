@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QtPrivate::QMetaTypeFunctionHelper<QSequentialIterableImpl,true>::Construct：源为空时把 0x38 字节目标清零，否则按 dword 复制全部 0x38 字节。
 // 名称：Construct
 // 地址：0x41fee562
 // 组件：libcomwidgets.so.1.0.0

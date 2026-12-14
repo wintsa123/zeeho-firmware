@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BTAddr_t_to_str、cmd_write 的调用。
+// 功能：实现 BleGattMgr_AncsDisconnect：清理、释放相关资源或注销对象；调用 BTAddr_t_to_str、cmd_write、__stack_chk_fail，使用字符串 "AN"，根据条件分支处理，返回处理结果。
 // 名称：BleGattMgr_AncsDisconnect
 // 地址：0x20394
 // 组件：libbt-ipc.so

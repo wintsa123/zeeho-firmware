@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：应用内核启动参数中的网络设备设置：遍历 dev_boot_setup 表，按名称 strcmp 匹配当前设备，将保存的 irq、base_addr、mem_start、mem_end 写入 net_device，命中返回 1，否则 0。
 // 名称：netdev_boot_setup_check
 // 地址：0xc0623f70
 // 组件：Linux

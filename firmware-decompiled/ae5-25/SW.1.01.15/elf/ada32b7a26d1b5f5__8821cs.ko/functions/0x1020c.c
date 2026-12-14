@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_spinlock_free、_rtw_free_sema 的调用。
+// 功能：实现 _rtw_free_cmd_priv：清理、释放相关资源或注销对象；调用 _rtw_spinlock_free、_rtw_free_sema、dbg_rtw_mfree、_rtw_mutex_free，使用字符串 "_rtw_free_cmd_priv"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_free_cmd_priv
 // 地址：0x1020c
 // 组件：8821cs.ko

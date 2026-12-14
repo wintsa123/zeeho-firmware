@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _DAT_c0847f50 执行掩码为 0x1c040109 的按位或操作。
+// 功能：初始化块 SCSI ioctl 放行表：对全局 blk_scsi_ioctl 位图相关字段逐项按位或上允许的 ioctl 编码（0x1c040109 等）后返回 0。
 // 名称：blk_scsi_ioctl_init
 // 地址：0xc07e9664
 // 组件：Linux

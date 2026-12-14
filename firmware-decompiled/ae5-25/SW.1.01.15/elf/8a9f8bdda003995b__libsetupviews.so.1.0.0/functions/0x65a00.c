@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QtPrivate::QStringList_contains 的调用。
+// 功能：SetupControl::changeDisableItem：将指定 key 加入或移出全局禁用列表 gbDisableList；列表未初始化时先创建空 QStringList。
 // 名称：changeDisableItem
 // 地址：0x65a00
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置配对确认结果（接受/拒绝）并返回是否成功。
 // 名称：BTSrv_setPairingConfirmation
 // 地址：0x40008
 // 组件：libbluetoothmodule.so

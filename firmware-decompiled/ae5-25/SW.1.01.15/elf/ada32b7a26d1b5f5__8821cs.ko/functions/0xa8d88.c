@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_phydm_clm_ratio、rtw_phydm_nhm_ratio 的调用。
+// 功能：实现 rtw_acs_update_current_info：设置、写入或发送数据；调用 rtw_phydm_clm_ratio、rtw_phydm_nhm_ratio，读写参数对象字段。
 // 名称：rtw_acs_update_current_info
 // 地址：0xa8d88
 // 组件：8821cs.ko

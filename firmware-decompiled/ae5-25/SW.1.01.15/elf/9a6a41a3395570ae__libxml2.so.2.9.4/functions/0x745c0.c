@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000740d8。
+// 功能：实现 xmlXPtrLocationSetAdd：设置、写入或发送数据；调用 FUN_000740d8，根据条件分支处理。
 // 名称：xmlXPtrLocationSetAdd
 // 地址：0x745c0
 // 组件：libxml2.so.2.9.4

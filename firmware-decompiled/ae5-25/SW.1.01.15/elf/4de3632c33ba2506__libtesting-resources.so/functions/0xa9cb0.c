@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b7b6c。
+// 功能：IsNotSubstring（C 字符串版本）：委托 FUN_000b7b6c 按否定标志生成非子串断言结果。
 // 名称：IsNotSubstring
 // 地址：0xa9cb0
 // 组件：libtesting-resources.so

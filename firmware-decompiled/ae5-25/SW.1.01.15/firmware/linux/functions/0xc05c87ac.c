@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_hub_release_all_ports 的调用。
+// 功能：usbfs release：释放占用的端口与接口、销毁异步请求与内存映射，自动挂起设备并释放句柄、pid 与 cred。
 // 名称：usbdev_release
 // 地址：0xc05c87ac
 // 组件：Linux

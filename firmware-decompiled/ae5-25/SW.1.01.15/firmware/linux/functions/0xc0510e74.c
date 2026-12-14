@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg、crypto_register_alg 的调用。
+// 功能：批量注册 RNG 算法数组（步长 0x140）：逐项校验 seedsize 上限并设置类型/flags 后注册，任何一项失败则逆序注销已注册项并返回 -EINVAL。
 // 名称：crypto_register_rngs
 // 地址：0xc0510e74
 // 组件：Linux

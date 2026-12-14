@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、get_cmdline 的调用。
+// 功能：读取指定进程的 cmdline 并转义复制为可记录字符串：缓冲区不足时回退为截断内容，返回新字符串指针。
 // 名称：kstrdup_quotable_cmdline
 // 地址：0xc053da60
 // 组件：Linux

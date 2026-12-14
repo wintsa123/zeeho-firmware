@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、prepare_to_wait 的调用。
+// 功能：在 inode 写回锁上睡眠：以 I_SYNC 位所属 bit_waitqueue 调用 prepare_to_wait 以不可中断(2) 状态入队；若 inode->i_state 的 0x80 位仍置位则 schedule() 让出 CPU，随后 finish_wait 清理等待项返回。
 // 名称：inode_sleep_on_writeback
 // 地址：0xc04aadb4
 // 组件：Linux

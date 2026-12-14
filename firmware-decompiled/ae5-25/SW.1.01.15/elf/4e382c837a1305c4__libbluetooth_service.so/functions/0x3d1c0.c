@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、memcpy 的调用。
+// 功能：实现 BTPhonebookParser_vCardParser：处理相关业务逻辑；调用 __android_log_print、FUN_0003d128、memset、FUN_0003d0c4、FUN_0003d160，使用字符串 "vCardParser "，并访问全局量 DAT_0006ba54，根据条件分支处理。
 // 名称：BTPhonebookParser_vCardParser
 // 地址：0x3d1c0
 // 组件：libbluetooth_service.so

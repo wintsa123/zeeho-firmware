@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按成员函数指针（虚函数查表）调用 TestFactoryBase 的工厂方法并返回新建 Test*。
 // 名称：HandleSehExceptionsInMethodIfSupported<testing::internal::TestFactoryBase,testing::Test*>
 // 地址：0xc6e9e
 // 组件：libtesting-resources.so

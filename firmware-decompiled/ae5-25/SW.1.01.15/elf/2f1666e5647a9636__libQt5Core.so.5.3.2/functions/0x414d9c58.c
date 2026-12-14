@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::fatal 的调用。
+// 功能：实现 qt_check_pointer：检查条件或比较数据并返回判断结果；调用 QMessageLogger::fatal，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，返回处理结果。
 // 名称：qt_check_pointer
 // 地址：0x414d9c58
 // 组件：libQt5Core.so.5.3.2

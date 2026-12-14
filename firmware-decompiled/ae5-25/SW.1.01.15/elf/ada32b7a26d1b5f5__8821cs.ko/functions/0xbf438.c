@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 smart_malloc_88xx、reset_ofld_feature_88xx 的调用。
+// 功能：实现 cfg_parameter_88xx：处理相关业务逻辑；调用 event、idle、smart_malloc_88xx、reset_ofld_feature_88xx、dl_rsvd_page_88xx，使用字符串 "[TRACE]Wait event(para) "，并访问全局量 LAB_000bf864，按多分支选择处理路径。
 // 名称：cfg_parameter_88xx
 // 地址：0xbf438
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、SUB84 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 android::TEMPNAMEPLACEHOLDERVALUE、sprintf、strchr、strcat、strlen，使用字符串 "%g"，根据条件分支处理，返回处理结果。
 // 名称：operator<<
 // 地址：0x2e85c
 // 组件：libbinder.so

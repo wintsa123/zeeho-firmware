@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、page_mapped 的调用。
+// 功能：清除映射该页的 PTE 脏/写位：构造 rmap_walk_control，回调 page_mkclean_one 遍历所有映射，累计清理的页数并返回。
 // 名称：page_mkclean
 // 地址：0xc0482680
 // 组件：Linux

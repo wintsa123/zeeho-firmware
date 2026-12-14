@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、fputc 的调用。
+// 功能：实现 xmlRegexpPrint：输出日志或调试信息；调用 fwrite、fprintf、fputc、FUN_00083810，使用字符串 "regexp:"，并访问全局量 DAT_000d2af4，按多分支选择处理路径。
 // 名称：xmlRegexpPrint
 // 地址：0x87070
 // 组件：libxml2.so.2.9.4

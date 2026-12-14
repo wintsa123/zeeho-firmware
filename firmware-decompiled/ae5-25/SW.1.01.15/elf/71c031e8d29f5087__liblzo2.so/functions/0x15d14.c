@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lzo1b_store_run 的调用。
+// 功能：实现 _lzo1b_do_compress：转换、编码或序列化数据；调用 _lzo1b_store_run，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_lzo1b_do_compress
 // 地址：0x15d14
 // 组件：liblzo2.so

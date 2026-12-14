@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_exit 的调用。
+// 功能：实现 thrd_exit：处理相关业务逻辑；调用 pthread_exit。
 // 名称：thrd_exit
 // 地址：0x420ff9a0
 // 组件：libpthread-2.30.so

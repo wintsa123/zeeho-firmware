@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_audio_fifo_read、av_rescale_q 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00034720、av_audio_fifo_read、av_rescale_q、av_frame_move_ref、av_frame_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0003bfc8
 // 地址：0x3bfc8
 // 组件：libavfilter.so.5.2.103

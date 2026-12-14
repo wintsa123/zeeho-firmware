@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_fast、__local_bh_enable_ip 的调用。
+// 功能：实现 TCP 套接字的 ioctl：支持 SIOCINQ/FIONREAD 读取可读字节数、SIOCOUTQ/TIOCOUTQ 读取未发送字节数等。
 // 名称：tcp_ioctl
 // 地址：0xc065bdf8
 // 组件：Linux

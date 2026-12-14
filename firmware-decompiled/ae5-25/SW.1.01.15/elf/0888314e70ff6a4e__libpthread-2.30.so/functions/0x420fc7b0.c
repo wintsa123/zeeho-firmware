@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、coprocessor_movefromRt 的调用。
+// 功能：实现 __shm_directory：处理相关业务逻辑；调用 pthread_once、coprocessor_movefromRt，操作全局量 DAT_4211430c、DAT_42114304，根据条件分支处理，读写参数对象字段。
 // 名称：__shm_directory
 // 地址：0x420fc7b0
 // 组件：libpthread-2.30.so

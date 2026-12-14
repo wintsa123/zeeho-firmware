@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_pool_initialize2、direct_messages_derror 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_surface_pool_initialize2、direct_messages_derror、dfb_surface_pool_bridge_initialize、dfb_surface_pool_destroy，使用字符串 "Core/Surface: Could not register \'local\' su…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005a9b4
 // 地址：0x5a9b4
 // 组件：libdirectfb-1.6.so.0.3.0

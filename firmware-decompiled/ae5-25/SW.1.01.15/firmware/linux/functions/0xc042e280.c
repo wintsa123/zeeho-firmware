@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、_clear_bit 的调用。
+// 功能：释放 PID 位图：清除 pidmap 对应位并把该位图页释放/标记为空，更新 namespace 的分配计数。
 // 名称：free_pidmap
 // 地址：0xc042e280
 // 组件：Linux

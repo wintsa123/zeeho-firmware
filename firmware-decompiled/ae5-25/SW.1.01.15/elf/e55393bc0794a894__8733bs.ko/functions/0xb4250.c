@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 == 0。
+// 功能：实现 EFUSE_IsBTAddressMasked_MP_8733B_MSDIO：检查条件或比较数据并返回判断结果；根据条件分支处理，返回处理结果。
 // 名称：EFUSE_IsBTAddressMasked_MP_8733B_MSDIO
 // 地址：0xb4250
 // 组件：8733bs.ko

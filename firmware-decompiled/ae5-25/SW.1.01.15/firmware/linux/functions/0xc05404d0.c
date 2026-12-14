@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitmap_clear_ll、HintPreloadData 的调用。
+// 功能：释放通用池内存：根据地址定位 chunk 并换算起始位，清零位图中对应占用位并更新 avail，非法地址/长度触发 software_udf。
 // 名称：gen_pool_free
 // 地址：0xc05404d0
 // 组件：Linux

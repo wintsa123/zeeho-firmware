@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、notify_change 的调用。
+// 功能：设置上层副本属性：对非符号链接先用 ATTR_MODE 调 notify_change 设置模式，再用 ATTR_UID|ATTR_GID 设置属主，最后调用 ovl_set_timestamps 写入时间戳。
 // 名称：ovl_set_attr
 // 地址：0xc04ec398
 // 组件：Linux

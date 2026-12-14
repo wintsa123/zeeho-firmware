@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ASN1_STRING_type_new 的调用。
+// 功能：实现 PKCS7_stream：处理相关业务逻辑；调用 OBJ_obj2nid、ASN1_STRING_type_new，操作全局量 LAB_001bbfd8，按多分支选择处理路径，返回处理结果。
 // 名称：PKCS7_stream
 // 地址：0x1bbf88
 // 组件：libECSDK.so

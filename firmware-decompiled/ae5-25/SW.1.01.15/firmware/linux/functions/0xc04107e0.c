@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：用户态预取中止入口：退出上下文跟踪后调用 v7_pabort，再 ret_to_user
 // 名称：__pabt_usr
 // 地址：0xc04107e0
 // 组件：Linux

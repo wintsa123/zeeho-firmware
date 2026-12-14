@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：输出过滤后待运行测试列表的 JSON 文档，遍历套件与测试生成名称、位置与参数信息。
 // 名称：PrintJsonTestList
 // 地址：0xb34cc
 // 组件：libtesting-resources.so

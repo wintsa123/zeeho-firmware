@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_acl_close 的调用。
+// 功能：实现 sm_drop_link：处理相关业务逻辑；调用 sm_acl_from_pairing、dm_acl_close、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_drop_link
 // 地址：0x268c48
 // 组件：libGbtsTask.so

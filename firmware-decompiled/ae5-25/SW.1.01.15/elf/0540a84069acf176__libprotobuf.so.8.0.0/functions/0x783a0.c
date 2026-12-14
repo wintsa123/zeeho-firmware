@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、EnumOptions::EnumOptions 的调用。
+// 功能：实现 MergePartialFromCodedStream：复制、移动或整理数据；调用 google::protobuf::EnumDescriptorProto::MergePartialFromCodedStream、io::CodedInputStream::ReadTagFallback、operator_new、EnumOptions::EnumOptions、io::CodedInputStream::ReadVarint32Fallback，操作全局量 LAB_000783b8、LAB_000…
 // 名称：MergePartialFromCodedStream
 // 地址：0x783a0
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 adler32、memcpy 的调用。
+// 功能：实现 deflate：处理相关业务逻辑；调用 adler32、FUN_4215af40、memcpy、crc32、FUN_42152c50，使用字符串 "stream error"，并访问全局量 LAB_4215507e，根据条件分支处理。
 // 名称：deflate
 // 地址：0x42154130
 // 组件：libz.so.1.2.11

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_bdev_part_0 的调用。
+// 功能：lookup_bdev 入口：校验路径字符串非空（空或 NULL 返回 -EINVAL），然后委托 lookup_bdev.part.0 解析路径得到 bdev 指针
 // 名称：lookup_bdev
 // 地址：0xc04b3c80
 // 组件：Linux

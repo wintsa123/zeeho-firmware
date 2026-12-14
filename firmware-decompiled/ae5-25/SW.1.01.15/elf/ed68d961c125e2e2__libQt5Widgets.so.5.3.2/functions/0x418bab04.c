@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCommonStyle::polish、QStyle::proxy 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QCommonStyle::polish、QStyle::proxy、QObject::installEventFilter、QGuiApplication::palette、FUN_4188a9c6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418bab04
 // 地址：0x418bab04
 // 组件：libQt5Widgets.so.5.3.2

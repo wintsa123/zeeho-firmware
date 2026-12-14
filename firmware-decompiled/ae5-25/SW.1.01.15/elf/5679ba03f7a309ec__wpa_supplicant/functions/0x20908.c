@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strcmp、free、strdup、open、FUN_000204c8，使用字符串 "%s: Failed to open output file descriptor, us…"，并访问全局量 DAT_0017245c，根据条件分支处理。
 // 名称：FUN_00020908
 // 地址：0x20908
 // 组件：wpa_supplicant

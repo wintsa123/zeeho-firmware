@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_mpegaudio_decode_header 的调用。
+// 功能：实现 avpriv_mpa_decode_header2：解析输入并执行相应处理流程；调用 avpriv_mpegaudio_decode_header，使用字符串 "fault_release_buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：avpriv_mpa_decode_header2
 // 地址：0x278770
 // 组件：libavcodec.so.56.13.100

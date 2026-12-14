@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_has_buffers、warn_slowpath_null 的调用。
+// 功能：inode LRU 隔离回调（shrinker 使用）：检查 inode 状态与引用计数，可回收者从 LRU 摘下加入 dispose 链表；脏 inode 视情况摘除写回或跳过；io 等待/异常时放回 LRU。
 // 名称：inode_lru_isolate
 // 地址：0xc04a3100
 // 组件：Linux

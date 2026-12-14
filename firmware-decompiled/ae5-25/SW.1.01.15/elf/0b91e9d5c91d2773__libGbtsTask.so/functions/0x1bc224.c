@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMallocCreateMeta、CsrBtWriteUint8Val 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrMblkMallocCreateMeta、CsrBtWriteUint8Val、CsrBtWriteUint16Val、sdp_get_uuid、CsrBtReadUint16Val，操作全局量 LAB_001bc3fc、LAB_001bc4a0，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001bc224
 // 地址：0x1bc224
 // 组件：libGbtsTask.so

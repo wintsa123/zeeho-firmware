@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strncmp、FUN_000195fc、FUN_00020e30、strlen、memcpy，使用字符串 "sha256//"，并访问全局量 DAT_00076d34，根据条件分支处理。
 // 名称：FUN_00056ba0
 // 地址：0x56ba0
 // 组件：libcurl.so

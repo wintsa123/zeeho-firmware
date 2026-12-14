@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_should_stop、schedule_timeout 的调用。
+// 功能：等待直到被唤醒或超时：循环调用 schedule_timeout 睡眠，检查 kthread_should_stop 提前退出，结束后清除 WQ_FLAG_WOKEN 标记。
 // 名称：wait_woken
 // 地址：0xc043a1e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：OTAControl::initalOta()：OTA 初始化主流程：读取 productKey/ihuid/deviceSecret 系统属性，设置 aiot 端口文件与日志回调，send_bootstrap_request 获取连接凭据（失败时检测 WiFi 并重试最多 10 次），初始化 MQTT/OTA 句柄、注册回调并连接；成功后上报当前版本、创建 MQTT 处理与接收线程。
 // 名称：initalOta
 // 地址：0x35ff4
 // 组件：libapis.so.1.0.0

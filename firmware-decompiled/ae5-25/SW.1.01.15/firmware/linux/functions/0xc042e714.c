@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __change_pid 的调用。
+// 功能：修改任务指定类型的 pid：先用 __change_pid 解除旧关联，再挂接到新 pid 结构，用于 setsid、setpgid 等进程标识切换。
 // 名称：change_pid
 // 地址：0xc042e714
 // 组件：Linux

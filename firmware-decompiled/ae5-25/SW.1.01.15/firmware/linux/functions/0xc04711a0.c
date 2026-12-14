@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、shmem_parse_options 的调用。
+// 功能：挂载 shmem：分配 sb_info、解析挂载选项、设置操作表并创建根 inode。
 // 名称：shmem_fill_super
 // 地址：0xc04711a0
 // 组件：Linux

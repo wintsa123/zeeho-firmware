@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetContentType_abi_cxx11_、char_const 的调用。
+// 功能：实现 GetHeaders[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::AmazonStreamingWebServiceRequest::GetHeaders_abi_cxx11_、GetContentType_abi_cxx11_、char_const、insert<std::pair<std::__cxx11::string,std::__cxx11::string>>、pair，返回处理结果。
 // 名称：GetHeaders[abi:cxx11]
 // 地址：0x2b1a74
 // 组件：libaws-cpp-sdk-s3.so

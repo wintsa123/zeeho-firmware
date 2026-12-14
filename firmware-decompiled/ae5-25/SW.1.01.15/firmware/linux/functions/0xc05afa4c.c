@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read_oob），调用 nand_get_device、nand_transfer_oob、nand_wait_ready。
+// 功能：读 OOB 用户接口：获取设备，处理页内偏移与 OOB 传输，调用 nand_do_read_ops 读取并在结束后释放设备。
 // 名称：nand_read_oob
 // 地址：0xc05afa4c
 // 组件：Linux

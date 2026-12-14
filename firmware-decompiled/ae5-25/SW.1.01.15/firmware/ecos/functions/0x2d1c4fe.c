@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setgie、dsb 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_ram_02e6dc20、FUN_ram_02e6869e、setgie、dsb，使用字符串 "uninit ua base! "，并访问全局量 DAT_ram_02d108c4，根据条件分支处理。
 // 名称：FUN_ram_02d1c4fe
 // 地址：0x2d1c4fe
 // 组件：eCos

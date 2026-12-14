@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：AWSAuthV4Signer::GetCredentials 调用成员 AWSCredentialsProvider 的 GetAWSCredentials 虚方法获取当前 AWS 凭据并由调用方提供的结果 shared_ptr 返回，不读取配置文件缓存。
 // 名称：GetCredentials
 // 地址：0x378c98
 // 组件：libaws-cpp-sdk-core.so

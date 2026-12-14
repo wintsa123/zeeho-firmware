@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_get_bb_reg 的调用。
+// 功能：实现 config_phydm_switch_rf_set_8821c：设置、写入或发送数据；调用 odm_set_bb_reg、odm_get_bb_reg、odm_config_bb_with_header_file，按多分支选择处理路径，读写参数对象字段。
 // 名称：config_phydm_switch_rf_set_8821c
 // 地址：0xf989c
 // 组件：8821cs.ko

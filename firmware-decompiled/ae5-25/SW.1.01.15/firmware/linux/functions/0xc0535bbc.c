@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、symbol_string 的调用。
+// 功能：printf %p 扩展转换核心：按格式字符分派到符号、时钟、dentry、转义字符串、flags、IPv4/IPv6 等格式化器
 // 名称：pointer
 // 地址：0xc0535bbc
 // 组件：Linux

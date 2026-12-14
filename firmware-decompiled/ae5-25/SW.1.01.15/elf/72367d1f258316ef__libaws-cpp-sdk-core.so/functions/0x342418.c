@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TraverseBreadthFirst、Directory::GetPath_abi_cxx11_ 的调用。
+// 功能：目录树广度优先递归实现：用 std::queue 保存待访问 DirectoryEntry，弹出后调用回调，遇到目录则 Descend 并把其子项入队。
 // 名称：TraverseBreadthFirst
 // 地址：0x342418
 // 组件：libaws-cpp-sdk-core.so

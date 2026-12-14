@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：将 8 字节链表节点清零并断言清零结果正确
 // 名称：FUN_00432fea
 // 地址：0x432fea
 // 组件：libaws-cpp-sdk-core.so

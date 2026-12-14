@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_update_sta_mimo_type、rtw_hal_update_sta_smps_cap 的调用。
+// 功能：实现 rtw_hal_update_sta_ra_info：设置、写入或发送数据；调用 rtw_hal_update_sta_mimo_type、rtw_hal_update_sta_smps_cap、rtw_hal_update_sta_rate_mask。
 // 名称：rtw_hal_update_sta_ra_info
 // 地址：0x9627a
 // 组件：8821cs.ko

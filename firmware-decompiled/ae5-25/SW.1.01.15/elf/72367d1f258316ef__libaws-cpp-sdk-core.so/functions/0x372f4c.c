@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Auth::AWSCredentials::GetAWSAccessKeyId_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：AWSAuthEventStreamV4Signer::SignRequest 对事件流请求执行种子 SigV4 签名：规范化请求头与请求签名串，结合凭据、区域和服务重新计算请求哈希，调用 SetAwsAuthorization/SetAwsSessionToken 写入 authorization 和 x-amz-security-token 等签名字段。
 // 名称：SignRequest
 // 地址：0x372f4c
 // 组件：libaws-cpp-sdk-core.so

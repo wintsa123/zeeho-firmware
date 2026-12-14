@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_32 的调用。
+// 功能：为32位 UUID 补全蓝牙基础 UUID 前缀，生成128位 UUID 的字节表示。
 // 名称：uuid_add_bluetooth_prefix
 // 地址：0x546dc
 // 组件：libbt-ipc.so

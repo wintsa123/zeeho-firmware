@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kmem_cache_free 的调用。
+// 功能：inode 销毁回调：符号链接释放目标内存，并把 inode 归还到 shmem inode 缓存。
 // 名称：shmem_destroy_callback
 // 地址：0xc0470b4c
 // 组件：Linux

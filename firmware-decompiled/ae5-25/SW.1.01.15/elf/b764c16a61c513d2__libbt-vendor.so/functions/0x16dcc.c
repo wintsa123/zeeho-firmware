@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 rtk_get_fw_project_id：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：rtk_get_fw_project_id
 // 地址：0x16dcc
 // 组件：libbt-vendor.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、respond_string 的调用。
+// 功能：发送鼠标报告：按 \x1b[M%c%c%c 格式编码按钮/坐标并经 respond_string 写入控制台 tty。
 // 名称：mouse_report
 // 地址：0xc0561b44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_md_get_type：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：mbedtls_md_get_type
 // 地址：0x2b916
 // 组件：libaiot.so

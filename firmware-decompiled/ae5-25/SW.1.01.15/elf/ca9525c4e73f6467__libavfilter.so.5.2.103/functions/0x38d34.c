@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_channel_layout_string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_channel_layout_string，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00038d34
 // 地址：0x38d34
 // 组件：libavfilter.so.5.2.103

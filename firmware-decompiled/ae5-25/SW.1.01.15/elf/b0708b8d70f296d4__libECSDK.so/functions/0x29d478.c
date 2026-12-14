@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wstring::reserve、wstring::append 的调用。
+// 功能：实现 operator+：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE、wstring::reserve、wstring::append。
 // 名称：operator+
 // 地址：0x29d478
 // 组件：libECSDK.so

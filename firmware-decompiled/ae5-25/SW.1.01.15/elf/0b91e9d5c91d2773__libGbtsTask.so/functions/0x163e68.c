@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtAvCmL2caModeChangeIndHandler：处理相关业务逻辑；调用 CsrBtCml2caModeChangeReq_struct、CsrBtCmPutMessageDownstream、CsrMessageQueuePop、CsrPmemFree、CsrBtAvDiscoverReqHandler，操作全局量 LAB_00163f96、LAB_00163eca，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtAvCmL2caModeChangeIndHandler
 // 地址：0x163e68
 // 组件：libGbtsTask.so

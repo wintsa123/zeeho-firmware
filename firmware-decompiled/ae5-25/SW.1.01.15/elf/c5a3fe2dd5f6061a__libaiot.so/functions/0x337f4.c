@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memcpy 的调用。
+// 功能：实现 core_sha256_update：设置、写入或发送数据；调用 CARRY4、memcpy、core_sha256_process，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：core_sha256_update
 // 地址：0x337f4
 // 组件：libaiot.so

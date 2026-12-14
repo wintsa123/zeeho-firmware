@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 CEscapeInternal：处理相关业务逻辑；调用 google::protobuf::CEscapeInternal、sprintf，使用字符串 "\\x%02x"，并访问全局量 LAB_0005d52c，按多分支选择处理路径。
 // 名称：CEscapeInternal
 // 地址：0x5d40c
 // 组件：libprotobuf.so.8.0.0

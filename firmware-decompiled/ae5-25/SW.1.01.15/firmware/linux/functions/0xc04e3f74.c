@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_write_begin），调用 warn_slowpath_null、grab_cache_page_write_begin、fuse_wait_on_page_writeback。
+// 功能：FUSE write_begin：抓取写缓存页并等待写回；对部分写页或缺 buffer_head 的页先读入原内容，避免覆盖未写区域。
 // 名称：fuse_write_begin
 // 地址：0xc04e3f74
 // 组件：Linux

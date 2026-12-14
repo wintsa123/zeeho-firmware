@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的清除路径（usb_hub_clear_tt_buffer），调用 kmem_cache_alloc、dev_err、queue_work_on。
+// 功能：清除 hub 事务转换器缓冲：分配 clear_tt 结构，填充端点/设备信息并调度工作队列发送 CLEAR_TT_BUFFER 控制请求。
 // 名称：usb_hub_clear_tt_buffer
 // 地址：0xc05b9568
 // 组件：Linux

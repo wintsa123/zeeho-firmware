@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4186e09c、operator_delete、FUN_418c01d4，操作全局量 PTR_FUN_418ceac0_1_41a29a10，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418ceac0
 // 地址：0x418ceac0
 // 组件：libQt5Widgets.so.5.3.2

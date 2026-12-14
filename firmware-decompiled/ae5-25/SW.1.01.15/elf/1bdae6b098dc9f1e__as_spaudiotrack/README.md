@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 100 · 未确认 41 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 100 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/as_spaudiotrack`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11eac](functions/0x11eac.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11edc](functions/0x11edc.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11f00](functions/0x11f00.c) 直接返回，伪代码中未见其他操作。
+- [0x11fac](functions/0x11fac.c) 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012a04，操作全局量 PTR\_FUN\_00011fac\_1\_00027da0，读写参数对象字段，返回处理结果。
+- [0x11fe0](functions/0x11fe0.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_000142e8、fwrite、fprintf、error，使用字符串 "syncWord"，并访问全局量 DAT\_00014b74，根据条件分支处理。
 
 ## 调用线索
 
-[0x10de4](functions/0x10de4.c) → [0x11edc](functions/0x11edc.c) · [0x11f50](functions/0x11f50.c) → [0x11f00](functions/0x11f00.c) · [0x11fac](functions/0x11fac.c) → [0x12a04](functions/0x12a04.c) · [0x11fcc](functions/0x11fcc.c) → [0x11fac](functions/0x11fac.c) · [0x11fe0](functions/0x11fe0.c) → [0x142e8](functions/0x142e8.c)
+[0x11fac](functions/0x11fac.c) → [0x12a04](functions/0x12a04.c) · [0x11fe0](functions/0x11fe0.c) → [0x142e8](functions/0x142e8.c) · [0x10de4](functions/0x10de4.c) → [0x11edc](functions/0x11edc.c) · [0x11f50](functions/0x11f50.c) → [0x11f00](functions/0x11f00.c) · [0x11fcc](functions/0x11fcc.c) → [0x11fac](functions/0x11fac.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

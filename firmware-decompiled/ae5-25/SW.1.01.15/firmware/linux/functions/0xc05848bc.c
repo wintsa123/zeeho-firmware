@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node、klist_next 的调用。
+// 功能：遍历总线上所有驱动：从可选起始驱动的后继开始逐一调用回调，返回首个非 0 结果或 0。
 // 名称：bus_for_each_drv
 // 地址：0xc05848bc
 // 组件：Linux

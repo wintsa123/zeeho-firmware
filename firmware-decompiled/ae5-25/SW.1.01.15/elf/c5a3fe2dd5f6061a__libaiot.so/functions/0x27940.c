@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_ssl_free：清理、释放相关资源或注销对象；调用 mbedtls_debug_print_msg、mbedtls_platform_zeroize、mbedtls_free、mbedtls_ssl_transform_free、mbedtls_ssl_handshake_free，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_free
 // 地址：0x27940
 // 组件：libaiot.so

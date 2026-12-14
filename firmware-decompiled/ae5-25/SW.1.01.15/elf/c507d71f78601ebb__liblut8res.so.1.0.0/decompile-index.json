@@ -9,7 +9,7 @@
     "external": 31,
     "entries": 90,
     "functions": 59,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -456,9 +456,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::RefCount::deref",
       "relative_path": "functions/0x41031400.c",
-      "sha256": "5f24a6ba539a8bb812e50ef7a29ae45435b611b208031e021af34cb64a850616",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6e57e212269d1da3f2864425c20159093a7dffc928aa57ff7a926c2e419ea7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QtPrivate::RefCount::deref；先判 *(int*)this == 0 与 == -1，再在 ExclusiveAccess/hasExclusiveAccess 循环中读 iVar2 并写 *(int*)this = iVar2 - 1，返回 (iVar2-1 != 0)；与 0x4103162c 释放旧 QVector 数据时的调用一致。"
     },
     {
       "address": "0x4103142a",
@@ -497,9 +498,10 @@
       "mode": "Thumb",
       "qualified_name": "QTypedArrayData<unsigned_int>::allocate",
       "relative_path": "functions/0x410314ac.c",
-      "sha256": "756c867fa8b57349dbf7415251e031f35a44a3613369a04b3e0178a8243b995c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbb3909a942f21f6cbdcfdf00bd141f66b5d257ed7870f3886ca3246742fed96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号为 QTypedArrayData<unsigned int>::allocate(undefined4 param_1,undefined4 param_2)；函数体仅 (*(code *)&LAB_410312c0)(4,4,param_1,param_2)；被 QVector<unsigned int>::reallocData 与 packImage 的调色板构造调用。"
     },
     {
       "address": "0x410314b8",
@@ -538,9 +540,10 @@
       "mode": "Thumb",
       "qualified_name": "QVector<unsigned_int>::reallocData",
       "relative_path": "functions/0x4103154c.c",
-      "sha256": "724518cd5a90dcbdc2f98a96922dd023affb892156cc8e7cfee1f741e76c2335",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3dee3ef62dc2de4fe1b60421be47d92f1eec7458b29ad57fc06fc39c6f1672ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QVector<unsigned_int>::reallocData(this,param_1,param_2,param_4)；param_2==0 时 pRVar5=&DAT_82a3e83c；uVar4=*(uint*)(data+8)&0x7fffffff 与 param_2 比较且 *data<2 时走原地 memset/改 size 分支；否则调用 QTypedArrayData<unsigned_int>::allocate、memcpy、memset，并复制 data[0xb]&0x80 位；pRVar5!=*(RefCount**)this 时调 QtPrivate::RefCount::deref 与 QTypedArrayData<unsigned_int>::deallocate。"
     },
     {
       "address": "0x4103162c",
@@ -548,9 +551,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4103162c.c",
-      "sha256": "0989ce073d863f0f3a218957b8de6ab45722e37056582e064ae32ef829888b41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "197c6533f366a36c4d655d685c122ed4821091bd19102b6a5f36b0ea4935a13a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "packImage(uint *param_1,uchar *param_2)；operator_new(0x10) 后 QImage::QImage(pQVar1,param_2,*param_1,param_1[1],3,0,0)；uVar2=param_1[4]，>0 时 QTypedArrayData<unsigned_int>::allocate(uVar2,0)、local_20[1]=uVar2、memset 清空，再 memcpy((char*)(local_20[3]+(int)local_20),param_1+5,uVar2<<2)，QImage::setColorTable(pQVar1,aQStack_1c)。"
     },
     {
       "address": "0x41031710",
@@ -558,9 +562,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41031710.c",
-      "sha256": "d669d990eaf03d632ab7945de8592a62a7ef881b223e4b17aef46e5ebbc1b945",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63db9c74195a0d7a87672d7a3861b7df474ed12eba5f114f27cd6bf6a37058f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "符号 packPixmap(unsigned int*,unsigned char*)；QImage* 结果先由 packImage 得到，再调用 QPixmap::fromImage(param_1,uVar1,0)；反编译里 packImage((uint*)param_2,in_r2) 的实参寄存器映射与 in_r2 未初始化属于 Ghidra 伪影，按返回 QPixmap 及成对的 packImage/fromImage 结构还原。"
     },
     {
       "address": "0x4103172a",
@@ -578,9 +583,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41031798.c",
-      "sha256": "5a3e9baae76f139b76929135ce187c3576413a5e5e500b98c78cc7450db968d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc00ff0c75a745d4aa0dfc500f8722d73603913c12b0a59c854e40ac70d569f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "packNoPLTEImage(uint*,uchar*)；局部 QMessageLogger 字段为行号 0x1b、文件 “src/lut8proc.cpp”、函数签名 “QImage* packNoPLTEImage(unsigned int*, unsigned char*)”；QDebug 依次输出 “!!!!pic width  height”、*param_1、“  ”、param_1[1]；随后 operator_new(0x10) 并 QImage::QImage(pQVar2,param_2,*param_1,param_1[1],6,0,0)。"
     },
     {
       "address": "0x41031834",
@@ -588,9 +594,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x41031834.c",
-      "sha256": "dcc85c8c8c983ba5b793c99bbaadda5ddc1ea3f09bf7599943525637dda3d45e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ec8a00adade37d0ed09a2d9beef7a3890b1521fb63413eb9af288807b1d19e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "packNoPLTEPixmap(uint*,uchar*)；先调用 packNoPLTEImage，再 QPixmap::fromImage(param_1,uVar1,0) 并返回 param_1；与 0x41031710 的 packImage/packPixmap 成对结构一致。"
     },
     {
       "address": "0x41031850",

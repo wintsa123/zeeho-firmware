@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的检查路径（i2c_check_mux_children），调用 device_for_each_child、__i2c_check_addr_busy_part_0。
+// 功能：递归检查 I2C mux 子设备地址冲突：对适配器类型设备遍历其子节点检查地址，对 client 类型设备直接执行地址占用比较，冲突时返回错误。
 // 名称：i2c_check_mux_children
 // 地址：0xc05ebe50
 // 组件：Linux

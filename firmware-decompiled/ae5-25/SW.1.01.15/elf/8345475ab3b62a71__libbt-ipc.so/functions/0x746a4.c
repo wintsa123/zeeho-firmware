@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：长特征值读取包装：取特征结构偏移 +2 的值句柄，转调共享长读实现 LAB_0002e420。
 // 名称：gatt_client_read_long_value_of_characteristic
 // 地址：0x746a4
 // 组件：libbt-ipc.so

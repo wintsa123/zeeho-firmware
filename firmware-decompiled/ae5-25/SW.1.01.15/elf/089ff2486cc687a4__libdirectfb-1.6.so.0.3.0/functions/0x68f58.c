@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、direct_messages_warn、IDirectFBSurface_Window_Construct，使用字符串 "IDirectFBWindow_GetSurface"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00068f58
 // 地址：0x68f58
 // 组件：libdirectfb-1.6.so.0.3.0

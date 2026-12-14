@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、strlen 的调用。
+// 功能：把一条调试文本写入 HID debug 循环 fifo，并在关中断保护下唤醒等待读者。
 // 名称：hid_debug_event
 // 地址：0xc060bf94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：在 GATT 客户端空闲且状态为 3 时复位状态，重新触发 FUN_00072108 的 MTU 协商/请求流程。
 // 名称：gatt_client_send_mtu_negotiation
 // 地址：0x75064
 // 组件：libbt-ipc.so

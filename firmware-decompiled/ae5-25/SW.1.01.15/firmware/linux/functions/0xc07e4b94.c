@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sort 的调用。
+// 功能：初始化跳转标签：持锁对 jump_entry 表按地址排序，并用 arch_jump_label_transform_static 进行静态指令变换。
 // 名称：jump_label_init
 // 地址：0xc07e4b94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemFromArray、tolower 的调用。
+// 功能：从 cJSON 对象中按不区分大小写的键名摘除子项并返回该节点。
 // 名称：cJSON_DetachItemFromObject
 // 地址：0x439ac
 // 组件：libbt-ipc.so

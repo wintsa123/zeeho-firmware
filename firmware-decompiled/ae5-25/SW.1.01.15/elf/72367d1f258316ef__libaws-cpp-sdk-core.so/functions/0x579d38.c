@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00578906。
+// 功能：检查单个反向索引是否有效：backpointers 未启用时返回真，否则要求索引小于长度且在数组中可取到指针
 // 名称：aws_priority_queue_backpointer_index_valid
 // 地址：0x579d38
 // 组件：libaws-cpp-sdk-core.so

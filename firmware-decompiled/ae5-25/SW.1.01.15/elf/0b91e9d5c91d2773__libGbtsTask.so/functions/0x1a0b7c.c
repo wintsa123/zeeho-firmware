@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_hci_read_remote_version 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 dm_hci_read_remote_version、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001a0b7c
 // 地址：0x1a0b7c
 // 组件：libGbtsTask.so

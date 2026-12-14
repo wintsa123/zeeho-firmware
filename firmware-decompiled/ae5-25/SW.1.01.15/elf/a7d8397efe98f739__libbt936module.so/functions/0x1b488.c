@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：复位蓝牙模块：DFU 期间拒绝，否则发送复位 AT 命令。
 // 名称：BluetoothReset
 // 地址：0x1b488
 // 组件：libbt936module.so

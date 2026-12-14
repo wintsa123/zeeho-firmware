@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、RAND_priv_bytes 的调用。
+// 功能：实现 RAND_write_file：设置、写入或发送数据；调用 __xstat、RAND_priv_bytes、open、fdopen、fopen64，使用字符串 "wb"，根据条件分支处理，返回处理结果。
 // 名称：RAND_write_file
 // 地址：0x134024
 // 组件：libcrypto.so.1.1

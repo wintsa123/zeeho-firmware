@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、is_hfp_other_call_by_connection 的调用。
+// 功能：实现 hfp_auto_answer：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、is_hfp_other_call_by_connection、CsrSchedTimerCancel，使用字符串 "hf not init,cancle auto answer"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hfp_auto_answer
 // 地址：0x12781c
 // 组件：libGbtsTask.so

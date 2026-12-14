@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、sock_release 的调用。
+// 功能：实现 nl80211_set_wowlan：设置、写入或发送数据；调用 kfree、sock_release、nla_parse、__kmalloc、memcpy，操作全局量 LAB_000201a0、DAT_0002df04，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_set_wowlan
 // 地址：0x1fc54
 // 组件：cfg80211.ko

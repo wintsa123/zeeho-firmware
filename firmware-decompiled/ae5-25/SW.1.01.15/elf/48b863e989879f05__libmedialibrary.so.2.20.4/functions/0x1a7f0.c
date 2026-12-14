@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、MediaCollectionGroupImpl::MediaCollectionGroupImpl 的调用。
+// 功能：实现 selectMediaItemCollection：中止执行流程或报告断言失败；调用 media_library::MediaLibDBImpl::selectMediaItemCollection、operator_new、iAP2MediaItemGroupImpl::iAP2MediaItemGroupImpl、MediaCollectionGroupImpl::MediaCollectionGroupImpl、db_scan，使用字符串 "mediaLibraryDB"，并访问全局量 LAB_0…
 // 名称：selectMediaItemCollection
 // 地址：0x1a7f0
 // 组件：libmedialibrary.so.2.20.4

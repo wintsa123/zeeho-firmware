@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __chk_fail、_IO_sgetn 的调用。
+// 功能：实现 __fread_unlocked_chk：处理相关业务逻辑；调用 FUN_41e2ee08、__chk_fail、_IO_sgetn，根据条件分支处理，返回处理结果。
 // 名称：__fread_unlocked_chk
 // 地址：0x41e11c80
 // 组件：libc-2.30.so

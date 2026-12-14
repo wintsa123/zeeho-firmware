@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、CARRY4 的调用。
+// 功能：初始化IPv6 UDP校验和：检查skb校验状态，必要时用IPv6伪首部计算并设置ip_summed/CHECKSUM_COMPLETE，校验失败返回错误。
 // 名称：udp6_csum_init
 // 地址：0xc06bea1c
 // 组件：Linux

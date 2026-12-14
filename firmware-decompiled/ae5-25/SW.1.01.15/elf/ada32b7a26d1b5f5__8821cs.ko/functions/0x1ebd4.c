@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 rtw_get_dft_phy_cap：查询、读取或获取所需数据；调用 printk、seq_printf、rtw_ht_use_default_setting、rtw_vht_use_default_setting、rtw_dump_dft_phy_cap，使用字符串 "%s%sRTW: ======== PHY CAP protocol ========…"，根据条件分支处理。
 // 名称：rtw_get_dft_phy_cap
 // 地址：0x1ebd4
 // 组件：8821cs.ko

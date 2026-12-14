@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算提供器指针 vector 扩容长度：_M_check_len 比较 size+n 与容量上限，溢出时抛长度异常。
 // 名称：_M_check_len
 // 地址：0x3f04e6
 // 组件：libaws-cpp-sdk-core.so

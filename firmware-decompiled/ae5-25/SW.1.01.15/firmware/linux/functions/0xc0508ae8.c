@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ahash_save_req、ahash_def_finup_finish1 的调用。
+// 功能：默认 ahash finup 实现：先保存请求，调用底层 finup 回调，处理异步重试并在完成后恢复请求。
 // 名称：ahash_def_finup
 // 地址：0xc0508ae8
 // 组件：Linux

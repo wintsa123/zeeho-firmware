@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：决定 sdev sysfs 属性是否可见，根据 host 能力与属性掩码返回权限或 0。
 // 名称：scsi_sdev_attr_is_visible
 // 地址：0xc059cfac
 // 组件：Linux

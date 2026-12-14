@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_full_name、simple_xattr_get 的调用。
+// 功能：shmem xattr 读取：取完整属性名后调用 simple_xattr_get 查询。
 // 名称：shmem_xattr_handler_get
 // 地址：0xc0470fb4
 // 组件：Linux

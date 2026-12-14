@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::InsertEventHeader 的调用。
+// 功能：实现 InsertMessageEventHeader：输出日志或调试信息；调用 Aws::Utils::Event::EventStreamHandler::InsertMessageEventHeader、Message::InsertEventHeader，读写参数对象字段，返回处理结果。
 // 名称：InsertMessageEventHeader
 // 地址：0x2b6ac4
 // 组件：libaws-cpp-sdk-s3.so

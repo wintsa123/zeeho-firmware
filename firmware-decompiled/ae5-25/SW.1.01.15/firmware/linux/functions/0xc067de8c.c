@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rt_fibinfo_free 的调用。
+// 功能：fib_info的RCU释放回调：遍历每个fib_nh释放dst/neigh等引用，释放per-cpu统计与rfib，最后kfree整个fib_info。
 // 名称：free_fib_info_rcu
 // 地址：0xc067de8c
 // 组件：Linux

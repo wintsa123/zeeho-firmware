@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000494d0、FUN_000337a0、FUN_00047ba8、FUN_000483f8、FUN_0004a338，使用字符串 "nl80211: Skip disabling of Probe Request repo…"，并访问全局量 DAT_0009da8e，根据条件分支处理。
 // 名称：FUN_0004a518
 // 地址：0x4a518
 // 组件：hostapd

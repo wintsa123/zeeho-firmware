@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：kTLS 接收路径：从套接字读取完整 TLS 记录并解封装到接收 stuffer，处理控制消息；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053d5ac
 // 地址：0x53d5ac
 // 组件：libaws-cpp-sdk-core.so

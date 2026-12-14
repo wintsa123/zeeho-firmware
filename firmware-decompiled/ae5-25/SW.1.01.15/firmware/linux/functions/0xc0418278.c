@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmiocpy 的调用。
+// 功能：带超时的同步 IPC 调用：与 IPC_FunctionCall 流程相同，但使用毫秒超时（最小 7000ms）等待响应
 // 名称：IPC_FunctionCall_timeout
 // 地址：0xc0418278
 // 组件：Linux

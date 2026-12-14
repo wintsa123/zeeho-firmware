@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、buffer_io_error 的调用。
+// 功能：异步写缓冲完成回调：断言 BH_Async_Write 已置位；出错时报告 ", lost async page write"、给对应 inode 置 I_DIRTY 位、置 bh 写错误位并清除 uptodate、置页 PG_error；成功则置 uptodate；清除 BH_Async_Write(位 9，掩码 0xfffffeff)后 unlock_buffer；遍历页 buffer 环确认其余缓冲状态，最终在最后一个上调用 end_page_writeback 结束页写回。
 // 名称：end_buffer_async_write
 // 地址：0xc04afbe0
 // 组件：Linux

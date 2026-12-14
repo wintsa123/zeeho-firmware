@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：调用 rename 将旧路径搬迁到新路径并记录失败时的 errno，返回 rename 是否成功。
 // 名称：RelocateFileOrDirectory
 // 地址：0x38b798
 // 组件：libaws-cpp-sdk-core.so

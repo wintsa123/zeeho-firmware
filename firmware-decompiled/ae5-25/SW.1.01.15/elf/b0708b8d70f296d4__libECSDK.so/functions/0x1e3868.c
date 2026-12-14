@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509_NAME、EVP_sha1 的调用。
+// 功能：实现 X509_NAME_hash：处理相关业务逻辑；调用 i2d_X509_NAME、EVP_sha1、EVP_Digest，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_hash
 // 地址：0x1e3868
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0021eaec、FUN_0021dd0e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0021eaec、FUN_0021dd0e、FUN_0021fed4、FUN_0021e538，操作全局量 LAB_0021dc6c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0021dc28
 // 地址：0x21dc28
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 dfb_input_device_at：处理相关业务逻辑；操作全局量 DAT_000c0c54，包含循环遍历。
 // 名称：dfb_input_device_at
 // 地址：0x502e4
 // 组件：libdirectfb-1.6.so.0.3.0

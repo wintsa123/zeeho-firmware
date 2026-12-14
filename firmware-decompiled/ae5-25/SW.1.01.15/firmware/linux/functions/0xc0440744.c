@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_irq_type），调用 __irq_get_desc_lock、__irq_set_trigger、__irq_put_desc_unlock。
+// 功能：持锁设置 IRQ 的触发方式（电平/边沿及极性），内部调用 __irq_set_trigger 完成硬件配置
 // 名称：irq_set_irq_type
 // 地址：0xc0440744
 // 组件：Linux

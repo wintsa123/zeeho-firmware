@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __proc_create、strlen 的调用。
+// 功能：创建 /proc 符号链接条目：__proc_create 分配 pde（模式 0xa1ff = S_IFLNK|0777），保存链接目标长度并 __kmalloc 复制参数字符串到 pde->data，设置 link inode_operations（DAT_c06d4280），调用 proc_register 注册；分配或注册失败时 kfree 已分配内存并返回 0。
 // 名称：proc_symlink
 // 地址：0xc04c6f04
 // 组件：Linux

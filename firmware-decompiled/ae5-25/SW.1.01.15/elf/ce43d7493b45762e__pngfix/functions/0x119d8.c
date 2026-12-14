@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getc、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getc、__errno_location、ferror、feof、FUN_00011920，使用字符串 "file read"，并访问全局量 LAB_00011a24，根据条件分支处理。
 // 名称：FUN_000119d8
 // 地址：0x119d8
 // 组件：pngfix

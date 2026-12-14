@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_bad_alloc 的调用。
+// 功能：deque 尾插共享事件时扩容节点块和页指针数组，并复制 shared_ptr。
 // 名称：_M_push_back_aux<std::shared_ptr<AEvent>const&>
 // 地址：0x4018c
 // 组件：libECSDKFramework.so

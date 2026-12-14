@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__packet_get_status 的调用。
+// 功能：按帧序号定位TPACKET环形缓冲帧：计算块号与帧偏移并调用__packet_get_status。
 // 名称：packet_lookup_frame
 // 地址：0xc06c0d30
 // 组件：Linux

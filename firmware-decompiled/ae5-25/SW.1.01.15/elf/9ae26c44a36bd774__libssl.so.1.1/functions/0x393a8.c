@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、ERR_put_error 的调用。
+// 功能：实现 SSL_CTX_use_serverinfo_file：处理相关业务逻辑；调用 builtin_strncpy、ERR_put_error、BIO_s_file、BIO_new、BIO_ctrl，使用字符串 "SERVERINFO FOR"，并访问全局量 LAB_00039608，根据条件分支处理。
 // 名称：SSL_CTX_use_serverinfo_file
 // 地址：0x393a8
 // 组件：libssl.so.1.1

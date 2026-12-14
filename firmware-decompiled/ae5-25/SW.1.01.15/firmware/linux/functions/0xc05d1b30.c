@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、composite_disconnect 的调用。
+// 功能：configfs 复合设备 disconnect 回调：composite_dev 有效时调用 composite_disconnect 执行断开流程。
 // 名称：configfs_composite_disconnect
 // 地址：0xc05d1b30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_SESSION_up_ref、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 SSL_CTX_add_session：设置、写入或发送数据；调用 SSL_SESSION_up_ref、CRYPTO_THREAD_write_lock、OPENSSL_LH_insert、OPENSSL_LH_retrieve、SSL_SESSION_free，操作全局量 LAB_00039ffc、LAB_00039fac，根据条件分支处理，包含循环遍历。
 // 名称：SSL_CTX_add_session
 // 地址：0x39f7c
 // 组件：libssl.so.1.1

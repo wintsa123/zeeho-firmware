@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 URI::GetURIString_abi_cxx11_ 的调用。
+// 功能：委托 URI::GetURIString 生成请求 URL 字符串并返回
 // 名称：GetURIString[abi:cxx11]
 // 地址：0x331c7e
 // 组件：libaws-cpp-sdk-core.so

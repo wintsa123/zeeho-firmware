@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_array、plist_new_string 的调用。
+// 功能：实现 device_link_service_disconnect：清理、释放相关资源或注销对象；调用 plist_new_array、plist_new_string、plist_array_append_item、property_list_service_send_binary_plist、plist_free，使用字符串 "DLMessageDisconnect"，根据条件分支处理，返回处理结果。
 // 名称：device_link_service_disconnect
 // 地址：0x1cca0
 // 组件：libimobiledevice.so

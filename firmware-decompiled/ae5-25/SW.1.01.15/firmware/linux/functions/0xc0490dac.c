@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_want_write、inode_permission 的调用。
+// 功能：按路径截断文件 vfs_truncate：仅允许普通文件，mnt_want_write、inode_permission 检查、break_lease，inode 锁内调用 do_truncate
 // 名称：vfs_truncate
 // 地址：0xc0490dac
 // 组件：Linux

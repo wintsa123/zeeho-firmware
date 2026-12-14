@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmioset 的调用。
+// 功能：把经典 BPF 指令转换为 eBPF 指令：分配并清零扩展程序空间，逐条转换 opcode/jt/jf/k，处理 ancillary load、扩展指令和 scratch 内存，调用 bpf_user_rnd_init_once，返回新指令数或错误码。
 // 名称：bpf_convert_filter
 // 地址：0xc0636c44
 // 组件：Linux

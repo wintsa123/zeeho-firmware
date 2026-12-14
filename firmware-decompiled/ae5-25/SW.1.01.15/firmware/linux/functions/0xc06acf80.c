@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、CARRY4 的调用。
+// 功能：发送单个 UDPv6 数据报：按校验和设置计算伪头校验和，填充 UDP 头并调用 ip6_send_skb。
 // 名称：udp_v6_send_skb
 // 地址：0xc06acf80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、uuid_add_bluetooth_prefix 的调用。
+// 功能：解析 GATT 特征列表响应：逐项读取声明句柄、属性、值句柄和 UUID，按当前过滤 UUID 匹配并保存，匹配项调用 FUN_00071de4 上报。
 // 名称：FUN_00071e7c
 // 地址：0x71e7c
 // 组件：libbt-ipc.so

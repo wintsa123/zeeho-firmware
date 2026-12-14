@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、InstructionSynchronizationBarrier 的调用。
+// 功能：D-cache 层级清理公共循环：按 CLIDR 选中的 level 逐个执行 set/way 清理并递增 level
 // 名称：flush_levels
 // 地址：0xc041485a
 // 组件：Linux

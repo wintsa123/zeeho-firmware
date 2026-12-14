@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、freeaddrinfo 的调用。
+// 功能：实现 getaddrinfo：中止执行流程或报告断言失败；调用 FUN_41e1a344、strtoul、FUN_41e1a888、FUN_41df7eac、free，使用字符串 "IN6_IS_ADDR_V4MAPPED (sin6->sin6_addr.s6_addr…"，并访问全局量 LAB_41df91b0，根据条件分支处理。
 // 名称：getaddrinfo
 // 地址：0x41df8ef0
 // 组件：libc-2.30.so

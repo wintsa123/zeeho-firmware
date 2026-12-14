@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_NcmTestForm::setupUi：构建 NCM 测试界面，1024x600，背景 06_bg.png、返回按钮、4 个 QGroupBox、9 个 SpLockButton（accessory 按钮样式，带 down 态图）、1 个 SpMaskBackground、1 个 QTextBrowser 日志框、1 个标签和弹簧，设置分组边框/透明日志框样式表与字体，末尾 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x9dc4c
 // 组件：libsetupviews.so.1.0.0

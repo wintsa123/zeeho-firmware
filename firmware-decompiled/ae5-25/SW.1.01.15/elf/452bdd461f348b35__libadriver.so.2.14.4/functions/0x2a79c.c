@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、read 的调用。
+// 功能：实现 AudioFile_Read：查询、读取或获取所需数据；调用 audioPrint、read、__errno_location、strerror、handle，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：AudioFile_Read
 // 地址：0x2a79c
 // 组件：libadriver.so.2.14.4

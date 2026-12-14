@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CallInfo::UpOperatorRelease：仅输出调试日志（CallInfo::UpOperatorRelease），无其它行为。
 // 名称：UpOperatorRelease
 // 地址：0x124774
 // 组件：libdashclustoractivity.so

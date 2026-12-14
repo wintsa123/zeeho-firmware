@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_ProcessVad 的调用。
+// 功能：把远端的短时 AGC VAD 处理结果加入数字 AGC 状态。
 // 名称：WebRtcAgc_AddFarendToDigital
 // 地址：0x85590
 // 组件：libbt-ipc.so

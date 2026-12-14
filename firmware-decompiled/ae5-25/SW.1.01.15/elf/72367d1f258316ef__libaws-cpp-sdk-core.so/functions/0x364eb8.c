@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：将 unsigned char* 迭代器转换为普通/移动迭代器所需的基础类型，对裸指针直接返回自身。
 // 名称：__miter_base<unsigned_char*>
 // 地址：0x364eb8
 // 组件：libaws-cpp-sdk-core.so

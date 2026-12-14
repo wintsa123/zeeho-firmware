@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：发送 RST_STREAM 并关闭已保留的流：创建带 stream id 与错误码的 RST_STREAM 帧并入出站队列，成功后将流记入关闭缓存（状态 3）；帧创建失败记录错误并返回 -1
 // 名称：aws_h2_connection_send_rst_and_close_reserved_stream
 // 地址：0x4379dc
 // 组件：libaws-cpp-sdk-core.so

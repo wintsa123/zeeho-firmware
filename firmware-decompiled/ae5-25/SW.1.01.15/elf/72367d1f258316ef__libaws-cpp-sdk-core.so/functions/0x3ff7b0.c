@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::tellg、std::istream::seekg 的调用。
+// 功能：获取流长度：保存当前 tellg 位置，seekg 到末尾得到长度，再恢复原位置；失败时捕获异常并报错。
 // 名称：GetLengthImpl
 // 地址：0x3ff7b0
 // 组件：libaws-cpp-sdk-core.so

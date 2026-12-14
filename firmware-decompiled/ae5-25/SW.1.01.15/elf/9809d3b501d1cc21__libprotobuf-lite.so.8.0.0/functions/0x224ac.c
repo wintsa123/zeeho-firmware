@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 Refresh：处理相关业务逻辑；调用 google::protobuf::io::CodedInputStream::Refresh、internal::LogMessage::LogMessage、limit、CodedInputStream::SetTotalBytesLimit、internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/io/coded_stream.cc"，根据条件分支处理，包含循环遍历。
 // 名称：Refresh
 // 地址：0x224ac
 // 组件：libprotobuf-lite.so.8.0.0

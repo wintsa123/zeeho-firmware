@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的初始化路径（input_mt_init_slots），调用 __kmalloc、input_set_abs_params、copy_abs。
+// 功能：初始化 MT 槽位：按槽位数分配并清零数组，设置 ABS_MT_SLOT 与 ABS_MT_TRACKING_ID 轴范围，按 flags 配置指针模拟所需能力位与距离矩阵。
 // 名称：input_mt_init_slots
 // 地址：0xc05e7338
 // 组件：Linux

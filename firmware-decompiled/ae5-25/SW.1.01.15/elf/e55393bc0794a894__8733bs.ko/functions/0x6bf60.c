@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_dev_remove 的调用。
+// 功能：实现 rtw_dev_shutdown：清理、释放相关资源或注销对象；调用 printk、rtw_dev_remove，使用字符串 "%s%sRTW: ==> %s ! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dev_shutdown
 // 地址：0x6bf60
 // 组件：8733bs.ko

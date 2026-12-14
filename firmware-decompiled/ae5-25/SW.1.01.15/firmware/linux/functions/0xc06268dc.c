@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：信息级别设备日志封装：以 KERN_INFO 级别调用 __netdev_printk 输出设备常规信息。
 // 名称：netdev_info
 // 地址：0xc06268dc
 // 组件：Linux

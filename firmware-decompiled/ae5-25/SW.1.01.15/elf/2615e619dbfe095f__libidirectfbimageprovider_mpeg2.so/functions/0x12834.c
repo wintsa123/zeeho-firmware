@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_next_start_code、MPEG2_Show_Bits 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 MPEG2_next_start_code、MPEG2_Show_Bits、MPEG2_Flush_Buffer32、MPEG2_Get_Bits、MPEG2_marker_bit，使用字符串 "sequence_extension"，并访问全局量 DAT_000163f0，按多分支选择处理路径。
 // 名称：FUN_00012834
 // 地址：0x12834
 // 组件：libidirectfbimageprovider_mpeg2.so

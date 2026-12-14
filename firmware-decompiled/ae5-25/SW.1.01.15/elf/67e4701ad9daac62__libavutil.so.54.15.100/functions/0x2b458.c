@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 av_get_pix_fmt_loss：查询、读取或获取所需数据；调用 FUN_0002a8d4，根据条件分支处理，返回处理结果。
 // 名称：av_get_pix_fmt_loss
 // 地址：0x2b458
 // 组件：libavutil.so.54.15.100

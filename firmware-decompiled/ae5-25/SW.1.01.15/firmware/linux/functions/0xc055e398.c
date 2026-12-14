@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__put_user_1 的调用。
+// 功能：处理 KDGKBLED/KDSKBLED：查询或设置 VC 键盘 LED 标志字节，更新后调用 setledstate 并调度键盘 tasklet。
 // 名称：vt_do_kdskled
 // 地址：0xc055e398
 // 组件：Linux

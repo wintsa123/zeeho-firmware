@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LYM_Set_BT_Version_CFM、sm_init 的调用。
+// 功能：实现 LYM_ULP_Interrogate_Controller：处理相关业务逻辑；调用 LYM_Set_BT_Version_CFM、sm_init、CsrPmemAlloc、send_to_hci、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：LYM_ULP_Interrogate_Controller
 // 地址：0x262454
 // 组件：libGbtsTask.so

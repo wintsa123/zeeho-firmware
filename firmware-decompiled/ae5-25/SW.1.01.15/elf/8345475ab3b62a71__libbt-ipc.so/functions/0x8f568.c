@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 WebRtcSpl_Resample16khzTo22khz。
+// 功能：对两组 9 抽头样本做定点 FIR 乘加，右移 15 位并饱和为 16 位输出。
 // 名称：FUN_0008f568
 // 地址：0x8f568
 // 组件：libbt-ipc.so

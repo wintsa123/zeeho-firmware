@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::CZString::CZString、Value::CZString::data 的调用。
+// 功能：ValueIteratorBase::key：把当前节点 key 转为 Json::Value，数组索引构造数值 Value，短字符串用 StaticString 构造，普通字符串用区间构造。
 // 名称：key
 // 地址：0x757dc
 // 组件：libECSDKFramework.so

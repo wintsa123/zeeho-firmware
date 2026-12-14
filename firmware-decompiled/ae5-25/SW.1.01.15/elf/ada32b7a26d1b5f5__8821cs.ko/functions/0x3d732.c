@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ht_mcsset_to_nss、rtw_vht_mcsmap_to_nss 的调用。
+// 功能：实现 rtw_get_sta_tx_nss：查询、读取或获取所需数据；调用 rtw_ht_mcsset_to_nss、rtw_vht_mcsmap_to_nss、printk，使用字符串 "%s%sRTW: %s: %d SS "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_get_sta_tx_nss
 // 地址：0x3d732
 // 组件：8821cs.ko

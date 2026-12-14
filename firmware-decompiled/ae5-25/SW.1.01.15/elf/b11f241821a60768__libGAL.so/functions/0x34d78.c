@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetCurrentThreadID、gcoOS_Print 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 gcoOS_GetCurrentThreadID、pthread_mutex_lock、gcoOS_Print、pthread_mutex_unlock，使用字符串 "ERROR: Not enough trace buffers for threads."，并访问全局量 DAT_0005563c，根据条件分支处理。
 // 名称：FUN_00034d78
 // 地址：0x34d78
 // 组件：libGAL.so

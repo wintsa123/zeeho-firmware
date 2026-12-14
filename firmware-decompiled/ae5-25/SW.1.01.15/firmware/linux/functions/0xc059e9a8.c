@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PDE_DATA、__get_free_pages 的调用。
+// 功能：主机 proc 文件写处理：限制长度（<0xc01），分配页并从用户态拷贝数据，转发给主机模板的 proc_write 回调处理，并释放页缓冲。
 // 名称：proc_scsi_host_write
 // 地址：0xc059e9a8
 // 组件：Linux

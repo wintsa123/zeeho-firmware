@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 char 缓冲区中线性查找指定字符值（如配置文本分隔符），返回首个匹配位置的 char const* 或末尾。
 // 名称：__find_if<char_const*,__gnu_cxx::__ops::_Iter_equals_val<char_const>>
 // 地址：0x3c6634
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：xfrm4 dst垃圾回收：检查路由缓存年龄并在需要时标记过期/释放，返回是否可回收。
 // 名称：xfrm4_garbage_collect
 // 地址：0xc0688d2c
 // 组件：Linux

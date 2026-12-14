@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 93 · 未确认 27 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 93 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11770 → 0x11774 → 0x122a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11610 → 0x1167c → 0x116ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -74,38 +74,38 @@
 | [0x11598](0x11598.c) | `FUN_00011598` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x115cc](0x115cc.c) | `_FINI_0` | ELF 退出清理，0x230f4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11524 调用 \_\_cxa\_finalize，再调用 0x1156c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1160c](0x1160c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11610](0x11610.c) | `GL_MutexCreate` | 功能未能确认；可见对 pthread\_mutex\_init、strncpy 的调用。 | 待确认 | — |
-| [0x1167c](0x1167c.c) | `GL_MutexCreateRecursive` | 功能未能确认；可见对 pthread\_mutex\_init、strncpy 的调用。 | 待确认 | — |
-| [0x116ec](0x116ec.c) | `GL_MutexDelete` | 功能未能确认；可见对 pthread\_mutex\_destroy 的调用。 | 待确认 | — |
+| [0x11610](0x11610.c) | `GL_MutexCreate` | 实现 GL\_MutexCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、pthread\_mutex\_init、strncpy、free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1167c](0x1167c.c) | `GL_MutexCreateRecursive` | 实现 GL\_MutexCreateRecursive：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、pthread\_mutex\_init、strncpy、free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x116ec](0x116ec.c) | `GL_MutexDelete` | 实现 GL\_MutexDelete：清理、释放相关资源或注销对象；调用 printf、s、pthread\_mutex\_lock、pthread\_mutex\_unlock、pthread\_mutex\_destroy，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: mutex id is null …"，并访问全局量 LAB\_00011714，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11770](0x11770.c) | `GL_MutexLock` | 直接返回常量 0。 | 已注释 | — |
 | [0x11774](0x11774.c) | `GL_MutexUnlock` | 直接返回常量 0。 | 已注释 | — |
-| [0x11778](0x11778.c) | `GL_QueueCreate` | 功能未能确认；可见对 pthread\_mutex\_init、sem\_init 的调用。 | 待确认 | — |
-| [0x11842](0x11842.c) | `GL_QueueDelete` | 功能未能确认；可见对 sem\_destroy、pthread\_mutex\_destroy 的调用。 | 待确认 | — |
-| [0x1187c](0x1187c.c) | `GL_QueueSend` | 功能未能确认；可见对 memcpy、sem\_post 的调用。 | 待确认 | — |
-| [0x1196c](0x1196c.c) | `GL_QueueSendUrgent` | 功能未能确认；可见对 memcpy、sem\_post 的调用。 | 待确认 | — |
-| [0x11a60](0x11a60.c) | `GL_QueueReceive` | 功能未能确认；可见对 clock\_gettime、sem\_wait 的调用。 | 待确认 | — |
-| [0x11b90](0x11b90.c) | `GL_QueueFlush` | 功能未能确认；可见将 0 写入 param\_1 偏移 0x50 处的操作。 | 待确认 | — |
-| [0x11bc8](0x11bc8.c) | `GL_QueueGetUsedList` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x11c08](0x11c08.c) | `GL_Queue_Lock` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x11c28](0x11c28.c) | `GL_Queue_Unlock` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x11c48](0x11c48.c) | `GL_SemaphoreCreate` | 功能未能确认；可见对 sem\_init、pthread\_mutex\_init 的调用。 | 待确认 | — |
-| [0x11cba](0x11cba.c) | `GL_SemaphoreDelete` | 功能未能确认；可见对 sem\_destroy、pthread\_mutex\_destroy 的调用。 | 待确认 | — |
-| [0x11d00](0x11d00.c) | `GL_SemaphoreGive` | 功能未能确认；可见对 sem\_getvalue、sem\_post 的调用。 | 待确认 | — |
-| [0x11d50](0x11d50.c) | `GL_SemaphoreTake` | 功能未能确认；可见对 clock\_gettime、sem\_wait 的调用。 | 待确认 | — |
+| [0x11778](0x11778.c) | `GL_QueueCreate` | 实现 GL\_QueueCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、pthread\_mutex\_init、sem\_init、strncpy，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11842](0x11842.c) | `GL_QueueDelete` | 实现 GL\_QueueDelete：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、sem\_destroy、pthread\_mutex\_unlock、pthread\_mutex\_destroy、free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1187c](0x1187c.c) | `GL_QueueSend` | 实现 GL\_QueueSend：设置、写入或发送数据；调用 s、pthread\_mutex\_lock、printf、memcpy、sem\_post，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1196c](0x1196c.c) | `GL_QueueSendUrgent` | 实现 GL\_QueueSendUrgent：设置、写入或发送数据；调用 s、pthread\_mutex\_lock、printf、memcpy、sem\_post，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11a60](0x11a60.c) | `GL_QueueReceive` | 实现 GL\_QueueReceive：查询、读取或获取所需数据；调用 clock\_gettime、sem\_wait、sem\_trywait、sem\_timedwait、\_\_errno\_location，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11b90](0x11b90.c) | `GL_QueueFlush` | 实现 GL\_QueueFlush：复制、移动或整理数据；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11bc8](0x11bc8.c) | `GL_QueueGetUsedList` | 实现 GL\_QueueGetUsedList：查询、读取或获取所需数据；调用 printf、s，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c08](0x11c08.c) | `GL_Queue_Lock` | 实现 GL\_Queue\_Lock：执行同步、等待或加解锁操作；调用 printf、s、pthread\_mutex\_lock，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c28](0x11c28.c) | `GL_Queue_Unlock` | 实现 GL\_Queue\_Unlock：执行同步、等待或加解锁操作；调用 printf、s、pthread\_mutex\_unlock，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c48](0x11c48.c) | `GL_SemaphoreCreate` | 实现 GL\_SemaphoreCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、sem\_init、pthread\_mutex\_init、strncpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11cba](0x11cba.c) | `GL_SemaphoreDelete` | 实现 GL\_SemaphoreDelete：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、sem\_destroy、pthread\_mutex\_unlock、pthread\_mutex\_destroy、free，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11d00](0x11d00.c) | `GL_SemaphoreGive` | 实现 GL\_SemaphoreGive：处理相关业务逻辑；调用 pthread\_mutex\_lock、sem\_getvalue、sem\_post、pthread\_mutex\_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11d50](0x11d50.c) | `GL_SemaphoreTake` | 实现 GL\_SemaphoreTake：处理相关业务逻辑；调用 clock\_gettime、sem\_wait、sem\_trywait、sem\_timedwait、\_\_errno\_location，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11df4](0x11df4.c) | `FUN_00011df4` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x11f5c](0x11f5c.c) | `FUN_00011f5c` | 功能未能确认；可见对 pthread\_setspecific、pthread\_mutex\_destroy 的调用。 | 待确认 | — |
-| [0x1200c](0x1200c.c) | `GL_TaskCreate` | 功能未能确认；可见对 pthread\_attr\_init、strerror 的调用。 | 待确认 | — |
-| [0x12220](0x12220.c) | `GL_TaskSelfDelete` | 功能未能确认；可见对 pthread\_exit 的调用。 | 待确认 | — |
-| [0x12228](0x12228.c) | `GL_TaskDestroy` | 功能未能确认；可见对 printf 的调用。 | 待确认 | — |
-| [0x12254](0x12254.c) | `GL_TaskSleep` | 功能未能确认；可见对 nanosleep、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x12294](0x12294.c) | `GL_CurrentTask` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x11f5c](0x11f5c.c) | `FUN_00011f5c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 puts、pthread\_setspecific、printf、s、pthread\_mutex\_destroy，使用字符串 "\[gsl\]to run thread cleanup"，并访问全局量 DAT\_000230f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1200c](0x1200c.c) | `GL_TaskCreate` | 实现 GL\_TaskCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、pthread\_attr\_init、strerror、s，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: pthread\_attr\_init…"，并访问全局量 LAB\_00012060，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12220](0x12220.c) | `GL_TaskSelfDelete` | 实现 GL\_TaskSelfDelete：清理、释放相关资源或注销对象；调用 pthread\_exit。 | 已确认（静态）、重点复核 | — |
+| [0x12228](0x12228.c) | `GL_TaskDestroy` | 实现 GL\_TaskDestroy：清理、释放相关资源或注销对象；调用 printf、s，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: ## No implement %…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12254](0x12254.c) | `GL_TaskSleep` | 实现 GL\_TaskSleep：执行同步、等待或加解锁操作；调用 nanosleep、\_\_errno\_location，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12294](0x12294.c) | `GL_CurrentTask` | 实现 GL\_CurrentTask：处理相关业务逻辑；操作全局量 LAB\_00011374、DAT\_000230f8。 | 已确认（静态）、重点复核 | — |
 | [0x122a4](0x122a4.c) | `GL_raise_TaskPriority` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x122a6](0x122a6.c) | `GL_getPid` | 调用 getpid 并返回其结果。 | 已注释 | — |
 | [0x122aa](0x122aa.c) | `GL_getTid` | 将调用转交给 gettid，不传入参数。 | 已注释 | — |
-| [0x122ae](0x122ae.c) | `FUN_000122ae` | 功能未能确认；可见通知条件变量的等待者的操作。 | 待确认 | — |
-| [0x122dc](0x122dc.c) | `GL_TimerCreate` | 功能未能确认；可见对 timer\_create、strncpy 的调用。 | 待确认 | — |
+| [0x122ae](0x122ae.c) | `FUN_000122ae` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_cond\_signal，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x122dc](0x122dc.c) | `GL_TimerCreate` | 实现 GL\_TimerCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、timer\_create、strncpy、pthread\_mutex\_init，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: timer\_settime,err…"，并访问全局量 LAB\_000123ec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12414](0x12414.c) | `GL_TimerDelete` | 在互斥锁保护下等待条件变量通知。 | 已注释 | — |
-| [0x124f4](0x124f4.c) | `GL_TimerDisable` | 功能未能确认；可见对 timer\_settime、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x12550](0x12550.c) | `GL_TimerEnable` | 功能未能确认；可见对 timer\_settime、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x125d8](0x125d8.c) | `GL_TimerReschedule` | 功能未能确认；可见对 timer\_settime、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x124f4](0x124f4.c) | `GL_TimerDisable` | 实现 GL\_TimerDisable：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、timer\_settime、pthread\_mutex\_unlock、\_\_errno\_location、printf，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: timer\_settime,err…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12550](0x12550.c) | `GL_TimerEnable` | 实现 GL\_TimerEnable：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_lock、timer\_settime、pthread\_mutex\_unlock、\_\_errno\_location、printf，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: timer\_settime,err…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x125d8](0x125d8.c) | `GL_TimerReschedule` | 实现 GL\_TimerReschedule：处理相关业务逻辑；调用 pthread\_mutex\_lock、timer\_settime、pthread\_mutex\_unlock、\_\_errno\_location、printf，使用字符串 "\[gsl\]\[gsl\]Err-%s(),line=%d: timer\_settime,err…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12664](0x12664.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

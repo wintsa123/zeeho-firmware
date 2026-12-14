@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_check_coex_status、printk 的调用。
+// 功能：实现 phy_iq_calibrate_8821c：处理相关业务逻辑；调用 _iqk_check_coex_status、printk、halrf_iqk_hwtx_check、_iq_calibrate_8821c_init、_phy_iq_calibrate_8821c，使用字符串 "%s%sRTW: [RF] [IQK]fw_ver= 0x%x "，并访问全局量 LAB_0010199e，根据条件分支处理。
 // 名称：phy_iq_calibrate_8821c
 // 地址：0x1018f0
 // 组件：8821cs.ko

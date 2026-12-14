@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdio_free_common_cis、kfree 的调用。
+// 功能：实现 mmc_release_card：清理、释放相关资源或注销对象；调用 sdio_free_common_cis、kfree，读写参数对象字段。
 // 名称：mmc_release_card
 // 地址：0x122e8
 // 组件：mmc_core.ko

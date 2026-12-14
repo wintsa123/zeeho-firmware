@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLibrary、resolve 的调用。
+// 功能：实现 resolve：解析输入并执行相应处理流程；调用 QLibrary::resolve、QLibrary，返回处理结果。
 // 名称：resolve
 // 地址：0x415969a8
 // 组件：libQt5Core.so.5.3.2

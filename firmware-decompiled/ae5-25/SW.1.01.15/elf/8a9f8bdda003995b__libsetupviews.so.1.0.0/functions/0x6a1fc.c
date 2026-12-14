@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupViewImpl::switchToHome：比较传入名称是否为 "carplay"，以 ActivityManager 的虚拟接口切换到对应首页（carplay 传 1，其余传 0）。
 // 名称：switchToHome
 // 地址：0x6a1fc
 // 组件：libsetupviews.so.1.0.0

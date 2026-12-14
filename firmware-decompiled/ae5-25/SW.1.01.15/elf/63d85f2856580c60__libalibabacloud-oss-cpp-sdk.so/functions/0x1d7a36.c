@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 operator-：处理相关业务逻辑；调用 __gnu_cxx::TEMPNAMEPLACEHOLDERVALUE、base。
 // 名称：operator-
 // 地址：0x1d7a36
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询当前是否正在蓝牙发现流程中，返回布尔值。
 // 名称：BTIMPL_IsDiscovering
 // 地址：0x3ac94
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、log_uart 的调用。
+// 功能：实现 driver_CsrUartDrvTx：处理相关业务逻辑；调用 driver_get_module、log_uart、driver_get_log_level、fprintf、write，使用字符串 "[GOC-E] %s%s"，并访问全局量 DAT_0013131c，根据条件分支处理。
 // 名称：driver_CsrUartDrvTx
 // 地址：0x28090
 // 组件：libGbtsDriver.so

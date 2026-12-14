@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、ERR_put_error 的调用。
+// 功能：实现 ec_GFp_simple_point_get_affine_coordinates：查询、读取或获取所需数据；调用 EC_POINT_is_at_infinity、ERR_put_error、BN_CTX_new、BN_CTX_start、BN_CTX_get，使用字符串 "ecp_smpl.c"，并访问全局量 LAB_00232af4，根据条件分支处理。
 // 名称：ec_GFp_simple_point_get_affine_coordinates
 // 地址：0x232a40
 // 组件：libECSDK.so

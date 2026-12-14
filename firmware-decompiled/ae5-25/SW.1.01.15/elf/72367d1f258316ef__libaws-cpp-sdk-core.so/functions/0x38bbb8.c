@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr 的调用。
+// 功能：构造并返回 Aws::FileSystem::PosixDirectory（以目录路径和前缀参数 MakeUnique）。
 // 名称：OpenDirectory
 // 地址：0x38bbb8
 // 组件：libaws-cpp-sdk-core.so

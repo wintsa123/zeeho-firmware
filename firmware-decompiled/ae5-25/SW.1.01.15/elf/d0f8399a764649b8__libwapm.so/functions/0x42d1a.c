@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fgets 的调用。
+// 功能：实现 GetNumCores：查询、读取或获取所需数据；调用 webrtc::CpuLinux::GetNumCores、fopen、fgets、__isoc99_sscanf、strncmp，使用字符串 "/proc/stat"，并访问全局量 DAT_00049417，根据条件分支处理。
 // 名称：GetNumCores
 // 地址：0x42d1a
 // 组件：libwapm.so

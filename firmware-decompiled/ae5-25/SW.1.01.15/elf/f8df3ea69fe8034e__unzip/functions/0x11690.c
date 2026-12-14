@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、memcpy、FUN_000243e4、COPYRIGHT_CLEAN、SYMLINKS，使用字符串 "UnZip %d.%d%d%s of %s, by Info-ZIP. Maintain…"，并访问全局量 DAT_000d2aec，根据条件分支处理。
 // 名称：FUN_00011690
 // 地址：0x11690
 // 组件：unzip

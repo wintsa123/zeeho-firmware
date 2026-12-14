@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rw_copy_check_uvector、kfree 的调用。
+// 功能：从用户空间导入 I/O 向量：用 rw_copy_check_uvector 校验并复制 iovec（超过内联容量时分配内存），初始化 iov_iter 并返回实际向量数，失败时 kfree 已分配数组。
 // 名称：import_iovec
 // 地址：0xc053b07c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码器 HEADERS 开始：校验 HEADERS 在当前状态可接收，记录接收起始时间；校验失败时按 h2 错误重置流
 // 名称：aws_h2_stream_on_decoder_headers_begin
 // 地址：0x442644
 // 组件：libaws-cpp-sdk-core.so

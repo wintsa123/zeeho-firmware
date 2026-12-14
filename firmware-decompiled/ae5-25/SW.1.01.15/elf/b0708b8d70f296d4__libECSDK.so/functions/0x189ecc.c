@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__、SavedPosMap 的调用。
+// 功能：实现 CopySavedPosMaps：复制、移动或整理数据；调用 ECSDK_MARKUP::SavedPosMapArray::CopySavedPosMaps、operator_delete__、SavedPosMap::~SavedPosMap、operator_delete、GetMap，操作全局量 LAB_00189f06、LAB_0018a018，根据条件分支处理，包含循环遍历。
 // 名称：CopySavedPosMaps
 // 地址：0x189ecc
 // 组件：libECSDK.so

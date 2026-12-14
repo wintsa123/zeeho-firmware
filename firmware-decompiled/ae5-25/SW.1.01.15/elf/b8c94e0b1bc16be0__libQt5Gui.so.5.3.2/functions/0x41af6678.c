@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41af53a2、FUN_41af537c、FUN_41af791c、FUN_41af78a6、memset，操作全局量 LAB_41af66f4、DAT_41bc8e60，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41af6678
 // 地址：0x41af6678
 // 组件：libQt5Gui.so.5.3.2

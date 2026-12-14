@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：实现 usbmuxd_save_pair_record：设置、写入或发送数据；调用 FUN_00011994、__errno_location、strerror、fprintf、fflush，使用字符串 "%s: Error: Connection to usbmuxd failed: %s "，并访问全局量 DAT_00026140，根据条件分支处理。
 // 名称：usbmuxd_save_pair_record
 // 地址：0x13530
 // 组件：libusbmuxd.so

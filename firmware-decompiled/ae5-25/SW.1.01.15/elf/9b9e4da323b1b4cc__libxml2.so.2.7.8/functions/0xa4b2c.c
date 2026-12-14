@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlRaiseError、dlopen 的调用。
+// 功能：实现 xmlModuleOpen：初始化、分配或创建对象并建立所需关联；调用 __xmlRaiseError、dlopen、xmlStrdup，使用字符串 "creating module"，根据条件分支处理，返回处理结果。
 // 名称：xmlModuleOpen
 // 地址：0xa4b2c
 // 组件：libxml2.so.2.7.8

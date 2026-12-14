@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blk_mq_end_request 的调用。
+// 功能：中止 requeue_list 中的所有请求：关中断摘下队列重排队链表，逐个以 -EIO 调用 blk_mq_end_request 结束请求。
 // 名称：blk_mq_abort_requeue_list
 // 地址：0xc05213a0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_send_upstream_prim、CsrSchedMessagePut 的调用。
+// 功能：实现 rfc_dequeue_prim：处理相关业务逻辑；调用 rfc_send_upstream_prim、CsrSchedMessagePut、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0027fa0c，根据条件分支处理，包含循环遍历。
 // 名称：rfc_dequeue_prim
 // 地址：0x27f97c
 // 组件：libGbtsTask.so

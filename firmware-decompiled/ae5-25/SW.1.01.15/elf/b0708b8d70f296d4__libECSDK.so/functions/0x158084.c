@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetHeadPtr、GetOffsetLink 的调用。
+// 功能：实现 OffsetReplaceElem：处理相关业务逻辑；调用 GetHeadPtr、GetOffsetLink、GetTailPtr，操作全局量 LAB_001580fa、LAB_001580d4，根据条件分支处理，包含循环遍历。
 // 名称：OffsetReplaceElem
 // 地址：0x158084
 // 组件：libECSDK.so

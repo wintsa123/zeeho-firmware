@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：通知 flip buffer 接收完成：同步 head/tail 指针并把 flush_to_ldisc 工作在系统工作队列排队
 // 名称：tty_flip_buffer_push
 // 地址：0xc0558060
 // 组件：Linux

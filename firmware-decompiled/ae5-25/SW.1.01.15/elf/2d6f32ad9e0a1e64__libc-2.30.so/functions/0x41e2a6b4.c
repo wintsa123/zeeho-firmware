@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41e2ab74、__assert_fail、strcmp、access、__open_nocancel，使用字符串 "file_fd >= 0"，并访问全局量 DAT_41e620cc，根据条件分支处理。
 // 名称：FUN_41e2a6b4
 // 地址：0x41e2a6b4
 // 组件：libc-2.30.so

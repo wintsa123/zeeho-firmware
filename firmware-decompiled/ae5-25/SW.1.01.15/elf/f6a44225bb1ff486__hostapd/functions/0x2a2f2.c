@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 200 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、SETKEYSDONE、FUN_00029a30、FUN_0002a2e0，使用字符串 "WPA: group state machine entering state SETKE…"，并访问全局量 LAB_00029cd4_1，根据条件分支处理。
 // 名称：FUN_0002a2f2
 // 地址：0x2a2f2
 // 组件：hostapd

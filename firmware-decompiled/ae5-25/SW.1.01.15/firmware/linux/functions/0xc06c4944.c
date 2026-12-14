@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、sock_i_uid 的调用。
+// 功能：/proc/net/pfkey 的 seq_show：第一个位置输出表头(sk/RefCnt/Rmem/Wmem/User/Inode)，其余位置把节点还原为 struct sock 后用 seq_printf 打印地址、引用计数、rmem、wmem、uid(-1显示为0xfffe)与 inode。
 // 名称：pfkey_seq_show
 // 地址：0xc06c4944
 // 组件：Linux

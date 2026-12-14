@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::to_string(int) 实现：用 vsnprintf("%d") 经 __to_xstring 生成十进制字符串。
 // 名称：to_string
 // 地址：0x4a9a0
 // 组件：libapis.so.1.0.0

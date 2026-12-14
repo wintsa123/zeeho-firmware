@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_get_number 的调用。
+// 功能：把 JsonView 当前节点解释为双精度数：调用 aws_json_value_get_number 读取，失败或空节点返回 0.0。
 // 名称：AsDouble
 // 地址：0x3e99d6
 // 组件：libaws-cpp-sdk-core.so

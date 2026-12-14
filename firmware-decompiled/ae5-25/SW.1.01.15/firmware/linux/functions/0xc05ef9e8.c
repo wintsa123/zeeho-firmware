@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies 的调用。
+// 功能：计算下一次喂狗延迟：取 timeout 与最小唤醒间隔的一半，若开启停止于重启或延迟限制则按 30 秒余量调整，返回 jiffies。
 // 名称：watchdog_next_keepalive
 // 地址：0xc05ef9e8
 // 组件：Linux

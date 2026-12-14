@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_cmd_blk_ioctl、__memzero 的调用。
+// 功能：CD-ROM 设备 ioctl 分发入口：按命令号处理介质检测、托盘加载/弹出、TOC/轨道查询、音量、DVD 认证、子通道与音频读取等。
 // 名称：cdrom_ioctl
 // 地址：0xc05b80d0
 // 组件：Linux

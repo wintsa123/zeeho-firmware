@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：解压壁纸压缩包：由 getWallpaperPath 生成本地目录路径，不存在则 mkdir，fork 子进程调用 /usr/bin/unzip 解压并 waitpid 等待。
 // 名称：unZIPWallPaperFile
 // 地址：0x4cfd8
 // 组件：libapis.so.1.0.0

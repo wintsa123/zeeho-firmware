@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：销毁 JSON map 节点内容并归还节点内存：先 destroy pair<const string,JsonView>，再 _M_put_node 调分配器 deallocate。
 // 名称：_M_destroy_node
 // 地址：0x3ebc20
 // 组件：libaws-cpp-sdk-core.so

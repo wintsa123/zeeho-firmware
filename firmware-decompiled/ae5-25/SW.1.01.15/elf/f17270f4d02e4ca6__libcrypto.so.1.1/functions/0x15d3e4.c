@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_EXTENSION_new、ERR_put_error 的调用。
+// 功能：实现 X509_EXTENSION_create_by_OBJ：初始化、分配或创建对象并建立所需关联；调用 X509_EXTENSION_new、ERR_put_error、X509_EXTENSION_set_object、X509_EXTENSION_set_critical、X509_EXTENSION_set_data，使用字符串 "crypto/x509/x509_v3.c"，并访问全局量 LAB_0015d432，根据条件分支处理。
 // 名称：X509_EXTENSION_create_by_OBJ
 // 地址：0x15d3e4
 // 组件：libcrypto.so.1.1

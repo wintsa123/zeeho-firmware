@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、aws_credentials_new_from_string 的调用。
+// 功能：环境凭证提供者获取回调：读取 AWS 访问密钥/秘密密钥/会话令牌环境变量，密钥齐全时创建凭证，缺失时错误 0x1806，调用用户回调并释放字符串。
 // 名称：FUN_00416c94
 // 地址：0x416c94
 // 组件：libaws-cpp-sdk-core.so

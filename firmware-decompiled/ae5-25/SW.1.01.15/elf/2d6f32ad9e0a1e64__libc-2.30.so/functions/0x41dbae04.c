@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41dbaf1c。
+// 功能：实现 swprintf：处理相关业务逻辑；调用 FUN_41dbaf1c，返回处理结果。
 // 名称：swprintf
 // 地址：0x41dbae04
 // 组件：libc-2.30.so

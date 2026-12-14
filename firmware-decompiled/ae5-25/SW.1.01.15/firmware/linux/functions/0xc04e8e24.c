@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_open_maybe_copy_up、warn_slowpath_fmt 的调用。
+// 功能：解析 overlayfs dentry 的真实底层 dentry：依据 dentry 标志与层信息选择 upper 或 lower 层，必要时调用 ovl_open_maybe_copy_up 或层 dentry 的 d_real 回调，返回实际承载文件的对象。
 // 名称：ovl_d_real
 // 地址：0xc04e8e24
 // 组件：Linux

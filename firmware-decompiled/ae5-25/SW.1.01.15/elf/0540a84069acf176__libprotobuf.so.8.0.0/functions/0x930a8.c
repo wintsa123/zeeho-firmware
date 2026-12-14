@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::VarintSize64、io::CodedOutputStream::VarintSize32Fallback 的调用。
+// 功能：实现 FieldDataOnlyByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::WireFormat::FieldDataOnlyByteSize、io::CodedOutputStream::VarintSize64、io::CodedOutputStream::VarintSize32Fallback、operator_delete、CARRY4，操作全局量 LAB_000932de，按多分支选择处理路径，包含循环遍历。
 // 名称：FieldDataOnlyByteSize
 // 地址：0x930a8
 // 组件：libprotobuf.so.8.0.0

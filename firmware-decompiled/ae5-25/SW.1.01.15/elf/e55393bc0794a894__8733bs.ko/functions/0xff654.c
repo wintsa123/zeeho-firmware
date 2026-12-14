@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、phydm_spur_eliminate_8733b 的调用。
+// 功能：实现 phydm_spur_cancellation_8733b：处理相关业务逻辑；调用 odm_set_bb_reg、phydm_spur_eliminate_8733b，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_spur_cancellation_8733b
 // 地址：0xff654
 // 组件：8733bs.ko

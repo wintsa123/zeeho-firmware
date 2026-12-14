@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_group、software_udf 的调用。
+// 功能：为 class device 创建 attribute container 的 sysfs 属性：有属性组则 sysfs_create_group，有属性数组则逐个 device_create_file。
 // 名称：attribute_container_add_attrs
 // 地址：0xc0587c38
 // 组件：Linux

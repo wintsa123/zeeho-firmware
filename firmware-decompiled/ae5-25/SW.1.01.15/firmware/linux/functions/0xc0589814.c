@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、pm_qos_sysfs_remove_resume_latency 的调用。
+// 功能：移除 resume_latency sysfs 并隐藏设备 latency limit 请求。
 // 名称：dev_pm_qos_hide_latency_limit
 // 地址：0xc0589814
 // 组件：Linux

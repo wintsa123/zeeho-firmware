@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：周期性计算全局平均负载：原子取出 per-CPU 未决活跃任务数汇总到 calc_load_tasks，用 calc_load_n 更新 avenrun 的 1/5/15 分钟三项，并在负载高时唤醒 kswapd 参与调度。
 // 名称：calc_global_load
 // 地址：0xc0435a38
 // 组件：Linux

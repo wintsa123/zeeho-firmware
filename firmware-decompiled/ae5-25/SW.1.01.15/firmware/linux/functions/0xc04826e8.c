@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rmap_walk 的调用。
+// 功能：munlock 时更新映射页的锁定状态：以 TTU_MUNLOCK 构造 rmap_walk_control 并 rmap_walk 遍历，done 回调 page_not_mapped 提前结束，不真正解除映射。
 // 名称：try_to_munlock
 // 地址：0xc04826e8
 // 组件：Linux

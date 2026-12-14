@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、bucket_table_alloc 的调用。
+// 功能：哈希表延迟重哈希工作线程：根据当前负载与增长/收缩阈值决定扩容或收缩，分配新桶表挂接并逐桶迁移元素，旧表通过 call_rcu_sched 延迟释放，必要时重新调度自身。
 // 名称：rht_deferred_worker
 // 地址：0xc053cfec
 // 组件：Linux

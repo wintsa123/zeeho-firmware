@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：查询当前播放媒体信息，构造 GetNowPlayingInfo 命令及请求的媒体属性列表并发送。
 // 名称：lib_avctp_controller_get_now_playing_info
 // 地址：0x650ac
 // 组件：libbt-ipc.so

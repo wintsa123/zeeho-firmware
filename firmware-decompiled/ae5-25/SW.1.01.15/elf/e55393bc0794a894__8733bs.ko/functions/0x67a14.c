@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 5。
+// 功能：实现 rtw_pwctx_config：处理相关业务逻辑；操作全局量 PTR_rtw_msleep_os_0011e598，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_pwctx_config
 // 地址：0x67a14
 // 组件：8733bs.ko

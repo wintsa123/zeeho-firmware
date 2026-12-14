@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0013d268、FUN_0013cff4、av_log、abort、memset，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 DAT_0002afb8，根据条件分支处理。
 // 名称：FUN_0013d5e0
 // 地址：0x13d5e0
 // 组件：libavcodec.so.56.13.100
